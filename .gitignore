@@ -1,6 +1,6 @@
 /_app/.env
 /_app/storage/logs/*
-/_app/storage/framework/cache/*
+/_app/storage/framework/cache/data/*
 /_app/storage/framework/sessions/*
 /_app/storage/framework/views/*
 /_app/storage/backups/*
