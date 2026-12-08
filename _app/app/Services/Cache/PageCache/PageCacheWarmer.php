@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Cache\PageCache;
 
+use Illuminate\Http\Client\ConnectionException;
 use Illuminate\Http\Client\Pool;
 use Illuminate\Http\Client\Response;
 use Illuminate\Support\Facades\Http;
@@ -77,7 +78,11 @@ final readonly class PageCacheWarmer
      */
     private function locs(string $address): array
     {
-        $response = Http::timeout($this->timeoutSeconds)->get($address);
+        try {
+            $response = Http::timeout($this->timeoutSeconds)->get($address);
+        } catch (ConnectionException) {
+            return [];
+        }
 
         if (! $response->successful()) {
             return [];

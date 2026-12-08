@@ -48,6 +48,8 @@ Schedule::command('ops:health-digest')->weeklyOn(1, config()->string('ops.schedu
 Schedule::command('ops:log-scan')->weeklyOn(1, config()->string('ops.schedule.log_scan_at'))->timezone($shopTimezone)->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('ops:reconcile', [PurchaseReceiptsCheck::KEY, ShipmentQuantitiesCheck::KEY, MaterialShortagesCheck::KEY, CodRefusalCheck::KEY, CodCollectionCheck::KEY, OutboxAgeCheck::KEY, WebhookAgeCheck::KEY, HolidayCalendarCheck::KEY])->dailyAt(config()->string('ops.schedule.inventory_reconcile_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('ops:reconcile', [OpenReservationsCheck::KEY])->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
+// Content changes and releases empty the page cache; asking every sitemap page once an hour keeps the first visitor of any page and language off a cold render.
+Schedule::command('pages:warm', ['--concurrency' => config('page_cache.warm_concurrency')])->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.long'))->runInBackground();
 Schedule::command('carts:expire')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('shipping:poll-tracking')->everyMinute()->when(static fn (): bool => app(TrackingSchedule::class)->isDue())->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'))->runInBackground();
 Schedule::command('outbox:relay')->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));

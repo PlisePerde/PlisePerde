@@ -8,6 +8,9 @@ declare(strict_types=1);
 return [
     'enabled' => filter_var(env('PAGE_CACHE_ENABLED', true), FILTER_VALIDATE_BOOLEAN),
 
+    // Pages `pages:warm` asks at the same time; small, the shop shares its server with the visitors.
+    'warm_concurrency' => 2,
+
     // Seconds one request of `pages:warm` may take (a cold page renders in about a second or two).
     'warm_timeout_seconds' => 30,
 
