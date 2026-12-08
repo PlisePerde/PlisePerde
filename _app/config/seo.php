@@ -77,6 +77,44 @@ return [
     // Most categories or guides linked from a blog post or a product (CRW-24).
     'related_links' => 4,
 
+    // Fixed storefront pages that have a Markdown mirror (store_pages.php keys; ai-llm.md AI-01): the indexable ones, the contact page
+    // and the site map page. `list_limit` is the most entries one mirror lists (blog posts).
+    'mirror' => [
+        'store_pages' => ['blog', 'contact', 'appointment.request', 'dealer.application', 'site-map'],
+        'list_limit' => 500,
+
+        // Fixed storefront pages (store_pages.php keys) that deliberately have no `.md` of their own, each with the reason. A new page
+        // key is in neither this list, `store_pages` nor `utility_pages` until someone decides; EveryPublicPageHasMirrorTest fails then
+        // (ai-llm.md AI-33, ADR-0788).
+        'exempt_pages' => [
+            'blog.author' => 'mirrored per author at /yazar/{publicId}.md (AuthorMirror), not as one fixed address',
+            'order.thanks' => 'needs the order token and shows one customer\'s order',
+            'card.payment' => 'needs a payment session and shows one customer\'s order',
+            'review.form' => 'needs a signed review token',
+            'store.reviews' => 'a content page (Page), mirrored through the content mirror',
+        ],
+
+        // Public pages with no personal data that crawlers must not index but agents may read about (ai-llm.md AI-04): id (the key of
+        // lang/*/mirror_utility.php) => the `store_pages.php` key, or the customer panel route suffix; `noindex` answers the mirror
+        // with `X-Robots-Tag: noindex`. Never listed in a sitemap or an llms file.
+        'utility_pages' => [
+            'cart' => ['page' => 'cart', 'noindex' => true],
+            'checkout' => ['page' => 'checkout', 'noindex' => true],
+            'compare' => ['page' => 'compare', 'noindex' => true],
+            'favorites' => ['page' => 'favorites', 'noindex' => true],
+            'search' => ['page' => 'search', 'noindex' => true],
+            'order_lookup' => ['page' => 'order.lookup', 'noindex' => true],
+            'privacy_request' => ['page' => 'privacy.request', 'noindex' => true],
+            'review_access' => ['page' => 'review.access', 'noindex' => true],
+            'cookie_preferences' => ['page' => 'cookie.preferences', 'noindex' => true],
+            'finder' => ['page' => 'finder', 'noindex' => false],
+            'samples' => ['page' => 'samples', 'noindex' => false],
+            'auth_login' => ['panel' => 'auth.login', 'noindex' => true],
+            'auth_register' => ['panel' => 'auth.register', 'noindex' => true],
+            'auth_password_reset_request' => ['panel' => 'auth.password-reset.request', 'noindex' => true],
+        ],
+    ],
+
     /*
     | Server cache of the generated technical files: how long a copy lives at most, and the `Retry-After` of the 503 answered
     | when a file can neither be built nor served from an earlier copy.

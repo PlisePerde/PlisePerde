@@ -78,8 +78,13 @@ Route::get('/favicon.ico', FaviconController::class)->withoutMiddleware('web')->
 Route::get('/humans.txt', HumansTxtController::class)->middleware('conditional')->name('humans.txt');
 Route::get('/ads.txt', AdsTxtController::class)->middleware('conditional')->name('ads.txt');
 Route::get('/feed/google-products-{key}.tsv', MerchantFeedController::class)->where('key', '[a-z]{2}')->middleware(['throttle:crawlable', 'conditional'])->name('merchant.feed');
-Route::get('/llms.txt', LlmsTxtController::class)->middleware('conditional')->name('llms');
-Route::get('/llms-full.txt', LlmsFullTxtController::class)->middleware('conditional')->name('llms.full');
+// Per-language llms files (ADR-0788, AI-12): the default language at the root, every other language under its code.
+foreach ([config()->string('store_pages.default_locale'), ...config()->array('store_pages.prefixed_locales')] as $llmsLocale) {
+    $llmsPrefix = $llmsLocale === config()->string('store_pages.default_locale') ? '' : '/'.$llmsLocale;
+    $llmsSuffix = $llmsLocale === config()->string('store_pages.default_locale') ? '' : '.'.$llmsLocale;
+    Route::get($llmsPrefix.'/llms.txt', LlmsTxtController::class)->defaults('locale', $llmsLocale)->middleware('conditional')->name('llms'.$llmsSuffix);
+    Route::get($llmsPrefix.'/llms-full.txt', LlmsFullTxtController::class)->defaults('locale', $llmsLocale)->middleware('conditional')->name('llms.full'.$llmsSuffix);
+}
 Route::get('/{key}.txt', IndexNowKeyController::class)->where('key', '[A-Za-z0-9]{8,128}')->name('indexnow.key');
 // The public read-only catalogue API (spec 060): anonymous, no session, rate limited, ETag; 404 while switched off.
 foreach ([
@@ -245,6 +250,18 @@ Route::get('/review-photos/{publicId}', ReviewPhotoController::class)->where('pu
 // A renamed library file keeps its old address through a 301 (ICR-45); existing files are served by the web server before this.
 Route::get('/media/{uuid}/{path}', MovedMediaFileController::class)->where(['uuid' => '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', 'path' => '(conversions/)?[a-z0-9\-]+\.[a-z0-9]+'])->middleware('throttle:moved-media')->name('media.moved');
 
+// A brand page's mirror sits one level below the root like the page itself (ADR-0777, AI-01).
+foreach (config()->array('urls.brand_segments') as $mirrorBrandLocale => $mirrorBrandSegment) {
+    $isDefaultMirrorLocale = $mirrorBrandLocale === config()->string('store_pages.default_locale');
+    Route::get(($isDefaultMirrorLocale ? '/' : '/'.$mirrorBrandLocale.'/').$mirrorBrandSegment.'/{slug}.md', MarkdownMirrorController::class)
+        ->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->defaults('brand', true)->middleware('conditional')->name($isDefaultMirrorLocale ? 'mirror.brand' : 'mirror.brand.'.$mirrorBrandLocale);
+}
+// An author page's mirror sits one level below the root too: the constant section and the public id (ICR-17, AI-01).
+foreach (config()->array('store_pages.pages')['blog.author']['slugs'] as $mirrorAuthorLocale => $mirrorAuthorSegment) {
+    $isDefaultMirrorLocale = $mirrorAuthorLocale === config()->string('store_pages.default_locale');
+    Route::get(($isDefaultMirrorLocale ? '/' : '/'.$mirrorAuthorLocale.'/').$mirrorAuthorSegment.'/{publicId}.md', MarkdownMirrorController::class)
+        ->where('publicId', '[0-9A-Za-z]{26}')->defaults('slug', '')->middleware('conditional')->name($isDefaultMirrorLocale ? 'mirror.author' : 'mirror.author.'.$mirrorAuthorLocale);
+}
 Route::get('/{slug}.md', MarkdownMirrorController::class)->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->middleware('conditional')->name('mirror');
 Route::get('/{locale}/{slug}.md', MarkdownMirrorController::class)->where(['locale' => '[a-z]{2}', 'slug' => '[a-z0-9]+(-[a-z0-9]+)*'])->middleware('conditional')->name('mirror.locale');
 

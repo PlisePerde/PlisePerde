@@ -1,4 +1,4 @@
-<x-store.layout :title="$title" :description="__('contact_page.intro')" :canonical="$canonical" :alternates="$alternates" page-type="content" :json-ld="$jsonLd">
+<x-store.layout :title="$title" :description="__('contact_page.intro')" :canonical="$canonical" :alternates="$alternates" store-page="contact" page-type="content" :json-ld="$jsonLd">
     <x-slot:header>
         <x-store.header :alternates="$alternates" />
     </x-slot:header>

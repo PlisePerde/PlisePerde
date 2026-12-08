@@ -11,6 +11,7 @@ use App\Services\Content\PublishedPosts;
 use App\Services\Content\RichText;
 use App\Services\Routing\StorePages;
 use App\Services\Seo\JsonLdBuilder;
+use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\SeoMetaResolver;
 use App\ValueObjects\SeoTarget;
 use Illuminate\Contracts\View\View;
@@ -23,7 +24,7 @@ final readonly class BlogAuthorController
 {
     private const int POSTS = 50;
 
-    public function __construct(private PublishedPosts $posts, private AuthorProfiles $profiles, private StorePages $pages, private SeoMetaResolver $seo, private JsonLdBuilder $jsonLd, private AuthorPages $authors) {}
+    public function __construct(private PublishedPosts $posts, private AuthorProfiles $profiles, private StorePages $pages, private SeoMetaResolver $seo, private JsonLdBuilder $jsonLd, private AuthorPages $authors, private MarkdownMirror $mirror) {}
 
     public function __invoke(string $publicId): View
     {
@@ -46,6 +47,7 @@ final readonly class BlogAuthorController
             'items' => $posts,
             'description' => $description,
             'canonical' => $url,
+            'markdownUrl' => $this->mirror->hasAuthor($publicId, $locale) ? $this->mirror->authorUrl($author, $locale) : null,
             'alternates' => $this->authors->alternates($author),
             'breadcrumbs' => $this->jsonLd->crumbs($trail),
             'jsonLd' => $this->jsonLd->page($name, $description, $url, $locale, $trail),

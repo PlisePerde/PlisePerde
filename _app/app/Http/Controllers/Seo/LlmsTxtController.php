@@ -6,20 +6,27 @@ namespace App\Http\Controllers\Seo;
 
 use App\Services\Seo\DocumentCache;
 use App\Services\Seo\DocumentResponse;
+use App\Services\Seo\Llms\LlmsFiles;
 use App\Services\Seo\Llms\LlmsTxtDocument;
 use App\Settings\SeoSettings;
+use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 
 /**
- * /llms.txt: a guide for AI crawlers, built by `LlmsTxtDocument` and served from the server cache with `Last-Modified` (AI-17).
- * Off unless seo.llms_txt_enabled is on; it never lists private flows or the admin path.
+ * /llms.txt (default language) and /{locale}/llms.txt (ADR-0788): a guide for AI crawlers, built by `LlmsTxtDocument` and served from
+ * the server cache with `Last-Modified` (AI-17), one copy per language. Off unless seo.llms_txt_enabled is on; a language that is not
+ * listed has no file; it never lists private flows or the admin path.
  */
 final readonly class LlmsTxtController
 {
-    public function __invoke(SeoSettings $seo, LlmsTxtDocument $document, DocumentCache $cache): Response
-    {
-        abort_unless($seo->llms_txt_enabled, 404);
+    public const string DOCUMENT = 'llms';
 
-        return DocumentResponse::make($cache->remember('llms', static fn (): array => ['body' => $document->render(), 'modified' => null]), 'text/plain; charset=UTF-8');
+    public function __invoke(Request $request, SeoSettings $seo, LlmsTxtDocument $document, DocumentCache $cache, LlmsFiles $files): Response
+    {
+        $locale = (string) $request->route('locale');
+
+        abort_unless($seo->llms_txt_enabled && $files->exists($locale), 404);
+
+        return DocumentResponse::make($cache->remember(self::DOCUMENT.':'.$locale, static fn (): array => ['body' => $document->render($locale), 'modified' => null]), 'text/plain; charset=UTF-8');
     }
 }

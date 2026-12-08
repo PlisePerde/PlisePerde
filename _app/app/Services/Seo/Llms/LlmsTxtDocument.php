@@ -4,19 +4,18 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Llms;
 
-use App\Services\Localization\Locales;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\LlmsHeader;
 use App\Services\Seo\LlmsIndex;
 use App\Services\Seo\MarkdownMirror;
-use App\Services\Seo\SeoMetaResolver;
 use App\Settings\GeneralSettings;
 use App\Settings\IntegrationSettings;
 
 /**
- * /llms.txt (llmstxt.org, AI-11…AI-15): one title, the summary and contact lines in the default language, then one `##` section
- * per language and content group (default language first, then the languages' order), each entry linking the Markdown mirror when
- * it answers and the page otherwise, with a short description. The legal documents of every language sit under `## Optional`.
+ * /llms.txt and /{locale}/llms.txt (llmstxt.org, AI-11…AI-15, ADR-0788): one file per language. One title, the summary and contact
+ * lines in the file's language, then one `##` section per content group, each entry linking the Markdown mirror when it answers
+ * and the page otherwise, with a short description. The file's own sitemap and the llms files of the other languages follow, and
+ * the legal documents of the language sit under `## Optional`.
  */
 final readonly class LlmsTxtDocument
 {
@@ -28,28 +27,27 @@ final readonly class LlmsTxtDocument
         'guides' => 'mirror_content.guides', LlmsIndex::POSTS_SECTION => 'mirror_content.posts', 'pages' => 'mirror_content.pages',
     ];
 
-    public function __construct(private Locales $locales, private GeneralSettings $general, private ContentUrl $urls, private MarkdownMirror $mirror, private LlmsIndex $index, private LlmsHeader $header, private SeoMetaResolver $resolver, private IntegrationSettings $integrations) {}
+    public function __construct(private GeneralSettings $general, private ContentUrl $urls, private MarkdownMirror $mirror, private LlmsIndex $index, private LlmsHeader $header, private LlmsFiles $files, private IntegrationSettings $integrations) {}
 
-    public function render(): string
+    public function render(string $locale): string
     {
-        $default = $this->locales->default()->code;
-        $lines = ['# '.$this->general->brand_name, '', ...$this->header->lines($default)];
+        $lines = ['# '.$this->general->brand_name, '', ...$this->header->lines($locale)];
         array_pop($lines);
         $optional = [];
 
-        foreach (LlmsLocales::ordered($this->locales, $this->resolver) as $locale) {
-            foreach ($this->index->sections($locale->code) as $section => $entries) {
-                $entryLines = array_map(fn (array $entry): string => $this->line($entry, $locale->code), $entries);
+        foreach ($this->index->sections($locale) as $section => $entries) {
+            $entryLines = array_map(fn (array $entry): string => $this->line($entry, $locale), $entries);
 
-                if ($section === LlmsIndex::OPTIONAL_SECTION) {
-                    $optional = [...$optional, ...$entryLines];
+            if ($section === LlmsIndex::OPTIONAL_SECTION) {
+                $optional = $entryLines;
 
-                    continue;
-                }
-
-                $lines = [...$lines, '', '## '.$locale->name.' — '.__(self::SECTION_LABELS[$section], [], $locale->code), ...$entryLines];
+                continue;
             }
+
+            $lines = [...$lines, '', '## '.__(self::SECTION_LABELS[$section], [], $locale), ...$entryLines];
         }
+
+        $lines = [...$lines, ...$this->files->lines($locale)];
 
         // The open API is announced where AI agents look first (API-06).
         if ($this->integrations->public_api_enabled) {

@@ -25,9 +25,10 @@ final readonly class MirrorRenderer
                 'category' => view('mirror.category'),
                 'home' => view('mirror.home'),
                 'product' => view('mirror.product'),
+                'sections' => view('mirror.sections'),
                 default => throw new \InvalidArgumentException('Unknown mirror template '.$template),
             };
-            $text = $view->with([...$data, 'contact' => $this->business->lines($locale)])->render();
+            $text = $view->with(['faq' => [], 'withContact' => true, ...$data, 'contact' => $this->business->lines($locale)])->render();
 
             return trim((string) preg_replace('/\n{3,}/', "\n\n", str_replace("\r\n", "\n", $text)))."\n";
         });

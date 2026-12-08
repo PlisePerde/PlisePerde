@@ -10,7 +10,9 @@ use App\Models\Category;
 use App\Models\Slug;
 use App\Services\Pricing\StartingPrice;
 use App\Services\Seo\ContentAlternates;
+use App\Services\Seo\RelatedLinks;
 use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\CategoryHeaderFacts;
 use App\Services\Store\ProductText;
 use App\Settings\AppearanceSettings;
 use App\ValueObjects\SeoTarget;
@@ -29,6 +31,8 @@ final readonly class CategoryMirror
         private StartingPrice $prices,
         private ProductMirror $productMirror,
         private ProductText $text,
+        private CategoryHeaderFacts $headerFacts,
+        private RelatedLinks $related,
     ) {}
 
     /**
@@ -52,6 +56,7 @@ final readonly class CategoryMirror
             $breakdown = $this->prices->for($product);
             $listed[] = [
                 'name' => (string) $product->translated('name', $locale),
+                'intro' => $this->text->plain($product->translated('short_description', $locale)),
                 'url' => $linkTo($slug, $this->seo->row(SeoTarget::of($product), $locale)?->markdown_mirror_enabled !== false),
                 'price' => $breakdown instanceof PriceBreakdown ? $this->productMirror->price($product, $breakdown, $locale) : null,
             ];
@@ -65,7 +70,9 @@ final readonly class CategoryMirror
             'name' => (string) $category->translated('name', $locale),
             'description' => $this->text->plain($category->translated('description', $locale)),
             'canonical' => $canonical,
+            'facts' => $this->headerFacts->chips($category, $products->count(), $locale),
             'products' => $listed,
+            'others' => array_values(array_filter(array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $linkTo($link['slug'], true)], $this->related->categories($locale)), static fn (array $link): bool => $link['url'] !== $canonical && $link['name'] !== (string) $category->translated('name', $locale))),
             'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($category), $locale)),
         ]);
     }

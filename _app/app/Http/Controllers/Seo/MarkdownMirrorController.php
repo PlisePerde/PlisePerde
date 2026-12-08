@@ -13,7 +13,7 @@ use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 
 /**
- * /{slug}.md and /{locale}/{slug}.md (AI-01…AI-10). A real 404 unless the public page exists and mirrors are on; the
+ * /{slug}.md, /{locale}/{slug}.md and a brand page's /{segment}/{slug}.md (AI-01…AI-10). A real 404 unless the public page exists and mirrors are on; the
  * answer carries the canonical page in a Link header and is never marked noindex (AI-10).
  */
 final readonly class MarkdownMirrorController
@@ -27,7 +27,17 @@ final readonly class MarkdownMirrorController
         // The default language has no prefix (like the HTML page): `/tr/x.md` would be a second address of the same text.
         abort_if(is_string($locale) && ($locale !== $current || $locale === $locales->default()->code), 404);
 
-        $result = $mirror->for($slug, $current);
+        $brand = $request->routeIs('mirror.brand', 'mirror.brand.*');
+        $author = $request->routeIs('mirror.author', 'mirror.author.*');
+        $result = match (true) {
+            $brand => $mirror->forBrand($slug, $current),
+            $author => $mirror->forAuthor((string) $request->route('publicId'), $current),
+            default => $mirror->for($slug, $current),
+        };
+
+        if ($result === null && ($brand || $author)) {
+            abort(404);
+        }
 
         if ($result === null) {
             // A page that moved keeps its mirror reachable: the old `.md` goes to the new page's `.md` in one 301.
@@ -46,6 +56,12 @@ final readonly class MarkdownMirrorController
             'ETag' => '"'.hash('xxh3', $result['body']).'"',
             'Last-Modified' => $result['modified']->toRfc7231String(),
         ]);
+
+        // A page crawlers must not index keeps that rule on its mirror, the one exception to AI-10 (AI-04).
+        if (($result['noindex'] ?? false) === true) {
+            $response->headers->set('X-Robots-Tag', 'noindex');
+        }
+
         $response->isNotModified($request);
 
         return $response;

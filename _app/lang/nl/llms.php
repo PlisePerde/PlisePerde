@@ -5,6 +5,8 @@ declare(strict_types=1);
 return [
     'contact' => 'Contact',
     'service_area' => 'Inmeten en montage zijn beschikbaar in :provinces.',
+    'sitemap' => 'Sitemap',
+    'languages' => 'Andere talen',
     'fields' => [
         'name' => 'Bedrijf',
         'phone' => 'Telefoon',

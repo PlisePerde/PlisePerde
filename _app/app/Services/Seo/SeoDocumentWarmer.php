@@ -6,18 +6,21 @@ namespace App\Services\Seo;
 
 use App\Data\Seo\CachedDocument;
 use App\Http\Controllers\Seo\LlmsFullTxtController;
+use App\Http\Controllers\Seo\LlmsTxtController;
+use App\Services\Localization\Locales;
 use App\Services\Seo\Llms\LlmsFullDocument;
+use App\Services\Seo\Llms\LlmsLocales;
 use App\Services\Seo\Llms\LlmsTxtDocument;
 use App\Settings\SeoSettings;
 use Carbon\CarbonInterface;
 
 /**
- * Rebuilds the technical files of the current content version that are not cached yet, so the first crawler never waits for
- * them. Reading every sitemap address also finds changed content: its `lastmod` moves and IndexNow hears about it (SR-07, SR-21).
+ * Rebuilds the technical files of the current content version that are not cached yet (the sitemaps and the llms files of every
+ * language), so the first crawler never waits for them. Reading every sitemap address also finds changed content: its `lastmod` moves and IndexNow hears about it (SR-07, SR-21).
  */
 final readonly class SeoDocumentWarmer
 {
-    public function __construct(private DocumentCache $cache, private SitemapBuilder $sitemaps, private LlmsTxtDocument $llms, private LlmsFullDocument $llmsFull, private SeoSettings $seo) {}
+    public function __construct(private DocumentCache $cache, private SitemapBuilder $sitemaps, private LlmsTxtDocument $llms, private LlmsFullDocument $llmsFull, private SeoSettings $seo, private Locales $locales, private SeoMetaResolver $resolver) {}
 
     /**
      * @return int how many documents were built
@@ -35,8 +38,10 @@ final readonly class SeoDocumentWarmer
         }
 
         if ($this->seo->llms_txt_enabled) {
-            $built += $this->build('llms', fn (): array => ['body' => $this->llms->render(), 'modified' => null]);
-            $built += $this->build(LlmsFullTxtController::DOCUMENT, fn (): array => ['body' => $this->llmsFull->render(), 'modified' => null]);
+            foreach (LlmsLocales::ordered($this->locales, $this->resolver) as $locale) {
+                $built += $this->build(LlmsTxtController::DOCUMENT.':'.$locale->code, fn (): array => ['body' => $this->llms->render($locale->code), 'modified' => null]);
+                $built += $this->build(LlmsFullTxtController::DOCUMENT.':'.$locale->code, fn (): array => ['body' => $this->llmsFull->render($locale->code), 'modified' => null]);
+            }
         }
 
         return $built;

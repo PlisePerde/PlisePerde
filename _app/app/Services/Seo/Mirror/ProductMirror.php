@@ -6,7 +6,9 @@ namespace App\Services\Seo\Mirror;
 
 use App\Data\Pricing\PriceBreakdown;
 use App\Enums\ProductType;
+use App\Enums\PublicationStatus;
 use App\Models\Product;
+use App\Models\Slug;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\SizeFormatter;
 use App\Services\Pricing\PriceDisplay;
@@ -14,9 +16,14 @@ use App\Services\Pricing\ProductAvailability;
 use App\Services\Pricing\ShownPriceResolver;
 use App\Services\Pricing\StartingPrice;
 use App\Services\Questions\ProductQuestionService;
+use App\Services\Routing\ContentUrl;
 use App\Services\Seo\BlocksMarkdown;
 use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\ProductAssurances;
+use App\Services\Store\ProductCertificates;
 use App\Services\Store\ProductPageExtras;
+use App\Services\Store\ProductSafetyNotices;
+use App\Services\Store\ProductShippingNote;
 use App\Services\Store\ProductText;
 use App\Settings\GeneralSettings;
 use App\Settings\ReturnSettings;
@@ -43,6 +50,11 @@ final readonly class ProductMirror
         private ProductOptionList $options,
         private ProductQuestionService $questions,
         private GeneralSettings $general,
+        private ProductAssurances $assurances,
+        private ProductShippingNote $shipping,
+        private ProductSafetyNotices $safety,
+        private ProductCertificates $certificates,
+        private ContentUrl $urls,
     ) {}
 
     public function render(Product $product, string $locale, string $canonical): string
@@ -56,7 +68,13 @@ final readonly class ProductMirror
                 'intro' => $this->text->plain($product->translated('short_description', $locale)),
                 'vatLabel' => $breakdown instanceof PriceBreakdown ? $this->display->label($this->display->zone(), $product) : null,
                 'canonical' => $canonical,
+                'category' => $this->category($product, $locale),
                 'facts' => $this->facts($product, $breakdown, $locale),
+                'steps' => $product->type->requiresDimensions() ? array_values((array) trans('mirror_rich.order_steps', [], $locale)) : [],
+                'assurances' => array_map(static fn (array $item): array => ['label' => $item['label'], 'text' => $item['text']], $this->assurances->trustItems($product, $product->type->requiresDimensions(), $product->type->isWithdrawalExempt() || $product->type === ProductType::Service ? null : ($this->returns->withdrawal_days ?? config()->integer('legal.periods.minimum_withdrawal_days')))),
+                'delivery' => $this->shipping->for($product, null, $locale),
+                'safety' => array_map(static fn (array $notice): string => $notice['text'], $this->safety->for($product, $locale)),
+                'certificates' => array_column($this->certificates->for($product, $locale), 'name'),
                 'description' => $this->text->plain($product->translated('description', $locale)),
                 'specifications' => BlocksMarkdown::table($specifications === [] ? [] : [(string) __('mirror.property'), (string) __('mirror.value')], array_map(static fn (string $label, string $value): array => [$label, $value], array_keys($specifications), array_values($specifications))),
                 'options' => $this->options->of($product, $locale),
@@ -83,6 +101,25 @@ final readonly class ProductMirror
         $zone = $this->display->zone();
 
         return $this->money->format($this->display->money($this->shownPrices->forBreakdown($product, $breakdown, $zone)->priceMinor, $zone), $locale);
+    }
+
+    /**
+     * The first published category the product sits in, with the address of its page.
+     *
+     * @return array{name: string, url: string}|null
+     */
+    private function category(Product $product, string $locale): ?array
+    {
+        $category = $product->categories()->where('status', PublicationStatus::Published)->orderBy('categories.id')->first();
+
+        if ($category === null) {
+            return null;
+        }
+
+        $slug = Slug::query()->where('category_id', $category->id)->where('locale', $locale)->value('slug');
+        $name = $category->translated('name', $locale);
+
+        return is_string($slug) && is_string($name) ? ['name' => $name, 'url' => $this->urls->absolute($slug, $locale)] : null;
     }
 
     /**

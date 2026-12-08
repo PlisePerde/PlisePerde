@@ -63,7 +63,7 @@ return [
     // Route names of technical endpoints that answer with `X-Robots-Tag: noindex` (url-rules.md §11). The sitemaps, robots.txt and
     // the product feed are left out, and so are the Markdown mirrors, which crawlers are meant to read (AI-10).
     'noindex_routes' => [
-        'llms', 'llms.full', 'ai.txt', 'humans.txt', 'ads.txt', 'security.txt', 'tdmrep', 'indexnow.key', 'pwa.manifest', 'pwa.manifest.locale',
+        'llms', 'llms.*', 'ai.txt', 'humans.txt', 'ads.txt', 'security.txt', 'tdmrep', 'indexnow.key', 'pwa.manifest', 'pwa.manifest.locale',
         'pwa.worker', 'pwa.offline', 'pwa.offline.locale', 'csp.report', 'rum.store', 'webhooks.*',
     ],
 

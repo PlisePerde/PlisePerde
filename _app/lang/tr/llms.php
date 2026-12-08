@@ -5,6 +5,8 @@ declare(strict_types=1);
 return [
     'contact' => 'İletişim',
     'service_area' => 'Montaj ve ölçüm hizmeti :provinces illerinde verilir.',
+    'sitemap' => 'Site Haritası',
+    'languages' => 'Diğer Diller',
     'fields' => [
         'name' => 'İşletme',
         'phone' => 'Telefon',

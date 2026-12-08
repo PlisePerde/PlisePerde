@@ -39,7 +39,7 @@ final readonly class LlmsHeader
         return [...$lines, __('llms.contact', [], $locale).': '.implode(' · ', $joined), ''];
     }
 
-    private function summary(string $locale): string
+    public function summary(string $locale): string
     {
         $slogan = $this->general->brand_slogan[$locale] ?? '';
         $parts = [trim((string) preg_replace('/\s+/u', ' ', $slogan))];

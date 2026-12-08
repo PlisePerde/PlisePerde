@@ -1,4 +1,4 @@
-<x-store.layout :title="__('store.blog.title')" :description="$description ?? __('store.blog.intro')" :robots="$robots ?? 'index, follow'" :canonical="$canonical" :alternates="$alternates" page-type="blog" :seo="$seo" :json-ld="$jsonLd">
+<x-store.layout :title="__('store.blog.title')" :description="$description ?? __('store.blog.intro')" :robots="$robots ?? 'index, follow'" :canonical="$canonical" :alternates="$alternates" store-page="blog" page-type="blog" :seo="$seo" :json-ld="$jsonLd">
     <x-slot:header>
         <x-store.header :alternates="$alternates" />
     </x-slot:header>

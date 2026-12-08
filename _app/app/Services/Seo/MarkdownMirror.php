@@ -4,25 +4,36 @@ declare(strict_types=1);
 
 namespace App\Services\Seo;
 
+use App\Models\Brand;
 use App\Models\Category;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
 use App\Models\Slug;
+use App\Models\User;
 use App\Services\Cache\FailSoftCache;
 use App\Services\Cache\PublicContentStamp;
+use App\Services\Content\AuthorPages;
+use App\Services\Content\BrandPages;
 use App\Services\Content\FaqItems;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\RichText;
 use App\Services\Legal\LegalPages;
+use App\Services\Localization\Locales;
 use App\Services\Localization\ShopClock;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\Freshness\ContentFingerprint;
 use App\Services\Seo\Freshness\ContentFreshnessTracker;
+use App\Services\Seo\Mirror\AuthorMirror;
+use App\Services\Seo\Mirror\BlogIndexMirror;
+use App\Services\Seo\Mirror\BrandMirror;
 use App\Services\Seo\Mirror\CategoryMirror;
+use App\Services\Seo\Mirror\HomeMirror;
 use App\Services\Seo\Mirror\MirrorRenderer;
 use App\Services\Seo\Mirror\ProductMirror;
+use App\Services\Seo\Mirror\StorePageMirror;
+use App\Services\Seo\Mirror\UtilityPages;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
@@ -37,7 +48,7 @@ use Illuminate\Support\Carbon;
  * product, category, CMS page, blog post, legal document and the home page (`/index.md`, Q-73). A `noindex` page has no mirror
  * and the editor can switch one page's mirror off in the SEO panel (AI-04).
  *
- * @phpstan-type Mirror array{body: string, canonical: string, modified: CarbonInterface}
+ * @phpstan-type Mirror array{body: string, canonical: string, modified: CarbonInterface, noindex?: bool}
  */
 final readonly class MarkdownMirror
 {
@@ -60,6 +71,16 @@ final readonly class MarkdownMirror
         private SitemapPageEntries $fixedPages,
         private PublicContentStamp $stamp,
         private FaqItems $faqs,
+        private HomeMirror $homes,
+        private AuthorMirror $authorMirror,
+        private AuthorPages $authorPages,
+        private RouteAlternates $routes,
+        private BrandPages $brandPages,
+        private BrandMirror $brands,
+        private BlogIndexMirror $blog,
+        private StorePageMirror $storePages,
+        private UtilityPages $utility,
+        private Locales $locales,
     ) {}
 
     /**
@@ -79,6 +100,18 @@ final readonly class MarkdownMirror
 
         if ($legalCode !== null) {
             return $this->legalDocument($legalCode, $slug, $locale);
+        }
+
+        $fixed = $this->fixedPage($slug, $locale);
+
+        if ($fixed !== null) {
+            return $this->storePage($fixed, $locale);
+        }
+
+        $utility = $this->utility->find($slug, $locale);
+
+        if ($utility !== null) {
+            return $this->utilityPage($utility, $locale);
         }
 
         $model = $this->content($slug, $locale);
@@ -106,6 +139,95 @@ final readonly class MarkdownMirror
     }
 
     /**
+     * The mirror of a brand page, one level below the root (`/marka/fenetre.md`, ADR-0777).
+     *
+     * @return Mirror|null
+     */
+    public function forBrand(string $slug, string $locale): ?array
+    {
+        $found = $this->brandOf($slug, $locale);
+
+        if ($found === null) {
+            return null;
+        }
+
+        ['page' => $page, 'brand' => $brand] = $found;
+        $canonical = $this->urls->brandAbsolute($slug, $locale);
+        $body = $this->cached('brand', (int) $page->id, $locale, fn (): string => $this->brands->render($page, $brand, $locale, $canonical, fn (string $target): string => $this->addressOf($target, $locale), fn (string $target): string => $this->brandAddressOf($target, $locale)));
+        $modified = $this->freshness->observe('page', (string) $page->id, $locale, $this->fingerprints->of($page, $locale), $page->getAttribute('updated_at') instanceof CarbonInterface ? $page->getAttribute('updated_at') : null);
+
+        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];
+    }
+
+    /**
+     * The mirror of a blog author's page, one level below the root (`/yazar/{publicId}.md`, ICR-17).
+     *
+     * @return Mirror|null
+     */
+    public function forAuthor(string $publicId, string $locale): ?array
+    {
+        $author = $this->authorOf($publicId, $locale);
+
+        if ($author === null) {
+            return null;
+        }
+
+        $canonical = $this->authorPages->url($author, $locale);
+        $body = $this->cached('author', $author->id, $locale, fn (): string => $this->authorMirror->render($author, $locale, $canonical));
+        $modified = $this->freshness->observe('route', 'author:'.$author->id, $locale, $this->fingerprints->hash([$author->name, $body]), null);
+
+        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];
+    }
+
+    public function hasAuthor(string $publicId, string $locale): bool
+    {
+        return $this->authorOf($publicId, $locale) !== null;
+    }
+
+    public function authorUrl(User $author, string $locale): string
+    {
+        return rtrim($this->authorPages->url($author, $locale), '/').'.md';
+    }
+
+    /**
+     * An author with a published post in the language, while the blog is indexable here and the mirror is not switched off.
+     */
+    private function authorOf(string $publicId, string $locale): ?User
+    {
+        if (! $this->seo->markdown_mirrors_enabled) {
+            return null;
+        }
+
+        $target = SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX);
+        $author = User::findByPublicId($publicId);
+
+        return $author instanceof User && $this->resolver->allowsIndexing($target, $locale) && $this->resolver->row($target, $locale)?->markdown_mirror_enabled !== false && $this->authorPages->hasPosts($author->id, $locale) ? $author : null;
+    }
+
+    public function hasBrand(string $slug, string $locale): bool
+    {
+        return $this->brandOf($slug, $locale) !== null;
+    }
+
+    public function brandUrl(string $slug, string $locale): string
+    {
+        return rtrim($this->urls->brandAbsolute($slug, $locale), '/').'.md';
+    }
+
+    /**
+     * Whether the fixed storefront page (a `store_pages` key) has a mirror in the language: for the HTML page's alternate link.
+     */
+    public function hasPage(string $page, string $locale): bool
+    {
+        return $this->seo->markdown_mirrors_enabled && $this->pageVisible($page, $locale);
+    }
+
+    public function pageUrl(string $page, string $locale): string
+    {
+        return rtrim($this->routes->canonical($page, $locale), '/').'.md';
+    }
+
+    /**
      * Whether `for()` would answer, without building the body or its date: the HTML page only needs this to print its
      * `rel="alternate"` link.
      */
@@ -123,6 +245,16 @@ final readonly class MarkdownMirror
 
         if ($legalCode !== null) {
             return $this->resolver->isIndexableLocale($locale) && $this->legal->find($legalCode, $locale) !== null;
+        }
+
+        $fixed = $this->fixedPage($slug, $locale);
+
+        if ($fixed !== null) {
+            return $this->pageVisible($fixed, $locale);
+        }
+
+        if ($this->utility->find($slug, $locale) !== null) {
+            return true;
         }
 
         $model = $this->content($slug, $locale);
@@ -151,10 +283,122 @@ final readonly class MarkdownMirror
             ! $entry instanceof Slug => null,
             $entry->product_id !== null => Product::query()->find($entry->product_id),
             $entry->category_id !== null => Category::query()->find($entry->category_id),
-            $entry->page_id !== null => Page::query()->find($entry->page_id),
+            $entry->page_id !== null => Page::query()->where('kind', '!=', Page::KIND_BRAND)->find($entry->page_id),
             $entry->post_id !== null => Post::query()->find($entry->post_id),
             default => null,
         };
+    }
+
+    /**
+     * The `store_pages` key a root address names in the language, when that page has a mirror.
+     */
+    private function fixedPage(string $slug, string $locale): ?string
+    {
+        $pages = config()->array('store_pages.pages');
+
+        foreach (config()->array('seo.mirror.store_pages') as $page) {
+            if (($pages[$page]['slugs'][$locale] ?? null) === $slug) {
+                return (string) $page;
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * A public page without personal data that is `noindex` (AI-04): its mirror answers too, but is itself marked `noindex`.
+     *
+     * @return Mirror
+     */
+    private function utilityPage(string $id, string $locale): array
+    {
+        $canonical = $this->utility->canonical($id, $locale);
+        $related = [
+            [(string) $this->general->brand_name, $this->has(self::HOME_SLUG, $locale) ? $this->url(self::HOME_SLUG, $locale) : $this->urls->absolute('', $locale)],
+            [(string) __('contact_page.title', [], $locale), $this->hasPage('contact', $locale) ? $this->pageUrl('contact', $locale) : $this->routes->canonical('contact', $locale)],
+            [(string) __('layout.sitemap.title', [], $locale), $this->hasPage('site-map', $locale) ? $this->pageUrl('site-map', $locale) : $this->routes->canonical('site-map', $locale)],
+        ];
+        $body = $this->cached('utility-'.$id, 0, $locale, fn (): string => $this->storePages->utility($id, $locale, $canonical, $related));
+        $modified = $this->freshness->observe('route', 'utility-'.$id, $locale, $this->fingerprints->hash([$body]), Carbon::now());
+
+        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified, 'noindex' => $this->utility->noindex($id)];
+    }
+
+    private function pageVisible(string $page, string $locale): bool
+    {
+        if (! in_array($page, config()->array('seo.mirror.store_pages'), true) || ! in_array($locale, $this->locales->codes(), true) || ! $this->routes->indexable($page, $locale)) {
+            return false;
+        }
+
+        return $page !== 'blog' || $this->resolver->row(SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX), $locale)?->markdown_mirror_enabled !== false;
+    }
+
+    /**
+     * @return Mirror|null
+     */
+    private function storePage(string $page, string $locale): ?array
+    {
+        if (! $this->pageVisible($page, $locale)) {
+            return null;
+        }
+
+        $canonical = $this->routes->canonical($page, $locale);
+        $body = $this->cached('page-'.$page, 0, $locale, fn (): string => match ($page) {
+            'blog' => $this->blog->render($locale, $canonical, fn (string $target): string => $this->addressOf($target, $locale)),
+            'contact' => $this->storePages->contact($locale, $canonical, $this->routes->canonical('appointment.request', $locale)),
+            'appointment.request' => $this->storePages->appointment($locale, $canonical),
+            'dealer.application' => $this->storePages->dealer($locale, $canonical, $canonical),
+            default => $this->storePages->siteMap($locale, $canonical, fn (string $path): string => $this->addressOfPath($path, $locale)),
+        });
+        $modified = $this->freshness->observe('route', $page, $locale, $this->fingerprints->hash([$body]), Carbon::now());
+
+        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];
+    }
+
+    /**
+     * The mirror's address of a root slug when it answers, the page's own address otherwise: a mirror never links a dead end.
+     */
+    private function addressOf(string $slug, string $locale): string
+    {
+        return $this->has($slug, $locale) ? $this->url($slug, $locale) : $this->urls->absolute($slug, $locale);
+    }
+
+    /**
+     * The same for a path of the site (the HTML site map lists paths): the home page, a root address or a brand page.
+     */
+    private function addressOfPath(string $path, string $locale): string
+    {
+        $segments = array_values(array_filter(explode('/', $path), static fn (string $part): bool => $part !== ''));
+
+        if ($segments !== [] && $segments[0] === $locale && $locale !== config()->string('store_pages.default_locale')) {
+            array_shift($segments);
+        }
+
+        return match (true) {
+            $segments === [] => $this->has(self::HOME_SLUG, $locale) ? $this->url(self::HOME_SLUG, $locale) : $this->urls->absolute('', $locale),
+            count($segments) === 1 => $this->addressOf($segments[0], $locale),
+            count($segments) === 2 && $segments[0] === (config('urls.brand_segments')[$locale] ?? null) => $this->brandAddressOf($segments[1], $locale),
+            default => rtrim($this->general->site_url, '/').$path,
+        };
+    }
+
+    private function brandAddressOf(string $slug, string $locale): string
+    {
+        return $this->hasBrand($slug, $locale) ? $this->brandUrl($slug, $locale) : $this->urls->brandAbsolute($slug, $locale);
+    }
+
+    /**
+     * @return array{page: Page, brand: Brand}|null a brand page that is published, ready, indexable and not switched off
+     */
+    private function brandOf(string $slug, string $locale): ?array
+    {
+        if (! $this->seo->markdown_mirrors_enabled) {
+            return null;
+        }
+
+        $found = $this->brandPages->pageFor($slug, $locale);
+
+        return $found !== null && $this->visible($found['page'], $locale) ? $found : null;
     }
 
     private function homeVisible(string $locale): bool
@@ -257,12 +501,7 @@ final readonly class MarkdownMirror
     private function home(string $locale): array
     {
         $canonical = $this->urls->absolute('', $locale);
-        $body = $this->cached('home', 0, $locale, fn (): string => $this->renderer->render('home', $locale, [
-            'brand' => $this->general->brand_name,
-            'slogan' => trim((string) ($this->general->brand_slogan[$locale] ?? '')) ?: null,
-            'canonical' => $canonical,
-            'categories' => array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->url($link['slug'], $locale)], $this->related->categories($locale)),
-        ]));
+        $body = $this->cached('home', 0, $locale, fn (): string => $this->homes->render($locale, $canonical));
 
         return ['body' => $body, 'canonical' => $canonical, 'modified' => $this->fixedPages->homeModified($locale)];
     }

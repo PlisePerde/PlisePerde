@@ -10,6 +10,8 @@
     if ($storePage !== null) {
         $routeAlternates = app(\App\Services\Seo\RouteAlternates::class);
         $canonical ??= $routeAlternates->canonical($storePage);
+        $markdownMirror = app(\App\Services\Seo\MarkdownMirror::class);
+        $markdownUrl ??= ! str_contains($robots, 'noindex') && $markdownMirror->hasPage($storePage, app()->getLocale()) ? $markdownMirror->pageUrl($storePage, app()->getLocale()) : null;
 
         if ($alternates === [] && ! str_contains($robots, 'noindex')) {
             $alternates = $routeAlternates->all($storePage);

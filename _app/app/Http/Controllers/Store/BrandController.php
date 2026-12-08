@@ -13,6 +13,7 @@ use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
 use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\JsonLdBuilder;
+use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\SeoMetaResolver;
 use App\Services\Store\ContentVersions;
 use App\Services\Store\ListingCards;
@@ -26,7 +27,7 @@ use Illuminate\Contracts\View\View;
  */
 final readonly class BrandController
 {
-    public function __construct(private ContentUrl $urls, private BrandPages $brands, private ContentVersions $versions, private SeoMetaResolver $seo, private ContentBlockData $blockData, private ContentAlternates $alternates, private JsonLdBuilder $jsonLd, private SearchProductCards $products, private ListingCards $cards) {}
+    public function __construct(private ContentUrl $urls, private BrandPages $brands, private ContentVersions $versions, private SeoMetaResolver $seo, private ContentBlockData $blockData, private ContentAlternates $alternates, private JsonLdBuilder $jsonLd, private SearchProductCards $products, private ListingCards $cards, private MarkdownMirror $mirror) {}
 
     public function __invoke(string $slug): View
     {
@@ -59,6 +60,7 @@ final readonly class BrandController
             'canonical' => $url,
             'alternates' => $this->alternates->for($page, $locale),
             'seo' => $seo,
+            'markdownUrl' => $this->mirror->hasBrand($slug, $locale) ? $this->mirror->brandUrl($slug, $locale) : null,
             'breadcrumbs' => $this->jsonLd->crumbs($trail),
             'jsonLd' => $this->jsonLd->brand($translation->title, $translation->summary, $url, $locale, $trail, $brand->name, $hub, array_map(static fn ($item): array => ['name' => $item->name, 'url' => $item->url], $items), $questions),
         ]);
