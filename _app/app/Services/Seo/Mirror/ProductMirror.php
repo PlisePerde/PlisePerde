@@ -9,6 +9,7 @@ use App\Enums\ProductType;
 use App\Enums\PublicationStatus;
 use App\Models\Product;
 use App\Models\Slug;
+use App\Services\Content\RichText;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\SizeFormatter;
 use App\Services\Pricing\PriceDisplay;
@@ -78,7 +79,7 @@ final readonly class ProductMirror
                 'delivery' => $this->shipping->for($product, null, $locale),
                 'safety' => array_map(static fn (array $notice): string => $notice['text'], $this->safety->for($product, $locale)),
                 'certificates' => array_column($this->certificates->for($product, $locale), 'name'),
-                'description' => $this->text->plain($product->translated('description', $locale)),
+                'description' => $this->description($product->translated('description', $locale)),
                 'specifications' => BlocksMarkdown::table($specifications === [] ? [] : [(string) __('mirror.property'), (string) __('mirror.value')], array_map(static fn (string $label, string $value): array => [$label, $value], array_keys($specifications), array_values($specifications))),
                 'options' => $this->options->of($product, $locale),
                 'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($product), $locale)),
@@ -161,5 +162,15 @@ final readonly class ProductMirror
     private function oneLine(string $text): string
     {
         return trim((string) preg_replace('/\s+/u', ' ', $text));
+    }
+
+    /**
+     * The long description keeps its paragraphs, list lines and links (Markdown), so the mirror reads like the page.
+     */
+    private function description(mixed $html): ?string
+    {
+        $markdown = is_string($html) ? RichText::markdown($html, $this->general->site_url, true) : '';
+
+        return $markdown === '' ? null : $markdown;
     }
 }

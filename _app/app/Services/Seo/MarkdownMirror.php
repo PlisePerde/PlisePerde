@@ -514,7 +514,7 @@ final readonly class MarkdownMirror
                 (string) __('mirror.version') => (string) $page['version_no'],
                 (string) __('mirror.effective_at') => $page['effective_at'] === null ? '' : app(ShopClock::class)->displayDate(Carbon::parse($page['effective_at'], 'UTC')),
             ], static fn (string $value): bool => $value !== ''),
-            'body' => RichText::plain($page['body'], true),
+            'body' => RichText::markdown($page['body'], $this->general->site_url, true),
             'faq' => [],
             'related' => [],
         ])));

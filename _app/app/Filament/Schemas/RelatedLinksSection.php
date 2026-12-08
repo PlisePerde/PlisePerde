@@ -52,7 +52,7 @@ final class RelatedLinksSection
             ->description(__('admin_related_links.hint'))
             ->collapsible()
             ->collapsed()
-            ->visible(static fn (?Model $record): bool => self::sourceType($record) !== null)
+            ->visible(static fn (?Model $record): bool => config()->boolean('internal_links.enabled') && self::sourceType($record) !== null)
             ->afterHeader([
                 Action::make('refreshRelatedLinks')
                     ->label(__('admin_related_links.refresh'))

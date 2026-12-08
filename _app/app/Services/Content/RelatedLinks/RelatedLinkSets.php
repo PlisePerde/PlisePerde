@@ -87,7 +87,7 @@ final class RelatedLinkSets
      */
     public function available(): bool
     {
-        return self::$available ??= Schema::hasTable('related_links') && Schema::hasTable('related_link_modes');
+        return config()->boolean('internal_links.enabled') && (self::$available ??= Schema::hasTable('related_links') && Schema::hasTable('related_link_modes'));
     }
 
     public static function forgetAvailability(): void

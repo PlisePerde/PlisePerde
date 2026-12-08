@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Services\Content\RichText;
+use App\Settings\GeneralSettings;
 
 /**
  * The block document of a CMS page or blog post (PageBlocks; the contact card is settings data and is not repeated here) as Markdown for the mirror.
@@ -110,6 +111,10 @@ final class BlocksMarkdown
      */
     private static function rich(mixed $text): string
     {
-        return is_string($text) ? RichText::plain($text) : '';
+        if (! is_string($text)) {
+            return '';
+        }
+
+        return stripos($text, '<a ') === false ? RichText::plain($text) : RichText::markdown($text, app(GeneralSettings::class)->site_url);
     }
 }

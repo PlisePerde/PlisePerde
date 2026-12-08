@@ -7,6 +7,10 @@ declare(strict_types=1);
 | that really belong to it; nothing here is a quota: a page gets as many links (0 to `max`) as clear matches exist.
 */
 return [
+    // The "related pages" box below a page (and its Markdown section). Off: links are written inside the paragraphs themselves, which is
+    // the only internal linking the shop shows; the engine, tables and panel section stay for a later, deliberate use.
+    'enabled' => false,
+
     // Most links one page shows.
     'max' => 3,
 

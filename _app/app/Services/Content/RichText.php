@@ -87,6 +87,34 @@ final class RichText
     }
 
     /**
+     * Like plain(), but a link stays a link: Markdown `[words](address)`, a path made absolute with the site address (the mirrors).
+     */
+    public static function markdown(?string $value, string $siteUrl, bool $paragraphs = false): string
+    {
+        $linked = (string) preg_replace_callback(
+            '~<a\s[^>]*?href\s*=\s*"([^"]*)"[^>]*>(.*?)</a>~isu',
+            static function (array $match) use ($siteUrl): string {
+                $words = trim((string) preg_replace('/\s+/u', ' ', strip_tags($match[2])));
+                $address = html_entity_decode($match[1], ENT_QUOTES | ENT_HTML5, 'UTF-8');
+
+                if ($words === '' || $address === '') {
+                    return $words;
+                }
+
+                $address = str_starts_with($address, '/') ? rtrim($siteUrl, '/').$address : $address;
+
+                return '[%'.str_replace(['[', ']'], '', $words).'%]('.str_replace([' ', ')'], ['%20', '%29'], $address).')';
+            },
+            (string) $value,
+        );
+
+        $structured = (string) preg_replace(['~<p>\s*<strong>([^<]{1,120})</strong>\s*</p>~iu', '~<li[^>]*>~i'], ["<h3>$1</h3>\n\n### $1\n\n", '- '], $linked);
+        $structured = (string) preg_replace('~<h3>[^<]*</h3>\n\n~u', '', $structured);
+
+        return str_replace(['[%', '%]('], ['[', ']('], self::plain($structured, $paragraphs));
+    }
+
+    /**
      * The editor-ready form of a stored value (plain legacy text becomes paragraphs).
      */
     public static function forEditor(?string $value): ?string
