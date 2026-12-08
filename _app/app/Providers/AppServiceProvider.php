@@ -262,8 +262,8 @@ final class AppServiceProvider extends ServiceProvider
             $view->with('cartCount', app(CurrentCart::class)->count());
         });
 
-        // A stylesheet is linked right after its preload, so the preload bought nothing and Safari reported it as unused; scripts keep modulepreload.
-        Vite::usePreloadTagAttributes(static fn (string $src, string $url): array|false => str_ends_with($url, '.css') ? false : []);
+        // A stylesheet or script is linked right after its preload, so the preload bought nothing and Safari reported it as unused ("preloaded but not used within a few seconds").
+        Vite::usePreloadTagAttributes(static fn (string $src, string $url): false => false);
 
         // The one-click unsubscribe POST of a mail client carries no CSRF token (N-1).
         OneClickUnsubscribeCsrf::register();
