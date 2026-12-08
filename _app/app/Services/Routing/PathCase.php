@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace App\Services\Routing;
 
 /**
- * The canonical letter case of a path (URL-20, URL-12, ADR-0026): lower case everywhere, except upper-case ULIDs and the mailed
- * tokens. A token keeps its case only directly behind the page that carries tokens, so a long upper-case slug is still lower-cased.
+ * The canonical letter case of a path (URL-20, URL-12, ADR-0026): lower case everywhere, except upper-case ULIDs, the mailed
+ * tokens and the admin path, which keeps exactly the case it is set to (ADR-0787). A token keeps its case only directly behind the page that carries tokens, so a long upper-case slug is still lower-cased.
  * A public id typed in lower case, behind a page that carries one (or anywhere under the admin path), becomes its upper-case form.
  */
 final readonly class PathCase
@@ -26,12 +26,14 @@ final readonly class PathCase
         $canonical = [];
 
         foreach ($segments as $segment) {
-            if ($previous === '' && $canonical === [''] && TrailingSlashPolicy::lowercase($segment) === $adminPath) {
+            $isPanelRoot = $canonical === [''] && $segment === $adminPath;
+
+            if ($isPanelRoot) {
                 $inPanel = true;
             }
 
             $canonical[] = match (true) {
-                $this->keepsCaseAnywhere($segment), in_array($previous, $tokenPages, true) => $segment,
+                $isPanelRoot, $this->keepsCaseAnywhere($segment), in_array($previous, $tokenPages, true) => $segment,
                 ($inPanel || in_array($previous, $idPages, true)) && preg_match(self::ANY_CASE_ULID, $segment) === 1 => strtr($segment, 'abcdefghijklmnopqrstuvwxyz', 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'),
                 default => TrailingSlashPolicy::lowercase($segment),
             };

@@ -17,7 +17,7 @@ use Spatie\LaravelSettings\Events\SavingSettings;
  */
 final readonly class GuardSettingValues
 {
-    private const string ADMIN_PATH_FORMAT = '/^[a-z0-9]+(-[a-z0-9]+)*$/';
+    private const string ADMIN_PATH_FORMAT = '/^[A-Za-z0-9]+(-[A-Za-z0-9]+)*$/';
 
     public function __construct(private SettingsFieldValidator $validator) {}
 
