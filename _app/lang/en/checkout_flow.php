@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'conflict' => 'This order request was already sent with different details. Check the total and confirm again.',
+    'cart_changed' => 'Your cart changed in another tab or device. Check the current cart and confirm again.',
+    'price_updated' => 'Price updated (previous unit price: :old).',
+    'merge_capped' => 'When you signed in, the quantity of :count merged lines was reduced to the maximum allowed.',
+    'no_html' => 'HTML is not allowed in this field.',
+    'stage_locked' => 'This stage opens once the stages before it are complete.',
+    'return_to_cart' => 'Back to cart and edit',
+    'continue' => 'Continue',
+    'stages' => [
+        'address' => 'Address',
+        'delivery' => 'Delivery',
+        'payment' => 'Payment',
+        'consent' => 'Notes and consent',
+        'summary' => 'Summary and coupon',
+    ],
+    'neighbourhood' => 'Neighborhood',
+    'directions' => 'Directions (optional)',
+    'visit_title' => 'Preferred installation visit',
+    'visit_hint' => 'Choose the day and part of the day you prefer. The appointment is confirmed once production is finished.',
+    'visit_date' => 'Preferred day',
+    'coupon_apply' => 'Apply coupon',
+    'coupon_applied' => 'Coupon applied.',
+    'coupon_needs_details' => 'Complete the earlier steps before applying a coupon.',
+    'coupon_dropped' => 'The coupon was removed; check the new total and confirm again.',
+    'discount' => 'Discount',
+    'order_total' => 'Total to pay',
+    'nothing_to_pay' => 'Nothing to pay; the payment step is skipped.',
+    'total_changed_title' => 'The order total changed',
+    'total_changed_line' => 'Previous total :old, new total :new.',
+    'privacy_read' => 'By confirming you declare that you have read the privacy notice:',
+    'line_out_of_stock' => 'There is no longer enough stock for this line.',
+    'line_service_area' => 'This service is not available at your address. Remove the line to continue.',
+    'edit_line' => 'Edit',
+    'capped' => 'The quantity was reduced to the maximum allowed.',
+];

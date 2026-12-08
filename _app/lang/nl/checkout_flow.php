@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'conflict' => 'Deze bestelaanvraag is al met andere gegevens verzonden. Controleer het totaal en bevestig opnieuw.',
+    'cart_changed' => 'Uw winkelwagen is in een ander tabblad of op een ander apparaat gewijzigd. Controleer hem en bevestig opnieuw.',
+    'price_updated' => 'Prijs bijgewerkt (vorige stukprijs: :old).',
+    'merge_capped' => 'Bij het inloggen is het aantal van :count samengevoegde regels verlaagd tot het toegestane maximum.',
+    'no_html' => 'HTML is niet toegestaan in dit veld.',
+    'stage_locked' => 'Deze stap gaat open zodra de vorige stappen zijn afgerond.',
+    'return_to_cart' => 'Terug naar de winkelwagen en aanpassen',
+    'continue' => 'Doorgaan',
+    'stages' => [
+        'address' => 'Adres',
+        'delivery' => 'Levering',
+        'payment' => 'Betaling',
+        'consent' => 'Opmerkingen en akkoord',
+        'summary' => 'Overzicht en kortingscode',
+    ],
+    'neighbourhood' => 'Wijk',
+    'directions' => 'Routebeschrijving (optioneel)',
+    'visit_title' => 'Voorkeur voor de montageafspraak',
+    'visit_hint' => 'Kies de dag en het dagdeel van uw voorkeur. De afspraak wordt bevestigd zodra de productie klaar is.',
+    'visit_date' => 'Voorkeursdag',
+    'coupon_apply' => 'Code toepassen',
+    'coupon_applied' => 'Kortingscode toegepast.',
+    'coupon_needs_details' => 'Rond eerst de eerdere stappen af.',
+    'coupon_dropped' => 'De kortingscode is verwijderd; controleer het nieuwe totaal en bevestig opnieuw.',
+    'discount' => 'Korting',
+    'order_total' => 'Te betalen totaal',
+    'nothing_to_pay' => 'Er valt niets te betalen; de betaalstap wordt overgeslagen.',
+    'total_changed_title' => 'Het ordertotaal is gewijzigd',
+    'total_changed_line' => 'Vorig totaal :old, nieuw totaal :new.',
+    'privacy_read' => 'Door te bevestigen verklaart u dat u de privacyverklaring hebt gelezen:',
+    'line_out_of_stock' => 'Er is niet meer genoeg voorraad voor deze regel.',
+    'line_service_area' => 'Deze dienst is niet beschikbaar op uw adres. Verwijder de regel om door te gaan.',
+    'edit_line' => 'Bewerken',
+    'capped' => 'Het aantal is verlaagd tot het toegestane maximum.',
+];

@@ -1,0 +1,142 @@
+{
+  "_keyboard-DA26utyQ.js": {
+    "file": "assets/keyboard-DA26utyQ.js",
+    "name": "keyboard"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Db905vN4.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/tr-C_KxkFa7.svg",
+      "assets/us-CE7YyhUx.svg",
+      "assets/de-C_hG6-WM.svg",
+      "assets/fr-CzW10GZa.svg",
+      "assets/nl-BV9vvckp.svg",
+      "assets/facebook-CImCkJdo.svg",
+      "assets/instagram-CXJRBh3V.svg",
+      "assets/youtube-DgUovRh3.svg",
+      "assets/pinterest-BmGXSkDs.svg",
+      "assets/linkedin-CBs50w0P.svg",
+      "assets/whatsapp-CXBI-rPb.svg",
+      "assets/tiktok-D3xIZ2Qg.svg",
+      "assets/x-EWeapjKw.svg"
+    ]
+  },
+  "resources/css/filament/admin/theme.css": {
+    "file": "assets/theme-DZAEb5EE.css",
+    "name": "theme",
+    "names": [
+      "theme.css"
+    ],
+    "src": "resources/css/filament/admin/theme.css",
+    "isEntry": true
+  },
+  "resources/css/filament/customer/theme.css": {
+    "file": "assets/theme-Dvh0vU6X.css",
+    "name": "theme",
+    "names": [
+      "theme.css"
+    ],
+    "src": "resources/css/filament/customer/theme.css",
+    "isEntry": true,
+    "assets": [
+      "assets/tr-C_KxkFa7.svg",
+      "assets/us-CE7YyhUx.svg",
+      "assets/de-C_hG6-WM.svg",
+      "assets/fr-CzW10GZa.svg",
+      "assets/nl-BV9vvckp.svg",
+      "assets/facebook-CImCkJdo.svg",
+      "assets/instagram-CXJRBh3V.svg",
+      "assets/youtube-DgUovRh3.svg",
+      "assets/pinterest-BmGXSkDs.svg",
+      "assets/linkedin-CBs50w0P.svg",
+      "assets/whatsapp-CXBI-rPb.svg",
+      "assets/tiktok-D3xIZ2Qg.svg",
+      "assets/x-EWeapjKw.svg"
+    ]
+  },
+  "resources/css/styleguide.css": {
+    "file": "assets/styleguide-CF785GTS.css",
+    "name": "styleguide",
+    "names": [
+      "styleguide.css"
+    ],
+    "src": "resources/css/styleguide.css",
+    "isEntry": true
+  },
+  "resources/images/flags/de.svg": {
+    "file": "assets/de-C_hG6-WM.svg",
+    "src": "resources/images/flags/de.svg"
+  },
+  "resources/images/flags/fr.svg": {
+    "file": "assets/fr-CzW10GZa.svg",
+    "src": "resources/images/flags/fr.svg"
+  },
+  "resources/images/flags/nl.svg": {
+    "file": "assets/nl-BV9vvckp.svg",
+    "src": "resources/images/flags/nl.svg"
+  },
+  "resources/images/flags/tr.svg": {
+    "file": "assets/tr-C_KxkFa7.svg",
+    "src": "resources/images/flags/tr.svg"
+  },
+  "resources/images/flags/us.svg": {
+    "file": "assets/us-CE7YyhUx.svg",
+    "src": "resources/images/flags/us.svg"
+  },
+  "resources/images/social/facebook.svg": {
+    "file": "assets/facebook-CImCkJdo.svg",
+    "src": "resources/images/social/facebook.svg"
+  },
+  "resources/images/social/instagram.svg": {
+    "file": "assets/instagram-CXJRBh3V.svg",
+    "src": "resources/images/social/instagram.svg"
+  },
+  "resources/images/social/linkedin.svg": {
+    "file": "assets/linkedin-CBs50w0P.svg",
+    "src": "resources/images/social/linkedin.svg"
+  },
+  "resources/images/social/pinterest.svg": {
+    "file": "assets/pinterest-BmGXSkDs.svg",
+    "src": "resources/images/social/pinterest.svg"
+  },
+  "resources/images/social/tiktok.svg": {
+    "file": "assets/tiktok-D3xIZ2Qg.svg",
+    "src": "resources/images/social/tiktok.svg"
+  },
+  "resources/images/social/whatsapp.svg": {
+    "file": "assets/whatsapp-CXBI-rPb.svg",
+    "src": "resources/images/social/whatsapp.svg"
+  },
+  "resources/images/social/x.svg": {
+    "file": "assets/x-EWeapjKw.svg",
+    "src": "resources/images/social/x.svg"
+  },
+  "resources/images/social/youtube.svg": {
+    "file": "assets/youtube-DgUovRh3.svg",
+    "src": "resources/images/social/youtube.svg"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BkOP8SAz.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_keyboard-DA26utyQ.js"
+    ]
+  },
+  "resources/js/panel-shell.js": {
+    "file": "assets/panel-shell-D6pIUrQQ.js",
+    "name": "panel-shell",
+    "src": "resources/js/panel-shell.js",
+    "isEntry": true,
+    "imports": [
+      "_keyboard-DA26utyQ.js"
+    ]
+  }
+}

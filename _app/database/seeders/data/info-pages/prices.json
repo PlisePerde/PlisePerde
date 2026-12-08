@@ -1,0 +1,626 @@
+{
+    "kind": "info",
+    "key": "prices",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Fiyatları",
+            "slug": "plise-perde-fiyatlari",
+            "summary": "Plise perde fiyatının nelerden oluştuğunu, hangi seçeneklerin fiyatı etkilediğini ve fiyatların nasıl karşılaştırılacağını öğrenin.",
+            "meta_title": "Plise Perde Fiyatları: Fiyatı Neler Belirler?",
+            "meta_description": "Plise perde fiyatı ölçüye, kumaşa ve seçeneklere göre değişir. Fiyatın nelerden oluştuğunu ve doğru karşılaştırmayı öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Fiyatı Nelerden Oluşur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde ölçüye özel üretildiği için tek bir sabit fiyat yoktur. Her ürünün fiyatı; seçtiğiniz ürüne, perdenin ölçüsüne, adede ve montaj şekli gibi seçeneklere göre oluşur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bu sayfadaki fiyat listesi ürün verisinden otomatik oluşturulur; bir ürünün fiyatı değiştiğinde liste de güncellenir. Kendi ölçünüze göre net fiyatı fiyat hesaplama sayfasında görebilirsiniz.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Ürün ve kumaş: her ürünün kendi fiyat kuralı vardır.",
+                        "Ölçü: yuvarlanmış en ve boydan bulunan alan fiyatı belirler.",
+                        "Adet: toplam tutar perde sayısıyla birlikte değişir.",
+                        "Montaj şekli ve ek seçenekler: ürün için sunulan seçeneklere bağlıdır.",
+                        "KDV: fiyatın KDV dâhil mi hariç mi gösterildiği fiyatın yanında belirtilir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fiyatı Hangi Seçenekler Etkiler?"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Ürün Türü ve Kumaş"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Düz plise, düet plise ve farklı ışık geçirgenliğine sahip kumaşlar farklı fiyat kurallarıyla sunulabilir. Tül, yarı karartma ve tam karartma kumaşlar aynı ölçüde bile farklı fiyatlı olabilir; güncel durum ürün sayfasında görünür.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Montaj Şekli ve Mekanizma"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vidalı, yapışkanlı, kancalı, portraylı ve braketli montaj ile ipli ya da motorlu mekanizma gibi seçenekler ürüne göre fiyata yansıyabilir. Hangi seçeneğin fiyatı değiştirdiği ürün sayfasında ve hesaplamada gösterilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Profil Rengi ve Aksesuarlar"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Profil rengi ve ek aksesuar seçenekleri, ürün için tanımlıysa toplam tutara eklenir. Sepete eklemeden önce seçimlerinizin toplam fiyata etkisini kontrol edebilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ölçü Fiyatı Nasıl Değiştirir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Girilen en ve boy, bir sonraki on santimetrelik adıma yukarı yuvarlanır. Yuvarlanmış alan 1 m² ve altındaysa ürünün sabit fiyatı, 1 m²'nin üstündeyse alan ile metrekare fiyatının çarpımı uygulanır. Ayrıntılı anlatım fiyat hesaplama sayfasındadır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Fiyatları Nasıl Karşılaştırılır?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Aynı ölçüyü kullanın: fiyatlar yalnız aynı en ve boy için kıyaslanabilir.",
+                        "Işık geçirgenliğini eşitleyin: tül, yarı karartma ve tam karartma kumaşları ayrı ayrı karşılaştırın.",
+                        "Montaj şeklini ve mekanizmayı aynı tutun.",
+                        "Fiyatın KDV dâhil mi hariç mi olduğuna bakın.",
+                        "Rengi ve dokuyu görmek için kumaş numunesini sepete ekleyerek isteyin."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel üretimde yalnız metrekare fiyatına bakmak yanıltıcı olabilir; ölçünüzün yuvarlanmış hâli ve seçtiğiniz seçenekler son tutarı belirler. Hizmet bölgelerinde ücretsiz keşif randevusuyla ölçü ve montaj seçeneğini yerinde değerlendirebilirsiniz; diğer illere ürün kargoyla gönderilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Plise perde fiyatı neye göre değişir?",
+                            "answer": "<p>Fiyat; ürüne ve kumaşa, yuvarlanmış en ve boy ölçüsüne, adede ve montaj şekli gibi seçeneklere göre değişir.</p>"
+                        },
+                        {
+                            "question": "Kendi ölçüme göre net fiyatı nasıl öğrenirim?",
+                            "answer": "<p>Fiyat hesaplama sayfasında ya da ürün sayfasındaki hesaplayıcıda en ve boy ölçünüzü girersiniz. Hesaplanan fiyat ürünü sepete eklemeden önce görünür.</p>"
+                        },
+                        {
+                            "question": "Fiyatlar KDV dâhil mi?",
+                            "answer": "<p>Fiyatın KDV dâhil mi hariç mi gösterildiği fiyatın yanında belirtilir. Karşılaştırma yaparken hepsini aynı biçimde okuyun.</p>"
+                        },
+                        {
+                            "question": "Bu listedeki fiyatlar ne sıklıkla güncellenir?",
+                            "answer": "<p>Liste ürün verisinden otomatik oluşturulduğu için ürünün güncel fiyatını gösterir; fiyat değiştiğinde liste de değişir.</p>"
+                        },
+                        {
+                            "question": "Fiyata karar vermeden önce kumaşı görebilir miyim?",
+                            "answer": "<p>Evet. Kumaş numunesini sepete ekleyerek istersiniz; rengi ve dokuyu pencerenizin ışığında görüp ölçülü siparişinize karar verirsiniz.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Prices",
+            "slug": "pleated-blind-prices",
+            "summary": "Find out what a pleated blind price is made of, which options change it and how to compare prices correctly.",
+            "meta_title": "Pleated Blind Prices: What Sets the Price?",
+            "meta_description": "Pleated blind prices depend on size, fabric and options. Learn what the price consists of and how to compare offers fairly.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is the Price of a Pleated Blind Made Of?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pleated blinds are made to measure, so there is no single fixed price. The price of each product depends on the product you choose, the size of the blind, the quantity and options such as the mounting type.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The price list on this page is generated automatically from product data, so it updates whenever a product price changes. You can see the exact price for your own size on the price calculator page.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Product and fabric: each product has its own price rule.",
+                        "Size: the area worked out from the rounded width and height sets the price.",
+                        "Quantity: the total changes with the number of blinds.",
+                        "Mounting type and extra options: these depend on what is offered for the product.",
+                        "VAT: the price is shown with or without VAT, and this is stated next to the price."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Which Options Affect the Price?"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Product Type and Fabric"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Single pleated blinds, duette (honeycomb) blinds and fabrics with different light transmission can follow different price rules. Sheer, semi-blackout and full blackout fabrics may be priced differently even at the same size; the current price is shown on the product page.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Mounting Type and Mechanism"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Options such as screw, adhesive, hook, glazing-bead and bracket mounting, or a cord or motorised mechanism, can change the price depending on the product. The product page and the calculation show which option changes it.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Profile Colour and Accessories"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Profile colour and extra accessory options are added to the total where they are defined for the product. You can check how your choices affect the total before adding the blind to your cart.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Does Size Change the Price?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The width and height you enter are rounded up to the next ten-centimetre step. If the rounded area is 1 m² or less, the product's fixed price applies; above 1 m², the area is multiplied by the price per square metre. The price calculator page explains this in detail.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Compare Pleated Blind Prices?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Use the same size: prices can only be compared for the same width and height.",
+                        "Match the light transmission: compare sheer, semi-blackout and full blackout fabrics separately.",
+                        "Keep the mounting type and mechanism the same.",
+                        "Check whether the price includes VAT or not.",
+                        "Request a fabric sample by adding it to your cart to see the colour and texture."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>With made-to-measure production, looking only at the price per square metre can mislead: the rounded size and your chosen options decide the final amount. In our service areas, a free visit appointment lets you assess size and mounting on site; products for other provinces are sent by courier.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "What does the price of a pleated blind depend on?",
+                            "answer": "<p>It depends on the product and fabric, the rounded width and height, the quantity and options such as the mounting type.</p>"
+                        },
+                        {
+                            "question": "How do I find the exact price for my size?",
+                            "answer": "<p>Enter your width and height on the price calculator page or in the calculator on the product page. The calculated price is shown before you add the blind to your cart.</p>"
+                        },
+                        {
+                            "question": "Do the prices include VAT?",
+                            "answer": "<p>Whether a price is shown with or without VAT is stated next to the price. When you compare, read all prices in the same way.</p>"
+                        },
+                        {
+                            "question": "How often are the prices in this list updated?",
+                            "answer": "<p>The list is generated automatically from product data, so it shows the current price of each product and changes when a price changes.</p>"
+                        },
+                        {
+                            "question": "Can I see the fabric before I decide?",
+                            "answer": "<p>Yes. You request a fabric sample by adding it to your cart, so you can see the colour and texture in the light of your window before placing a made-to-measure order.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Preise",
+            "slug": "plissee-preise",
+            "summary": "Erfahren Sie, woraus sich der Preis eines Plissees ergibt, welche Optionen ihn beeinflussen und wie Sie Preise richtig vergleichen.",
+            "meta_title": "Plissee-Preise: Was bestimmt den Preis?",
+            "meta_description": "Der Plissee-Preis hängt von Maß, Stoff und Optionen ab. Erfahren Sie, woraus er sich zusammensetzt und wie Sie Angebote fair vergleichen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Woraus setzt sich der Preis eines Plissees zusammen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plissees werden nach Maß gefertigt, deshalb gibt es keinen einheitlichen Festpreis. Der Preis jedes Produkts richtet sich nach dem gewählten Produkt, dem Maß, der Stückzahl und Optionen wie der Montageart.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Preisliste auf dieser Seite wird automatisch aus den Produktdaten erstellt und ändert sich, sobald sich ein Produktpreis ändert. Den genauen Preis für Ihr Maß sehen Sie auf der Seite des Preisrechners.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Produkt und Stoff: Jedes Produkt hat seine eigene Preisregel.",
+                        "Maß: Die aus aufgerundeter Breite und Höhe ermittelte Fläche bestimmt den Preis.",
+                        "Stückzahl: Der Gesamtbetrag ändert sich mit der Anzahl der Plissees.",
+                        "Montageart und weitere Optionen: Sie hängen vom Angebot für das Produkt ab.",
+                        "Mehrwertsteuer: Ob der Preis mit oder ohne Mehrwertsteuer angezeigt wird, steht neben dem Preis."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welche Optionen beeinflussen den Preis?"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Produktart und Stoff"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Einfache Plissees, Doppelplissees (Wabenplissees) und Stoffe mit unterschiedlicher Lichtdurchlässigkeit können unterschiedlichen Preisregeln folgen. Transparente, halb verdunkelnde und vollständig verdunkelnde Stoffe können schon bei gleichem Maß verschieden kosten; den aktuellen Preis sehen Sie auf der Produktseite.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Montageart und Mechanik"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Optionen wie Schraub-, Klebe-, Haken-, Glasleisten- und Konsolenmontage sowie eine Schnur- oder Motorbedienung können je nach Produkt den Preis verändern. Auf der Produktseite und in der Berechnung sehen Sie, welche Option den Preis ändert.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Profilfarbe und Zubehör"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Profilfarbe und zusätzliches Zubehör werden zum Gesamtbetrag addiert, sofern sie für das Produkt vorgesehen sind. Vor dem Ablegen im Warenkorb können Sie prüfen, wie sich Ihre Auswahl auf den Gesamtpreis auswirkt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie verändert das Maß den Preis?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Breite und Höhe werden auf den nächsten Schritt von zehn Zentimetern aufgerundet. Beträgt die aufgerundete Fläche höchstens 1 m², gilt der Festpreis des Produkts; darüber wird die Fläche mit dem Quadratmeterpreis multipliziert. Die Seite des Preisrechners erklärt das ausführlich.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie vergleichen Sie Plissee-Preise richtig?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Verwenden Sie dasselbe Maß: Preise sind nur für gleiche Breite und Höhe vergleichbar.",
+                        "Gleichen Sie die Lichtdurchlässigkeit an: Vergleichen Sie transparente, halb verdunkelnde und verdunkelnde Stoffe getrennt.",
+                        "Halten Sie Montageart und Mechanik gleich.",
+                        "Prüfen Sie, ob der Preis die Mehrwertsteuer enthält.",
+                        "Fordern Sie ein Stoffmuster an, indem Sie es in den Warenkorb legen, um Farbe und Struktur zu sehen."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Maßanfertigung kann der Blick allein auf den Quadratmeterpreis täuschen: Das aufgerundete Maß und Ihre Optionen bestimmen den Endbetrag. In unseren Servicegebieten können Sie bei einem kostenlosen Termin vor Ort Maß und Montage prüfen; in andere Provinzen versenden wir per Paketdienst.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Wovon hängt der Preis eines Plissees ab?",
+                            "answer": "<p>Er hängt von Produkt und Stoff, der aufgerundeten Breite und Höhe, der Stückzahl und Optionen wie der Montageart ab.</p>"
+                        },
+                        {
+                            "question": "Wie erfahre ich den genauen Preis für mein Maß?",
+                            "answer": "<p>Geben Sie Breite und Höhe auf der Seite des Preisrechners oder im Rechner auf der Produktseite ein. Der berechnete Preis erscheint, bevor Sie das Plissee in den Warenkorb legen.</p>"
+                        },
+                        {
+                            "question": "Enthalten die Preise die Mehrwertsteuer?",
+                            "answer": "<p>Ob ein Preis mit oder ohne Mehrwertsteuer angezeigt wird, steht neben dem Preis. Lesen Sie beim Vergleich alle Preise auf dieselbe Weise.</p>"
+                        },
+                        {
+                            "question": "Wie oft werden die Preise dieser Liste aktualisiert?",
+                            "answer": "<p>Die Liste wird automatisch aus den Produktdaten erstellt, zeigt also den aktuellen Preis jedes Produkts und ändert sich mit jeder Preisänderung.</p>"
+                        },
+                        {
+                            "question": "Kann ich den Stoff vor der Entscheidung sehen?",
+                            "answer": "<p>Ja. Sie fordern ein Stoffmuster an, indem Sie es in den Warenkorb legen. So sehen Sie Farbe und Struktur im Licht Ihres Fensters, bevor Sie die Bestellung nach Maß aufgeben.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Prix des stores plissés",
+            "slug": "prix-stores-plisses",
+            "summary": "Découvrez ce qui compose le prix d’un store plissé, quelles options le modifient et comment comparer correctement les prix.",
+            "meta_title": "Prix des stores plissés : ce qui fait le prix",
+            "meta_description": "Le prix d’un store plissé dépend des dimensions, du tissu et des options. Découvrez sa composition et comment comparer les offres.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "De quoi se compose le prix d’un store plissé ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les stores plissés sont fabriqués sur mesure : il n’existe donc pas de prix unique. Le prix de chaque produit dépend du produit choisi, des dimensions du store, de la quantité et d’options comme le type de pose.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La liste de prix de cette page est générée automatiquement à partir des données produit et se met à jour dès qu’un prix change. Le prix exact pour vos dimensions s’affiche sur la page du calculateur de prix.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Produit et tissu : chaque produit a sa propre règle de prix.",
+                        "Dimensions : la surface obtenue avec la largeur et la hauteur arrondies détermine le prix.",
+                        "Quantité : le total varie avec le nombre de stores.",
+                        "Type de pose et options supplémentaires : elles dépendent de ce qui est proposé pour le produit.",
+                        "TVA : le prix est affiché avec ou sans TVA, ce qui est indiqué à côté du prix."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quelles options influencent le prix ?"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Type de produit et tissu"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les stores plissés simples, les stores duette (nid d’abeille) et les tissus de transparence différente peuvent suivre des règles de prix distinctes. Les tissus transparents, semi-occultants et occultants peuvent coûter différemment, même à dimensions égales ; le prix actuel figure sur la fiche produit.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Type de pose et mécanisme"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Des options comme la pose vissée, adhésive, à crochets, sur parclose ou sur consoles, ainsi qu’un mécanisme à cordon ou motorisé, peuvent modifier le prix selon le produit. La fiche produit et le calcul indiquent quelle option change le prix.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Couleur du profilé et accessoires"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La couleur du profilé et les accessoires supplémentaires s’ajoutent au total lorsqu’ils sont définis pour le produit. Vous pouvez vérifier l’effet de vos choix sur le total avant d’ajouter le store au panier.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment les dimensions modifient-elles le prix ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La largeur et la hauteur saisies sont arrondies au palier de dix centimètres supérieur. Si la surface arrondie ne dépasse pas 1 m², le prix fixe du produit s’applique ; au-delà, la surface est multipliée par le prix au mètre carré. La page du calculateur de prix l’explique en détail.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment comparer les prix des stores plissés ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Utilisez les mêmes dimensions : les prix ne sont comparables que pour une même largeur et une même hauteur.",
+                        "Alignez la transparence : comparez séparément les tissus transparents, semi-occultants et occultants.",
+                        "Gardez le même type de pose et le même mécanisme.",
+                        "Vérifiez si le prix inclut la TVA.",
+                        "Demandez un échantillon de tissu en l’ajoutant au panier pour voir la couleur et la texture."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>En fabrication sur mesure, ne regarder que le prix au mètre carré peut tromper : la dimension arrondie et vos options déterminent le montant final. Dans nos zones de service, un rendez-vous de visite gratuit permet d’évaluer sur place les dimensions et la pose ; les produits destinés aux autres provinces sont expédiés par transporteur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "De quoi dépend le prix d’un store plissé ?",
+                            "answer": "<p>Il dépend du produit et du tissu, de la largeur et de la hauteur arrondies, de la quantité et d’options comme le type de pose.</p>"
+                        },
+                        {
+                            "question": "Comment connaître le prix exact pour mes dimensions ?",
+                            "answer": "<p>Saisissez la largeur et la hauteur sur la page du calculateur de prix ou dans le calculateur de la fiche produit. Le prix calculé s’affiche avant l’ajout du store au panier.</p>"
+                        },
+                        {
+                            "question": "Les prix incluent-ils la TVA ?",
+                            "answer": "<p>Le fait qu’un prix soit affiché avec ou sans TVA est indiqué à côté du prix. Pour comparer, lisez tous les prix de la même manière.</p>"
+                        },
+                        {
+                            "question": "À quelle fréquence les prix de cette liste sont-ils mis à jour ?",
+                            "answer": "<p>La liste est générée automatiquement à partir des données produit : elle affiche le prix actuel de chaque produit et change dès qu’un prix change.</p>"
+                        },
+                        {
+                            "question": "Puis-je voir le tissu avant de décider ?",
+                            "answer": "<p>Oui. Vous demandez un échantillon de tissu en l’ajoutant au panier ; vous voyez la couleur et la texture à la lumière de votre fenêtre avant de passer la commande sur mesure.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Prijzen van plisségordijnen",
+            "slug": "plissegordijn-prijzen",
+            "summary": "Lees waaruit de prijs van een plisségordijn bestaat, welke opties hem veranderen en hoe u prijzen goed vergelijkt.",
+            "meta_title": "Prijzen plisségordijnen: wat bepaalt de prijs?",
+            "meta_description": "De prijs van een plisségordijn hangt af van maat, stof en opties. Lees waaruit de prijs bestaat en hoe u aanbiedingen eerlijk vergelijkt.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waaruit bestaat de prijs van een plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plisségordijnen worden op maat gemaakt, dus er is geen vaste standaardprijs. De prijs van elk product hangt af van het gekozen product, de maat, het aantal en opties zoals de montagewijze.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De prijslijst op deze pagina wordt automatisch uit de productgegevens opgebouwd en verandert zodra een productprijs wijzigt. De exacte prijs voor uw maat ziet u op de pagina van de prijscalculator.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Product en stof: elk product heeft een eigen prijsregel.",
+                        "Maat: de oppervlakte uit de afgeronde breedte en hoogte bepaalt de prijs.",
+                        "Aantal: het totaalbedrag verandert met het aantal gordijnen.",
+                        "Montagewijze en extra opties: die hangen af van wat voor het product wordt aangeboden.",
+                        "Btw: of de prijs inclusief of exclusief btw wordt getoond, staat naast de prijs."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welke opties beïnvloeden de prijs?"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Producttype en stof"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Enkele plisségordijnen, duette-gordijnen (honingraat) en stoffen met een verschillende lichtdoorlatendheid kunnen andere prijsregels hebben. Transparante, lichtdempende en verduisterende stoffen kunnen zelfs bij dezelfde maat anders geprijsd zijn; de actuele prijs ziet u op de productpagina.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Montagewijze en bediening"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Opties zoals montage met schroeven, plakstrips, haken, glaslatten of beugels en een koord- of motorbediening kunnen per product de prijs veranderen. De productpagina en de berekening laten zien welke optie de prijs wijzigt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Profielkleur en accessoires"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Profielkleur en extra accessoires worden bij het totaal opgeteld wanneer ze voor het product zijn vastgelegd. U kunt voor het toevoegen aan de winkelwagen controleren wat uw keuzes voor het totaal betekenen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe verandert de maat de prijs?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Breedte en hoogte worden naar boven afgerond op de volgende stap van tien centimeter. Is de afgeronde oppervlakte hoogstens 1 m², dan geldt de vaste prijs van het product; daarboven wordt de oppervlakte vermenigvuldigd met de prijs per vierkante meter. De pagina van de prijscalculator legt dit uitgebreid uit.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe vergelijkt u prijzen van plisségordijnen?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Gebruik dezelfde maat: prijzen zijn alleen vergelijkbaar voor dezelfde breedte en hoogte.",
+                        "Stem de lichtdoorlatendheid af: vergelijk transparante, lichtdempende en verduisterende stoffen apart.",
+                        "Houd montagewijze en bediening gelijk.",
+                        "Kijk of de prijs inclusief btw is.",
+                        "Vraag een stofstaal aan door het in de winkelwagen te leggen, zodat u kleur en structuur ziet."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij maatwerk kan alleen naar de prijs per vierkante meter kijken misleiden: de afgeronde maat en uw opties bepalen het eindbedrag. In onze servicegebieden kunt u met een gratis afspraak aan huis maat en montage ter plaatse beoordelen; producten voor andere provincies worden verzonden.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Waarvan hangt de prijs van een plisségordijn af?",
+                            "answer": "<p>Hij hangt af van het product en de stof, de afgeronde breedte en hoogte, het aantal en opties zoals de montagewijze.</p>"
+                        },
+                        {
+                            "question": "Hoe vind ik de exacte prijs voor mijn maat?",
+                            "answer": "<p>Voer breedte en hoogte in op de pagina van de prijscalculator of in de calculator op de productpagina. De berekende prijs verschijnt voordat u het gordijn in de winkelwagen legt.</p>"
+                        },
+                        {
+                            "question": "Zijn de prijzen inclusief btw?",
+                            "answer": "<p>Of een prijs inclusief of exclusief btw wordt getoond, staat naast de prijs. Lees bij het vergelijken alle prijzen op dezelfde manier.</p>"
+                        },
+                        {
+                            "question": "Hoe vaak worden de prijzen in deze lijst bijgewerkt?",
+                            "answer": "<p>De lijst wordt automatisch uit de productgegevens opgebouwd, toont dus de actuele prijs van elk product en verandert mee met elke prijswijziging.</p>"
+                        },
+                        {
+                            "question": "Kan ik de stof zien voordat ik beslis?",
+                            "answer": "<p>Ja. U vraagt een stofstaal aan door het in de winkelwagen te leggen, zodat u kleur en structuur ziet in het licht van uw raam voordat u de bestelling op maat plaatst.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

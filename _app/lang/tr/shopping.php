@@ -1,0 +1,71 @@
+<?php
+
+declare(strict_types=1);
+
+// Shopping components: applied filters, result count, sort, product sections, unit price, promo terms, cart confirmation, rating distribution, submit button, payment states, return guard and order confirmation.
+return [
+    'applied' => ['label' => 'Uygulanan Filtreler', 'clear_all' => 'Tümünü Temizle', 'announce' => '{0} Uygulanan filtre yok.|[1,*] :count filtre uygulandı.'],
+    'result_count' => ['none' => 'Ürün bulunamadı.', 'all' => '{0} Ürün bulunamadı.|[1,*] :count ürün', 'range' => '[0,*] Toplam :count ürün içinden :shown ürün gösteriliyor.', 'loading' => 'Sonuçlar güncelleniyor.'],
+    'sort' => ['apply' => 'Sırala'],
+    'section' => ['featured' => 'Öne Çıkan Ürünler', 'related' => 'Benzer Ürünler', 'complementary' => 'Tamamlayıcı Ürünler', 'recently_viewed' => 'Son Görüntülenen Ürünler', 'view_all' => 'Tümünü Gör'],
+    'unit_price' => [
+        'line' => ':price / :unit',
+        'spoken' => ':unit başına :price',
+        'basis' => 'Fiyat, girdiğiniz ölçüden hesaplanan alana göre belirlenir.',
+        'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'adet'],
+        'unit_long' => ['m2' => 'metrekare', 'metre' => 'metre', 'piece' => 'adet'],
+    ],
+    'promo_terms' => [
+        'summary' => 'Kampanya Koşulları',
+        'valid_between' => ':from ile :to arasında geçerlidir.',
+        'valid_from' => ':date tarihinden itibaren geçerlidir.',
+        'valid_until' => ':date tarihine kadar geçerlidir.',
+        'upcoming' => 'Kampanya henüz başlamadı.',
+        'ended' => 'Bu kampanya sona erdi.',
+        'minimum_basket' => 'En az sepet tutarı: :amount.',
+        'lowest_price' => 'Son :count gün içindeki en düşük fiyat: :amount.',
+    ],
+    'added' => [
+        'region' => 'Sepet Bildirimi',
+        'success' => 'Sepete eklendi.',
+        'error' => 'Sepete eklenemedi.',
+        'error_hint' => 'Lütfen yeniden deneyin.',
+        'quantity' => 'Adet: :count',
+        'subtotal' => 'Sepet ara toplamı: :amount',
+        'view_cart' => 'Sepeti Görüntüle',
+        'checkout' => 'Ödemeye Geç',
+        'continue' => 'Alışverişe Devam Et',
+        'retry' => 'Yeniden Dene',
+    ],
+    'rating' => [
+        'label' => 'Puan Dağılımı',
+        'average' => '5 üzerinden :average',
+        'stars' => ':count yıldız',
+        'filter' => 'Yalnız :stars yıldızlı değerlendirmeleri göster (:count)',
+        'clear' => 'Tüm Puanları Göster',
+        'empty' => 'Henüz değerlendirme yok.',
+        'total' => 'Toplam :count değerlendirme',
+    ],
+    'submit' => ['busy' => 'İşleniyor, lütfen bekleyin.', 'hint_once' => 'Bir kez tıklamanız yeterli; isteğiniz yalnız bir kez gönderilir.'],
+    'payment' => [
+        'label' => 'Ödeme Durumu',
+        'reason' => 'Neden: :reason',
+        'processing' => ['title' => 'Ödemeniz İşleniyor', 'message' => 'Kart ödemeniz onaylanıyor. Lütfen bu sayfayı kapatmayın ve yenilemeyin.'],
+        'verifying' => ['title' => 'Ödemeniz Doğrulanıyor', 'message' => 'Bankanızdan onay bekleniyor. Bu işlem genellikle birkaç saniye sürer.'],
+        'declined' => ['title' => 'Ödeme Onaylanmadı', 'message' => 'Bankanız ödemeyi onaylamadı. Hesabınızdan para çekilmedi.'],
+        'timed_out' => ['title' => 'Ödeme Süresi Doldu', 'message' => 'Ödeme süresinde tamamlanamadı. Çift çekim olmaması için yeniden denemeden önce bankanızı kontrol edin.'],
+        'redirecting' => ['title' => 'Bankanıza Yönlendiriliyorsunuz', 'message' => '3-D Secure doğrulaması için bankanıza yönlendiriliyorsunuz. Bu pencereyi kapatmayın.'],
+        'session_expired' => ['title' => 'Ödeme Oturumunuz Sona Erdi', 'message' => 'Güvenliğiniz için oturum sona erdi. Sepetiniz kayıtlı.'],
+        'actions' => ['retry' => 'Yeniden Dene', 'change_method' => 'Ödeme Yöntemini Değiştir', 'restore_cart' => 'Sepetimi Geri Yükle', 'sign_in' => 'Yeniden Giriş Yap'],
+    ],
+    'return_guard' => ['heading' => 'Ödeme Sürüyor', 'text' => 'Ödeme tamamlanana kadar geri tuşunu kullanmayın ve bu sayfayı kapatmayın. Şimdi ayrılırsanız siparişiniz ödenmemiş kalabilir.', 'back' => 'Ödeme Sayfasına Dön'],
+    'order_confirmation' => [
+        'heading' => 'Siparişiniz Alındı',
+        'number' => 'Sipariş No',
+        'email_sent' => ':email adresine onay e-postası gönderildi.',
+        'email_pending' => 'Onay e-postası yolda.',
+        'next_heading' => 'Sıradaki Adımlar',
+        'delivery' => 'Tahmini Teslimat',
+        'documents' => 'Belgeler',
+    ],
+];

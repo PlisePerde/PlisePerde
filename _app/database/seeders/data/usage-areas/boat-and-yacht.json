@@ -1,0 +1,551 @@
+{
+ "kind": "usage_area",
+ "group": "vehicle",
+ "locales": {
+  "tr": {
+   "title": "Tekne ve Yat Plise Perde",
+   "slug": "tekne-ve-yat-plise-perde",
+   "summary": "Teknede camlar dardır, eğimlidir ve tekne sürekli hareket eder. Plise perde cam kanadına takılır ve yer kaplamaz.",
+   "meta_title": "Tekne ve Yat Plise Perde | Dar ve Eğimli Camlar",
+   "meta_description": "Tekne ve yat kamaralarında lomboz ve eğimli camlara ölçüye özel plise perde: gün ışığı, mahremiyet ve karartma seçenekleri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Teknede Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kamara camı küçüktür, bazen eğimlidir ve kullanılan alana çok yakındır. Rıhtımda yan teknelerin bakışı, denizde sudan yansıyan parlama aynı anda dert olabilir. Sallanan bir perde bu ortamda hem rahatsız eder hem yer kaplar.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Rıhtımda yan teknelerin bakışına karşı üstten ve alttan açılan modeli kullanabilirsiniz. Alt bölüm kapalı kalır, üstten giren ışık kamarayı aydınlık tutar.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde cam düzleminde kalır ve <strong>kanatla birlikte hareket eder</strong>. Yay gergili kablosuz mekanizmada sarkan kordon olmadığı için seyirde bir şeye dolanmaz. Açıkken kumaş ince bir paket olarak camın kenarında toplanır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tekne İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yatak Kamarası"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uyku kamarasında tam karartma kumaş sabah erken doğan güneşi ve liman ışıklarını keser. Gündüz alt bölümü kapatıp üstten ışık alabilir, ya da perdeyi tamamen toplayabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon ve Güverte Camları"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sudan yansıyan parlama göz yorar. Gün ışığı ya da screen kumaş manzarayı korurken parlamayı süzer.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Seyirde güneşin açısı değişir. Perdeyi kademeli ayarlayarak yalnız güneş alan tarafı kapatabilirsiniz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Her cam için ayrı kumaş seçmek mümkündür; örneğin yatak kamarasında karartma, salonda gün ışığı kumaşı kullanabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nem ve Bakım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Denizde nem yüksektir. Düz yüzeyli, nemli bezle silinebilen kumaşlar bakımı kolaylaştırır. Kumaş seçerken ekibimize teknenin kullanım koşullarını yazmanız yararlı olur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tekne Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Teknede iki cam birbirinin aynısı olmayabilir; her cam ayrı ölçülür. Kabin kapısı, dolap ve yatak çerçevesi gibi çarpma ihtimali olan yerleri not edin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lomboz, üçgen ve eğimli pruva camları için özel ölçüyle üretim yapılır. Montaj delmeden cam kanadına yapılır; çift cam arası montaj seçeneği de vardır. Şekilli camlarda en geniş ve en yüksek noktaları ayrı ayrı yazın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Lomboz gibi küçük ve yuvarlak camlara yapılır mı?",
+       "answer": "<p>Evet. Şekilli ve küçük camlara özel ölçüyle uygulama yapılır.</p>"
+      },
+      {
+       "question": "Kamarada tam karartma sağlar mı?",
+       "answer": "<p>Tam karartma kumaş seçerseniz kamara gün ışığına karşı belirgin biçimde karartılır.</p>"
+      },
+      {
+       "question": "Tekneye delmeden takılır mı?",
+       "answer": "<p>Evet. Montaj cam kanadına yapıldığı için gövdeye ya da çerçeveye delik açılmaz.</p>"
+      },
+      {
+       "question": "Nemli ortamda kumaş nasıl temizlenir?",
+       "answer": "<p>Silinebilen kumaş seçeneklerinde nemli bezle silmek yeterlidir.</p>"
+      },
+      {
+       "question": "Kordon kullanılıyor mu?",
+       "answer": "<p>Hayır. Kablosuz yay gergili sistemde sarkan ip yoktur.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Boat and Yacht",
+   "slug": "pleated-blind-for-boat-and-yacht",
+   "summary": "Boat windows are narrow and sloped, and the boat is always moving. A pleated blind mounts on the window sash and takes up no space.",
+   "meta_title": "Pleated Blind for Boat and Yacht | Narrow, Sloped Windows",
+   "meta_description": "Made-to-measure pleated blinds for portholes and sloped windows in boat and yacht cabins: daylight, privacy and blackout options.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Boat?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A cabin window is small, sometimes sloped, and very close to the living space. At the dock, the gaze of neighboring boats can be a concern, and at sea, glare reflected off the water can be one too. A swinging blind is both annoying and space-consuming in this setting.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Against the gaze of neighboring boats at the dock, you can use the model that opens from both the top and the bottom. The lower section stays closed, and light entering from above keeps the cabin bright.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind stays in the plane of the glass and <strong>moves with the sash</strong>. With a cordless spring-tensioned mechanism there is no hanging cord, so nothing can snag while underway. When open, the fabric gathers into a thin stack at the edge of the window.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Boat?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sleeping Cabin"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a sleeping cabin, blackout fabric blocks the early morning sun and harbor lights. During the day you can close the lower section and let light in from the top, or gather the blind up completely.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon and Deck Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Glare reflected off the water tires the eyes. Light-filtering or screen fabric keeps the view while filtering the glare.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The angle of the sun changes while underway. By adjusting the blind in steps, you can cover only the side that gets the sun.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>You can choose a different fabric for each window; for example, blackout in the sleeping cabin and light-filtering fabric in the salon.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Humidity and Care"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Humidity is high at sea. Smooth fabrics that wipe clean with a damp cloth make upkeep easier. When choosing fabric, it helps to tell our team about the conditions the boat is used in.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Boat Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a boat, no two windows may be identical, so each one is measured separately. Note the places where something could bump the blind, such as the cabin door, cabinets and the bed frame.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Custom-measured production is available for portholes, triangular windows and sloped bow windows. Installation is done on the window sash without drilling, and there is also an option to mount between double glazing. For shaped windows, write down the widest and the tallest points separately.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Can it be made for small, round windows like portholes?",
+       "answer": "<p>Yes. Custom measured solutions are made for shaped and small windows.</p>"
+      },
+      {
+       "question": "Does it provide full blackout in the cabin?",
+       "answer": "<p>If you choose blackout fabric, the cabin is noticeably darkened against daylight.</p>"
+      },
+      {
+       "question": "Can it be installed on a boat without drilling?",
+       "answer": "<p>Yes. Because it mounts on the window sash, no holes are drilled into the hull or the frame.</p>"
+      },
+      {
+       "question": "How is the fabric cleaned in a humid environment?",
+       "answer": "<p>With wipeable fabric options, wiping with a damp cloth is enough.</p>"
+      },
+      {
+       "question": "Is a cord used?",
+       "answer": "<p>No. The cordless spring-tensioned system has no hanging cord.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Boot und Yacht",
+   "slug": "plissee-fuer-boot-und-yacht",
+   "summary": "An Bord sind die Fenster schmal und schräg, und das Boot ist ständig in Bewegung. Das Plissee wird am Fensterflügel befestigt und braucht kaum Platz.",
+   "meta_title": "Plissee für Boot und Yacht | Schmale, schräge Fenster",
+   "meta_description": "Plissee nach Maß für Bullaugen und schräge Fenster in Boots- und Yachtkabinen: Tageslicht, Sichtschutz und Verdunkelung zur Auswahl.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee auf dem Boot geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kabinenfenster sind klein, manchmal schräg und sehr nah am Wohnbereich. Am Steg können die Blicke der Nachbarboote stören, auf dem Wasser die Blendung durch Spiegelungen, und beides tritt womöglich gleichzeitig auf. Ein schwingender Vorhang ist in dieser Umgebung lästig und nimmt Platz weg.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gegen die Blicke von Nachbarbooten am Steg können Sie das Modell verwenden, das sich von oben und von unten öffnen lässt. Der untere Teil bleibt geschlossen, während das von oben einfallende Licht die Kabine hell hält.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee bleibt in der Ebene der Scheibe und <strong>bewegt sich mit dem Flügel</strong>. Beim kabellosen System mit Federspannung gibt es keine herabhängende Kordel, die sich unterwegs irgendwo verfangen könnte. Geöffnet sammelt sich das Gewebe als schmales Paket am Rand des Fensters.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Boot?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schlafkabine"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In der Schlafkabine hält ein Blackout-Gewebe die früh aufgehende Sonne und die Hafenlichter ab. Tagsüber können Sie den unteren Teil schließen und oben Licht hereinlassen oder das Plissee ganz zusammenschieben.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon- und Deckfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vom Wasser reflektierte Blendung ermüdet die Augen. Ein Tageslichtgewebe oder ein Screen-Gewebe erhält den Ausblick und filtert die Blendung.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Unterwegs ändert sich der Sonnenwinkel. Indem Sie das Plissee stufenweise einstellen, können Sie nur die Seite abdecken, auf die die Sonne fällt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für jedes Fenster lässt sich ein eigenes Gewebe wählen; so können Sie zum Beispiel in der Schlafkabine ein Blackout-Gewebe und im Salon ein Tageslichtgewebe einsetzen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Feuchtigkeit und Pflege"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Auf dem Wasser ist die Luftfeuchtigkeit hoch. Gewebe mit glatter Oberfläche, die sich feucht abwischen lassen, erleichtern die Pflege. Bei der Gewebewahl ist es hilfreich, unserem Team die Einsatzbedingungen des Bootes mitzuteilen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Bootsfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Auf einem Boot gleichen sich zwei Fenster nicht unbedingt; jedes Fenster wird einzeln gemessen. Notieren Sie Stellen, an denen es zu Kollisionen kommen kann, etwa Kabinentür, Schrank und Bettrahmen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für Bullaugen sowie dreieckige und schräge Bugfenster fertigen wir nach Sondermaß. Die Montage erfolgt ohne Bohren am Fensterflügel; auch die Montage zwischen den Scheiben ist möglich. Geben Sie bei Sonderformen die breiteste und die höchste Stelle jeweils getrennt an.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Ist die Montage auch an kleinen, runden Fenstern wie Bullaugen möglich?",
+       "answer": "<p>Ja. Für Sonderformen und kleine Fenster erfolgt die Ausführung nach Sondermaß.</p>"
+      },
+      {
+       "question": "Verdunkelt es die Kabine vollständig?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird die Kabine gegenüber dem Tageslicht deutlich verdunkelt.</p>"
+      },
+      {
+       "question": "Lässt es sich ohne Bohren am Boot anbringen?",
+       "answer": "<p>Ja. Da die Montage am Fensterflügel erfolgt, wird weder in den Rumpf noch in den Rahmen gebohrt.</p>"
+      },
+      {
+       "question": "Wie wird das Gewebe in feuchter Umgebung gereinigt?",
+       "answer": "<p>Bei abwischbaren Geweben genügt es, sie mit einem feuchten Tuch abzuwischen.</p>"
+      },
+      {
+       "question": "Wird eine Kordel verwendet?",
+       "answer": "<p>Nein. Beim kabellosen System mit Federspannung gibt es keine herabhängende Schnur.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour bateau et yacht",
+   "slug": "store-plisse-pour-bateau-et-yacht",
+   "summary": "Sur un bateau, les vitres sont étroites, inclinées, et la coque bouge sans cesse. Le store plissé se fixe sur l’ouvrant et ne prend pas de place.",
+   "meta_title": "Store plissé bateau et yacht | Vitres étroites",
+   "meta_description": "Store plissé sur mesure pour hublots et vitres inclinées de cabines de bateaux et de yachts : lumière du jour, intimité et options d’occultation.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à un bateau ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La vitre d’une cabine est petite, parfois inclinée, et très proche de l’espace de vie. À quai, le regard des bateaux voisins et, en mer, les reflets de l’eau peuvent gêner en même temps. Un rideau qui balance est ici à la fois pénible et encombrant.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Contre le regard des bateaux voisins à quai, vous pouvez utiliser le modèle top-down/bottom-up. La partie basse reste fermée, et la lumière entrant par le haut garde la cabine claire.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé reste dans le plan de la vitre et <strong>suit l’ouvrant</strong>. Avec le mécanisme sans fil à ressort, aucun cordon ne pend et rien ne risque de s’accrocher en navigation. Ouvert, le tissu se replie en un paquet fin sur le bord de la vitre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour un bateau ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cabine de couchage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans la cabine de nuit, un tissu blackout coupe le soleil levant et les lumières du port. En journée, vous pouvez fermer la partie basse pour laisser entrer la lumière par le haut, ou replier complètement le store.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Carré et vitres de pont"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les reflets de l’eau fatiguent les yeux. Un tissu tamisant ou screen garde la vue tout en filtrant l’éblouissement.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En navigation, l’angle du soleil change. En réglant le store par paliers, vous pouvez ne fermer que le côté ensoleillé.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Il est possible de choisir un tissu différent pour chaque vitre. Par exemple, blackout dans la cabine de couchage et tamisant dans le carré.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Humidité et entretien"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En mer, l’humidité est élevée. Les tissus lisses, lavables à l’éponge humide, facilitent l’entretien. Pour le choix du tissu, il est utile de préciser à notre équipe les conditions d’utilisation du bateau.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de bateau"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur un bateau, deux vitres ne sont pas forcément identiques : chacune se mesure séparément. Notez les endroits où un choc est possible, comme la porte de cabine, les placards ou le cadre du lit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les hublots, les vitres triangulaires et les vitres inclinées d’étrave, la fabrication se fait avec une mesure spéciale. La pose se fait sans perçage sur l’ouvrant, et l’option de montage entre double vitrage existe aussi. Pour les vitres de forme, indiquez séparément les points les plus larges et les plus hauts.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Peut-on en poser sur un hublot, petit et rond ?",
+       "answer": "<p>Oui. Les vitres de forme et les petites vitres sont traitées avec une mesure spéciale.</p>"
+      },
+      {
+       "question": "Le store occulte-t-il totalement une cabine ?",
+       "answer": "<p>Avec un tissu blackout, la cabine est nettement protégée de la lumière du jour.</p>"
+      },
+      {
+       "question": "Se pose-t-il sans perçage sur un bateau ?",
+       "answer": "<p>Oui. La pose se fait sur l’ouvrant : ni la coque ni le cadre ne sont percés.</p>"
+      },
+      {
+       "question": "Comment nettoyer le tissu en milieu humide ?",
+       "answer": "<p>Pour les tissus lavables, il suffit de les essuyer à l’éponge humide.</p>"
+      },
+      {
+       "question": "Utilise-t-on un cordon ?",
+       "answer": "<p>Non. Le système sans fil à ressort n’a aucun cordon pendant.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Boot en Jacht",
+   "slug": "plissegordijn-voor-boot-en-jacht",
+   "summary": "Op een boot zijn de ramen smal en schuin en de boot beweegt voortdurend. Een plisségordijn wordt op de raamvleugel bevestigd en neemt geen ruimte in.",
+   "meta_title": "Plisségordijn voor boot en jacht | Smalle, schuine ramen",
+   "meta_description": "Plisségordijn op maat voor patrijspoorten en schuine ramen in boot- en jachthutten: daglicht, privacy en verduisteringsopties.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een boot?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een hutraam is klein, soms schuin en zit vlak bij de plek waar u zich bevindt. Aan de kade kunnen de blikken van de buurboten en op zee de weerkaatsing van het water tegelijk hinderlijk zijn. Een bungelend gordijn is in deze omgeving storend en neemt bovendien ruimte in.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aan de kade kunt u tegen de blikken van de buurboten het model gebruiken dat van boven en van onderen opent. Het onderste deel blijft dicht, terwijl het licht dat bovenin binnenkomt de hut licht houdt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn blijft in het vlak van het raam en <strong>beweegt met de raamvleugel mee</strong>. Omdat er bij het koordloze mechanisme met veerspanning geen hangend koord is, kan er onderweg niets in verstrikt raken. Wanneer het gordijn open is, ligt de stof als een dun pakketje aan de rand van het raam.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een boot?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Slaaphut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de slaaphut houdt blackout-stof de vroege ochtendzon en de lichten van de haven tegen. Overdag kunt u het onderste deel sluiten en bovenin licht binnenlaten, of het gordijn helemaal opschuiven.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon en dekramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De weerkaatsing van het water vermoeit de ogen. Lichtfilterende of screenstof behoudt het uitzicht en filtert de schittering.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tijdens het varen verandert de hoek van de zon. Door het gordijn stapsgewijs te verstellen, kunt u alleen de zonkant afdekken.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor elk raam kunt u een andere stof kiezen; in de slaaphut bijvoorbeeld verduistering en in de salon lichtfilterende stof.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vocht en onderhoud"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Op zee is de luchtvochtigheid hoog. Stoffen met een gladde structuur, die met een vochtige doek kunnen worden afgenomen, maken het onderhoud gemakkelijk. Bij het kiezen van de stof is het nuttig als u ons team schrijft onder welke omstandigheden de boot wordt gebruikt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor bootramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Op een boot zijn twee ramen niet altijd identiek; elk raam wordt apart opgemeten. Noteer plekken waar het gordijn ergens tegenaan kan stoten, zoals de hutdeur, de kast en het bedframe.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor patrijspoorten, driehoekige en schuine boegramen worden gordijnen met een speciale maat gemaakt. De montage gebeurt zonder boren op de raamvleugel; er is ook een montageoptie tussen dubbel glas. Geef bij gevormde ramen het breedste en het hoogste punt apart op.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kan het ook op kleine, ronde ramen zoals een patrijspoort?",
+       "answer": "<p>Ja. Voor gevormde en kleine ramen wordt het gordijn op maat gemaakt.</p>"
+      },
+      {
+       "question": "Zorgt het voor volledige verduistering in de hut?",
+       "answer": "<p>Kiest u blackout-stof, dan wordt de hut tegen daglicht merkbaar verduisterd.</p>"
+      },
+      {
+       "question": "Kan het op een boot zonder boren worden bevestigd?",
+       "answer": "<p>Ja. Omdat de montage op de raamvleugel gebeurt, worden er geen gaten in de romp of het kozijn geboord.</p>"
+      },
+      {
+       "question": "Hoe maak ik de stof schoon in een vochtige omgeving?",
+       "answer": "<p>Bij afneembare stoffen volstaat het afnemen met een vochtige doek.</p>"
+      },
+      {
+       "question": "Wordt er een koord gebruikt?",
+       "answer": "<p>Nee. Bij het koordloze systeem met veerspanning is er geen hangend koord.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

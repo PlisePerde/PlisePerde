@@ -1,0 +1,55 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'order_summary' => 'Récapitulatif de commande',
+    'not_an_invoice' => 'Ce document ne tient pas lieu de facture.',
+    'production_sheet' => 'Fiche de fabrication',
+    'number' => 'N° de commande',
+    'product' => 'Produit',
+    'size' => 'Dimensions',
+    'quantity' => 'Qté',
+    'amount' => 'Montant',
+    'total' => 'Total',
+    'due' => 'Échéance',
+    'picking_list' => 'Liste de préparation',
+    'shipping_label' => 'Étiquette d’expédition',
+    'recipient' => 'Destinataire',
+    'carrier' => 'Transporteur',
+    'consolidated_picking_list' => 'Liste de prélèvement groupée',
+    'printed_at' => 'Imprimé le',
+    'order_count' => 'Nombre de commandes',
+    'orders_column' => 'Commandes',
+    'units' => [
+        'mm' => 'mm',
+        'mm2' => 'mm²',
+        'piece' => 'pce',
+    ],
+    'warranty_certificate' => 'Certificat de garantie',
+    'delivered_on' => 'Date de livraison',
+    'component' => 'Composant',
+    'warranty_period' => 'Durée de garantie',
+    'valid_until' => 'Valable jusqu’au',
+    'months' => 'mois',
+    'warranty_legal_note' => 'Ce certificat ne limite ni les droits légaux du consommateur ni la garantie légale de conformité.',
+    'warranty_qr_hint' => 'Scannez le code QR pour ouvrir une demande de SAV.',
+    'components' => [
+        'motor' => 'Moteur',
+        'mechanism' => 'Mécanisme',
+        'fabric' => 'Tissu',
+        'profile' => 'Profilé',
+    ],
+    'delivery_receipt' => [
+        'signature' => 'Signature du client',
+        'title' => 'Procès-verbal de réception',
+        'confirmed_at' => 'Confirmé le',
+        'checklist' => 'Liste de contrôle',
+        'not_applicable' => 'Sans objet : :reason',
+        'checked' => 'Vérifié',
+        'method' => [
+            'sms_code' => 'Confirmé par le client par code SMS',
+            'on_screen_signature' => 'Confirmé par le client à l’écran',
+        ],
+    ],
+];

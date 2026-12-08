@@ -1,0 +1,606 @@
+{
+    "kind": "info",
+    "key": "models",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Modelleri",
+            "slug": "plise-perde-modelleri",
+            "summary": "Plise perde modelleri kumaş türü, sistem ve montaj şeklinin birleşimidir. Hepsi ölçüye özel üretilir; seçim ölçütlerini bu sayfada bulursunuz.",
+            "meta_title": "Plise Perde Modelleri: Kumaş, Sistem ve Montaj Seçimi",
+            "meta_description": "Plise perde modellerini kumaş türü, sistem ve montaj şekline göre karşılaştırın; ihtiyacınıza uygun modeli seçin, ölçünüze göre sipariş verin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Modeli Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde modeli; kumaş türü, renk, pencere sistemi ve montaj şeklinin birleşiminden oluşur. Aynı kumaş farklı bir sisteme ya da montaja uyarlandığında ortaya çıkan ürün de değişir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Tüm modeller ölçüye özel üretilir; hazır ebat satılmaz. Pencerenizin ölçüsünü sipariş sırasında girersiniz, perde bu ölçüye göre hazırlanır. Bu sayfadaki model kartları ürün kaydından otomatik listelenir, katalog güncellendikçe sayfa da güncellenir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Model Seçerken Hangi Ölçütlere Bakılır?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Işık ihtiyacı: odanın ne kadar aydınlık ya da karanlık olması gerektiği",
+                        "Isı ve ses yalıtımı beklentisi: özellikle soğuk ya da sıcak cepheye bakan odalarda",
+                        "Mahremiyet: sokağa ve karşı binaya bakan pencerelerde",
+                        "Pencere biçimi: dikdörtgen, eğimli, üçgen, yuvarlak ya da tavan penceresi",
+                        "Montaj yüzeyi: PVC, alüminyum, ahşap, cam ya da duvar",
+                        "Kullanım şekli: elle çekme ya da motorlu hareket"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kumaş Türüne Göre Plise Perde Modelleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Düz plise perde</strong> ışığı süzer, odayı aydınlık tutar ve salon, mutfak, çalışma odası gibi alanlarda tercih edilir. <strong>Blackout plise perde</strong> ışığı büyük ölçüde keser; yatak odası ve çocuk odası için uygundur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Gece gündüz plise perde</strong> tek üründe hem ışık süzen hem karartan iki kumaş bölümü sunar. <strong>Honeycomb plise perde</strong> petek biçimli hava boşlukları sayesinde ısı yalıtımına katkı sağlar. <strong>Düet plise perde</strong> aynı sistemde iki ayrı kumaş katmanını bir arada kullanmanıza izin verir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sisteme ve Pencere Biçimine Göre Modeller"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dikey, yatay, tavan, kasalı, üçgen, yuvarlak ve eğimli pencereler için ayrı plise sistemleri bulunur. Standart dikdörtgen pencerede dikey sistem yeterlidir; çatı penceresi ya da özel biçimli camda pencerenin formuna uygun sistem seçilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montaj Şekline Göre Modeller"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vidalı, yapışkanlı, kancalı, portraylı, braketli ve motorlu montaj seçenekleri vardır. Delik açılmasını istemeyen kiracılar yapışkanlı ya da kancalı montajı, kalıcı kurulum isteyenler vidalı montajı, uzaktan kumanda isteyenler motorlu sistemi tercih eder.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Model Nasıl Sipariş Edilir?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Model kartından ürün sayfasını açın ve kumaş ile renk seçeneklerini inceleyin.",
+                        "Pencerenizin en ve boy ölçüsünü girin; fiyat ölçüye göre hesaplanır.",
+                        "Montaj şeklini seçin ya da belirtin.",
+                        "Kumaşı yakından görmek isterseniz numuneyi sepete ekleyerek isteyin.",
+                        "Siparişinizi tamamlayın; perde ölçünüze göre üretilir."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hizmet bölgelerinde ücretsiz keşif randevusu alabilirsiniz; diğer illere sipariş kargo ile gönderilir. Ölçüden emin değilseniz önce ölçü rehberine bakın.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Plise perde modelleri hazır ebat mı, özel ölçü mü?",
+                            "answer": "Tüm plise perde modelleri pencerenizin ölçüsüne göre üretilir. Hazır ebat satılmaz; ölçüyü sipariş sırasında girersiniz."
+                        },
+                        {
+                            "question": "Modelin rengini değiştirebilir miyim?",
+                            "answer": "Evet. Her modelin ürün sayfasında sunulan kumaş ve renk seçeneklerinden birini seçebilirsiniz."
+                        },
+                        {
+                            "question": "Modeller arasında fiyat farkı neden oluşur?",
+                            "answer": "Fiyatı en çok kumaş türü, ölçü, montaj şekli ve motor tercihi belirler. Kesin fiyat, ürün sayfasında ölçüyü girdiğinizde görünür."
+                        },
+                        {
+                            "question": "Eğimli ya da özel biçimli pencere için model bulunur mu?",
+                            "answer": "Evet. Üçgen, yuvarlak, oval, eğimli ve tavan pencereleri için özel plise sistemleri vardır; pencerenizin biçimine uygun olanı seçebilirsiniz."
+                        },
+                        {
+                            "question": "Kumaşı görmeden karar vermek zorunda mıyım?",
+                            "answer": "Hayır. Kumaş numunesini sepete ekleyerek isteyebilir, rengi ve dokuyu evinizde görerek karar verebilirsiniz."
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Models",
+            "slug": "pleated-blind-models",
+            "summary": "A pleated blind model combines fabric type, system and installation method. All are made to measure; this page explains how to choose.",
+            "meta_title": "Pleated Blind Models: Fabric, System and Installation",
+            "meta_description": "Compare pleated blind models by fabric type, system and installation method, then choose the one that suits your window and order it made to measure.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is a Pleated Blind Model?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pleated blind model is the combination of fabric type, colour, window system and installation method. The same fabric adapted to another system or another way of fitting gives a different product.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Every model is made to measure; there are no ready-made sizes. You enter your window size while ordering and the blind is produced to it. The model cards on this page are listed automatically from our product records, so the page stays in step with the catalogue.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Consider When Choosing a Model"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Light needs: how bright or dark the room should be",
+                        "Insulation: especially in rooms facing a cold or sunny side of the building",
+                        "Privacy: for windows facing the street or the building opposite",
+                        "Window shape: rectangular, sloped, triangular, round or roof window",
+                        "Mounting surface: PVC, aluminium, wood, glass or wall",
+                        "Operation: manual or motorised"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Models by Fabric Type"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Standard pleated blinds</strong> filter the light and keep a room bright, which suits living rooms, kitchens and studies. <strong>Blackout pleated blinds</strong> block most of the light and work well in bedrooms and children’s rooms.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Day and night pleated blinds</strong> combine a light-filtering section and a blackout section in one product. <strong>Honeycomb pleated blinds</strong> trap air in cell-shaped pockets and add to the insulation of a window. <strong>Duette pleated blinds</strong> let you use two separate fabric layers within one system.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Models by System and Window Shape"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>There are separate pleated systems for vertical, horizontal, ceiling, cased, triangular, round and sloped windows. A standard rectangular window needs only the vertical system; a roof window or an unusual shape calls for the system that follows its form.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Models by Installation Method"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Installation options are screwed, adhesive, hook, portrait, bracket and motorised. Tenants who do not want to drill usually pick adhesive or hook installation, those who want a permanent fit pick screws, and those who want a remote control choose the motorised system.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How to Order a Model"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Open the product page from the model card and look at the fabric and colour options.",
+                        "Enter the width and height of your window; the price is calculated from the size.",
+                        "Select or state the installation method.",
+                        "If you want to see the fabric first, add a sample to your basket.",
+                        "Complete your order; the blind is made to your measurements."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In our service areas you can book a free survey appointment; orders elsewhere are sent by courier. If you are unsure about the size, read the measuring guide first.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Are pleated blind models ready-made or made to measure?",
+                            "answer": "All pleated blind models are made to the size of your window. No ready-made sizes are sold; you enter the size while ordering."
+                        },
+                        {
+                            "question": "Can I change the colour of a model?",
+                            "answer": "Yes. You can pick any of the fabric and colour options offered on the product page of each model."
+                        },
+                        {
+                            "question": "Why do prices differ between models?",
+                            "answer": "Fabric type, size, installation method and the choice of motor have the largest effect. The exact price appears on the product page once you enter your size."
+                        },
+                        {
+                            "question": "Is there a model for a sloped or unusual window?",
+                            "answer": "Yes. There are special pleated systems for triangular, round, oval, sloped and roof windows, so you can choose the one that follows your window’s shape."
+                        },
+                        {
+                            "question": "Do I have to decide without seeing the fabric?",
+                            "answer": "No. You can add a fabric sample to your basket and judge the colour and texture at home before ordering."
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Modelle",
+            "slug": "plissee-modelle",
+            "summary": "Ein Plissee-Modell verbindet Stoffart, System und Montageart. Alle werden nach Maß gefertigt; diese Seite erklärt die Auswahl.",
+            "meta_title": "Plissee-Modelle: Stoff, System und Montage im Vergleich",
+            "meta_description": "Vergleichen Sie Plissee-Modelle nach Stoffart, System und Montageart, wählen Sie das passende Modell und bestellen Sie es nach Maß.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist ein Plissee-Modell?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Plissee-Modell besteht aus Stoffart, Farbe, Fenstersystem und Montageart. Wird derselbe Stoff in einem anderen System oder mit einer anderen Befestigung verwendet, entsteht ein anderes Produkt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jedes Modell wird nach Maß gefertigt; Standardgrößen gibt es nicht. Sie geben die Fenstermaße bei der Bestellung ein, und das Plissee wird dafür angefertigt. Die Modellkarten auf dieser Seite werden automatisch aus unseren Produktdaten angezeigt und bleiben so mit dem Katalog aktuell.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Worauf Sie bei der Modellauswahl achten sollten"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Lichtbedarf: wie hell oder dunkel der Raum sein soll",
+                        "Dämmung: besonders in Räumen zur kalten oder sonnigen Gebäudeseite",
+                        "Sichtschutz: bei Fenstern zur Straße oder zum Nachbargebäude",
+                        "Fensterform: rechteckig, schräg, dreieckig, rund oder Dachfenster",
+                        "Montagefläche: Kunststoff, Aluminium, Holz, Glas oder Wand",
+                        "Bedienung: von Hand oder motorisiert"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modelle nach Stoffart"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Standard-Plissees</strong> filtern das Licht und halten den Raum hell; sie passen in Wohnzimmer, Küche und Arbeitszimmer. <strong>Verdunkelungsplissees</strong> halten den Großteil des Lichts ab und eignen sich für Schlaf- und Kinderzimmer.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Tag-und-Nacht-Plissees</strong> vereinen einen lichtfilternden und einen verdunkelnden Bereich in einem Produkt. <strong>Wabenplissees</strong> schließen Luft in wabenförmigen Kammern ein und verbessern die Dämmung des Fensters. <strong>Duette-Plissees</strong> erlauben zwei getrennte Stoffschichten in einem System.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modelle nach System und Fensterform"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Es gibt eigene Plisseesysteme für senkrechte, waagerechte, Decken-, Kasten-, Dreiecks-, Rund- und Schrägfenster. Ein rechteckiges Standardfenster braucht nur das senkrechte System; bei Dachfenstern oder besonderen Formen wird das System gewählt, das der Fensterform folgt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modelle nach Montageart"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zur Wahl stehen Montage mit Schrauben, Klebeband, Haken, Portrait, Winkeln und Motor. Mieter, die nicht bohren möchten, entscheiden sich meist für Klebe- oder Hakenmontage, wer eine dauerhafte Lösung sucht, für Schrauben, und wer eine Fernbedienung wünscht, für das motorisierte System.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "So bestellen Sie ein Modell"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Öffnen Sie über die Modellkarte die Produktseite und sehen Sie sich Stoffe und Farben an.",
+                        "Geben Sie Breite und Höhe Ihres Fensters ein; der Preis wird nach dem Maß berechnet.",
+                        "Wählen Sie die Montageart oder geben Sie sie an.",
+                        "Möchten Sie den Stoff vorher sehen, legen Sie ein Muster in den Warenkorb.",
+                        "Schließen Sie die Bestellung ab; das Plissee wird nach Ihren Maßen gefertigt."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In unseren Servicegebieten können Sie einen kostenlosen Beratungstermin vor Ort vereinbaren; in andere Regionen wird per Paketdienst geliefert. Sind Sie beim Maß unsicher, lesen Sie zuerst die Messanleitung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Sind Plissee-Modelle Standardware oder Maßanfertigung?",
+                            "answer": "Alle Plissee-Modelle werden auf das Maß Ihres Fensters gefertigt. Standardgrößen werden nicht verkauft; Sie geben das Maß bei der Bestellung ein."
+                        },
+                        {
+                            "question": "Kann ich die Farbe eines Modells ändern?",
+                            "answer": "Ja. Sie können auf der Produktseite jedes Modells unter den angebotenen Stoffen und Farben wählen."
+                        },
+                        {
+                            "question": "Warum unterscheiden sich die Preise der Modelle?",
+                            "answer": "Den größten Einfluss haben Stoffart, Maß, Montageart und die Wahl eines Motors. Den genauen Preis sehen Sie auf der Produktseite, sobald Sie Ihr Maß eingeben."
+                        },
+                        {
+                            "question": "Gibt es ein Modell für schräge oder ungewöhnliche Fenster?",
+                            "answer": "Ja. Für dreieckige, runde, ovale, schräge und Dachfenster gibt es besondere Plisseesysteme, sodass Sie die zur Fensterform passende Lösung wählen können."
+                        },
+                        {
+                            "question": "Muss ich mich entscheiden, ohne den Stoff zu sehen?",
+                            "answer": "Nein. Sie können ein Stoffmuster in den Warenkorb legen und Farbe und Struktur zu Hause beurteilen, bevor Sie bestellen."
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Modèles de stores plissés",
+            "slug": "modeles-de-stores-plisses",
+            "summary": "Un modèle de store plissé associe type de tissu, système et mode de pose. Tous sont fabriqués sur mesure ; cette page aide à choisir.",
+            "meta_title": "Modèles de stores plissés : tissu, système et pose",
+            "meta_description": "Comparez les modèles de stores plissés selon le tissu, le système et la pose, choisissez celui qui convient à votre fenêtre et commandez-le sur mesure.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce qu’un modèle de store plissé ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un modèle de store plissé résulte de l’association du type de tissu, de la couleur, du système de fenêtre et du mode de pose. Le même tissu adapté à un autre système ou à une autre fixation donne un produit différent.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Chaque modèle est fabriqué sur mesure ; aucune dimension standard n’est vendue. Vous saisissez les dimensions de votre fenêtre lors de la commande et le store est réalisé en conséquence. Les cartes de modèles de cette page proviennent automatiquement de nos fiches produits et suivent donc les évolutions du catalogue.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quels critères pour choisir un modèle ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Besoin de lumière : degré de clarté ou d’obscurité souhaité dans la pièce",
+                        "Isolation : surtout pour les pièces exposées côté froid ou côté soleil",
+                        "Intimité : pour les fenêtres donnant sur la rue ou sur l’immeuble d’en face",
+                        "Forme de la fenêtre : rectangulaire, oblique, triangulaire, ronde ou fenêtre de toit",
+                        "Support de fixation : PVC, aluminium, bois, verre ou mur",
+                        "Manœuvre : manuelle ou motorisée"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modèles selon le type de tissu"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le <strong>store plissé classique</strong> tamise la lumière et garde la pièce claire ; il convient au salon, à la cuisine et au bureau. Le <strong>store plissé occultant</strong> bloque l’essentiel de la lumière et se prête aux chambres d’adulte et d’enfant.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le <strong>store plissé jour et nuit</strong> réunit dans un même produit une partie tamisante et une partie occultante. Le <strong>store plissé nid d’abeille</strong> emprisonne l’air dans des alvéoles et améliore l’isolation de la fenêtre. Le <strong>store plissé duo</strong> permet d’associer deux couches de tissu distinctes dans un seul système.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modèles selon le système et la forme de la fenêtre"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Il existe des systèmes plissés distincts pour les fenêtres verticales, horizontales, de plafond, à caisson, triangulaires, rondes et obliques. Une fenêtre rectangulaire courante se contente du système vertical ; une fenêtre de toit ou une forme particulière demande le système qui épouse son contour.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modèles selon le mode de pose"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les poses proposées sont à vis, adhésive, à crochets, portrait, sur consoles et motorisée. Les locataires qui ne veulent pas percer choisissent souvent la pose adhésive ou à crochets, ceux qui veulent une fixation durable la pose à vis, et ceux qui souhaitent une télécommande le système motorisé.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment commander un modèle ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Ouvrez la fiche produit depuis la carte du modèle et consultez les tissus et les couleurs.",
+                        "Saisissez la largeur et la hauteur de votre fenêtre ; le prix est calculé selon les dimensions.",
+                        "Sélectionnez ou indiquez le mode de pose.",
+                        "Pour voir d’abord le tissu, ajoutez un échantillon à votre panier.",
+                        "Validez votre commande ; le store est fabriqué à vos dimensions."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dans nos zones d’intervention, vous pouvez prendre rendez-vous pour une visite de repérage gratuite ; ailleurs, la commande est expédiée par transporteur. En cas de doute sur les dimensions, consultez d’abord le guide de prise de mesures.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Les modèles de stores plissés sont-ils standard ou sur mesure ?",
+                            "answer": "Tous les modèles sont fabriqués aux dimensions de votre fenêtre. Aucune taille standard n’est vendue ; vous saisissez les dimensions lors de la commande."
+                        },
+                        {
+                            "question": "Puis-je changer la couleur d’un modèle ?",
+                            "answer": "Oui. Vous pouvez choisir parmi les tissus et les couleurs proposés sur la fiche produit de chaque modèle."
+                        },
+                        {
+                            "question": "Pourquoi les prix diffèrent-ils d’un modèle à l’autre ?",
+                            "answer": "Le type de tissu, les dimensions, le mode de pose et le choix d’un moteur ont le plus d’influence. Le prix exact s’affiche sur la fiche produit dès que vous saisissez vos dimensions."
+                        },
+                        {
+                            "question": "Existe-t-il un modèle pour une fenêtre oblique ou de forme particulière ?",
+                            "answer": "Oui. Des systèmes plissés spécifiques existent pour les fenêtres triangulaires, rondes, ovales, obliques et de toit ; vous choisissez celui qui suit la forme de votre fenêtre."
+                        },
+                        {
+                            "question": "Dois-je choisir sans voir le tissu ?",
+                            "answer": "Non. Vous pouvez ajouter un échantillon de tissu à votre panier et juger la couleur et la texture chez vous avant de commander."
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Plisségordijn modellen",
+            "slug": "plissegordijn-modellen",
+            "summary": "Een plisségordijnmodel combineert stoftype, systeem en montagewijze. Alles wordt op maat gemaakt; deze pagina helpt u kiezen.",
+            "meta_title": "Plisségordijn modellen: stof, systeem en montage kiezen",
+            "meta_description": "Vergelijk plisségordijn modellen op stoftype, systeem en montagewijze, kies het model dat bij uw raam past en bestel het op maat.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is een plisségordijnmodel?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijnmodel is de combinatie van stoftype, kleur, raamsysteem en montagewijze. Dezelfde stof in een ander systeem of met een andere bevestiging levert een ander product op.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elk model wordt op maat gemaakt; standaardmaten verkopen wij niet. U voert de maten van uw raam in tijdens het bestellen en het gordijn wordt daarop gemaakt. De modelkaarten op deze pagina worden automatisch uit onze productgegevens getoond en blijven dus gelijk met de catalogus.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waar let u op bij het kiezen van een model?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Lichtbehoefte: hoe licht of donker de kamer moet zijn",
+                        "Isolatie: vooral in kamers aan de koude of zonnige kant van het gebouw",
+                        "Privacy: bij ramen aan de straatkant of tegenover andere woningen",
+                        "Raamvorm: rechthoekig, schuin, driehoekig, rond of dakraam",
+                        "Montageondergrond: kunststof, aluminium, hout, glas of muur",
+                        "Bediening: handmatig of gemotoriseerd"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modellen per stoftype"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Standaard plisségordijnen</strong> filteren het licht en houden de kamer helder; ze passen in woonkamer, keuken en werkkamer. <strong>Verduisterende plisségordijnen</strong> houden het meeste licht tegen en zijn geschikt voor slaap- en kinderkamers.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p><strong>Dag-en-nacht plisségordijnen</strong> combineren een lichtdoorlatend en een verduisterend deel in één product. <strong>Honingraat plisségordijnen</strong> houden lucht vast in celvormige kamers en verbeteren de isolatie van het raam. <strong>Duette plisségordijnen</strong> bieden twee afzonderlijke stoflagen in één systeem.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modellen per systeem en raamvorm"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Er zijn aparte plisséesystemen voor verticale, horizontale, plafond-, kast-, driehoekige, ronde en schuine ramen. Een gewoon rechthoekig raam heeft genoeg aan het verticale systeem; bij een dakraam of bijzondere vorm kiest u het systeem dat de vorm volgt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Modellen per montagewijze"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>U kunt kiezen uit montage met schroeven, plakstrips, haken, portrait, beugels en motor. Huurders die niet willen boren kiezen meestal plak- of hakenmontage, wie een blijvende oplossing zoekt schroeven en wie een afstandsbediening wil een gemotoriseerd systeem.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zo bestelt u een model"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Open via de modelkaart de productpagina en bekijk de stoffen en kleuren.",
+                        "Voer de breedte en hoogte van uw raam in; de prijs wordt op basis van de maat berekend.",
+                        "Kies de montagewijze of geef die aan.",
+                        "Wilt u de stof eerst zien, voeg dan een staal toe aan uw winkelmand.",
+                        "Rond uw bestelling af; het gordijn wordt op uw maten gemaakt."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In onze servicegebieden kunt u een gratis opnameafspraak maken; buiten die gebieden wordt de bestelling verzonden. Twijfelt u over de maat, lees dan eerst de meetinstructie.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Zijn plisségordijn modellen standaard of op maat?",
+                            "answer": "Alle modellen worden op de maat van uw raam gemaakt. Standaardmaten worden niet verkocht; u voert de maat in tijdens het bestellen."
+                        },
+                        {
+                            "question": "Kan ik de kleur van een model aanpassen?",
+                            "answer": "Ja. U kiest op de productpagina van elk model uit de aangeboden stoffen en kleuren."
+                        },
+                        {
+                            "question": "Waarom verschillen de prijzen per model?",
+                            "answer": "Stoftype, maat, montagewijze en de keuze voor een motor hebben de meeste invloed. De exacte prijs ziet u op de productpagina zodra u uw maat invoert."
+                        },
+                        {
+                            "question": "Is er een model voor een schuin of bijzonder raam?",
+                            "answer": "Ja. Voor driehoekige, ronde, ovale, schuine en dakramen bestaan speciale plisséesystemen, zodat u het systeem kiest dat de vorm van uw raam volgt."
+                        },
+                        {
+                            "question": "Moet ik kiezen zonder de stof te zien?",
+                            "answer": "Nee. U kunt een stofstaal aan uw winkelmand toevoegen en kleur en structuur thuis beoordelen voordat u bestelt."
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

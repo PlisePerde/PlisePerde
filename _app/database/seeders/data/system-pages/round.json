@@ -1,0 +1,540 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Yuvarlak Plise Perde",
+   "slug": "yuvarlak-plise-perde",
+   "summary": "Daire ve yarım daire form pencereler için yelpaze (fan) veya özel kalıplı plise çözümleri.",
+   "meta_title": "Yuvarlak Plise Perde | Daire ve Kemer Camlar",
+   "meta_description": "Yuvarlak plise perde: daire ve kemerli pencereler için yelpaze tasarımlı, forma göre kalıplanan özel üretim plise çözümleri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Yelpaze (Fan) Tasarım: Merkezden yayılan katlarla daire pencereyi sanatsal bir odak haline getirir.",
+      "Dairesel Kalıp: Çap ve yarıçap ölçüsüne göre milimetrik form üretimi.",
+      "Işık Süzme: Yarı geçirgen kumaşlarla kemerli pencereden yumuşak doğal ışık.",
+      "Her Mekana Uyum: Konut, otel, restoran ve tarihi yapılarda uygulanabilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yuvarlak Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yuvarlak plise perde; daire, yarım daire ve kemer formlu pencereler için üretilen özel kalıplı sistemdir. İki temel uygulama vardır: merkezden yayılan <strong>yelpaze (sunburst/fan)</strong> plise ve dairesel forma göre kesilmiş <strong>sabit form paneli</strong>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yelpaze tipinde kumaş, dairenin merkezinden dış çembere doğru ışınsal katlanır; merkez noktadan açılıp kapanabilen hareketli versiyonları vardır. Sabit formda ise kumaş daire geometrisine göre kalıplanır ve camı tamamen örter. Kemer (yarım daire) pencerelerde ikisi de uygulanabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Dekoratif çözüm:</strong> Yuvarlak pencere, perdeyle birlikte mimari bir odak noktasına dönüşür.",
+      "<strong>Tam form kapsama:</strong> Dairesel camın hiçbir bölümü açıkta kalmaz.",
+      "<strong>Kumaş çeşitliliği:</strong> Yarı geçirgenden karartmaya kadar tüm plise kumaşları uygulanabilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Daire ve yuvarlak pencereler",
+      "Kemerli (yarım daire) üst camlar",
+      "Tarihi yapı ve otel camları",
+      "Giriş kapısı üstü vitray alanları",
+      "Restoran ve kafe mimari camları"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Daire çapı ve derinlik ölçüsüyle üretim yapılır. Yelpaze sistemlerde merkez profili, form panellerde ise çevre profili cam kasasına sabitlenir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Yuvarlak pencereye perde takılabilir mi?",
+       "answer": "<p>Evet. Daire formlar için yelpaze katlanan veya sabit kalıplı plise paneller üretiyoruz; standart perde sistemlerinin ulaşamadığı formları kapatır.</p>"
+      },
+      {
+       "question": "Yelpaze plise açılıp kapanır mı?",
+       "answer": "<p>Yelpaze plisenin merkezden toplanan hareketli versiyonları vardır; ancak çoğu uygulamada dekoratif sabit panel tercih edilir. İhtiyacınıza göre ikisini de üretebiliriz.</p>"
+      },
+      {
+       "question": "Yarım daire (kemer) pencereye de olur mu?",
+       "answer": "<p>Evet, kemer formlar en sık yaptığımız uygulamalardandır. Kemer yüksekliği ve genişliği ölçülerek üretim yapılır.</p>"
+      },
+      {
+       "question": "Ölçüyü nasıl almalıyım?",
+       "answer": "<p>Daire için çap, kemer için taban genişliği ve kemer yüksekliği yeterlidir. Fotoğrafınızı paylaşırsanız üretim ekibi teyit eder.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Round Pleated Blind",
+   "slug": "round-pleated-blind",
+   "summary": "Fan or special-moulded pleated solutions for circular and semicircular form windows.",
+   "meta_title": "Round Pleated Blind | Circle and Arch Glass",
+   "meta_description": "Round pleated blind: fan-designed, form-moulded custom pleated solutions for circular and arched windows.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fan Design: Folds radiating from the centre turn the circle window into an artistic focal point.",
+      "Circular Mould: Millimetric form production according to diameter and radius measurement.",
+      "Light Filtering: Soft natural light from arched windows with semi-transparent fabrics.",
+      "Fits Every Space: Can be applied in residences, hotels, restaurants and historic buildings."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Round Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The round pleated blind is a special-moulded system produced for circular, semicircular and arch-formed windows. There are two basic applications: the <strong>fan (sunburst/fan)</strong> pleated that radiates from the centre and the <strong>fixed form panel</strong> cut according to the circular form.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the fan type, the fabric folds radially from the centre of the circle to the outer ring; there are movable versions that can open and close from the centre point. In fixed form, the fabric is moulded according to the circle geometry and completely covers the glass. Both can be applied on arch (semicircle) windows.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Decorative solution:</strong> The round window turns into an architectural focal point together with the blind.",
+      "<strong>Full form coverage:</strong> No part of the circular glass remains exposed.",
+      "<strong>Fabric variety:</strong> All pleated fabrics from semi-transparent to blackout can be applied."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Round and circular windows",
+      "Arched (semicircular) upper glazing",
+      "Historic buildings and hotel glazing",
+      "Stained-glass areas above entrance doors",
+      "Restaurant and cafe architectural glazing"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Produced according to the circle diameter and depth measurement. In fan systems the centre profile is fixed, in shaped panels the perimeter profile is fixed to the glass frame.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Can a blind be installed on a round window?",
+       "answer": "<p>Yes. We produce fan-folding or fixed-moulded pleated panels for circular forms; it covers the forms that standard blind systems cannot reach.</p>"
+      },
+      {
+       "question": "Does the fan pleated open and close?",
+       "answer": "<p>There are movable versions of fan pleats that gather from the centre; however, in most applications the decorative fixed panel is preferred. We can produce both according to your need.</p>"
+      },
+      {
+       "question": "Does it work on a semicircle (arch) window?",
+       "answer": "<p>Yes, arch forms are among our most frequent applications. Production is made by measuring arch height and width.</p>"
+      },
+      {
+       "question": "How should I take the measurement?",
+       "answer": "<p>Diameter for circle, base width and arch height for arch is sufficient. If you share your photo, the production team confirms.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Rundplissee",
+   "slug": "rundplissee",
+   "summary": "Fächer- oder Spezialformen-Plisséelösungen für kreisförmige und halbkreisförmige Fenster.",
+   "meta_title": "Rundplissee | Kreis- und Bogenverglasung",
+   "meta_description": "Rundplissee: fächerförmig gestaltete, nach Form gegossene Maßanfertigungs-Plisséelösungen für kreis- und bogenförmige Fenster.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fächer-Design: Vom Zentrum ausgehende Falten verwandeln das Kreisfenster in einen künstlerischen Blickpunkt.",
+      "Kreisform: Millimetergenaue Formfertigung nach Durchmesser- und Radiusmaß.",
+      "Lichtfilterung: Weiches natürliches Licht aus Bogenfenstern mit halbtransparenten Stoffen.",
+      "Passform für jeden Raum: In Wohnhäusern, Hotels, Restaurants und historischen Gebäuden anwendbar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das runde Plissee-System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das runde Plissee ist ein speziell geformtes System für kreisförmige, halbkreisförmige und bogenförmige Fenster. Es gibt zwei Grundanwendungen: das <strong>Fächer (Sunburst/Fan)</strong>-Plissee, das sich vom Zentrum aus ausbreitet, und das <strong>feste Formpaneel</strong>, das nach der Kreisform geschnitten ist.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim Fächertyp faltet sich der Stoff radial von der Mitte des Kreises zum äußeren Ring; es gibt bewegliche Versionen, die sich vom Mittelpunkt aus öffnen und schließen lassen. Beim festen Formtyp wird der Stoff nach der Kreisgeometrie geformt und bedeckt das Glas vollständig. Beide können an Bogenfenstern (Halbkreise) angewendet werden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Dekorative Lösung:</strong> Das runde Fenster wird mit dem Plissee zu einem architektonischen Blickpunkt.",
+      "<strong>Volle Formabdeckung:</strong> Kein Teil der kreisförmigen Verglasung bleibt unbedeckt.",
+      "<strong>Stoffvielfalt:</strong> Alle Plissee-Stoffe von halbtransparent bis Blackout sind anwendbar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Rund- und Ovalfenster",
+      "Bogige (halbkreisförmige) Oberverglasungen",
+      "Denkmalschutz- und Hotelverglasungen",
+      "Buntglasflächen über Eingangstüren",
+      "Architektonische Gastronomie-Verglasungen"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wird nach Kreisdurchmesser und Tiefe gefertigt. Bei Fächersystemen wird das Mittelprofil, bei Formpaneelen das Randprofil am Glasrahmen befestigt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kann an einem runden Fenster ein Plissee angebracht werden?",
+       "answer": "<p>Ja. Wir fertigen fächerförmig faltende oder fest geformte Plissee-Paneele für Kreisformen; es deckt die Formen ab, die Standardplissee-Systeme nicht erreichen.</p>"
+      },
+      {
+       "question": "Öffnet und schließt sich das Fächerplissee?",
+       "answer": "<p>Es gibt bewegliche Versionen von Fächerplissees, die sich vom Zentrum aus sammeln; bei den meisten Anwendungen wird jedoch das dekorative feste Paneel bevorzugt. Wir können beide nach Bedarf fertigen.</p>"
+      },
+      {
+       "question": "Funktioniert es an einem Halbkreisfenster (Bogen)?",
+       "answer": "<p>Ja, Bogenformen gehören zu unseren häufigsten Anwendungen. Die Fertigung erfolgt durch Messen von Bogenhöhe und -breite.</p>"
+      },
+      {
+       "question": "Wie soll ich das Maß nehmen?",
+       "answer": "<p>Durchmesser für den Kreis, Basisbreite und Bogenhöhe für den Bogen genügen. Wenn Sie Ihr Foto teilen, bestätigt das Produktionsteam.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Rondplisségordijn",
+   "slug": "rondplissegordijn",
+   "summary": "Waaier- of speciale-vorm plissé-oplossingen voor cirkelvormige en halfcirkelvormige ramen.",
+   "meta_title": "Rondplisségordijn | Cirkel- en boogbeglazing",
+   "meta_description": "Rondplissé: waaier-vormige, naar vorm gegoten maatwerk-plissé-oplossingen voor cirkel- en boogvormige ramen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Waaierontwerp: vanuit het centrum uitgaande vouwen maken het cirkelraam een artistiek middelpunt.",
+      "Cirkelvorm: Millimeternauwkeurige vormproductie naar diameter- en radiusmaat.",
+      "Lichtfiltering: Zacht natuurlijk licht uit boograam met halfdoorschijnende stoffen.",
+      "Passend voor elke ruimte: Toepasbaar in woningen, hotels, restaurants en historische gebouwen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het ronde plissé-systeem?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het ronde plissé is een speciaal gevormd systeem voor cirkelvormige, halve-cirkelvormige en boogvormige ramen. Er zijn twee basistoepassingen: het <strong>waaier (sunburst/fan)</strong>-plissé dat zich vanuit het centrum uitspreidt, en het <strong>vaste vormpaneel</strong> dat naar de cirkelvorm is gesneden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij het waaiertype vouwt de stof radiaal van het midden van de cirkel naar de buitenste ring; er zijn bewegende versies die vanaf het middelpunt kunnen open- en dichtgaan. Bij de vaste vorm wordt de stof naar de cirkelgeometrie gevormd en bedekt het glas volledig. Beide kunnen op boograam (halve cirkel) worden toegepast.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Decoratieve oplossing:</strong> Het ronde raam wordt met het gordijn een architectonisch middelpunt.",
+      "<strong>Volledige vormbedekking:</strong> Geen deel van de cirkelvormige beglazing blijft onbedekt.",
+      "<strong>Stofvariatie:</strong> Alle plissé-stoffen van halfdoorschijnend tot blackout zijn toepasbaar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Ronde en cirkelvormige ramen",
+      "Boogvormige (halve cirkel) bovenbeglazing",
+      "Monumenten- en hotelverglas",
+      "Buntglasvlakken boven entreedeuren",
+      "Architectonische horeca-verglas"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wordt geproduceerd op basis van cirkeldiameter en dieptemaat. Bij waaiersystemen wordt het middenschot, bij vormpanelen het randprofiel aan het glasraam bevestigd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kan er een gordijn op een rond raam worden gemonteerd?",
+       "answer": "<p>Ja. Wij produceren waaiergevouwen of vastgevormde plissé-panelen voor cirkelvormen; het dekt de vormen af die standaard plissé-systemen niet bereiken.</p>"
+      },
+      {
+       "question": "Opent en sluit het waaierplissé zich?",
+       "answer": "<p>Er zijn bewegende versies van waaierplissés die vanaf het centrum verzamelen; in de meeste toepassingen heeft echter het decoratieve vaste paneel de voorkeur. Wij kunnen beide naar behoefte produceren.</p>"
+      },
+      {
+       "question": "Werkt het op een halve-cirkelraam (boog)?",
+       "answer": "<p>Ja, boogvormen behoren tot onze meest voorkomende toepassingen. De productie gebeurt door het meten van booghoogte en -breedte.</p>"
+      },
+      {
+       "question": "Hoe moet ik de maat nemen?",
+       "answer": "<p>Diameter voor de cirkel, basisbreedte en booghoogte voor de boog volstaan. Als u uw foto deelt, bevestigt het productieteam.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé rond",
+   "slug": "store-plisse-rond",
+   "summary": "Solutions de store plissé en éventail ou formes spéciales pour fenêtres circulaires et semi-circulaires.",
+   "meta_title": "Store plissé rond | Vitrage circulaire et en arche",
+   "meta_description": "Store plissé rond : solutions sur mesure en éventail, moulées selon la forme pour fenêtres circulaires et en arche.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Design éventail: Les plis rayonnant depuis le centre transforment la fenêtre ronde en point focal artistique.",
+      "Forme circulaire: Fabrication de forme millimétrique selon la mesure du diamètre et du rayon.",
+      "Filtrage de la lumière: Lumière naturelle douce des fenêtres en arc avec les tissus semi-transparents.",
+      "S'adapte à tout espace: Applicable dans les résidences, hôtels, restaurants et bâtiments historiques."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé rond ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé rond est un système spécialement moulé pour les fenêtres circulaires, semi-circulaires et en arc. Il y a deux applications de base : le store plissé <strong>éventail (sunburst/fan)</strong> qui se déploie depuis le centre, et le <strong>panneau de forme fixe</strong> découpé selon la forme circulaire.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans le type éventail, le tissu se plisse radialement du centre du cercle vers l'anneau extérieur ; il existe des versions mobiles qui peuvent s'ouvrir et se fermer depuis le point central. Dans la forme fixe, le tissu est moulé selon la géométrie du cercle et couvre complètement le verre. Les deux peuvent être appliqués sur les fenêtres en arc (demi-cercle).</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Solution décorative :</strong> La fenêtre ronde devient avec le store un point focal architectural.",
+      "<strong>Couverture totale de la forme :</strong> Aucune partie du vitrage circulaire ne reste découverte.",
+      "<strong>Variété de tissus :</strong> Tous les tissus plissés du semi-transparent au blackout sont applicables."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fenêtres rondes et circulaires",
+      "Vitrages supérieurs en arc (demi-cercle)",
+      "Bâtiments historiques et vitrages d'hôtels",
+      "Zones de vitrail au-dessus des portes d'entrée",
+      "Vitrages architecturaux de restaurants et cafés"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fabriqué selon le diamètre du cercle et la cote de profondeur. Dans les systèmes en éventail, le profil central est fixé ; dans les panneaux façonnés, le profil périphérique est fixé au cadre du vitrage.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Peut-on installer un store sur une fenêtre ronde ?",
+       "answer": "<p>Oui. Nous produisons des panneaux plissés en éventail ou moulés fixes pour les formes circulaires ; cela couvre les formes que les systèmes de store standard ne peuvent pas atteindre.</p>"
+      },
+      {
+       "question": "Le store éventail s'ouvre-t-il et se ferme-t-il ?",
+       "answer": "<p>Il existe des versions mobiles des stores éventails qui se rassemblent depuis le centre ; cependant, dans la plupart des applications, le panneau fixe décoratif est préféré. Nous pouvons produire les deux selon vos besoins.</p>"
+      },
+      {
+       "question": "Fonctionne-t-il sur une fenêtre en demi-cercle (arc) ?",
+       "answer": "<p>Oui, les formes en arc font partie de nos applications les plus fréquentes. La production se fait en mesurant la hauteur et la largeur de l'arc.</p>"
+      },
+      {
+       "question": "Comment dois-je prendre la mesure ?",
+       "answer": "<p>Le diamètre pour le cercle, la largeur de base et la hauteur d'arc pour l'arc suffisent. Si vous partagez votre photo, l'équipe de production confirme.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

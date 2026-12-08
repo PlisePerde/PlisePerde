@@ -1,0 +1,471 @@
+{
+ "kind": "usage_area",
+ "group": "geometric",
+ "locales": {
+  "tr": {
+   "title": "Eğimli Pencere Plise Perde",
+   "slug": "egimli-pencere-plise-perde",
+   "summary": "Eğimli pencerede perde sarkmamalı, cam da açılmaya devam etmelidir; kanatla birlikte hareket eden ölçüye özel plise perde bu yüzden uygundur.",
+   "meta_title": "Eğimli Pencere Plise Perde | Ölçüye Özel Uyum",
+   "meta_description": "Eğimli ve çatı pencereleri için ölçüye özel plise perde: cam kanadına delmeden montaj, üçgen ve trapez gibi şekilli camlara uyum, yüksek camlar için motor.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Eğimli Pencerelerde Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli pencerede yerçekimi perdenin aleyhine çalışır. Kumaş cama yaslanmak yerine sarkmaya eğilimlidir; bu yüzden çatı pencereleri çoğu zaman perdesiz ya da yarım kalmış çözümlerle kullanılır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli pencereler çatı katlarında, kış bahçelerinde ve açılı cephelerde bulunur. Standart perde ya camdan uzaklaşır ya da camın açılmasına engel olur. Plise perde cam kanadına monte edilip kanatla birlikte hareket ettiği için camın açısından bağımsız çalışır ve kumaş cama yakın kalır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Eğimli Pencere İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Işığı Yönetmek İçin Gün Işığı ve Yarı Karartma"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli camdan gelen ışık çoğunlukla doğrudan ve yüksektir. Gün ışığı kumaşı aydınlığı korurken parlamayı yumuşatır, yarı karartma sıcak saatlerde ışığı belirgin biçimde azaltır. Yatak odalarında tam karartma (blackout) kumaş gece ve sabah ışığını keser.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cam ile Oda Arasında Hava Katmanı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Petek (hücresel) kumaş camla oda arasında bir hava katmanı oluşturur ve yalıtıma yardımcı olur. Yine de tek başına bir yalıtım çözümü olarak düşünülmemelidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yüksekteki Camlar İçin Motorlu Seçenek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tavan eğiminde yüksekte kalan camlara uzanmak zordur. Motorlu ve uzaktan kumandalı seçenekle perde yerden yönetilir; kablosuz yapıda sarkan ip de bulunmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Eğimli Camlar İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli, üçgen, trapez ya da yuvarlak camlarda ölçü, camın gerçek biçimine göre alınır. Çerçeve ile kanat arasındaki derinliği, kolun açılma yönünü ve camın en dar noktasını not edin. Delmeden (klemmfix) montaj çatı çerçevesine delik açmayı gerektirmez; çift cam arası montaj seçeneği de vardır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli kenarların gerçek uzunluğunu ölçün; alt ve üst kenar farklı uzunlukta olabilir. Pervaz ya da çıkıntı perdenin kapanmasına engel oluyorsa bunu da belirtin. Aynı çatıda farklı boyutlarda pencereler varsa hepsini ayrı ayrı ölçün.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Eğimli pencerede perde kendiliğinden aşağı kayar mı?",
+       "answer": "<p>Perde kanada monte edilir ve kanatla birlikte hareket eder. Doğru ölçü ve montaj, perdenin cama yakın durmasını belirler.</p>"
+      },
+      {
+       "question": "Üçgen ya da yamuk eğimli camlara yapılabilir mi?",
+       "answer": "<p>Evet. Şekilli camlar için özel ölçüyle üretim yapılır; ölçü camın gerçek biçimine göre alınır.</p>"
+      },
+      {
+       "question": "Çatı penceresine delmeden takılabilir mi?",
+       "answer": "<p>Delmeden (klemmfix) montaj seçeneği vardır. Perde cam kanadına takılır.</p>"
+      },
+      {
+       "question": "Ulaşılamayan yükseklikteki cama nasıl kullanılır?",
+       "answer": "<p>Motorlu ve uzaktan kumandalı seçenekle perde yerden yönetilebilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Sloped Window",
+   "slug": "pleated-blind-for-sloped-window",
+   "summary": "On a sloped window, the blind must not sag, and the glass must still open. A made-to-measure pleated blind that moves with the sash fits that need.",
+   "meta_title": "Pleated Blind for Sloped Window | Made-to-Measure Fit",
+   "meta_description": "Made-to-measure pleated blinds for sloped and roof windows: no-drill mounting on the sash, a fit for triangular and trapezoid glass, motor for high windows.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for Sloped Windows?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a sloped window, gravity works against the blind. Instead of resting against the glass, the fabric tends to hang away; that is why roof windows are often left bare or covered with half-finished solutions.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sloped windows are found in attics, winter gardens and angled facades. A standard blind either drifts away from the glass or keeps the window from opening. Because a pleated blind mounts on the sash and moves with it, it works regardless of the angle of the glass, and the fabric stays close to the glass.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Sloped Window?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Light-Filtering and Room-Darkening Fabric to Manage Light"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Light coming through sloped glass is mostly direct and high. Light-filtering fabric keeps the brightness while softening glare, and room-darkening fabric noticeably reduces light in the hot hours. In bedrooms, blackout fabric cuts the light at night and in the morning.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "An Air Layer Between Glass and Room"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honeycomb (cellular) fabric creates an air layer between the glass and the room and helps with insulation. Even so, it should not be thought of as an insulation solution on its own.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Motorized Option for High Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Windows set high on the sloped ceiling are hard to reach. With the motorized, remote-controlled option, the blind is operated from the floor, and in the cordless design there is no hanging cord either.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Sloped Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On sloped, triangular, trapezoid or round windows, the measurement is taken from the real shape of the glass. Note the depth between the frame and the sash, the direction the handle opens and the narrowest point of the glass. No-drill (clip-fix) installation does not require drilling into the roof frame, and there is also an option to mount between double glazing.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Measure the real length of the sloped edges; the bottom and top edges may differ in length. If a sill or a projection keeps the blind from closing, mention this too. If there are windows of different sizes on the same roof, measure each one separately.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does the blind slide down by itself on a sloped window?",
+       "answer": "<p>The blind mounts on the sash and moves with it. Correct measuring and installation determine whether the blind stays close to the glass.</p>"
+      },
+      {
+       "question": "Can it be made for triangular or trapezoid sloped windows?",
+       "answer": "<p>Yes. Custom-measured production is available for shaped windows; the measurement is taken from the real shape of the glass.</p>"
+      },
+      {
+       "question": "Can it be fitted to a roof window without drilling?",
+       "answer": "<p>There is a no-drill (clip-fix) installation option. The blind mounts on the window sash.</p>"
+      },
+      {
+       "question": "How do I operate it on a window at an unreachable height?",
+       "answer": "<p>With the motorized, remote-controlled option, the blind can be operated from the floor.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Schrägfenster",
+   "slug": "plissee-fuer-schraegfenster",
+   "summary": "Am Schrägfenster darf das Plissee nicht durchhängen, und das Fenster muss sich weiter öffnen lassen; ein mit dem Flügel bewegtes Plissee nach Maß leistet das.",
+   "meta_title": "Plissee fürs Schrägfenster | Passend nach Maß",
+   "meta_description": "Plissee nach Maß für Schräg- und Dachfenster: Montage ohne Bohren am Flügel, passend für Dreiecks- und Trapezfenster, Motor für hohe Fenster.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee am Schrägfenster geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An einem Schrägfenster arbeitet die Schwerkraft gegen den Vorhang. Das Gewebe neigt dazu durchzuhängen, statt am Glas anzuliegen; deshalb bleiben Dachfenster oft ohne Vorhang oder mit halben Lösungen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Schrägfenster gibt es im Dachgeschoss, im Wintergarten und an abgewinkelten Fassaden. Ein Standardvorhang entfernt sich entweder vom Glas oder verhindert, dass sich das Fenster öffnen lässt. Da das Plissee am Fensterflügel befestigt ist und sich mit dem Flügel bewegt, arbeitet es unabhängig vom Winkel des Fensters, und das Gewebe bleibt dicht am Glas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Schrägfenster?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tageslicht und Verdunkelung (Dimout) zur Lichtlenkung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Licht, das durch ein Schrägfenster kommt, ist meist direkt und hoch. Ein Tageslichtgewebe erhält die Helligkeit und mildert die Blendung, ein Gewebe mit Verdunkelung (Dimout) verringert das Licht in den heißen Stunden deutlich. In Schlafzimmern hält ein Blackout-Gewebe mit vollständiger Verdunkelung das Licht der Nacht und des Morgens ab.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Luftschicht zwischen Glas und Raum"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wabenstoff bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung. Dennoch sollte er nicht als alleinige Dämmlösung betrachtet werden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Motorisierte Variante für hohe Fenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fenster, die in der Dachschräge hoch sitzen, sind schwer zu erreichen. Mit der motorisierten Variante mit Fernbedienung wird das Plissee vom Boden aus bedient; beim kabellosen System gibt es auch keine herabhängende Schnur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Schrägfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei schrägen, dreieckigen, trapezförmigen oder runden Fenstern wird das Maß nach der tatsächlichen Form des Fensters genommen. Notieren Sie die Tiefe zwischen Rahmen und Flügel, die Öffnungsrichtung des Griffs und die engste Stelle des Fensters. Die Montage ohne Bohren (Klemmfix) erfordert keine Löcher im Dachrahmen; auch die Montage zwischen den Scheiben ist möglich.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Messen Sie die tatsächliche Länge der schrägen Kanten; untere und obere Kante können unterschiedlich lang sein. Behindern Laibung oder Vorsprung das Schließen des Plissees, geben Sie das ebenfalls an. Hat ein Dach unterschiedlich große Fenster, messen Sie alle einzeln.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Rutscht das Plissee am Schrägfenster von selbst nach unten?",
+       "answer": "<p>Das Plissee wird am Flügel befestigt und bewegt sich mit dem Flügel. Dass es dicht am Glas bleibt, hängt von richtigem Aufmaß und richtiger Montage ab.</p>"
+      },
+      {
+       "question": "Ist es auch für dreieckige oder trapezförmige Schrägfenster möglich?",
+       "answer": "<p>Ja. Für Sonderformen wird nach Sondermaß gefertigt; das Maß wird nach der tatsächlichen Form des Fensters genommen.</p>"
+      },
+      {
+       "question": "Lässt es sich ohne Bohren am Dachfenster anbringen?",
+       "answer": "<p>Es gibt die Klemmfix-Montage ohne Bohren. Das Plissee wird am Fensterflügel befestigt.</p>"
+      },
+      {
+       "question": "Wie bediene ich ein Fenster in unerreichbarer Höhe?",
+       "answer": "<p>Mit der motorisierten Variante mit Fernbedienung lässt sich das Plissee vom Boden aus bedienen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour fenêtre inclinée",
+   "slug": "store-plisse-pour-fenetre-inclinee",
+   "summary": "Sur une fenêtre inclinée, le store ne doit pas pendre et la vitre doit rester ouvrable. Le store plissé sur mesure, qui suit l’ouvrant, y répond.",
+   "meta_title": "Store plissé fenêtre inclinée | Sur mesure",
+   "meta_description": "Store plissé sur mesure pour fenêtres inclinées et de toit : montage sans perçage sur l’ouvrant, vitres triangulaires, trapézoïdales, moteur pour vitres hautes.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une fenêtre inclinée ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une fenêtre inclinée, la gravité joue contre le store. Le tissu tend à pendre au lieu de s’appuyer sur la vitre : c’est pourquoi les fenêtres de toit restent souvent sans store ou avec des solutions bancales.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les fenêtres inclinées se trouvent sous les combles, dans les vérandas et sur les façades à angle. Un store standard s’écarte de la vitre ou empêche son ouverture. Le store plissé se fixant sur l’ouvrant et suivant son mouvement, il fonctionne indépendamment de l’angle de la vitre et le tissu reste près de la vitre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une fenêtre inclinée ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tamisant et semi-occultant pour gérer la lumière"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La lumière venue d’une vitre inclinée est le plus souvent directe et haute. Un tissu tamisant garde la clarté tout en adoucissant l’éblouissement, le semi-occultant réduit nettement la lumière aux heures chaudes. Dans les chambres, un tissu blackout coupe la lumière de la nuit et du matin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Une couche d’air entre la vitre et la pièce"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu nid d’abeille (alvéolaire) crée une couche d’air entre la vitre et la pièce et contribue à l’isolation. Il ne faut toutefois pas le considérer à lui seul comme une solution d’isolation.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Option motorisée pour les vitres en hauteur"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans un plafond incliné, atteindre les vitres placées en hauteur est difficile. Avec l’option motorisée et télécommandée, le store se commande depuis le sol, et le système sans fil n’a aucun cordon pendant.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres inclinées"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les vitres inclinées, triangulaires, trapézoïdales ou rondes, la mesure se prend d’après la forme réelle de la vitre. Notez la profondeur entre le cadre et l’ouvrant, le sens d’ouverture de la poignée et le point le plus étroit de la vitre. Le montage sans perçage (Klemmfix) n’exige pas de percer le cadre du toit, et l’option de montage entre double vitrage existe aussi.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mesurez la longueur réelle des bords inclinés : les bords haut et bas peuvent avoir des longueurs différentes. Si un habillage ou une saillie gêne la fermeture du store, signalez-le aussi. Si un même toit comporte des fenêtres de tailles différentes, mesurez-les toutes séparément.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Le store glisse-t-il tout seul vers le bas sur une fenêtre inclinée ?",
+       "answer": "<p>Le store se fixe sur l’ouvrant et suit son mouvement. Une mesure et une pose correctes déterminent qu’il reste près de la vitre.</p>"
+      },
+      {
+       "question": "Peut-on en poser sur des vitres inclinées triangulaires ou trapézoïdales ?",
+       "answer": "<p>Oui. Pour les vitres de forme, la fabrication se fait sur mesure, et la mesure se prend d’après la forme réelle de la vitre.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer une fenêtre de toit ?",
+       "answer": "<p>Le montage sans perçage (Klemmfix) existe. Le store se fixe sur l’ouvrant.</p>"
+      },
+      {
+       "question": "Comment l’utiliser sur une vitre inaccessible en hauteur ?",
+       "answer": "<p>Avec l’option motorisée et télécommandée, le store peut se commander depuis le sol.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Schuin Raam",
+   "slug": "plissegordijn-voor-schuin-raam",
+   "summary": "Bij een schuin raam mag het gordijn niet hangen en moet het raam kunnen blijven openen; een plisségordijn op maat dat met de vleugel meebeweegt, voldoet daaraan.",
+   "meta_title": "Plisségordijn voor schuin raam | Op maat",
+   "meta_description": "Plisségordijn op maat voor schuine en dakramen: montage op de raamvleugel zonder boren, ook voor driehoekige en trapeziumramen, motor voor hoge ramen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor schuine ramen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een schuin raam werkt de zwaartekracht tegen het gordijn. De stof hangt liever dan dat ze tegen het glas rust; daarom blijven dakramen vaak zonder gordijn of met halve oplossingen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Schuine ramen vindt u op zolders, in wintertuinen en in hellende gevels. Een standaardgordijn komt van het glas af te staan of belemmert het openen van het raam. Omdat een plisségordijn op de raamvleugel wordt gemonteerd en met de vleugel meebeweegt, werkt het los van de hoek van het raam en blijft de stof dicht bij het glas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een schuin raam?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lichtfilterende en verduisterende stof om het licht te sturen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het licht door een schuin raam is meestal direct en hoog. Lichtfilterende stof behoudt het licht en verzacht de schittering; verduisterende stof (dimout) vermindert het licht in de warme uren merkbaar. In slaapkamers houdt blackout-stof het licht 's nachts en 's ochtends tegen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Luchtlaag tussen glas en kamer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honingraatstof (cellenstructuur) vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie. Toch moet het niet als enige isolatieoplossing worden gezien.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gemotoriseerde uitvoering voor hooggelegen ramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ramen die hoog in de dakhelling zitten, zijn moeilijk te bereiken. Met de gemotoriseerde uitvoering met afstandsbediening bedient u het gordijn vanaf de vloer; bij het koordloze systeem is er ook geen hangend koord.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor schuine ramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij schuine, driehoekige, trapeziumvormige of ronde ramen wordt de maat genomen naar de werkelijke vorm van het raam. Noteer de diepte tussen kozijn en vleugel, de openingsrichting van de greep en het smalste punt van het raam. Montage zonder boren (klemmfix) vergt geen gaten in het dakkozijn; er is ook een montageoptie tussen dubbel glas.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Meet de werkelijke lengte van de schuine randen op; de onder- en bovenrand kunnen verschillende lengtes hebben. Geef ook aan als een lijst of uitsteeksel het sluiten van het gordijn belemmert. Zitten er in hetzelfde dak ramen van verschillende afmetingen, meet ze dan allemaal apart op.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Schuift het gordijn bij een schuin raam vanzelf omlaag?",
+       "answer": "<p>Het gordijn wordt op de vleugel gemonteerd en beweegt met de vleugel mee. Een juiste maat en montage bepalen of het gordijn dicht bij het glas blijft.</p>"
+      },
+      {
+       "question": "Kan het ook op driehoekige of scheve schuine ramen?",
+       "answer": "<p>Ja. Voor gevormde ramen wordt op maat geproduceerd; de maat wordt genomen naar de werkelijke vorm van het raam.</p>"
+      },
+      {
+       "question": "Kan het zonder boren op een dakraam worden bevestigd?",
+       "answer": "<p>Er is een montageoptie zonder boren (klemmfix). Het gordijn wordt op de raamvleugel bevestigd.</p>"
+      },
+      {
+       "question": "Hoe gebruik ik het bij een raam dat onbereikbaar hoog zit?",
+       "answer": "<p>Met de gemotoriseerde uitvoering met afstandsbediening kan het gordijn vanaf de vloer worden bediend.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

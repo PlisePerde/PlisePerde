@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'price_min' => 'Laagste Prijs',
+    'price_max' => 'Hoogste Prijs',
+    'price_min_range' => 'Schuifregelaar voor de laagste prijs',
+    'price_max_range' => 'Schuifregelaar voor de hoogste prijs',
+    'decrease' => 'Verlagen',
+    'increase' => 'Verhogen',
+    'date_hint' => 'Kies een datum.',
+    'date_range_hint' => 'De datum moet tussen :min en :max liggen.',
+    'drop_hint' => 'Sleep bestanden hierheen of kies ze.',
+    'choose_files' => 'Bestanden Kiezen',
+    'accepted_types' => 'Toegestane typen: :types',
+    'limits' => 'Maximaal :size per bestand, hoogstens :count bestanden',
+    'file_list' => 'Gekozen Bestanden',
+    'remove_file' => ':name Verwijderen',
+    'upload_progress' => 'Uploadvoortgang van :name',
+    'uploaded' => 'Geüpload',
+    'too_large' => ':name mag hoogstens :size zijn.',
+    'wrong_type' => ':name heeft geen toegestaan type.',
+    'too_many' => 'U kunt hoogstens :count bestanden toevoegen.',
+    'no_results' => 'Geen resultaten gevonden.',
+    'loading_results' => 'Resultaten worden geladen.',
+    'results_count' => ':count resultaten beschikbaar.',
+    'toggle_options' => 'Opties Openen',
+    'address_search' => 'Adres Zoeken',
+    'address_province' => 'Provincie',
+    'address_district' => 'Wijk',
+    'address_street' => 'Straat en Gebouw',
+    'address_postal' => 'Postcode',
+    'address_hint' => 'Begin met typen; een suggestie kiezen vult de velden in.',
+    'place_search' => 'District zoeken',
+    'place_search_hint' => 'Typ een district of provincie; een resultaat vult beide lijsten.',
+];

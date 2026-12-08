@@ -1,0 +1,456 @@
+{
+    "category": "duet-plise-perde",
+    "kind": "catalog",
+    "locales": {
+        "tr": {
+            "title": "Düet Perde Katalog",
+            "slug": "duet-perde-katalog",
+            "summary": "Düet perde nedir, iki katmanı nasıl çalışır ve nasıl seçilir? Kombinasyonları ve seçim ipuçlarını bu sayfada bulun.",
+            "meta_title": "Düet Perde Katalog: Seçim Rehberi",
+            "meta_description": "İki kumaş katmanını tek sistemde birleştiren düet perdenin nasıl çalıştığını, kombinasyonlarını ve doğru seçim için gerekenleri öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Düet Perde Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Düet perde, iki kumaş katmanını tek sistemde birleştirir. Katmanlar birbirinden bağımsız açılıp kapanır. Gündüz ışığı yumuşatan bir katmanı, gece ise daha kapalı bir katmanı kullanabilirsiniz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Gündüz ve gece için ayrı perde takmak istemeyenlere uygundur. Tek sistem sayesinde pencere önü sade ve düzenli görünür. Kombinasyonu o anki ihtiyacınıza göre değiştirebilirsiniz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel üretildiği için ölçüyü sipariş sırasında kendiniz girersiniz; ölçü rehberi sitede vardır ve hizmet bölgelerinde keşif randevusu ücretsizdir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kumaş ve Işık Seçenekleri"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tül ve blackout: Gündüz tül ile yumuşak ışık, gece blackout ile tam karanlık sağlar.",
+                        "Tül ve güneşlik: Gün boyunca iki farklı ışık seviyesi arasında geçiş yapmanıza olanak tanır.",
+                        "Honeycomb: Petek hücreli kumaş, ışık kontrolüne ek olarak ısı ve ses yalıtımına yardımcı olabilir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Doğru Seçimi Yapmak İçin"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Hangi oda için seçiyorsunuz? Yatak odalarında tül ve blackout, oturma odalarında tül ve güneşlik düşünülebilir.",
+                        "Işık ihtiyacınız gün içinde değişiyor mu? Değişiyorsa iki katmanlı yapı size esneklik sağlar.",
+                        "Yalıtım beklentiniz var mı? Varsa honeycomb kombinasyonunu değerlendirin.",
+                        "Nasıl kontrol etmek istersiniz? Zincirli ve motorlu seçenekler sunulur; motorlu için kumanda tercihi sipariş sırasında yapılır."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Rengi Nasıl Karar Verirsiniz?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ekran renkleri, bulunduğunuz mekânın ışığına göre farklı görünebilir. Kumaş numunesi isteyerek rengi kendi ışığınızda görebilirsiniz. Numune istemek, sipariş vermenizi gerektirmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Düet perde iki perdenin yerini alır mı?",
+                            "answer": "<p>Evet. Tül ve karartma gibi iki katman tek sistemde yer aldığı için ayrı ayrı perde takmanız gerekmez.</p>"
+                        },
+                        {
+                            "question": "Katmanlar bağımsız mı çalışır?",
+                            "answer": "<p>Evet. Her katman ayrı açılıp kapanır; böylece o anki ihtiyacınıza göre kombinasyonu değiştirebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Hangi kombinasyonu seçmeliyim?",
+                            "answer": "<p>Tam karanlık istiyorsanız tül ve blackout, farklı ışık seviyeleri istiyorsanız tül ve güneşlik uygundur. Yalıtım önceliğinizse honeycomb kombinasyonuna bakın.</p>"
+                        },
+                        {
+                            "question": "Kumaş numunesi isteyebilir miyim?",
+                            "answer": "<p>Evet, numuneyi sepete ekleyerek istersiniz. Numune istemek, sipariş vermenizi gerektirmez.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Duette Blind Catalogue",
+            "slug": "duette-blind-catalogue",
+            "summary": "What is a duette blind, how do its two layers work and how do you choose one? Find combinations and tips on this page.",
+            "meta_title": "Duette Blind Catalog: Buying Guide",
+            "meta_description": "Learn how duette blinds that combine two fabric layers in one system work, what combinations exist, and what you need to choose the right one.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is a Duette Blind?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A duette blind combines two fabric layers in a single system. The layers open and close independently of each other. You can use one layer that softens daylight, and a more opaque one at night.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>It suits those who do not want to hang separate blinds for day and night. Thanks to the single system, the window stays clean and tidy. You can change the combination to suit your needs at any moment.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because every blind is made to measure, you enter the size yourself when you order; a measuring guide is available on the site, and the survey appointment is free in our service areas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fabric and Light Options"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Sheer and blackout: Soft light with the sheer by day, full darkness with the blackout at night.",
+                        "Sheer and sunscreen: Lets you switch between two different light levels throughout the day.",
+                        "Honeycomb: Cellular fabric can help with heat and sound insulation in addition to light control."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choosing the Right One"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Which room are you choosing for? You might consider sheer and blackout for bedrooms, and sheer and sunscreen for living rooms.",
+                        "Does your light need change during the day? If so, a two-layer structure gives you flexibility.",
+                        "Do you have insulation expectations? If so, consider the honeycomb combination.",
+                        "How do you want to operate it? Chain and motorized options are offered; for motorized, you choose the remote control when you order."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Decide on a Color?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Colors on a screen can look different in the light of your own space. By requesting a fabric sample, you can see the color in your own light. Requesting a sample does not obligate you to place an order.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Does a duette blind replace two blinds?",
+                            "answer": "<p>Yes. Because two layers, such as sheer and blackout, come in a single system, you do not need to hang separate blinds.</p>"
+                        },
+                        {
+                            "question": "Do the layers work independently?",
+                            "answer": "<p>Yes. Each layer opens and closes separately, so you can change the combination to suit your needs at any moment.</p>"
+                        },
+                        {
+                            "question": "Which combination should I choose?",
+                            "answer": "<p>If you want full darkness, sheer and blackout suit you; if you want different light levels, sheer and sunscreen suit you. If insulation is your priority, look at the honeycomb combination.</p>"
+                        },
+                        {
+                            "question": "Can I request a fabric sample?",
+                            "answer": "<p>Yes, you request a sample by adding it to your cart. Requesting a sample does not obligate you to place an order.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Duette-Plissee-Katalog",
+            "slug": "duette-plissee-katalog",
+            "summary": "Was ist ein Duette-Plissee, wie funktionieren die zwei Lagen und wie wählen Sie es aus? Kombinationen und Tipps finden Sie auf dieser Seite.",
+            "meta_title": "Duette-Plissee-Katalog: Auswahlhilfe",
+            "meta_description": "Erfahren Sie, wie ein Duette-Plissee zwei Stofflagen in einem System vereint, welche Kombinationen es gibt und was Sie für die richtige Wahl brauchen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist ein Duette-Plissee?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Duette-Plissee vereint zwei Stofflagen in einem System. Die Lagen lassen sich unabhängig voneinander öffnen und schließen. Tagsüber können Sie eine Lage nutzen, die das Licht weicher macht, nachts eine geschlossenere.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Es eignet sich für alle, die für Tag und Nacht nicht zwei getrennte Vorhänge anbringen möchten. Dank des einen Systems wirkt der Fensterbereich schlicht und aufgeräumt. Die Kombination können Sie je nach aktuellem Bedarf ändern.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da die Ware nach Maß gefertigt wird, geben Sie das Maß bei der Bestellung selbst ein; eine Messanleitung finden Sie auf der Website, und in den Servicegebieten ist der Aufmaßtermin kostenlos.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stoff- und Lichtoptionen"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Transparent und verdunkelnd: Tagsüber sorgt die transparente Lage für weiches Licht, nachts die verdunkelnde für völlige Dunkelheit.",
+                        "Transparent und Sonnenschutz: Ermöglicht den Wechsel zwischen zwei verschiedenen Lichtstufen im Laufe des Tages.",
+                        "Wabenstoff: Der Stoff mit wabenförmigen Kammern kann zusätzlich zur Lichtkontrolle die Wärme- und Schalldämmung unterstützen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Für die richtige Wahl"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Für welchen Raum wählen Sie aus? In Schlafzimmern bietet sich transparent und verdunkelnd an, in Wohnzimmern transparent und Sonnenschutz.",
+                        "Ändert sich Ihr Lichtbedarf im Laufe des Tages? Wenn ja, bietet Ihnen der zweilagige Aufbau Flexibilität.",
+                        "Haben Sie Erwartungen an die Dämmung? Wenn ja, prüfen Sie die Wabenstoff-Kombination.",
+                        "Wie möchten Sie das Plissee bedienen? Angeboten werden Kettenzug und motorisierte Antriebe; bei der motorisierten Variante wählen Sie die Fernbedienung bei der Bestellung aus."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie entscheiden Sie sich für eine Farbe?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Bildschirmfarben können je nach Licht in Ihren Räumen anders wirken. Mit einem Stoffmuster sehen Sie die Farbe in Ihrem eigenen Licht. Ein Muster anzufordern, verpflichtet Sie nicht zu einer Bestellung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Ersetzt ein Duette-Plissee zwei Vorhänge?",
+                            "answer": "<p>Ja. Da zwei Lagen wie transparent und verdunkelnd in einem System vereint sind, müssen Sie nicht zwei getrennte Vorhänge anbringen.</p>"
+                        },
+                        {
+                            "question": "Arbeiten die Lagen unabhängig voneinander?",
+                            "answer": "<p>Ja. Jede Lage lässt sich einzeln öffnen und schließen; so können Sie die Kombination je nach aktuellem Bedarf ändern.</p>"
+                        },
+                        {
+                            "question": "Welche Kombination sollte ich wählen?",
+                            "answer": "<p>Wünschen Sie völlige Dunkelheit, passt transparent und verdunkelnd; für unterschiedliche Lichtstufen eignet sich transparent und Sonnenschutz. Steht die Dämmung im Vordergrund, schauen Sie sich die Wabenstoff-Kombination an.</p>"
+                        },
+                        {
+                            "question": "Kann ich ein Stoffmuster anfordern?",
+                            "answer": "<p>Ja, Sie legen das Muster in den Warenkorb. Ein Muster anzufordern, verpflichtet Sie nicht zu einer Bestellung.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Duette-plisségordijn-catalogus",
+            "slug": "duette-plissegordijn-catalogus",
+            "summary": "Wat is een duettegordijn, hoe werken de twee lagen en hoe kiest u? Combinaties en keuzetips vindt u op deze pagina.",
+            "meta_title": "Duette-plisségordijn-catalogus: keuzegids",
+            "meta_description": "Lees hoe een duettegordijn met twee stoflagen in één systeem werkt, welke combinaties er zijn en waarop u let om de juiste keuze te maken.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is een duettegordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een duettegordijn combineert twee stoflagen in één systeem. De lagen openen en sluiten onafhankelijk van elkaar. Overdag kunt u een laag gebruiken die het licht verzacht, 's nachts een meer gesloten laag.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het is geschikt voor wie niet aparte gordijnen voor dag en nacht wil ophangen. Dankzij het ene systeem ziet de vensterbank er rustig en ordelijk uit. U kunt de combinatie aanpassen aan wat u op dat moment nodig hebt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat de producten op maat worden gemaakt, voert u de maten zelf in bij het bestellen; de meetgids staat op de site en in de servicegebieden is een gratis afspraak om de maten op te nemen mogelijk.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stof- en lichtopties"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Transparant en verduisterend: transparant zorgt overdag voor zacht licht, verduisterend 's nachts voor volledige duisternis.",
+                        "Transparant en zonwerend: laat u overdag schakelen tussen twee lichtniveaus.",
+                        "Honingraat: de stof met cellen kan, naast lichtregeling, helpen bij warmte- en geluidsisolatie."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarop let u bij de keuze?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Voor welke kamer kiest u? In slaapkamers kunt u transparant en verduisterend overwegen, in woonkamers transparant en zonwerend.",
+                        "Verandert uw lichtbehoefte in de loop van de dag? Zo ja, dan geeft de constructie met twee lagen u flexibiliteit.",
+                        "Verwacht u isolatie? Zo ja, overweeg dan de honingraatcombinatie.",
+                        "Hoe wilt u het gordijn bedienen? Er zijn bediening met ketting en motorisch; bij de motorische optie kiest u de afstandsbediening tijdens het bestellen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe bepaalt u de kleur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Schermkleuren kunnen er anders uitzien, afhankelijk van het licht in uw ruimte. Met een stofstaal ziet u de kleur in uw eigen licht. Een staal aanvragen betekent niet dat u iets hoeft te bestellen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Vervangt een duettegordijn twee gordijnen?",
+                            "answer": "<p>Ja. Omdat twee lagen, zoals transparant en verduisterend, in één systeem zitten, hoeft u geen aparte gordijnen op te hangen.</p>"
+                        },
+                        {
+                            "question": "Werken de lagen onafhankelijk van elkaar?",
+                            "answer": "<p>Ja. Elke laag opent en sluit afzonderlijk, zodat u de combinatie kunt aanpassen aan wat u op dat moment nodig hebt.</p>"
+                        },
+                        {
+                            "question": "Welke combinatie moet ik kiezen?",
+                            "answer": "<p>Wilt u volledige duisternis, dan past transparant met verduisterend; wilt u verschillende lichtniveaus, dan transparant met zonwerend. Staat isolatie voorop, kijk dan naar de honingraatcombinatie.</p>"
+                        },
+                        {
+                            "question": "Kan ik een stofstaal aanvragen?",
+                            "answer": "<p>Ja, u vraagt het staal aan door het aan de winkelwagen toe te voegen. Een staal aanvragen betekent niet dat u iets hoeft te bestellen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Catalogue de stores plissés duo",
+            "slug": "catalogue-de-stores-plisses-duo",
+            "summary": "Qu’est-ce qu’un store plissé duo, comment fonctionnent ses deux couches et comment le choisir ? Combinaisons et conseils sont sur cette page.",
+            "meta_title": "Catalogue de stores plissés duo : guide de choix",
+            "meta_description": "Découvrez le fonctionnement du store plissé duo, qui réunit deux couches de tissu dans un seul système, ses combinaisons et les critères de choix.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce qu’un store plissé duo ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le store plissé duo réunit deux couches de tissu dans un seul système. Les couches s’ouvrent et se ferment indépendamment l’une de l’autre. Vous pouvez utiliser une couche qui adoucit la lumière le jour, et une couche plus opaque la nuit.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Il convient à ceux qui ne veulent pas poser des rideaux distincts pour le jour et pour la nuit. Grâce à ce système unique, l’encadrement de la fenêtre reste sobre et ordonné. Vous pouvez changer la combinaison selon vos besoins du moment.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sur mesure, vos dimensions se saisissent vous-même à la commande. Le guide de mesure est disponible sur le site, et la visite de relevé est gratuite dans les zones de service.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Tissus et options de lumière"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Voile et occultant : le voile donne une lumière douce le jour, l’occultant une obscurité totale la nuit.",
+                        "Voile et pare-soleil : permet de passer d’un niveau de lumière à un autre au cours de la journée.",
+                        "Nid d’abeille : le tissu alvéolé peut contribuer à l’isolation thermique et phonique, en plus du contrôle de la lumière."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pour bien choisir"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pour quelle pièce choisissez-vous ? Pour les chambres, pensez au voile et à l’occultant, pour les salons, au voile et au pare-soleil.",
+                        "Vos besoins en lumière changent-ils au cours de la journée ? Si oui, la structure à deux couches vous offre de la souplesse.",
+                        "Avez-vous des attentes en matière d’isolation ? Si oui, envisagez la combinaison nid d’abeille.",
+                        "Comment souhaitez-vous le manœuvrer ? Des options à chaînette et motorisées sont proposées, pour la motorisation, le choix de la télécommande se fait à la commande."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment choisir la couleur ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les couleurs à l’écran peuvent paraître différentes selon la lumière de votre pièce. En demandant un échantillon de tissu, vous voyez la couleur sous votre propre lumière. Demander un échantillon n’oblige pas à passer commande.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Le store duo remplace-t-il deux rideaux ?",
+                            "answer": "<p>Oui. Comme deux couches, par exemple un voile et un occultant, se trouvent dans un seul système, vous n’avez pas besoin de poser des rideaux séparés.</p>"
+                        },
+                        {
+                            "question": "Les couches fonctionnent-elles indépendamment ?",
+                            "answer": "<p>Oui. Chaque couche s’ouvre et se ferme séparément, vous pouvez ainsi changer la combinaison selon vos besoins du moment.</p>"
+                        },
+                        {
+                            "question": "Quelle combinaison dois-je choisir ?",
+                            "answer": "<p>Pour une obscurité totale, choisissez voile et occultant, pour plusieurs niveaux de lumière, voile et pare-soleil. Si l’isolation est votre priorité, regardez la combinaison nid d’abeille.</p>"
+                        },
+                        {
+                            "question": "Puis-je demander un échantillon de tissu ?",
+                            "answer": "<p>Oui, vous l’ajoutez au panier pour le demander. Demander un échantillon n’oblige pas à passer commande.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

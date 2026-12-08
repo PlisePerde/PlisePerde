@@ -1,0 +1,365 @@
+{
+ "kind": "service_offering_hub",
+ "locales": {
+  "tr": {
+   "title": "Hizmetlerimiz",
+   "slug": "hizmetlerimiz",
+   "summary": "Numuneden montaja, keşiften toplu üretime: ölçüye özel plise perde sürecinin her adımında yanınızdasınız.",
+   "meta_title": "Hizmetlerimiz | Seçimden Montaja Destek",
+   "meta_description": "Kumaş numunesi, keşif, ölçü alma desteği, montaj ve proje üretimi: ölçüye özel plise perde için hangi hizmetle başlayacağınızı öğrenin.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hizmetler Birbirini Tamamlar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde ölçüye özel üretildiği için karar süreci birkaç adımdan oluşur. Önce kumaşı görür, sonra pencerenizi ölçer, siparişi verir ve perdeyi taktırırsınız. Her adım için ayrı bir hizmet vardır ve hepsini kullanmanız gerekmez.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hizmetlerin bir kısmı <strong>hizmet bölgelerimizde</strong> ekip tarafından, bir kısmı her adrese kargo ve rehberle sunulur. Sayfaların yan panelinde sizin için geçerli kapsamı görebilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hangisinden Başlamalı?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Kumaştan emin değilseniz numuneyle başlayın; doku, renk ve ışık geçirgenliği kendi pencerenizin ışığında görülür.",
+      "Model, kumaş ve montaj şekli konusunda yönlendirme istiyorsanız keşif randevusu alın.",
+      "Ölçüyü kendiniz alacaksanız ölçü rehberine, ekibin almasını istiyorsanız yerinde ölçüme bakın.",
+      "Birden çok pencere ya da bir işletme söz konusuysa proje ve toplu üretim sayfasından satış ekibiyle görüşün."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sipariş ve Montaj Aşaması"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Siparişte hizmet adımında ölçü alma ve montaj seçeneklerini belirlersiniz. Hizmet bölgeleri dışındaki adreslere ürün kargoyla gönderilir. Plise perde cam kanadına delmeden montaj edildiği için kurulumu rehberle kendiniz de yapabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Hizmetlerin hepsini kullanmak zorunda mıyım?",
+       "answer": "<p>Hayır. Her hizmet bağımsızdır; ihtiyacınız olanı seçersiniz. Örneğin yalnız numune isteyip sonrasında karar verebilirsiniz.</p>"
+      },
+      {
+       "question": "Hizmet bölgem dışındaysam ne olur?",
+       "answer": "<p>Ürün kargoyla gelir. Ölçü rehberi ve WhatsApp yazışmasıyla ölçü ve montaj konusunda destek alırsınız.</p>"
+      },
+      {
+       "question": "Hizmetlerin bedeli var mı?",
+       "answer": "<p>Bedel durumu hizmete göre değişir ve ilgili sayfanın yan panelinde güncel olarak görünür. Keşif randevusu ücretsizdir.</p>"
+      },
+      {
+       "question": "Hangi hizmetten başlamalıyım?",
+       "answer": "<p>Kumaşı görmek istiyorsanız numuneyle, yönlendirme istiyorsanız keşifle başlayabilirsiniz. Ölçüyü bildiğinizde doğrudan sipariş de verebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Our Services",
+   "slug": "services",
+   "summary": "From fabric samples to installation, from on-site surveys to bulk production, we support you at every step of made-to-measure pleated blinds.",
+   "meta_title": "Our Services | Support from Choice to Install",
+   "meta_description": "Fabric sample, survey, measurement support, installation and project production: find out which service to start with for made-to-measure pleated blinds.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Our Services Complement One Another"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because pleated blinds are made to measure, choosing them takes a few steps. You first see the fabric, then measure your window, place the order and have the blind installed. There is a separate service for each step, and you do not need to use all of them.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Some services are delivered by our team in our <strong>service regions</strong>, while others reach every address through shipping and a guide. You can see the scope that applies to you in the side panel of each page.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which One Should You Start With?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "If you are unsure about the fabric, start with a sample; the texture, color and light transmission show up in the light of your own window.",
+      "If you would like guidance on the model, fabric and installation method, book a survey appointment.",
+      "If you will take the measurements yourself, see the measuring guide; if you would like our team to take them, look at on-site measuring.",
+      "If you have several windows or a business, talk to the sales team through the project and bulk production page."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ordering and Installation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the service step of your order, you choose your measuring and installation options. Products are shipped by cargo to addresses outside the service regions. Because pleated blinds are installed on the window sash without drilling, you can also install them yourself with the guide.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Do I have to use all of the services?",
+       "answer": "<p>No. Each service stands on its own, and you choose the ones you need. For example, you can request only a sample and decide afterward.</p>"
+      },
+      {
+       "question": "What happens if I am outside the service regions?",
+       "answer": "<p>Your product arrives by cargo. You get help with measuring and installation through the measuring guide and WhatsApp messaging.</p>"
+      },
+      {
+       "question": "Do the services have a fee?",
+       "answer": "<p>Whether a fee applies depends on the service and is always shown up to date in the side panel of the relevant page. The survey appointment is free.</p>"
+      },
+      {
+       "question": "Which service should I start with?",
+       "answer": "<p>If you want to see the fabric, start with a sample; if you would like guidance, start with a survey. Once you know your measurements, you can also order directly.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Unsere Leistungen",
+   "slug": "leistungen",
+   "summary": "Vom Stoffmuster bis zur Montage, von der Beratung bis zur Serienproduktion: Wir begleiten Sie bei jedem Schritt zum maßgefertigten Plissee.",
+   "meta_title": "Unsere Leistungen | Hilfe von der Wahl bis zur Montage",
+   "meta_description": "Stoffmuster, Beratung, Messhilfe, Montage und Projektfertigung: Erfahren Sie, mit welcher Leistung Sie bei Ihrem maßgefertigten Plissee am besten beginnen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Die Leistungen ergänzen sich"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da ein Plissee maßgefertigt wird, besteht die Entscheidung aus mehreren Schritten. Zuerst sehen Sie den Stoff, dann messen Sie Ihr Fenster, bestellen und lassen das Plissee anbringen. Für jeden Schritt gibt es eine eigene Leistung, und Sie müssen nicht alle nutzen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Teil der Leistungen wird in unseren <strong>Servicegebieten</strong> vom Team erbracht, ein Teil steht mit Versand und Anleitung für jede Adresse bereit. Den für Sie geltenden Umfang sehen Sie im Seitenbereich der jeweiligen Seite.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Womit sollte ich beginnen?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wenn Sie beim Stoff unsicher sind, beginnen Sie mit dem Stoffmuster: Struktur, Farbe und Lichtdurchlässigkeit sehen Sie im Licht Ihres eigenen Fensters.",
+      "Wenn Sie Orientierung bei Modell, Stoff und Montageart wünschen, vereinbaren Sie eine Beratung vor Ort.",
+      "Wenn Sie selbst messen möchten, nutzen Sie die Messanleitung; soll das Team messen, wählen Sie das Aufmaß vor Ort.",
+      "Bei mehreren Fenstern oder einem Gewerbeobjekt sprechen Sie über die Seite zu Projekt- und Serienproduktion mit dem Vertriebsteam."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bestellung und Montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Bestellschritt „Leistungen“ legen Sie Messhilfe und Montage fest. Adressen außerhalb der Servicegebiete werden per Versand beliefert. Da das Plissee ohne Bohren am Glasflügel befestigt wird, können Sie es mit der Anleitung auch selbst anbringen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Muss ich alle Leistungen in Anspruch nehmen?",
+       "answer": "<p>Nein. Jede Leistung ist unabhängig, Sie wählen, was Sie brauchen. Sie können zum Beispiel nur ein Stoffmuster anfordern und danach entscheiden.</p>"
+      },
+      {
+       "question": "Was gilt, wenn ich außerhalb des Servicegebiets wohne?",
+       "answer": "<p>Das Produkt kommt per Versand. Bei Messen und Montage unterstützen wir Sie mit der Messanleitung und per WhatsApp-Chat.</p>"
+      },
+      {
+       "question": "Sind die Leistungen kostenpflichtig?",
+       "answer": "<p>Das hängt von der Leistung ab und wird im Seitenbereich der jeweiligen Seite aktuell angezeigt. Der Beratungstermin ist kostenlos.</p>"
+      },
+      {
+       "question": "Mit welcher Leistung sollte ich beginnen?",
+       "answer": "<p>Wenn Sie den Stoff sehen möchten, beginnen Sie mit dem Stoffmuster, wenn Sie Orientierung wünschen, mit der Beratung. Kennen Sie Ihr Maß, können Sie auch direkt bestellen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Nos services",
+   "slug": "services",
+   "summary": "De l’échantillon à la pose, de l’étude sur place à la production en série : nous vous accompagnons à chaque étape de votre store plissé sur mesure.",
+   "meta_title": "Nos services | Du choix jusqu’à la pose",
+   "meta_description": "Échantillon de tissu, étude sur place, aide à la prise de mesures, pose et projets : découvrez par quel service commencer pour votre store plissé sur mesure.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Des services qui se complètent"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un store plissé étant fabriqué sur mesure, le choix se fait en plusieurs étapes. Vous découvrez d’abord le tissu, puis vous mesurez votre fenêtre, vous passez commande et vous faites poser le store. Chaque étape a son service dédié, et vous n’avez pas besoin de tous les utiliser.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Certains services sont assurés par notre équipe dans <strong>nos zones d’intervention</strong>, d’autres sont proposés partout, avec expédition du produit et guide à l’appui. Vous voyez ce qui s’applique à vous dans le panneau latéral de chaque page.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Par où commencer ?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Si vous hésitez sur le tissu, commencez par un échantillon : texture, couleur et transmission de la lumière se jugent à la lumière de votre propre fenêtre.",
+      "Si vous souhaitez être guidé sur le modèle, le tissu et le mode de pose, prenez rendez-vous pour une étude sur place.",
+      "Si vous prenez les mesures vous-même, consultez le guide de mesure, et si vous préférez que l’équipe s’en charge, choisissez la prise de mesures sur place.",
+      "Pour plusieurs fenêtres ou pour une entreprise, contactez l’équipe commerciale via la page production de projet et en série."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Commande et pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>À l’étape des services de la commande, vous choisissez la prise de mesures et la pose. En dehors des zones d’intervention, le produit est expédié. Comme le store plissé se fixe sur le vantail sans perçage, vous pouvez aussi l’installer vous-même avec le guide.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Dois-je utiliser tous les services ?",
+       "answer": "<p>Non. Chaque service est indépendant et vous choisissez celui dont vous avez besoin. Vous pouvez par exemple demander seulement un échantillon, puis décider ensuite.</p>"
+      },
+      {
+       "question": "Que se passe-t-il si j’habite hors de vos zones d’intervention ?",
+       "answer": "<p>Le produit vous est expédié. Vous êtes aidé pour les mesures et la pose grâce au guide de mesure et aux échanges par WhatsApp.</p>"
+      },
+      {
+       "question": "Les services sont-ils payants ?",
+       "answer": "<p>Cela dépend du service, et la situation à jour s’affiche dans le panneau latéral de la page concernée. Le rendez-vous d’étude sur place est gratuit.</p>"
+      },
+      {
+       "question": "Par quel service dois-je commencer ?",
+       "answer": "<p>Commencez par l’échantillon si vous voulez voir le tissu, ou par l’étude sur place si vous souhaitez être conseillé. Si vous connaissez déjà vos mesures, vous pouvez aussi commander directement.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Onze diensten",
+   "slug": "diensten",
+   "summary": "Van stofmonster tot montage, van adviesgesprek tot serieproductie: wij staan u bij elke stap van uw maatwerk plisségordijn terzijde.",
+   "meta_title": "Onze diensten | Ondersteuning van keuze tot montage",
+   "meta_description": "Stofmonster, adviesgesprek, meetondersteuning, montage en projectproductie: ontdek met welke dienst u uw maatwerk plisségordijn het best begint.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Onze diensten vullen elkaar aan"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat een plisségordijn op maat wordt gemaakt, bestaat het keuzeproces uit enkele stappen. U bekijkt eerst de stof, meet daarna uw raam op, plaatst de bestelling en laat het gordijn ophangen. Voor elke stap is er een aparte dienst en u hoeft niet alle diensten te gebruiken.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een deel van de diensten wordt door ons team verzorgd in onze <strong>servicegebieden</strong>, een deel wordt naar elk adres geleverd per pakketdienst en met een handleiding. In de zijbalk van de pagina's ziet u welke dekking voor u geldt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarmee begint u het best?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Twijfelt u over de stof? Begin dan met een stofmonster; structuur, kleur en lichtdoorlatendheid ziet u in het licht van uw eigen raam.",
+      "Wilt u advies over model, stof en montagewijze? Plan dan een adviesgesprek aan huis in.",
+      "Wilt u zelf meten, bekijk dan de meetgids; laat u liever het team meten, kies dan voor opmeting ter plaatse.",
+      "Gaat het om meerdere ramen of een bedrijf, neem dan via de pagina over project- en serieproductie contact op met het verkoopteam."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bestelling en montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de dienstenstap van de bestelling kiest u de opties voor meten en montage. Adressen buiten de servicegebieden ontvangen het product per pakketdienst. Omdat een plisségordijn zonder boren op het glasvlak wordt gemonteerd, kunt u het met de handleiding ook zelf ophangen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Moet ik alle diensten gebruiken?",
+       "answer": "<p>Nee. Elke dienst staat op zich en u kiest wat u nodig hebt. U kunt bijvoorbeeld alleen een stofmonster aanvragen en daarna beslissen.</p>"
+      },
+      {
+       "question": "Wat gebeurt er als ik buiten een servicegebied woon?",
+       "answer": "<p>Het product komt per pakketdienst. Voor meten en montage krijgt u ondersteuning via de meetgids en via WhatsApp.</p>"
+      },
+      {
+       "question": "Zijn de diensten betaald?",
+       "answer": "<p>Dat verschilt per dienst en wordt actueel getoond in de zijbalk van de betreffende pagina. Het adviesgesprek is gratis.</p>"
+      },
+      {
+       "question": "Met welke dienst moet ik beginnen?",
+       "answer": "<p>Wilt u de stof zien, begin dan met een stofmonster; wilt u advies, begin dan met een adviesgesprek. Kent u de maten al, dan kunt u ook direct bestellen.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

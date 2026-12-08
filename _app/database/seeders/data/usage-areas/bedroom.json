@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Yatak Odası Plise Perde",
+   "slug": "yatak-odasi-plise-perde",
+   "summary": "Yatak odasında uykuyu bölen şey çoğu zaman camdan giren ışıktır. Tam karartma kumaşlı, ipsiz plise perde gece odayı belirgin biçimde karartır.",
+   "meta_title": "Yatak Odası Plise Perde | Karartma ve Rahat Uyku",
+   "meta_description": "Yatak odası için karartmalı plise perde: tam karartma kumaş, ipsiz sessiz kullanım, üstten açılan model ve delmeden montaj bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yatak Odasında Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yatak odasının perdeden beklentisi basittir: gece karanlık, sabah yumuşak ışık, gün içinde mahremiyet. Sokak lambası ya da erken doğan güneş uykuyu bölüyorsa çözüm doğru kumaşı baştan seçmektir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde cam kanadına takıldığı için kumaş camın önünde düzgün durur. Tam karartma kumaşla oda belirgin biçimde karanlık olur; kenarlarda ince ışık çizgileri kalabilir. Kablosuz sistemde ip ya da zincir sesi yoktur, sabah perdeyi açarken yanınızdakini uyandırmazsınız.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yatak Odası İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tam Karartma Kumaş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uyku kalitesi öncelikse tam karartma (blackout) kumaş seçin. Vardiyalı çalışanlar ya da gündüz uyuyanlar için özellikle yerindedir. Rengi kumaş numunesini odanın kendi ışığında inceleyerek seçin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Top-Down ve Bottom-Up Kullanım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üstten açılan modelde alt kısım kapalı kalır, üstten gün ışığı girer. Zemin kat ya da karşı bina görüşü olan odalarda mahremiyet ile aydınlığı birlikte korumanın pratik yoludur. Sabah güneşi doğrudan yatağa vuruyorsa perdeyi alttan yukarı toplayarak ışığın girdiği yüksekliği siz belirlersiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gündüz Işığı ve Mahremiyet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yatak odasını gün içinde de kullanıyorsanız gün ışığını süzen kumaş tercih edilebilir. Gece karartması gereken odalarda ise tam karartma kumaş daha doğrudur; ikisi arasındaki karar odanın yönüne ve uyku düzeninize bağlıdır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yatak Odası Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Montaj delmeden (klemmfix) yapılır; kiralık evde iz bırakmaz. Balkon kapısı ya da geniş camlarda her kanada ayrı perde takılır. Ölçü sırasında pencere kolunun ve kasanın perdeye engel olmayacağı noktaları işaretleyin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaşı seçmeden önce odanın hangi yöne baktığını not edin: sabah doğrudan güneş alan odada tam karartma, kuzeye bakan odaya göre çok daha anlamlıdır. Motorlu seçenekte kumanda yatak başında durur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Plise perde yatak odasını tamamen karartır mı?",
+       "answer": "<p>Tam karartma kumaş odayı belirgin biçimde karartır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+      },
+      {
+       "question": "Yatak odası için hangi kumaş seçilmeli?",
+       "answer": "<p>Uykuya öncelik veriyorsanız tam karartma kumaş uygundur. Gündüz de ışık almak istiyorsanız üstten açılan model işinizi görür.</p>"
+      },
+      {
+       "question": "Perde sabahları ses çıkarır mı?",
+       "answer": "<p>Kablosuz yay gergili ve motorlu sistemlerde açarken ip ya da zincir sesi olmaz; kumaş sessizce katlanır.</p>"
+      },
+      {
+       "question": "Yatak odası perdesi uzaktan kumandalı olur mu?",
+       "answer": "<p>Evet. Motorlu seçenek yataktan kalkmadan perdeyi açıp kapatmaya imkân verir.</p>"
+      },
+      {
+       "question": "Kiralık evde delmeden takılır mı?",
+       "answer": "<p>Evet. Delmeden (klemmfix) montaj cam kanadında iz bırakmaz ve taşınırken söküp götürebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Bedroom",
+   "slug": "pleated-blind-for-bedroom",
+   "summary": "Light from the window is often what interrupts sleep in a bedroom. A cordless pleated blind with blackout fabric darkens the room noticeably at night.",
+   "meta_title": "Pleated Blind for Bedroom | Blackout and Better Sleep",
+   "meta_description": "Blackout pleated blinds for the bedroom: full blackout fabric, quiet cordless use, a top-down model and no-drill installation details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for the Bedroom?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>What a bedroom expects from a blind is simple: darkness at night, soft light in the morning and privacy during the day. If a street lamp or an early sunrise disturbs your sleep, the solution is to choose the right fabric from the start.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because a pleated blind mounts on the window sash, the fabric sits neatly in front of the glass. With blackout fabric, the room becomes noticeably dark, though thin lines of light may remain at the edges. A cordless system has no cord or chain noise, so you will not wake the person next to you when you open the blind in the morning.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for the Bedroom?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout Fabric"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If sleep quality comes first, choose blackout fabric. It is especially useful for shift workers and people who sleep during the day. Pick the color by looking at the fabric sample in the room's own light.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Top-Down and Bottom-Up Use"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>With a model that opens from the top, the lower part stays closed while daylight comes in from above. In ground-floor rooms or rooms that face a neighboring building, it is a practical way to keep both privacy and brightness. If the morning sun falls directly on the bed, you can gather the blind up from the bottom and decide how high the light comes in.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Daylight and Privacy"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you also use the bedroom during the day, a fabric that filters daylight is a good choice. For rooms that need to be dark at night, blackout fabric is the better pick. The decision between the two depends on which way the room faces and on your sleep routine.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Bedroom Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Installation is done without drilling (clip-fix) and leaves no marks in a rented home. For balcony doors or wide windows, a separate blind is fitted to each sash. When measuring, mark the spots where the window handle and the frame will not get in the blind's way.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Before choosing the fabric, note which direction the room faces: blackout makes far more sense in a room that gets direct morning sun than in a north-facing one. With the motorized option, the remote stays by your bed.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Will a pleated blind make the bedroom completely dark?",
+       "answer": "<p>Blackout fabric darkens the room noticeably; thin lines of light may remain at the edges.</p>"
+      },
+      {
+       "question": "Which fabric should I choose for the bedroom?",
+       "answer": "<p>If sleep is your priority, blackout fabric is the right choice. If you also want light during the day, a top-down model does the job.</p>"
+      },
+      {
+       "question": "Does the blind make noise in the morning?",
+       "answer": "<p>Cordless spring-tensioned and motorized systems have no cord or chain noise when opening; the fabric folds quietly.</p>"
+      },
+      {
+       "question": "Can a bedroom blind have a remote control?",
+       "answer": "<p>Yes. The motorized option lets you open and close the blind without getting out of bed.</p>"
+      },
+      {
+       "question": "Can it be installed without drilling in a rented home?",
+       "answer": "<p>Yes. No-drill (clip-fix) installation leaves no marks on the sash, and you can take the blind with you when you move.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Schlafzimmer",
+   "slug": "plissee-fuer-schlafzimmer",
+   "summary": "Im Schlafzimmer stört meist das Licht vom Fenster den Schlaf. Ein schnurloses Plissee mit Blackout-Gewebe verdunkelt den Raum nachts deutlich.",
+   "meta_title": "Plissee fürs Schlafzimmer | Verdunkelung, guter Schlaf",
+   "meta_description": "Plissee mit Verdunkelung fürs Schlafzimmer: Blackout-Gewebe, leise Bedienung ohne Schnur, Top-down-Modell und Hinweise zur Montage ohne Bohren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Schlafzimmer geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Was ein Schlafzimmer vom Vorhang erwartet, ist einfach: nachts Dunkelheit, morgens weiches Licht, tagsüber Sichtschutz. Stören eine Straßenlaterne oder die früh aufgehende Sonne den Schlaf, besteht die Lösung darin, von Anfang an das richtige Gewebe zu wählen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da das Plissee am Fensterflügel befestigt wird, hängt das Gewebe gleichmäßig vor dem Glas. Mit einem Blackout-Gewebe wird der Raum deutlich dunkel; an den Rändern können schmale Lichtlinien bleiben. Beim kabellosen System gibt es keine Schnur und keine Kette, die Geräusche macht, sodass Sie beim Öffnen am Morgen niemanden neben sich wecken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Schlafzimmer?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout-Gewebe mit vollständiger Verdunkelung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Steht die Schlafqualität an erster Stelle, wählen Sie ein Blackout-Gewebe. Es eignet sich besonders für Schichtarbeiter oder alle, die tagsüber schlafen. Die Farbe wählen Sie am besten, indem Sie das Gewebemuster im eigenen Licht des Raumes prüfen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Top-down/bottom-up im Einsatz"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim von oben zu öffnenden Modell bleibt der untere Teil geschlossen, während oben Tageslicht hereinkommt. In Räumen im Erdgeschoss oder mit Blick auf das Gebäude gegenüber ist das ein praktischer Weg, Sichtschutz und Helligkeit zu verbinden. Fällt die Morgensonne direkt aufs Bett, bestimmen Sie die Höhe, in der Licht hereinkommt, indem Sie das Plissee von unten nach oben zusammenschieben.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tageslicht und Sichtschutz"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Nutzen Sie das Schlafzimmer auch tagsüber, bietet sich ein Gewebe an, das das Tageslicht filtert. In Räumen, die nachts verdunkelt werden müssen, ist ein Blackout-Gewebe die bessere Wahl; die Entscheidung zwischen beiden hängt von der Himmelsrichtung des Raumes und Ihrem Schlafrhythmus ab.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Schlafzimmerfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Montage erfolgt ohne Bohren (Klemmfix) und hinterlässt in Mietwohnungen keine Spuren. An Balkontüren oder großen Fenstern wird für jeden Flügel ein eigenes Plissee angebracht. Markieren Sie beim Aufmaß die Stellen, an denen Fenstergriff und Rahmen dem Plissee nicht im Weg sein dürfen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Notieren Sie vor der Gewebewahl, in welche Himmelsrichtung der Raum zeigt: In einem Zimmer mit direkter Morgensonne ist ein Blackout-Gewebe weitaus sinnvoller als in einem Raum nach Norden. Bei der motorisierten Variante liegt die Fernbedienung am Kopfende des Bettes.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Verdunkelt ein Plissee das Schlafzimmer vollständig?",
+       "answer": "<p>Ein Blackout-Gewebe verdunkelt den Raum deutlich; an den Rändern können schmale Lichtlinien bleiben.</p>"
+      },
+      {
+       "question": "Welches Gewebe sollte ich fürs Schlafzimmer wählen?",
+       "answer": "<p>Steht der Schlaf an erster Stelle, eignet sich ein Blackout-Gewebe. Möchten Sie tagsüber auch Licht haben, leistet das von oben zu öffnende Modell gute Dienste.</p>"
+      },
+      {
+       "question": "Macht das Plissee morgens Geräusche?",
+       "answer": "<p>Bei kabellosen Systemen mit Federspannung und bei motorisierten Systemen gibt es beim Öffnen kein Schnur- oder Kettengeräusch; das Gewebe faltet sich leise zusammen.</p>"
+      },
+      {
+       "question": "Gibt es das Schlafzimmerplissee auch mit Fernbedienung?",
+       "answer": "<p>Ja. Mit der motorisierten Variante öffnen und schließen Sie das Plissee, ohne aufzustehen.</p>"
+      },
+      {
+       "question": "Lässt es sich in einer Mietwohnung ohne Bohren anbringen?",
+       "answer": "<p>Ja. Die Klemmfix-Montage ohne Bohren hinterlässt am Fensterflügel keine Spuren, und Sie können das Plissee beim Umzug abnehmen und mitnehmen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour chambre",
+   "slug": "store-plisse-pour-chambre",
+   "summary": "En chambre, c’est souvent la lumière de la vitre qui interrompt le sommeil. Un store plissé blackout, sans cordon, plonge nettement la pièce dans le noir.",
+   "meta_title": "Store plissé chambre | Occultation et bon sommeil",
+   "meta_description": "Store plissé occultant pour chambre : tissu blackout, usage silencieux sans cordon, modèle top-down/bottom-up et infos de montage sans perçage.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à la chambre ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ce qu’on attend d’un store de chambre est simple : l’obscurité la nuit, une lumière douce le matin, de l’intimité dans la journée. Si un lampadaire ou un soleil matinal trop précoce interrompt votre sommeil, la solution est de bien choisir le tissu dès le départ.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé étant fixé sur l’ouvrant, le tissu reste bien plat devant la vitre. Avec un tissu blackout, la pièce devient nettement sombre, même si de fins liserés de lumière peuvent subsister sur les bords. Avec le système sans fil, il n’y a ni bruit de cordon ni de chaînette : en ouvrant le store le matin, vous ne réveillez pas votre voisin de lit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour la chambre ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tissu blackout"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si la qualité du sommeil prime, choisissez un tissu blackout. Il convient particulièrement aux personnes qui travaillent en horaires décalés ou dorment le jour. Choisissez la couleur en examinant l’échantillon sous la lumière propre de la pièce.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Utilisation top-down/bottom-up"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avec le modèle top-down/bottom-up, la partie basse reste fermée et la lumière du jour entre par le haut. C’est un moyen pratique de préserver à la fois l’intimité et la clarté dans les pièces de rez-de-chaussée ou avec vis-à-vis. Si le soleil du matin tombe directement sur le lit, en remontant le store depuis le bas, vous réglez vous-même la hauteur d’entrée de la lumière.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lumière du jour et intimité"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vous utilisez aussi la chambre dans la journée, un tissu tamisant, qui filtre la lumière du jour, peut être préféré. Dans les pièces à obscurcir la nuit, le blackout est plus adapté. Le choix entre les deux dépend de l’orientation de la pièce et de votre rythme de sommeil.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de chambre"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La pose se fait sans perçage (Klemmfix) et ne laisse aucune trace dans un logement loué. Pour une porte-fenêtre ou de grandes vitres, un store distinct se pose sur chaque vantail. Lors de la prise de mesures, repérez les endroits où la poignée et le dormant ne gêneront pas le store.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avant de choisir le tissu, notez l’orientation de la pièce : dans une chambre qui reçoit directement le soleil du matin, le blackout a bien plus de sens que dans une pièce orientée au nord. Avec l’option motorisée, la télécommande reste à portée de main, au chevet du lit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Le store plissé obscurcit-il complètement la chambre ?",
+       "answer": "<p>Un tissu blackout plonge nettement la pièce dans le noir, mais de fins liserés de lumière peuvent subsister sur les bords.</p>"
+      },
+      {
+       "question": "Quel tissu choisir pour une chambre ?",
+       "answer": "<p>Si vous privilégiez le sommeil, le tissu blackout convient. Si vous voulez aussi de la lumière dans la journée, le modèle top-down/bottom-up fait l’affaire.</p>"
+      },
+      {
+       "question": "Le store fait-il du bruit le matin ?",
+       "answer": "<p>Avec les systèmes sans fil à ressort et motorisés, il n’y a ni bruit de cordon ni de chaînette à l’ouverture. Le tissu se replie en silence.</p>"
+      },
+      {
+       "question": "Peut-on commander le store de chambre à distance ?",
+       "answer": "<p>Oui. L’option motorisée permet d’ouvrir et de fermer le store sans quitter le lit.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer dans un logement loué ?",
+       "answer": "<p>Oui. Le montage sans perçage (Klemmfix) ne laisse aucune trace sur l’ouvrant et, en cas de déménagement, vous pouvez le démonter et l’emporter.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Slaapkamer",
+   "slug": "plissegordijn-voor-slaapkamer",
+   "summary": "In de slaapkamer wordt de slaap meestal verstoord door licht van buiten. Een koordloos plisségordijn met blackout-stof maakt de kamer 's nachts merkbaar donker.",
+   "meta_title": "Plisségordijn voor slaapkamer | Verduisteren en slapen",
+   "meta_description": "Verduisterend plisségordijn voor de slaapkamer: blackout-stof, stille koordloze bediening, top-down-model en montage zonder boren. Lees de details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor de slaapkamer?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wat een slaapkamer van een gordijn verwacht, is eenvoudig: 's nachts donker, 's ochtends zacht licht, overdag privacy. Als een straatlantaarn of de vroege zon uw slaap verstoort, is de oplossing van meet af aan de juiste stof te kiezen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat een plisségordijn op de raamvleugel wordt bevestigd, hangt de stof netjes voor het glas. Met blackout-stof wordt de kamer merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven. Bij het koordloze systeem hoort u geen koord of ketting, zodat u uw partner 's ochtends niet wekt als u het gordijn opent.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor de slaapkamer?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Volledig verduisterende stof"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Staat slaapkwaliteit voorop, kies dan volledig verduisterende blackout-stof. Dit is vooral geschikt voor wie in ploegendienst werkt of overdag slaapt. Kies de kleur door het stofstaal in het eigen licht van de kamer te bekijken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gebruik als top-down/bottom-up"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij het model dat van bovenaf opent, blijft het onderste deel gesloten en valt er bovenin daglicht naar binnen. In kamers op de begane grond of met uitzicht op het huis ertegenover is dit een praktische manier om privacy en licht te combineren. Valt de ochtendzon direct op het bed, dan bepaalt u zelf de hoogte waarop het licht binnenkomt door het gordijn van onderaf omhoog te schuiven.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Daglicht en privacy"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gebruikt u de slaapkamer ook overdag, dan kunt u kiezen voor stof die het daglicht filtert. In kamers die 's nachts donker moeten zijn, is volledig verduisterende stof een betere keuze; de afweging tussen beide hangt af van de ligging van de kamer en uw slaapritme.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor slaapkamerramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De montage gebeurt zonder boren (klemmfix) en laat in een huurwoning geen sporen na. Bij een balkondeur of brede ramen wordt per raamvleugel een apart gordijn geplaatst. Markeer bij het opmeten de punten waar de raamgreep en het kozijn het gordijn niet in de weg mogen zitten.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Noteer voordat u de stof kiest op welke windrichting de kamer uitkijkt: in een kamer die 's ochtends direct zon krijgt, is volledige verduistering veel zinvoller dan in een kamer op het noorden. Bij de gemotoriseerde uitvoering ligt de bediening binnen handbereik van het hoofdeinde.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Maakt een plisségordijn de slaapkamer helemaal donker?",
+       "answer": "<p>Blackout-stof maakt de kamer merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+      },
+      {
+       "question": "Welke stof moet ik voor de slaapkamer kiezen?",
+       "answer": "<p>Staat slapen voorop, dan is blackout-stof geschikt. Wilt u overdag ook licht binnenlaten, dan voldoet het top-down-model.</p>"
+      },
+      {
+       "question": "Maakt het gordijn 's ochtends geluid?",
+       "answer": "<p>Bij koordloze systemen met veerspanning en bij gemotoriseerde systemen is er bij het openen geen geluid van koord of ketting; de stof vouwt zich stil op.</p>"
+      },
+      {
+       "question": "Kan een slaapkamergordijn met afstandsbediening worden bediend?",
+       "answer": "<p>Ja. Met de gemotoriseerde uitvoering opent en sluit u het gordijn zonder uit bed te komen.</p>"
+      },
+      {
+       "question": "Kan het in een huurwoning zonder boren worden bevestigd?",
+       "answer": "<p>Ja. Montage zonder boren (klemmfix) laat geen sporen achter op de raamvleugel en u kunt het gordijn bij een verhuizing meenemen.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

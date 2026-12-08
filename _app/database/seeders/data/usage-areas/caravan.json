@@ -1,0 +1,471 @@
+{
+ "kind": "usage_area",
+ "group": "vehicle",
+ "locales": {
+  "tr": {
+   "title": "Karavan Plise Perde",
+   "slug": "karavan-plise-perde",
+   "summary": "Karavan camları küçük, çoğu zaman standart dışıdır; ölçüye özel, kablosuz ve kanatla birlikte hareket eden plise perde dar alanı rahat bırakır.",
+   "meta_title": "Karavan Plise Perde | Dar Camlara Ölçüye Özel",
+   "meta_description": "Karavan ve motokaravan camları için ölçüye özel plise perde: standart dışı camlara uyum, gece mahremiyeti, sarkan ip olmayan kablosuz mekanizma.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Karavanda Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Karavanın camları küçüktür, çoğu standart dışı ölçüdedir ve yaşam alanı sınırlıdır. Perde kamp alanında gece mahremiyeti sağlamalı, ama dolap kapağının ya da yatak başlığının önünü de tıkamamalıdır. Sarkan kordonlu ya da kalın kumaşlı sistemler bu dar alanda çabuk sorun çıkarır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde cam kanadına monte edilir ve kanatla birlikte hareket eder. Kapalı hâlde ince bir kumaş şeridi olarak toplanır; dar camın önünü ve iç mekânı rahat bırakır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Karavan İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yatak Bölümü İçin Blackout"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kamp alanında ya da park yerinde iç ışığın dışarı sızması ve sabah güneşi uykuyu böler. Yatağa bakan camlarda tam karartma (blackout) kumaş hem mahremiyet hem karartma sağlar. Hangi camın yatağa baktığını önceden belirleyip kumaşı ona göre ayırın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yemek ve Oturma Bölümü İçin Gün Işığı Kumaşı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Oturma köşesinde perdeyi tamamen kapatmak gerekmez. Gün ışığı kumaşı aydınlığı korur ve kamp alanından gelen bakışları yumuşatır. Top-down modelde üst kısım açık kalabildiği için içeri ışık girmeye devam eder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sarkan İpsiz Kablosuz Mekanizma"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yay gergili, kablosuz mekanizmada sarkan ip yoktur. Dar bir yaşam alanında çocuklar ve evcil hayvanlar için bu önemli bir ayrıntıdır; yolda dolaşacak bir kordon da bulunmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Karavan Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Karavan camları küçüktür; kenarları yuvarlak ya da eğimli olabilir. Plise perde ölçüye özel üretildiği için standart dışı formlara da uyarlanır; yuvarlak ve şekilli camlarda ölçüyü hazır kalıba göre değil, camın kendisine göre alın. Cam üzerine delmeden (klemmfix) montaj, aracın gövdesine delik açmayı gerektirmez.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cam kenarında çoğu zaman bir conta ya da profil bulunur; ölçü alırken perdenin buna çarpmadığından ve kanadın açılmasını engellemediğinden emin olun. Aracın üreticiden gelen camlarıyla sonradan takılanlar farklı ölçüde olabilir, bu yüzden her camı ayrı ölçün.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Karavanda plise perde yolda sallanır mı?",
+       "answer": "<p>Her araç ve cam farklı olduğu için kesin konuşmak doğru olmaz. Montajdan sonra ilk yolculukta perdeyi gözlemlemeniz yerinde olur.</p>"
+      },
+      {
+       "question": "Dar ve küçük karavan camlarına uyar mı?",
+       "answer": "<p>Plise perde ölçüye özel üretildiği için küçük, dar ve standart dışı camlara uygulanabilir. Ölçüyü camın kendisinden alın.</p>"
+      },
+      {
+       "question": "Gece iç mekân ışığı dışarıdan görünür mü?",
+       "answer": "<p>Blackout kumaş ışığı belirgin biçimde keser. Perdenin camı ne kadar kapladığı da sonucu etkiler; bu yüzden ölçüyü dikkatli alın.</p>"
+      },
+      {
+       "question": "Aracı delmeden perde takılabilir mi?",
+       "answer": "<p>Evet, delmeden (klemmfix) montaj seçeneği vardır. Perde cam kanadına takılır, araç gövdesine delik açılmaz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Caravan",
+   "slug": "pleated-blind-for-caravan",
+   "summary": "Caravan windows are small and often nonstandard. A made-to-measure, cordless pleated blind that moves with the sash leaves tight space free.",
+   "meta_title": "Pleated Blind for Caravan | Made for Narrow Windows",
+   "meta_description": "Made-to-measure pleated blinds for caravan and motorhome windows: a fit for nonstandard glass, night privacy and a cordless mechanism with no hanging cord.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Caravan?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Caravan windows are small, most are nonstandard sizes, and the living space is limited. A blind must give privacy at night on a campsite without blocking a cupboard door or the bed's headboard. Systems with hanging cords or thick fabric cause trouble quickly in such a tight space.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind mounts on the window sash and moves with it. When closed, it gathers into a thin strip of fabric, leaving the front of a narrow window and the interior free.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Caravan?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout for the Sleeping Area"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a campsite or in a parking spot, interior light leaking out and the morning sun disturb sleep. On windows facing the bed, blackout fabric gives both privacy and darkness. Decide ahead of time which window faces the bed and choose the fabric accordingly.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Light-Filtering Fabric for the Dining and Seating Area"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the seating corner you do not need to close the blind completely. Light-filtering fabric keeps the space bright and softens the gaze from the campsite. With a top-down model, the upper part can stay open, so light keeps coming in.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "A Cordless Mechanism With No Hanging Cord"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The spring-tensioned, cordless mechanism has no hanging cord. In a tight living space, this is an important detail for children and pets, and there is no cord to swing around on the road.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Caravan Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Caravan windows are small, and their edges may be rounded or sloped. Because pleated blinds are made to measure, they adapt to nonstandard shapes; for round and shaped windows, take the measurement from the glass itself rather than from a ready-made template. No-drill (clip-fix) mounting on the glass does not require drilling into the body of the vehicle.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>There is often a seal or a profile at the edge of the glass; when measuring, make sure the blind will not hit it and will not keep the sash from opening. Factory-fitted windows and ones added later may differ in size, so measure each window separately.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does a pleated blind rattle on the road in a caravan?",
+       "answer": "<p>Every vehicle and window is different, so it would not be right to speak with certainty. After installation, it is a good idea to watch the blind on your first trip.</p>"
+      },
+      {
+       "question": "Does it fit narrow and small caravan windows?",
+       "answer": "<p>Because pleated blinds are made to measure, they can be fitted to small, narrow and nonstandard windows. Take the measurement from the glass itself.</p>"
+      },
+      {
+       "question": "Will the interior light be visible from outside at night?",
+       "answer": "<p>Blackout fabric cuts the light noticeably. How much of the window the blind covers also affects the result, so measure carefully.</p>"
+      },
+      {
+       "question": "Can the blind be fitted to the vehicle without drilling?",
+       "answer": "<p>Yes, there is a no-drill (clip-fix) installation option. The blind mounts on the window sash, and no holes are drilled into the vehicle body.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Wohnmobil",
+   "slug": "plissee-fuer-wohnmobil",
+   "summary": "Wohnmobilfenster sind klein und oft nicht genormt; ein kabelloses Plissee nach Maß, das sich mit dem Flügel bewegt, schont den knappen Platz.",
+   "meta_title": "Plissee fürs Wohnmobil | Nach Maß für schmale Fenster",
+   "meta_description": "Plissee nach Maß für Wohnmobil- und Caravanfenster: Anpassung an Sonderformen, Sichtschutz in der Nacht, kabelloser Mechanismus ohne herabhängende Schnur.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Wohnmobil geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Fenster im Wohnmobil sind klein, oft nicht genormt, und der Wohnraum ist begrenzt. Der Vorhang soll auf dem Stellplatz nachts Sichtschutz bieten, darf aber weder Schranktür noch Bettkopfteil im Weg sein. Systeme mit herabhängender Kordel oder dickem Stoff bereiten auf so engem Raum schnell Probleme.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee wird am Fensterflügel montiert und bewegt sich mit dem Flügel. Geschlossen faltet es sich zu einem schmalen Gewebestreifen zusammen; es lässt den Platz vor dem schmalen Fenster und im Innenraum frei.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Wohnmobil?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout für den Schlafbereich"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Auf dem Campingplatz oder Parkplatz stören Innenlicht, das nach außen dringt, und die Morgensonne den Schlaf. An Fenstern zum Bett sorgt ein Blackout-Gewebe mit vollständiger Verdunkelung für Sichtschutz und Dunkelheit zugleich. Legen Sie vorher fest, welche Fenster zum Bett zeigen, und wählen Sie das Gewebe entsprechend.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tageslichtgewebe für Ess- und Sitzbereich"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In der Sitzecke müssen Sie das Plissee nicht vollständig schließen. Ein Tageslichtgewebe erhält die Helligkeit und mildert Blicke vom Campingplatz. Beim Top-down-Modell kann der obere Teil offen bleiben, sodass weiter Licht hereinkommt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kabelloser Mechanismus ohne herabhängende Schnur"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der kabellose Mechanismus mit Federspannung hat keine herabhängende Schnur. In einem engen Wohnraum ist das für Kinder und Haustiere ein wichtiges Detail; auch eine Kordel, die unterwegs herumschlagen könnte, gibt es nicht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Wohnmobilfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wohnmobilfenster sind klein; ihre Ränder können abgerundet oder schräg sein. Da das Plissee nach Maß gefertigt wird, lässt es sich auch an Sonderformen anpassen; bei runden und besonders geformten Fenstern nehmen Sie das Maß am Fenster selbst und nicht nach einer fertigen Schablone. Die Montage ohne Bohren (Klemmfix) am Glas erfordert keine Löcher in der Karosserie des Fahrzeugs.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am Fensterrand befindet sich oft eine Dichtung oder ein Profil; stellen Sie beim Aufmaß sicher, dass das Plissee nicht daran anstößt und das Öffnen des Flügels nicht behindert. Die ab Werk eingebauten Fenster des Fahrzeugs und nachträglich eingesetzte können unterschiedliche Maße haben; messen Sie daher jedes Fenster einzeln.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Schwingt das Plissee im Wohnmobil während der Fahrt?",
+       "answer": "<p>Da jedes Fahrzeug und jedes Fenster anders ist, lässt sich das nicht pauschal sagen. Es ist ratsam, das Plissee auf der ersten Fahrt nach der Montage zu beobachten.</p>"
+      },
+      {
+       "question": "Passt es an schmale und kleine Wohnmobilfenster?",
+       "answer": "<p>Da das Plissee nach Maß gefertigt wird, lässt es sich an kleine, schmale und nicht genormte Fenster anpassen. Nehmen Sie das Maß am Fenster selbst.</p>"
+      },
+      {
+       "question": "Ist das Innenlicht nachts von außen sichtbar?",
+       "answer": "<p>Ein Blackout-Gewebe hält das Licht deutlich zurück. Auch wie viel von der Scheibe das Plissee bedeckt, beeinflusst das Ergebnis; nehmen Sie das Maß daher sorgfältig.</p>"
+      },
+      {
+       "question": "Lässt sich das Plissee anbringen, ohne das Fahrzeug anzubohren?",
+       "answer": "<p>Ja, es gibt die Klemmfix-Montage ohne Bohren. Das Plissee wird am Fensterflügel befestigt, in die Karosserie des Fahrzeugs wird kein Loch gebohrt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour camping-car",
+   "slug": "store-plisse-pour-camping-car",
+   "summary": "Les vitres d’un camping-car sont petites et souvent hors standard. Le store plissé sur mesure, sans fil, qui suit l’ouvrant, préserve l’espace réduit.",
+   "meta_title": "Store plissé camping-car | Vitres étroites",
+   "meta_description": "Store plissé sur mesure pour vitres de caravanes et camping-cars : adapté aux vitres hors standard, intimité la nuit, mécanisme sans fil sans cordon pendant.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à un camping-car ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les vitres d’un camping-car sont petites, souvent de dimensions hors standard, et l’espace de vie est limité. Le store doit assurer l’intimité la nuit sur l’aire de camping, sans bloquer l’accès à la porte d’un placard ou à la tête de lit. Les systèmes à cordon pendant ou à tissu épais posent vite problème dans un espace aussi étroit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé se fixe sur l’ouvrant et suit son mouvement. Fermé, il se replie en une fine bande de tissu : il laisse libre le devant de la vitre étroite et l’intérieur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour un camping-car ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout pour le coin couchage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une aire de camping ou un parking, la lumière intérieure qui filtre dehors et le soleil du matin perturbent le sommeil. Sur les vitres qui donnent sur le lit, un tissu blackout assure à la fois intimité et obscurité. Repérez à l’avance quelle vitre donne sur le lit et choisissez le tissu en conséquence.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tissu tamisant pour le coin repas et salon"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans le coin salon, il n’est pas nécessaire de fermer complètement le store. Un tissu tamisant garde la clarté et adoucit les regards venus de l’aire de camping. Avec le modèle top-down, la partie haute peut rester ouverte, et la lumière continue d’entrer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mécanisme sans fil, sans cordon pendant"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le mécanisme sans fil à ressort n’a aucun cordon pendant. Dans un espace de vie étroit, c’est un détail important pour les enfants et les animaux, et aucun cordon ne vient se balader sur la route.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de camping-car"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les vitres d’un camping-car sont petites, avec des bords parfois arrondis ou inclinés. Le store plissé étant fabriqué sur mesure, il s’adapte aussi aux formes hors standard. Pour les vitres rondes ou de forme, prenez la mesure d’après la vitre elle-même, et non d’après un gabarit tout fait. Le montage sans perçage (Klemmfix) sur la vitre n’exige pas de percer la carrosserie du véhicule.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Au bord de la vitre se trouve souvent un joint ou un profilé : en mesurant, vérifiez que le store n’y bute pas et ne gêne pas l’ouverture de l’ouvrant. Les vitres d’origine du véhicule et celles posées après coup peuvent avoir des dimensions différentes, mesurez donc chaque vitre séparément.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Le store plissé balance-t-il sur la route dans un camping-car ?",
+       "answer": "<p>Chaque véhicule et chaque vitre étant différents, il serait imprudent d’être catégorique. Il est judicieux d’observer le store lors du premier trajet après la pose.</p>"
+      },
+      {
+       "question": "Convient-il aux vitres étroites et petites d’un camping-car ?",
+       "answer": "<p>Fabriqué sur mesure, le store plissé s’adapte aux vitres petites, étroites et hors standard. Prenez la mesure sur la vitre elle-même.</p>"
+      },
+      {
+       "question": "La lumière intérieure se voit-elle de l’extérieur la nuit ?",
+       "answer": "<p>Un tissu blackout coupe nettement la lumière. La part de vitre recouverte par le store joue aussi sur le résultat : prenez donc soigneusement la mesure.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer le véhicule ?",
+       "answer": "<p>Oui, le montage sans perçage (Klemmfix) existe. Le store se fixe sur l’ouvrant, sans percer la carrosserie du véhicule.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Caravan",
+   "slug": "plissegordijn-voor-caravan",
+   "summary": "Caravanramen zijn klein en vaak niet standaard. Een koordloze plisségordijn op maat die met de raamvleugel meebeweegt, laat de smalle ruimte vrij.",
+   "meta_title": "Plisségordijn voor caravan | Op maat voor smalle ramen",
+   "meta_description": "Plisségordijn op maat voor caravan- en camperramen: past op niet-standaard ramen, geeft privacy 's nachts en werkt koordloos zonder hangend koord.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een caravan?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De ramen van een caravan zijn klein, vaak niet-standaard van maat en de leefruimte is beperkt. Een gordijn moet op de camping privacy geven 's nachts, maar mag ook niet voor een kastdeur of het hoofdeinde van het bed hangen. Systemen met hangend koord of dikke stof veroorzaken in zo'n smalle ruimte snel problemen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn wordt op de raamvleugel gemonteerd en beweegt met de vleugel mee. Gesloten ligt het als een dunne strook stof bij elkaar; het smalle raam en de binnenruimte blijven vrij.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een caravan?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout voor de slaapruimte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Op een camping of parkeerplaats verstoren lekkend binnenlicht en de ochtendzon de slaap. Bij ramen die op het bed uitkijken, zorgt volledig verduisterende blackout-stof voor privacy én verduistering. Bepaal van tevoren welk raam op het bed uitkijkt en kies de stof daarop.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lichtfilterende stof voor eet- en zithoek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de zithoek hoeft het gordijn niet helemaal dicht. Lichtfilterende stof houdt het licht vast en verzacht de blikken vanaf de camping. Bij het top-down-model kan het bovenste deel open blijven, zodat er licht naar binnen blijft vallen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Koordloos mechanisme zonder hangend koord"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het koordloze mechanisme met veerspanning heeft geen hangend koord. In een smalle leefruimte is dat voor kinderen en huisdieren een belangrijk detail; onderweg gaat er ook geen koord heen en weer zwaaien.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor caravanramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Caravanramen zijn klein; de randen kunnen rond of schuin zijn. Omdat een plisségordijn op maat wordt gemaakt, past het zich ook aan niet-standaard vormen aan; meet bij ronde en gevormde ramen aan het raam zelf, niet aan een kant-en-klare mal. De klemmfix-montage zonder boren op het glas vergt geen gaten in de carrosserie van het voertuig.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Rond het raam zit vaak een afdichtrubber of profiel; zorg er bij het opmeten voor dat het gordijn daar niet tegenaan komt en het openen van de vleugel niet belemmert. De ramen die de fabrikant van het voertuig levert en later geplaatste ramen kunnen andere maten hebben; meet daarom elk raam apart.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Gaat een plisségordijn in de caravan onderweg heen en weer zwaaien?",
+       "answer": "<p>Omdat elk voertuig en elk raam anders is, kunnen we daar geen stellige uitspraak over doen. Het is verstandig om het gordijn na de montage tijdens de eerste rit in de gaten te houden.</p>"
+      },
+      {
+       "question": "Past het op smalle en kleine caravanramen?",
+       "answer": "<p>Omdat een plisségordijn op maat wordt gemaakt, is het toe te passen op kleine, smalle en niet-standaard ramen. Meet aan het raam zelf.</p>"
+      },
+      {
+       "question": "Is het binnenlicht 's nachts van buiten te zien?",
+       "answer": "<p>Blackout-stof houdt het licht merkbaar tegen. Hoever het gordijn het raam bedekt, speelt ook mee; meet daarom zorgvuldig op.</p>"
+      },
+      {
+       "question": "Kan het gordijn zonder boren in het voertuig worden gemonteerd?",
+       "answer": "<p>Ja, er is een klemmfix-montage zonder boren. Het gordijn wordt op de raamvleugel bevestigd en er worden geen gaten in de carrosserie geboord.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

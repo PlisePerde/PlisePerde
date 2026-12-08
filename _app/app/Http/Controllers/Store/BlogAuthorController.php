@@ -1,0 +1,55 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers\Store;
+
+use App\Models\User;
+use App\Services\Content\AuthorPages;
+use App\Services\Content\AuthorProfiles;
+use App\Services\Content\PublishedPosts;
+use App\Services\Content\RichText;
+use App\Services\Routing\StorePages;
+use App\Services\Seo\JsonLdBuilder;
+use App\Services\Seo\SeoMetaResolver;
+use App\ValueObjects\SeoTarget;
+use Illuminate\Contracts\View\View;
+
+/**
+ * The page of one blog author (ICR-17): name, short biography in the page language and the author's published posts. Only
+ * someone with a published post in this language has a page, so no other account can be looked up through it.
+ */
+final readonly class BlogAuthorController
+{
+    private const int POSTS = 50;
+
+    public function __construct(private PublishedPosts $posts, private AuthorProfiles $profiles, private StorePages $pages, private SeoMetaResolver $seo, private JsonLdBuilder $jsonLd, private AuthorPages $authors) {}
+
+    public function __invoke(string $publicId): View
+    {
+        $locale = app()->getLocale();
+        $author = User::findByPublicId($publicId);
+        $posts = $author instanceof User ? $this->posts->byAuthor($author->id, $locale, self::POSTS) : [];
+        abort_if(! $author instanceof User || $posts === [], 404);
+
+        $name = $author->name;
+        $stored = $this->profiles->bio($author->id, $locale);
+        $bio = $stored === null ? null : RichText::plain($stored);
+        $description = $bio === null || $bio === '' ? (string) __('seo.author.intro', ['name' => $name]) : (string) preg_replace('/\s+/u', ' ', $bio);
+        $url = $this->authors->url($author, $locale);
+        $trail = $this->jsonLd->trail($locale, $name, $url, [['name' => (string) __('store.blog.title'), 'url' => $this->pages->url('blog', [], $locale)]]);
+
+        return view('store.blog-author', [
+            'name' => $name,
+            'bio' => $stored !== null && RichText::isMarkup($stored) ? null : $bio,
+            'bioHtml' => $stored !== null && RichText::isMarkup($stored) ? RichText::render($stored) : null,
+            'items' => $posts,
+            'description' => $description,
+            'canonical' => $url,
+            'alternates' => $this->authors->alternates($author),
+            'breadcrumbs' => $this->jsonLd->crumbs($trail),
+            'jsonLd' => $this->jsonLd->page($name, $description, $url, $locale, $trail),
+            'seo' => $this->seo->resolve(SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX), $locale, 'blog', $name, $description),
+        ]);
+    }
+}

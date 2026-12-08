@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'price_min' => 'En Düşük Fiyat',
+    'price_max' => 'En Yüksek Fiyat',
+    'price_min_range' => 'En düşük fiyat kaydırıcısı',
+    'price_max_range' => 'En yüksek fiyat kaydırıcısı',
+    'decrease' => 'Azalt',
+    'increase' => 'Artır',
+    'date_hint' => 'Bir tarih seçin.',
+    'date_range_hint' => 'Tarih :min ile :max arasında olmalıdır.',
+    'drop_hint' => 'Dosyaları buraya sürükleyin ya da seçin.',
+    'choose_files' => 'Dosya Seç',
+    'accepted_types' => 'Kabul edilen türler: :types',
+    'limits' => 'Dosya başına en fazla :size, en çok :count dosya',
+    'file_list' => 'Seçilen Dosyalar',
+    'remove_file' => ':name Dosyasını Kaldır',
+    'upload_progress' => ':name yükleme durumu',
+    'uploaded' => 'Yüklendi',
+    'too_large' => ':name en fazla :size olabilir.',
+    'wrong_type' => ':name bu türde olamaz.',
+    'too_many' => 'En fazla :count dosya ekleyebilirsiniz.',
+    'no_results' => 'Sonuç bulunamadı.',
+    'loading_results' => 'Sonuçlar yükleniyor.',
+    'results_count' => ':count sonuç var.',
+    'toggle_options' => 'Seçenekleri Aç',
+    'address_search' => 'Adres Ara',
+    'address_province' => 'İl',
+    'address_district' => 'İlçe',
+    'address_street' => 'Sokak ve Bina',
+    'address_postal' => 'Posta Kodu',
+    'address_hint' => 'Yazmaya başlayın; bir öneri seçince alanlar dolar.',
+    'place_search' => 'İlçe Ara',
+    'place_search_hint' => 'İlçe ya da il adını yazın; bir sonuç seçince il ve ilçe dolar.',
+];

@@ -1,0 +1,671 @@
+{
+ "kind": "service_offering",
+ "offering": "survey",
+ "locales": {
+  "tr": {
+   "title": "Ücretsiz Keşif ve Danışmanlık",
+   "slug": "kesif",
+   "summary": "Ekip adresinize gelir, camlarınızı görür; ölçü, montaj şekli, model ve kumaş seçimini sizinle birlikte netleştirir.",
+   "meta_title": "Keşif ve Danışmanlık | Adresinizde Netleşin",
+   "meta_description": "Hizmet bölgelerinde ücretsiz keşif randevusu: ekip camlarınızı yerinde görür, ölçü ve montaj şeklini birlikte netleştirir, model ve kumaşta yönlendirir.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Keşif ve Danışmanlık Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Keşif, ekibin adresinize gelerek pencerelerinizi yerinde görmesidir. Camlarınıza bakılır, ölçü ve montaj şekli birlikte netleştirilir, model ve kumaş konusunda yönlendirme yapılır. <strong>Keşif randevusu ücretsizdir</strong> ve yalnızca hizmet bölgelerimizde yapılır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Özellikle şekilli camları olanlar, birden çok odayı birlikte düşünenler ve hangi kumaşın hangi odaya uyacağından emin olmayanlar için uygundur. <strong>Keşif sipariş taahhüdü değildir.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Randevu Nasıl Alınır?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Randevu formunu açın.",
+      "Ad, telefon, e-posta ve adres bilgilerinizi girin.",
+      "Uygun tarih ve saat aralığı tercihinizi seçin.",
+      "İlgilendiğiniz ürünü belirtin.",
+      "Kesin saat yönetici onayından sonra kesinleşir ve size e-postayla bildirilir."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üyelik gerekmez. Randevunuz onaylandığında, değiştiğinde ya da iptal edildiğinde e-posta alırsınız. Hesabınız varsa randevunuzu hesap sayfasından görebilir, iptal edebilir veya yeniden planlama isteyebilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Keşiften Önce ve Sonra"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Keşif, siparişten önceki belirsizlikleri azaltmak için vardır. Pencerenin yapısı, cam kanadının durumu ve odanın ışığı yerinde görüldüğünde hangi modelin uygun olacağı daha rahat konuşulur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hizmet Bölgesi Dışındaysanız"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bölge dışındaki adreslerde randevu formu gönderilmez. Bu durumda ölçü rehberinden ve WhatsApp yazışmasından destek alabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Keşifte Ne Konuşulur?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Camların ölçüsü ve montaj şekli",
+      "Delmeden cam kanadına montajın pencerenize uygunluğu",
+      "Model seçimi: kablosuz, yay gergili sistem ve motorlu seçenek",
+      "Kumaş türü: gün ışığı, yarı karartma, blackout, screen veya petek",
+      "Şekilli camlar için özel ölçü gereksinimi"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Keşif Sonrası Karar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Keşfin sonucu kayda geçer: sipariş verildi ya da teklif verildi, sipariş yok. Kararı dilediğiniz zaman verirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Keşfe Hazırlık"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Randevudan önce yapacağınız küçük hazırlıklar görüşmeyi verimli kılar.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Pencerelerin önündeki eşyaları kenara alın.",
+      "Beğendiğiniz modelleri ya da fotoğrafları hazır tutun.",
+      "Ölçüsünü merak ettiğiniz özel şekilli camları ekibe gösterin."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Keşif gerçekten ücretsiz mi?",
+       "answer": "<p>Evet, keşif randevusu ücretsizdir. Yalnızca hizmet bölgelerimizde yapılır.</p>"
+      },
+      {
+       "question": "Keşif sonrası sipariş vermek zorunda mıyım?",
+       "answer": "<p>Hayır. Keşif bir sipariş taahhüdü değildir; sonuç, teklif verildiği ve sipariş olmadığı şeklinde de kaydedilebilir.</p>"
+      },
+      {
+       "question": "Randevu saatini ben mi belirlerim?",
+       "answer": "<p>Tarih ve saat aralığı tercihinizi bildirirsiniz. Kesin saati yönetici onaylar ve size e-postayla bildirilir.</p>"
+      },
+      {
+       "question": "Adresim hizmet bölgesi dışındaysa ne yapabilirim?",
+       "answer": "<p>Randevu formu gönderilmez. Ölçü rehberini kullanabilir ve WhatsApp üzerinden yazışarak destek alabilirsiniz.</p>"
+      },
+      {
+       "question": "Randevumu değiştirebilir miyim?",
+       "answer": "<p>Hesabınızdaki randevu sayfasından randevunuzu iptal edebilir veya yeniden planlama isteyebilirsiniz. Değişiklikler e-postayla bildirilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Free Survey and Consultation",
+   "slug": "free-survey-consultation",
+   "summary": "Our team comes to your address, sees your windows and works out the measurements, installation method, model and fabric together with you.",
+   "meta_title": "Survey and Consultation | Decide at Your Address",
+   "meta_description": "Free survey appointment in our service regions: our team sees your windows on site, settles the details with you, and advises on model and fabric.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Are the Survey and Consultation?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A survey means our team visits your address and sees your windows on site. They look at your windows, work out the measurements and installation method together with you, and give guidance on the model and fabric. <strong>The survey appointment is free</strong> and is held only in our service regions.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>It is especially suited to people with shaped windows, those planning several rooms together and those unsure which fabric suits which room. <strong>A survey is not a commitment to order.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How to Book an Appointment"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Open the appointment form.",
+      "Enter your name, phone number, email and address.",
+      "Choose your preferred date and time range.",
+      "Indicate the product you are interested in.",
+      "The exact time is confirmed after administrator approval and sent to you by email."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>No membership is required. You receive an email when your appointment is confirmed, changed or canceled. If you have an account, you can view your appointment on your account page, cancel it or request a reschedule.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before and After the Survey"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The survey exists to reduce uncertainty before an order. When the structure of the window, the condition of the sash and the light in the room are seen on site, it is easier to discuss which model will suit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "If You Are Outside the Service Regions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The appointment form cannot be submitted for addresses outside the regions. In that case, you can get help from the measuring guide and WhatsApp messaging.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "What Is Discussed in the Survey?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "The window measurements and installation method",
+      "Whether drill-free sash mounting suits your window",
+      "Model choice: cordless, spring-tension system and motorized option",
+      "Fabric type: light-filtering, room-darkening, blackout, screen or honeycomb",
+      "Custom measurement needs for shaped windows"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Deciding After the Survey"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The result of the survey is recorded: order placed, or quote given, no order. You decide whenever you wish.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Preparing for the Survey"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A few small preparations before the appointment make the visit more productive.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Move items away from in front of the windows.",
+      "Have the models or photos you like ready.",
+      "Show the team any specially shaped windows whose measurements you are curious about."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is the survey really free?",
+       "answer": "<p>Yes, the survey appointment is free. It is held only in our service regions.</p>"
+      },
+      {
+       "question": "Do I have to order after the survey?",
+       "answer": "<p>No. A survey is not a commitment to order; the result can also be recorded as quote given, no order.</p>"
+      },
+      {
+       "question": "Do I choose the appointment time myself?",
+       "answer": "<p>You give your preferred date and time range. An administrator confirms the exact time, and it is sent to you by email.</p>"
+      },
+      {
+       "question": "What can I do if my address is outside the service regions?",
+       "answer": "<p>The appointment form cannot be submitted. You can use the measuring guide and get help by messaging us on WhatsApp.</p>"
+      },
+      {
+       "question": "Can I change my appointment?",
+       "answer": "<p>You can cancel your appointment or request a reschedule from the appointment page in your account. Changes are announced by email.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Kostenlose Beratung vor Ort",
+   "slug": "kostenlose-beratung-und-beratung",
+   "summary": "Das Team kommt zu Ihnen, sieht Ihre Fenster und klärt gemeinsam mit Ihnen Maß, Montageart, Modell und Stoff.",
+   "meta_title": "Beratung vor Ort | Klarheit direkt bei Ihnen",
+   "meta_description": "Kostenlose Beratung in den Servicegebieten: Das Team sieht Ihre Fenster vor Ort, klärt Maß und Montageart und hilft bei Modell- und Stoffwahl.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist die Beratung vor Ort?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei der Beratung kommt das Team zu Ihrer Adresse und sieht sich Ihre Fenster vor Ort an. Man betrachtet die Verglasung, klärt Maß und Montageart gemeinsam und berät zu Modell und Stoff. <strong>Der Beratungstermin ist kostenlos</strong> und findet nur in unseren Servicegebieten statt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sie eignet sich besonders für alle mit Formfenstern, für alle, die mehrere Räume zusammen planen, und für alle, die nicht sicher sind, welcher Stoff zu welchem Raum passt. <strong>Die Beratung ist keine Verpflichtung zur Bestellung.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So vereinbaren Sie einen Termin"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Öffnen Sie das Terminformular.",
+      "Geben Sie Name, Telefonnummer, E-Mail-Adresse und Anschrift ein.",
+      "Wählen Sie Ihren Wunschtermin und das gewünschte Zeitfenster.",
+      "Geben Sie das Produkt an, für das Sie sich interessieren.",
+      "Die genaue Uhrzeit wird nach der Freigabe durch die Verwaltung festgelegt und Ihnen per E-Mail mitgeteilt."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eine Registrierung ist nicht nötig. Sie erhalten eine E-Mail, wenn Ihr Termin bestätigt, geändert oder abgesagt wird. Mit einem Konto können Sie Ihren Termin auf der Kontoseite einsehen, absagen oder eine Neuplanung anfragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor und nach der Beratung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Beratung soll Unklarheiten vor der Bestellung ausräumen. Wenn Aufbau des Fensters, Zustand des Glasflügels und Licht im Raum vor Ort zu sehen sind, lässt sich leichter besprechen, welches Modell passt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wenn Sie außerhalb des Servicegebiets wohnen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für Adressen außerhalb des Gebiets kann kein Terminformular gesendet werden. In diesem Fall erhalten Sie Unterstützung über die Messanleitung und den WhatsApp-Chat.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Was wird bei der Beratung besprochen?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Maß der Fenster und Montageart",
+      "Eignung der Montage am Glasflügel ohne Bohren für Ihr Fenster",
+      "Modellwahl: kabellos, Federspannsystem und motorisierte Option",
+      "Stoffart: Tageslicht, Verdunkelung (Dimout), Blackout, Screen oder Wabenstoff",
+      "Besonderer Maßbedarf bei Formfenstern"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Entscheidung nach der Beratung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Ergebnis der Beratung wird festgehalten: bestellt oder Angebot abgegeben, keine Bestellung. Wann Sie entscheiden, bleibt ganz Ihnen überlassen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorbereitung auf die Beratung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kleine Vorbereitungen vor dem Termin machen das Gespräch effizienter.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Räumen Sie Gegenstände vor den Fenstern zur Seite.",
+      "Halten Sie Modelle oder Fotos bereit, die Ihnen gefallen.",
+      "Zeigen Sie dem Team Formfenster, deren Maß Sie interessiert."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Ist die Beratung wirklich kostenlos?",
+       "answer": "<p>Ja, der Beratungstermin ist kostenlos. Er findet nur in unseren Servicegebieten statt.</p>"
+      },
+      {
+       "question": "Muss ich nach der Beratung bestellen?",
+       "answer": "<p>Nein. Die Beratung verpflichtet nicht zur Bestellung; als Ergebnis kann auch festgehalten werden, dass ein Angebot abgegeben wurde und keine Bestellung erfolgte.</p>"
+      },
+      {
+       "question": "Lege ich die Uhrzeit des Termins selbst fest?",
+       "answer": "<p>Sie nennen Ihren Wunschtermin und das gewünschte Zeitfenster. Die genaue Uhrzeit bestätigt die Verwaltung und teilt sie Ihnen per E-Mail mit.</p>"
+      },
+      {
+       "question": "Was kann ich tun, wenn meine Adresse außerhalb des Servicegebiets liegt?",
+       "answer": "<p>Das Terminformular kann nicht gesendet werden. Sie können die Messanleitung nutzen und sich per WhatsApp-Chat unterstützen lassen.</p>"
+      },
+      {
+       "question": "Kann ich meinen Termin ändern?",
+       "answer": "<p>Auf der Terminseite in Ihrem Konto können Sie den Termin absagen oder eine Neuplanung anfragen. Änderungen werden per E-Mail mitgeteilt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Étude et conseil gratuits",
+   "slug": "etude-et-conseil-gratuits",
+   "summary": "L’équipe vient chez vous, voit vos vitrages et précise avec vous les mesures, le mode de pose, le modèle et le tissu.",
+   "meta_title": "Étude et conseil | Précisez votre projet chez vous",
+   "meta_description": "Rendez-vous d’étude gratuit dans nos zones d’intervention : l’équipe voit vos vitrages, précise mesures et pose avec vous et vous conseille modèle et tissu.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu’est-ce que l’étude et conseil ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’étude sur place consiste en la venue de l’équipe à votre adresse pour voir vos fenêtres. On examine vos vitrages, on précise ensemble les mesures et le mode de pose, et on vous conseille sur le modèle et le tissu. <strong>Le rendez-vous d’étude est gratuit</strong> et n’a lieu que dans nos zones d’intervention.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Il convient particulièrement à ceux qui ont des vitrages de forme particulière, qui équipent plusieurs pièces ou qui ne savent pas quel tissu choisir pour quelle pièce. <strong>L’étude n’engage pas à commander.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment prendre rendez-vous ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Ouvrez le formulaire de rendez-vous.",
+      "Saisissez votre nom, votre téléphone, votre e-mail et votre adresse.",
+      "Choisissez la date et la plage horaire qui vous conviennent.",
+      "Indiquez le produit qui vous intéresse.",
+      "L’heure exacte est fixée après validation par un gestionnaire et vous est communiquée par e-mail."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aucun compte n’est nécessaire. Vous recevez un e-mail lorsque votre rendez-vous est confirmé, modifié ou annulé. Si vous avez un compte, vous pouvez consulter votre rendez-vous depuis votre espace, l’annuler ou demander à le replanifier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avant et après l’étude"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’étude sert à lever les incertitudes avant la commande. Lorsque la structure de la fenêtre, l’état du vantail et la lumière de la pièce sont vus sur place, il est plus facile de déterminer quel modèle convient.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Si vous êtes hors zone d’intervention"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les adresses situées hors de nos zones, le formulaire de rendez-vous n’est pas envoyé. Vous pouvez alors vous appuyer sur le guide de mesure et sur les échanges par WhatsApp.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "De quoi parle-t-on pendant l’étude ?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Les dimensions des vitrages et le mode de pose",
+      "L’adéquation de la pose sans perçage sur le vantail à votre fenêtre",
+      "Le choix du modèle : sans cordon, système à ressort ou version motorisée",
+      "Le type de tissu : tamisant, semi-occultant, blackout, screen ou nid d’abeille",
+      "Les mesures spécifiques pour les vitrages de forme particulière"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "La décision après l’étude"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le résultat de l’étude est consigné : commande passée, ou devis remis sans commande. Vous décidez quand vous le souhaitez.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Préparer l’étude"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De petits préparatifs avant le rendez-vous rendent l’échange plus efficace.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Dégagez les objets devant les fenêtres.",
+      "Gardez à portée de main les modèles ou les photos qui vous plaisent.",
+      "Montrez à l’équipe les vitrages de forme particulière dont vous voulez connaître les mesures."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "L’étude est-elle vraiment gratuite ?",
+       "answer": "<p>Oui, le rendez-vous d’étude est gratuit. Il n’a lieu que dans nos zones d’intervention.</p>"
+      },
+      {
+       "question": "Dois-je commander après l’étude ?",
+       "answer": "<p>Non. L’étude n’engage pas à commander, et son résultat peut aussi être consigné comme devis remis, sans commande.</p>"
+      },
+      {
+       "question": "Est-ce moi qui fixe l’heure du rendez-vous ?",
+       "answer": "<p>Vous indiquez la date et la plage horaire souhaitées. L’heure exacte est validée par un gestionnaire et vous est communiquée par e-mail.</p>"
+      },
+      {
+       "question": "Que faire si mon adresse est hors zone d’intervention ?",
+       "answer": "<p>Le formulaire de rendez-vous n’est pas envoyé. Vous pouvez utiliser le guide de mesure et obtenir de l’aide en écrivant par WhatsApp.</p>"
+      },
+      {
+       "question": "Puis-je modifier mon rendez-vous ?",
+       "answer": "<p>Depuis la page des rendez-vous de votre compte, vous pouvez annuler votre rendez-vous ou demander à le replanifier. Les modifications vous sont notifiées par e-mail.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Gratis adviesgesprek aan huis",
+   "slug": "gratis-adviesgesprek-en-consult",
+   "summary": "Het team komt bij u langs, bekijkt uw ramen en bepaalt samen met u de maten, montagewijze, het model en de stof.",
+   "meta_title": "Adviesgesprek aan huis | Duidelijkheid op uw adres",
+   "meta_description": "Gratis adviesgesprek in onze servicegebieden: het team bekijkt uw ramen ter plaatse, bepaalt samen met u maat en montagewijze en adviseert over model en stof.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is een adviesgesprek aan huis?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een adviesgesprek komt het team naar uw adres om uw ramen ter plaatse te bekijken. Uw ramen worden bekeken, maat en montagewijze worden samen bepaald en u krijgt advies over model en stof. <strong>Het adviesgesprek is gratis</strong> en vindt alleen plaats in onze servicegebieden.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het is vooral geschikt voor wie ramen met een bijzondere vorm heeft, meerdere kamers tegelijk wil aanpakken of niet zeker weet welke stof bij welke kamer past. <strong>Een adviesgesprek is geen verplichting om te bestellen.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe maakt u een afspraak?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Open het afspraakformulier.",
+      "Vul uw naam, telefoonnummer, e-mailadres en adres in.",
+      "Kies uw voorkeur voor datum en tijdvak.",
+      "Geef aan in welk product u geïnteresseerd bent.",
+      "Het exacte tijdstip wordt na goedkeuring door een beheerder vastgesteld en per e-mail aan u doorgegeven."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een account is niet nodig. U ontvangt een e-mail wanneer uw afspraak wordt bevestigd, gewijzigd of geannuleerd. Hebt u een account, dan kunt u uw afspraak op de accountpagina bekijken, annuleren of een nieuwe planning aanvragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor en na het adviesgesprek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het adviesgesprek is bedoeld om onzekerheden vóór de bestelling weg te nemen. Als de opbouw van het raam, de staat van het glasvlak en het licht in de kamer ter plaatse worden gezien, is het gemakkelijker te bepalen welk model past.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Als u buiten een servicegebied woont"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Op adressen buiten de servicegebieden kan het afspraakformulier niet worden verzonden. In dat geval kunt u hulp krijgen via de meetgids en via WhatsApp.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wat wordt er besproken?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "De maten van de ramen en de montagewijze",
+      "Of montage op het glasvlak zonder boren geschikt is voor uw raam",
+      "Modelkeuze: draadloos, veerspanningssysteem en motorische optie",
+      "Soort stof: lichtfilterend, verduisterend (dimout), blackout, screen of honingraat",
+      "Speciale maten voor ramen met een bijzondere vorm"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Beslissing na het adviesgesprek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De uitkomst van het adviesgesprek wordt vastgelegd: bestelling geplaatst of offerte gedaan, geen bestelling. U neemt de beslissing wanneer u wilt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voorbereiding op het adviesgesprek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Met een paar kleine voorbereidingen vóór de afspraak verloopt het gesprek efficiënter.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Haal spullen voor de ramen weg.",
+      "Houd modellen of foto's die u mooi vindt bij de hand.",
+      "Wijs het team de ramen met een bijzondere vorm aan waarvan u de maat wilt weten."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is het adviesgesprek echt gratis?",
+       "answer": "<p>Ja, de afspraak voor een adviesgesprek is gratis. Het vindt alleen plaats in onze servicegebieden.</p>"
+      },
+      {
+       "question": "Moet ik na het adviesgesprek bestellen?",
+       "answer": "<p>Nee. Een adviesgesprek is geen verplichting om te bestellen; de uitkomst kan ook worden vastgelegd als offerte gedaan, geen bestelling.</p>"
+      },
+      {
+       "question": "Bepaal ik zelf het tijdstip van de afspraak?",
+       "answer": "<p>U geeft uw voorkeur voor datum en tijdvak door. Het exacte tijdstip wordt door een beheerder goedgekeurd en per e-mail aan u doorgegeven.</p>"
+      },
+      {
+       "question": "Wat kan ik doen als mijn adres buiten een servicegebied ligt?",
+       "answer": "<p>Het afspraakformulier kan dan niet worden verzonden. U kunt de meetgids gebruiken en hulp krijgen via WhatsApp.</p>"
+      },
+      {
+       "question": "Kan ik mijn afspraak wijzigen?",
+       "answer": "<p>Op de afsprakenpagina van uw account kunt u de afspraak annuleren of een nieuwe planning aanvragen. Wijzigingen worden per e-mail gemeld.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

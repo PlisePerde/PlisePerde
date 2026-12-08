@@ -1,0 +1,141 @@
+{
+    "kind": "corporate_hub",
+    "key": "hub",
+    "locales": {
+        "tr": {
+            "title": "Kurumsal",
+            "slug": "kurumsal",
+            "summary": "Şirketimizi, çalışma anlayışımızı, iş ortaklığı yollarımızı ve iletişim bilgilerimizi tek yerden tanıyın.",
+            "meta_title": "Kurumsal: Şirket Bilgileri ve Belgeler",
+            "meta_description": "Hakkımızda, referanslar, sürdürülebilirlik, çocuk güvenliği, bayilik, müşteri hizmetleri ve iletişim sayfalarımıza kurumsal sayfa üzerinden ulaşın.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Şirketimiz"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel plise perde üreten bir firmayız. Bu bölümde bizi tanıyabilir, çalışma biçimimizi, çevre ve çocuk güvenliği yaklaşımımızı öğrenebilir, bayilik ve iletişim yollarına ulaşabilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Müşteri Hizmetleri ve Belgeler"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sıkça sorulan sorulara, müşteri yorumlarına, satış sonrası destek koşullarına ve ödeme için banka hesaplarına bu bölümden ulaşabilirsiniz.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Corporate",
+            "slug": "corporate",
+            "summary": "Get to know our company, the way we work, how to partner with us and how to reach us, all in one place.",
+            "meta_title": "Corporate: Company Information and Documents",
+            "meta_description": "Reach our about, references, sustainability, child safety, dealership, customer service and contact pages from the corporate page.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Our Company"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>We make pleated blinds to measure. In this section you can get to know us, learn how we work and how we approach the environment and child safety, and find the ways to become a dealer or to contact us.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Customer Service and Documents"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Here you can reach the frequently asked questions, customer reviews, after-sales support terms and the bank accounts for payment.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Unternehmen",
+            "slug": "unternehmen",
+            "summary": "Lernen Sie unser Unternehmen, unsere Arbeitsweise, die Möglichkeiten einer Partnerschaft und unsere Kontaktdaten an einem Ort kennen.",
+            "meta_title": "Unternehmen: Firmeninformationen und Dokumente",
+            "meta_description": "Über uns, Referenzen, Nachhaltigkeit, Kindersicherheit, Partnerprogramm, Kundenservice und Kontakt erreichen Sie über die Unternehmensseite.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Unser Unternehmen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wir fertigen Plissees nach Maß. In diesem Bereich lernen Sie uns kennen, erfahren, wie wir arbeiten und wie wir Umwelt und Kindersicherheit angehen, und finden den Weg zum Partnerprogramm und zu unserem Kontakt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kundenservice und Dokumente"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hier erreichen Sie die häufig gestellten Fragen, Kundenbewertungen, die Bedingungen für den Kundendienst nach dem Kauf und die Bankverbindungen für die Zahlung.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Entreprise",
+            "slug": "entreprise",
+            "summary": "Découvrez notre entreprise, notre façon de travailler, les moyens de devenir partenaire et de nous joindre, au même endroit.",
+            "meta_title": "Entreprise : informations et documents",
+            "meta_description": "Accédez depuis la page Entreprise à nos pages À propos, références, durabilité, sécurité des enfants, concession, service client et contact.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Notre entreprise"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Nous fabriquons des stores plissés sur mesure. Cette rubrique vous permet de nous découvrir, de connaître notre manière de travailler et notre approche de l’environnement et de la sécurité des enfants, et de trouver comment devenir revendeur ou nous contacter.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Service client et documents"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vous y trouverez la foire aux questions, les avis clients, les conditions du service après-vente et les coordonnées bancaires pour le paiement.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Bedrijf",
+            "slug": "bedrijf",
+            "summary": "Maak op één plek kennis met ons bedrijf, onze werkwijze, de manieren om partner te worden en hoe u ons bereikt.",
+            "meta_title": "Bedrijf: bedrijfsinformatie en documenten",
+            "meta_description": "Bereik via de bedrijfspagina onze pagina’s over ons, referenties, duurzaamheid, kindveiligheid, dealerschap, klantenservice en contact.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ons bedrijf"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wij maken plissé op maat. In deze rubriek maakt u kennis met ons, leest u hoe wij werken en hoe wij omgaan met het milieu en de veiligheid van kinderen, en vindt u de weg naar dealerschap en contact.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Klantenservice en documenten"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hier vindt u de veelgestelde vragen, klantbeoordelingen, de voorwaarden voor service na aankoop en de bankrekeningen voor betaling.</p>"
+                }
+            ]
+        }
+    }
+}

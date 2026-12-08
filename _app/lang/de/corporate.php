@@ -1,0 +1,137 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'learn_more' => 'Mehr erfahren',
+    'rating_of' => ':rating von 5 Sternen',
+    'testimonials' => 'Kundenstimmen',
+    'scroll_sideways' => 'Mit den Pfeiltasten seitlich blättern.',
+    'partners' => 'Referenzen',
+    'statistics' => 'Zahlen im Überblick',
+    'trend' => [
+        'up' => 'Anstieg',
+        'down' => 'Rückgang',
+        'flat' => 'unverändert',
+    ],
+    'empty' => [
+        'title' => 'Noch keine Inhalte',
+        'features' => 'Es wurden noch keine Merkmale hinzugefügt.',
+        'testimonials' => 'Es gibt noch keine Kundenstimmen.',
+        'partners' => 'Es wurden noch keine Referenzen hinzugefügt.',
+        'stats' => 'Es gibt keine Zahlen zum Anzeigen.',
+        'team' => 'Die Teammitglieder werden hier bald aufgeführt.',
+        'careers' => 'Derzeit gibt es keine offenen Stellen.',
+        'careers_filtered' => 'In diesem Bereich gibt es keine offenen Stellen.',
+        'timeline' => 'Es wurden noch keine Meilensteine hinzugefügt.',
+        'resources' => 'Es gibt keine Dateien zum Herunterladen.',
+        'support' => 'Es gibt keine Support-Links zum Anzeigen.',
+    ],
+    'team' => [
+        'label' => 'Unser Team',
+        'profiles' => 'Profile von :name',
+        'profile_on' => ':name auf :network',
+    ],
+    'networks' => [
+        'email' => 'E-Mail',
+    ],
+    'careers' => [
+        'label' => 'Offene Stellen',
+        'department' => 'Bereich',
+        'location' => 'Standort',
+        'type' => 'Beschäftigungsart',
+        'posted' => 'Veröffentlicht am',
+        'closed' => 'Geschlossen',
+        'apply' => 'Jetzt bewerben',
+        'filter_label' => 'Nach Bereich filtern',
+        'all' => 'Alle',
+        'showing' => 'Angezeigte offene Stellen: :count',
+    ],
+    'form' => [
+        'fix_errors' => 'Einige Felder im Formular müssen korrigiert werden.',
+        'name' => 'Vor- und Nachname',
+        'email' => 'E-Mail',
+        'phone' => 'Telefon',
+        'choose' => 'Bitte wählen',
+        'privacy' => 'Datenschutzhinweis lesen',
+        'sending' => 'Wird gesendet',
+    ],
+    'job_form' => [
+        'title' => 'Bewerbungsformular',
+        'sent' => 'Ihre Bewerbung ist eingegangen. Wir melden uns in Kürze bei Ihnen.',
+        'role' => 'Stelle',
+        'note' => 'Anschreiben',
+        'note_hint' => 'Stellen Sie sich in wenigen Sätzen vor.',
+        'cv' => 'Lebenslauf',
+        'consent' => 'Ich stimme zu, dass meine Bewerbungsdaten für das Auswahlverfahren verarbeitet werden.',
+        'submit' => 'Bewerbung senden',
+    ],
+    'quote_form' => [
+        'title' => 'Angebotsanfrage',
+        'sent' => 'Ihre Angebotsanfrage ist eingegangen. Wir melden uns in Kürze bei Ihnen.',
+        'product' => 'Gewünschtes Produkt',
+        'width' => 'Breite',
+        'height' => 'Höhe',
+        'quantity' => 'Menge',
+        'unit_hint' => 'Geben Sie das Maß in Millimetern an.',
+        'message' => 'Ihre Nachricht',
+        'consent' => 'Ich stimme zu, dass meine Kontaktdaten für das Angebot verwendet werden.',
+        'submit' => 'Angebot anfragen',
+    ],
+    'newsletter' => [
+        'title' => 'Newsletter abonnieren',
+        'sent' => 'Vielen Dank. Bitte bestätigen Sie Ihre Anmeldung per E-Mail.',
+        'submit' => 'Anmelden',
+        'consent' => 'Ich stimme dem Erhalt von Newsletter-E-Mails zu.',
+    ],
+    'case_study' => [
+        'challenge' => 'Herausforderung',
+        'result' => 'Ergebnis',
+        'read' => 'Fallstudie lesen',
+    ],
+    'article' => [
+        'reading_time' => ':minutes Min. Lesezeit',
+    ],
+    'event' => [
+        'full' => 'Ausgebucht',
+        'cancelled' => 'Abgesagt',
+        'past' => 'Beendet',
+        'register' => 'Anmelden',
+    ],
+    'author' => [
+        'label' => 'Über den Autor',
+        'written_by' => 'Verfasst von',
+    ],
+    'related' => [
+        'title' => 'Weiterführende Inhalte',
+    ],
+    'share' => [
+        'title' => 'Teilen',
+        'copied' => 'Link kopiert.',
+        'failed' => 'Der Link konnte nicht kopiert werden.',
+        'native' => 'Teilen',
+        'copy' => 'Link kopieren',
+        'on' => 'Auf :network teilen',
+    ],
+    'timeline' => [
+        'label' => 'Unternehmensgeschichte',
+    ],
+    'map' => [
+        'hours' => 'Öffnungszeiten',
+        'closed' => 'Geschlossen',
+        'directions' => 'Route planen',
+        'open_in' => 'In Karten öffnen',
+    ],
+    'resources' => [
+        'label' => 'Downloads',
+        'download' => 'Herunterladen',
+    ],
+    'press' => [
+        'title' => 'Pressemappe',
+        'files' => 'Markendateien',
+        'contact' => 'Pressekontakt:',
+    ],
+    'support' => [
+        'label' => 'Hilfe und Kontakt',
+    ],
+];

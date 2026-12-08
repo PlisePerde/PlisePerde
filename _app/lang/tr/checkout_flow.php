@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'conflict' => 'Bu sipariş isteği daha önce farklı bilgilerle gönderildi. Lütfen toplamı kontrol edip yeniden onaylayın.',
+    'cart_changed' => 'Sepetiniz başka bir sekmede veya cihazda değişti. Güncel sepeti kontrol edip yeniden onaylayın.',
+    'price_updated' => 'Fiyat güncellendi (önceki birim fiyat: :old).',
+    'merge_capped' => 'Giriş yaptığınızda birleşen sepette :count satırın adedi izin verilen en yüksek adede indirildi.',
+    'no_html' => 'Bu alanda HTML kullanılamaz.',
+    'stage_locked' => 'Bu aşama, önceki aşamalar tamamlanınca açılır.',
+    'return_to_cart' => 'Sepete Dön ve Düzenle',
+    'continue' => 'Devam Et',
+    'stages' => [
+        'address' => 'Adres',
+        'delivery' => 'Teslimat',
+        'payment' => 'Ödeme',
+        'consent' => 'Notlar ve Onaylar',
+        'summary' => 'Özet ve Kupon',
+    ],
+    'neighbourhood' => 'Mahalle',
+    'directions' => 'Adres Tarifi (isteğe bağlı)',
+    'visit_title' => 'Montaj Randevusu Tercihi',
+    'visit_hint' => 'Tercih ettiğiniz günü ve zaman aralığını seçin. Kesin randevu üretim tamamlandıktan sonra onaylanır.',
+    'visit_date' => 'Tercih Edilen Gün',
+    'coupon_apply' => 'Kuponu Uygula',
+    'coupon_applied' => 'Kupon uygulandı.',
+    'coupon_needs_details' => 'Kuponu uygulamak için önce önceki aşamaları tamamlayın.',
+    'coupon_dropped' => 'Kupon kaldırıldı; yeni toplamı kontrol edip yeniden onaylayın.',
+    'discount' => 'İndirim',
+    'order_total' => 'Ödenecek Toplam',
+    'nothing_to_pay' => 'Ödenecek tutar yok; ödeme adımı atlanır.',
+    'total_changed_title' => 'Sipariş Toplamı Değişti',
+    'total_changed_line' => 'Önceki toplam :old, yeni toplam :new.',
+    'privacy_read' => 'Siparişi onaylamadan önce KVKK Aydınlatma Metni’ni okuduğunuzu beyan edersiniz:',
+    'line_out_of_stock' => 'Bu satır için yeterli stok kalmadı.',
+    'line_service_area' => 'Bu hizmet seçtiğiniz adrese verilemiyor. Devam etmek için satırı sepetten çıkarın.',
+    'edit_line' => 'Düzenle',
+    'capped' => 'Adet izin verilen en yüksek adede indirildi.',
+];

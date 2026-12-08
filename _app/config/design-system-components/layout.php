@@ -1,0 +1,133 @@
+<?php
+
+declare(strict_types=1);
+
+/*
+|--------------------------------------------------------------------------
+| Design system registry: layout and navigation components (DS-30)
+|--------------------------------------------------------------------------
+| name => entry, same shape as the entries of config/design-system.php.
+*/
+
+return [
+    'card' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Layout',
+        'anatomy' => ['container', 'media', 'eyebrow', 'title (heading)', 'body', 'meta list', 'footer actions', 'selected mark'],
+        'use_when' => 'Any grouped content that is not a product or a category: a guide, a contact channel, a choice. Variants plain, outlined, interactive and selected; vertical or horizontal.',
+        'avoid_when' => 'Products and categories (use product-card and category-card), a single status message (alert) or a long form (fieldset).',
+        'a11y' => 'The heading level is a prop so the page outline stays right. With an address the title is the only link and a pseudo element stretches it over the card, so a screen reader meets one link; focus draws a ring around the card. The selected state is said in words and by an icon. The footer actions sit above the link layer as separate controls.',
+        'related' => ['card-group', 'product-card', 'category-card', 'list-row'],
+    ],
+    'card-group' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Layout',
+        'anatomy' => ['grid or list wrapper', 'cards'],
+        'use_when' => 'Arranging cards in one to four columns, or as a single stacked list, with every row as tall as its tallest card.',
+        'avoid_when' => 'Product listings that need the listing grid with filters and paging (use the category page), or content that is not made of cards (use columns).',
+        'a11y' => 'tag="ul" gives a real list when the cards are tag="li" (role=list keeps the semantics in Safari); the order in the source is the reading and tab order, columns only change the visual layout.',
+        'related' => ['card', 'grid', 'columns'],
+    ],
+    'accordion' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Content',
+        'anatomy' => ['group', 'heading', 'trigger button', 'chevron', 'region'],
+        'use_when' => 'A list of optional answers or detail blocks where showing everything would make the page long. Single or multiple open items, deep link by hash.',
+        'avoid_when' => 'FAQ blocks that carry FAQ schema (faq keeps its own markup), switching between peer views (tabs) or content the visitor needs to compare side by side.',
+        'a11y' => 'WAI-ARIA accordion: a button inside each heading with aria-expanded and aria-controls, a labelled region per item, Up, Down, Home and End move between buttons. A disabled item stays focusable with aria-disabled. Closed regions are inert. Without JavaScript every region is open; the height animation honours prefers-reduced-motion.',
+        'related' => ['faq', 'tabs', 'info-panel', 'tree-view'],
+    ],
+    'info-panel' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Content',
+        'anatomy' => ['aside', 'icon', 'title (heading)', 'body', 'actions', 'fold toggle'],
+        'use_when' => 'A callout beside or inside the content: a service offer, a made-to-measure note, extra detail. Neutral or highlight, optionally folded away.',
+        'avoid_when' => 'Messages about the state of the page or a form (alert), blocking decisions (dialog) or transient confirmations (toast).',
+        'a11y' => 'A complementary aside named by its title; the title is a heading of the chosen level. The collapsible form is a native details element, so Enter and Space work without scripting. The highlight variant keeps a line and an icon, not colour alone.',
+        'related' => ['alert', 'accordion', 'card', 'toggletip'],
+    ],
+    'toc' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Navigation',
+        'anatomy' => ['navigation landmark', 'title summary', 'ordered list', 'links'],
+        'use_when' => 'Long articles and guides with several h2 and h3 headings, so a reader can jump and see where they are.',
+        'avoid_when' => 'Short pages with fewer headings than the minimum (it stays hidden) or navigation between different pages (breadcrumb, tabs).',
+        'a11y' => 'A named nav landmark. The list is built in the browser from the headings of the target container, ids are added when missing, the heading in view carries aria-current="location". Sticky only from the large breakpoint, folded under its title on a phone. Hidden without JavaScript, so it never shows an empty shell.',
+        'related' => ['breadcrumb', 'tree-view', 'accordion', 'columns'],
+    ],
+    'load-more' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Navigation',
+        'anatomy' => ['status line', 'progress bar', 'button or link'],
+        'use_when' => 'Beside the pagination of a long list when the visitor should keep scrolling: it shows "Showing X of Y", the share shown and the next batch action.',
+        'avoid_when' => 'Lists the visitor must be able to address by page number (use pagination) or very short lists.',
+        'a11y' => 'The status line is a polite live region so each new batch is announced. The bar is a native progress element named by a label and described by the status. As a link it works without JavaScript; with a Livewire action it loads in place and the button reports aria-busy.',
+        'related' => ['pagination', 'progress-bar', 'button', 'inline-loading'],
+    ],
+    'back-to-top' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Navigation',
+        'anatomy' => ['sentinel', 'fixed icon button'],
+        'use_when' => 'Long pages (blog posts, listings, the site map) where the header is far away after scrolling.',
+        'avoid_when' => 'Short pages, or screens that already keep a sticky action bar in the same corner.',
+        'a11y' => 'A 44 px button with an accessible name. It appears when an IntersectionObserver sees the sentinel leave the viewport, so no scroll listener runs. It scrolls up, moves focus to the main content, and does not animate when prefers-reduced-motion is set. Hidden without JavaScript.',
+        'related' => ['sticky-cta', 'icon-button', 'tab-bar'],
+    ],
+    'search-suggestions' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Forms',
+        'anatomy' => ['listbox', 'query group', 'recent group', 'product group with thumbnails', 'see all row', 'loading and empty states'],
+        'use_when' => 'Under a search field: suggested queries, recent searches and product hits, with the typed part marked.',
+        'avoid_when' => 'The full results page (search results use the listing), or fields with a fixed set of values (select, combobox).',
+        'a11y' => 'A listbox of options in labelled groups; the field keeps focus and the Alpine hook moves aria-activedescendant with Up and Down, Enter opens the active option and Escape clears it. The highlight is a mark element built from escaped text and matches without regard to case or accents. Loading and empty states are polite status messages.',
+        'related' => ['combobox', 'search-help', 'inline-loading', 'empty-state'],
+    ],
+    'sitemap-list' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Navigation',
+        'anatomy' => ['navigation landmark', 'section heading', 'link list', 'limit note', 'empty message'],
+        'use_when' => 'The HTML site map page: pages, categories, products, blog posts and legal documents, one named section each.',
+        'avoid_when' => 'The main menu, the footer links or the XML sitemap (a technical file).',
+        'a11y' => 'A named nav landmark; every section is a labelled region with its own h2, links are at least 44 px high. A section without links is left out and an empty page says so.',
+        'related' => ['footer', 'breadcrumb', 'structured-list', 'link'],
+    ],
+    'section' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Layout',
+        'anatomy' => ['band', 'container', 'heading', 'description', 'content'],
+        'use_when' => 'A full-width band of a page with its own ground (default, muted, inverse, bordered), a container width and an optional heading and anchor id.',
+        'avoid_when' => 'Grouping inside a card or a form, or a page header (use page-header).',
+        'a11y' => 'A section with a heading and an id is a named region and a target for in-page and skip links; the heading level is a prop. The inverse variant uses light text on a dark ground that meets 4.5:1 contrast.',
+        'related' => ['columns', 'page-header', 'image-text', 'grid'],
+    ],
+    'columns' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Layout',
+        'anatomy' => ['grid container', 'columns'],
+        'use_when' => 'Two to four equal columns, or a fixed sidebar beside a main column, that collapse to one column on a phone.',
+        'avoid_when' => 'A list of cards (card-group) or a data grid (data-table).',
+        'a11y' => 'Pure layout with no roles. Source order is reading and tab order, so write the sidebar where it should be read; it stacks above or below the main column in that order on a phone.',
+        'related' => ['section', 'card-group', 'grid', 'toc'],
+    ],
+    'skip-links' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Navigation',
+        'anatomy' => ['link group', 'skip links'],
+        'use_when' => 'At the top of every page. The layout renders the main content link; add more (navigation, search, footer) on pages with several large regions.',
+        'avoid_when' => 'Inside content, or pointing at a target that is not on the page.',
+        'a11y' => 'The first stops of the keyboard path. Each link is visually hidden until focused, then shows at the top of the page; its target is focusable (main has tabindex -1). With more than one link the group is a named nav landmark.',
+        'related' => ['layout', 'link', 'header', 'breadcrumb'],
+    ],
+];

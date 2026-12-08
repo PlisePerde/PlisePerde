@@ -1,0 +1,261 @@
+{
+    "kind": "corporate",
+    "key": "dealership",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Bayilik",
+            "slug": "plise-perde-bayilik",
+            "summary": "Ölçüye özel plise perde satışında iş ortağı olmak için bayilik sürecini ve başvuru adımlarını öğrenin.",
+            "meta_title": "Plise Perde Bayilik ve İş Ortaklığı",
+            "meta_description": "Ölçüye özel plise perde bayilik ağına katılmak için başvuru adımları, istenen bilgiler ve iş ortaklığı süreci.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "İş Ortaklığı"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bayilik ağımıza katılarak ölçüye özel üretim, şeffaf fiyatlandırma ve lojistik altyapımızdan yararlanabilirsiniz. Yurt içi ve yurt dışı gönderim yapılır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başvuru Adımları"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Başvuru formunu doldurun; sistem başvurunuza otomatik bir kod verir.",
+                        "Satış ekibimiz belgelerinizi ön değerlendirmeden geçirir.",
+                        "Ürün gamı, özel fiyat ve lojistik planı sizinle paylaşılır.",
+                        "Onay sonrası özel giriş ve eğitim içerikleri açılır."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başvuruda İstenenler"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Vergi levhası veya şirket bilgisi",
+                        "Planlanan satış kanalları ve ekip büyüklüğü",
+                        "İhtiyaç duyulan ürün gamı ve sipariş hacmi"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vergi levhası, referans proje veya showroom görselleri gibi belgeleri başvuruya ekleyebilirsiniz; bu belgeler süreci hızlandırır.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Dealership",
+            "slug": "dealership",
+            "summary": "Learn about the dealership process and how to apply to become a partner in selling made-to-measure pleated blinds.",
+            "meta_title": "Pleated Blind Dealership and Partnership",
+            "meta_description": "Application steps, the information we ask for and the partnership process for joining our made-to-measure pleated blind dealer network.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Partnership"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>By joining our dealer network you can use our made-to-measure production, transparent pricing and logistics. We ship within the country and abroad.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Application Steps"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Fill in the application form; the system gives your application a code automatically.",
+                        "Our sales team reviews your documents in a first evaluation.",
+                        "The product range, special pricing and logistics plan are shared with you.",
+                        "After approval, private access and training content are opened."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What We Ask For"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tax certificate or company information",
+                        "Planned sales channels and team size",
+                        "The product range and order volume you need"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>You can attach documents such as a tax certificate, reference projects or showroom photos to your application; they speed up the process.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Partnerprogramm",
+            "slug": "partnerprogramm",
+            "summary": "Erfahren Sie, wie das Partnerprogramm abläuft und wie Sie sich als Partner für den Verkauf von Plissees nach Maß bewerben.",
+            "meta_title": "Plissee-Partnerprogramm und Zusammenarbeit",
+            "meta_description": "Bewerbungsschritte, benötigte Angaben und Ablauf der Zusammenarbeit für den Einstieg in unser Händlernetz für Plissees nach Maß.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zusammenarbeit"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Als Partner nutzen Sie unsere Fertigung nach Maß, transparente Preise und unsere Logistik. Wir liefern im Inland und ins Ausland.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bewerbungsschritte"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Füllen Sie das Bewerbungsformular aus; das System vergibt automatisch einen Code.",
+                        "Unser Vertriebsteam prüft Ihre Unterlagen in einer ersten Bewertung.",
+                        "Sortiment, Sonderpreise und Logistikplan werden mit Ihnen besprochen.",
+                        "Nach der Freigabe werden Ihr Zugang und die Schulungsinhalte freigeschaltet."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Das benötigen wir"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Gewerbenachweis oder Firmenangaben",
+                        "Geplante Vertriebskanäle und Teamgröße",
+                        "Benötigtes Sortiment und Bestellvolumen"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sie können der Bewerbung Unterlagen wie einen Gewerbenachweis, Referenzprojekte oder Bilder Ihres Showrooms beifügen; das beschleunigt das Verfahren.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Concession de stores plissés",
+            "slug": "concession",
+            "summary": "Découvrez le déroulement de la concession et les étapes pour devenir partenaire de la vente de stores plissés sur mesure.",
+            "meta_title": "Concession et partenariat pour stores plissés",
+            "meta_description": "Étapes de candidature, informations demandées et déroulement du partenariat pour rejoindre notre réseau de revendeurs de stores plissés sur mesure.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Partenariat"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>En rejoignant notre réseau de revendeurs, vous profitez de notre fabrication sur mesure, de tarifs transparents et de notre logistique. Nous expédions au niveau national et à l’international.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Étapes de candidature"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Remplissez le formulaire de candidature ; le système attribue automatiquement un code à votre demande.",
+                        "Notre équipe commerciale examine vos documents lors d’une première évaluation.",
+                        "La gamme, les tarifs spéciaux et le plan logistique vous sont présentés.",
+                        "Après validation, un accès privé et des contenus de formation sont ouverts."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ce que nous demandons"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Un justificatif d’entreprise ou les informations de la société",
+                        "Les canaux de vente prévus et la taille de l’équipe",
+                        "La gamme de produits et le volume de commandes souhaités"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vous pouvez joindre à votre candidature des documents tels qu’un justificatif d’entreprise, des projets de référence ou des photos de votre showroom ; ils accélèrent la procédure.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Plissé-dealerschap",
+            "slug": "dealerschap",
+            "summary": "Lees hoe het dealerschap werkt en hoe u zich aanmeldt als partner voor de verkoop van plissé op maat.",
+            "meta_title": "Plissé-dealerschap en samenwerking",
+            "meta_description": "Aanmeldstappen, gevraagde gegevens en het samenwerkingsproces om aan te sluiten bij ons dealernetwerk voor plissé op maat.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Samenwerking"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Als dealer maakt u gebruik van onze productie op maat, transparante prijzen en onze logistiek. Wij leveren in binnen- en buitenland.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Aanmeldstappen"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Vul het aanmeldformulier in; het systeem geeft uw aanvraag automatisch een code.",
+                        "Ons verkoopteam beoordeelt uw documenten in een eerste beoordeling.",
+                        "Het assortiment, bijzondere prijzen en het logistieke plan worden met u gedeeld.",
+                        "Na goedkeuring wordt een eigen toegang met trainingsmateriaal geopend."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat wij vragen"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Inschrijving of bedrijfsgegevens",
+                        "Geplande verkoopkanalen en teamgrootte",
+                        "Het gewenste assortiment en bestelvolume"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>U kunt documenten zoals een bedrijfsinschrijving, referentieprojecten of foto’s van uw showroom bij de aanvraag voegen; dat versnelt de procedure.</p>"
+                }
+            ]
+        }
+    }
+}

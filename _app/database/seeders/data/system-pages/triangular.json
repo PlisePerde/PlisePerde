@@ -1,0 +1,540 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Üçgen Plise Perde",
+   "slug": "ucgen-plise-perde",
+   "summary": "Üçgen ve alınlık pencereleri için özel form üretimi. Çatı katları ve mimari camlarda kesintisiz uyum.",
+   "meta_title": null,
+   "meta_description": "Üçgen plise perde: çatı katı ve alınlık pencereleri için açıya göre kalıplanan özel form üretim. Hareketli veya sabit panel seçenekleri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Açıya Göre Kalıplama: Üçgenin tüm açı ve kenarları ölçülerek tekil üretim yapılır.",
+      "Hareketli veya Sabit: Açılı kenarda toplanan hareketli sistem ya da sabit form paneli.",
+      "Mimari Uyum: Form pencerenin tasarım karakterini koruyan kesintisiz görünüm.",
+      "Işık & Gizlilik Dengesi: Gün ışığını süzerken iç mekanı dışarıya kapatan kumaş seçenekleri."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Üçgen Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üçgen plise perde; çatı katı alınlıkları, asma tavan pencereleri ve mimari üçgen formlu camlar için özel olarak üretilen plise sistemidir. Pencerenin açılarına ve kenar ölçülerine göre tekil olarak kalıplanır; hazır ölçü değil, tamamen projeye özel üretimdir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üçgen formlarda iki tip çözüm vardır: kumaşın yalnızca alt kenardan kısmi hareket ettiği <strong>hareketli üçgen</strong> ve tamamen sabit üretilen <strong>form kumaş</strong> paneller. Hangi tipin uygun olduğu, üçgenin açısına ve perdeyi kullanma beklentinize göre belirlenir. Açılı üst kenarda hareketli sistemde kumaş, açıyı takip eden kılavuz rayı boyunca toplanır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Milimetrik form uyumu:</strong> Üçgenin her açısı ölçülerek kalıplanır; boşluk kalmaz.",
+      "<strong>Mimari koruma:</strong> Özel form pencerelerin mimari karakteri standart perdeyle bozulmaz.",
+      "<strong>Işık yönetimi:</strong> Çatı katı ve galeri boşluklarında gündüz ışığından feragat etmeden gizlilik sağlar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Çatı katı ve tavan arası pencereler",
+      "Villa ve ev alınlık (gable) camları",
+      "Asma kat galeri pencereleri",
+      "Mimari üçgen form camlar",
+      "Ahşap çatı strüktür camları"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üçgen pencerelerde açı ve kenar ölçülerinin hassas alınması gerekir; keşif formumuzdaki şablonla veya ekibimizin yerinde ölçümüyle üretim ölçüsü çıkarılır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Üçgen pencere perdesi açılıp kapanır mı?",
+       "answer": "<p>Üçgenin formuna bağlıdır. Eşkenar ve geniş açılı üçgenlerde alt kenardan toplanan hareketli sistem yapılabilir; dar açılı (daralan) üçgenlerde ise sabit form paneli önerilir.</p>"
+      },
+      {
+       "question": "Ölçüyü kendim alabilir miyim?",
+       "answer": "<p>Üç kenar uzunluğu ve iki açı bilgisi yeterlidir. Keşif formumuzdaki şemayı izleyerek alabilirsiniz; emin olamazsanız ücretsiz yerinde ölçü hizmetimiz var.</p>"
+      },
+      {
+       "question": "Üçgen plise perde fiyatı standart olandan farklı mı?",
+       "answer": "<p>Evet, form üretim özel kalıplama gerektirdiği için standart dikdörtgen perdeden farklı fiyatlanır. Net fiyat için ölçülerinizi iletmeniz yeterli.</p>"
+      },
+      {
+       "question": "Karartma kumaşı üçgen formda kullanılır mı?",
+       "answer": "<p>Evet, üçgen panellerde de karartma ve yarı geçirgen kumaş seçeneklerimiz kullanılabilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Triangular Pleated Blind",
+   "slug": "triangular-pleated-blind",
+   "summary": "Special form production for triangular and transom windows. Seamless fit in attic floors and architectural glass.",
+   "meta_title": null,
+   "meta_description": "Triangular pleated blind: special form production moulded to angle for attic and transom windows. Movable or fixed panel options.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Moulding to Angle: Individual production by measuring all angles and edges of the triangle.",
+      "Movable or Fixed: Movable system gathering on the angled edge or fixed form panel.",
+      "Architectural Harmony: Seamless appearance preserving the design character of the form window.",
+      "Light & Privacy Balance: Fabric options that filter daylight while closing the interior to the outside."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Triangular Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The triangular pleated blind is a pleated system specially produced for attic transoms, clerestory windows and architectural triangular glass. It is individually moulded according to the window's angles and edge measurements; it is not ready-made, it is entirely project-specific production.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>There are two types of solutions in triangular forms: the <strong>movable triangle</strong> where the fabric moves partially only from the bottom edge and the completely fixed <strong>form fabric</strong> panels. Which type is suitable is determined according to the triangle's angle and your expectation of using the blind. In the movable system on an angled top edge, the fabric gathers along the guide rail that follows the angle.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Millimetric form fit:</strong> Every angle of the triangle is measured and moulded; no gap remains.",
+      "<strong>Architectural preservation:</strong> The architectural character of special-form windows is not spoiled by standard blinds.",
+      "<strong>Light management:</strong> Provides privacy in attic and gallery spaces without giving up daytime light."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Attic and loft windows",
+      "Villa and house gable glazing",
+      "Mezzanine gallery windows",
+      "Architectural triangular glazing",
+      "Wooden roof structure glazing"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For triangular windows the angle and edge measurements must be taken precisely; the production measurement is obtained with the template in our survey form or with our team's on-site measurement.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does a triangular window blind open and close?",
+       "answer": "<p>It depends on the triangle's form. Movable systems that gather from the bottom edge can be made on equilateral and wide-angled triangles; on narrow-angled (tapering) triangles a fixed form panel is recommended.</p>"
+      },
+      {
+       "question": "Can I take the measurement myself?",
+       "answer": "<p>The three edge lengths and two angle information is sufficient. You can take them by following the scheme in our survey form; if you are not sure, we have a free on-site measurement service.</p>"
+      },
+      {
+       "question": "Is the triangular pleated blind price different from standard?",
+       "answer": "<p>Yes, since form production requires special moulding, it is priced differently from standard rectangular blinds. It is enough to send us your measurements for a clear price.</p>"
+      },
+      {
+       "question": "Is blackout fabric used on triangular form?",
+       "answer": "<p>Yes, our blackout and semi-transparent fabric options can also be used on triangular panels.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Dreiecksplissee",
+   "slug": "dreiecksplissee",
+   "summary": "Spezialformproduktion für dreieckige und Oberlichtfenster. Nahtlose Passform in Dachgeschossen und architektonischen Verglasungen.",
+   "meta_title": null,
+   "meta_description": "Dreiecksplissee: Spezialformproduktion nach Winkel für Dachgeschoss- und Oberlichtfenster. Bewegliche oder feste Panel-Optionen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Formung nach Winkel: Individuelle Fertigung durch Vermessen aller Winkel und Kanten des Dreiecks.",
+      "Beweglich oder Fest: Bewegliches System, das sich an der geneigten Kante sammelt, oder festes Formpaneel.",
+      "Architektonische Harmonie: Nahtloses Erscheinungsbild, das den Designcharakter des Formfensters bewahrt.",
+      "Licht- & Privatheitsbalance: Stoffoptionen, die Tageslicht filtern und den Innenraum nach außen abschirmen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das Dreieck-Plissee-System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Dreieck-Plissee ist ein speziell für Dachgeschoss-Oberlichter, Fensterbänder und architektonische Dreieckverglasungen gefertigtes Plissee-System. Es wird individuell nach den Winkeln und Kantenmaßen des Fensters geformt; es ist keine Standardgröße, sondern eine vollständig projektspezifische Fertigung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Dreieckformen gibt es zwei Lösungsarten: das <strong>bewegliche Dreieck</strong>, bei dem sich der Stoff nur von der unteren Kante teilweise bewegt, und die vollständig feste <strong>Formstoff</strong>-Paneele. Welche Art geeignet ist, wird je nach Winkel des Dreiecks und Ihrer Erwartung an die Plissee-Nutzung festgelegt. Beim beweglichen System an der geneigten Oberkante sammelt sich der Stoff entlang der winkelfolgenden Führungsschiene.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Millimetergenaue Formpassung:</strong> Jeder Winkel des Dreiecks wird gemessen und geformt; es bleibt keine Lücke.",
+      "<strong>Architektonische Bewahrung:</strong> Der architektonische Charakter von Sonderformfenstern wird durch Standardplissees nicht gestört.",
+      "<strong>Lichtmanagement:</strong> Bietet Privatsphäre in Dachgeschoss- und Galerieräumen, ohne auf Tageslicht zu verzichten."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Dachgeschoss- und Dachbodenfenster",
+      "Giebelverglasungen an Villen und Häusern",
+      "Galeriefenster über Zwischengeschossen",
+      "Dreieckige Architekturverglasungen",
+      "Glasflächen in Holz-Dachstühlen"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Dreiecksfenstern müssen Winkel und Kantenmaße präzise abgenommen werden; das Fertigungsmaß ergibt sich über die Schablone in unserem Aufmaßformular oder die Vor-Ort-Vermessung unseres Teams.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Öffnet und schließt sich ein Dreiecksfenster-Plissee?",
+       "answer": "<p>Es hängt von der Form des Dreiecks ab. Bei gleichseitigen und weitwinkligen Dreiecken kann ein von der Unterkante sammelndes Bewegungssystem gefertigt werden; bei spitzwinkligen (sich verjüngenden) Dreiecken wird ein festes Formpaneel empfohlen.</p>"
+      },
+      {
+       "question": "Kann ich das Maß selbst abnehmen?",
+       "answer": "<p>Die drei Kantenlängen und zwei Winkelangaben genügen. Sie können sie nach dem Schema in unserem Angebotformular abnehmen; bei Unsicherheit bieten wir einen kostenlosen Vor-Ort-Messservice.</p>"
+      },
+      {
+       "question": "Unterscheidet sich der Preis des Dreieckplissees vom Standard?",
+       "answer": "<p>Ja, da die Formfertigung eine spezielle Formgebung erfordert, wird sie anders bepreist als Standardrechteckplissees. Für einen klaren Preis genügt es, uns Ihre Maße zu senden.</p>"
+      },
+      {
+       "question": "Wird Blackout-Stoff auf Dreieckform verwendet?",
+       "answer": "<p>Ja, unsere Blackout- und halbtransparenten Stoffoptionen können auch auf Dreieckpaneelen verwendet werden.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Driehoekplisségordijn",
+   "slug": "driehoekplissegordijn",
+   "summary": "Speciale vormproductie voor driehoekige en bovenlichtramen. Naadloze pasvorm in zolders en architectonische beglazing.",
+   "meta_title": null,
+   "meta_description": "Driehoekplissé: speciale vormproductie naar hoek voor zolder- en bovenlichtramen. Bewegende of vaste paneelopties.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Vorming naar hoek: Individuele productie door alle hoeken en randen van de driehoek te meten.",
+      "Bewegend of Vast: Bewegend systeem dat op de schuine rand verzamelt of vast vormpaneel.",
+      "Architectonische harmonie: Naadloze uitstraling die het ontwerpmatige karakter van het vormraam bewaart.",
+      "Licht- & privacybalans: Stofopties die daglicht filteren en de binnenruimte naar buiten afsluiten."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het driehoek-plissé-systeem?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het driehoek-plissé is een speciaal voor zolder-Oberlichter, raamstroken en architectonische driehoekverglasungen geproduceerd plissé-systeem. Het wordt individueel naar de hoeken en randmaten van het raam gevormd; het is geen standaardmaat maar een volledig projectspecifieke productie.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij driehoekvormen zijn er twee oplossingen: de <strong>bewegende driehoek</strong> waarbij de stof zich alleen vanaf de onderrand gedeeltelijk beweegt, en de volledig vaste <strong>vormstof</strong>-panelen. Welke soort geschikt is, wordt bepaald door de hoek van de driehoek en uw verwachting van het gebruik van het gordijn. Bij het bewegende systeem op de schuine bovenrand verzamelt de stof zich langs de hoekvolgende geleiderail.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Millimeternauwkeurige vormpassing:</strong> Elke hoek van de driehoek wordt gemeten en gevormd; er blijft geen spleet over.",
+      "<strong>Architectonische bewaring:</strong> Het architectonische karakter van speciale-vorm-ramen wordt door standaardplissés niet verstoord.",
+      "<strong>Lichtbeheer:</strong> Biedt privacy in zolder- en galerijruimtes zonder op daglicht te verzichten."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Zolder- en dakkapelraam",
+      "Gable-beglazing van villa's en huizen",
+      "Galerijramen boven mezzanines",
+      "Driehoekige architectonische beglazing",
+      "Glasvlakken in houten dakconstructies"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij driehoekige ramen moeten hoek en kantmaten nauwkeurig worden afgenomen; het productiemaat volgt uit de sjabloon in ons inmeetformulier of de inmeetbeurt van ons team ter plaatse.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Opent en sluit een driehoekraam-plissé zich?",
+       "answer": "<p>Het hangt af van de vorm van de driehoek. Bij gelijkzijdige en wijthoekige driehoeken kan een vanaf de onderrand verzamelend bewegingssysteem worden gemaakt; bij spitswinkelige (uitlopend) driehoeken wordt een vast vormpaneel aanbevolen.</p>"
+      },
+      {
+       "question": "Kan ik de maat zelf nemen?",
+       "answer": "<p>De drie randlengtes en twee hoekgegevens volstaan. U kunt ze nemen volgens het schema in ons offerteformulier; bij onzekerheid bieden we een gratis inmeetservice ter plaatse.</p>"
+      },
+      {
+       "question": "Is de prijs van het driehoekplissé anders dan de standaard?",
+       "answer": "<p>Ja, omdat de vormproductie een speciale vormgeving vereist, wordt deze anders geprijsd dan standaard rechthoekige plissés. Voor een duidelijke prijs volstaat het om ons uw maten te sturen.</p>"
+      },
+      {
+       "question": "Wordt blackout-stof op driehoekvorm gebruikt?",
+       "answer": "<p>Ja, onze blackout- en halfdoorschijnende stofopties kunnen ook op driehoekpanelen worden gebruikt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé triangulaire",
+   "slug": "store-plisse-triangulaire",
+   "summary": "Production spéciale en forme pour fenêtres triangulaires et vasistas. Adaptation parfaite dans combles et vitrages architecturaux.",
+   "meta_title": null,
+   "meta_description": "Store plissé triangulaire : production spéciale en forme moulée selon l'angle pour fenêtres de combles et vasistas. Options panneau mobile ou fixe.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Moulage selon l'angle: Fabrication individuelle en mesurant tous les angles et bords du triangle.",
+      "Mobile ou Fixe: Système mobile qui se rassemble sur le bord incliné ou panneau de forme fixe.",
+      "Harmonie architecturale: Apparence sans couture préservant le caractère design de la fenêtre de forme.",
+      "Équilibre lumière & intimité: Options de tissus qui filtrent la lumière du jour tout en fermant l'intérieur vers l'extérieur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé triangulaire ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé triangulaire est un système de store plissé spécialement produit pour les fenêtres de pavillon de combles, les fenêtres à bandeaux et les vitrages architecturaux triangulaires. Il est moulé individuellement selon les angles et les mesures des bords de la fenêtre ; ce n'est pas une taille standard, c'est une fabrication entièrement spécifique au projet.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les formes triangulaires, il y a deux solutions : le <strong>triangle mobile</strong> où le tissu ne bouge partiellement que depuis le bord inférieur, et les panneaux <strong>tissu de forme</strong> entièrement fixes. Le type approprié est déterminé selon l'angle du triangle et votre attente d'utilisation du store. Dans le système mobile sur le bord supérieur incliné, le tissu se rassemble le long du rail de guidage qui suit l'angle.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Ajustement de forme millimétrique :</strong> Chaque angle du triangle est mesuré et moulé ; aucun espace ne reste.",
+      "<strong>Préservation architecturale :</strong> Le caractère architectural des fenêtres à forme spéciale n'est pas gâché par les stores standard.",
+      "<strong>Gestion de la lumière :</strong> Offre de l'intimité dans les combles et galeries sans renoncer à la lumière du jour."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fenêtres de combles et de mansarde",
+      "Vitrages de pignon de villas et maisons",
+      "Fenêtres de galerie au-dessus des mezzanines",
+      "Vitrages architecturaux triangulaires",
+      "Vitrages dans les charpentes en bois"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les fenêtres triangulaires, l'angle et les cotes des côtés doivent être mesurés précisément ; la cote de fabrication est obtenue avec le gabarit de notre formulaire de mesure ou la mesure sur place de notre équipe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Un store de fenêtre triangulaire s'ouvre-t-il et se ferme-t-il ?",
+       "answer": "<p>Cela dépend de la forme du triangle. Sur les triangles équilatéraux et à grand angle, un système mobile se rassemblant depuis le bord inférieur peut être fabriqué ; sur les triangles à angle aigu (effilés), un panneau de forme fixe est recommandé.</p>"
+      },
+      {
+       "question": "Puis-je prendre la mesure moi-même ?",
+       "answer": "<p>Les trois longueurs de bords et deux angles suffisent. Vous pouvez les prendre en suivant le schéma de notre formulaire de devis ; en cas de doute, nous avons un service de mesure sur place gratuit.</p>"
+      },
+      {
+       "question": "Le prix du store plissé triangulaire est-il différent du standard ?",
+       "answer": "<p>Oui, comme la fabrication de forme nécessite un moulage spécial, elle est tarifée différemment des stores rectangulaires standard. Pour un prix clair, il suffit de nous envoyer vos mesures.</p>"
+      },
+      {
+       "question": "Le tissu blackout est-il utilisé sur la forme triangulaire ?",
+       "answer": "<p>Oui, nos options de tissus blackout et semi-transparents peuvent aussi être utilisées sur les panneaux triangulaires.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

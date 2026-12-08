@@ -1,0 +1,137 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'learn_more' => 'En savoir plus',
+    'rating_of' => 'Note de :rating sur 5',
+    'testimonials' => 'Avis de Clients',
+    'scroll_sideways' => 'Utilisez les flèches pour faire défiler latéralement.',
+    'partners' => 'Références',
+    'statistics' => 'Chiffres Clés',
+    'trend' => [
+        'up' => 'hausse',
+        'down' => 'baisse',
+        'flat' => 'stable',
+    ],
+    'empty' => [
+        'title' => 'Rien à afficher pour le moment',
+        'features' => 'Aucune caractéristique n’a encore été ajoutée.',
+        'testimonials' => 'Il n’y a pas encore d’avis de clients.',
+        'partners' => 'Aucune référence n’a encore été ajoutée.',
+        'stats' => 'Il n’y a aucun chiffre à afficher.',
+        'team' => 'Les membres de l’équipe seront bientôt présentés ici.',
+        'careers' => 'Aucun poste n’est ouvert pour le moment.',
+        'careers_filtered' => 'Aucun poste n’est ouvert dans ce service.',
+        'timeline' => 'Aucune étape n’a encore été ajoutée.',
+        'resources' => 'Aucun fichier n’est disponible au téléchargement.',
+        'support' => 'Il n’y a aucun lien d’assistance à afficher.',
+    ],
+    'team' => [
+        'label' => 'Notre Équipe',
+        'profiles' => 'Profils de :name',
+        'profile_on' => ':name sur :network',
+    ],
+    'networks' => [
+        'email' => 'E-mail',
+    ],
+    'careers' => [
+        'label' => 'Postes Ouverts',
+        'department' => 'Service',
+        'location' => 'Lieu',
+        'type' => 'Type de Contrat',
+        'posted' => 'Publié le',
+        'closed' => 'Clôturé',
+        'apply' => 'Postuler',
+        'filter_label' => 'Filtrer par service',
+        'all' => 'Tous',
+        'showing' => 'Postes affichés : :count',
+    ],
+    'form' => [
+        'fix_errors' => 'Certains champs du formulaire doivent être corrigés.',
+        'name' => 'Nom et Prénom',
+        'email' => 'E-mail',
+        'phone' => 'Téléphone',
+        'choose' => 'Choisir',
+        'privacy' => 'Lire l’avis de confidentialité',
+        'sending' => 'Envoi en cours',
+    ],
+    'job_form' => [
+        'title' => 'Formulaire de Candidature',
+        'sent' => 'Votre candidature a bien été reçue. Nous reviendrons vers vous rapidement.',
+        'role' => 'Poste Visé',
+        'note' => 'Lettre de Motivation',
+        'note_hint' => 'Présentez-vous en quelques phrases.',
+        'cv' => 'CV',
+        'consent' => 'J’accepte que les données de ma candidature soient traitées dans le cadre du recrutement.',
+        'submit' => 'Envoyer la Candidature',
+    ],
+    'quote_form' => [
+        'title' => 'Demande de Devis',
+        'sent' => 'Votre demande de devis a bien été reçue. Nous reviendrons vers vous rapidement.',
+        'product' => 'Produit Souhaité',
+        'width' => 'Largeur',
+        'height' => 'Hauteur',
+        'quantity' => 'Quantité',
+        'unit_hint' => 'Indiquez la dimension en millimètres.',
+        'message' => 'Votre Message',
+        'consent' => 'J’accepte que mes coordonnées soient utilisées pour le devis.',
+        'submit' => 'Demander un Devis',
+    ],
+    'newsletter' => [
+        'title' => 'S’abonner à la Newsletter',
+        'sent' => 'Merci. Consultez votre e-mail pour confirmer.',
+        'submit' => 'S’abonner',
+        'consent' => 'J’accepte de recevoir la newsletter par e-mail.',
+    ],
+    'case_study' => [
+        'challenge' => 'Défi',
+        'result' => 'Résultat',
+        'read' => 'Lire l’Étude de Cas',
+    ],
+    'article' => [
+        'reading_time' => ':minutes min de lecture',
+    ],
+    'event' => [
+        'full' => 'Complet',
+        'cancelled' => 'Annulé',
+        'past' => 'Terminé',
+        'register' => 'S’inscrire',
+    ],
+    'author' => [
+        'label' => 'À propos de l’auteur',
+        'written_by' => 'Écrit par',
+    ],
+    'related' => [
+        'title' => 'Contenus Associés',
+    ],
+    'share' => [
+        'title' => 'Partager',
+        'copied' => 'Lien copié.',
+        'failed' => 'Le lien n’a pas pu être copié.',
+        'native' => 'Partager',
+        'copy' => 'Copier le Lien',
+        'on' => 'Partager sur :network',
+    ],
+    'timeline' => [
+        'label' => 'Histoire de l’Entreprise',
+    ],
+    'map' => [
+        'hours' => 'Horaires d’Ouverture',
+        'closed' => 'Fermé',
+        'directions' => 'Obtenir l’Itinéraire',
+        'open_in' => 'Ouvrir dans les plans',
+    ],
+    'resources' => [
+        'label' => 'Téléchargements',
+        'download' => 'Télécharger',
+    ],
+    'press' => [
+        'title' => 'Dossier de Presse',
+        'files' => 'Fichiers de la Marque',
+        'contact' => 'Contact presse :',
+    ],
+    'support' => [
+        'label' => 'Aide et Contact',
+    ],
+];

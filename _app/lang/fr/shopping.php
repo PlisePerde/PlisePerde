@@ -1,0 +1,71 @@
+<?php
+
+declare(strict_types=1);
+
+// Shopping components: applied filters, result count, sort, product sections, unit price, promo terms, cart confirmation, rating distribution, submit button, payment states, return guard and order confirmation.
+return [
+    'applied' => ['label' => 'Filtres appliqués', 'clear_all' => 'Tout effacer', 'announce' => '{0} Aucun filtre appliqué.|{1} :count filtre appliqué.|[2,*] :count filtres appliqués.'],
+    'result_count' => ['none' => 'Aucun produit trouvé.', 'all' => '{0} Aucun produit trouvé.|{1} :count produit|[2,*] :count produits', 'range' => '{0} Aucun produit trouvé.|{1} :shown produit affiché sur :count.|[2,*] :shown produits affichés sur :count.', 'loading' => 'Mise à jour des résultats.'],
+    'sort' => ['apply' => 'Trier'],
+    'section' => ['featured' => 'Produits à la une', 'related' => 'Produits similaires', 'complementary' => 'Produits complémentaires', 'recently_viewed' => 'Récemment consultés', 'view_all' => 'Tout voir'],
+    'unit_price' => [
+        'line' => ':price / :unit',
+        'spoken' => ':price par :unit',
+        'basis' => 'Le prix est calculé selon la surface des dimensions que vous indiquez.',
+        'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'pce'],
+        'unit_long' => ['m2' => 'mètre carré', 'metre' => 'mètre', 'piece' => 'pièce'],
+    ],
+    'promo_terms' => [
+        'summary' => 'Conditions de la campagne',
+        'valid_between' => 'Valable du :from au :to.',
+        'valid_from' => 'Valable à partir du :date.',
+        'valid_until' => 'Valable jusqu’au :date.',
+        'upcoming' => 'Cette campagne n’a pas encore commencé.',
+        'ended' => 'Cette campagne est terminée.',
+        'minimum_basket' => 'Panier minimum : :amount.',
+        'lowest_price' => '[0,1] Prix le plus bas de la dernière journée : :amount.|[2,*] Prix le plus bas des :count derniers jours : :amount.',
+    ],
+    'added' => [
+        'region' => 'Notification du panier',
+        'success' => 'Ajouté à votre panier.',
+        'error' => 'Impossible d’ajouter l’article au panier.',
+        'error_hint' => 'Veuillez réessayer.',
+        'quantity' => 'Quantité : :count',
+        'subtotal' => 'Sous-total du panier : :amount',
+        'view_cart' => 'Voir le panier',
+        'checkout' => 'Passer la commande',
+        'continue' => 'Continuer mes achats',
+        'retry' => 'Réessayer',
+    ],
+    'rating' => [
+        'label' => 'Répartition des notes',
+        'average' => ':average sur 5',
+        'stars' => '[0,1] :count étoile|[2,*] :count étoiles',
+        'filter' => 'Afficher uniquement les avis à :stars étoiles (:count)',
+        'clear' => 'Afficher toutes les notes',
+        'empty' => 'Aucun avis pour le moment.',
+        'total' => '[0,1] :count avis au total|[2,*] :count avis au total',
+    ],
+    'submit' => ['busy' => 'Traitement en cours, veuillez patienter.', 'hint_once' => 'Un seul clic suffit ; votre demande n’est envoyée qu’une fois.'],
+    'payment' => [
+        'label' => 'État du paiement',
+        'reason' => 'Motif : :reason',
+        'processing' => ['title' => 'Votre paiement est en cours de traitement', 'message' => 'Nous confirmons votre paiement par carte. Veuillez ne pas fermer ni recharger cette page.'],
+        'verifying' => ['title' => 'Vérification de votre paiement', 'message' => 'Nous attendons la confirmation de votre banque. Cela prend en général quelques secondes.'],
+        'declined' => ['title' => 'Paiement non approuvé', 'message' => 'Votre banque n’a pas approuvé le paiement. Aucun montant n’a été prélevé.'],
+        'timed_out' => ['title' => 'Délai de paiement dépassé', 'message' => 'Le paiement n’a pas abouti à temps. Vérifiez auprès de votre banque avant de réessayer afin de ne pas être débité deux fois.'],
+        'redirecting' => ['title' => 'Redirection vers votre banque', 'message' => 'Vous êtes redirigé vers votre banque pour la vérification 3-D Secure. Ne fermez pas cette fenêtre.'],
+        'session_expired' => ['title' => 'Votre session de commande a expiré', 'message' => 'Pour votre sécurité, la session a pris fin. Votre panier est conservé.'],
+        'actions' => ['retry' => 'Réessayer', 'change_method' => 'Changer de moyen de paiement', 'restore_cart' => 'Restaurer mon panier', 'sign_in' => 'Se reconnecter'],
+    ],
+    'return_guard' => ['heading' => 'Paiement en cours', 'text' => 'N’utilisez pas le bouton retour et ne fermez pas cette page tant que le paiement n’est pas terminé. Si vous partez maintenant, votre commande risque de rester impayée.', 'back' => 'Retour à la commande'],
+    'order_confirmation' => [
+        'heading' => 'Commande reçue',
+        'number' => 'Numéro de commande',
+        'email_sent' => 'Une confirmation a été envoyée à :email.',
+        'email_pending' => 'Un e-mail de confirmation est en route.',
+        'next_heading' => 'Et ensuite',
+        'delivery' => 'Livraison estimée',
+        'documents' => 'Documents',
+    ],
+];

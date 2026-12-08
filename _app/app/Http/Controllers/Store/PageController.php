@@ -1,0 +1,189 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers\Store;
+
+use App\Contracts\ContentTypePage;
+use App\Enums\CorporatePageKey;
+use App\Enums\PublicationStatus;
+use App\Models\CatalogPage;
+use App\Models\Mounting;
+use App\Models\Page;
+use App\Models\PageTranslation;
+use App\Models\ServiceOffering;
+use App\Models\ServiceRegion;
+use App\Models\Slug;
+use App\Models\UsageArea;
+use App\Services\Content\AuthorPages;
+use App\Services\Content\BrandPages;
+use App\Services\Content\CatalogPages;
+use App\Services\Content\ComparisonPages;
+use App\Services\Content\ContentBlockData;
+use App\Services\Content\CorporatePages;
+use App\Services\Content\FaqItems;
+use App\Services\Content\InfoPages;
+use App\Services\Content\MountingPages;
+use App\Services\Content\PageBlocks;
+use App\Services\Content\PageEditor;
+use App\Services\Content\ServiceOfferingFacts;
+use App\Services\Content\ServiceOfferingPages;
+use App\Services\Content\ServiceRegionCoverage;
+use App\Services\Content\ServiceRegionPages;
+use App\Services\Content\SystemPages;
+use App\Services\Content\UsageAreaPages;
+use App\Services\Localization\Locales;
+use App\Services\Routing\ContentUrl;
+use App\Services\Search\SearchProductCards;
+use App\Services\Seo\ContentAlternates;
+use App\Services\Seo\JsonLdBuilder;
+use App\Services\Seo\MarkdownMirror;
+use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\ContentVersions;
+use App\Services\Store\ListingCards;
+use App\ValueObjects\SeoTarget;
+use Illuminate\Contracts\View\View;
+use Illuminate\Http\Request;
+
+/**
+ * A CMS page: published and ready in this language, otherwise a real 404 (PM-13); archived pages are gone (410).
+ */
+final readonly class PageController implements ContentTypePage
+{
+    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate) {}
+
+    public function show(Slug $slug, string $locale, Request $request): View
+    {
+        $page = Page::findOrFail($slug->page_id);
+
+        // Service regions exist in the default language only: another country or city would be a doorway page.
+        abort_if(in_array($page->kind, Page::SERVICE_REGION_KINDS, true) && $locale !== $this->locales->default()->code, 404);
+        // A brand page lives under the brand segment only (ADR-0777); its slug at the root would be a second address.
+        abort_if($page->kind === Page::KIND_BRAND, 404);
+        abort_if($page->status === PublicationStatus::Archived, 410);
+        $this->versions->refuse($page, $locale);
+        $translation = $page->translation($locale);
+        abort_unless($page->status === PublicationStatus::Published && $translation instanceof PageTranslation && $translation->is_ready, 404);
+
+        return view('store.page', $this->viewData($page, $translation, $slug->slug, $locale));
+    }
+
+    /**
+     * What the page view draws, for the published page and for the panel preview of a draft.
+     *
+     * @return array<string, mixed>
+     */
+    public function viewData(Page $page, PageTranslation $translation, string $slug, string $locale): array
+    {
+        $url = $this->urls->absolute($slug, $locale);
+        $isHub = $page->kind === Page::KIND_SYSTEM_HUB;
+        $isSystem = $page->kind === Page::KIND_SYSTEM;
+        $isComparisonHub = $page->kind === Page::KIND_COMPARISON_HUB;
+        $isComparison = $page->kind === Page::KIND_COMPARISON_ITEM;
+        $isRegionHub = $page->kind === Page::KIND_SERVICE_REGION_HUB;
+        $isUsageHub = $page->kind === Page::KIND_USAGE_AREA_HUB;
+        $isOfferingHub = $page->kind === Page::KIND_SERVICE_OFFERING_HUB;
+        $usage = $this->usageAreas->areaOf($page);
+        $offering = $this->offerings->offeringOf($page);
+        $mounting = $this->mountings->mountingOf($page);
+        $catalog = $this->catalogs->catalogOf($page);
+        $corporateKey = $this->corporate->keyOf($page);
+        $region = $this->regions->regionOf($page);
+        $hub = match (true) {
+            $isSystem => $this->systems->hubCrumb($locale),
+            $isComparison => $this->comparisons->hubCrumb($locale),
+            $region instanceof ServiceRegion => $this->regions->hubCrumb($locale),
+            $usage instanceof UsageArea => $this->usageAreas->hubCrumb($locale),
+            $offering instanceof ServiceOffering => $this->offerings->hubCrumb($locale),
+            $mounting instanceof Mounting => $this->mountings->hubCrumb($locale),
+            $catalog instanceof CatalogPage => $this->catalogs->hubCrumb($locale),
+            $corporateKey !== null && $corporateKey !== CorporatePageKey::Hub => $this->corporate->hubCrumb($locale),
+            default => null,
+        };
+        $ancestors = $region instanceof ServiceRegion ? $this->regions->ancestors($region, $locale) : [];
+        $trail = $this->jsonLd->trail($locale, $translation->title, $url, [...($hub === null ? [] : [$hub]), ...$ancestors]);
+        $blocks = (array) ($translation->content_blocks['blocks'] ?? []);
+        $seo = $this->seo->resolve(SeoTarget::of($page), $locale, 'page', $translation->title, [$translation->summary, PageBlocks::bodyText($blocks)]);
+        $byline = in_array($page->kind, PageEditor::BYLINE_KINDS, true);
+        $author = $byline ? $page->author : null;
+        // The FAQ page also shows the questions of the FAQ screen; the markup is written from the same list (ICR-19).
+        $faq = [...$seo->faq, ...$this->faqs->forPage($page->kind, $locale)];
+
+        $cards = $isHub ? $this->systems->cards($locale) : [];
+        $comparisonCards = $isComparisonHub ? $this->comparisons->cards($locale) : [];
+        $questions = [...PageBlocks::faqItems(['blocks' => $blocks]), ...$faq];
+        $regionHub = $isRegionHub ? $this->regions->hub($locale) : null;
+        $around = $region instanceof ServiceRegion ? $this->regions->around($region, $locale) : null;
+        $mode = $region instanceof ServiceRegion ? $this->coverage->modeOf($region) : null;
+        $catalogue = $isUsageHub ? $this->usageAreas->catalogue($locale) : [];
+        $sameGroup = $usage instanceof UsageArea ? $this->usageAreas->sameGroup($usage, $locale) : [];
+        $offeringCards = $isOfferingHub ? $this->offerings->cards($locale) : [];
+        $isMountingHub = $page->kind === Page::KIND_MOUNTING_HUB;
+        $mountingCards = $isMountingHub ? $this->mountings->cards($locale) : [];
+        $isCatalogHub = $page->kind === Page::KIND_CATALOG_HUB;
+        $catalogCards = $isCatalogHub ? $this->catalogs->cards($locale) : [];
+        $catalogItems = $catalog instanceof CatalogPage ? $this->products->for($this->catalogs->productIds($catalog), $locale) : [];
+        $infoKey = $this->infoPages->keyOf($page);
+        $info = $infoKey === null ? null : $this->infoPages->section($infoKey, $locale);
+        $infoItems = $info === null ? [] : [...array_map(static fn (array $card): array => ['name' => (string) ($card['name'] ?? ''), 'url' => (string) ($card['url'] ?? '')], $info['products']), ...array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $info['varieties'])];
+        $isBrandHub = $page->kind === Page::KIND_BRAND_HUB;
+        $brandCards = $isBrandHub ? $this->brands->cards($locale) : [];
+        $isCorporateHub = $corporateKey === CorporatePageKey::Hub;
+        $corporateCards = $isCorporateHub ? $this->corporate->cards($locale) : [];
+        $jsonLd = match (true) {
+            $isCorporateHub => $this->jsonLd->corporateHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $corporateCards), $questions),
+            $corporateKey !== null => $this->jsonLd->corporatePage($translation->title, $translation->summary, $url, $locale, $trail, $corporateKey === CorporatePageKey::About, $questions),
+            $isCatalogHub => $this->jsonLd->catalogHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $catalogCards), $questions),
+            $catalog instanceof CatalogPage => $this->jsonLd->catalog($translation->title, $translation->summary, $url, $locale, $trail, $hub, $questions),
+            $isMountingHub => $this->jsonLd->mountingHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $mountingCards), $questions),
+            $mounting instanceof Mounting => $this->jsonLd->mounting($translation->title, $translation->summary, $url, $locale, $trail, $hub, $questions),
+            $isBrandHub => $this->jsonLd->brandHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $brandCards), $questions),
+            $isOfferingHub => $this->jsonLd->serviceOfferingHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $offeringCards), $questions),
+            $offering instanceof ServiceOffering => $this->jsonLd->serviceOffering($translation->title, $translation->summary, $url, $locale, $trail, $offering->offering_key->serviceType(), (string) __('store.usage_areas.country'), $hub, $questions),
+            $isUsageHub => $this->jsonLd->usageAreaHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $this->usageAreas->flat($locale)), $questions),
+            $usage instanceof UsageArea => $this->jsonLd->usageArea($translation->title, $translation->summary, $url, $locale, $trail, (string) __('store.usage_areas.service_type'), $usage->group_key->getLabel(), (string) __('store.usage_areas.country'), $hub, $questions),
+            $isRegionHub => $this->jsonLd->serviceRegionHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $regionHub['roots'] ?? [])),
+            $region instanceof ServiceRegion && $around !== null => $this->jsonLd->serviceRegion(
+                $translation->title, $translation->summary, $url, $locale, $trail, $region->place_name, $region->level === ServiceRegion::LEVEL_COUNTRY, (string) __('store.service_regions.service_type.'.$mode),
+                $around['parent'] === null ? $hub : ['name' => $around['parent']['name'], 'url' => $around['parent']['url']],
+                array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $around['children']), $questions,
+            ),
+            $isHub => $this->jsonLd->systemHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']], $cards), $questions),
+            $isSystem => $this->jsonLd->system($translation->title, $translation->summary, $url, $locale, $trail, $questions, $hub),
+            $isComparisonHub => $this->jsonLd->comparisonHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']], $comparisonCards), $questions),
+            $isComparison => $this->jsonLd->comparison($translation->title, $translation->summary, $url, $locale, $trail, $questions, $this->comparisons->compared($blocks), $hub),
+            $info !== null => $this->jsonLd->infoPage($translation->title, $translation->summary, $url, $locale, $trail, $infoItems, $questions),
+            default => $this->jsonLd->page($translation->title, $translation->summary, $url, $locale, $trail, $questions),
+        };
+
+        return [
+            'info' => $info,
+            'corporateCards' => $corporateCards,
+            'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership ? ['href' => $this->corporate->dealerApplicationPath($locale), 'label' => (string) __('store.corporate.dealer.action', [], $locale)] : null, 'hub' => $hub],
+            'brandCards' => $brandCards,
+            'catalogCards' => $catalogCards,
+            'catalog' => $catalog instanceof CatalogPage ? ['cards' => array_map(fn ($item): array => $this->listingCards->card($item, false), $catalogItems), 'category' => $this->catalogs->categoryLink($catalog, $locale), 'others' => $this->catalogs->others($catalog, $locale), 'hub' => $hub] : null,
+            'mountingCards' => $mountingCards,
+            'mounting' => $mounting instanceof Mounting ? ['others' => $this->mountings->others($mounting, $locale), 'hub' => $hub] : null,
+            'offeringCards' => $offeringCards,
+            'offering' => $offering instanceof ServiceOffering ? ['facts' => $this->offeringFacts->for($offering, $locale), 'others' => $this->offerings->others($offering, $locale), 'hub' => $hub] : null,
+            'usageCatalogue' => $catalogue,
+            'usageArea' => $usage instanceof UsageArea ? ['group' => $usage->group_key->getLabel(), 'others' => $sameGroup, 'hub' => $hub] : null,
+            'regionHub' => $regionHub,
+            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, ...(array) $around] : null,
+            'systems' => $cards,
+            'comparisons' => $comparisonCards,
+            'alternates' => $this->alternates->for($page, $locale),
+            'title' => $translation->title,
+            'summary' => $translation->summary,
+            'blocks' => $this->blockData->fill($blocks, $locale),
+            'faq' => $faq,
+            'byline' => $byline ? ['author' => $author?->name, 'authorUrl' => $this->authors->linkFor($author, $locale), 'published' => $page->published_at, 'updated' => $translation->updated_at] : null,
+            'canonical' => $url,
+            'seo' => $seo,
+            'markdownUrl' => $this->mirror->offers($page, $locale) ? $this->mirror->url($slug, $locale) : null,
+            'breadcrumbs' => $this->jsonLd->crumbs($trail),
+            'jsonLd' => $jsonLd,
+        ];
+    }
+}

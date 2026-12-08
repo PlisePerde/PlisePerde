@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'conflict' => 'Diese Bestellanfrage wurde bereits mit anderen Angaben gesendet. Bitte prüfen Sie die Summe und bestätigen Sie erneut.',
+    'cart_changed' => 'Ihr Warenkorb wurde in einem anderen Tab oder auf einem anderen Gerät geändert. Bitte prüfen Sie ihn und bestätigen Sie erneut.',
+    'price_updated' => 'Preis aktualisiert (bisheriger Stückpreis: :old).',
+    'merge_capped' => 'Beim Anmelden wurde die Menge in :count zusammengeführten Positionen auf die zulässige Höchstmenge reduziert.',
+    'no_html' => 'In diesem Feld ist kein HTML erlaubt.',
+    'stage_locked' => 'Dieser Schritt wird freigeschaltet, sobald die vorherigen Schritte abgeschlossen sind.',
+    'return_to_cart' => 'Zurück zum Warenkorb und bearbeiten',
+    'continue' => 'Weiter',
+    'stages' => [
+        'address' => 'Adresse',
+        'delivery' => 'Lieferung',
+        'payment' => 'Zahlung',
+        'consent' => 'Hinweise und Zustimmungen',
+        'summary' => 'Übersicht und Gutschein',
+    ],
+    'neighbourhood' => 'Ortsteil',
+    'directions' => 'Wegbeschreibung (optional)',
+    'visit_title' => 'Wunschtermin für die Montage',
+    'visit_hint' => 'Wählen Sie Ihren Wunschtag und die Tageszeit. Der Termin wird nach Abschluss der Fertigung bestätigt.',
+    'visit_date' => 'Wunschtag',
+    'coupon_apply' => 'Gutschein einlösen',
+    'coupon_applied' => 'Gutschein angewendet.',
+    'coupon_needs_details' => 'Bitte füllen Sie zuerst die vorherigen Schritte aus.',
+    'coupon_dropped' => 'Der Gutschein wurde entfernt. Bitte prüfen Sie die neue Summe und bestätigen Sie erneut.',
+    'discount' => 'Rabatt',
+    'order_total' => 'Zu zahlender Gesamtbetrag',
+    'nothing_to_pay' => 'Es ist nichts zu zahlen; der Zahlungsschritt entfällt.',
+    'total_changed_title' => 'Die Bestellsumme hat sich geändert',
+    'total_changed_line' => 'Bisherige Summe :old, neue Summe :new.',
+    'privacy_read' => 'Mit der Bestätigung erklären Sie, die Datenschutzerklärung gelesen zu haben:',
+    'line_out_of_stock' => 'Für diese Position ist nicht mehr genügend Bestand vorhanden.',
+    'line_service_area' => 'Diese Leistung ist an Ihrer Adresse nicht verfügbar. Entfernen Sie die Position, um fortzufahren.',
+    'edit_line' => 'Bearbeiten',
+    'capped' => 'Die Menge wurde auf die zulässige Höchstmenge reduziert.',
+];

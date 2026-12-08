@@ -1,0 +1,580 @@
+{
+    "kind": "mounting",
+    "locales": {
+        "tr": {
+            "title": "Portraylı Plise Perde",
+            "slug": "portrayli-plise-perde",
+            "summary": "Portraylı montaj, perdeyi kumaşı dört kenardan tutan bir çerçeveye alır; eğimli çatı pencereleri ve kış bahçesi camları için kullanılır.",
+            "meta_title": "Portraylı Plise Perde: Eğimli Cam ve Çatı Penceresi",
+            "meta_description": "Portraylı plise perde, eğimli çatı pencereleri ve kış bahçesi camlarında kumaşı çerçeveyle gergin tutar. Uygun camlar ve montaj adımları.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Portraylı Montaj Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Portraylı sistemde plise perde, <strong>portray</strong> adı verilen bir çerçeve profilinin içine yerleştirilir. Çerçeve kumaşı dört kenardan tutar; böylece perde eğimli ya da yatay camda da sarkmadan durur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Standart ray sistemlerinin tutunamadığı çatı pencereleri, tavan camları ve kış bahçesi çatıları bu tipin konusudur. Çerçeve cama göre özel ölçüyle üretilir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Montaj genellikle doğramaya vida veya klipsle yapılır. Çerçeve kumaşı sürekli gergin tuttuğu için perde, yatay duran camlarda bile düzgün bir görüntü verir. Ölçü ve üretim bu tipte her cam için ayrı ele alınır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Tercih Edilir?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Eğimli çatı pencereleri ve tavan pencereleri",
+                        "Kış bahçesi tavan camları",
+                        "Eğimli veranda ve teras camları",
+                        "Çatı katı ve loft mekânlar",
+                        "Perdenin camla bütünleşik görünmesini isteyenler"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Çerçeve içinde kalan kumaş toza ve dış etkiye karşı korunur; perde camın bir parçası gibi görünür.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Portraylı Perde Nasıl Takılır?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Çerçevenin oturacağı cam iç boşluğunu en ve boy olarak dikkatle ölçün; bu ölçü üretime esas olur.",
+                        "Çerçeveyi cama yerleştirin ve dört köşenin cam kenarlarıyla hizalandığını kontrol edin.",
+                        "Çerçeveyi doğramaya klips ya da vida aparatlarıyla sabitleyin; eğimli konumlarda iki kişi çalışmak işi kolaylaştırır.",
+                        "Kumaşın çerçeve içinde gergin durduğunu görün, gerekirse gerdirme ayarını yapın.",
+                        "Perdeyi açıp kapatarak mekanizmanın eğimli yüzeyde düzgün çalıştığını doğrulayın."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dikkat Edilecekler"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Ölçü Hassasiyeti"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Çerçeve camın iç ölçüsüne göre özel üretildiği için ölçü hatasına yer yoktur. Eğimli ve yüksek konumlarda ölçüyü ve montajı yerinde birlikte yapmak daha rahat olur; hizmet bölgelerinde keşif randevusu bunun için kullanılabilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Cam Biçimi"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Portray düz cam yüzeyler içindir. Bombeli ya da kavisli camlarda çerçeve oturmaz; böyle bir camınız varsa önce bizimle görüşün. Üçgen, trapez gibi şekilli camlar özel ölçüyle yapılır.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Montaj tipi sipariş sırasında seçilir; kararsızsanız iletişim kanalları yardımcı olur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Portraylı plise perde hangi eğimlerde kullanılabilir?",
+                            "answer": "<p>Dik konumdaki camdan yatay tavan camına kadar farklı eğimlerde kullanılır. Çerçeve kumaşı dört kenardan tuttuğu için eğim değişse de kumaş gergin kalır.</p>"
+                        },
+                        {
+                            "question": "Bombeli veya kavisli camlara portray uygulanır mı?",
+                            "answer": "<p>Hayır. Portray çerçevesi düz cam yüzeyler için üretilir; bombeli ya da kavisli camlarda oturmaz. Bu tür camlar için özel çözüm konuşulmalıdır.</p>"
+                        },
+                        {
+                            "question": "Portraylı montajda ölçüyü nasıl almalıyım?",
+                            "answer": "<p>Cam iç boşluğunun genişlik ve yüksekliğini dikkatle ölçün. Emin değilseniz sitedeki ölçü rehberine bakın ya da hizmet bölgenizdeyse keşif randevusu isteyin.</p>"
+                        },
+                        {
+                            "question": "Portraylı perdeyi kendim takabilir miyim?",
+                            "answer": "<p>Düz ve erişilebilir camlarda mümkündür. Eğimli ve yüksek konumlarda iki kişiyle çalışmak gerekir; zorlanırsanız montaj hizmetini sipariş sırasında seçebilirsiniz.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Portrait Pleated Blind",
+            "slug": "portrait-pleated-blind",
+            "summary": "Portrait frame installation puts the blind in a frame that holds the fabric on all four edges, for slanted roof windows and conservatory glass.",
+            "meta_title": "Portrait Frame Pleated Blind: Slanted Glass, Roof Windows",
+            "meta_description": "A portrait frame pleated blind keeps the fabric taut on slanted roof windows and conservatory glass. See suitable glass and installation steps.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is Portrait Frame Installation?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In the portrait frame system, the pleated blind is set inside a frame profile called a <strong>portrait frame</strong> (known as a portray in Turkish). The frame holds the fabric on all four edges, so the blind stays in place without sagging on slanted or horizontal glass too.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Roof windows, ceiling glass and conservatory roofs, which standard rail systems cannot grip, are what this type is for. The frame is made to a custom size for the glass.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Installation is usually done to the frame with screws or clips. Because the frame keeps the fabric taut at all times, the blind looks neat even on glass that lies flat. With this type, measuring and production are handled separately for each piece of glass.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When Is It Preferred?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Slanted roof windows and skylights",
+                        "Conservatory ceiling glass",
+                        "Sloped porch and terrace glass",
+                        "Attic and loft spaces",
+                        "For those who want the blind to look integrated with the glass"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The fabric inside the frame is protected from dust and outside effects; the blind looks like a part of the glass.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Is a Portrait Frame Blind Installed?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Carefully measure the inner opening of the glass where the frame will sit, in width and height; this measurement is the basis for production.",
+                        "Place the frame on the glass and check that its four corners line up with the edges of the glass.",
+                        "Fix the frame to the window frame with clips or screw fittings; on slanted positions, working with two people makes the job easier.",
+                        "Check that the fabric stays taut inside the frame, and adjust the tension if needed.",
+                        "Open and close the blind to confirm that the mechanism works smoothly on the slanted surface."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Watch Out For"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Measuring Precision"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because the frame is made to custom size for the inner dimensions of the glass, there is no room for measuring errors. On slanted and high positions, it is easier to measure and install together on site; a survey appointment in our service areas can be used for this.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Glass Shape"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The portrait frame is for flat glass surfaces. The frame does not seat on bowed or curved glass; if you have glass like that, talk to us first. Shaped glass such as triangles and trapezoids is made to custom measurements.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>You choose the installation type when you order; if you are unsure, our contact channels can help.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "At which slopes can a portrait frame pleated blind be used?",
+                            "answer": "<p>It is used at different slopes, from upright glass to horizontal ceiling glass. Because the frame holds the fabric on all four edges, the fabric stays taut even as the slope changes.</p>"
+                        },
+                        {
+                            "question": "Can a portrait frame be used on bowed or curved glass?",
+                            "answer": "<p>No. The portrait frame is made for flat glass surfaces; it does not seat on bowed or curved glass. A custom solution would need to be discussed for this kind of glass.</p>"
+                        },
+                        {
+                            "question": "How should I measure for portrait frame installation?",
+                            "answer": "<p>Carefully measure the width and height of the inner opening of the glass. If you are not sure, look at the measuring guide on the site, or ask for a survey appointment if you are in our service area.</p>"
+                        },
+                        {
+                            "question": "Can I install a portrait frame blind myself?",
+                            "answer": "<p>It is possible on flat, accessible glass. On slanted and high positions, you need to work with two people; if you struggle, you can choose the installation service when you order.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee mit Portrait",
+            "slug": "plissee-mit-portrait",
+            "summary": "Beim Portrait-Rahmen sitzt das Plissee in einem Rahmen, der den Stoff an vier Kanten hält; er wird für geneigte Dachfenster und Wintergartenscheiben verwendet.",
+            "meta_title": "Plissee mit Portrait-Rahmen: geneigte Scheiben",
+            "meta_description": "Das Plissee mit Portrait-Rahmen hält den Stoff an geneigten Dachfenstern und Wintergartenscheiben straff. Geeignete Scheiben und Schritte für die Montage.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist die Montage mit Portrait-Rahmen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beim System mit Portrait-Rahmen wird das Plissee in ein Rahmenprofil eingesetzt, das hier <strong>Portrait</strong> genannt wird. Der Rahmen hält den Stoff an vier Kanten; so hängt das Plissee auch an geneigten oder waagerechten Scheiben nicht durch.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dachfenster, Deckenscheiben und Wintergartendächer, an denen Standard-Schienensysteme nicht halten, sind das Einsatzgebiet dieser Art. Der Rahmen wird auf Maß für die jeweilige Scheibe gefertigt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Montage erfolgt in der Regel mit Schrauben oder Klammern am Rahmen. Da der Portrait-Rahmen den Stoff dauerhaft gespannt hält, sieht das Plissee selbst an waagerecht liegenden Scheiben gleichmäßig aus. Aufmaß und Fertigung werden bei dieser Art für jede Scheibe gesondert behandelt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann wird sie gewählt?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Geneigte Dachfenster und Deckenfenster",
+                        "Deckenscheiben von Wintergärten",
+                        "Geneigte Scheiben von Veranden und Terrassen",
+                        "Dachgeschosse und Loft-Räume",
+                        "Wenn das Plissee optisch mit der Scheibe verschmelzen soll"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der Stoff im Rahmen ist vor Staub und äußeren Einflüssen geschützt; das Plissee wirkt wie ein Teil der Scheibe.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "So montieren Sie ein Plissee mit Portrait-Rahmen"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Messen Sie den lichten Innenraum der Scheibe, in den der Rahmen kommt, in Breite und Höhe sorgfältig aus; dieses Maß ist die Grundlage für die Fertigung.",
+                        "Setzen Sie den Rahmen in die Scheibe ein und prüfen Sie, ob die vier Ecken mit den Scheibenkanten fluchten.",
+                        "Befestigen Sie den Rahmen mit Klammern oder Schrauben am Rahmen; bei geneigten Lagen ist die Arbeit zu zweit leichter.",
+                        "Prüfen Sie, ob der Stoff im Rahmen gespannt sitzt, und stellen Sie bei Bedarf die Spannung nach.",
+                        "Öffnen und schließen Sie das Plissee und prüfen Sie, ob der Mechanismus auf der geneigten Fläche sauber arbeitet."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was zu beachten ist"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Genauigkeit beim Aufmaß"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da der Rahmen nach dem Innenmaß der Scheibe gefertigt wird, ist kein Messfehler zulässig. An geneigten und hoch gelegenen Stellen ist es einfacher, Aufmaß und Montage gemeinsam vor Ort durchzuführen; dafür können Sie in den Servicegebieten den Besichtigungstermin nutzen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Form der Scheibe"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der Portrait-Rahmen ist für ebene Glasflächen gedacht. An gewölbten oder gebogenen Scheiben sitzt der Rahmen nicht; wenn Sie eine solche Scheibe haben, sprechen Sie uns zuerst an. Scheiben in Formen wie Dreieck oder Trapez werden auf Sondermaß gefertigt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Montageart wird bei der Bestellung ausgewählt; wenn Sie unsicher sind, helfen unsere Kontaktkanäle.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Bei welchen Neigungen kann das Plissee mit Portrait-Rahmen verwendet werden?",
+                            "answer": "<p>Es wird bei unterschiedlichen Neigungen verwendet, von senkrecht stehenden Scheiben bis zur waagerechten Deckenscheibe. Da der Rahmen den Stoff an vier Kanten hält, bleibt der Stoff auch bei veränderter Neigung gespannt.</p>"
+                        },
+                        {
+                            "question": "Lässt sich der Portrait-Rahmen an gewölbten oder gebogenen Scheiben anwenden?",
+                            "answer": "<p>Nein. Der Portrait-Rahmen wird für ebene Glasflächen gefertigt; an gewölbten oder gebogenen Scheiben sitzt er nicht. Für solche Scheiben muss eine Sonderlösung besprochen werden.</p>"
+                        },
+                        {
+                            "question": "Wie messe ich bei der Montage mit Portrait-Rahmen richtig?",
+                            "answer": "<p>Messen Sie Breite und Höhe des lichten Innenraums der Scheibe sorgfältig. Wenn Sie unsicher sind, sehen Sie sich die Anleitung zum Aufmaß auf der Website an oder vereinbaren Sie in Ihrem Servicegebiet einen Besichtigungstermin.</p>"
+                        },
+                        {
+                            "question": "Kann ich ein Plissee mit Portrait-Rahmen selbst montieren?",
+                            "answer": "<p>An ebenen und gut erreichbaren Scheiben ist das möglich. An geneigten und hoch gelegenen Stellen sollten Sie zu zweit arbeiten; wenn es schwierig wird, können Sie bei der Bestellung die Montage dazubuchen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Plisségordijn met portrait",
+            "slug": "plissegordijn-met-portrait",
+            "summary": "Bij montage met portrait-kader wordt het gordijn in een kader geplaatst dat de stof aan vier zijden vasthoudt; voor schuine dakramen en serreramen.",
+            "meta_title": "Plisségordijn met portrait-kader: schuin glas en dakramen",
+            "meta_description": "Een plisségordijn met portrait-kader houdt de stof strak op schuine dakramen en serreglas. Lees welke ramen geschikt zijn en hoe u monteert.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is montage met portrait-kader?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij een systeem met portrait-kader wordt het plisségordijn geplaatst in een kaderprofiel dat <strong>portrait</strong> wordt genoemd. Het kader houdt de stof aan vier zijden vast, zodat het gordijn ook op schuin of horizontaal glas niet doorzakt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dakramen, plafondramen en serredaken, waarop standaard railsystemen niet kunnen houden, zijn het toepassingsgebied van dit type. Het kader wordt op maat van het glas gemaakt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De montage gebeurt meestal met schroeven of clips in het kozijn. Doordat het kader de stof voortdurend strak houdt, geeft het gordijn ook op horizontaal glas een netjes beeld. Opmeten en productie worden bij dit type voor elk raam apart behandeld.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer kiest u dit type?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Schuine dakramen en plafondramen",
+                        "Plafondglas van serres",
+                        "Schuin glas van veranda’s en terrassen",
+                        "Zolderverdiepingen en lofts",
+                        "Wie wil dat het gordijn één geheel met het glas lijkt te vormen"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De stof in het kader is beschermd tegen stof en invloeden van buiten; het gordijn lijkt een onderdeel van het glas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zo plaatst u een gordijn met portrait-kader"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Meet de binnenruimte van het glas waarin het kader komt zorgvuldig op breedte en hoogte; deze maat is bepalend voor de productie.",
+                        "Plaats het kader tegen het glas en controleer of de vier hoeken aansluiten op de randen van het glas.",
+                        "Bevestig het kader met clips of schroefbeslag aan het kozijn; bij schuine posities is het prettiger om met twee personen te werken.",
+                        "Controleer of de stof strak in het kader staat en stel zo nodig de spanning bij.",
+                        "Open en sluit het gordijn om te controleren of het mechanisme op het schuine oppervlak goed werkt."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waar u op moet letten"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Nauwkeurig opmeten"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat het kader op maat van de binnenmaat van het glas wordt gemaakt, is er geen ruimte voor meetfouten. Bij schuine en hooggelegen ramen is het gemakkelijker om opmeten en montage ter plaatse samen te doen; in de servicegebieden kunt u daarvoor een afspraak voor opmeten gebruiken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Vorm van het glas"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het portrait-kader is bedoeld voor vlakke glasoppervlakken. Op bolle of gebogen glas zit het kader niet goed; hebt u zulk glas, neem dan eerst contact met ons op. Glas met een vorm zoals een driehoek of trapezium wordt op maat gemaakt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het montagetype kiest u tijdens het bestellen; bent u er niet zeker van, dan helpen onze contactkanalen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Bij welke hellingen kan een plisségordijn met portrait-kader worden gebruikt?",
+                            "answer": "<p>Het wordt gebruikt bij verschillende hellingen, van verticaal glas tot horizontaal plafondglas. Omdat het kader de stof aan vier zijden vasthoudt, blijft de stof ook bij een andere helling strak.</p>"
+                        },
+                        {
+                            "question": "Kan een portrait-kader op bol of gebogen glas?",
+                            "answer": "<p>Nee. Het portrait-kader wordt gemaakt voor vlakke glasoppervlakken en zit niet goed op bol of gebogen glas. Voor dit soort glas moet een speciale oplossing worden besproken.</p>"
+                        },
+                        {
+                            "question": "Hoe meet ik op bij montage met portrait-kader?",
+                            "answer": "<p>Meet de breedte en hoogte van de binnenruimte van het glas zorgvuldig. Bent u er niet zeker van, kijk dan in de meetgids op de site of vraag, als u in een servicegebied woont, een afspraak voor opmeten aan.</p>"
+                        },
+                        {
+                            "question": "Kan ik een gordijn met portrait-kader zelf monteren?",
+                            "answer": "<p>Bij vlak en goed bereikbaar glas is dat mogelijk. Bij schuine en hooggelegen posities moet u met twee personen werken; als het lastig wordt, kunt u bij het bestellen de montageservice kiezen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Store plissé portrait",
+            "slug": "store-plisse-portrait",
+            "summary": "Le montage portrait place le store dans un cadre qui maintient le tissu sur quatre côtés, pour les fenêtres de toit inclinées et les vérandas.",
+            "meta_title": "Store plissé portrait : vitrage incliné, fenêtre de toit",
+            "meta_description": "Le store plissé portrait maintient le tissu tendu dans un cadre sur les fenêtres de toit et les vérandas. Vitrages adaptés et étapes de pose.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce que le montage portrait ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dans un système portrait, le store plissé est placé à l’intérieur d’un profilé de cadre appelé <strong>portrait</strong>. Le cadre maintient le tissu sur quatre côtés, si bien que le store ne s’affaisse pas, même sur un vitrage incliné ou horizontal.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ce type s’adresse aux fenêtres de toit, aux verrières de plafond et aux toits de véranda, là où les systèmes de rail standard ne tiennent pas. Le cadre est fabriqué sur mesure pour la vitre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La pose se fait généralement sur le dormant, par vis ou par clips. Le cadre maintenant le tissu constamment tendu, le store garde un bel aspect même sur une vitre horizontale. Pour ce type, la mesure et la fabrication sont traitées séparément pour chaque vitrage.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand le choisir ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pour les fenêtres de toit inclinées et les verrières de plafond",
+                        "Pour les vitrages de plafond de véranda",
+                        "Pour les vitrages inclinés de pergola et de terrasse",
+                        "Pour les combles et les lofts",
+                        "Pour ceux qui veulent que le store se fonde dans la vitre"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le tissu restant dans le cadre est protégé de la poussière et des agressions extérieures, et le store paraît faire partie de la vitre.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment poser un store portrait ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Mesurez avec soin la largeur et la hauteur de l’espace intérieur de la vitre où le cadre prendra place : cette mesure sert de base à la fabrication.",
+                        "Placez le cadre contre la vitre et vérifiez que les quatre coins sont alignés avec les bords du vitrage.",
+                        "Fixez le cadre au dormant avec les clips ou les vis : sur une position inclinée, travailler à deux facilite la tâche.",
+                        "Vérifiez que le tissu reste tendu dans le cadre et réglez la tension si nécessaire.",
+                        "Ouvrez et fermez le store pour confirmer que le mécanisme fonctionne bien sur la surface inclinée."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Points d’attention"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Précision de la mesure"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le cadre étant fabriqué sur mesure d’après la dimension intérieure de la vitre, une erreur de mesure n’est pas permise. Sur les positions inclinées et en hauteur, il est plus simple de mesurer et de poser ensemble sur place : le rendez-vous de visite dans nos zones de service peut servir à cela.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Forme du vitrage"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le cadre portrait est prévu pour les vitrages plans. Sur un vitrage bombé ou courbe, le cadre ne se cale pas : si c’est votre cas, contactez-nous d’abord. Les vitrages de forme particulière, comme les triangles ou les trapèzes, sont réalisés sur mesure.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le type de montage se choisit lors de la commande. Si vous hésitez, nos moyens de contact vous aident.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Sous quelles inclinaisons peut-on utiliser un store plissé portrait ?",
+                            "answer": "<p>On l’utilise pour des inclinaisons très variées, d’une vitre verticale à une verrière de plafond horizontale. Le cadre maintenant le tissu sur quatre côtés, celui-ci reste tendu quelle que soit l’inclinaison.</p>"
+                        },
+                        {
+                            "question": "Le cadre portrait s’applique-t-il aux vitrages bombés ou courbes ?",
+                            "answer": "<p>Non. Le cadre portrait est fabriqué pour les vitrages plans et ne se cale pas sur un vitrage bombé ou courbe. Pour ce type de vitrage, il faut étudier une solution spécifique.</p>"
+                        },
+                        {
+                            "question": "Comment prendre la mesure pour un montage portrait ?",
+                            "answer": "<p>Mesurez avec soin la largeur et la hauteur de l’espace intérieur de la vitre. En cas de doute, consultez le guide de mesure du site ou, si vous êtes dans une zone de service, demandez un rendez-vous de visite.</p>"
+                        },
+                        {
+                            "question": "Puis-je poser moi-même un store portrait ?",
+                            "answer": "<p>C’est possible sur les vitrages plans et accessibles. Sur les positions inclinées et en hauteur, il faut être deux. Si vous avez des difficultés, vous pouvez choisir le service de pose lors de la commande.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,216 @@
+{
+    "kind": "corporate",
+    "key": "bank_accounts",
+    "locales": {
+        "tr": {
+            "title": "Banka Hesap Bilgileri",
+            "slug": "banka-hesaplari",
+            "summary": "Havale ve EFT ile ödeme yapmak için güncel banka hesaplarımızı inceleyin.",
+            "meta_title": "Banka Hesap Bilgileri: Havale ve EFT",
+            "meta_description": "Havale ve EFT ödemeleri için güncel banka hesap bilgilerimiz, IBAN ve hesap sahibi bilgileriyle birlikte.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Havale veya EFT ile Ödeme"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Siparişinizi havale veya EFT ile ödeyebilirsiniz. Ödemenizi yaparken açıklama kısmına sipariş numaranızı yazın; ödeme onaylandıktan sonra siparişiniz üretime alınır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Nasıl İşler?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Siparişinizi tamamlayın ve sipariş numaranızı not edin.",
+                        "Aşağıdaki listeden para biriminize uygun hesabı seçin.",
+                        "Tutarı bankanızın uygulamasından veya şubesinden gönderin; açıklamaya sipariş numaranızı yazın.",
+                        "Ödemeniz eşleştiğinde sipariş durumunuz güncellenir ve e-posta ile bilgilendirilirsiniz."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Güvenlik Notu"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ödeme yapmadan önce IBAN ve hesap sahibi adını kontrol edin. Şüpheli bir durumla karşılaşırsanız ödeme yapmadan önce bizimle iletişime geçin. Dekontu paylaşarak onay sürecini hızlandırabilirsiniz.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Bank Account Details",
+            "slug": "bank-accounts",
+            "summary": "See our current bank accounts for paying by bank transfer.",
+            "meta_title": "Bank Account Details: Bank Transfer",
+            "meta_description": "Our current bank account details for bank transfer payments, with IBAN and account holder.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Paying by Bank Transfer"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>You can pay for your order by bank transfer. Write your order number in the payment description; once the payment is confirmed, your order goes into production.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How It Works"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Complete your order and note down your order number.",
+                        "Choose the account in your currency from the list below.",
+                        "Send the amount from your bank’s app or branch and write your order number in the description.",
+                        "When your payment is matched, your order status is updated and you are notified by e-mail."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Security Note"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Check the IBAN and the account holder’s name before you pay. If anything looks suspicious, contact us before making the payment. Sharing your receipt speeds up confirmation.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Bankverbindungen",
+            "slug": "bankverbindungen",
+            "summary": "Sehen Sie unsere aktuellen Bankverbindungen für die Zahlung per Überweisung.",
+            "meta_title": "Bankverbindungen: Zahlung per Überweisung",
+            "meta_description": "Unsere aktuellen Bankverbindungen für Überweisungen mit IBAN und Kontoinhaber.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zahlung per Überweisung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sie können Ihre Bestellung per Überweisung bezahlen. Geben Sie im Verwendungszweck Ihre Bestellnummer an; nach der Bestätigung der Zahlung geht Ihre Bestellung in die Fertigung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "So funktioniert es"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Schließen Sie Ihre Bestellung ab und notieren Sie die Bestellnummer.",
+                        "Wählen Sie in der Liste unten das Konto in Ihrer Währung.",
+                        "Überweisen Sie den Betrag über die App oder Filiale Ihrer Bank und tragen Sie die Bestellnummer im Verwendungszweck ein.",
+                        "Sobald Ihre Zahlung zugeordnet ist, wird der Bestellstatus aktualisiert und Sie werden per E-Mail informiert."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sicherheitshinweis"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Prüfen Sie vor der Zahlung IBAN und Kontoinhaber. Wenn Ihnen etwas verdächtig vorkommt, kontaktieren Sie uns vor der Zahlung. Mit dem Zahlungsbeleg beschleunigen Sie die Bestätigung.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Coordonnées bancaires",
+            "slug": "coordonnees-bancaires",
+            "summary": "Consultez nos comptes bancaires actuels pour payer par virement.",
+            "meta_title": "Coordonnées bancaires : paiement par virement",
+            "meta_description": "Nos coordonnées bancaires actuelles pour les paiements par virement, avec IBAN et titulaire du compte.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Paiement par virement"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vous pouvez régler votre commande par virement. Indiquez votre numéro de commande dans le motif du paiement ; une fois le paiement confirmé, votre commande est lancée en fabrication.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment cela fonctionne"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Terminez votre commande et notez votre numéro de commande.",
+                        "Choisissez dans la liste ci-dessous le compte dans votre devise.",
+                        "Envoyez le montant depuis l’application ou l’agence de votre banque et indiquez votre numéro de commande dans le motif.",
+                        "Lorsque votre paiement est rapproché, le statut de votre commande est mis à jour et vous êtes informé par e-mail."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Note de sécurité"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vérifiez l’IBAN et le nom du titulaire avant de payer. En cas de doute, contactez-nous avant d’effectuer le paiement. Le partage de votre justificatif accélère la confirmation.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Bankrekeningen",
+            "slug": "bankrekeningen",
+            "summary": "Bekijk onze actuele bankrekeningen voor betaling per overschrijving.",
+            "meta_title": "Bankrekeningen: betalen per overschrijving",
+            "meta_description": "Onze actuele bankrekeningen voor overschrijvingen, met IBAN en naam van de rekeninghouder.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Betalen per overschrijving"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>U kunt uw bestelling per overschrijving betalen. Vermeld uw bestelnummer in de omschrijving; zodra de betaling is bevestigd, gaat uw bestelling in productie.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zo werkt het"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Rond uw bestelling af en noteer uw bestelnummer.",
+                        "Kies in de lijst hieronder de rekening in uw valuta.",
+                        "Maak het bedrag over via de app of het kantoor van uw bank en vermeld uw bestelnummer in de omschrijving.",
+                        "Zodra uw betaling is gekoppeld, wordt de status van uw bestelling bijgewerkt en ontvangt u een e-mail."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veiligheidsnotitie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Controleer vóór betaling het IBAN en de naam van de rekeninghouder. Lijkt er iets verdacht, neem dan contact met ons op voordat u betaalt. Met uw betalingsbewijs verloopt de bevestiging sneller.</p>"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,516 @@
+{
+ "kind": "usage_area",
+ "group": "health_education",
+ "locales": {
+  "tr": {
+   "title": "Laboratuvar Plise Perde",
+   "slug": "laboratuvar-plise-perde",
+   "summary": "Laboratuvarda pencereden giren ışık ekran okumasını ve ışığa duyarlı çalışmaları bozabilir. Karartmalı ve ışık süzen plise perde ışığı kontrol altında tutar.",
+   "meta_title": "Laboratuvar Plise Perde | Kontrollü Işık Çözümü",
+   "meta_description": "Laboratuvar camları için plise perde: karartma ve ışık süzen kumaşlar, silinebilir yüzey, kablosuz mekanizma ve toplu sipariş bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Laboratuvarda Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Laboratuvarda pencereden giren ışık ekran okumasını zorlaştırabilir ve ışığa duyarlı çalışmaların koşullarını değiştirebilir. Mikroskop ya da kamera kullanılan odalarda gün boyu değişen güneş ışığı bu yüzden sorundur. Plise perde camın önünde ışığı kısmaya ya da süzmeye imkân verir; pencereyi tamamen kapatmak zorunda kalmazsınız.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Düz yüzeyi nemli bezle silinebilir. Kablosuz yay gergili sistemde sarkan ip yoktur; tezgâh ve cihazlar arasında dolaşan personel için sade bir kurulumdur. Kimyasal ya da açık alev kullanılan alanlarda perdeyi alevden ve ısı kaynağından uzak tutun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Laboratuvar İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Karartma Gereken Odalar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Işığa duyarlı çalışmaların yapıldığı odalarda tam karartma kumaş seçin. Kenarlarda ince ışık çizgileri kalabileceği için kesin karanlık gereken noktalarda ihtiyacı önceden konuşun. Sürekli açık kalması gereken pencerelerde yarı karartma, yalnız belirli saatlerde kapatılacaklarda tam karartma yeterlidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ekran ve Cihaz Çalışması"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bilgisayar ve cihaz ekranı olan odalarda gün ışığını süzen ya da yarı karartma kumaş parlamayı azaltır. Üstten ve alttan açılan modelde alt kısım kapalıyken üstten aydınlık gelir; tezgâh gölgelenir, oda karanlığa gömülmez.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Temizlik ve Yüzey"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Düz yüzeyli kumaş: nemli bezle silinebilir",
+      "Antistatik seçenek: toz tutmasını azaltır",
+      "Kablosuz sistem: sarkan ip ve kordon yok"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Laboratuvar Camları İçin Ölçü, Montaj ve Toplu Sipariş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Laboratuvar camları genellikle büyük, bazen eğimli ya da sabittir. Geniş cephede her cam kanadına ayrı perde takılır; şekilli camlar için özel ölçü verilir. Montaj delmeden (klemmfix) yapılır; çift cam arası montaj seçeneği de vardır. Pencere kolu, havalandırma ızgarası ve kasa gibi çıkıntıları ölçü sırasında işaretleyin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Birden fazla oda ya da bina için satış ekibi toplu ve kurumsal teklif hazırlar. Motorlu seçenekte uzaktan kumandayla birden fazla cam gruplandırılabilir. Her camın yerini oda adıyla listeleyin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Laboratuvarda hangi kumaş seçilmeli?",
+       "answer": "<p>Işığa duyarlı odalarda tam karartma kumaş, ekran ve cihaz odalarında gün ışığını süzen ya da yarı karartma kumaş uygundur.</p>"
+      },
+      {
+       "question": "Perde laboratuvarı tamamen karartır mı?",
+       "answer": "<p>Tam karartma kumaş camdan gelen ışığı belirgin biçimde keser. Kenarlarda ince ışık çizgileri kalabilir; kesin karanlık gerekiyorsa bu ihtiyacı önceden belirtin.</p>"
+      },
+      {
+       "question": "Perde nasıl temizlenir?",
+       "answer": "<p>Düz yüzeyli seçenekler nemli bezle silinebilir. Kimyasal temizleyici kullanmadan önce kumaş numunesinde deneme yapmanız önerilir.</p>"
+      },
+      {
+       "question": "Kimyasal ya da açık alev kullanılan yerlerde kullanılabilir mi?",
+       "answer": "<p>Perdeyi açık alevden ve ısı kaynağından uzak tutun. Kimyasal sıçrama riski olan noktalarda kumaşın etkilenip etkilenmediğini önce numune üzerinde kontrol edin.</p>"
+      },
+      {
+       "question": "Birden fazla laboratuvar için toplu sipariş verilebilir mi?",
+       "answer": "<p>Evet. Kurumsal ve toplu siparişlerde satış ekibi cam sayısına, ölçülere ve kumaş tercihlerine göre teklif hazırlar.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Laboratory",
+   "slug": "pleated-blind-for-laboratory",
+   "summary": "In a laboratory, light from the window can disturb screen reading and light-sensitive work. Blackout and light-filtering pleated blinds keep the light under control.",
+   "meta_title": "Pleated Blind for Laboratory | Controlled Light Solution",
+   "meta_description": "Pleated blinds for laboratory windows: blackout and light-filtering fabrics, a wipeable surface, a cordless mechanism and bulk order details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Laboratory?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a laboratory, light from the window can make screens hard to read and can change the conditions of light-sensitive work. In rooms with microscopes or cameras, sunlight that changes through the day is a problem for this reason. A pleated blind lets you dim or filter the light in front of the window, so you do not have to cover the window completely.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Its smooth surface can be wiped with a damp cloth. The cordless, spring-tensioned system has no hanging cord, which is a clean setup for staff moving between benches and equipment. In areas that use chemicals or an open flame, keep the blind away from the flame and from heat sources.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Laboratory?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Rooms That Need Darkening"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In rooms where light-sensitive work is done, choose blackout fabric. Because thin lines of light may remain at the edges, discuss the need in advance wherever absolute darkness is required. Room-darkening fabric is enough for windows that must always stay open, and blackout is enough for those that will be closed only at certain hours.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Screen and Equipment Work"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In rooms with computers and equipment screens, fabric that filters daylight or room-darkening fabric reduces glare. With the model that opens from the top and the bottom, brightness comes in from above while the lower part is closed; the bench is shaded, and the room is not plunged into darkness.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cleaning and Surface"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Smooth fabric: wipes clean with a damp cloth",
+      "Antistatic option: reduces dust buildup",
+      "Cordless system: no hanging cord or string"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring, Installing and Bulk Ordering for Laboratory Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Laboratory windows are usually large, and sometimes sloped or fixed. On a wide facade, a separate blind is fitted to each window sash; for shaped windows, a custom measurement is given. Installation is done without drilling (clip-fix), and there is also an option to mount between double glazing. When measuring, mark projections such as the window handle, the ventilation grille and the frame.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For several rooms or buildings, the sales team prepares a bulk and corporate quote. With the motorized option, several windows can be grouped with a remote control. List the location of each window by room name.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Which fabric should I choose in a laboratory?",
+       "answer": "<p>Blackout fabric suits light-sensitive rooms, and fabric that filters daylight or room-darkening fabric suits rooms with screens and equipment.</p>"
+      },
+      {
+       "question": "Will the blind make the laboratory completely dark?",
+       "answer": "<p>Blackout fabric cuts the light from the window noticeably. Thin lines of light may remain at the edges; if absolute darkness is required, state this need in advance.</p>"
+      },
+      {
+       "question": "How is the blind cleaned?",
+       "answer": "<p>Smooth options can be wiped with a damp cloth. Before using a chemical cleaner, we recommend testing it on a fabric sample.</p>"
+      },
+      {
+       "question": "Can it be used where chemicals or an open flame are used?",
+       "answer": "<p>Keep the blind away from an open flame and from heat sources. Where there is a risk of chemical splashes, first check on a sample whether the fabric is affected.</p>"
+      },
+      {
+       "question": "Can a bulk order be placed for several laboratories?",
+       "answer": "<p>Yes. For corporate and bulk orders, the sales team prepares a quote according to the number of windows, the measurements and the fabric preferences.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Labor",
+   "slug": "plissee-fuer-labor",
+   "summary": "Im Labor kann Fensterlicht das Ablesen von Bildschirmen und lichtempfindliche Arbeiten stören. Ein verdunkelndes, lichtfilterndes Plissee hält das Licht unter Kontrolle.",
+   "meta_title": "Plissee fürs Labor | Kontrolliertes Licht",
+   "meta_description": "Plissee für Laborfenster: verdunkelnde und lichtfilternde Gewebe, abwischbare Oberfläche, kabelloser Mechanismus und Hinweise zur Sammelbestellung.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Labor geeignet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Labor kann das Licht, das durchs Fenster fällt, das Ablesen von Bildschirmen erschweren und die Bedingungen lichtempfindlicher Arbeiten verändern. In Räumen mit Mikroskop oder Kamera ist das über den Tag wechselnde Sonnenlicht deshalb ein Problem. Das Plissee erlaubt es, das Licht vor dem Fenster zu dämpfen oder zu filtern; Sie müssen das Fenster nicht ganz verdecken.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die glatte Oberfläche lässt sich feucht abwischen. Beim kabellosen System mit Federspannung gibt es keine herabhängende Schnur; für Personal, das zwischen Arbeitsplatten und Geräten unterwegs ist, ist das eine schlichte Lösung. Halten Sie das Plissee in Bereichen mit Chemikalien oder offener Flamme von Flamme und Wärmequelle fern.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Labor"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Räume, die verdunkelt werden müssen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Räumen, in denen lichtempfindliche Arbeiten stattfinden, wählen Sie ein Blackout-Gewebe. Da an den Rändern schmale Lichtlinien bleiben können, besprechen Sie den Bedarf an Stellen, die absolute Dunkelheit brauchen, vorab. An Fenstern, die dauerhaft offen bleiben müssen, genügt Verdunkelung (Dimout); bei Fenstern, die nur zu bestimmten Zeiten geschlossen werden, reicht Blackout.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Arbeit an Bildschirmen und Geräten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Räumen mit Computern und Geräteanzeigen verringert ein Gewebe, das das Tageslicht filtert, oder ein Gewebe mit Verdunkelung (Dimout) die Blendung. Beim Modell, das sich von oben und von unten öffnen lässt, kommt bei geschlossenem unterem Teil von oben Helligkeit herein; die Arbeitsplatte wird beschattet, und der Raum versinkt nicht in Dunkelheit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Reinigung und Oberfläche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Gewebe mit glatter Oberfläche: feucht abwischbar",
+      "Antistatische Variante: bindet weniger Staub",
+      "Kabelloses System: keine herabhängende Schnur und keine Kordel"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß, Montage und Sammelbestellung für Laborfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Laborfenster sind meist groß, manchmal schräg oder fest eingebaut. An einer breiten Fassade wird an jedem Fensterflügel ein eigenes Plissee befestigt; für Sonderformen wird ein Sondermaß angegeben. Die Montage erfolgt ohne Bohren (Klemmfix); auch die Montage zwischen den Scheiben ist möglich. Markieren Sie beim Aufmaß Vorsprünge wie Fenstergriff, Lüftungsgitter und Rahmen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für mehrere Räume oder Gebäude erstellt das Vertriebsteam ein Angebot für Sammelbestellung und Firmen. Bei der motorisierten Variante lassen sich mehrere Fenster per Fernbedienung gruppieren. Listen Sie die Lage jedes Fensters mit dem Raumnamen auf.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Welches Gewebe sollte ich im Labor wählen?",
+       "answer": "<p>In lichtempfindlichen Räumen eignet sich ein Blackout-Gewebe, in Räumen mit Bildschirmen und Geräten ein Gewebe, das das Tageslicht filtert, oder ein Gewebe mit Verdunkelung (Dimout).</p>"
+      },
+      {
+       "question": "Verdunkelt das Plissee das Labor vollständig?",
+       "answer": "<p>Ein Blackout-Gewebe hält das Licht vom Fenster deutlich zurück. An den Rändern können schmale Lichtlinien bleiben; wenn absolute Dunkelheit nötig ist, geben Sie diesen Bedarf vorab an.</p>"
+      },
+      {
+       "question": "Wie wird das Plissee gereinigt?",
+       "answer": "<p>Varianten mit glatter Oberfläche lassen sich feucht abwischen. Vor der Verwendung eines chemischen Reinigers empfiehlt es sich, ihn an einem Gewebemuster zu testen.</p>"
+      },
+      {
+       "question": "Kann es dort eingesetzt werden, wo mit Chemikalien oder offener Flamme gearbeitet wird?",
+       "answer": "<p>Halten Sie das Plissee von offener Flamme und Wärmequellen fern. An Stellen, an denen Chemikalien spritzen können, prüfen Sie zuerst an einem Muster, ob das Gewebe angegriffen wird.</p>"
+      },
+      {
+       "question": "Kann ich für mehrere Labore eine Sammelbestellung aufgeben?",
+       "answer": "<p>Ja. Bei Firmenangeboten und Sammelbestellungen erstellt das Vertriebsteam ein Angebot nach Fensterzahl, Maßen und Gewebewünschen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour laboratoire",
+   "slug": "store-plisse-pour-laboratoire",
+   "summary": "En laboratoire, la lumière de la fenêtre peut gêner la lecture des écrans et les travaux sensibles à la lumière. Le store plissé occultant ou tamisant la maîtrise.",
+   "meta_title": "Store plissé laboratoire | Lumière maîtrisée",
+   "meta_description": "Store plissé pour vitres de laboratoire : tissus occultants et tamisants, surface lavable, mécanisme sans fil et infos sur la commande groupée.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à un laboratoire"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En laboratoire, la lumière qui entre par la fenêtre peut rendre la lecture des écrans difficile et modifier les conditions des travaux sensibles à la lumière. Dans les pièces où l’on utilise un microscope ou une caméra, la lumière du soleil qui varie toute la journée est donc un problème. Le store plissé permet d’atténuer ou de filtrer la lumière devant la vitre : vous n’avez pas à fermer complètement la fenêtre.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sa surface lisse s’essuie à l’éponge humide. Le système sans fil à ressort n’a aucun cordon pendant : c’est une installation sobre pour le personnel qui circule entre les paillasses et les appareils. Dans les zones où l’on utilise des produits chimiques ou une flamme nue, gardez le store à l’écart de la flamme et des sources de chaleur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour un laboratoire"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pièces à obscurcir"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les pièces où se font les travaux sensibles à la lumière, choisissez un tissu blackout. De fins liserés de lumière pouvant subsister sur les bords, parlez à l’avance du besoin aux endroits où l’obscurité doit être absolue. Pour les fenêtres qui doivent rester ouvertes en permanence, le semi-occultant suffit, et pour celles que l’on ne ferme qu’à certaines heures, le blackout.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Travail sur écran et appareils"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les pièces équipées d’ordinateurs et d’écrans d’appareils, un tissu tamisant ou semi-occultant réduit l’éblouissement. Avec le modèle top-down/bottom-up, la partie basse fermée laisse entrer la clarté par le haut : la paillasse est ombragée sans que la pièce sombre dans le noir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nettoyage et surface"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Tissu à surface lisse : s’essuie à l’éponge humide",
+      "Option antistatique : retient moins la poussière",
+      "Système sans fil : aucun cordon ni ficelle pendants"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure, pose et commande groupée pour les vitres de laboratoire"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les vitres de laboratoire sont généralement grandes, parfois inclinées ou fixes. Sur une grande façade, un store distinct se pose sur chaque vantail, et une mesure spéciale se donne pour les vitres de forme. La pose se fait sans perçage (Klemmfix), et l’option de montage entre double vitrage existe aussi. Lors de la prise de mesures, repérez les saillies comme la poignée de la fenêtre, la grille d’aération et le dormant.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour plusieurs pièces ou bâtiments, l’équipe commerciale prépare une offre groupée et professionnelle. Avec l’option motorisée, plusieurs vitres peuvent être regroupées sur une télécommande. Listez l’emplacement de chaque vitre avec le nom de la pièce.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Quel tissu choisir en laboratoire ?",
+       "answer": "<p>Dans les pièces sensibles à la lumière, un tissu blackout, et dans les pièces d’écrans et d’appareils, un tissu tamisant ou semi-occultant.</p>"
+      },
+      {
+       "question": "Le store obscurcit-il complètement le laboratoire ?",
+       "answer": "<p>Un tissu blackout coupe nettement la lumière de la vitre. De fins liserés de lumière peuvent subsister sur les bords : si l’obscurité doit être absolue, indiquez ce besoin à l’avance.</p>"
+      },
+      {
+       "question": "Comment nettoie-t-on le store ?",
+       "answer": "<p>Les modèles à surface lisse s’essuient à l’éponge humide. Avant d’utiliser un nettoyant chimique, il est recommandé de faire un essai sur un échantillon de tissu.</p>"
+      },
+      {
+       "question": "Peut-on l’utiliser là où l’on emploie des produits chimiques ou une flamme nue ?",
+       "answer": "<p>Gardez le store à l’écart de la flamme nue et des sources de chaleur. Aux endroits où des éclaboussures chimiques sont possibles, vérifiez d’abord sur un échantillon si le tissu est affecté.</p>"
+      },
+      {
+       "question": "Peut-on passer une commande groupée pour plusieurs laboratoires ?",
+       "answer": "<p>Oui. Pour les commandes professionnelles et groupées, l’équipe commerciale prépare une offre selon le nombre de vitres, les dimensions et les choix de tissu.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Laboratorium",
+   "slug": "plissegordijn-voor-laboratorium",
+   "summary": "In het lab kan licht van buiten schermen en lichtgevoelig werk verstoren. Verduisterende en lichtfilterende plisségordijnen houden het licht onder controle.",
+   "meta_title": "Plisségordijn voor laboratorium | Gecontroleerd licht",
+   "meta_description": "Plisségordijn voor laboratoriumramen: verduisterende en lichtfilterende stoffen, afneembaar oppervlak, koordloos mechanisme en informatie over bulkbestelling.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een laboratorium?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een laboratorium kan licht dat door het raam binnenkomt het aflezen van schermen bemoeilijken en de omstandigheden van lichtgevoelig werk veranderen. In ruimtes met een microscoop of camera is zonlicht dat de hele dag wisselt daarom een probleem. Met een plisségordijn kunt u het licht voor het raam dempen of filteren; u hoeft het raam niet helemaal af te sluiten.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het gladde oppervlak is met een vochtige doek af te nemen. Bij het koordloze systeem met veerspanning is er geen hangend koord; dat is een eenvoudige opstelling voor medewerkers die tussen werkbanken en apparatuur lopen. Houd het gordijn in ruimtes waar met chemicaliën of open vuur wordt gewerkt uit de buurt van vlammen en warmtebronnen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een laboratorium?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kamers waar verduistering nodig is"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kies in ruimtes waar lichtgevoelig werk wordt gedaan volledig verduisterende stof. Aan de randen kunnen dunne lichtstrepen overblijven; bespreek dus van tevoren de punten waar absolute duisternis nodig is. Voor ramen die altijd open moeten blijven is verduisterende stof (dimout) geschikt, voor ramen die alleen op bepaalde uren dicht gaan blackout-stof.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Werk met schermen en apparatuur"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In ruimtes met computers en schermen vermindert lichtfilterende of verduisterende stof (dimout) de schittering. Bij het model dat van boven en van onderen opent, komt er bovenin licht binnen terwijl het onderste deel gesloten is; de werkbank krijgt schaduw en de kamer wordt niet in duisternis gehuld.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schoonmaken en oppervlak"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Stof met een gladde structuur: met een vochtige doek af te nemen",
+      "Antistatische optie: vermindert het vasthouden van stof",
+      "Koordloos systeem: geen hangend koord of snoer"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat, montage en bulkbestelling voor laboratoriumramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Laboratoriumramen zijn meestal groot en soms schuin of vast. Bij een brede gevel komt op elke raamvleugel een apart gordijn; voor gevormde ramen wordt een speciale maat opgegeven. De montage gebeurt zonder boren (klemmfix); er is ook een montageoptie tussen dubbel glas. Markeer bij het opmeten uitsteeksels zoals de raamgreep, het ventilatierooster en het kozijn.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor meerdere ruimtes of gebouwen stelt het verkoopteam een bulkofferte en een zakelijke offerte op. Bij de gemotoriseerde uitvoering kunnen meerdere ramen met één afstandsbediening worden gegroepeerd. Zet de plek van elk raam met de naam van het lokaal op een lijst.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Welke stof moet ik in een laboratorium kiezen?",
+       "answer": "<p>In ruimtes voor lichtgevoelig werk is blackout-stof geschikt, in ruimtes met schermen en apparatuur lichtfilterende of verduisterende stof (dimout).</p>"
+      },
+      {
+       "question": "Verduistert het gordijn het laboratorium helemaal?",
+       "answer": "<p>Blackout-stof houdt het licht van het raam merkbaar tegen. Aan de randen kunnen dunne lichtstrepen overblijven; als absolute duisternis nodig is, geef dat dan van tevoren aan.</p>"
+      },
+      {
+       "question": "Hoe wordt het gordijn schoongemaakt?",
+       "answer": "<p>Opties met een gladde structuur kunnen met een vochtige doek worden afgenomen. Voor u een chemisch reinigingsmiddel gebruikt, is het raadzaam eerst op een stofstaal te proberen.</p>"
+      },
+      {
+       "question": "Kan het gebruikt worden op plekken met chemicaliën of open vuur?",
+       "answer": "<p>Houd het gordijn uit de buurt van open vuur en warmtebronnen. Controleer op plekken waar chemicaliën kunnen spatten eerst op een stofstaal of de stof erdoor wordt aangetast.</p>"
+      },
+      {
+       "question": "Kan een bulkbestelling voor meerdere laboratoria worden geplaatst?",
+       "answer": "<p>Ja. Bij zakelijke bestellingen en bulkbestellingen stelt het verkoopteam een offerte op naar het aantal ramen, de maten en de stofvoorkeuren.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

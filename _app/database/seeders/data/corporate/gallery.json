@@ -1,0 +1,141 @@
+{
+    "kind": "corporate",
+    "key": "gallery",
+    "locales": {
+        "tr": {
+            "title": "Galeri",
+            "slug": "galeri",
+            "summary": "Ölçüye özel plise perde uygulamalarından örnekleri inceleyin; salon, çocuk odası, mutfak, ofis ve cam balkon gibi mekânlarda nasıl durduğunu görün.",
+            "meta_title": "Galeri: Plise Perde Uygulama Görselleri",
+            "meta_description": "Özel ölçü plise, honeycomb ve düet perde uygulamalarından örnek görseller; farklı mekânlarda kumaş ve mekanizma seçimleri.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Uygulama Örnekleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Galeride, müşterilerimizin ölçülerine göre üretilmiş uygulamalardan örnekler yer alır. Kumaş deseni, katlanma aralığı ve mekanizma seçimi her görselde farklı olabilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Benzer Bir Görünüm İçin"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beğendiğiniz uygulamaya benzer bir görünüm istiyorsanız ilgili ürün sayfasındaki kumaş, renk ve mekanizma seçeneklerini inceleyebilir, numune isteyebilirsiniz. Renk tonları ekran ayarınıza göre küçük farklılıklar gösterebilir.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Gallery",
+            "slug": "gallery",
+            "summary": "Browse examples of made-to-measure pleated blind installations and see how they look in living rooms, children’s rooms, kitchens, offices and glass balconies.",
+            "meta_title": "Gallery: Pleated Blind Installation Photos",
+            "meta_description": "Example photos of custom-size pleated, honeycomb and duette blind installations, with fabric and mechanism choices in different spaces.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Installation Examples"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The gallery shows examples of installations made to our customers’ measurements. The fabric pattern, fold range and mechanism may differ from one photo to the next.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "For a Similar Look"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If you like the look of an installation, you can browse the fabric, colour and mechanism options on the relevant product page and request a sample. Colour tones may differ slightly depending on your screen settings.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Galerie",
+            "slug": "galerie",
+            "summary": "Sehen Sie Beispiele für Plissees nach Maß und wie sie in Wohnzimmern, Kinderzimmern, Küchen, Büros und verglasten Balkonen wirken.",
+            "meta_title": "Galerie: Bilder von Plissee-Installationen",
+            "meta_description": "Beispielbilder von Plissees, Wabenplissees und Duette-Plissees nach Maß mit Stoff- und Mechanikwahl in verschiedenen Räumen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Beispiele aus der Praxis"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Galerie zeigt Beispiele für Installationen, die nach den Maßen unserer Kunden gefertigt wurden. Stoffmuster, Faltenabstand und Mechanik können auf jedem Bild anders sein.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Für einen ähnlichen Look"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wenn Ihnen eine Installation gefällt, können Sie auf der jeweiligen Produktseite die Stoff-, Farb- und Mechanikoptionen ansehen und ein Muster anfordern. Farbtöne können je nach Bildschirmeinstellung leicht abweichen.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Galerie",
+            "slug": "galerie",
+            "summary": "Parcourez des exemples de stores plissés sur mesure et voyez leur rendu dans un salon, une chambre d’enfant, une cuisine, un bureau ou un balcon vitré.",
+            "meta_title": "Galerie : photos de stores plissés posés",
+            "meta_description": "Photos d’exemples de stores plissés, nid d’abeille et duo sur mesure, avec différents choix de tissu et de mécanisme selon les pièces.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Exemples de pose"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La galerie présente des exemples de réalisations faites aux mesures de nos clients. Le motif du tissu, l’espacement des plis et le mécanisme peuvent varier d’une photo à l’autre.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pour un rendu similaire"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si une réalisation vous plaît, vous pouvez consulter les options de tissu, de couleur et de mécanisme sur la page produit concernée et demander un échantillon. Les teintes peuvent différer légèrement selon les réglages de votre écran.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Galerij",
+            "slug": "galerij",
+            "summary": "Bekijk voorbeelden van plissé op maat en zie hoe het eruitziet in woonkamers, kinderkamers, keukens, kantoren en glazen balkons.",
+            "meta_title": "Galerij: foto’s van geplaatste plissé",
+            "meta_description": "Voorbeeldfoto’s van plissé, honingraat en duette op maat, met keuzes voor stof en mechanisme in verschillende ruimtes.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Voorbeelden uit de praktijk"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De galerij toont voorbeelden van installaties die op maat van onze klanten zijn gemaakt. Het stofpatroon, de plooiafstand en het mechanisme kunnen op elke foto anders zijn.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Voor een vergelijkbare look"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bevalt een installatie u, bekijk dan op de betreffende productpagina de opties voor stof, kleur en mechanisme en vraag een staal aan. Kleurtinten kunnen door uw scherminstellingen enigszins afwijken.</p>"
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,137 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'learn_more' => 'Learn More',
+    'rating_of' => 'Rated :rating out of 5',
+    'testimonials' => 'Customer Testimonials',
+    'scroll_sideways' => 'Use the arrow keys to scroll sideways.',
+    'partners' => 'Partners',
+    'statistics' => 'Key Figures',
+    'trend' => [
+        'up' => 'increase',
+        'down' => 'decrease',
+        'flat' => 'no change',
+    ],
+    'empty' => [
+        'title' => 'Nothing here yet',
+        'features' => 'No features have been added yet.',
+        'testimonials' => 'There are no testimonials yet.',
+        'partners' => 'No partners have been added yet.',
+        'stats' => 'There are no figures to show.',
+        'team' => 'Team members will be listed here soon.',
+        'careers' => 'There are no open positions right now.',
+        'careers_filtered' => 'There are no open positions in this department.',
+        'timeline' => 'No milestones have been added yet.',
+        'resources' => 'There are no files to download.',
+        'support' => 'There are no support links to show.',
+    ],
+    'team' => [
+        'label' => 'Our Team',
+        'profiles' => 'Profiles of :name',
+        'profile_on' => ':name on :network',
+    ],
+    'networks' => [
+        'email' => 'Email',
+    ],
+    'careers' => [
+        'label' => 'Open Positions',
+        'department' => 'Department',
+        'location' => 'Location',
+        'type' => 'Employment Type',
+        'posted' => 'Posted On',
+        'closed' => 'Closed',
+        'apply' => 'Apply',
+        'filter_label' => 'Filter by department',
+        'all' => 'All',
+        'showing' => 'Open positions shown: :count',
+    ],
+    'form' => [
+        'fix_errors' => 'Some fields in the form need your attention.',
+        'name' => 'Full Name',
+        'email' => 'Email',
+        'phone' => 'Phone',
+        'choose' => 'Choose',
+        'privacy' => 'Read the privacy notice',
+        'sending' => 'Sending',
+    ],
+    'job_form' => [
+        'title' => 'Application Form',
+        'sent' => 'Your application has been received. We will get back to you soon.',
+        'role' => 'Position',
+        'note' => 'Cover Note',
+        'note_hint' => 'Introduce yourself in a few sentences.',
+        'cv' => 'CV',
+        'consent' => 'I agree that my application data is processed for the hiring process.',
+        'submit' => 'Send Application',
+    ],
+    'quote_form' => [
+        'title' => 'Quote Request',
+        'sent' => 'Your quote request has been received. We will get back to you soon.',
+        'product' => 'Product of Interest',
+        'width' => 'Width',
+        'height' => 'Height',
+        'quantity' => 'Quantity',
+        'unit_hint' => 'Enter the size in millimetres.',
+        'message' => 'Your Message',
+        'consent' => 'I agree that my contact details are used for the quote.',
+        'submit' => 'Request a Quote',
+    ],
+    'newsletter' => [
+        'title' => 'Subscribe to the Newsletter',
+        'sent' => 'Thank you. Check your email to confirm.',
+        'submit' => 'Subscribe',
+        'consent' => 'I agree to receive newsletter emails.',
+    ],
+    'case_study' => [
+        'challenge' => 'Challenge',
+        'result' => 'Result',
+        'read' => 'Read the Case Study',
+    ],
+    'article' => [
+        'reading_time' => ':minutes min read',
+    ],
+    'event' => [
+        'full' => 'Full',
+        'cancelled' => 'Canceled',
+        'past' => 'Ended',
+        'register' => 'Register',
+    ],
+    'author' => [
+        'label' => 'About the author',
+        'written_by' => 'Written By',
+    ],
+    'related' => [
+        'title' => 'Related Content',
+    ],
+    'share' => [
+        'title' => 'Share',
+        'copied' => 'Link copied.',
+        'failed' => 'The link could not be copied.',
+        'native' => 'Share',
+        'copy' => 'Copy Link',
+        'on' => 'Share on :network',
+    ],
+    'timeline' => [
+        'label' => 'Company History',
+    ],
+    'map' => [
+        'hours' => 'Opening Hours',
+        'closed' => 'Closed',
+        'directions' => 'Get Directions',
+        'open_in' => 'Open in maps',
+    ],
+    'resources' => [
+        'label' => 'Downloads',
+        'download' => 'Download',
+    ],
+    'press' => [
+        'title' => 'Press Kit',
+        'files' => 'Brand Files',
+        'contact' => 'Press contact:',
+    ],
+    'support' => [
+        'label' => 'Help and Contact',
+    ],
+];

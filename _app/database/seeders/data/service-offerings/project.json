@@ -1,0 +1,566 @@
+{
+ "kind": "service_offering",
+ "offering": "project",
+ "locales": {
+  "tr": {
+   "title": "Proje ve Toplu Üretim",
+   "slug": "plise-perde-projesi",
+   "summary": "Otel, ofis, okul ve hastane gibi çok pencereli mekânlar için ölçüye özel, kanat bazında toplu plise perde üretimi.",
+   "meta_title": "Proje ve Toplu Üretim | Çok Pencereli Mekânlar",
+   "meta_description": "Otel, ofis, okul, hastane ve rezidans gibi çok pencereli mekânlar için ölçüye özel toplu plise perde üretimi. Süreci öğrenin, satış ekibiyle görüşün.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Proje ve Toplu Üretim Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Otel, ofis, okul, hastane ve rezidans gibi mekânlarda onlarca pencere aynı anda perdelenir. Proje ve toplu üretim hizmeti, bu tür kurumsal siparişleri tek elden, satış ekibiyle birlikte planlamanız için vardır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Her pencere ölçüye özel üretilir ve ölçü kanat bazında verilir. Böylece farklı boyutlardaki camlar aynı projede yer alabilir. Mekân bazlı örnekler için Kullanım Alanları sayfasına göz atabilirsiniz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perdeler cam kanadına delmeden monte edildiği için kurumsal mekânlarda çerçeveye delik açılmaz. Kablosuz yapı da kablo ve düzen karmaşasını önler; ihtiyaç halinde motorlu seçenek konuşulabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Proje Süreci Nasıl İşler?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "İletişim sayfasındaki forma projenizi yazın: mekân türü, pencere sayısı ve ürün beklentiniz.",
+      "Satış ekibi sizinle iletişime geçer ve ihtiyacınızı netleştirir.",
+      "Pencereler için kanat bazında bir ölçü listesi hazırlanır.",
+      "Satış ekibi kurumsal teklifi size iletir.",
+      "Teklifi onaylarsanız üretim, listedeki ölçülere göre yapılır."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bayilik başvurusu ayrı bir formdan yapılır. Bu sayfa yalnız perdenin kendi mekânınızda kullanılacağı projeleri kapsar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Projede Dikkat Edilecekler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ölçü Listesi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Toplu siparişte en çok hata, listenin düzensiz hazırlanmasından doğar. Her pencereyi mekân, kat ve oda bilgisiyle adlandırmanız, ölçülerin yanlış pencereye gitmesini önler. Ölçü alma konusunda yardım isterseniz ölçü alma desteği sayfasından yararlanabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ürün ve Kumaş Seçimi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mekânın kullanımına göre kumaş türü seçilir. Yatak odaları ve toplantı salonları için karartma düzeyi yüksek kumaşlar, bekleme alanları için gün ışığını geçiren kumaşlar uygun olabilir. Kararsız kalırsanız önce numune isteyin. Numune, kumaşın dokusunu, rengini ve ışık geçirgenliğini kendi pencerenizin ışığında görmenizi sağlar; ekran renkleri gerçeği tam yansıtmayabilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Toplu siparişte tek tip kumaş seçmek zorunda değilsiniz. Gün ışığı, yarı karartma, blackout, screen ve petek gibi kumaş türleri, farklı mekânların ihtiyacına göre bir arada kullanılabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Montaj Planı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Çok pencereli mekânlarda montajın nasıl yapılacağı teklif aşamasında satış ekibiyle konuşulur. Hizmet bölgesi dışında kalan adresler için ürünün kargoyla gönderilmesi ve yerinde takılması da değerlendirilir. Bu görüşmede mekânınızın çalışma düzeni de göz önünde tutulur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Proje siparişi için neresiyle görüşmeliyim?",
+       "answer": "<p>Kurumsal ve toplu siparişler için iletişim sayfasındaki form üzerinden satış ekibine ulaşırsınız.</p>"
+      },
+      {
+       "question": "Her pencere farklı ölçüde olabilir mi?",
+       "answer": "<p>Evet. Her pencere ölçüye özel ve kanat bazında üretildiği için farklı boyutlar aynı projede yer alabilir.</p>"
+      },
+      {
+       "question": "Teklifi kim hazırlar?",
+       "answer": "<p>Kurumsal teklif satış ekibinden gelir. Teklif için ölçü listenizin hazır olması süreci kolaylaştırır.</p>"
+      },
+      {
+       "question": "Bayilik başvurusu da buradan mı yapılır?",
+       "answer": "<p>Hayır, bayilik başvurusu ayrı bir formdan yapılır.</p>"
+      },
+      {
+       "question": "Hangi mekânlar için proje hizmeti alınabilir?",
+       "answer": "<p>Otel, ofis, okul, hastane ve rezidans gibi çok pencereli mekânlar için alınabilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Project and Bulk Production",
+   "slug": "project-bulk-production",
+   "summary": "Made-to-measure bulk production of pleated blinds, sash by sash, for multi-window spaces such as hotels, offices, schools and hospitals.",
+   "meta_title": "Project and Bulk Production | Multi-Window Spaces",
+   "meta_description": "Made-to-measure bulk pleated blind production for hotels, offices, schools, hospitals and residences. Learn the process and talk to our sales team.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Are Project and Bulk Production?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In spaces such as hotels, offices, schools, hospitals and residences, dozens of windows are fitted with blinds at the same time. The project and bulk production service exists so that you can plan this kind of corporate order in one place, together with the sales team.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Every window is made to measure, and measurements are given sash by sash. This way, windows of different sizes can be part of the same project. For examples by space, you can look at the Usage Areas page.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because the blinds are mounted on the window sash without drilling, no holes are made in the frames of corporate spaces. The cordless design also avoids a tangle of cords and clutter; a motorized option can be discussed if needed.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How the Project Process Works"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Describe your project in the form on the contact page: the type of space, the number of windows and what you expect from the product.",
+      "The sales team contacts you and clarifies your needs.",
+      "A sash-by-sash measurement list is prepared for the windows.",
+      "The sales team sends you the corporate quote.",
+      "If you approve the quote, production is carried out according to the measurements in the list."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A dealership application is made through a separate form. This page covers only projects where the blinds will be used in your own space.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Consider in a Project"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Measurement List"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In bulk orders, most mistakes come from a disorganized list. Naming each window with its building, floor and room keeps measurements from going to the wrong window. If you would like help with measuring, you can use the measurement support page.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Product and Fabric Choice"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The fabric type is chosen according to how the space is used. Fabrics with a high level of darkening may suit bedrooms and meeting rooms, and light-transmitting fabrics may suit waiting areas. If you are unsure, request a sample first. A sample lets you see the texture, color and light transmission of the fabric in the light of your own window; screen colors may not reflect reality exactly.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a bulk order, you do not have to choose a single type of fabric. Fabric types such as light-filtering, room-darkening, blackout, screen and honeycomb can be used together according to the needs of different spaces.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Installation Plan"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In multi-window spaces, how installation will be done is discussed with the sales team at the quote stage. For addresses outside the service regions, shipping the product by cargo and installing it on site is also considered. Your space’s operating schedule is taken into account in this discussion.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Whom should I talk to about a project order?",
+       "answer": "<p>For corporate and bulk orders, you reach the sales team through the form on the contact page.</p>"
+      },
+      {
+       "question": "Can each window have a different size?",
+       "answer": "<p>Yes. Because every window is made to measure and sash by sash, different sizes can be part of the same project.</p>"
+      },
+      {
+       "question": "Who prepares the quote?",
+       "answer": "<p>The corporate quote comes from the sales team. Having your measurement list ready makes the quote process easier.</p>"
+      },
+      {
+       "question": "Is the dealership application also made here?",
+       "answer": "<p>No, the dealership application is made through a separate form.</p>"
+      },
+      {
+       "question": "Which spaces can use the project service?",
+       "answer": "<p>It is available for multi-window spaces such as hotels, offices, schools, hospitals and residences.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Projekt- und Serienproduktion",
+   "slug": "projekt-und-serienproduktion",
+   "summary": "Maßgefertigte Serienproduktion von Plissees, nach Flügeln geplant, für Objekte mit vielen Fenstern wie Hotel, Büro, Schule und Klinik.",
+   "meta_title": "Projekt- und Serienproduktion | Objekte mit vielen Fenstern",
+   "meta_description": "Maßgefertigte Plissees in Serie für Objekte mit vielen Fenstern wie Hotel, Büro, Schule, Klinik und Residenz. Ablauf kennenlernen, Vertrieb kontaktieren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist Projekt- und Serienproduktion?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Hotels, Büros, Schulen, Kliniken und Residenzen werden Dutzende Fenster gleichzeitig ausgestattet. Die Projekt- und Serienproduktion ist dafür da, dass Sie solche gewerblichen Bestellungen aus einer Hand gemeinsam mit dem Vertriebsteam planen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Jedes Fenster wird maßgefertigt, und das Maß wird pro Flügel angegeben. So können Fenster unterschiedlicher Größe in einem Projekt zusammenkommen. Beispiele nach Räumen finden Sie auf der Seite zu den Einsatzbereichen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da die Plissees ohne Bohren am Glasflügel befestigt werden, müssen in gewerblichen Räumen keine Löcher in den Rahmen gebohrt werden. Die kabellose Bauweise vermeidet Kabelsalat und Unordnung; bei Bedarf lässt sich auch eine motorisierte Option besprechen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So läuft ein Projekt ab"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Beschreiben Sie Ihr Projekt im Formular auf der Kontaktseite: Art des Objekts, Zahl der Fenster und Ihre Erwartungen an das Produkt.",
+      "Das Vertriebsteam nimmt Kontakt mit Ihnen auf und klärt Ihren Bedarf.",
+      "Für die Fenster wird eine Maßliste pro Flügel erstellt.",
+      "Das Vertriebsteam übermittelt Ihnen das gewerbliche Angebot.",
+      "Wenn Sie das Angebot annehmen, wird nach den Maßen der Liste gefertigt."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Bewerbung als Händler erfolgt über ein eigenes Formular. Diese Seite betrifft nur Projekte, bei denen die Plissees in Ihrem eigenen Objekt eingesetzt werden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Darauf sollten Sie beim Projekt achten"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Maßliste"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Serienbestellungen entstehen die meisten Fehler durch eine unordentliche Liste. Wenn Sie jedes Fenster mit Objekt, Etage und Raum benennen, verhindern Sie, dass Maße dem falschen Fenster zugeordnet werden. Wenn Sie beim Messen Hilfe wünschen, nutzen Sie die Seite zur Messhilfe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Produkt- und Stoffwahl"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Stoffart richtet sich nach der Nutzung des Raums. Für Schlafzimmer und Besprechungsräume können Stoffe mit hoher Verdunkelung passen, für Wartebereiche Stoffe, die Tageslicht durchlassen. Wenn Sie unsicher sind, fordern Sie zuerst ein Stoffmuster an. Das Muster zeigt Ihnen Struktur, Farbe und Lichtdurchlässigkeit im Licht Ihres eigenen Fensters; Bildschirmfarben geben die Wirklichkeit nicht immer genau wieder.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei einer Serienbestellung müssen Sie sich nicht auf einen einzigen Stoff festlegen. Tageslicht-, Verdunkelungs- (Dimout-), Blackout-, Screen- und Wabenstoffe lassen sich je nach Bedarf der einzelnen Räume kombinieren.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Montageplanung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wie in Objekten mit vielen Fenstern montiert wird, besprechen Sie in der Angebotsphase mit dem Vertriebsteam. Für Adressen außerhalb der Servicegebiete wird auch geprüft, ob das Produkt per Versand geschickt und vor Ort angebracht wird. Dabei wird auch der Betriebsablauf Ihres Objekts berücksichtigt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "An wen wende ich mich bei einer Projektbestellung?",
+       "answer": "<p>Für gewerbliche und Serienbestellungen erreichen Sie das Vertriebsteam über das Formular auf der Kontaktseite.</p>"
+      },
+      {
+       "question": "Können die Fenster unterschiedliche Maße haben?",
+       "answer": "<p>Ja. Da jedes Fenster maßgefertigt und pro Flügel gefertigt wird, können unterschiedliche Größen in einem Projekt zusammenkommen.</p>"
+      },
+      {
+       "question": "Wer erstellt das Angebot?",
+       "answer": "<p>Das gewerbliche Angebot kommt vom Vertriebsteam. Eine fertige Maßliste erleichtert den Ablauf.</p>"
+      },
+      {
+       "question": "Wird auch die Händlerbewerbung hier eingereicht?",
+       "answer": "<p>Nein, die Bewerbung als Händler erfolgt über ein eigenes Formular.</p>"
+      },
+      {
+       "question": "Für welche Objekte ist die Projektleistung möglich?",
+       "answer": "<p>Sie ist für Objekte mit vielen Fenstern wie Hotel, Büro, Schule, Klinik und Residenz möglich.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Production de projet et en série",
+   "slug": "production-de-projet-et-en-serie",
+   "summary": "Production de stores plissés sur mesure, vantail par vantail, pour les lieux à nombreuses fenêtres : hôtels, bureaux, écoles, hôpitaux.",
+   "meta_title": "Projet et production en série | Lieux multi-fenêtres",
+   "meta_description": "Production en série de stores plissés sur mesure pour hôtels, bureaux, écoles, hôpitaux et résidences. Découvrez le processus et contactez l’équipe commerciale.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu’est-ce que la production de projet et en série ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les hôtels, bureaux, écoles, hôpitaux et résidences, des dizaines de fenêtres sont équipées en même temps. Le service de production de projet et en série existe pour planifier ces commandes professionnelles en un seul point de contact, avec l’équipe commerciale.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Chaque fenêtre est fabriquée sur mesure et les mesures sont données vantail par vantail. Des vitrages de dimensions différentes peuvent ainsi figurer dans un même projet. Pour des exemples par type de lieu, consultez la page des usages.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les stores se fixent sur le vantail sans perçage : dans les lieux professionnels, le cadre n’est donc pas percé. La conception sans cordon évite aussi l’encombrement des câbles, et une option motorisée peut être étudiée au besoin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment se déroule un projet ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Décrivez votre projet dans le formulaire de la page de contact : type de lieu, nombre de fenêtres et produit souhaité.",
+      "L’équipe commerciale vous contacte et précise votre besoin.",
+      "Une liste de mesures, vantail par vantail, est établie pour les fenêtres.",
+      "L’équipe commerciale vous transmet le devis professionnel.",
+      "Si vous acceptez le devis, la fabrication se fait d’après les mesures de la liste."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La demande de partenariat de revendeur se fait par un formulaire distinct. Cette page ne concerne que les projets où les stores seront utilisés dans vos propres locaux.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Points d’attention pour un projet"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Liste de mesures"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une commande en série, la plupart des erreurs viennent d’une liste mal organisée. Nommer chaque fenêtre avec le lieu, l’étage et la pièce évite que les mesures ne soient attribuées à la mauvaise fenêtre. Pour obtenir de l’aide sur les mesures, vous pouvez consulter la page d’aide à la prise de mesures.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Choix du produit et du tissu"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le type de tissu se choisit selon l’usage du lieu. Pour les chambres et les salles de réunion, des tissus à fort niveau d’occultation, et pour les espaces d’attente, des tissus laissant passer la lumière du jour peuvent convenir. En cas d’hésitation, demandez d’abord un échantillon. Il vous permet de voir texture, couleur et transmission de la lumière à la lumière de votre propre fenêtre, et les couleurs à l’écran peuvent ne pas refléter exactement la réalité.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une commande en série, vous n’êtes pas obligé de choisir un tissu unique. Les tissus tamisants, semi-occultants, blackout, screen et nid d’abeille peuvent être associés selon les besoins des différents lieux.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plan de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les lieux à nombreuses fenêtres, les modalités de pose se discutent avec l’équipe commerciale au moment du devis. Pour les adresses hors de nos zones d’intervention, l’expédition du produit et sa pose sur place sont également étudiées. Cet échange tient aussi compte du fonctionnement de votre lieu.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Qui dois-je contacter pour une commande de projet ?",
+       "answer": "<p>Pour les commandes professionnelles et en série, vous joignez l’équipe commerciale grâce au formulaire de la page de contact.</p>"
+      },
+      {
+       "question": "Chaque fenêtre peut-elle avoir une dimension différente ?",
+       "answer": "<p>Oui. Chaque fenêtre étant fabriquée sur mesure et vantail par vantail, des dimensions différentes peuvent figurer dans un même projet.</p>"
+      },
+      {
+       "question": "Qui prépare le devis ?",
+       "answer": "<p>Le devis professionnel vient de l’équipe commerciale. Disposer de votre liste de mesures facilite la préparation du devis.</p>"
+      },
+      {
+       "question": "La demande de partenariat de revendeur se fait-elle ici ?",
+       "answer": "<p>Non, la demande de partenariat de revendeur se fait par un formulaire distinct.</p>"
+      },
+      {
+       "question": "Pour quels lieux peut-on demander un service de projet ?",
+       "answer": "<p>Pour les lieux à nombreuses fenêtres comme les hôtels, bureaux, écoles, hôpitaux et résidences.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Project- en Serieproductie",
+   "slug": "project-en-serieproductie",
+   "summary": "Maatwerk plisségordijnen in serieproductie, per raamvlak, voor ruimtes met veel ramen zoals hotels, kantoren, scholen en ziekenhuizen.",
+   "meta_title": "Project- en serieproductie | Ruimtes met veel ramen",
+   "meta_description": "Serieproductie van maatwerk plisségordijnen voor hotels, kantoren, scholen, ziekenhuizen en residenties. Lees over het proces en spreek het verkoopteam.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is project- en serieproductie?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In ruimtes zoals hotels, kantoren, scholen, ziekenhuizen en residenties worden tientallen ramen tegelijk van gordijnen voorzien. De dienst project- en serieproductie is bedoeld om dit soort zakelijke bestellingen samen met het verkoopteam vanuit één hand te plannen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Elk raam wordt op maat gemaakt en de maat wordt per raamvlak opgegeven. Zo kunnen ramen met verschillende afmetingen in hetzelfde project worden opgenomen. Voorbeelden per ruimte vindt u op de pagina Toepassingsgebieden.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat de gordijnen zonder boren op het glasvlak worden gemonteerd, hoeven er in zakelijke ruimtes geen gaten in het kozijn te worden gemaakt. De draadloze opbouw voorkomt bovendien een warboel van kabels; indien nodig kan een motorische optie worden besproken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe verloopt een project?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Beschrijf uw project in het formulier op de contactpagina: soort ruimte, aantal ramen en uw productwensen.",
+      "Het verkoopteam neemt contact met u op en maakt uw behoefte duidelijk.",
+      "Voor de ramen wordt per raamvlak een maatlijst opgesteld.",
+      "Het verkoopteam stuurt u de zakelijke offerte.",
+      "Keurt u de offerte goed, dan wordt er geproduceerd volgens de maten in de lijst."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een aanvraag voor een dealerschap loopt via een apart formulier. Deze pagina betreft alleen projecten waarbij het gordijn in uw eigen ruimte wordt gebruikt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar let u op bij een project?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Maatlijst"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij seriebestellingen ontstaan de meeste fouten doordat de lijst slordig is opgesteld. Geef elk raam een naam met ruimte, verdieping en kamer, zodat maten niet bij het verkeerde raam terechtkomen. Wilt u hulp bij het meten, dan kunt u terecht op de pagina over meetondersteuning.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Keuze van product en stof"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De soort stof kiest u op basis van het gebruik van de ruimte. Voor slaapkamers en vergaderzalen zijn stoffen met een hoge verduistering geschikt, voor wachtruimtes stoffen die daglicht doorlaten. Twijfelt u, vraag dan eerst een stofmonster aan. Met het monster ziet u structuur, kleur en lichtdoorlatendheid in het licht van uw eigen raam; schermkleuren geven de werkelijkheid niet altijd precies weer.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een seriebestelling bent u niet verplicht één type stof te kiezen. Lichtfilterende, verduisterende (dimout), blackout-, screen- en honingraatstoffen kunnen naast elkaar worden gebruikt, afhankelijk van wat de verschillende ruimtes nodig hebben.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Montageplan"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hoe de montage in ruimtes met veel ramen wordt uitgevoerd, bespreekt u in de offertefase met het verkoopteam. Voor adressen buiten de servicegebieden wordt ook bekeken of het product per pakketdienst kan worden verzonden en ter plaatse kan worden opgehangen. In dit gesprek wordt ook rekening gehouden met de werkwijze in uw ruimte.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Met wie moet ik spreken voor een projectbestelling?",
+       "answer": "<p>Voor zakelijke bestellingen en seriebestellingen bereikt u het verkoopteam via het formulier op de contactpagina.</p>"
+      },
+      {
+       "question": "Kan elk raam een andere maat hebben?",
+       "answer": "<p>Ja. Omdat elk raam op maat en per raamvlak wordt gemaakt, kunnen verschillende afmetingen in hetzelfde project worden opgenomen.</p>"
+      },
+      {
+       "question": "Wie stelt de offerte op?",
+       "answer": "<p>De zakelijke offerte komt van het verkoopteam. Het helpt als uw maatlijst klaar is wanneer u de offerte aanvraagt.</p>"
+      },
+      {
+       "question": "Kan ik hier ook een dealerschap aanvragen?",
+       "answer": "<p>Nee, een aanvraag voor een dealerschap loopt via een apart formulier.</p>"
+      },
+      {
+       "question": "Voor welke ruimtes kan de projectservice worden afgenomen?",
+       "answer": "<p>Voor ruimtes met veel ramen zoals hotels, kantoren, scholen, ziekenhuizen en residenties.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

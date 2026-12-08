@@ -1,0 +1,776 @@
+{
+    "kind": "info",
+    "key": "features",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Özellikleri",
+            "slug": "plise-perde-ozellikleri",
+            "summary": "Plise perdenin kumaş yapısı, ışık kontrolü, montaj seçenekleri ve ölçüye özel üretimi: seçmeden önce bilmeniz gerekenler.",
+            "meta_title": "Plise Perde Özellikleri: Kumaş, Işık ve Montaj",
+            "meta_description": "Plise perdenin kumaş yapısını, ışık kontrolünü, üstten alttan kullanımını, montaj seçeneklerini ve ölçüye özel üretimini öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Özellikleri Nelerdir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde, harmonika gibi katlanan kumaşın pencere ölçüsüne göre üretildiği bir perde sistemidir. Açıkken az yer kaplar, kapalıyken camı düzgün biçimde örter; bu yüzden küçük, dar ve özel biçimli pencerelerde sık tercih edilir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Aşağıda kumaş yapısından montaj seçeneklerine kadar plise perdeyi diğer perde türlerinden ayıran başlıca özellikler sırayla anlatılır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kumaş ve Katlama Yapısı"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kumaş, düzenli aralıklarla katlanıp kalıcı olarak şekillendirilir. Perde toplandığında kıvrımlar üst üste dizilir, açıldığında cam yüzeyi eşit aralıklı bir görünümle örtülür. Kumaş seçenekleri ürün sayfasında, ışık geçirgenliği ve renkleriyle birlikte gösterilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Işık Kontrolü: Tül, Yarı Karartma ve Tam Karartma"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Işık geçirgenliği kumaş seçimiyle belirlenir. Odanın kullanımına göre üç temel seçenek vardır:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tül kumaş, gün ışığını yumuşatarak içeri alır ve ışığı süzer.",
+                        "Yarı karartma kumaş, ışığı azaltır ama odayı tamamen karartmaz.",
+                        "Tam karartma kumaş, ışığın büyük bölümünü keser; yatak odası ve görüntü izlenen odalar için uygundur."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Üstten ve Alttan Kullanım"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Üst-alt çift yönlü sistemlerde perdeyi hem aşağıdan yukarı hem yukarıdan aşağı hareket ettirebilirsiniz. Böylece pencerenin üst bölümünü açarak gün ışığından yararlanırken alt bölümü kapalı tutup dışarıdan görünürlüğü azaltabilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montaj Seçenekleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Montaj şekli sipariş sırasında seçilir ya da belirtilir. Delik açılması istenmeyen kiralık evlerde ve hassas doğramalarda delmeden takılan seçenekler, kalıcı ve sağlam bir bağlantı isteyen uygulamalarda ise vidalı montaj tercih edilir. Sistemimizde şu montaj türleri bulunur:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Vidalı montaj",
+                        "Yapışkanlı montaj",
+                        "Kancalı montaj",
+                        "Portraylı montaj",
+                        "Braketli montaj",
+                        "Motorlu montaj"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hangisinin pencerenize uyduğundan emin değilseniz fotoğraf ve ölçüyle bize danışabilir, hizmet bölgelerinde ücretsiz keşif randevusu alabilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ölçüye Özel Üretim"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Her plise perde, siparişte girdiğiniz en ve boy ölçüsüne göre ayrıca üretilir. Ölçü sipariş sırasında ürün sayfasında girilir ve sipariş özetinde onayınıza sunulur. Hazır boy yoktur; bu nedenle ölçüyü eksiksiz ve doğru girmek önemlidir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Eğimli, Kasalı ve Özel Biçimli Pencereler"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde yalnız dikdörtgen camlara değil, eğimli, kasalı ve oval gibi özel biçimli pencerelere de uyarlanabilir. Cam balkon uygulamalarında panel yapısı ve profil yüzeyi montaj seçimini belirler.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Isı ve Ses Yalıtımına Katkı"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Düet olarak da bilinen bal peteği yapılı plise perdede kumaş, içinde hava tutan hücreler oluşturur. Bu yapı, camla oda arasında ek bir katman sağlayarak ısı ve ses yalıtımına katkıda bulunur. Tek katmanlı kumaşlarda bu etki daha sınırlıdır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Çocuk Güvenliği ve Kullanım Kolaylığı"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sarkan kordon içermeyen ya da kordonu kısa tutan sistemler, çocuk ve evcil hayvan bulunan evlerde daha güvenli bir kullanım sunar. Kumandalı motorlu seçenekte perde uzaktan açılıp kapanır; ulaşılması zor pencerelerde bu seçenek işi kolaylaştırır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Seçmeden Önce Kumaşı Görün"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kumaş numunesini sepete ekleyerek isteyebilirsiniz. Rengi ve dokuyu pencerenizin önünde, gün boyunca değişen ışıkta görmek, doğru kumaşı seçmenin en güvenilir yoludur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Plise perde banyo ve mutfakta kullanılabilir mi?",
+                            "answer": "<p>Nemli mekânlarda kullanım için kumaş ve profil seçimi önemlidir. Kumaşın bakım ve nem durumuna ilişkin bilgi ürün sayfasında yer alır; kararsızsanız destek ekibimize danışabilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Delmeden montaj mümkün mü?",
+                            "answer": "<p>Evet. Yapışkanlı, kancalı ve portraylı türlerde delik açılmaz. Pencere yüzeyine ve perde ölçüsüne uygunluk için montaj şeklini siparişte seçerken ürün sayfasındaki açıklamaları okuyun.</p>"
+                        },
+                        {
+                            "question": "Motorlu seçenek var mı?",
+                            "answer": "<p>Evet, motorlu montaj türü mevcuttur. Ürün sayfasında ilgili seçenek sunuluyorsa kumandalı kullanımı sipariş sırasında seçebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Ölçüyü nasıl vermeliyim?",
+                            "answer": "<p>En ve boy ölçüsünü sipariş sırasında ürün sayfasında girersiniz. Ölçünün nasıl alınacağı montaj şekline göre değişir; ölçü rehberini izleyin ya da hizmet bölgelerinde keşif randevusu isteyin.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Features",
+            "slug": "pleated-blind-features",
+            "summary": "The fabric structure, light control, mounting options and made-to-measure production of a pleated blind: what to know before you choose.",
+            "meta_title": "Pleated Blind Features: Fabric, Light, Mounting",
+            "meta_description": "Learn about the fabric structure, light control, top-down use, mounting options and made-to-measure production of pleated blinds.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Are the Features of a Pleated Blind?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pleated blind is a window covering in which fabric folded like a concertina is made to the size of your window. It takes little space when open and covers the glass neatly when closed, which is why it is a popular choice for small, narrow and specially shaped windows.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The sections below describe, one by one, the main features that set a pleated blind apart from other types, from the fabric structure to the mounting options.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fabric and Pleat Structure"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The fabric is folded at regular intervals and shaped permanently. When the blind is gathered, the folds stack up; when it is lowered, the glass is covered with an evenly spaced look. The fabric options, with their light transmission and colours, are shown on the product page.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Light Control: Sheer, Light-Filtering and Blackout"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Light transmission is set by the fabric you choose. There are three basic options, depending on how the room is used:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Sheer fabric lets daylight in softly and diffuses it.",
+                        "Light-filtering fabric reduces the light but does not darken the room completely.",
+                        "Blackout fabric blocks most of the light and suits bedrooms and rooms used for watching screens."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Top-Down and Bottom-Up Use"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>With top-down bottom-up systems you can move the blind both from the bottom upwards and from the top downwards. That way you can open the upper part of the window for daylight while keeping the lower part covered to reduce visibility from outside.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Mounting Options"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The mounting type is chosen or specified when you order. Options that go on without drilling suit rented homes and delicate frames, while screwed mounting is preferred where a lasting, sturdy fixing is needed. Our system offers these mounting types:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Screwed mounting",
+                        "Adhesive mounting",
+                        "Hook mounting",
+                        "Tension-wire mounting",
+                        "Bracket mounting",
+                        "Motorised mounting"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If you are not sure which one suits your window, you can ask us with a photo and the measurements, or book a free site visit in our service areas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Made-to-Measure Production"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Every pleated blind is made individually to the width and height you enter when ordering. You enter the measurements on the product page, and they are presented for your confirmation in the order summary. There are no stock sizes, so entering the measurements completely and correctly matters.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sloped, Cased and Specially Shaped Windows"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pleated blind can be adapted not only to rectangular glass but also to specially shaped windows such as sloped, cased and oval ones. For glazed balconies, the panel structure and the profile surface decide the choice of mounting.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Contribution to Thermal and Sound Insulation"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In a honeycomb pleated blind, also known as a duette, the fabric forms cells that trap air. This structure adds a layer between the glass and the room and contributes to thermal and sound insulation. With single-layer fabrics the effect is more limited.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Child Safety and Ease of Use"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Systems without a hanging cord, or with a short one, offer safer use in homes with children and pets. With the remote-controlled motorised option, the blind opens and closes from a distance, which makes hard-to-reach windows easier to handle.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "See the Fabric Before You Choose"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>You can request a fabric sample by adding it to your cart. Seeing the colour and the texture in front of your window, in daylight that changes through the day, is the most reliable way to choose the right fabric.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Can a pleated blind be used in a bathroom or kitchen?",
+                            "answer": "<p>For damp rooms the choice of fabric and profile matters. Information on the fabric’s care and moisture behaviour is on the product page, and you can ask our support team if you are unsure.</p>"
+                        },
+                        {
+                            "question": "Is mounting without drilling possible?",
+                            "answer": "<p>Yes. Adhesive, hook and tension-wire types need no drilling. When you choose the mounting type in the order, read the explanations on the product page to check that it suits your window surface and blind size.</p>"
+                        },
+                        {
+                            "question": "Is there a motorised option?",
+                            "answer": "<p>Yes, a motorised mounting type is available. If the option is offered on the product page, you can choose remote-controlled use when ordering.</p>"
+                        },
+                        {
+                            "question": "How should I give the measurements?",
+                            "answer": "<p>You enter the width and height on the product page while ordering. How to measure depends on the mounting type, so follow the measuring guide or ask for a site visit in our service areas.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Eigenschaften von Plissees",
+            "slug": "plissee-eigenschaften",
+            "summary": "Stoffaufbau, Lichtsteuerung, Montageoptionen und Maßanfertigung eines Plissees: Was Sie vor der Auswahl wissen sollten.",
+            "meta_title": "Plissee-Eigenschaften: Stoff, Licht und Montage",
+            "meta_description": "Erfahren Sie mehr über Stoffaufbau, Lichtsteuerung, Bedienung von oben und unten, Montageoptionen und Maßanfertigung bei Plissees.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welche Eigenschaften hat ein Plissee?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Plissee ist ein Fensterbehang, bei dem ein ziehharmonikaartig gefalteter Stoff auf das Maß Ihres Fensters gefertigt wird. Geöffnet braucht es wenig Platz, geschlossen bedeckt es die Scheibe gleichmäßig; deshalb wird es häufig für kleine, schmale und besonders geformte Fenster gewählt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die folgenden Abschnitte beschreiben nacheinander die wichtigsten Merkmale, die ein Plissee von anderen Behängen unterscheiden, vom Stoffaufbau bis zu den Montageoptionen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stoff und Faltenstruktur"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der Stoff wird in regelmäßigen Abständen gefaltet und dauerhaft geformt. Beim Hochschieben legen sich die Falten übereinander, beim Herunterziehen bedeckt das Plissee die Scheibe mit gleichmäßigem Faltenbild. Stoffoptionen mit Lichtdurchlässigkeit und Farben sehen Sie auf der Produktseite.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Lichtsteuerung: Transparent, Dimout und Verdunkelung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Lichtdurchlässigkeit richtet sich nach dem gewählten Stoff. Je nach Nutzung des Raums gibt es drei Grundvarianten:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Transparente Stoffe lassen Tageslicht weich herein und streuen es.",
+                        "Dimout-Stoffe mindern das Licht, verdunkeln den Raum aber nicht vollständig.",
+                        "Verdunkelungsstoffe halten den größten Teil des Lichts ab und eignen sich für Schlafzimmer und Räume zum Fernsehen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bedienung von oben und von unten"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Systemen mit Bedienung von oben und unten lässt sich das Plissee sowohl von unten nach oben als auch von oben nach unten bewegen. So öffnen Sie den oberen Fensterbereich für Tageslicht und halten den unteren Bereich geschlossen, um Einblicke von außen zu verringern.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montageoptionen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Montageart wählen oder nennen Sie bei der Bestellung. Varianten ohne Bohren eignen sich für Mietwohnungen und empfindliche Rahmen, die Schraubmontage dort, wo eine dauerhafte, stabile Befestigung gewünscht ist. In unserem System gibt es diese Montagearten:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Montage mit Schrauben",
+                        "Klebemontage",
+                        "Montage mit Haken",
+                        "Montage mit Spannschnur",
+                        "Montage mit Winkeln",
+                        "Motorisierte Montage"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wenn Sie unsicher sind, welche zu Ihrem Fenster passt, können Sie uns mit Foto und Maßen fragen oder in unseren Servicegebieten einen kostenlosen Vor-Ort-Termin vereinbaren.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Maßanfertigung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jedes Plissee wird einzeln auf die Breite und Höhe gefertigt, die Sie bei der Bestellung eingeben. Die Maße tragen Sie auf der Produktseite ein; in der Bestellübersicht legen wir sie Ihnen zur Bestätigung vor. Standardgrößen gibt es nicht, deshalb ist es wichtig, die Maße vollständig und richtig anzugeben.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Schräge, gerahmte und besonders geformte Fenster"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Plissee lässt sich nicht nur an rechteckige Scheiben anpassen, sondern auch an besonders geformte Fenster wie Schrägfenster, Kasten- und Ovalfenster. Bei verglasten Balkonen bestimmen Paneelaufbau und Profiloberfläche die Wahl der Montage.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Beitrag zur Wärme- und Schalldämmung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei einem Wabenplissee, auch Duette genannt, bildet der Stoff Zellen, die Luft einschließen. Diese Struktur schafft eine zusätzliche Schicht zwischen Scheibe und Raum und trägt zur Wärme- und Schalldämmung bei. Bei einlagigen Stoffen fällt der Effekt geringer aus.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kindersicherheit und einfache Bedienung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Systeme ohne hängende Schnur oder mit kurzer Schnur sind in Haushalten mit Kindern und Haustieren sicherer. Bei der motorisierten Variante mit Fernbedienung öffnet und schließt das Plissee aus der Entfernung, was schwer erreichbare Fenster erleichtert.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Den Stoff vor der Auswahl sehen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Stoffmuster können Sie anfordern, indem Sie es in den Warenkorb legen. Farbe und Struktur vor Ihrem Fenster im Tageslicht zu sehen, das sich im Lauf des Tages verändert, ist der verlässlichste Weg zum passenden Stoff.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Kann ein Plissee im Bad oder in der Küche verwendet werden?",
+                            "answer": "<p>Für feuchte Räume ist die Wahl von Stoff und Profil wichtig. Hinweise zu Pflege und Feuchtigkeitsverhalten des Stoffs stehen auf der Produktseite; sind Sie unsicher, fragen Sie unser Support-Team.</p>"
+                        },
+                        {
+                            "question": "Ist eine Montage ohne Bohren möglich?",
+                            "answer": "<p>Ja. Klebe-, Haken- und Spannschnurmontage kommen ohne Bohren aus. Lesen Sie bei der Wahl der Montageart die Erläuterungen auf der Produktseite, um zu prüfen, ob sie zu Ihrer Fensterfläche und Plisseegröße passt.</p>"
+                        },
+                        {
+                            "question": "Gibt es eine motorisierte Variante?",
+                            "answer": "<p>Ja, es gibt eine motorisierte Montageart. Wird die Option auf der Produktseite angeboten, können Sie die Bedienung per Fernbedienung bei der Bestellung wählen.</p>"
+                        },
+                        {
+                            "question": "Wie gebe ich die Maße an?",
+                            "answer": "<p>Breite und Höhe tragen Sie beim Bestellen auf der Produktseite ein. Wie gemessen wird, hängt von der Montageart ab; folgen Sie der Messanleitung oder fragen Sie in unseren Servicegebieten einen Vor-Ort-Termin an.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Caractéristiques du store plissé",
+            "slug": "store-plisse-caracteristiques",
+            "summary": "Structure du tissu, gestion de la lumière, types de pose et fabrication sur mesure d’un store plissé : ce qu’il faut savoir avant de choisir.",
+            "meta_title": "Store plissé : tissu, lumière et pose",
+            "meta_description": "Découvrez la structure du tissu, la gestion de la lumière, la manœuvre haut-bas, les types de pose et la fabrication sur mesure des stores plissés.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quelles sont les caractéristiques d’un store plissé ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store plissé est une protection de fenêtre dont le tissu, plié en accordéon, est fabriqué aux dimensions de votre fenêtre. Ouvert, il occupe peu de place ; fermé, il couvre la vitre de façon régulière, ce qui en fait un choix fréquent pour les fenêtres petites, étroites ou de forme particulière.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les sections suivantes présentent tour à tour les principales caractéristiques qui distinguent le store plissé des autres types, de la structure du tissu aux types de pose.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Tissu et structure des plis"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le tissu est plié à intervalles réguliers et façonné de manière durable. Lorsque le store est relevé, les plis s’empilent ; lorsqu’il est déployé, la vitre est couverte d’un motif régulier. Les tissus disponibles, avec leur transmission lumineuse et leurs coloris, figurent sur la page du produit.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Gestion de la lumière : transparent, mi-obscurcissant et occultant"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La transmission de la lumière dépend du tissu choisi. Selon l’usage de la pièce, trois options de base existent :</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Le tissu transparent laisse entrer la lumière du jour en l’adoucissant.",
+                        "Le tissu mi-obscurcissant réduit la lumière sans plonger la pièce dans l’obscurité complète.",
+                        "Le tissu occultant bloque l’essentiel de la lumière et convient aux chambres et aux pièces où l’on regarde des écrans."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Manœuvre par le haut et par le bas"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Avec les systèmes à double sens, le store se déplace aussi bien de bas en haut que de haut en bas. Vous pouvez ainsi ouvrir la partie haute de la fenêtre pour la lumière du jour tout en gardant la partie basse fermée pour limiter les vues depuis l’extérieur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Types de pose"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le type de pose se choisit ou se précise lors de la commande. Les versions sans perçage conviennent aux logements loués et aux dormants fragiles, tandis que la pose vissée est préférée lorsqu’une fixation durable et solide est souhaitée. Notre système propose ces types de pose :</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pose vissée",
+                        "Pose adhésive",
+                        "Pose à crochets",
+                        "Pose à câbles tendus",
+                        "Pose sur équerres",
+                        "Pose motorisée"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si vous ne savez pas lequel convient à votre fenêtre, vous pouvez nous consulter avec une photo et les mesures, ou prendre rendez-vous pour une visite gratuite dans nos zones de service.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fabrication sur mesure"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Chaque store plissé est fabriqué individuellement à la largeur et à la hauteur saisies lors de la commande. Vous entrez les dimensions sur la page du produit et elles vous sont soumises pour confirmation dans le récapitulatif. Il n’existe pas de tailles standard ; il est donc important de saisir des dimensions complètes et exactes.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fenêtres inclinées, à caisson et de forme particulière"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store plissé peut s’adapter non seulement aux vitrages rectangulaires, mais aussi aux fenêtres de forme particulière, comme les fenêtres inclinées, à caisson ou ovales. Pour les balcons vitrés, la structure des panneaux et la surface du profilé déterminent le choix de la pose.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Apport à l’isolation thermique et phonique"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dans un store plissé en nid d’abeille, aussi appelé duette, le tissu forme des alvéoles qui emprisonnent l’air. Cette structure crée une couche supplémentaire entre la vitre et la pièce et contribue à l’isolation thermique et phonique. Avec un tissu à simple épaisseur, l’effet est plus limité.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sécurité des enfants et facilité d’usage"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les systèmes sans cordon pendant, ou à cordon court, offrent un usage plus sûr dans les foyers avec enfants et animaux. Avec l’option motorisée à télécommande, le store s’ouvre et se ferme à distance, ce qui facilite la manœuvre des fenêtres difficiles d’accès.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Voir le tissu avant de choisir"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vous pouvez demander un échantillon de tissu en l’ajoutant au panier. Voir la couleur et la texture devant votre fenêtre, à la lumière du jour qui change au fil des heures, est le moyen le plus fiable de choisir le bon tissu.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Un store plissé peut-il être installé dans une salle de bains ou une cuisine ?",
+                            "answer": "<p>Pour les pièces humides, le choix du tissu et du profilé est important. Les informations sur l’entretien et le comportement du tissu face à l’humidité figurent sur la page du produit ; en cas de doute, interrogez notre équipe d’assistance.</p>"
+                        },
+                        {
+                            "question": "La pose sans perçage est-elle possible ?",
+                            "answer": "<p>Oui. Les types adhésif, à crochets et à câbles tendus ne demandent aucun perçage. En choisissant le type de pose dans la commande, lisez les explications de la page du produit pour vérifier qu’il convient à la surface de votre fenêtre et à la taille du store.</p>"
+                        },
+                        {
+                            "question": "Existe-t-il une version motorisée ?",
+                            "answer": "<p>Oui, un type de pose motorisé est disponible. Si l’option est proposée sur la page du produit, vous pouvez choisir l’usage par télécommande lors de la commande.</p>"
+                        },
+                        {
+                            "question": "Comment indiquer les dimensions ?",
+                            "answer": "<p>Vous saisissez la largeur et la hauteur sur la page du produit lors de la commande. La façon de mesurer dépend du type de pose ; suivez le guide de mesure ou demandez une visite sur place dans nos zones de service.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Eigenschappen van plisségordijnen",
+            "slug": "plissegordijn-eigenschappen",
+            "summary": "Stofopbouw, lichtregeling, montagemogelijkheden en maatwerk van een plisségordijn: wat u moet weten voordat u kiest.",
+            "meta_title": "Plisségordijn eigenschappen: stof, licht, montage",
+            "meta_description": "Lees over de stofopbouw, lichtregeling, bediening van boven en onder, montagemogelijkheden en maatwerk van plisségordijnen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat zijn de eigenschappen van een plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijn is een raamdecoratie waarbij een als harmonica gevouwen stof op de maat van uw raam wordt gemaakt. Open neemt het weinig ruimte in, gesloten bedekt het het glas gelijkmatig; daarom wordt het vaak gekozen voor kleine, smalle en bijzonder gevormde ramen.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De onderstaande onderdelen beschrijven achtereenvolgens de belangrijkste kenmerken die een plisségordijn van andere typen onderscheiden, van de stofopbouw tot de montagemogelijkheden.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stof en plooistructuur"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De stof wordt met regelmatige tussenruimten gevouwen en blijvend gevormd. Wanneer het gordijn wordt opgetrokken, stapelen de plooien zich op; naar beneden bedekt het het glas met een gelijkmatig plooibeeld. De stofopties met lichtdoorlatendheid en kleuren ziet u op de productpagina.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Lichtregeling: transparant, lichtfilterend en verduisterend"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De lichtdoorlatendheid hangt af van de gekozen stof. Afhankelijk van het gebruik van de ruimte zijn er drie basisopties:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Transparante stof laat daglicht zacht binnen en verstrooit het.",
+                        "Lichtfilterende stof vermindert het licht, maar verduistert de ruimte niet helemaal.",
+                        "Verduisterende stof houdt het meeste licht tegen en past bij slaapkamers en ruimtes waar schermen worden bekeken."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bediening van boven en van onder"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij systemen met bediening van boven en onder kunt u het gordijn zowel van onder naar boven als van boven naar beneden bewegen. Zo opent u het bovenste deel van het raam voor daglicht en houdt u het onderste deel dicht om inkijk van buiten te beperken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montagemogelijkheden"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De montagewijze kiest of vermeldt u bij het bestellen. Opties zonder boren passen bij huurwoningen en kwetsbare kozijnen, montage met schroeven bij een blijvende, stevige bevestiging. In ons systeem zijn deze montagetypen beschikbaar:</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Montage met schroeven",
+                        "Montage met plakstrips",
+                        "Montage met haken",
+                        "Montage met spandraad",
+                        "Montage met beugels",
+                        "Gemotoriseerde montage"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Weet u niet zeker welke bij uw raam past, dan kunt u ons met een foto en de maten om advies vragen of in onze servicegebieden een gratis opnameafspraak maken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Maatwerk"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elk plisségordijn wordt afzonderlijk gemaakt op de breedte en hoogte die u bij het bestellen invoert. U vult de maten in op de productpagina en in het besteloverzicht leggen wij ze ter bevestiging aan u voor. Standaardmaten bestaan niet, dus het is belangrijk de maten volledig en juist in te voeren.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Schuine, kozijn- en bijzonder gevormde ramen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijn kan niet alleen op rechthoekig glas worden afgestemd, maar ook op bijzonder gevormde ramen, zoals schuine, kozijn- en ovale ramen. Bij glazen balkons bepalen de opbouw van de panelen en het profieloppervlak de keuze van de montage.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bijdrage aan warmte- en geluidsisolatie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij een honingraatplissé, ook wel duette genoemd, vormt de stof cellen die lucht vasthouden. Deze structuur zorgt voor een extra laag tussen glas en ruimte en draagt bij aan warmte- en geluidsisolatie. Bij enkellaagse stoffen is het effect beperkter.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kindveiligheid en gebruiksgemak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Systemen zonder hangend koord, of met een kort koord, bieden veiliger gebruik in huishoudens met kinderen en huisdieren. Bij de gemotoriseerde uitvoering met afstandsbediening opent en sluit het gordijn op afstand, wat moeilijk bereikbare ramen eenvoudiger maakt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zie de stof voordat u kiest"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>U kunt een stofstaal aanvragen door het in uw winkelmand te leggen. De kleur en de structuur voor uw raam zien in daglicht dat gedurende de dag verandert, is de betrouwbaarste manier om de juiste stof te kiezen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Kan een plisségordijn in de badkamer of keuken worden gebruikt?",
+                            "answer": "<p>Voor vochtige ruimtes is de keuze van stof en profiel belangrijk. Informatie over onderhoud en vochtgedrag van de stof staat op de productpagina; twijfelt u, vraag dan ons supportteam.</p>"
+                        },
+                        {
+                            "question": "Is montage zonder boren mogelijk?",
+                            "answer": "<p>Ja. Bij de typen met plakstrips, haken en spandraad hoeft u niet te boren. Lees bij het kiezen van de montagewijze de uitleg op de productpagina om te controleren of die bij uw raamoppervlak en gordijnmaat past.</p>"
+                        },
+                        {
+                            "question": "Is er een gemotoriseerde uitvoering?",
+                            "answer": "<p>Ja, er is een gemotoriseerd montagetype. Wordt de optie op de productpagina aangeboden, dan kunt u bediening met afstandsbediening bij het bestellen kiezen.</p>"
+                        },
+                        {
+                            "question": "Hoe geef ik de maten door?",
+                            "answer": "<p>U voert de breedte en de hoogte tijdens het bestellen in op de productpagina. Hoe u opmeet hangt af van de montagewijze; volg de meetgids of vraag in onze servicegebieden een opnameafspraak aan.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

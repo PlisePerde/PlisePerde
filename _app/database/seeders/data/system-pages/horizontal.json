@@ -1,0 +1,545 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Yatay Plise Perde",
+   "slug": "yatay-plise-perde",
+   "summary": "En yaygın plise perde sistemi. Kumaş dikey yönde katlanarak açılır; standart pencerelerden geniş camlara kadar tüm düz yüzeylere uygulanır.",
+   "meta_title": "Yatay Plise Perde | Ölçüye Özel Üretim",
+   "meta_description": "Yatay plise perde sistemleri: tüm düz pencerelere uygun, çift yönlü kontrol, karartma seçenekli ve delmeden montajlı. Ölçüye özel üretim, hızlı teslimat.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Tüm Düz Yüzeylere Uyum: Standart pencere, sabit cam ve kapı camlarında milimetrik ölçüye özel üretim.",
+      "Çift Yönlü Açılım: Top-down / bottom-up seçeneği ile perdeyi hem alttan hem üstten konumlandırın.",
+      "Delmeden Montaj Opsiyonu: Klipsli aparatlarla doğramaya zarar vermeden 5 dakikada kurulum.",
+      "Karartma Uyumu: Blackout ve honeycomb kumaşlarla tam karanlık ve ısı yalıtımı sağlanır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yatay Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yatay plise perde, kumaşın dikey yönde (aşağıdan yukarıya veya yukarıdan aşağıya) akordeon gibi katlanarak toplandığı en yaygın plise perde sistemidir. Standart kanatlı pencerelerden sabit camlara kadar hemen her düz pencere yüzeyine uyum sağlar ve ölçüye göre milimetrik hassasiyetle üretilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sistemde kumaş, üst ve alt ray profilleri arasında gerilmiş kordelalar üzerinde hareket eder. Alt profil aşağı çekildiğinde kumaş düzleşir; yukarı itildiğinde plise katları kompakt biçimde üstte toplanır. İpli, kordonlu veya tamamen kordsuz (gövdeden itme-çekme) versiyonları mevcuttur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Çift yönlü kontrol:</strong> \"Top-down / Bottom-up\" özelliğiyle perdeyi hem alttan hem üstten konumlandırabilirsiniz; gizlilik ve gün ışığı aynı anda yönetilir.",
+      "<strong>Minimal görünüm:</strong> Toplandığında yalnızca birkaç santimetrelik bir profil görünür.",
+      "<strong>Geniş kumaş seçeneği:</strong> Şeffaf, yarı geçirgen, karartma (blackout) ve honeycomb (ısı yalıtımlı) kumaşlarla çalışır.",
+      "<strong>Delmeden montaj:</strong> PVC ve alüminyum doğramalarda klipsli sistemle delme yapmadan takılabilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Salon ve oturma odası pencereleri",
+      "Yatak odası (karartma kumaşla)",
+      "Ofis ve çalışma alanları",
+      "Mutfak ve banyo pencereleri",
+      "Kapı üstü sabit camlar"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Duvara, tavana veya pencere kanadına monte edilebilir. PVC doğramalarda klipsli aparatla delme gerektirmez. Ölçü alma videolarımızla kendiniz de takabilir veya montaj ekibimizden destek alabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Yatay plise perde hangi pencerelere uyar?",
+       "answer": "<p>Düz ve dikdörtgen formdaki tüm pencerelere uygundur: kanatlı PVC pencereler, sabit camlar, alüminyum ve ahşap doğramalar. Eğimli veya form pencereler için özel sistemlerimizi inceleyin.</p>"
+      },
+      {
+       "question": "Ölçüyü nasıl almalıyım?",
+       "answer": "<p>Cam çıtasının içinden genişlik ve yüksekliği milimetre hassasiyetinde ölçmeniz yeterli. Ölçü rehberimizdeki adımları izlerseniz hata riski ortadan kalkar; yine de ölçü güvencemiz kapsamında destek sunuyoruz.</p>"
+      },
+      {
+       "question": "Karartma (blackout) yapar mı?",
+       "answer": "<p>Evet. Blackout plise kumaşlarımız %95-99 oranında ışığı keser. Yan boşlukları minimuma indirmek için yan kılavuz telli veya kasalı sistem öneriyoruz.</p>"
+      },
+      {
+       "question": "Temizliği nasıl yapılır?",
+       "answer": "<p>Plise kumaşlar antistatiktir; toz tutmaz. Nemli bezle silinebilir, bazı kumaşlar düşük sıcaklıkta yıkanabilir. Detaylı bakım kılavuzu ürünle birlikte gönderilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Horizontal Pleated Blind",
+   "slug": "horizontal-pleated-blind",
+   "summary": "The most common pleated blind system. The fabric folds vertically as it opens; applies to all flat surfaces from standard windows to wide glass.",
+   "meta_title": "Horizontal Pleated Blind | Custom-Size Production",
+   "meta_description": "Horizontal pleated blind systems: suitable for all flat windows, dual-direction control, blackout options and drill-free mounting. Custom-size production, fast delivery.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fits All Flat Surfaces: Custom-size production to millimetric measurement on standard windows, fixed glass and door glass.",
+      "Dual-Direction Opening: Position the blind from both bottom and top with the top-down / bottom-up option.",
+      "Drill-Free Mounting Option: Installation in 5 minutes without damaging the frame with clip fittings.",
+      "Blackout Compatibility: Full darkness and heat insulation provided with blackout and honeycomb fabrics."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Horizontal Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The horizontal pleated blind is the most common pleated blind system where the fabric folds like an accordion vertically (from bottom to top or top to bottom) as it opens. It fits almost every flat window surface, from standard sash windows to fixed glass, and is produced with millimetric precision according to measurement.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the system, the fabric moves on cords stretched between the top and bottom rail profiles. When the bottom profile is pulled down, the fabric flattens; when pushed up, the pleat folds gather compactly at the top. Corded, stringed or completely cordless (push-pull from the body) versions are available.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Dual-direction control:</strong> With the \"Top-down / Bottom-up\" feature, you can position the blind from both bottom and top; privacy and daylight are managed simultaneously.",
+      "<strong>Minimal appearance:</strong> When gathered, only a few centimetres of profile is visible.",
+      "<strong>Wide fabric options:</strong> Works with sheer, semi-transparent, blackout and honeycomb (heat-insulated) fabrics.",
+      "<strong>Drill-free mounting:</strong> Can be installed without drilling on PVC and aluminium frames with the clip system."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Living room and sitting room windows",
+      "Bedrooms (with blackout fabric)",
+      "Offices and workspaces",
+      "Kitchen and bathroom windows",
+      "Fixed glazing above doors"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Can be mounted on the wall, ceiling or window sash. On PVC frames the clip fitting requires no drilling. You can install it yourself with our measurement videos or get support from our installation team.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Which windows does the horizontal pleated blind fit?",
+       "answer": "<p>It is suitable for all flat and rectangular windows: sash PVC windows, fixed glass, aluminium and wooden frames. Review our special systems for sloped or shaped windows.</p>"
+      },
+      {
+       "question": "How should I take the measurement?",
+       "answer": "<p>It is enough to measure the width and height with millimetric precision from inside the glazing bead. If you follow the steps in our measurement guide, the risk of error is eliminated; we still provide support under our measurement guarantee.</p>"
+      },
+      {
+       "question": "Does it provide blackout?",
+       "answer": "<p>Yes. Our blackout pleated fabrics cut 95-99% of light. For minimum side gaps, we recommend the system with side guide cords or casing.</p>"
+      },
+      {
+       "question": "How is it cleaned?",
+       "answer": "<p>Pleated fabrics are anti-static; they do not collect dust. They can be wiped with a damp cloth, some fabrics can be washed at low temperature. A detailed care guide is sent with the product.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Horizontales Plissee",
+   "slug": "horizontales-plissee",
+   "summary": "Das gängigste Plissee-System. Der Stoff faltet sich beim Öffnen vertikal; anwendbar auf alle ebenen Flächen von Standardfenstern bis zu breiten Verglasungen.",
+   "meta_title": "Horizontales Plissee | Maßanfertigung",
+   "meta_description": "Horizontale Plissee-Systeme: geeignet für alle ebenen Fenster, Zwei-Wege-Steuerung, Blackout-Optionen und bohren-freie Montage. Maßanfertigung, schneller Versand.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Passform für alle ebenen Flächen: Maßanfertigung mit Millimeterpräzision für Standardfenster, Festverglasungen und Glastüren.",
+      "Doppelseitige Öffnung: Positionieren Sie das Plissee mit der Top-down-/Bottom-up-Option von unten und oben.",
+      "Montage ohne Bohren: Installation in 5 Minuten ohne Beschädigung des Rahmens mit Clip-Beschlägen.",
+      "Blackout-Kompatibilität: Volle Abdunklung und Wärmedämmung mit Blackout- und Wabenstoffen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das horizontale Plissee-System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das horizontale Plissee ist das gängigste Plissee-System, bei dem sich der Stoff beim Öffnen vertikal (von unten nach oben oder umgekehrt) wie eine Ziehharmonika faltet. Es passt zu fast jeder ebenen Fensterfläche, von Standard-Fenstern mit Flügel bis zu Festverglasungen, und wird mit Millimeterpräzision nach Maß gefertigt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im System bewegt sich der Stoff auf Schnüren, die zwischen dem oberen und unteren Schienenprofil gespannt sind. Wird das untere Profil nach unten gezogen, glättet sich der Stoff; wird es nach oben geschoben, sammeln sich die Plissee-Falten kompakt oben. Es sind Schnur-, Kordel- oder vollständig schnurlose Versionen (Drücken-Ziehen am Griff) erhältlich.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Zweiseitige Steuerung:</strong> Mit der \"Top-down / Bottom-up\"-Funktion können Sie das Plissee sowohl von unten als auch von oben positionieren; Privatsphäre und Tageslicht werden gleichzeitig gesteuert.",
+      "<strong>Minimales Erscheinungsbild:</strong> Bei geschlossener Stellung ist nur ein paar Zentimeter hohes Profil sichtbar.",
+      "<strong>Breite Stoffauswahl:</strong> Funktioniert mit-transparenten, halbtransparenten, Blackout- und Wabenstoffen (wärmedämmend).",
+      "<strong>Montage ohne Bohren:</strong> Kann an PVC- und Aluminiumrahmen mit dem Clipsystem ohne Bohren angebracht werden."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wohnzimmer- und Sitzfenster",
+      "Schlafzimmer (mit Blackout-Stoff)",
+      "Büros und Arbeitsbereiche",
+      "Küchen- und Badfenster",
+      "Feste Verglasungen über Türen"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kann an Wand, Decke oder Fensterflügel montiert werden. Bei PVC-Rahmen ist mit dem Clip-Beschlag keine Bohrung nötig. Sie können es mit unseren Messvideos selbst montieren oder Unterstützung durch unser Montageteam erhalten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Für welche Fenster eignet sich das horizontale Plissee?",
+       "answer": "<p>Es passt zu allen ebenen, rechteckigen Fenstern: PVC-Fenster mit Flügel, Festverglasungen, Aluminium- und Holzrahmen. Für schräge oder Sonderform-Fenster sehen Sie sich unsere Spezialsysteme an.</p>"
+      },
+      {
+       "question": "Wie soll ich das Maß nehmen?",
+       "answer": "<p>Sie müssen Breite und Höhe mit Millimeterpräzision von innen am Glasrand messen. Wenn Sie die Schritte in unserem Messleitfaden befolgen, ist das Fehlerrisiko ausgeschlossen; dennoch bieten wir Unterstützung im Rahmen unserer Maßgarantie.</p>"
+      },
+      {
+       "question": "Bietet es Abdunklung (Blackout)?",
+       "answer": "<p>Ja. Unsere Blackout-Plissee-Stoffe schneiden 95-99% des Lichts ab. Für minimale Seitenlücken empfehlen wir das System mit seitlichen Führungsseilen oder mit Kassette.</p>"
+      },
+      {
+       "question": "Wie wird es gereinigt?",
+       "answer": "<p>Plissee-Stoffe sind antistatisch; sie ziehen keinen Staub an. Sie können mit einem feuchten Tuch abgewischt werden, manche Stoffe sind bei niedriger Temperatur waschbar. Eine detaillierte Pflegeanleitung wird mit dem Produkt geliefert.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Horizontaal Plisségordijn",
+   "slug": "horizontaal-plissegordijn",
+   "summary": "Het meest voorkomende plissé-systeem. De stof vouwt verticaal bij het openen; toepasbaar op alle vlakke oppervlakken van standaardramen tot brede beglazing.",
+   "meta_title": "Horizontaal Plisségordijn | Maatwerk",
+   "meta_description": "Horizontale plissé-systemen: geschikt voor alle vlakke ramen, tweerichting-bediening, blackout-opties en boort-vrije montage. Maatwerk, snelle levering.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Passend voor alle vlakke oppervlakken: Maatwerk met millimeterprecisie voor standaardramen, vaste beglazing en glazeduren.",
+      "Dubbele openingsrichting: Positioneer het gordijn van onder en boven met de top-down-/bottom-up-optie.",
+      "Montage zonder boren: Installatie in 5 minuten zonder het kozijn te beschadigen met clipbeslagen.",
+      "Blackout-compatibiliteit: Volledige verduistering en warmte-isolatie met blackout- en honingraatstoffen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het horizontale plisségordijn-systeem?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het horizontale plisségordijn is het meest voorkomende plissé-systeem waarbij de stof bij het openen verticaal (van onder naar boven of omgekeerd) als een accordaccordion vouwt. Het past op bijna elk vlak raamoppervlak, van standaard ramen met vleugels tot vaste beglazing, en wordt met millimeterprecisie op maat gemaakt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In het systeem beweegt de stof op koorden die tussen het bovenste en onderste railprofiel gespannen zijn. Wanneer het onderste profiel omlaag wordt getrokken, vlakt de stof zich uit; wanneer het omhoog wordt geschoven, verzamelen de plissé-vouwen zich compact bovenaan. Koord-, touw- of volledig koordloze versies (duwen-trekken aan de greep) zijn beschikbaar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Tweezijdige bediening:</strong> Met de \"Top-down / Bottom-up\"-functie kunt u het gordijn zowel van onder als van boven positioneren; privacy en daglicht worden tegelijkertijd beheerd.",
+      "<strong>Minimale uitstraling:</strong> Bij ingestelde stand is slechts een paar centimeter hoog profiel zichtbaar.",
+      "<strong>Brede stofkeuze:</strong> Werkt met doorschijnende, halfdoorschijnende, blackout- en honingraatstoffen (warmte-isolerend).",
+      "<strong>Montage zonder boren:</strong> Kan op PVC- en aluminiumkozijnen met het clipsysteem worden aangebracht zonder te boren."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Woonkamer- en zitkamerraam",
+      "Slaapkamers (met verduisterende stof)",
+      "Kantoren en werkplekken",
+      "Keuken- en badkamerraam",
+      "Vaste beglazing boven deuren"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kan aan wand, plafond of raamvleugel worden gemonteerd. Bij PVC-kozijnen is met de clipbevestiging geen boorwerk nodig. U kunt het zelf installeren met onze meetvideo's of met ondersteuning van ons montageteam.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Voor welke ramen is het horizontale plissé geschikt?",
+       "answer": "<p>Het past op alle vlakke, rechthoekige ramen: PVC-ramen met vleugels, vaste beglazing, aluminium- en houten kozijnen. Bekijk onze systemen voor schuine of speciale vormramen.</p>"
+      },
+      {
+       "question": "Hoe moet ik de maat nemen?",
+       "answer": "<p>U hoeft breedte en hoogte met millimeterprecisie van binnenuit aan de glaslat te meten. Als u de stappen in onze meetgids volgt, is het foutrisico uitgesloten; toch bieden we ondersteuning onder onze maatgarantie.</p>"
+      },
+      {
+       "question": "Biedt het verduistering (blackout)?",
+       "answer": "<p>Ja. Onze blackout-plissé-stoffen snijden 95-99% van het licht. Voor minimale zijkanten bevelen we het systeem met zijdelingse geleidedraden of met behuizing aan.</p>"
+      },
+      {
+       "question": "Hoe wordt het schoongemaakt?",
+       "answer": "<p>Plissé-stoffen zijn antistatisch; ze trekken geen stof aan. Ze kunnen met een vochtige doek worden afgewist, sommige stoffen zijn wasbaar op lage temperatuur. Een gedetailleerde verzorgingsgids wordt met het product meegestuurd.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé horizontal",
+   "slug": "store-plisse-horizontal",
+   "summary": "Le système de store plissé le plus courant. Le tissu se plisse verticalement à l'ouverture ; s'applique à toutes les surfaces planes des fenêtres standard aux grands vitrages.",
+   "meta_title": "Store plissé horizontal | Fabrication sur mesure",
+   "meta_description": "Systèmes de store plissé horizontal : adaptés à toutes les fenêtres planes, contrôle bidirectionnel, options occultantes et pose sans perçage. Sur mesure, livraison rapide.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "S'adapte à toutes les surfaces planes: Fabrication sur mesure au millimètre pour fenêtres standard, vitrages fixes et portes vitrées.",
+      "Ouverture double face: Positionnez le store par le bas et par le haut avec l'option top-down / bottom-up.",
+      "Pose sans perçage: Installation en 5 minutes sans endommager le cadre avec des fixations à clips.",
+      "Compatibilité blackout: Obscurité totale et isolation thermique avec les tissus blackout et nid d'abeille."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé horizontal ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé horizontal est le système de store plissé le plus courant où le tissu se plisse verticalement (de bas en haut ou inversement) comme un accordéon à l'ouverture. Il s'adapte à presque toutes les surfaces vitrées planes, des fenêtres standard à vantaux aux vitrages fixes, et est fabriqué sur mesure avec une précision millimétrique.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans le système, le tissu se déplace sur des cordons tendus entre le profil de rail supérieur et inférieur. Lorsque le profil inférieur est tiré vers le bas, le tissu se déplie ; lorsqu'il est poussé vers le haut, les plis se rassemblent de façon compacte en haut. Des versions à cordon, à ficelle ou entièrement sans cordon (pousser-tirer sur le corps) sont disponibles.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Contrôle double face :</strong> Avec la fonction \"Top-down / Bottom-up\", vous pouvez positionner le store par le bas et par le haut ; intimité et lumière du jour sont gérées simultanément.",
+      "<strong>Apparence minimale :</strong> En position repliée, seul un profil de quelques centimètres est visible.",
+      "<strong>Large choix de tissus :</strong> Fonctionne avec des tissus voile, semi-transparents, blackout et nid d'abeille (isolants thermiques).",
+      "<strong>Pose sans perçage :</strong> Peut être installé sur les cadres PVC et aluminium avec le système à clips sans percer."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fenêtres de salon et de séjour",
+      "Chambres (avec tissu occultant)",
+      "Bureaux et espaces de travail",
+      "Fenêtres de cuisine et de salle de bain",
+      "Vitrages fixes au-dessus des portes"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Peut être fixé au mur, au plafond ou au battant. Sur les ouvrants PVC, le clip ne nécessite aucun perçage. Vous pouvez l'installer vous-même avec nos vidéos de mesure ou obtenir l'aide de notre équipe de pose.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "À quelles fenêtres le store plissé horizontal convient-il ?",
+       "answer": "<p>Il convient à toutes les fenêtres planes et rectangulaires : fenêtres PVC à vantaux, vitrages fixes, cadres aluminium et bois. Consultez nos systèmes spéciaux pour fenêtres inclinées ou de forme.</p>"
+      },
+      {
+       "question": "Comment dois-je prendre la mesure ?",
+       "answer": "<p>Il suffit de mesurer la largeur et la hauteur au millimètre de l'intérieur au bord du vitrage. Si vous suivez les étapes de notre guide de mesure, le risque d'erreur est éliminé ; nous offrons néanmoins un support dans le cadre de notre garantie de mesure.</p>"
+      },
+      {
+       "question": "Fait-il de l'obscurité (blackout) ?",
+       "answer": "<p>Oui. Nos tissus plissés blackout coupent 95-99% de la lumière. Pour des interstices latéraux minimaux, nous recommandons le système avec guide-fils latéraux ou avec caisson.</p>"
+      },
+      {
+       "question": "Comment se fait le nettoyage ?",
+       "answer": "<p>Les tissus plissés sont antistatiques ; ils n'attirent pas la poussière. Ils peuvent être essuyés avec un chiffon humide, certains tissus sont lavables à basse température. Un guide d'entretien détaillé est envoyé avec le produit.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

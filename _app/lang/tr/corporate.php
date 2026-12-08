@@ -1,0 +1,137 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'learn_more' => 'Daha Fazla Bilgi',
+    'rating_of' => '5 üzerinden :rating puan',
+    'testimonials' => 'Müşteri Yorumları',
+    'scroll_sideways' => 'Yana kaydırmak için ok tuşlarını kullanın.',
+    'partners' => 'İş Ortakları',
+    'statistics' => 'Rakamlarla',
+    'trend' => [
+        'up' => 'artış',
+        'down' => 'azalış',
+        'flat' => 'değişim yok',
+    ],
+    'empty' => [
+        'title' => 'Henüz İçerik Yok',
+        'features' => 'Gösterilecek bir özellik eklenmedi.',
+        'testimonials' => 'Henüz müşteri yorumu yok.',
+        'partners' => 'Henüz iş ortağı eklenmedi.',
+        'stats' => 'Gösterilecek bir rakam yok.',
+        'team' => 'Ekip üyeleri yakında burada olacak.',
+        'careers' => 'Şu anda açık pozisyon bulunmuyor.',
+        'careers_filtered' => 'Bu bölümde açık pozisyon bulunmuyor.',
+        'timeline' => 'Henüz bir kilometre taşı eklenmedi.',
+        'resources' => 'İndirilecek dosya bulunmuyor.',
+        'support' => 'Gösterilecek bir destek bağlantısı yok.',
+    ],
+    'team' => [
+        'label' => 'Ekibimiz',
+        'profiles' => ':name profilleri',
+        'profile_on' => ':name, :network profili',
+    ],
+    'networks' => [
+        'email' => 'E-Posta',
+    ],
+    'careers' => [
+        'label' => 'Açık Pozisyonlar',
+        'department' => 'Bölüm',
+        'location' => 'Konum',
+        'type' => 'Çalışma Şekli',
+        'posted' => 'İlan Tarihi',
+        'closed' => 'Kapandı',
+        'apply' => 'Başvur',
+        'filter_label' => 'Bölüme göre süz',
+        'all' => 'Tümü',
+        'showing' => 'Gösterilen açık pozisyon: :count',
+    ],
+    'form' => [
+        'fix_errors' => 'Formda düzeltmeniz gereken alanlar var.',
+        'name' => 'Ad Soyad',
+        'email' => 'E-Posta',
+        'phone' => 'Telefon',
+        'choose' => 'Seçiniz',
+        'privacy' => 'Aydınlatma metnini okuyun',
+        'sending' => 'Gönderiliyor',
+    ],
+    'job_form' => [
+        'title' => 'Başvuru Formu',
+        'sent' => 'Başvurunuz alındı. En kısa sürede size dönüş yapacağız.',
+        'role' => 'Başvurulan Pozisyon',
+        'note' => 'Ön Yazı',
+        'note_hint' => 'Kendinizi birkaç cümleyle tanıtın.',
+        'cv' => 'Özgeçmiş',
+        'consent' => 'Başvuru bilgilerimin işe alım süreci için işlenmesini onaylıyorum.',
+        'submit' => 'Başvuruyu Gönder',
+    ],
+    'quote_form' => [
+        'title' => 'Teklif Talebi',
+        'sent' => 'Teklif talebiniz alındı. Size en kısa sürede dönüş yapacağız.',
+        'product' => 'İlgilendiğiniz Ürün',
+        'width' => 'En',
+        'height' => 'Boy',
+        'quantity' => 'Adet',
+        'unit_hint' => 'Milimetre cinsinden yazın.',
+        'message' => 'Mesajınız',
+        'consent' => 'Teklif için iletişim bilgilerimin kullanılmasını onaylıyorum.',
+        'submit' => 'Teklif İste',
+    ],
+    'newsletter' => [
+        'title' => 'Bültene Abone Olun',
+        'sent' => 'Teşekkürler. Onay için e-postanızı kontrol edin.',
+        'submit' => 'Abone Ol',
+        'consent' => 'Bülten e-postaları almayı kabul ediyorum.',
+    ],
+    'case_study' => [
+        'challenge' => 'Zorluk',
+        'result' => 'Sonuç',
+        'read' => 'Vakayı İncele',
+    ],
+    'article' => [
+        'reading_time' => ':minutes dk okuma',
+    ],
+    'event' => [
+        'full' => 'Dolu',
+        'cancelled' => 'İptal Edildi',
+        'past' => 'Sona Erdi',
+        'register' => 'Kayıt Ol',
+    ],
+    'author' => [
+        'label' => 'Yazar Hakkında',
+        'written_by' => 'Yazan',
+    ],
+    'related' => [
+        'title' => 'İlgili İçerikler',
+    ],
+    'share' => [
+        'title' => 'Paylaş',
+        'copied' => 'Bağlantı kopyalandı.',
+        'failed' => 'Bağlantı kopyalanamadı.',
+        'native' => 'Paylaş',
+        'copy' => 'Bağlantıyı Kopyala',
+        'on' => ':network üzerinde paylaş',
+    ],
+    'timeline' => [
+        'label' => 'Firma Tarihçesi',
+    ],
+    'map' => [
+        'hours' => 'Çalışma Saatleri',
+        'closed' => 'Kapalı',
+        'directions' => 'Yol Tarifi Al',
+        'open_in' => 'Haritada aç',
+    ],
+    'resources' => [
+        'label' => 'İndirilebilir Dosyalar',
+        'download' => 'İndir',
+    ],
+    'press' => [
+        'title' => 'Basın Kiti',
+        'files' => 'Marka Dosyaları',
+        'contact' => 'Basın iletişimi:',
+    ],
+    'support' => [
+        'label' => 'Yardım ve İletişim',
+    ],
+];

@@ -1,0 +1,137 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'learn_more' => 'Meer informatie',
+    'rating_of' => 'Beoordeeld met :rating van de 5',
+    'testimonials' => 'Klantervaringen',
+    'scroll_sideways' => 'Gebruik de pijltjestoetsen om zijwaarts te scrollen.',
+    'partners' => 'Partners',
+    'statistics' => 'Cijfers in Het Kort',
+    'trend' => [
+        'up' => 'stijging',
+        'down' => 'daling',
+        'flat' => 'ongewijzigd',
+    ],
+    'empty' => [
+        'title' => 'Nog geen inhoud',
+        'features' => 'Er zijn nog geen kenmerken toegevoegd.',
+        'testimonials' => 'Er zijn nog geen klantervaringen.',
+        'partners' => 'Er zijn nog geen partners toegevoegd.',
+        'stats' => 'Er zijn geen cijfers om te tonen.',
+        'team' => 'Teamleden worden hier binnenkort getoond.',
+        'careers' => 'Er zijn momenteel geen openstaande vacatures.',
+        'careers_filtered' => 'Er zijn geen openstaande vacatures in deze afdeling.',
+        'timeline' => 'Er zijn nog geen mijlpalen toegevoegd.',
+        'resources' => 'Er zijn geen bestanden om te downloaden.',
+        'support' => 'Er zijn geen supportlinks om te tonen.',
+    ],
+    'team' => [
+        'label' => 'Ons Team',
+        'profiles' => 'Profielen van :name',
+        'profile_on' => ':name op :network',
+    ],
+    'networks' => [
+        'email' => 'E-mail',
+    ],
+    'careers' => [
+        'label' => 'Openstaande Vacatures',
+        'department' => 'Afdeling',
+        'location' => 'Locatie',
+        'type' => 'Soort Dienstverband',
+        'posted' => 'Geplaatst op',
+        'closed' => 'Gesloten',
+        'apply' => 'Solliciteer',
+        'filter_label' => 'Filter op afdeling',
+        'all' => 'Alle',
+        'showing' => 'Weergegeven vacatures: :count',
+    ],
+    'form' => [
+        'fix_errors' => 'Enkele velden in het formulier moeten worden aangepast.',
+        'name' => 'Volledige Naam',
+        'email' => 'E-mail',
+        'phone' => 'Telefoon',
+        'choose' => 'Maak een keuze',
+        'privacy' => 'Lees de privacyverklaring',
+        'sending' => 'Verzenden',
+    ],
+    'job_form' => [
+        'title' => 'Sollicitatieformulier',
+        'sent' => 'Uw sollicitatie is ontvangen. We nemen snel contact met u op.',
+        'role' => 'Functie',
+        'note' => 'Motivatie',
+        'note_hint' => 'Stel uzelf in een paar zinnen voor.',
+        'cv' => 'CV',
+        'consent' => 'Ik ga ermee akkoord dat mijn gegevens worden verwerkt voor de selectieprocedure.',
+        'submit' => 'Sollicitatie Verzenden',
+    ],
+    'quote_form' => [
+        'title' => 'Offerteaanvraag',
+        'sent' => 'Uw offerteaanvraag is ontvangen. We nemen snel contact met u op.',
+        'product' => 'Gewenst Product',
+        'width' => 'Breedte',
+        'height' => 'Hoogte',
+        'quantity' => 'Aantal',
+        'unit_hint' => 'Vul de maat in millimeters in.',
+        'message' => 'Uw Bericht',
+        'consent' => 'Ik ga ermee akkoord dat mijn contactgegevens voor de offerte worden gebruikt.',
+        'submit' => 'Offerte Aanvragen',
+    ],
+    'newsletter' => [
+        'title' => 'Abonneer op de Nieuwsbrief',
+        'sent' => 'Bedankt. Controleer uw e-mail om te bevestigen.',
+        'submit' => 'Abonneren',
+        'consent' => 'Ik ga akkoord met het ontvangen van nieuwsbrieven.',
+    ],
+    'case_study' => [
+        'challenge' => 'Uitdaging',
+        'result' => 'Resultaat',
+        'read' => 'Bekijk de Casestudy',
+    ],
+    'article' => [
+        'reading_time' => ':minutes min leestijd',
+    ],
+    'event' => [
+        'full' => 'Vol',
+        'cancelled' => 'Geannuleerd',
+        'past' => 'Afgelopen',
+        'register' => 'Aanmelden',
+    ],
+    'author' => [
+        'label' => 'Over de auteur',
+        'written_by' => 'Geschreven door',
+    ],
+    'related' => [
+        'title' => 'Gerelateerde Inhoud',
+    ],
+    'share' => [
+        'title' => 'Delen',
+        'copied' => 'Link gekopieerd.',
+        'failed' => 'De link kon niet worden gekopieerd.',
+        'native' => 'Delen',
+        'copy' => 'Link Kopiëren',
+        'on' => 'Delen op :network',
+    ],
+    'timeline' => [
+        'label' => 'Bedrijfsgeschiedenis',
+    ],
+    'map' => [
+        'hours' => 'Openingstijden',
+        'closed' => 'Gesloten',
+        'directions' => 'Route Plannen',
+        'open_in' => 'Openen in kaarten',
+    ],
+    'resources' => [
+        'label' => 'Downloads',
+        'download' => 'Downloaden',
+    ],
+    'press' => [
+        'title' => 'Perskit',
+        'files' => 'Merkbestanden',
+        'contact' => 'Perscontact:',
+    ],
+    'support' => [
+        'label' => 'Hulp en Contact',
+    ],
+];

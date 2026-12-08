@@ -1,0 +1,186 @@
+{
+    "kind": "corporate",
+    "key": "sustainability",
+    "locales": {
+        "tr": {
+            "title": "Sürdürülebilirlik",
+            "slug": "surdurulebilirlik",
+            "summary": "Üretimde atığı azaltma, geri dönüştürülebilir malzeme ve uzun ömürlü ürün yaklaşımımızı öğrenin.",
+            "meta_title": "Sürdürülebilirlik ve Çevre Yaklaşımımız",
+            "meta_description": "Ölçüye özel üretimle atığı azaltma, geri dönüştürülebilir malzemeler ve uzun ömürlü plise perde yaklaşımımız.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Yaklaşımımız"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel üretim, ihtiyaçtan fazla ürün üretilmemesini sağlar. Kumaş ve profil kesim artıklarını ayrıştırır, geri kazanıma uygun malzemeleri ayrı toplarız.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Malzeme ve Ürün Ömrü"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Profillerde alüminyum gibi geri dönüştürülebilir malzemeler kullanırız. Uzun ömürlü bir ürün, daha az değiştirme ve daha az atık demektir; bu yüzden dayanıklı kumaş ve mekanizmaları tercih ederiz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Enerji ve Konfor"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Petek yapılı perdeler pencerede bir hava tabakası oluşturarak yalıtıma katkı sağlar. Güneşlik kumaşlar ise yaz aylarında iç mekânın ısınmasını azaltmaya yardımcı olur.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Sustainability",
+            "slug": "sustainability",
+            "summary": "Learn how we reduce waste in production, use recyclable materials and build products to last.",
+            "meta_title": "Our Sustainability and Environmental Approach",
+            "meta_description": "How made-to-measure production reduces waste, and our approach to recyclable materials and long-lasting pleated blinds.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Our Approach"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Made-to-measure production means no more products are made than needed. We separate fabric and profile offcuts and collect materials that can be recovered.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Materials and Product Life"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>For profiles we use recyclable materials such as aluminium. A long-lasting product means fewer replacements and less waste, which is why we prefer durable fabrics and mechanisms.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Energy and Comfort"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cellular blinds form a layer of air at the window and add to insulation. Solar fabrics help reduce how much a room heats up in summer.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Nachhaltigkeit",
+            "slug": "nachhaltigkeit",
+            "summary": "Erfahren Sie, wie wir Abfall in der Produktion verringern, recycelbare Materialien einsetzen und langlebige Produkte bauen.",
+            "meta_title": "Unser Ansatz für Nachhaltigkeit und Umwelt",
+            "meta_description": "Wie die Fertigung nach Maß Abfall vermeidet, und unser Ansatz bei recycelbaren Materialien und langlebigen Plissees.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Unser Ansatz"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Fertigung nach Maß sorgt dafür, dass nicht mehr produziert wird als nötig. Stoff- und Profilreste trennen wir und sammeln verwertbare Materialien getrennt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Material und Lebensdauer"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Für die Profile verwenden wir recycelbare Materialien wie Aluminium. Ein langlebiges Produkt bedeutet weniger Austausch und weniger Abfall; deshalb bevorzugen wir robuste Stoffe und Mechaniken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Energie und Komfort"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wabenplissees bilden am Fenster eine Luftschicht und unterstützen die Dämmung. Sonnenschutzstoffe helfen, die Erwärmung des Raums im Sommer zu verringern.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Durabilité",
+            "slug": "durabilite",
+            "summary": "Découvrez comment nous réduisons les déchets de fabrication, utilisons des matériaux recyclables et concevons des produits durables.",
+            "meta_title": "Notre approche de la durabilité et de l’environnement",
+            "meta_description": "Comment la fabrication sur mesure réduit les déchets, et notre approche des matériaux recyclables et des stores plissés durables.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Notre approche"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La fabrication sur mesure évite de produire plus que nécessaire. Nous trions les chutes de tissu et de profilé et collectons séparément les matériaux récupérables.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Matériaux et durée de vie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pour les profilés, nous utilisons des matériaux recyclables comme l’aluminium. Un produit durable, c’est moins de remplacements et moins de déchets ; c’est pourquoi nous privilégions des tissus et des mécanismes résistants.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Énergie et confort"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les stores nid d’abeille forment une couche d’air devant la fenêtre et contribuent à l’isolation. Les tissus pare-soleil aident à limiter l’échauffement de la pièce en été.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Duurzaamheid",
+            "slug": "duurzaamheid",
+            "summary": "Lees hoe wij afval in de productie verminderen, recyclebare materialen gebruiken en producten maken die lang meegaan.",
+            "meta_title": "Onze aanpak van duurzaamheid en milieu",
+            "meta_description": "Hoe productie op maat afval vermindert, en onze aanpak van recyclebare materialen en duurzame plissé.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Onze aanpak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Productie op maat zorgt ervoor dat er niet meer wordt gemaakt dan nodig is. Stof- en profielresten scheiden wij en herbruikbare materialen verzamelen wij apart.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Materiaal en levensduur"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Voor de profielen gebruiken wij recyclebare materialen zoals aluminium. Een product dat lang meegaat betekent minder vervanging en minder afval; daarom kiezen wij voor duurzame stoffen en mechanismes.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Energie en comfort"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Honingraatplissé vormt een luchtlaag voor het raam en draagt bij aan de isolatie. Zonwerende stoffen helpen om te voorkomen dat een ruimte in de zomer te veel opwarmt.</p>"
+                }
+            ]
+        }
+    }
+}

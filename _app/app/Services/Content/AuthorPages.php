@@ -1,0 +1,96 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Services\Content;
+
+use App\Enums\PublicationStatus;
+use App\Models\User;
+use App\Services\Localization\Locales;
+use App\Services\Routing\StorePages;
+use App\Settings\GeneralSettings;
+use App\Settings\SeoSettings;
+use Illuminate\Database\Query\Builder;
+use Illuminate\Support\Facades\DB;
+
+/**
+ * The public page of an author (AI-29, SD-50): `/yazar/{public_id}/` and its language versions. It exists only for a person with
+ * at least one published post in that language, so no other account is ever shown.
+ */
+final readonly class AuthorPages
+{
+    public function __construct(private StorePages $pages, private GeneralSettings $general, private SeoSettings $seo, private Locales $locales) {}
+
+    public function url(User $author, string $locale): string
+    {
+        return rtrim($this->general->site_url, '/').$this->pages->pathWithId('blog.author', (string) $author->public_id, $locale);
+    }
+
+    /**
+     * The link to show next to a byline; null while the author has no published post in the language.
+     */
+    public function linkFor(?User $author, string $locale): ?string
+    {
+        return $author instanceof User && $this->hasPosts($author->id, $locale) ? $this->url($author, $locale) : null;
+    }
+
+    public function hasPosts(int $authorId, string $locale): bool
+    {
+        return $this->posts($authorId, $locale)->exists();
+    }
+
+    /**
+     * @return list<int> ids of authors with at least one published post in the language
+     */
+    public function authorIds(string $locale): array
+    {
+        return array_values($this->query($locale)->whereNotNull('p.author_user_id')->distinct()->pluck('p.author_user_id')->map(static fn (mixed $id): int => (int) $id)->all());
+    }
+
+    /**
+     * @return array<string, string> hreflang => address of the author's page in every indexable language that has posts
+     */
+    public function alternates(User $author): array
+    {
+        $alternates = [];
+        $byCode = [];
+
+        foreach ($this->locales->active() as $locale) {
+            if (in_array($locale->code, $this->seo->indexable_locales, true) && $this->hasPosts($author->id, $locale->code)) {
+                $byCode[$locale->code] = $alternates[$locale->language_tag] = $this->url($author, $locale->code);
+            }
+        }
+
+        if (isset($byCode[$this->seo->x_default_locale])) {
+            $alternates['x-default'] = $byCode[$this->seo->x_default_locale];
+        }
+
+        return $alternates;
+    }
+
+    /**
+     * @return list<array{title: string, url: string, date: string|null}>
+     */
+    public function postsOf(int $authorId, string $locale): array
+    {
+        return array_values($this->posts($authorId, $locale)->orderByDesc('p.published_at')->get(['t.title', 's.slug', 'p.published_at'])
+            ->map(fn (\stdClass $row): array => [
+                'title' => (string) $row->title,
+                'url' => ($locale === $this->locales->default()->code ? '/' : '/'.$locale.'/').$row->slug.'/',
+                'date' => $row->published_at === null ? null : (string) $row->published_at,
+            ])->all());
+    }
+
+    private function posts(int $authorId, string $locale): Builder
+    {
+        return $this->query($locale)->where('p.author_user_id', $authorId);
+    }
+
+    private function query(string $locale): Builder
+    {
+        return DB::table('posts as p')
+            ->join('post_translations as t', static fn ($join) => $join->on('t.post_id', '=', 'p.id')->where('t.locale', $locale))
+            ->join('slugs as s', static fn ($join) => $join->on('s.post_id', '=', 'p.id')->where('s.locale', $locale))
+            ->where('p.status', PublicationStatus::Published->value)->where('t.is_ready', true);
+    }
+}

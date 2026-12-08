@@ -1,0 +1,531 @@
+{
+ "kind": "usage_area",
+ "group": "special_structure",
+ "locales": {
+  "tr": {
+   "title": "Tiny House Plise Perde",
+   "slug": "tiny-house-plise-perde",
+   "summary": "Tiny house yaşamında her santimetre değerlidir. Plise perde cam düzleminde kalır, yer kaplamaz ve delmeden takılır.",
+   "meta_title": "Tiny House Plise Perde | Yer Kaplamayan Çözüm",
+   "meta_description": "Küçük ve taşınabilir evlerde dar camlar için delmeden takılan, katlandığında ince duran ölçüye özel plise perde seçenekleri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tiny House İçin Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Küçük evde korniş, ray ve kalın kumaş kıvrımları kullanılabilir alanı daraltır. Tezgâhın, yatağın ya da çalışma köşesinin hemen yanındaki camlara klasik perde takmak çoğu zaman mümkün olmaz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde cam düzleminde durur, açıkken <strong>ince bir paket</strong> gibi katlanır ve camın kenarında kalır. Delmeden cam kanadına takıldığı için ince panel duvara vida girmez.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Taşınabilir evde yol sırasında sallanan parça sorun olur. Kablosuz yay gergili sistemde sarkan ip ya da kordon yoktur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tiny House İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yatak ve Dinlenme Alanı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uyku köşesine bakan camda tam karartma kumaş gün doğarken uykuyu bölmez. Gündüz alt bölümü kapatıp üstten ışık almak istiyorsanız üstten ve alttan açılan model yeterlidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mutfak ve Çalışma Köşesi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tezgâh yanında buhar ve su sıçraması olur; düz yüzeyli, nemli bezle silinebilen kumaş bakımı kolaylaştırır. Çalışma masasında ekran parlamasını gün ışığı ya da screen kumaş azaltır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mutfak ve çalışma köşesi küçük evde çoğu zaman aynı camı paylaşır. Üstten açılan modelde gün boyu ışık alırken tezgâh yanındaki alt bölümü kapalı tutabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Isı ve Yalıtım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Küçük hacim kolay ısınır, kolay soğur. Petek yapılı kumaş cam ile oda arasında hava katmanı oluşturarak yalıtıma yardımcı olur. Sonuç camın yapısına göre değişir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tiny House Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Küçük evde camlar çoğu zaman dar, yuvarlak ya da eğimli olur. Bu formlar için özel ölçüyle üretim yapılır. Ölçüyü cam kanadının görünen yüzeyinden alın; kanat açılırken çarpacağı mobilya varsa not edin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kablosuz yay gergili mekanizma sarkan ip bırakmadığı için dar alanda takılma riski taşımaz. Çift cam arası montaj seçeneği de vardır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Tiny house için dar camlara uyar mı?",
+       "answer": "<p>Evet. Perde ölçüye özel üretildiği için dar ve küçük camlara göre hazırlanır.</p>"
+      },
+      {
+       "question": "Taşınabilir yapıda montaj sorun olur mu?",
+       "answer": "<p>Delmeden cam kanadına takıldığı için yapıya delik açılmaz. Yola çıkmadan önce perdeyi toplamanız uygun olur.</p>"
+      },
+      {
+       "question": "Yatak yanındaki camda karartma sağlar mı?",
+       "answer": "<p>Tam karartma kumaş seçerseniz oda gün ışığına karşı belirgin biçimde karartılır.</p>"
+      },
+      {
+       "question": "Kordon yerine kablosuz sistem mi gelir?",
+       "answer": "<p>Evet. Yay gergili kablosuz mekanizmada sarkan ip yoktur; bu da çocuklar için daha güvenlidir.</p>"
+      },
+      {
+       "question": "Eğimli ya da yuvarlak camlara yapılır mı?",
+       "answer": "<p>Şekilli camlara özel ölçüyle uygulama yapılır. Sipariş sırasında cam şeklini ve ölçülerini belirtmeniz yeterlidir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Tiny House",
+   "slug": "pleated-blind-for-tiny-house",
+   "summary": "In tiny house living, every centimeter counts. A pleated blind stays in the plane of the glass, takes up no space and mounts without drilling.",
+   "meta_title": "Pleated Blind for Tiny House | A Space-Saving Solution",
+   "meta_description": "Made-to-measure pleated blinds for narrow windows in small and portable homes: they mount without drilling and stay thin when folded.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Tiny House?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a small home, cornices, tracks and thick folds of fabric shrink the usable space. Hanging a classic blind on a window right beside the counter, the bed or the work corner is often not possible.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind stays in the plane of the glass, folds into a <strong>thin stack</strong> when open and stays at the edge of the window. Because it mounts on the window sash without drilling, no screws go into the thin panel wall.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a portable home, anything that swings around on the road is a problem. In the cordless, spring-tensioned system there is no hanging string or cord.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Tiny House?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Bed and Rest Area"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a window facing the sleeping nook, blackout fabric keeps sunrise from interrupting sleep. If you want to close the lower part during the day and take light from the top, the model that opens from the top and the bottom is enough.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kitchen and Work Corner"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beside the counter there is steam and water splashing; smooth fabric that wipes clean with a damp cloth makes upkeep easier. At the desk, light-filtering or screen fabric reduces screen glare.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a small home, the kitchen and the work corner often share the same window. With a model that opens from the top, you can take light all day while keeping the lower part beside the counter closed.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Heat and Insulation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A small volume heats up easily and cools down easily. Honeycomb-structured fabric creates an air layer between the glass and the room and helps with insulation. The result varies with the structure of the glass.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Tiny House Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a small home, windows are often narrow, round or sloped. Custom-measured production is available for these shapes. Take the measurement from the visible surface of the window sash, and note any furniture the sash will hit when it opens.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because the cordless, spring-tensioned mechanism leaves no hanging cord, there is no snagging risk in a tight space. There is also an option to mount between double glazing.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does it fit the narrow windows of a tiny house?",
+       "answer": "<p>Yes. Because the blind is made to measure, it is prepared for narrow and small windows.</p>"
+      },
+      {
+       "question": "Is installation a problem in a portable structure?",
+       "answer": "<p>Because it mounts on the window sash without drilling, no holes are made in the structure. It is a good idea to gather the blind before you hit the road.</p>"
+      },
+      {
+       "question": "Does it darken the window next to the bed?",
+       "answer": "<p>If you choose blackout fabric, the room is noticeably darkened against daylight.</p>"
+      },
+      {
+       "question": "Does a cordless system replace the cord?",
+       "answer": "<p>Yes. The spring-tensioned cordless mechanism has no hanging cord, which is also safer for children.</p>"
+      },
+      {
+       "question": "Can it be made for sloped or round windows?",
+       "answer": "<p>Custom-measured production is available for shaped windows. When ordering, just state the shape of the window and its measurements.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Tiny House",
+   "slug": "plissee-fuer-tiny-house",
+   "summary": "Im Tiny House zählt jeder Zentimeter. Das Plissee bleibt in der Ebene der Scheibe, braucht keinen Platz und wird ohne Bohren befestigt.",
+   "meta_title": "Plissee fürs Tiny House | Platzsparende Lösung",
+   "meta_description": "Plissee nach Maß für schmale Fenster in kleinen, transportablen Häusern: ohne Bohren befestigt, zusammengefaltet nur schmal im Fenster.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Tiny House geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In einem kleinen Haus verengen Gardinenstange, Schiene und dicke Stofffalten die nutzbare Fläche. Fenster direkt neben der Arbeitsplatte, dem Bett oder der Arbeitsecke mit einem klassischen Vorhang zu versehen, ist oft gar nicht möglich.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee bleibt in der Ebene der Scheibe, faltet sich geöffnet zu einem <strong>schmalen Paket</strong> zusammen und bleibt am Rand des Fensters. Da es ohne Bohren am Fensterflügel befestigt wird, kommt keine Schraube in die dünne Paneelwand.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In einem transportablen Haus sind Teile, die auf der Fahrt schwingen, ein Problem. Beim kabellosen System mit Federspannung gibt es weder eine herabhängende Schnur noch eine Kordel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Tiny House?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schlaf- und Ruhebereich"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am Fenster zur Schlafecke unterbricht ein Blackout-Gewebe den Schlaf bei Sonnenaufgang nicht. Möchten Sie tagsüber den unteren Teil schließen und von oben Licht hereinlassen, genügt das von oben und von unten zu öffnende Modell.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Küche und Arbeitsecke"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Neben der Arbeitsplatte entstehen Dampf und Spritzwasser; ein Gewebe mit glatter Oberfläche, das sich feucht abwischen lässt, erleichtert die Pflege. Am Schreibtisch verringert ein Tageslicht- oder Screen-Gewebe die Blendung auf dem Bildschirm.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Küche und Arbeitsecke teilen sich in einem kleinen Haus oft dasselbe Fenster. Beim von oben zu öffnenden Modell bekommen Sie den ganzen Tag Licht und können den unteren Teil neben der Arbeitsplatte geschlossen halten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wärme und Dämmung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein kleines Volumen heizt sich leicht auf und kühlt leicht aus. Ein Gewebe mit Wabenstruktur bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung. Das Ergebnis hängt vom Aufbau des Fensters ab.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Tiny-House-Fenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In einem kleinen Haus sind die Fenster oft schmal, rund oder schräg. Für diese Formen wird nach Sondermaß gefertigt. Nehmen Sie das Maß an der sichtbaren Fläche des Fensterflügels; notieren Sie Möbel, an die der Flügel beim Öffnen stoßen würde.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da der kabellose Mechanismus mit Federspannung keine Schnur hinterlässt, besteht auf engem Raum keine Gefahr, sich zu verfangen. Auch die Montage zwischen den Scheiben ist möglich.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Passt es an die schmalen Fenster eines Tiny House?",
+       "answer": "<p>Ja. Da das Plissee nach Maß gefertigt wird, wird es auf schmale und kleine Fenster abgestimmt.</p>"
+      },
+      {
+       "question": "Ist die Montage in einem transportablen Bauwerk ein Problem?",
+       "answer": "<p>Da es ohne Bohren am Fensterflügel befestigt wird, wird nichts in die Konstruktion gebohrt. Es ist sinnvoll, das Plissee vor der Abfahrt zusammenzuschieben.</p>"
+      },
+      {
+       "question": "Verdunkelt es das Fenster neben dem Bett?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird der Raum gegenüber dem Tageslicht deutlich verdunkelt.</p>"
+      },
+      {
+       "question": "Gibt es ein kabelloses System statt einer Kordel?",
+       "answer": "<p>Ja. Beim kabellosen Mechanismus mit Federspannung gibt es keine herabhängende Schnur; das ist auch für Kinder sicherer.</p>"
+      },
+      {
+       "question": "Ist es auch für schräge oder runde Fenster möglich?",
+       "answer": "<p>Für Sonderformen wird nach Sondermaß gefertigt. Bei der Bestellung genügt es, Form und Maße des Fensters anzugeben.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour tiny house",
+   "slug": "store-plisse-pour-tiny-house",
+   "summary": "Dans une tiny house, chaque centimètre compte. Le store plissé reste dans le plan de la vitre, ne prend pas de place et se fixe sans perçage.",
+   "meta_title": "Store plissé tiny house | Un gain de place",
+   "meta_description": "Stores plissés sur mesure, fixés sans perçage et fins une fois repliés, pour les vitres étroites des petites maisons transportables.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une tiny house ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une petite maison, la tringle, le rail et les gros plis du tissu réduisent l’espace utilisable. Poser un rideau classique sur les vitres juste à côté du plan de travail, du lit ou du coin bureau n’est souvent pas possible.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé reste dans le plan de la vitre et, ouvert, se replie <strong>en un fin paquet</strong> au bord de la vitre. Se fixant sur l’ouvrant sans perçage, aucune vis ne pénètre la cloison fine.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une maison transportable, une pièce qui balance sur la route pose problème. Le système sans fil à ressort n’a ni cordon ni ficelle pendants.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une tiny house ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Coin couchage et repos"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur la vitre donnant sur le coin nuit, un tissu blackout n’interrompt pas le sommeil au lever du jour. Si vous voulez fermer la partie basse en journée et recevoir la lumière par le haut, le modèle top-down/bottom-up suffit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cuisine et coin travail"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Près du plan de travail, il y a de la vapeur et des éclaboussures : un tissu lisse, lavable à l’éponge humide, facilite l’entretien. À la table de travail, un tissu tamisant ou screen réduit l’éblouissement sur l’écran.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une petite maison, la cuisine et le coin travail partagent souvent la même vitre. Avec le modèle top-down, vous recevez la lumière toute la journée tout en gardant fermée la partie basse près du plan de travail.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Chaleur et isolation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un petit volume chauffe vite et refroidit vite. Le tissu à structure nid d’abeille crée une couche d’air entre la vitre et la pièce et contribue à l’isolation. Le résultat varie selon la construction de la vitre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de tiny house"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une petite maison, les vitres sont souvent étroites, rondes ou inclinées. Pour ces formes, la fabrication se fait avec une mesure spéciale. Prenez la mesure sur la surface visible de l’ouvrant et notez les meubles que l’ouvrant heurterait en s’ouvrant.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>N’ayant aucun cordon pendant, le mécanisme sans fil à ressort ne présente pas de risque d’accrochage dans un espace étroit. L’option de montage entre double vitrage existe aussi.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Convient-il aux vitres étroites d’une tiny house ?",
+       "answer": "<p>Oui. Fabriqué sur mesure, le store est préparé selon les vitres étroites et petites.</p>"
+      },
+      {
+       "question": "La pose pose-t-elle problème dans une construction transportable ?",
+       "answer": "<p>Se fixant sur l’ouvrant sans perçage, il ne perce pas la construction. Il convient de replier le store avant de prendre la route.</p>"
+      },
+      {
+       "question": "Obscurcit-il la vitre à côté du lit ?",
+       "answer": "<p>Avec un tissu blackout, la pièce est nettement protégée de la lumière du jour.</p>"
+      },
+      {
+       "question": "Le système sans fil remplace-t-il le cordon ?",
+       "answer": "<p>Oui. Le mécanisme sans fil à ressort n’a aucun cordon pendant, ce qui est aussi plus sûr pour les enfants.</p>"
+      },
+      {
+       "question": "Peut-on en poser sur des vitres inclinées ou rondes ?",
+       "answer": "<p>Pour les vitres de forme, la fabrication se fait sur mesure. Il suffit d’indiquer la forme et les dimensions de la vitre lors de la commande.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Tiny House",
+   "slug": "plissegordijn-voor-tiny-house",
+   "summary": "In een tiny house telt elke centimeter. Een plisségordijn blijft in het vlak van het raam, neemt geen ruimte in en wordt zonder boren gemonteerd.",
+   "meta_title": "Plisségordijn voor tiny house | Neemt geen ruimte in",
+   "meta_description": "Plisségordijn op maat voor smalle ramen in kleine en verplaatsbare huizen: zonder boren gemonteerd en opgevouwen slechts een dun pakketje.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een tiny house?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een klein huis nemen gordijnroede, rail en dikke stofplooien bruikbare ruimte in. Bij ramen vlak naast het aanrecht, het bed of de werkhoek is een klassiek gordijn vaak niet te monteren.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn blijft in het vlak van het raam, vouwt open als een <strong>dun pakketje</strong> op en blijft aan de rand van het raam liggen. Omdat het zonder boren op de raamvleugel wordt bevestigd, gaan er geen schroeven in de dunne wand.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een verplaatsbaar huis zijn onderdelen die tijdens het rijden heen en weer zwaaien een probleem. Bij het koordloze systeem met veerspanning is er geen hangend koord of snoer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een tiny house?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Slaap- en rustgedeelte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een raam dat op de slaaphoek uitkijkt, verstoort blackout-stof de slaap niet als de zon opkomt. Wilt u overdag het onderste deel sluiten en bovenin licht binnenlaten, dan volstaat het model dat van boven en van onderen opent.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Keuken en werkhoek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Naast het aanrecht komen stoom en spatwater voor; stof met een gladde structuur die met een vochtige doek kan worden afgenomen, maakt het onderhoud gemakkelijk. Bij een werkplek verminderen lichtfilterende of screenstof de schittering op het scherm.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een klein huis delen keuken en werkhoek vaak hetzelfde raam. Bij het model dat van boven opent, houdt u het onderste deel naast het aanrecht gesloten en laat u de hele dag licht binnen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Warmte en isolatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een klein volume warmt snel op en koelt snel af. Honingraatstof vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie. Het resultaat hangt af van de opbouw van het glas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor ramen van een tiny house"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een klein huis zijn de ramen vaak smal, rond of schuin. Voor deze vormen wordt op maat geproduceerd. Neem de maat op aan het zichtbare oppervlak van de raamvleugel en noteer meubels waar de vleugel bij het openen tegenaan komt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat het koordloze mechanisme met veerspanning geen hangend koord heeft, is er in een smalle ruimte geen risico om ergens in te blijven haken. Er is ook een montageoptie tussen dubbel glas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Past het op de smalle ramen van een tiny house?",
+       "answer": "<p>Ja. Omdat het gordijn op maat wordt gemaakt, wordt het afgestemd op smalle en kleine ramen.</p>"
+      },
+      {
+       "question": "Is de montage in een verplaatsbaar gebouw een probleem?",
+       "answer": "<p>Omdat het zonder boren op de raamvleugel wordt bevestigd, worden er geen gaten in het gebouw gemaakt. Het is verstandig het gordijn op te vouwen voordat u vertrekt.</p>"
+      },
+      {
+       "question": "Zorgt het voor verduistering bij het raam naast het bed?",
+       "answer": "<p>Kiest u blackout-stof, dan wordt de kamer tegen daglicht merkbaar verduisterd.</p>"
+      },
+      {
+       "question": "Komt er een koordloos systeem in plaats van een koord?",
+       "answer": "<p>Ja. Het koordloze mechanisme met veerspanning heeft geen hangend koord; dat is ook veiliger voor kinderen.</p>"
+      },
+      {
+       "question": "Kan het ook bij schuine of ronde ramen?",
+       "answer": "<p>Voor gevormde ramen wordt op maat geproduceerd. Bij de bestelling hoeft u alleen de vorm en de maten van het raam op te geven.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

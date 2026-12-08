@@ -1,0 +1,545 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Dikey Plise Perde",
+   "slug": "dikey-plise-perde",
+   "summary": "Kumaşın yatay yönde katlanarak yana toplandığı sistem. Geniş cam yüzeyler, sürme kapılar ve balkon kapıları için ideal çözüm.",
+   "meta_title": "Dikey Plise Perde | Geniş Camlara Özel Sistem",
+   "meta_description": "Dikey plise perde: balkon kapıları ve geniş cam yüzeyler için yana toplanan modern sistem. 600 cm’ye kadar çift kanat, ölçüye özel üretim.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Geniş Açıklıklar: Tek panelde 300 cm, çift kanatta 600 cm’ye kadar kesintisiz kumaş kapsamı.",
+      "Yana Toplanma: Kumaş yana katlanarak toplanır; geçiş alanı tamamen serbest kalır.",
+      "Esnek Işık Kontrolü: Paneli dilediğiniz noktada durdurarak ışığı ve manzarayı ayarlayın.",
+      "Honeycomb Yalıtım: Petek dokulu kumaş seçeneğiyle cam önünde ekstra ısı bariyeri."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Dikey Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dikey plise perde, kumaşın yatay eksende katlanarak sağa veya sola (ya da her iki yana) toplandığı sistemdir. Klasik dikey perdenin yerine çok daha modern, kompakt ve zarif bir alternatiftir; özellikle balkon kapıları, sürme cam sistemleri ve geniş pencere boşluklarında tercih edilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üst ve alt kılavuz rayları arasında gerilen kumaş panel, el ile veya taşıyıcı profilden çekilerek yana doğru katlanır. İstenilen noktada durdurulabilir; tamamen toplandığında dar bir bant halinde kenara yaslanır ve geçiş alanını serbest bırakır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Geniş açıklık uzmanı:</strong> 3 metreye kadar tek panel, daha geniş açıklıklarda çift kanat (ortadan açılır) üretilebilir.",
+      "<strong>Sınırsız durma noktası:</strong> Perdeyi dilediğiniz genişlikte sabitleyebilirsiniz.",
+      "<strong>Zarif görünüm:</strong> Dikey bantlı jaluzilerden çok daha derli toplu ve moderndir.",
+      "<strong>Isı yalıtımı:</strong> Honeycomb kumaşla cam önünde hava bariyeri oluşturur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Balkon ve teras kapıları",
+      "Sürme (sürgülü) cam sistemleri",
+      "Geniş salon pencereleri",
+      "Ofis bölme camları",
+      "Otel ve showroom vitrinleri"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üst ray tavana veya doğrama üstüne, alt ray zemine monte edilir. Zemine vida atılmak istenmezse yükseltilmiş alt ray (boşluklu) seçeneği ile ayak takılmadan kullanılabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Dikey plise perde ile dikey jaluzi arasındaki fark nedir?",
+       "answer": "<p>Dikey jaluzilerde ayrı ayrı sallanan bantlar vardır ve gürültülü çalışır. Dikey plise ise tek parça katlanan kumaş paneldir; sessizdir, toplanınca çok az yer kaplar ve çok daha şık durur.</p>"
+      },
+      {
+       "question": "Kapı önünde kullanınca çarpar mı?",
+       "answer": "<p>Alt ray zemine sabitlendiği için panel gergin durur; kapı açılıp kapanırken savrulmaz.</p>"
+      },
+      {
+       "question": "Kaç cm ene kadar üretilebilir?",
+       "answer": "<p>Tek kanatta 300 cm’ye kadar üretim yapıyoruz. Daha geniş açıklıklarda ortadan açılan çift kanat sistemiyle 600 cm’ye ulaşılabilir.</p>"
+      },
+      {
+       "question": "Sürme kapıyla birlikte kullanılır mı?",
+       "answer": "<p>Evet, en sık kullanım alanı sürme kapılardır. Perde tamamen toplandığında kapı geçişini engellemez.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Vertical Pleated Blind",
+   "slug": "vertical-pleated-blind",
+   "summary": "System where the fabric folds horizontally and gathers to the side. The ideal solution for wide glass surfaces, sliding doors and balcony doors.",
+   "meta_title": "Vertical Pleated Blind | System for Wide Glass Surfaces",
+   "meta_description": "Vertical pleated blind: a modern side-gathering system for balcony doors and wide glass surfaces. Double sash up to 600 cm, custom-size production.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wide Openings: Seamless fabric coverage up to 300 cm on single panel, up to 600 cm on double sash.",
+      "Side Gathering: The fabric folds to the side as it gathers; the passage area remains completely free.",
+      "Flexible Light Control: Adjust light and view by stopping the panel at any point you want.",
+      "Honeycomb Insulation: Extra heat barrier in front of glass with honeycomb-textured fabric option."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Vertical Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The vertical pleated blind is a system where the fabric folds horizontally on the horizontal axis and gathers to the right or left (or both sides). It is a much more modern, compact and elegant alternative to the classic vertical blind; it is preferred especially for balcony doors, sliding glass systems and wide window openings.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The fabric panel stretched between the top and bottom guide rails folds to the side by pulling by hand or from the carrier profile. It can be stopped at any desired point; when fully gathered, it rests to the side as a narrow band and leaves the passage area free.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Wide-opening specialist:</strong> Single panel up to 3 metres, double sash (opens from the middle) can be produced for wider openings.",
+      "<strong>Unlimited stop points:</strong> You can fix the blind at any width you want.",
+      "<strong>Elegant appearance:</strong> Much tidier and more modern than vertical ribbon blinds.",
+      "<strong>Heat insulation:</strong> Creates an air barrier in front of the glass with honeycomb fabric."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Balcony and terrace doors",
+      "Sliding glass systems",
+      "Wide living room windows",
+      "Office partition glazing",
+      "Hotel and showroom storefronts"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The top rail is mounted to the ceiling or frame top, the bottom rail to the floor. If you do not want to screw into the floor, the raised bottom rail (gap) option can be used without feet.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "What is the difference between vertical pleated blind and vertical blind?",
+       "answer": "<p>Vertical blinds have separately swinging slats and work noisily. Vertical pleated, on the other hand, is a single-piece folding fabric panel; it is silent, takes up very little space when gathered and looks much more stylish.</p>"
+      },
+      {
+       "question": "Does it bang when used in front of a door?",
+       "answer": "<p>Since the bottom rail is fixed to the floor, the panel stays taut; it does not swing when the door opens and closes.</p>"
+      },
+      {
+       "question": "Up to how many cm wide can it be produced?",
+       "answer": "<p>We produce up to 300 cm on a single sash. In wider openings, up to 600 cm can be reached with the double sash system that opens from the middle.</p>"
+      },
+      {
+       "question": "Can it be used together with a sliding door?",
+       "answer": "<p>Yes, the most frequent use area is sliding doors. When the blind is fully gathered, it does not obstruct door passage.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Vertikales Plissee",
+   "slug": "vertikales-plissee",
+   "summary": "System, bei dem der Stoff sich horizontal faltet und zur Seite sammelt. Die ideale Lösung für breite Glasflächen, Schiebetüren und Balkontüren.",
+   "meta_title": "Vertikales Plissee | System für breite Verglasungen",
+   "meta_description": "Vertikales Plissee: ein modernes seitlich sammelndes System für Balkontüren und breite Glasflächen. Doppelflügel bis 600 cm, Maßanfertigung.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Breite Öffnungen: Nahtlose Stoffabdeckung bis 300 cm bei Einzelbahn, bis 600 cm bei doppelter Bahn.",
+      "Seitliches Sammeln: Der Stoff faltet sich beim Sammeln zur Seite; der Durchgang bleibt vollständig frei.",
+      "Flexible Lichtsteuerung: Passen Sie Licht und Ausblick an, indem Sie die Bahn an jeder gewünschten Stelle anhalten.",
+      "Waben-Dämmung: Zusätzliche Wärmebarriere vor dem Glas mit Wabenstoff-Option."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das vertikale Plissee-System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das vertikale Plissee ist ein System, bei dem sich der Stoff auf der horizontalen Achse faltet und sich nach rechts oder links (oder auf beide Seiten) sammelt. Es ist eine viel modernere, kompaktere und elegantere Alternative zur klassischen Vertikaljalousie; es wird besonders für Balkontüren, Schiebetüren und breite Fensteröffnungen bevorzugt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die zwischen der oberen und unteren Führungsschiene gespannte Stoffbahn faltet sich zur Seite, wenn sie von Hand oder am Trägerprofil gezogen wird. Sie kann an jeder gewünschten Stelle angehalten werden; bei vollständiger Schließung lehnt sie als schmaler Streifen an der Seite und lässt den Durchgang frei.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Spezialist für breite Öffnungen:</strong> Einzelbahn bis 3 Meter, bei breiteren Öffnungen ist eine doppelte Bahn (öffnet in der Mitte) möglich.",
+      "<strong>Unbegrenzte Haltepunkte:</strong> Sie können das Plissee in jeder gewünschten Breite fixieren.",
+      "<strong>Elegantes Erscheinungsbild:</strong> Deutlich ordentlicher und moderner als Lamellenjalousien.",
+      "<strong>Wärmedämmung:</strong> Bildet mit Wabenstoff eine Luftbarriere vor dem Glas."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Balkon- und Terrassentüren",
+      "Schiebeverglasungen",
+      "Breite Wohnzimmerfenster",
+      "Büro-Trennverglasungen",
+      "Hotel- und Schaufensterfronten"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die obere Leiste wird an Decke oder Rahmenoberkante, die untere Leiste am Boden montiert. Wenn nicht in den Boden geschraubt werden soll, kann die erhabene untere Leiste (mit Abstand) ohne Füße genutzt werden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Was ist der Unterschied zwischen vertikalem Plissee und Vertikaljalousie?",
+       "answer": "<p>Bei Vertikaljalousien gibt es einzeln schwingende Lamellen und sie arbeiten laut. Das vertikale Plissee dagegen ist eine einteilige faltbare Stoffbahn; es ist leise, nimmt beim Sammeln sehr wenig Platz ein und sieht viel eleganter aus.</p>"
+      },
+      {
+       "question": "Schlägt es beim Einsatz vor einer Tür?",
+       "answer": "<p>Da die untere Schiene am Boden fixiert ist, bleibt die Bahn gespannt; sie schwingt nicht beim Öffnen und Schließen der Tür.</p>"
+      },
+      {
+       "question": "Bis zu wie viel cm Breite wird produziert?",
+       "answer": "<p>Wir fertigen bis zu 300 cm auf einer einzelnen Bahn. Bei breiteren Öffnungen sind bis zu 600 cm mit dem Doppelschienen-System möglich, das sich in der Mitte öffnet.</p>"
+      },
+      {
+       "question": "Wird es zusammen mit einer Schiebetür verwendet?",
+       "answer": "<p>Ja, der häufigste Einsatzbereich sind Schiebetüren. Bei vollständig gesammeltem Plissee wird der Türdurchgang nicht blockiert.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Verticaal Plisségordijn",
+   "slug": "verticaal-plissegordijn",
+   "summary": "Systeem waarbij de stof horizontaal vouwt en zijwaarts verzamelt. De ideale oplossing voor brede glasoppervlakken, schuifdeuren en balkondeuren.",
+   "meta_title": "Verticaal Plisségordijn | Systeem voor brede beglazing",
+   "meta_description": "Verticaal plissé: een modern zijwaarts-verzamelend systeem voor balkondeuren en brede glasoppervlakken. Dubbele vleugel tot 600 cm, maatwerk.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Brede openingen: Naadloze stofbedekking tot 300 cm bij enkelpaneel, tot 600 cm bij dubbelpaneel.",
+      "Zijdelings verzamelen: De stof vouwt bij het verzamelen naar de zijkant; de doorgang blijft volledig vrij.",
+      "Flexibele lichtregeling: Pas licht en uitzicht aan door het paneel op elk gewenst punt te stoppen.",
+      "Honingraat-isolatie: Extra warmtebarrière voor het glas met honingraatstofoptie."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het verticale plissé-systeem?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het verticale plissé is een systeem waarbij de stof op de horizontale as vouwt en zich naar rechts of links (of beide kanten) verzamelt. Het is een veel modernere, compactere en elegantere alternatief voor de klassieke verticale jaloezie; het heeft de voorkeur vooral voor balkondeuren, schuifdeuren en brede raamopeningen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De tussen de bovenste en onderste geleiderail gespannen stofbaan vouwt zich naar de zijkant door aan de hand of aan het dragerprofiel te trekken. Het kan op elk gewenst punt worden gestopt; bij volledige sluiting rust het als een smalle band aan de zijkant en laat het de doorgang vrij.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Specialist voor brede openingen:</strong> Enkelpaneel tot 3 meter, bij bredere openingen is een dubbelpaneel (opent in het midden) mogelijk.",
+      "<strong>Onbeperkte stoppunten:</strong> U kunt het gordijn op elke gewenste breedte fixeren.",
+      "<strong>Elegante uitstraling:</strong> Veel netter en moderner dan verticale lamellenjaloezieën.",
+      "<strong>Warmte-isolatie:</strong> Vormt met honingraatstof een luchtbarrière voor het glas."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Balkon- en terrasdeuren",
+      "Schuifdeuren en schuifbeglazing",
+      "Brede woonkamerraam",
+      "Kantoorschuifwanden",
+      "Hotel- en winkelruiten"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De bovenste rail wordt aan plafond of kozijn bovenzijde, de onderste rail op de vloer gemonteerd. Als niet in de vloer geschroefd mag worden, kan de verhoogde onderste rail (met spleet) zonder pootjes worden gebruikt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Wat is het verschil tussen verticaal plissé en verticale jaloezie?",
+       "answer": "<p>Bij verticale jaloezieën zijn er afzonderlijk slingerende lamellen en werken ze luidruchtig. Het verticale plissé daarentegen is een een-delige vouwwende stofbaan; het is stil, neemt bij het verzamelen heel weinig ruimte in en oogt veel eleganter.</p>"
+      },
+      {
+       "question": "Slaat het bij gebruik voor een deur?",
+       "answer": "<p>Omdat de onderste rail aan de vloer is bevestigd, blijft de baan gespannen; hij slingert niet bij het openen en sluiten van de deur.</p>"
+      },
+      {
+       "question": "Tot hoeveel cm breedte wordt er geproduceerd?",
+       "answer": "<p>Wij produceren tot 300 cm op een enkele baan. Bij bredere openingen zijn tot 600 cm mogelijk met het tweerail-systeem dat in het midden opent.</p>"
+      },
+      {
+       "question": "Wordt het samen met een schuifdeur gebruikt?",
+       "answer": "<p>Ja, het meest voorkomende gebruiksgebied zijn schuifdeuren. Bij volledig verzameld gordijn wordt de deurdoorgang niet geblokkeerd.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé vertical",
+   "slug": "store-plisse-vertical",
+   "summary": "Système où le tissu se plisse horizontalement et se ramasse sur le côté. La solution idéale pour grandes surfaces vitrées, portes coulissantes et portes de balcon.",
+   "meta_title": "Store plissé vertical | Système pour grands vitrages",
+   "meta_description": "Store plissé vertical : un système moderne se ramassant latéralement pour portes de balcon et grandes surfaces vitrées. Double vantail jusqu'à 600 cm, sur mesure.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Grandes ouvertures: Couverture de tissu sans joint jusqu'à 300 cm en panneau unique, jusqu'à 600 cm en double vantail.",
+      "Rassemblement latéral: Le tissu se plisse latéralement en se rassemblant ; le passage reste entièrement libre.",
+      "Contrôle lumineux flexible: Ajustez la lumière et la vue en arrêtant le panneau à tout point souhaité.",
+      "Isolation nid d'abeille: Barrière thermique supplémentaire devant le verre avec option tissu nid d'abeille."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé vertical ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé vertical est un système où le tissu se plisse sur l'axe horizontal et se rassemble à droite ou à gauche (ou des deux côtés). C'est une alternative bien plus moderne, compacte et élégante au store vertical classique ; il est préféré surtout pour les portes de balcon, les portes coulissantes et les grandes ouvertures de fenêtres.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le panneau de tissu tendu entre les rails de guidage supérieur et inférieur se plisse latéralement en le tirant à la main ou sur le profil porteur. Il peut être arrêté à tout point souhaité ; lorsqu'il est entièrement rassemblé, il repose sur le côté en une bande étroite et libère le passage.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Spécialiste des grandes ouvertures :</strong> Panneau unique jusqu'à 3 mètres, double vantail (s'ouvre au milieu) possible pour les ouvertures plus larges.",
+      "<strong>Points d'arrêt illimités :</strong> Vous pouvez fixer le store à n'importe quelle largeur souhaitée.",
+      "<strong>Apparence élégante :</strong> Bien plus ordonné et moderne que les stores verticaux à lamelles.",
+      "<strong>Isolation thermique :</strong> Crée une barrière d'air devant le verre avec le tissu nid d'abeille."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Portes de balcon et de terrasse",
+      "Systèmes de vitrages coulissants",
+      "Grandes fenêtres de salon",
+      "Vitrages de séparation de bureau",
+      "Devantures d'hôtels et de showrooms"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le rail supérieur est fixé au plafond ou en haut de l'ouvrant, le rail inférieur au sol. Si l'on ne veut pas percer le sol, l'option de rail inférieur surélevé (avec espace) peut être utilisée sans pieds.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Quelle est la différence entre store plissé vertical et store vertical ?",
+       "answer": "<p>Les stores verticaux ont des lamelles qui oscillent séparément et fonctionnent bruyamment. Le store plissé vertical, en revanche, est un panneau de tissu pliant en une seule pièce ; il est silencieux, occupe très peu de place une fois rassemblé et a un rendu bien plus élégant.</p>"
+      },
+      {
+       "question": "Frappe-t-il lorsqu'on l'utilise devant une porte ?",
+       "answer": "<p>Comme le rail inférieur est fixé au sol, le panneau reste tendu ; il ne bouge pas quand la porte s'ouvre et se ferme.</p>"
+      },
+      {
+       "question": "Jusqu'à quelle largeur en cm est-il produit ?",
+       "answer": "<p>Nous produisons jusqu'à 300 cm sur un seul vantail. Pour les ouvertures plus larges, jusqu'à 600 cm sont possibles avec le système double vantail qui s'ouvre au milieu.</p>"
+      },
+      {
+       "question": "S'utilise-t-il avec une porte coulissante ?",
+       "answer": "<p>Oui, le domaine d'utilisation le plus fréquent est les portes coulissantes. Lorsque le store est entièrement rassemblé, il ne bloque pas le passage de la porte.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

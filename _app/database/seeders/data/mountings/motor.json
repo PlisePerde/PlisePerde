@@ -1,0 +1,580 @@
+{
+    "kind": "mounting",
+    "locales": {
+        "tr": {
+            "title": "Motorlu Plise Perde",
+            "slug": "motorlu-plise-perde",
+            "summary": "Motorlu seçenekte perde kumandayla ya da uygulamayla açılıp kapanır; kordon ve zincir gerekmez. Yüksek ve ulaşılması zor camlar için uygundur.",
+            "meta_title": "Motorlu Plise Perde: Kumandalı Sistem",
+            "meta_description": "Motorlu plise perde kumanda veya telefonla açılıp kapanır; kordon ve zincir gerekmez. Güç seçenekleri, kurulum adımları ve dikkat edilecekler.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Motorlu Plise Perde Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Motorlu seçenekte perdenin açılıp kapanmasını kordon ya da zincir yerine bir motor sağlar. Perdeyi uzaktan kumandayla, uygun sistemlerde telefon uygulamasıyla istediğiniz konuma getirirsiniz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Motorlu seçenek, mekanizma seçeneklerinden biridir; zincirli ve ipsiz seçeneklerle birlikte sipariş sırasında seçilir. Motorlu mekanizmada kumanda seçenekleri de aynı aşamada belirlenir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Mekanizma kordonsuz çalıştığı için perde kolay erişilemeyen yerlerde de rahatça kullanılır. Güç, pilli ya da şebeke bağlantılı olarak seçilebilir; hangisinin uygun olduğu mekânın elektrik düzenine ve kullanım alışkanlığınıza bağlıdır. Pilli modellerde kablo çekmek gerekmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Tercih Edilir?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Elinizin ulaşmadığı yüksek camlar ve tavan pencereleri",
+                        "Sarkan kordon ya da zincir istemeyen çocuk odaları ve evler",
+                        "Birden fazla perdeyi birlikte yönetmek isteyenler",
+                        "Akıllı ev düzeni kuranlar",
+                        "Perdeyi elle çekmekte zorlanan kullanıcılar"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zamanlama ve senaryo ayarları, kullandığınız kumanda ve sistemin desteklediği ölçüde yapılabilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Motorlu Perde Nasıl Takılır?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Motoru pilli ya da şebeke bağlantılı olarak kullanacağınıza mekânın elektrik düzenine göre karar verin.",
+                        "Rayı taşıyacak braketleri duvara veya doğramaya braketli montaj adımlarıyla sabitleyin.",
+                        "Motorlu rayı braketlere oturtun; motor ray içinde yer alır.",
+                        "Kumandayı motorla eşleştirin ve üst ile alt duruş konumlarını ayarlayın.",
+                        "İsterseniz uygulamadan zamanlama ve senaryo ayarlarını yapın."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dikkat Edilecekler"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Genişlik Sınırı"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Motorlu mekanizmanın en az genişlik sınırı vardır. Ölçülerinizi girdiğinizde sipariş sihirbazı bu sınırı gösterir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Güç ve Uyumluluk"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pilli modellerde kablo çekmeniz gerekmez; şebeke bağlantılı modellerde elektrik hattı hazır olmalıdır. Akıllı ev sistemiyle uyum için kullandığınız protokolü sipariş sırasında belirtin.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kararsızsanız iletişim kanalları ya da hizmet bölgelerindeki keşif randevusu en uygun kurulumu seçmenize yardımcı olur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Motorlu plise perde elektrik kesintisinde çalışır mı?",
+                            "answer": "<p>Pilli modeller kesintiden etkilenmez. Şebeke bağlantılı modellerde perde son konumunda kalır ve elektrik gelince yeniden çalışır.</p>"
+                        },
+                        {
+                            "question": "Pilli motor nasıl şarj edilir?",
+                            "answer": "<p>Şarj edilebilir pilli modellerde pil, perde yerinden çıkarılmadan şarj edilebilir. Ayrıntılar seçtiğiniz motorun kullanım bilgisinde yer alır.</p>"
+                        },
+                        {
+                            "question": "Akıllı ev sistemimle uyumlu mu?",
+                            "answer": "<p>Uyum, motorun desteklediği protokole bağlıdır. Kullandığınız sistemi sipariş sırasında belirtin; uygun kumanda ve motor seçeneği birlikte belirlenir.</p>"
+                        },
+                        {
+                            "question": "Her ölçüde motorlu perde yapılabilir mi?",
+                            "answer": "<p>Motorlu mekanizmanın en az genişlik sınırı vardır. Sipariş sihirbazı ölçünüze göre bu seçeneğin uygun olup olmadığını gösterir.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Motorized Pleated Blind",
+            "slug": "motorised-pleated-blind",
+            "summary": "With the motorized option, the blind opens and closes by remote or app; no cord or chain is needed. Suits high, hard-to-reach windows.",
+            "meta_title": "Motorized Pleated Blind: Remote-Controlled System",
+            "meta_description": "A motorized pleated blind opens and closes by remote or phone, with no cord or chain. See power options, installation steps, and what to watch for.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is a Motorized Pleated Blind?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>With the motorized option, a motor opens and closes the blind instead of a cord or chain. You bring the blind to the position you want with a remote control or, on suitable systems, with a phone app.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The motorized option is one of the mechanism options; you choose it when you order, alongside the chain and cordless options. With the motorized mechanism, the control options are also chosen at the same stage.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because the mechanism works without a cord, the blind is easy to use even in places that are hard to reach. Power can be chosen as battery-powered or mains-connected; which one suits you depends on the electrical setup of the space and how you use the blind. Battery-powered models need no wiring.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When Is It Preferred?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "High windows and skylights that your hand cannot reach",
+                        "Children's rooms and homes that do not want a dangling cord or chain",
+                        "For those who want to control several blinds together",
+                        "For those setting up a smart home",
+                        "For users who find it hard to pull the blind by hand"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Timer and scene settings can be made to the extent that the remote you use and the system support them.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Is a Motorized Blind Installed?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Decide whether to use the motor as battery-powered or mains-connected, based on the electrical setup of the space.",
+                        "Fix the brackets that will carry the rail to the wall or frame, following the bracket installation steps.",
+                        "Seat the motorized rail onto the brackets; the motor is housed inside the rail.",
+                        "Pair the remote with the motor and set the upper and lower stop positions.",
+                        "If you like, set up timers and scenes from the app."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Watch Out For"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Width Limit"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The motorized mechanism has a minimum width limit. When you enter your measurements, the order wizard shows this limit.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Power and Compatibility"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>You do not need to run wiring for battery-powered models; for mains-connected models, the electrical line must be ready. For compatibility with a smart home system, specify the protocol you use when you order.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If you are unsure, our contact channels or a survey appointment in our service areas will help you choose the most suitable setup.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Does a motorized pleated blind work during a power outage?",
+                            "answer": "<p>Battery-powered models are not affected by an outage. With mains-connected models, the blind stays in its last position and works again when the power returns.</p>"
+                        },
+                        {
+                            "question": "How is a battery-powered motor charged?",
+                            "answer": "<p>On models with a rechargeable battery, the battery can be charged without removing the blind from its place. Details are in the usage information for the motor you choose.</p>"
+                        },
+                        {
+                            "question": "Is it compatible with my smart home system?",
+                            "answer": "<p>Compatibility depends on the protocol the motor supports. Specify the system you use when you order; the suitable remote and motor option are decided together.</p>"
+                        },
+                        {
+                            "question": "Can a motorized blind be made in every size?",
+                            "answer": "<p>The motorized mechanism has a minimum width limit. The order wizard shows whether this option is suitable for your measurements.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Motorisiertes Plissee",
+            "slug": "motorisiertes-plissee",
+            "summary": "Bei der motorisierten Option öffnet und schließt sich das Plissee per Fernbedienung oder App; Schnur und Kette entfallen. Sie eignet sich für hohe Scheiben.",
+            "meta_title": "Motorisiertes Plissee: System mit Fernbedienung",
+            "meta_description": "Ein motorisiertes Plissee öffnet und schließt per Fernbedienung oder Smartphone, ohne Schnur und Kette. Stromoptionen, Schritte für die Montage und Hinweise.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist ein motorisiertes Plissee?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei der motorisierten Option übernimmt ein Motor das Öffnen und Schließen des Plissees anstelle von Schnur oder Kette. Sie bringen das Plissee per Fernbedienung und bei geeigneten Systemen per Smartphone-App in die gewünschte Position.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die motorisierte Option ist eine der Mechanik-Optionen; sie wird zusammen mit den Optionen Kettenzug und ohne Schnur bei der Bestellung ausgewählt. Beim motorisierten Mechanismus werden auch die Optionen für die Bedienung im selben Schritt festgelegt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da der Mechanismus ohne Schnur arbeitet, lässt sich das Plissee auch an schwer erreichbaren Stellen bequem bedienen. Die Stromversorgung kann per Akku oder Netzanschluss gewählt werden; welche geeignet ist, hängt von der Elektroinstallation des Raums und Ihren Nutzungsgewohnheiten ab. Bei Akku-Modellen müssen keine Kabel verlegt werden.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann wird sie gewählt?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Hohe Scheiben und Deckenfenster, die Sie mit der Hand nicht erreichen",
+                        "Kinderzimmer und Haushalte, in denen keine herabhängende Schnur oder Kette gewünscht ist",
+                        "Wenn Sie mehrere Plissees gemeinsam steuern möchten",
+                        "Wer ein Smart Home einrichtet",
+                        "Nutzer, denen das Bedienen von Hand schwerfällt"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zeitsteuerung und Szenarien lassen sich in dem Umfang einrichten, den die verwendete Fernbedienung und das System unterstützen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "So montieren Sie ein motorisiertes Plissee"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Entscheiden Sie anhand der Elektroinstallation des Raums, ob Sie den Motor mit Akku oder mit Netzanschluss betreiben.",
+                        "Befestigen Sie die Halter, die die Schiene tragen, nach den Schritten der Montage mit Winkeln an Wand oder Rahmen.",
+                        "Setzen Sie die Schiene mit dem Motor auf die Halter; der Motor sitzt in der Schiene.",
+                        "Koppeln Sie die Fernbedienung mit dem Motor und stellen Sie die obere und die untere Endlage ein.",
+                        "Auf Wunsch richten Sie in der App Zeitsteuerung und Szenarien ein."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was zu beachten ist"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Mindestbreite"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der motorisierte Mechanismus hat eine Mindestbreite. Wenn Sie Ihre Maße eingeben, zeigt der Bestellassistent diese Grenze an.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Stromversorgung und Kompatibilität"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Akku-Modellen müssen Sie keine Kabel verlegen; bei Modellen mit Netzanschluss muss die Stromleitung bereitliegen. Für die Kompatibilität mit einem Smart-Home-System geben Sie das verwendete Protokoll bei der Bestellung an.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wenn Sie unsicher sind, helfen Ihnen unsere Kontaktkanäle oder der Besichtigungstermin in den Servicegebieten bei der Wahl der passenden Installation.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Funktioniert ein motorisiertes Plissee bei Stromausfall?",
+                            "answer": "<p>Akku-Modelle sind von einem Ausfall nicht betroffen. Bei Modellen mit Netzanschluss bleibt das Plissee in seiner letzten Position und funktioniert wieder, sobald der Strom zurück ist.</p>"
+                        },
+                        {
+                            "question": "Wie wird der Akku-Motor aufgeladen?",
+                            "answer": "<p>Bei Modellen mit wiederaufladbarem Akku kann der Akku aufgeladen werden, ohne das Plissee abzunehmen. Einzelheiten finden Sie in den Hinweisen zur Nutzung des gewählten Motors.</p>"
+                        },
+                        {
+                            "question": "Ist es mit meinem Smart-Home-System kompatibel?",
+                            "answer": "<p>Die Kompatibilität hängt vom Protokoll ab, das der Motor unterstützt. Geben Sie das verwendete System bei der Bestellung an; passende Fernbedienung und passender Motor werden gemeinsam bestimmt.</p>"
+                        },
+                        {
+                            "question": "Kann ein motorisiertes Plissee in jedem Maß gefertigt werden?",
+                            "answer": "<p>Der motorisierte Mechanismus hat eine Mindestbreite. Der Bestellassistent zeigt anhand Ihres Maßes, ob diese Option geeignet ist.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Gemotoriseerd plisségordijn",
+            "slug": "gemotoriseerd-plissegordijn",
+            "summary": "Bij de motorversie opent en sluit het gordijn met een afstandsbediening of app; koord en ketting zijn niet nodig. Geschikt voor hoge, moeilijk bereikbare ramen.",
+            "meta_title": "Gemotoriseerd plisségordijn: bediening op afstand",
+            "meta_description": "Een gemotoriseerd plisségordijn opent en sluit met afstandsbediening of telefoon, zonder koord of ketting. Voedingsopties, stappen en aandachtspunten.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is een gemotoriseerd plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij de motorversie zorgt een motor voor het openen en sluiten van het gordijn, in plaats van een koord of ketting. U brengt het gordijn met een afstandsbediening, of bij geschikte systemen met een telefoonapp, in de gewenste stand.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De motorversie is een van de mechanismeopties; u kiest haar tijdens het bestellen, samen met de opties met ketting en zonder koord. Bij het gemotoriseerde mechanisme bepaalt u in dezelfde stap ook de bedieningsopties.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat het mechanisme zonder koord werkt, is het gordijn ook op moeilijk bereikbare plekken gemakkelijk te gebruiken. De voeding kunt u op batterijen of op het lichtnet kiezen; welke geschikt is, hangt af van de elektrische installatie van de ruimte en van uw gebruiksgewoonten. Bij modellen op batterijen hoeft u geen kabel te trekken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer kiest u dit type?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Hoge ramen en plafondramen die u niet kunt bereiken",
+                        "Kinderkamers en woningen waar geen hangend koord of ketting gewenst is",
+                        "Wie meerdere gordijnen samen wil bedienen",
+                        "Wie een slimme woning inricht",
+                        "Gebruikers die moeite hebben om het gordijn met de hand te bewegen"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Instellingen voor timers en scenario’s zijn mogelijk voor zover de bediening die u gebruikt en het systeem dat ondersteunen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zo monteert u een gemotoriseerd gordijn"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Bepaal aan de hand van de elektrische installatie van de ruimte of u de motor op batterijen of op het lichtnet gebruikt.",
+                        "Bevestig de beugels die de rail dragen aan de muur of het kozijn volgens de stappen voor montage met beugels.",
+                        "Plaats de gemotoriseerde rail op de beugels; de motor zit in de rail.",
+                        "Koppel de afstandsbediening aan de motor en stel de stopstanden boven en onder in.",
+                        "Stel desgewenst timers en scenario’s in via de app."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waar u op moet letten"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Breedtegrens"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het gemotoriseerde mechanisme heeft een minimale breedte. Zodra u uw maten invoert, toont de bestelwizard deze grens.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Voeding en compatibiliteit"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij modellen op batterijen hoeft u geen kabel te trekken; bij modellen op het lichtnet moet de elektrische aansluiting klaarliggen. Geef voor de compatibiliteit met een slimme woning tijdens het bestellen aan welk protocol u gebruikt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bent u er niet zeker van, dan helpen onze contactkanalen of de afspraak voor opmeten in de servicegebieden u bij het kiezen van de meest geschikte opstelling.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Werkt een gemotoriseerd plisségordijn bij stroomuitval?",
+                            "answer": "<p>Modellen op batterijen worden niet door een storing beïnvloed. Bij modellen op het lichtnet blijft het gordijn in de laatste stand staan en werkt het weer zodra de stroom terugkeert.</p>"
+                        },
+                        {
+                            "question": "Hoe laad ik een motor op batterijen op?",
+                            "answer": "<p>Bij modellen met oplaadbare batterij kan de batterij worden opgeladen zonder het gordijn te verwijderen. De details staan in de gebruiksinformatie van de motor die u kiest.</p>"
+                        },
+                        {
+                            "question": "Is het compatibel met mijn slimme woning?",
+                            "answer": "<p>De compatibiliteit hangt af van het protocol dat de motor ondersteunt. Geef tijdens het bestellen aan welk systeem u gebruikt; de geschikte bediening en motoroptie worden samen bepaald.</p>"
+                        },
+                        {
+                            "question": "Kan een gemotoriseerd gordijn in elke maat worden gemaakt?",
+                            "answer": "<p>Het gemotoriseerde mechanisme heeft een minimale breedte. De bestelwizard laat aan de hand van uw maat zien of deze optie geschikt is.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Store plissé motorisé",
+            "slug": "store-plisse-motorise",
+            "summary": "Avec l’option motorisée, le store s’ouvre et se ferme par télécommande ou application, sans cordon ni chaînette. Idéal pour les vitrages hauts ou difficiles d’accès.",
+            "meta_title": "Store plissé motorisé : système avec télécommande",
+            "meta_description": "Le store plissé motorisé s’ouvre et se ferme par télécommande ou téléphone, sans cordon ni chaînette. Alimentation, étapes de pose et conseils.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce qu’un store plissé motorisé ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Avec l’option motorisée, c’est un moteur, et non un cordon ou une chaînette, qui assure l’ouverture et la fermeture du store. Vous amenez le store à la position souhaitée avec une télécommande ou, sur les systèmes compatibles, avec une application sur téléphone.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>L’option motorisée est l’un des choix de mécanisme : elle se sélectionne lors de la commande, au même titre que les options à chaînette et sans cordon. Pour le mécanisme motorisé, les options de commande se déterminent à la même étape.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le mécanisme fonctionnant sans cordon, le store s’utilise aisément même dans les endroits difficiles d’accès. L’alimentation peut se faire sur piles ou sur secteur : le choix dépend de l’installation électrique de la pièce et de vos habitudes d’usage. Avec les modèles à piles, il n’est pas nécessaire de tirer un câble.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand le choisir ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pour les vitrages hauts hors de portée et les fenêtres de plafond",
+                        "Pour les chambres d’enfants et les logements où l’on ne veut ni cordon ni chaînette pendants",
+                        "Pour ceux qui veulent commander plusieurs stores ensemble",
+                        "Pour ceux qui installent une maison connectée",
+                        "Pour les utilisateurs qui ont du mal à manœuvrer un store à la main"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les réglages de programmation et de scénarios sont possibles dans la mesure où la télécommande que vous utilisez et le système les prennent en charge.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment poser un store motorisé ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Décidez d’utiliser le moteur sur piles ou sur secteur selon l’installation électrique de la pièce.",
+                        "Fixez au mur ou au dormant les consoles qui porteront le rail, en suivant les étapes du montage à consoles.",
+                        "Placez le rail motorisé sur les consoles : le moteur se trouve à l’intérieur du rail.",
+                        "Associez la télécommande au moteur et réglez les positions d’arrêt haute et basse.",
+                        "Si vous le souhaitez, configurez la programmation et les scénarios depuis l’application."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Points d’attention"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Largeur minimale"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le mécanisme motorisé a une largeur minimale. Quand vous saisissez vos mesures, l’assistant de commande affiche cette limite.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Alimentation et compatibilité"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Avec les modèles à piles, il n’est pas nécessaire de tirer un câble. Pour les modèles sur secteur, la ligne électrique doit être prête. Pour la compatibilité avec une maison connectée, indiquez le protocole que vous utilisez lors de la commande.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si vous hésitez, nos moyens de contact ou le rendez-vous de visite dans nos zones de service vous aident à choisir l’installation la plus adaptée.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Un store plissé motorisé fonctionne-t-il en cas de coupure de courant ?",
+                            "answer": "<p>Les modèles à piles ne sont pas touchés par la coupure. Sur les modèles sur secteur, le store reste dans sa dernière position et refonctionne au retour du courant.</p>"
+                        },
+                        {
+                            "question": "Comment recharge-t-on un moteur à piles ?",
+                            "answer": "<p>Sur les modèles à piles rechargeables, la pile peut se recharger sans retirer le store de son emplacement. Les détails figurent dans la notice d’utilisation du moteur choisi.</p>"
+                        },
+                        {
+                            "question": "Est-il compatible avec ma maison connectée ?",
+                            "answer": "<p>La compatibilité dépend du protocole pris en charge par le moteur. Indiquez le système que vous utilisez lors de la commande : la télécommande et le moteur adaptés sont alors déterminés ensemble.</p>"
+                        },
+                        {
+                            "question": "Peut-on fabriquer un store motorisé à toutes les dimensions ?",
+                            "answer": "<p>Le mécanisme motorisé a une largeur minimale. L’assistant de commande indique, selon votre mesure, si cette option est possible.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

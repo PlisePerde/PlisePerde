@@ -1,0 +1,466 @@
+{
+    "category": "duz-plise-perde",
+    "kind": "catalog",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Katalog",
+            "slug": "plise-perde-katalog",
+            "summary": "Plise perde nedir, kime uygundur ve nasıl seçilir? Kumaş ve ışık seçeneklerini, kontrol şekillerini bu sayfada bulabilirsiniz.",
+            "meta_title": "Plise Perde Katalog: Seçim Rehberi",
+            "meta_description": "Harmonika katlamalı plise perdenin nasıl çalıştığını, kumaş ve ışık seçeneklerini ve doğru seçim için dikkat edilecekleri öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde, harmonika gibi katlanan tek katmanlı bir kumaştan oluşur. Açıldığında pencereyi düzgün biçimde örter, toplandığında ise az yer kaplar. Bu yüzden camı çerçevesiyle birlikte öne çıkarmak isteyen mekânlara uygundur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Üst-alt çift yönlü kontrol sayesinde perdeyi hem yukarıdan hem aşağıdan açabilirsiniz. Böylece gizliliği korurken gün ışığından da yararlanırsınız. Cam kanadına delmeden montaj edilebilen, kablosuz yay gergili sistemler de vardır. Cam balkon ve eğimli, üçgen, trapez, yuvarlak gibi şekilli camlar için özel ölçüyle üretim yapılır.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel üretildiği için ölçüyü sipariş sırasında kendiniz girersiniz; ölçü rehberi sitede vardır ve hizmet bölgelerinde keşif randevusu ücretsizdir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kumaş ve Işık Seçenekleri"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tül: Gün ışığını yumuşatarak içeri alır, dışarıdan görünürlüğü azaltır.",
+                        "Güneşlik: Yoğun güneş ışığını ve parlaklığı keser; ofisler ve güneş alan mekânlar için uygundur.",
+                        "Yarı karartma: Yaşam alanlarında gizlilik ile aydınlık arasında denge kurar.",
+                        "Blackout: Işığı büyük ölçüde keser; yatak odaları ve sunum odaları için uygundur.",
+                        "Honeycomb kumaş: Petek hücreli yapısı ısı ve ses yalıtımına yardımcı olabilir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Doğru Seçimi Yapmak İçin"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Perde hangi odada kullanılacak? Oturma odası, yatak odası ve mutfak farklı ihtiyaçlar doğurur.",
+                        "Ne kadar ışık istiyorsunuz? Gün ışığını mı yumuşatmak, yoksa tam karanlık mı sağlamak istiyorsunuz?",
+                        "Yalıtım beklentiniz var mı? Varsa honeycomb kumaş seçeneğine bakabilirsiniz.",
+                        "Nasıl kontrol etmek istersiniz? Zincirli, ipsiz ve motorlu mekanizmalar sunulur; motorlu seçenekte kumanda tercihi sipariş sırasında yapılır."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Rengi Nasıl Karar Verirsiniz?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ekran renkleri, bulunduğunuz mekânın ışığına göre farklı görünebilir. Kumaş numunesi isteyerek rengi kendi ışığınızda görebilirsiniz. Numune istemek, sipariş vermenizi gerektirmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Plise perde hangi mekânlara uygundur?",
+                            "answer": "<p>Salon, yatak odası, mutfak, çalışma odası ve ofis gibi pek çok mekânda kullanılabilir. Kumaş seçimini odanın ışık ihtiyacına göre yapmanız yeterlidir.</p>"
+                        },
+                        {
+                            "question": "Cam kanadına delmeden montaj mümkün mü?",
+                            "answer": "<p>Evet, klemmfix adı verilen yöntemle cam kanadına delmeden montaj yapılabilir. Bu seçenek, çerçevesine delik açmak istemeyenler için uygundur.</p>"
+                        },
+                        {
+                            "question": "Şekilli camlara plise perde yapılır mı?",
+                            "answer": "<p>Evet. Eğimli, üçgen, trapez, yuvarlak camlar ve cam balkonlar için özel ölçüyle üretim yapılır.</p>"
+                        },
+                        {
+                            "question": "Kumaş numunesi nasıl istenir?",
+                            "answer": "<p>Numuneyi sepete ekleyerek istersiniz. Numune istemek, sipariş vermenizi gerektirmez.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Catalogue",
+            "slug": "pleated-blind-catalogue",
+            "summary": "What is a pleated blind, who is it for and how do you choose one? Find fabric, light and control options on this page.",
+            "meta_title": "Pleated Blind Catalog: Buying Guide",
+            "meta_description": "Learn how accordion-fold pleated blinds work, what fabric and light options exist, and what to keep in mind when choosing the right one.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is a Pleated Blind?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pleated blind is made of a single layer of fabric that folds like an accordion. When open, it covers the window neatly; when gathered, it takes up little space. That makes it a good fit for spaces where you want the glass and its frame to stand out.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>With top-down bottom-up control, you can open the blind from above as well as from below. That way you keep your privacy and still enjoy daylight. There are also cordless tension-spring systems that can be installed without drilling into the window sash. Custom sizing is available for glass balconies and for shaped glass such as angled, triangular, trapezoid and round windows.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because every blind is made to measure, you enter the size yourself when you order; a measuring guide is available on the site, and the survey appointment is free in our service areas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fabric and Light Options"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Sheer: Lets in soft daylight and reduces visibility from the outside.",
+                        "Sunscreen: Cuts intense sunlight and glare; suitable for offices and sunny spaces.",
+                        "Light filtering: Balances privacy and brightness in living areas.",
+                        "Blackout: Blocks most of the light; suitable for bedrooms and presentation rooms.",
+                        "Honeycomb fabric: Its cellular structure can help with heat and sound insulation."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choosing the Right One"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Which room will the blind be used in? A living room, a bedroom and a kitchen each have different needs.",
+                        "How much light do you want? Do you want to soften daylight, or get full darkness?",
+                        "Do you have insulation expectations? If so, look at the honeycomb fabric option.",
+                        "How do you want to operate it? Chain, cordless and motorized mechanisms are offered; for the motorized option, you choose the remote control when you order."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Decide on a Color?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Colors on a screen can look different in the light of your own space. By requesting a fabric sample, you can see the color in your own light. Requesting a sample does not obligate you to place an order.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Which spaces are pleated blinds suitable for?",
+                            "answer": "<p>They can be used in many spaces, such as living rooms, bedrooms, kitchens, home offices and offices. You only need to choose the fabric according to the room's light needs.</p>"
+                        },
+                        {
+                            "question": "Is it possible to install without drilling into the window sash?",
+                            "answer": "<p>Yes, with the method called klemmfix, installation is possible without drilling into the window sash. This option suits those who do not want to make holes in the frame.</p>"
+                        },
+                        {
+                            "question": "Can pleated blinds be made for shaped windows?",
+                            "answer": "<p>Yes. Custom-size production is available for angled, triangular, trapezoid and round windows, as well as glass balconies.</p>"
+                        },
+                        {
+                            "question": "How do I request a fabric sample?",
+                            "answer": "<p>You request a sample by adding it to your cart. Requesting a sample does not obligate you to place an order.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Katalog",
+            "slug": "plissee-katalog",
+            "summary": "Was ist ein Plissee, für wen eignet es sich und wie wählen Sie es aus? Stoff-, Licht- und Bedienoptionen finden Sie auf dieser Seite.",
+            "meta_title": "Plissee-Katalog: Auswahlhilfe",
+            "meta_description": "Erfahren Sie, wie ein Plissee mit Ziehharmonika-Faltung funktioniert, welche Stoff- und Lichtoptionen es gibt und worauf Sie bei der Auswahl achten sollten.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist ein Plissee?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Plissee besteht aus einem einlagigen Stoff, der wie eine Ziehharmonika gefaltet wird. Geöffnet bedeckt es das Fenster gleichmäßig, zusammengeschoben braucht es nur wenig Platz. Deshalb eignet es sich für Räume, in denen das Glas samt Rahmen zur Geltung kommen soll.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dank der beidseitigen Bedienung von oben und unten können Sie das Plissee sowohl von oben als auch von unten öffnen. So wahren Sie die Privatsphäre und nutzen trotzdem das Tageslicht. Es gibt auch kabellose Systeme mit Federspannung, die sich ohne Bohren am Fensterflügel montieren lassen. Für Glasbalkone und Sonderformen wie Schrägen, Dreiecke, Trapeze oder Rundfenster wird nach Sondermaß gefertigt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da die Ware nach Maß gefertigt wird, geben Sie das Maß bei der Bestellung selbst ein; eine Messanleitung finden Sie auf der Website, und in den Servicegebieten ist der Aufmaßtermin kostenlos.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stoff- und Lichtoptionen"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Transparent: Lässt das Tageslicht weich gefiltert herein und verringert die Einsicht von außen.",
+                        "Sonnenschutz: Hält starkes Sonnenlicht und Blendung ab; geeignet für Büros und sonnige Räume.",
+                        "Teilverdunkelnd: Schafft in Wohnräumen ein Gleichgewicht zwischen Privatsphäre und Helligkeit.",
+                        "Verdunkelnd: Hält das Licht weitgehend ab; geeignet für Schlafzimmer und Präsentationsräume.",
+                        "Wabenstoff: Die Wabenstruktur kann die Wärme- und Schalldämmung unterstützen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Für die richtige Wahl"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "In welchem Raum wird das Plissee verwendet? Wohnzimmer, Schlafzimmer und Küche haben unterschiedliche Anforderungen.",
+                        "Wie viel Licht möchten Sie? Soll das Tageslicht weicher werden, oder wünschen Sie völlige Dunkelheit?",
+                        "Haben Sie Erwartungen an die Dämmung? Wenn ja, sehen Sie sich die Wabenstoff-Option an.",
+                        "Wie möchten Sie das Plissee bedienen? Angeboten werden Kettenzug, Systeme ohne Schnur und motorisierte Antriebe; bei der motorisierten Variante wählen Sie die Fernbedienung bei der Bestellung aus."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie entscheiden Sie sich für eine Farbe?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Bildschirmfarben können je nach Licht in Ihren Räumen anders wirken. Mit einem Stoffmuster sehen Sie die Farbe in Ihrem eigenen Licht. Ein Muster anzufordern, verpflichtet Sie nicht zu einer Bestellung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Für welche Räume eignet sich ein Plissee?",
+                            "answer": "<p>Es lässt sich in vielen Räumen einsetzen, etwa in Wohnzimmer, Schlafzimmer, Küche, Arbeitszimmer und Büro. Wählen Sie den Stoff einfach passend zum Lichtbedarf des Raums.</p>"
+                        },
+                        {
+                            "question": "Ist die Montage ohne Bohren am Fensterflügel möglich?",
+                            "answer": "<p>Ja, mit dem sogenannten Klemmfix-Verfahren lässt sich das Plissee ohne Bohren am Fensterflügel montieren. Diese Option eignet sich für alle, die den Rahmen nicht anbohren möchten.</p>"
+                        },
+                        {
+                            "question": "Gibt es Plissees für Sonderformen?",
+                            "answer": "<p>Ja. Für Schrägen, Dreiecke, Trapeze, Rundfenster und Glasbalkone wird nach Sondermaß gefertigt.</p>"
+                        },
+                        {
+                            "question": "Wie fordere ich ein Stoffmuster an?",
+                            "answer": "<p>Sie legen das Muster in den Warenkorb. Ein Muster anzufordern, verpflichtet Sie nicht zu einer Bestellung.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Plisségordijn-catalogus",
+            "slug": "plissegordijn-catalogus",
+            "summary": "Wat is een plisségordijn, voor wie is het geschikt en hoe kiest u? Stof-, licht- en bedieningsopties vindt u op deze pagina.",
+            "meta_title": "Plisségordijn-catalogus: keuzegids",
+            "meta_description": "Lees hoe een plisségordijn met harmonicavouw werkt, welke stof- en lichtopties er zijn en waarop u let om de juiste keuze te maken.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is een plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijn bestaat uit één laag stof die als een harmonica opvouwt. Uitgetrokken bedekt het raam netjes en opgevouwen neemt het weinig ruimte in. Daarom past het goed in ruimtes waar u het glas samen met het kozijn wilt laten uitkomen.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dankzij de bediening van boven en van onder kunt u het gordijn zowel van boven als van onder openen. Zo behoudt u uw privacy en profiteert u toch van daglicht. Er zijn ook koordloze systemen met veerspanning die zonder boren in de raamvleugel te monteren zijn. Voor glazen balkons en vormramen, zoals schuine, driehoekige, trapeziumvormige en ronde ramen, wordt op maat geproduceerd.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat de producten op maat worden gemaakt, voert u de maten zelf in bij het bestellen; de meetgids staat op de site en in de servicegebieden is een gratis afspraak om de maten op te nemen mogelijk.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stof- en lichtopties"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Transparant: laat daglicht zacht binnen en vermindert de inkijk van buitenaf.",
+                        "Zonwerend: houdt fel zonlicht en schittering tegen; geschikt voor kantoren en zonnige ruimtes.",
+                        "Lichtdempend: zorgt in woonruimtes voor een balans tussen privacy en helderheid.",
+                        "Verduisterend: houdt het licht grotendeels tegen; geschikt voor slaapkamers en presentatieruimtes.",
+                        "Honingraatstof: de cellenstructuur kan helpen bij warmte- en geluidsisolatie."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarop let u bij de keuze?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "In welke kamer komt het gordijn? Een woonkamer, slaapkamer en keuken stellen elk andere eisen.",
+                        "Hoeveel licht wilt u? Wilt u het daglicht verzachten of juist volledige duisternis?",
+                        "Verwacht u isolatie? Zo ja, kijk dan naar de honingraatstof.",
+                        "Hoe wilt u het gordijn bedienen? Er zijn bediening met ketting, zonder koord en motorisch; bij de motorische optie kiest u de afstandsbediening tijdens het bestellen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe bepaalt u de kleur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Schermkleuren kunnen er anders uitzien, afhankelijk van het licht in uw ruimte. Met een stofstaal ziet u de kleur in uw eigen licht. Een staal aanvragen betekent niet dat u iets hoeft te bestellen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Voor welke ruimtes is een plisségordijn geschikt?",
+                            "answer": "<p>Het is te gebruiken in onder meer de woonkamer, slaapkamer, keuken, werkkamer en het kantoor. U hoeft de stof alleen af te stemmen op de lichtbehoefte van de ruimte.</p>"
+                        },
+                        {
+                            "question": "Is montage zonder boren in de raamvleugel mogelijk?",
+                            "answer": "<p>Ja, met de zogeheten klemmfix-methode kunt u zonder te boren in de raamvleugel monteren. Deze optie is geschikt voor wie geen gaten in het kozijn wil maken.</p>"
+                        },
+                        {
+                            "question": "Is een plisségordijn ook mogelijk voor vormramen?",
+                            "answer": "<p>Ja. Voor schuine, driehoekige, trapeziumvormige en ronde ramen en voor glazen balkons wordt op maat geproduceerd.</p>"
+                        },
+                        {
+                            "question": "Hoe vraagt u een stofstaal aan?",
+                            "answer": "<p>U voegt het staal aan de winkelwagen toe. Een staal aanvragen betekent niet dat u iets hoeft te bestellen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Catalogue de stores plissés",
+            "slug": "catalogue-de-stores-plisses",
+            "summary": "Qu’est-ce qu’un store plissé, à qui s’adresse-t-il et comment le choisir ? Tissus, lumière et commandes sont présentés sur cette page.",
+            "meta_title": "Catalogue de stores plissés : guide de choix",
+            "meta_description": "Découvrez le fonctionnement du store plissé en accordéon, les tissus et options de lumière, ainsi que les points à vérifier pour bien choisir.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce qu’un store plissé ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le store plissé se compose d’un tissu à une seule couche, plié en accordéon. Déployé, il couvre la fenêtre de façon régulière, replié, il occupe très peu de place. Il convient donc aux pièces où l’on souhaite mettre en valeur la vitre avec son cadre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Grâce à la commande haut-bas à double sens, vous pouvez ouvrir le store aussi bien par le haut que par le bas. Vous préservez ainsi votre intimité tout en profitant de la lumière du jour. Il existe aussi des systèmes sans cordon, à ressort tendu, qui se posent sans percer l’ouvrant. Pour les verrières de balcon et les vitrages de forme (inclinés, triangulaires, trapézoïdaux, ronds), la fabrication se fait sur mesure.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sur mesure, vos dimensions se saisissent vous-même à la commande. Le guide de mesure est disponible sur le site, et la visite de relevé est gratuite dans les zones de service.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Tissus et options de lumière"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Voile : laisse entrer la lumière du jour en l’adoucissant et réduit la visibilité depuis l’extérieur.",
+                        "Pare-soleil : atténue la lumière vive et l’éblouissement, adapté aux bureaux et aux pièces ensoleillées.",
+                        "Mi-occultant : trouve un équilibre entre intimité et luminosité dans les pièces de vie.",
+                        "Occultant : coupe l’essentiel de la lumière, adapté aux chambres et aux salles de présentation.",
+                        "Tissu nid d’abeille : sa structure alvéolée peut contribuer à l’isolation thermique et phonique."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pour bien choisir"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Dans quelle pièce le store sera-t-il utilisé ? Salon, chambre et cuisine ont des besoins différents.",
+                        "Quelle quantité de lumière souhaitez-vous ? Adoucir la lumière du jour ou obtenir une obscurité totale ?",
+                        "Avez-vous des attentes en matière d’isolation ? Si oui, vous pouvez regarder le tissu nid d’abeille.",
+                        "Comment souhaitez-vous le manœuvrer ? Des mécanismes à chaînette, sans cordon et motorisés sont proposés, pour la motorisation, le choix de la télécommande se fait à la commande."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment choisir la couleur ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les couleurs à l’écran peuvent paraître différentes selon la lumière de votre pièce. En demandant un échantillon de tissu, vous voyez la couleur sous votre propre lumière. Demander un échantillon n’oblige pas à passer commande.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "À quelles pièces le store plissé convient-il ?",
+                            "answer": "<p>Il peut s’utiliser dans de nombreuses pièces : salon, chambre, cuisine, bureau à domicile et locaux professionnels. Il suffit de choisir le tissu selon les besoins de lumière de la pièce.</p>"
+                        },
+                        {
+                            "question": "Peut-on le poser sans percer l’ouvrant ?",
+                            "answer": "<p>Oui, la méthode appelée klemmfix permet une pose sans percer l’ouvrant. Cette option convient à ceux qui ne veulent pas percer leur cadre.</p>"
+                        },
+                        {
+                            "question": "Fait-on des stores plissés pour les vitrages de forme ?",
+                            "answer": "<p>Oui. Pour les vitrages inclinés, triangulaires, trapézoïdaux ou ronds, ainsi que pour les verrières de balcon, la fabrication se fait sur mesure.</p>"
+                        },
+                        {
+                            "question": "Comment demander un échantillon de tissu ?",
+                            "answer": "<p>Vous l’ajoutez au panier pour le demander. Demander un échantillon n’oblige pas à passer commande.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

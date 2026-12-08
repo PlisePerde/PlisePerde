@@ -1,0 +1,29 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * Full-page cache for visitors without a session identity (CRW-16, CRW-17, ONB-05…ONB-10; docs/02-architecture/caching-performance.md section 4).
+ */
+return [
+    'enabled' => filter_var(env('PAGE_CACHE_ENABLED', true), FILTER_VALIDATE_BOOLEAN),
+
+    // Safety net only: content changes orphan entries earlier by bumping a cache version.
+    'ttl_seconds' => 86400,
+
+    // Route names (Str::is patterns) whose guest HTML may be cached. Cart, checkout, order, search, account and every POST stay out (ONB-07).
+    'routes' => ['home', 'home.locale', 'content', 'legal.*', 'blog', 'blog.*', 'store.reviews', 'store.reviews.*'],
+
+    // Cache version groups a key embeds; bumping any one of them orphans every page (ONB-08).
+    'version_groups' => ['page', 'listing', 'locales', 'menu', 'price'],
+
+    // Tracking parameters that never change the page and never reach the key. Besides these, only the page number and the sort order of the
+    // page's language may be in a cached address (PageCacheQuery); any other name bypasses the cache.
+    'ignored_query' => ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid'],
+
+    // Response headers kept with the body; everything else (cookies, CSP nonce header) is rebuilt per request.
+    'stored_headers' => ['Content-Type', 'Content-Language', 'Link', 'X-Robots-Tag'],
+
+    // Stand-ins written into stored HTML for the two per-request values, replaced again when a copy is served (CRW-17).
+    'placeholders' => ['nonce' => '%%page-cache-nonce%%', 'csrf' => '%%page-cache-csrf%%'],
+];

@@ -1,0 +1,471 @@
+{
+ "kind": "usage_area",
+ "group": "geometric",
+ "locales": {
+  "tr": {
+   "title": "Tavan Penceresi Plise Perde",
+   "slug": "tavan-penceresi-plise-perde",
+   "summary": "Tavan penceresinde güneş tepeden gelir ve cama ulaşmak zordur; kanatla birlikte hareket eden, motorlu seçenekli plise perde ışığı yönetmeye yardım eder.",
+   "meta_title": "Tavan Penceresi Plise Perde | Parlama ve Isı",
+   "meta_description": "Tavan penceresi ve skylight camları için ölçüye özel plise perde: tepeden gelen güneşi yönetir, yüksek camlar için motorlu seçenek, delmeden montaj.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tavan Penceresinde Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tavan penceresinde ışık doğrudan yukarıdan gelir; öğle saatlerinde parlama ve ısı belirginleşir. Cam çoğu zaman yüksekte olduğu için perdeyi takmak, açmak ve kapatmak da ayrı bir iş olur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bu camdan giren ışık gün boyu yön değiştirir: sabah yumuşak, öğle sert, akşam alçak gelir. Plise perdeyi kademeli ayarlayabildiğiniz için saate göre kısmen kapatabilir, diğer saatlerde tamamen açık bırakabilirsiniz. Perde kanada monte edilip kanatla birlikte hareket ettiğinden camın eğimi ya da yatay konumu düzeni bozmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tavan Penceresi İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Parlama ve Isı İçin Yarı Karartma"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yukarıdan gelen ışığı yumuşatmak için gün ışığı ya da yarı karartma kumaşı uygundur. Çalışma köşesi ya da ekran karşısındaki kullanımda yarı karartma çoğu zaman yeterli ve dengelidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yatak Odası İçin Blackout"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tavan penceresi yatak odasındaysa sabah ışığı yatağa doğrudan düşer. Tam karartma (blackout) kumaş bu ışığı belirgin biçimde keser.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Isıya Karşı Petek Kumaş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Petek (hücresel) kumaş camla oda arasında hava katmanı oluşturur ve yalıtıma yardımcı olur. Tavan camında yazın içeri giren ısıyı azaltmaya katkı sağlayabilir; kesin bir tasarruf oranı verilmez.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tavan Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tavan penceresine ulaşmak zor olduğu için ölçüyü yanınızda bir yardımcıyla alın. Motorlu ve uzaktan kumandalı seçenek yükseğe uzanma ihtiyacını ortadan kaldırır; kablosuz yapıda sarkan ip de yoktur. Delmeden (klemmfix) montaj ve çift cam arası montaj seçenekleri bulunur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Camın çerçevesinde iç pervaz ya da havalandırma kolu gibi parçalar olabilir; perdeyi bunlara değmeyecek biçimde ölçün. Pencere açılır tipteyse kanat açıkken de perdenin yerinde kalmasını istiyorsanız bunu ölçü aşamasında belirtin. Cam dikdörtgen değilse, üçgen, trapez ya da yuvarlak biçimde de olsa ölçü cama göre alınır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Tavan penceresinde perde sarkar mı?",
+       "answer": "<p>Perde cam kanadına monte edilir ve kanatla birlikte hareket eder. Doğru ölçü ve montajla kumaş cama yakın durur.</p>"
+      },
+      {
+       "question": "Yüksekteki tavan camını perde için nasıl yönetirim?",
+       "answer": "<p>Motorlu ve uzaktan kumandalı seçenekle perde yerden açılıp kapatılır. Birden çok cam grup kontrolüyle de yönetilebilir.</p>"
+      },
+      {
+       "question": "Tavan penceresi yatak odasında karartma sağlar mı?",
+       "answer": "<p>Blackout kumaş sabah ışığını belirgin biçimde keser.</p>"
+      },
+      {
+       "question": "Delik açmadan takılabilir mi?",
+       "answer": "<p>Evet. Delmeden (klemmfix) montaj seçeneği vardır ve perde cam kanadına takılır.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Skylight",
+   "slug": "pleated-blind-for-skylight",
+   "summary": "On a skylight, the sun comes from overhead and the glass is hard to reach. A pleated blind that moves with the sash, with a motorized option, helps you manage the light.",
+   "meta_title": "Pleated Blind for Skylight | Glare and Heat Control",
+   "meta_description": "Made-to-measure pleated blinds for skylights and roof windows: they manage overhead sun, with a motorized option for high windows and no-drill installation.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Skylight?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a skylight, light comes straight from above; glare and heat become pronounced around midday. Because the glass is often set high, installing the blind and opening and closing it is a separate job of its own.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The light that comes through this glass changes direction all day: soft in the morning, harsh at noon, low in the evening. Because you can adjust a pleated blind in steps, you can partly close it according to the hour and leave it fully open at other times. Since the blind mounts on the sash and moves with it, the slope or horizontal position of the glass does not upset the arrangement.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Skylight?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Room-Darkening Fabric for Glare and Heat"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>To soften light coming from above, light-filtering or room-darkening fabric is a good choice. For a work corner or use in front of a screen, room-darkening fabric is often enough and well balanced.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout for the Bedroom"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If the skylight is in the bedroom, morning light falls directly on the bed. Blackout fabric cuts this light noticeably.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Honeycomb Fabric Against Heat"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honeycomb (cellular) fabric creates an air layer between the glass and the room and helps with insulation. On a skylight, it can help reduce the heat coming in during summer; no specific savings rate is given.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Skylights"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because a skylight is hard to reach, take the measurement with a helper at your side. The motorized, remote-controlled option removes the need to reach up high, and in the cordless design there is no hanging cord either. There are no-drill (clip-fix) installation and mounting between double glazing options.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The window frame may have parts such as an inner sill or a ventilation handle; measure so that the blind does not touch them. If the window is the opening type and you want the blind to stay in place when the sash is open, mention this at the measuring stage. If the glass is not rectangular, whether triangular, trapezoid or round, the measurement is taken from the glass.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does the blind sag on a skylight?",
+       "answer": "<p>The blind mounts on the window sash and moves with it. With correct measuring and installation, the fabric stays close to the glass.</p>"
+      },
+      {
+       "question": "How do I operate a blind on a high skylight?",
+       "answer": "<p>With the motorized, remote-controlled option, the blind is opened and closed from the floor. Several windows can also be managed with group control.</p>"
+      },
+      {
+       "question": "Does a skylight in the bedroom provide darkening?",
+       "answer": "<p>Blackout fabric cuts the morning light noticeably.</p>"
+      },
+      {
+       "question": "Can it be installed without drilling holes?",
+       "answer": "<p>Yes. There is a no-drill (clip-fix) installation option, and the blind mounts on the window sash.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Dachfenster",
+   "slug": "plissee-fuer-dachfenster",
+   "summary": "Am Dachfenster fällt die Sonne von oben ein, und das Glas ist schwer erreichbar; ein mit dem Flügel bewegtes, auch motorisiertes Plissee lenkt das Licht.",
+   "meta_title": "Plissee fürs Dachfenster | Blendung und Hitze",
+   "meta_description": "Plissee nach Maß für Dachfenster und Oberlichter: lenkt die Sonne von oben, motorisierte Variante für hohe Fenster, Montage ohne Bohren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee am Dachfenster geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am Dachfenster fällt das Licht direkt von oben ein; zur Mittagszeit machen sich Blendung und Hitze bemerkbar. Da das Glas meist hoch sitzt, sind auch Anbringen, Öffnen und Schließen des Plissees eine Aufgabe für sich.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Licht, das durch dieses Fenster kommt, wechselt im Tagesverlauf die Richtung: morgens ist es weich, mittags hart, abends flach. Da sich das Plissee stufenweise einstellen lässt, können Sie es je nach Uhrzeit teilweise schließen und zu anderen Zeiten ganz offen lassen. Da es am Flügel befestigt ist und sich mit dem Flügel bewegt, stört die Neigung oder die waagerechte Lage des Fensters die Anordnung nicht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Dachfenster?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Verdunkelung (Dimout) gegen Blendung und Hitze"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Um das Licht von oben zu mildern, eignet sich ein Tageslichtgewebe oder ein Gewebe mit Verdunkelung (Dimout). An einer Arbeitsecke oder vor einem Bildschirm ist Verdunkelung (Dimout) meist ausreichend und ausgewogen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout fürs Schlafzimmer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Befindet sich das Dachfenster im Schlafzimmer, fällt das Morgenlicht direkt aufs Bett. Ein Blackout-Gewebe mit vollständiger Verdunkelung hält dieses Licht deutlich ab.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wabenstoff gegen Hitze"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wabenstoff bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung. Am Dachfenster kann er dazu beitragen, die im Sommer einströmende Wärme zu verringern; eine bestimmte Ersparnis wird nicht genannt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Dachfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da ein Dachfenster schwer zu erreichen ist, nehmen Sie das Maß mit einer Hilfsperson. Die motorisierte Variante mit Fernbedienung macht das Hochreichen überflüssig; beim kabellosen System gibt es auch keine herabhängende Schnur. Es gibt die Montage ohne Bohren (Klemmfix) und die Montage zwischen den Scheiben.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am Rahmen des Fensters können Teile wie innere Laibung oder Lüftungsgriff sitzen; messen Sie so, dass das Plissee sie nicht berührt. Soll das Plissee bei einem zu öffnenden Fenster auch bei geöffnetem Flügel an seinem Platz bleiben, geben Sie das beim Aufmaß an. Ist das Fenster nicht rechteckig, sondern dreieckig, trapezförmig oder rund, wird das Maß am Fenster selbst genommen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Hängt das Plissee am Dachfenster durch?",
+       "answer": "<p>Das Plissee wird am Fensterflügel befestigt und bewegt sich mit dem Flügel. Bei richtigem Aufmaß und richtiger Montage liegt das Gewebe dicht am Glas.</p>"
+      },
+      {
+       "question": "Wie bediene ich das Plissee an einem hoch gelegenen Dachfenster?",
+       "answer": "<p>Mit der motorisierten Variante mit Fernbedienung öffnen und schließen Sie das Plissee vom Boden aus. Mehrere Fenster lassen sich auch als Gruppe steuern.</p>"
+      },
+      {
+       "question": "Verdunkelt es ein Dachfenster im Schlafzimmer?",
+       "answer": "<p>Ein Blackout-Gewebe hält das Morgenlicht deutlich ab.</p>"
+      },
+      {
+       "question": "Lässt es sich anbringen, ohne zu bohren?",
+       "answer": "<p>Ja. Es gibt die Montage ohne Bohren (Klemmfix); das Plissee wird am Fensterflügel befestigt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour fenêtre de toit",
+   "slug": "store-plisse-pour-fenetre-de-toit",
+   "summary": "Sur une fenêtre de toit, le soleil tombe d’en haut et la vitre est difficile d’accès. Le store plissé qui suit l’ouvrant, avec option motorisée, aide à gérer la lumière.",
+   "meta_title": "Store plissé fenêtre de toit | Éblouissement et chaleur",
+   "meta_description": "Store plissé sur mesure pour fenêtres de toit et verrières : il gère le soleil zénithal, option motorisée pour les vitres hautes, montage sans perçage.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une fenêtre de toit ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une fenêtre de toit, la lumière arrive directement d’en haut : à midi, l’éblouissement et la chaleur se font nettement sentir. La vitre étant souvent haute, poser, ouvrir et fermer le store devient aussi un travail à part.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La lumière entrant par cette vitre change de direction tout au long de la journée : douce le matin, dure à midi, rasante le soir. Comme le store plissé se règle par paliers, vous pouvez le fermer en partie selon l’heure et le laisser entièrement ouvert aux autres moments. Le store étant fixé sur l’ouvrant et suivant son mouvement, l’inclinaison de la vitre ou sa position horizontale ne perturbe pas son fonctionnement.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une fenêtre de toit ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Semi-occultant contre l’éblouissement et la chaleur"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour adoucir la lumière venue d’en haut, un tissu tamisant ou semi-occultant convient. Pour un coin de travail ou face à un écran, le semi-occultant est le plus souvent suffisant et équilibré.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout pour la chambre"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si la fenêtre de toit se trouve dans une chambre, la lumière du matin tombe directement sur le lit. Un tissu blackout coupe nettement cette lumière.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tissu nid d’abeille contre la chaleur"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu nid d’abeille (alvéolaire) crée une couche d’air entre la vitre et la pièce et contribue à l’isolation. Sur une vitre de toit, il peut aider à réduire la chaleur qui entre en été, sans promettre de taux d’économie précis.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de toit"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’accès à la fenêtre de toit étant difficile, prenez la mesure avec quelqu’un pour vous aider. L’option motorisée et télécommandée supprime le besoin de se hisser, et le système sans fil n’a aucun cordon pendant. Le montage sans perçage (Klemmfix) et le montage entre double vitrage sont possibles.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le cadre de la vitre peut comporter des pièces comme un habillage intérieur ou une poignée d’aération : mesurez de façon que le store ne les touche pas. Si la fenêtre est ouvrante et que vous voulez que le store reste en place ouvrant ouvert, précisez-le lors de la prise de mesures. Si la vitre n’est pas rectangulaire, triangulaire, trapézoïdale ou ronde, la mesure se prend d’après la vitre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Le store pend-il sur une fenêtre de toit ?",
+       "answer": "<p>Le store se fixe sur l’ouvrant et suit son mouvement. Avec une mesure et une pose correctes, le tissu reste près de la vitre.</p>"
+      },
+      {
+       "question": "Comment commander le store d’une verrière en hauteur ?",
+       "answer": "<p>Avec l’option motorisée et télécommandée, le store s’ouvre et se ferme depuis le sol. Plusieurs vitres peuvent aussi se commander par groupe.</p>"
+      },
+      {
+       "question": "Obscurcit-il une fenêtre de toit dans une chambre ?",
+       "answer": "<p>Un tissu blackout coupe nettement la lumière du matin.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer ?",
+       "answer": "<p>Oui. Le montage sans perçage (Klemmfix) existe et le store se fixe sur l’ouvrant.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Dakraam",
+   "slug": "plissegordijn-voor-dakraam",
+   "summary": "Bij een dakraam valt de zon van boven in en is het glas moeilijk bereikbaar. Een plisségordijn dat met de vleugel meebeweegt, ook gemotoriseerd, regelt het licht.",
+   "meta_title": "Plisségordijn voor dakraam | Schittering en warmte",
+   "meta_description": "Plisségordijn op maat voor dakramen en lichtkoepels: regelt de zon van boven, motoruitvoering voor hoge ramen en montage zonder boren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een dakraam?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een dakraam valt het licht rechtstreeks van boven binnen; rond het middaguur worden schittering en warmte merkbaar. Omdat het glas vaak hoog zit, is het ophangen, openen en sluiten van een gordijn een karwei op zich.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het licht dat door dit raam binnenkomt, verandert de hele dag van richting: 's ochtends zacht, 's middags fel, 's avonds laag. Omdat u een plisségordijn stapsgewijs kunt afstellen, kunt u het op bepaalde uren gedeeltelijk sluiten en op andere uren helemaal open laten. Omdat het gordijn op de vleugel wordt gemonteerd en met de vleugel meebeweegt, verstoort de helling of de horizontale stand van het raam de opzet niet.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een dakraam?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Verduisterende stof tegen schittering en warmte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Om het licht van boven te verzachten, zijn lichtfilterende of verduisterende stof (dimout) geschikt. Bij een werkhoek of voor een scherm is verduisterende stof (dimout) meestal voldoende en evenwichtig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blackout voor de slaapkamer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Zit het dakraam in een slaapkamer, dan valt het ochtendlicht direct op het bed. Blackout-stof houdt dit licht merkbaar tegen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Honingraatstof tegen warmte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honingraatstof (cellenstructuur) vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie. Bij een dakraam kan het bijdragen aan het verminderen van de warmte die in de zomer binnenkomt; een precies besparingspercentage wordt niet gegeven.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor dakramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat een dakraam moeilijk bereikbaar is, neemt u de maat op met iemand die u helpt. De gemotoriseerde uitvoering met afstandsbediening maakt reiken naar boven overbodig; bij het koordloze systeem is er ook geen hangend koord. Er zijn opties voor montage zonder boren (klemmfix) en voor montage tussen dubbel glas.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In het kozijn van het raam kunnen onderdelen zitten, zoals een binnenlijst of een ventilatiegreep; meet zo op dat het gordijn deze niet raakt. Is het een opendraaiend raam en wilt u dat het gordijn ook bij geopende vleugel op zijn plek blijft, geef dat dan in de meetfase aan. Is het raam niet rechthoekig, maar driehoekig, trapeziumvormig of rond, dan wordt de maat op het raam afgestemd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Gaat het gordijn bij een dakraam hangen?",
+       "answer": "<p>Het gordijn wordt op de raamvleugel gemonteerd en beweegt met de vleugel mee. Met de juiste maat en montage blijft de stof dicht bij het glas.</p>"
+      },
+      {
+       "question": "Hoe bedien ik een hooggelegen dakraam?",
+       "answer": "<p>Met de gemotoriseerde uitvoering met afstandsbediening gaat het gordijn vanaf de vloer open en dicht. Meerdere ramen kunnen ook via groepsbediening worden aangestuurd.</p>"
+      },
+      {
+       "question": "Zorgt het in een slaapkamer met dakraam voor verduistering?",
+       "answer": "<p>Blackout-stof houdt het ochtendlicht merkbaar tegen.</p>"
+      },
+      {
+       "question": "Kan het zonder te boren worden bevestigd?",
+       "answer": "<p>Ja. Er is een montageoptie zonder boren (klemmfix) en het gordijn wordt op de raamvleugel bevestigd.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

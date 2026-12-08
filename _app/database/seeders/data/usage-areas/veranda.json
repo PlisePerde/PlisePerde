@@ -1,0 +1,531 @@
+{
+ "kind": "usage_area",
+ "group": "special_space",
+ "locales": {
+  "tr": {
+   "title": "Veranda Plise Perde",
+   "slug": "veranda-plise-perde",
+   "summary": "Kapalı verandada güneşin yönü gün içinde değişir. Plise perde kanat bazında çalışarak yalnız ışık alan bölümü kapatır.",
+   "meta_title": "Veranda Plise Perde | Kademeli Güneş Kontrolü",
+   "meta_description": "Camla kapatılmış veranda ve teraslarda güneş parlamasını kesen, akşam mahremiyeti sağlayan ölçüye özel plise perde.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Verandada Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Camla kapatılmış veranda güneşi seven bir mekândır ama yazın bunaltıcı olabilir. Sabah doğu, akşamüstü batı cephesi ışık alır; her saatte farklı bir camı kapatmanız gerekir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde kanat bazında çalıştığı için <strong>yalnız güneş alan bölüm</strong> kapatılır, diğer camlar manzaraya açık kalır. Veranda camları çoğu zaman yerden tavana uzanır; yüksek bölümler için motorlu seçenek uygundur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kapalı veranda salonun uzantısı gibi kullanılıyorsa iç mekânla aynı kumaş ailesini seçmek bütünlük sağlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veranda İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gündüz Işığı ve Parlama"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gün ışığı ya da screen kumaş parlamayı keserken dış görünümü korur. Yarı karartma kumaş masa ve oturma grubu üzerinde daha belirgin bir gölge verir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Öğleden sonra batı cephesinde parlama yoğundur. Yalnız o camlarda daha koyu kumaş seçip diğer camlarda açık kumaşla manzarayı koruyabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sıcak ve Soğuk Mevsim"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Petek yapılı kumaş cam ile oda arasında hava katmanı oluşturarak yalıtıma yardımcı olur. Yazın güneş alan camlarda perdeyi kapalı, kışın açık tutmak konforu dengeler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Akşam Mahremiyeti"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üstten ve alttan açılan modelde alt bölüm kapalı kalır, üstten ışık girer. İçeride aydınlatma yandığında dışarıdan görünürlük artar; alt bölümü kapalı perde akşam oturmaları için pratik bir çözümdür.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veranda Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Veranda camları çoğunlukla yüksek ve geniştir. Ölçü alırken sağlam bir merdiven kullanın ve üst köşelerde ölçüyü ikinci kez kontrol edin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Geniş cam kanatlarının her birine ayrı perde takılır; montaj delmeden cam kanadına yapılır. Kayar ya da katlanır camlarda kanat açılırken perdeye çarpmaması için kanadın nasıl açıldığını sipariş sırasında belirtin. Eğimli ya da tavana uzanan camlara özel ölçüyle uygulama yapılır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kapalı verandada kullanılır mı?",
+       "answer": "<p>Evet. Camla kapatılmış veranda ve terasta cam kanadına takılarak kullanılır.</p>"
+      },
+      {
+       "question": "Açık ve yarı açık verandada kullanılabilir mi?",
+       "answer": "<p>Plise perde iç mekânda, cam arkasında kullanılmak üzere tasarlanmıştır. Cam bulunmayan açık alanlar için uygun değildir.</p>"
+      },
+      {
+       "question": "Yaz sıcağında yardımcı olur mu?",
+       "answer": "<p>Güneş alan camları kapatarak parlamayı ve ısınmayı azaltır. Petek kumaştaki hava katmanı bu etkiyi destekler.</p>"
+      },
+      {
+       "question": "Kayar camlı sisteme takılır mı?",
+       "answer": "<p>Perde cam kanadına takıldığı için kanadın hareketine göre ölçü alınır. Sipariş sırasında kanadın nasıl açıldığını belirtin.</p>"
+      },
+      {
+       "question": "Birden fazla cam tek kumandayla yönetilir mi?",
+       "answer": "<p>Motorlu ve uzaktan kumandalı seçenekte grup kontrolü kullanılabilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Veranda",
+   "slug": "pleated-blind-for-veranda",
+   "summary": "On an enclosed veranda, the direction of the sun changes through the day. A pleated blind works sash by sash and covers only the section that gets light.",
+   "meta_title": "Pleated Blind for Veranda | Step-by-Step Sun Control",
+   "meta_description": "Made-to-measure pleated blinds for glass-enclosed verandas and terraces that cut sun glare and give evening privacy.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Veranda?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A glass-enclosed veranda is a space that loves the sun, but in summer it can become stifling. The east side takes light in the morning and the west side in the late afternoon; at every hour, a different pane needs to be covered.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because a pleated blind works sash by sash, <strong>only the section that gets the sun</strong> is covered, and the other panes stay open to the view. Veranda glass often runs from floor to ceiling; for the high sections, the motorized option is a good fit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If the enclosed veranda is used as an extension of the living room, choosing the same family of fabric as the interior gives a sense of unity.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Veranda?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Daylight and Glare"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Light-filtering or screen fabric cuts glare while keeping the outside view. Room-darkening fabric casts a more pronounced shadow over the table and seating group.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the afternoon, glare is strong on the west side. You can choose a darker fabric only on those windows and keep the view with light fabric on the others.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hot and Cold Seasons"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honeycomb-structured fabric creates an air layer between the glass and the room and helps with insulation. Keeping the blind closed on windows that get the sun in summer and open in winter balances comfort.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Evening Privacy"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>With the model that opens from the top and the bottom, the lower part stays closed and light comes in from above. When the lights are on inside, visibility from outside increases; a blind with the lower part closed is a practical solution for evening sitting.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Veranda Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Veranda glass is mostly tall and wide. Use a sturdy ladder when measuring, and check the measurement a second time at the upper corners.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A separate blind is fitted to each wide glass sash, and installation is done on the sash without drilling. On sliding or folding glass, state how the sash opens when you order, so that the sash does not hit the blind as it opens. Custom-measured production is available for sloped glass and glass that reaches the ceiling.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is it used on an enclosed veranda?",
+       "answer": "<p>Yes. On a glass-enclosed veranda or terrace, it is used by mounting on the glass sash.</p>"
+      },
+      {
+       "question": "Can it be used on an open or semi-open veranda?",
+       "answer": "<p>A pleated blind is designed for indoor use behind glass. It is not suitable for open areas without glass.</p>"
+      },
+      {
+       "question": "Does it help in summer heat?",
+       "answer": "<p>By covering the windows that get the sun, it reduces glare and heating. The air layer in honeycomb fabric supports this effect.</p>"
+      },
+      {
+       "question": "Does it fit a sliding glass system?",
+       "answer": "<p>Because the blind mounts on the glass sash, the measurement is taken according to the movement of the sash. State how the sash opens when you order.</p>"
+      },
+      {
+       "question": "Can several windows be managed with one remote?",
+       "answer": "<p>With the motorized, remote-controlled option, group control can be used.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Veranda",
+   "slug": "plissee-fuer-veranda",
+   "summary": "Auf der verglasten Veranda wechselt die Sonnenrichtung im Tagesverlauf. Das Plissee arbeitet flügelweise und schließt nur den Bereich mit Sonne.",
+   "meta_title": "Plissee für die Veranda | Sonnenschutz in Stufen",
+   "meta_description": "Plissee nach Maß für verglaste Veranden und Terrassen: nimmt die Sonnenblendung, sorgt abends für Sichtschutz und lässt sich flügelweise bedienen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee auf der Veranda geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eine verglaste Veranda ist ein Raum für Sonnenliebhaber, kann im Sommer aber drückend heiß werden. Morgens trifft die Sonne die Ostseite, am späten Nachmittag die Westseite; zu jeder Stunde müssen Sie ein anderes Fenster schließen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da das Plissee flügelweise arbeitet, wird <strong>nur der Bereich mit Sonne</strong> geschlossen, und die übrigen Fenster bleiben zum Ausblick offen. Veranda-Fenster reichen oft vom Boden bis zur Decke; für die hohen Abschnitte eignet sich die motorisierte Variante.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wird die verglaste Veranda wie eine Erweiterung des Wohnzimmers genutzt, sorgt dieselbe Gewebefamilie wie im Innenraum für ein einheitliches Bild.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell für die Veranda?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tageslicht und Blendung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Tageslicht- oder Screen-Gewebe hält die Blendung ab und erhält den Blick nach draußen. Ein Gewebe mit Verdunkelung (Dimout) wirft über Tisch und Sitzgruppe deutlicheren Schatten.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am Nachmittag ist die Blendung an der Westseite am stärksten. Nur an diesen Fenstern können Sie ein dunkleres Gewebe wählen und an den übrigen mit einem hellen Gewebe den Ausblick bewahren.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Warme und kalte Jahreszeit"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wabenstoff bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung. An Fenstern mit Sonne das Plissee im Sommer geschlossen und im Winter offen zu halten, sorgt für ausgewogenen Komfort.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sichtschutz am Abend"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim von oben und von unten zu öffnenden Modell bleibt der untere Teil geschlossen, und von oben kommt Licht herein. Brennt im Inneren das Licht, nimmt die Einsehbarkeit von außen zu; ein Plissee mit geschlossenem unterem Teil ist für Abende auf der Veranda eine praktische Lösung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Verandafenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Verandafenster sind meist hoch und breit. Verwenden Sie beim Aufmaß eine stabile Leiter und prüfen Sie das Maß an den oberen Ecken ein zweites Mal.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An jedem der breiten Fensterflügel wird ein eigenes Plissee angebracht; die Montage erfolgt ohne Bohren am Fensterflügel. Bei Schiebe- oder Faltfenstern geben Sie bei der Bestellung an, wie sich der Flügel öffnet, damit er beim Öffnen nicht an das Plissee stößt. Für schräge oder bis zur Decke reichende Fenster wird nach Sondermaß gefertigt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kann man es auf einer verglasten Veranda verwenden?",
+       "answer": "<p>Ja. Auf einer verglasten Veranda und Terrasse wird es am Fensterflügel befestigt.</p>"
+      },
+      {
+       "question": "Lässt es sich auf offenen und halb offenen Veranden verwenden?",
+       "answer": "<p>Das Plissee ist für den Einsatz im Innenraum hinter Glas gedacht. Für offene Bereiche ohne Glas ist es nicht geeignet.</p>"
+      },
+      {
+       "question": "Hilft es bei Sommerhitze?",
+       "answer": "<p>Indem es die Fenster mit Sonne schließt, verringert es Blendung und Erwärmung. Die Luftschicht im Wabenstoff unterstützt diese Wirkung.</p>"
+      },
+      {
+       "question": "Lässt es sich an einem System mit Schiebefenstern anbringen?",
+       "answer": "<p>Da das Plissee am Fensterflügel befestigt wird, wird das Maß nach der Bewegung des Flügels genommen. Geben Sie bei der Bestellung an, wie sich der Flügel öffnet.</p>"
+      },
+      {
+       "question": "Lassen sich mehrere Fenster mit einer Fernbedienung steuern?",
+       "answer": "<p>Bei der motorisierten Variante mit Fernbedienung ist eine Gruppensteuerung möglich.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour véranda ouverte",
+   "slug": "store-plisse-pour-veranda-ouverte",
+   "summary": "Dans une véranda fermée, la direction du soleil change au fil du jour. Le store plissé fonctionne vantail par vantail et ne ferme que la partie ensoleillée.",
+   "meta_title": "Store plissé véranda fermée | Soleil par paliers",
+   "meta_description": "Store plissé sur mesure pour vérandas et terrasses vitrées : il coupe l’éblouissement du soleil et assure l’intimité en soirée.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une véranda ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Une véranda fermée par du verre aime le soleil, mais peut devenir étouffante en été. Le soleil frappe la façade est le matin et la façade ouest en fin d’après-midi : il faut fermer une vitre différente à chaque heure.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé fonctionnant vantail par vantail, <strong>seule la partie ensoleillée</strong> est fermée et les autres vitres restent ouvertes sur le paysage. Les vitres de véranda vont souvent du sol au plafond : pour les parties hautes, l’option motorisée convient.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si la véranda fermée est utilisée comme prolongement du salon, choisir la même famille de tissus que l’intérieur donne de la cohérence.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une véranda ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lumière du jour et éblouissement"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un tissu tamisant ou screen coupe l’éblouissement tout en gardant la vue sur l’extérieur. Un tissu semi-occultant donne une ombre plus marquée sur la table et le salon de jardin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’après-midi, l’éblouissement est intense sur la façade ouest. Vous pouvez choisir un tissu plus foncé sur ces seules vitres et, avec un tissu clair sur les autres, garder la vue.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Saison chaude et saison froide"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu à structure nid d’abeille crée une couche d’air entre la vitre et la pièce et contribue à l’isolation. Garder le store fermé en été sur les vitres ensoleillées et ouvert en hiver équilibre le confort.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Intimité le soir"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avec le modèle top-down/bottom-up, la partie basse reste fermée et la lumière entre par le haut. Quand l’éclairage est allumé à l’intérieur, la visibilité depuis l’extérieur augmente : un store à partie basse fermée est une solution pratique pour les soirées.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de véranda"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les vitres de véranda sont le plus souvent hautes et larges. En mesurant, utilisez une échelle solide et vérifiez la mesure une seconde fois aux angles du haut.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un store distinct se pose sur chacun des grands vantaux, et la pose se fait sur l’ouvrant sans perçage. Pour les vitres coulissantes ou repliables, précisez à la commande comment l’ouvrant s’ouvre, afin qu’il ne heurte pas le store. Pour les vitres inclinées ou qui montent jusqu’au plafond, la fabrication se fait avec une mesure spéciale.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Peut-on l’utiliser dans une véranda fermée ?",
+       "answer": "<p>Oui. Il se fixe sur l’ouvrant dans les vérandas et terrasses fermées par du verre.</p>"
+      },
+      {
+       "question": "Peut-on l’utiliser dans une véranda ouverte ou semi-ouverte ?",
+       "answer": "<p>Le store plissé est conçu pour un usage intérieur, derrière une vitre. Il ne convient pas aux espaces ouverts sans vitrage.</p>"
+      },
+      {
+       "question": "Aide-t-il pendant la chaleur de l’été ?",
+       "answer": "<p>En fermant les vitres ensoleillées, il réduit l’éblouissement et l’échauffement. La couche d’air du tissu nid d’abeille soutient cet effet.</p>"
+      },
+      {
+       "question": "Se pose-t-il sur un système à vitres coulissantes ?",
+       "answer": "<p>Le store se fixant sur l’ouvrant, la mesure se prend selon le mouvement de l’ouvrant. Indiquez à la commande comment l’ouvrant s’ouvre.</p>"
+      },
+      {
+       "question": "Plusieurs vitres se commandent-elles avec une seule télécommande ?",
+       "answer": "<p>Avec l’option motorisée et télécommandée, une commande de groupe peut être utilisée.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Veranda",
+   "slug": "plissegordijn-voor-veranda",
+   "summary": "Op een overdekte veranda verandert de richting van de zon gedurende de dag. Een plisségordijn werkt per raamvleugel en sluit alleen het deel dat licht krijgt.",
+   "meta_title": "Plisségordijn voor veranda | Zon stapsgewijs regelen",
+   "meta_description": "Plisségordijn op maat voor verandas en terrassen met glas: weert zonneschittering en geeft 's avonds privacy. Lees hoe u stof en model kiest.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een veranda?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een veranda met glas is een plek voor zonaanbidders, maar kan in de zomer benauwd worden. 's Ochtends krijgt de oostgevel licht, aan het eind van de middag de westgevel; op elk uur moet u een ander raam sluiten.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat een plisségordijn per raamvleugel werkt, wordt <strong>alleen het deel dat zon krijgt</strong> gesloten en blijven de andere ramen open naar het uitzicht. Verandaramen lopen vaak van de vloer tot het plafond; voor de hoge delen is de gemotoriseerde uitvoering geschikt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wordt de veranda als verlengstuk van de woonkamer gebruikt, dan geeft het kiezen van dezelfde stofserie als binnen een samenhangend geheel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een veranda?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Daglicht en schittering"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lichtfilterende of screenstof weert schittering en behoudt het uitzicht naar buiten. Verduisterende stof (dimout) geeft meer schaduw boven tafel en zithoek.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de middag is de schittering op de westgevel het sterkst. Op die ramen kunt u een donkerdere stof kiezen en bij de overige ramen met lichte stof het uitzicht behouden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Warm en koud seizoen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honingraatstof vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie. Het gordijn in de zomer bij zonnige ramen gesloten houden en in de winter open, brengt het comfort in balans.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Privacy 's avonds"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij het model dat van boven en van onderen opent, blijft het onderste deel gesloten en valt er bovenin licht binnen. Als binnen de verlichting brandt, is men van buiten beter te zien; een gordijn met een gesloten onderste deel is een praktische oplossing voor avonden op de veranda.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor verandaramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Verandaramen zijn meestal hoog en breed. Gebruik bij het opmeten een stevige ladder en controleer de maat bij de bovenhoeken nog een keer.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Op elke brede raamvleugel komt een apart gordijn; de montage gebeurt zonder boren op de raamvleugel. Geef bij schuif- of vouwramen bij de bestelling aan hoe de vleugel opent, zodat hij bij het openen niet tegen het gordijn stoot. Voor schuine ramen of ramen tot aan het plafond wordt op maat geproduceerd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kan het op een overdekte veranda worden gebruikt?",
+       "answer": "<p>Ja. Op een veranda of terras met glas wordt het op de raamvleugel bevestigd.</p>"
+      },
+      {
+       "question": "Kan het op een open of half open veranda worden gebruikt?",
+       "answer": "<p>Een plisségordijn is bedoeld voor gebruik binnen, achter glas. Voor open ruimtes zonder glas is het niet geschikt.</p>"
+      },
+      {
+       "question": "Helpt het bij zomerse hitte?",
+       "answer": "<p>Door ramen met zon te sluiten vermindert het schittering en opwarming. De luchtlaag in honingraatstof ondersteunt dit effect.</p>"
+      },
+      {
+       "question": "Kan het op een systeem met schuiframen?",
+       "answer": "<p>Omdat het gordijn op de raamvleugel wordt bevestigd, wordt de maat afgestemd op de beweging van de vleugel. Geef bij de bestelling aan hoe de vleugel opent.</p>"
+      },
+      {
+       "question": "Kunnen meerdere ramen met één afstandsbediening worden bediend?",
+       "answer": "<p>Bij de gemotoriseerde uitvoering met afstandsbediening is groepsbediening mogelijk.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

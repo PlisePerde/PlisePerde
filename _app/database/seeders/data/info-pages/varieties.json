@@ -1,0 +1,536 @@
+{
+    "kind": "info",
+    "key": "varieties",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Çeşitleri",
+            "slug": "plise-perde-cesitleri",
+            "summary": "Düz, karartma, gece gündüz, honeycomb, düet ve cam balkon plise perdenin farklarını ve hangi mekâna uyduğunu anlatan rehber.",
+            "meta_title": "Plise Perde Çeşitleri ve Farkları: Hangisi Uygun?",
+            "meta_description": "Düz, karartma, gece gündüz, honeycomb, düet ve cam balkon plise perdenin ışık, yalıtım ve kullanım farkları. Size uygun çeşidi seçin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Çeşitleri Birbirinden Nasıl Ayrılır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde çeşitleri arasındaki temel fark kumaşın yapısı ve ışığı ne kadar kontrol ettiğidir. Bunun yanında perdenin kaç bölümden oluştuğu, nasıl hareket ettiği ve hangi pencere tipine uyduğu da çeşidi belirler. Hepsi katlanan kumaşın ray üzerinde toplanması ilkesiyle çalışır ve hepsi pencerenizin ölçüsüne göre üretilir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Seçerken üç soruyu yanıtlamak yeterlidir: O odada ne kadar ışık istiyorsunuz? Ne kadar mahremiyet gerekiyor? Isı yalıtımı sizin için önemli mi? Aşağıdaki başlıklar bu soruların her çeşitte nasıl karşılandığını anlatır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Işık Geçirgenliğine Göre Çeşitler"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Düz plise: ışığı süzerek içeri alan tek katmanlı kumaşla ışık filtreler. Gündüz aydınlık istenen salon ve mutfak için uygundur.",
+                        "Karartma (blackout) plise: ışığı geçirmeyen kumaşıyla odayı karartır. Yatak odası ve sinema odası için tercih edilir.",
+                        "Gece gündüz plise: iki katmanlı kumaşı sayesinde gün içinde ışığı ayarlamaya, gece mahremiyeti sağlamaya olanak verir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Yalıtım ve Yapıya Göre Çeşitler"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Honeycomb (petek) plise, kumaşın hücreli yapısıyla pencere önünde hava tutar. Bu yapı ısı kaybını azaltmaya katkı verir; bu yüzden kış aylarında ve ısı konforunun önemli olduğu odalarda öne çıkar. Düz plise ise yalnızca ışık kontrolü sağlar.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Düet plise, perdenin alt ve üst bölümünün birbirinden bağımsız hareket edebildiği çeşittir. Pencerenin üstünü açıp altını kapalı tutabilir ya da tersini yapabilirsiniz. Gün ışığını alırken dışarıdan görünmek istemeyenler için kullanışlıdır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Cam Balkon ve Özel Pencereler İçin Çeşit"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cam balkon plise perde, eğimli ya da sabit cam yüzeyler için özel bir montaj sistemiyle üretilir. Bu yüzeylerde standart bir perde yerine bu çeşidi seçmek gerekir. Kış bahçesi, çatı penceresi ve benzer eğimli camlar için de montaj tipini ayrıca belirlemeniz gerekir; montaj tipleri ayrı bir rehberde anlatılır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kontrol Şekli: Elle ya da Motorla"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Çeşitlerin çoğu elle, ip ve tutamakla kullanılır. Ulaşması zor pencerelerde ya da konfor istediğinizde motorlu mekanizmayı değerlendirebilirsiniz; kumanda seçenekleri sipariş sırasında belirlenir. Kumaş çeşidinden bağımsız olarak seçilen bu mekanizma, perdenin nasıl kullanıldığını değiştirir, ışık davranışını değil.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Çeşidi Seçtikten Sonra"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bütün çeşitler ölçüye özel üretilir; hazır standart ölçü satılmaz. Pencerenizin ölçüsünü sipariş sırasında girersiniz. Kumaşı görmek isterseniz numuneyi sepete ekleyerek isteyebilirsiniz. Hizmet bölgelerinde ücretsiz keşif randevusu alıp ekiple çeşidi yerinde seçebilirsiniz; diğer illere ürünler kargoyla gönderilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Hangi plise perde çeşidi en çok ışık geçirir?",
+                            "answer": "<p>Işığı süzen tül yapıdaki düz plise perde en çok ışık geçiren çeşittir. Gündüz aydınlık istenen salon ve mutfaklar için uygundur.</p>"
+                        },
+                        {
+                            "question": "Yatak odası için hangi çeşit uygundur?",
+                            "answer": "<p>Tam karanlık istiyorsanız karartma plise perde uygundur. Gün içinde esneklik isteyenler iki katmanlı gece gündüz plise perdeyi de değerlendirebilir.</p>"
+                        },
+                        {
+                            "question": "Honeycomb ile düz plise arasındaki fark nedir?",
+                            "answer": "<p>Honeycomb kumaşın hücreli yapısı sayesinde ısı kaybını azaltmaya katkı verir; düz plise yalnızca ışığı kontrol eder. Isı konforu önemliyse honeycomb öne çıkar.</p>"
+                        },
+                        {
+                            "question": "Düet plise perde nedir?",
+                            "answer": "<p>Düet plise perde, alt ve üst bölümü birbirinden bağımsız hareket eden çeşittir. Pencerenin bir bölümünü açık, öteki bölümünü kapalı tutmanıza olanak verir.</p>"
+                        },
+                        {
+                            "question": "Cam balkona hangi plise perde uygulanır?",
+                            "answer": "<p>Cam balkon plise perde, eğimli ve sabit cam yüzeyler için özel bir montaj sistemiyle üretilir. Bu tür yüzeylerde cam balkon çeşidini seçmeniz gerekir.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Types",
+            "slug": "pleated-blind-types",
+            "summary": "How plain, blackout, day-and-night, honeycomb, duet and glazed balcony pleated blinds differ, and which room each one suits.",
+            "meta_title": "Pleated Blind Types and Differences: Which Fits?",
+            "meta_description": "Compare plain, blackout, day-and-night, honeycomb, duet and glazed balcony pleated blinds by light, insulation and use, and pick the right type.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do Pleated Blind Types Differ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The main difference between pleated blind types is the fabric construction and how much light it controls. The number of sections, the way the blind moves and the window type it suits also set the types apart. All of them work on the same principle of folded fabric gathering on a rail, and all are made to the measurements of your window.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Three questions are enough to choose: How much light do you want in that room? How much privacy do you need? Is thermal insulation important to you? The sections below show how each type answers them.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Types by Light Transmission"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Plain pleated: a single-layer fabric that filters and softens incoming light. Suited to living rooms and kitchens that should stay bright by day.",
+                        "Blackout pleated: a fabric that blocks light and darkens the room. Preferred for bedrooms and media rooms.",
+                        "Day-and-night pleated: a two-layer fabric that lets you adjust light during the day and keep privacy at night."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Types by Insulation and Structure"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A honeycomb pleated blind traps a layer of air in front of the window through its cellular fabric. This helps reduce heat loss, so it stands out in winter and in rooms where thermal comfort matters. A plain pleated blind controls light only.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A duet pleated blind has a top and a bottom section that move independently. You can open the upper part and keep the lower part closed, or the other way round. It is handy if you want daylight without being seen from outside.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "A Type for Glazed Balconies and Special Windows"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The glazed balcony pleated blind is made with a special mounting system for sloped or fixed glass. For such surfaces, choose this type instead of a standard blind. For conservatories, roof windows and similar sloped glass, the mounting type also needs to be chosen; mounting types are covered in a separate guide.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Control: Manual or Motorised"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Most types are operated by hand with a cord and handle. For hard-to-reach windows or added comfort, consider a motorised mechanism; the remote options are set when you order. This mechanism is chosen independently of the fabric type and changes how the blind is operated, not how it handles light.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "After You Have Chosen a Type"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Every type is made to measure; no ready-made standard sizes are sold. You enter your window measurements when you order. To see the fabric, add a swatch to your cart. In our service areas you can book a free survey visit and choose the type on site with the team; orders to other provinces are shipped by cargo.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Which pleated blind type lets in the most light?",
+                            "answer": "<p>The plain pleated blind with a sheer fabric lets in the most light. It suits living rooms and kitchens that should stay bright during the day.</p>"
+                        },
+                        {
+                            "question": "Which type suits a bedroom?",
+                            "answer": "<p>If you want full darkness, a blackout pleated blind is the right choice. Those who want flexibility during the day can also consider the two-layer day-and-night type.</p>"
+                        },
+                        {
+                            "question": "What is the difference between honeycomb and plain pleated blinds?",
+                            "answer": "<p>The cellular fabric of a honeycomb blind helps reduce heat loss, while a plain pleated blind only controls light. If thermal comfort matters, honeycomb stands out.</p>"
+                        },
+                        {
+                            "question": "What is a duet pleated blind?",
+                            "answer": "<p>A duet pleated blind has a top and a bottom section that move independently. You can keep part of the window open and the other part closed.</p>"
+                        },
+                        {
+                            "question": "Which pleated blind is used on a glazed balcony?",
+                            "answer": "<p>The glazed balcony pleated blind is made with a special mounting system for sloped and fixed glass. On such surfaces you should choose the glazed balcony type.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Arten",
+            "slug": "plissee-arten",
+            "summary": "Unterschiede zwischen Standard-, Verdunkelungs-, Tag-und-Nacht-, Wabenplissee, Duette und Plissee für Glasbalkone.",
+            "meta_title": "Plissee-Arten und ihre Unterschiede im Überblick",
+            "meta_description": "Standard-, Verdunkelungs-, Tag-und-Nacht-, Waben-, Duette- und Glasbalkon-Plissee im Vergleich: Licht, Dämmung, Bedienung. Finden Sie die passende Art.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wodurch unterscheiden sich Plissee-Arten?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der wichtigste Unterschied zwischen den Plissee-Arten liegt im Aufbau des Stoffs und darin, wie stark er das Licht steuert. Hinzu kommen die Zahl der Segmente, die Bewegung des Plissees und der Fenstertyp, für den es gedacht ist. Alle Arten arbeiten nach demselben Prinzip des gefalteten Stoffs, der sich an einer Schiene sammelt, und alle werden nach den Maßen Ihres Fensters gefertigt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Für die Wahl genügen drei Fragen: Wie viel Licht möchten Sie in diesem Raum? Wie viel Privatsphäre brauchen Sie? Ist Wärmedämmung für Sie wichtig? Die folgenden Abschnitte zeigen, wie jede Art darauf antwortet.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Arten nach Lichtdurchlässigkeit"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Standard-Plissee: einlagiger Stoff, der das einfallende Licht filtert und mildert. Geeignet für Wohnzimmer und Küchen, die tagsüber hell bleiben sollen.",
+                        "Verdunkelungsplissee: lichtundurchlässiger Stoff, der den Raum abdunkelt. Beliebt für Schlafzimmer und Heimkino.",
+                        "Tag-und-Nacht-Plissee: zweilagiger Stoff, mit dem Sie tagsüber das Licht regulieren und nachts Privatsphäre wahren."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Arten nach Dämmung und Aufbau"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Wabenplissee hält durch seinen zellenartigen Stoff eine Luftschicht vor dem Fenster. Das trägt dazu bei, Wärmeverluste zu verringern, und macht es im Winter und in Räumen mit hohem Komfortanspruch interessant. Ein Standard-Plissee steuert dagegen nur das Licht.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beim Duette-Plissee lassen sich der obere und der untere Teil unabhängig voneinander bewegen. Sie können oben öffnen und unten geschlossen halten oder umgekehrt. Das ist praktisch, wenn Sie Tageslicht wünschen, aber nicht von außen einsehbar sein möchten.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Die Art für Glasbalkone und Sonderfenster"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Das Plissee für Glasbalkone wird mit einem besonderen Montagesystem für geneigte oder feststehende Verglasungen gefertigt. Für solche Flächen wählen Sie diese Art statt eines Standardmodells. Auch bei Wintergärten, Dachfenstern und ähnlichen geneigten Gläsern ist der Montagetyp gesondert festzulegen; die Montagearten werden in einem eigenen Ratgeber erklärt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bedienung: von Hand oder motorisiert"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die meisten Arten werden von Hand mit Schnur und Griff bedient. Bei schwer erreichbaren Fenstern oder für mehr Komfort kommt ein motorisierter Antrieb infrage; die Steuerungsoptionen legen Sie bei der Bestellung fest. Diese Wahl ist unabhängig von der Stoffart und ändert die Bedienung, nicht den Umgang mit dem Licht.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Nach der Wahl der Art"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jede Art wird nach Maß gefertigt; Standardgrößen von der Stange gibt es nicht. Die Fenstermaße geben Sie bei der Bestellung ein. Um den Stoff zu sehen, legen Sie ein Muster in den Warenkorb. In unseren Servicegebieten können Sie einen kostenlosen Beratungstermin vereinbaren und die Art vor Ort mit dem Team wählen; in andere Provinzen versenden wir per Paketdienst.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Welche Plissee-Art lässt am meisten Licht durch?",
+                            "answer": "<p>Das Standard-Plissee mit transparentem Stoff lässt am meisten Licht durch. Es passt zu Wohnzimmern und Küchen, die tagsüber hell bleiben sollen.</p>"
+                        },
+                        {
+                            "question": "Welche Art eignet sich für das Schlafzimmer?",
+                            "answer": "<p>Wenn Sie völlige Dunkelheit wünschen, ist ein Verdunkelungsplissee die richtige Wahl. Wer tagsüber flexibel bleiben möchte, kann auch das zweilagige Tag-und-Nacht-Plissee in Betracht ziehen.</p>"
+                        },
+                        {
+                            "question": "Worin unterscheiden sich Wabenplissee und Standard-Plissee?",
+                            "answer": "<p>Der zellenartige Stoff des Wabenplissees trägt dazu bei, Wärmeverluste zu verringern, während ein Standard-Plissee nur das Licht steuert. Ist Wärmekomfort wichtig, spricht vieles für das Wabenplissee.</p>"
+                        },
+                        {
+                            "question": "Was ist ein Duette-Plissee?",
+                            "answer": "<p>Beim Duette-Plissee lassen sich der obere und der untere Teil unabhängig voneinander bewegen. So bleibt ein Teil des Fensters offen und der andere geschlossen.</p>"
+                        },
+                        {
+                            "question": "Welches Plissee eignet sich für einen Glasbalkon?",
+                            "answer": "<p>Das Glasbalkon-Plissee wird mit einem besonderen Montagesystem für geneigte und feststehende Verglasungen gefertigt. Für solche Flächen sollten Sie diese Art wählen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Types de stores plissés",
+            "slug": "types-de-stores-plisses",
+            "summary": "Différences entre stores plissés classiques, occultants, jour-nuit, nid d'abeille, duo et pour balcon vitré, et pièces adaptées.",
+            "meta_title": "Types de stores plissés et leurs différences",
+            "meta_description": "Plissé classique, occultant, jour-nuit, nid d'abeille, duo et balcon vitré : lumière, isolation et usage. Choisissez le type qui vous convient.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment distinguer les types de stores plissés"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La principale différence entre les types de stores plissés tient à la structure du tissu et à la façon dont il contrôle la lumière. Le nombre de parties, le mouvement du store et le type de fenêtre concerné les distinguent aussi. Tous fonctionnent selon le même principe d'un tissu plié qui se rassemble sur un rail, et tous sont fabriqués aux dimensions de votre fenêtre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Trois questions suffisent pour choisir : quelle lumière voulez-vous dans la pièce ? De quelle intimité avez-vous besoin ? L'isolation thermique compte-t-elle pour vous ? Les rubriques suivantes montrent comment chaque type y répond.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Types selon le passage de la lumière"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Plissé classique : un tissu à une couche qui filtre et adoucit la lumière. Adapté aux salons et cuisines qui doivent rester lumineux le jour.",
+                        "Plissé occultant : un tissu qui ne laisse pas passer la lumière et assombrit la pièce. Apprécié pour les chambres et les salles de cinéma.",
+                        "Plissé jour-nuit : un tissu à deux couches qui permet de régler la lumière le jour et de préserver l'intimité la nuit."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Types selon l'isolation et la structure"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le store plissé nid d'abeille retient une couche d'air devant la fenêtre grâce à son tissu alvéolé. Cela contribue à limiter les pertes de chaleur ; il se distingue donc en hiver et dans les pièces où le confort thermique compte. Un plissé classique ne contrôle que la lumière.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le plissé duo possède une partie haute et une partie basse qui se déplacent indépendamment. Vous pouvez ouvrir le haut et garder le bas fermé, ou l'inverse. C'est pratique pour profiter de la lumière du jour sans être vu de l'extérieur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Un type pour balcons vitrés et fenêtres particulières"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le store plissé pour balcon vitré est fabriqué avec un système de fixation spécial pour vitrages inclinés ou fixes. Pour ces surfaces, choisissez ce type plutôt qu'un modèle standard. Pour les vérandas, fenêtres de toit et vitrages inclinés similaires, il faut aussi choisir le type de pose ; les types de pose sont présentés dans un guide à part.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Commande : manuelle ou motorisée"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La plupart des types se manœuvrent à la main, avec cordon et poignée. Pour une fenêtre difficile d'accès ou plus de confort, pensez à la motorisation ; les options de télécommande se précisent à la commande. Ce choix est indépendant du type de tissu : il change la manœuvre du store, pas son comportement face à la lumière.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Une fois le type choisi"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Chaque type est fabriqué sur mesure ; il n'existe pas de dimensions standard toutes faites. Vous saisissez les dimensions de votre fenêtre lors de la commande. Pour voir le tissu, ajoutez un échantillon au panier. Dans nos zones de service, vous pouvez prendre rendez-vous pour une visite de repérage gratuite et choisir le type sur place avec l'équipe ; les autres provinces sont livrées par transporteur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Quel type de store plissé laisse passer le plus de lumière ?",
+                            "answer": "<p>Le plissé classique en tissu léger laisse passer le plus de lumière. Il convient aux salons et cuisines qui doivent rester lumineux pendant la journée.</p>"
+                        },
+                        {
+                            "question": "Quel type choisir pour une chambre ?",
+                            "answer": "<p>Pour une obscurité totale, le plissé occultant est le bon choix. Ceux qui veulent de la souplesse en journée peuvent aussi envisager le plissé jour-nuit à deux couches.</p>"
+                        },
+                        {
+                            "question": "Quelle différence entre le nid d'abeille et le plissé classique ?",
+                            "answer": "<p>Le tissu alvéolé du nid d'abeille contribue à limiter les pertes de chaleur, alors que le plissé classique ne contrôle que la lumière. Si le confort thermique compte, le nid d'abeille se démarque.</p>"
+                        },
+                        {
+                            "question": "Qu'est-ce qu'un store plissé duo ?",
+                            "answer": "<p>Le plissé duo a une partie haute et une partie basse qui bougent indépendamment. Vous pouvez laisser une partie de la fenêtre ouverte et l'autre fermée.</p>"
+                        },
+                        {
+                            "question": "Quel plissé poser sur un balcon vitré ?",
+                            "answer": "<p>Le plissé pour balcon vitré est fabriqué avec un système de fixation spécial pour vitrages inclinés et fixes. Sur ce type de surface, il faut choisir ce modèle.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Soorten plisségordijnen",
+            "slug": "soorten-plissegordijnen",
+            "summary": "De verschillen tussen standaard, verduisterende, dag-en-nacht, honingraat, duet en plisségordijnen voor glazen balkons.",
+            "meta_title": "Soorten plisségordijnen en hun verschillen",
+            "meta_description": "Standaard, verduisterend, dag-en-nacht, honingraat, duet en glazen balkon: licht, isolatie en gebruik vergeleken. Kies het soort dat bij u past.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarin verschillen soorten plisségordijnen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het belangrijkste verschil tussen soorten plisségordijnen zit in de opbouw van de stof en in hoe sterk die het licht regelt. Ook het aantal delen, de beweging van het gordijn en het raamtype waarvoor het bedoeld is, maken onderscheid. Alle soorten werken volgens hetzelfde principe van gevouwen stof die zich op een rail verzamelt, en alle worden op maat van uw raam gemaakt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Drie vragen volstaan om te kiezen: hoeveel licht wilt u in die kamer? Hoeveel privacy hebt u nodig? Is thermische isolatie voor u belangrijk? De volgende onderdelen laten zien hoe elk soort daarop antwoordt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Soorten naar lichtdoorlatendheid"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Standaard plissé: enkellaagse stof die binnenvallend licht filtert en verzacht. Geschikt voor woonkamers en keukens die overdag licht moeten blijven.",
+                        "Verduisterend plissé: stof die geen licht doorlaat en de kamer verduistert. Geliefd voor slaapkamers en thuisbioscopen.",
+                        "Dag-en-nacht plissé: tweelaagse stof waarmee u overdag het licht regelt en 's nachts uw privacy bewaart."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Soorten naar isolatie en opbouw"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een honingraatplissé houdt dankzij de cellenstructuur van de stof een luchtlaag voor het raam vast. Dat helpt warmteverlies te beperken en maakt het vooral interessant in de winter en in kamers waar thermisch comfort telt. Een standaard plissé regelt alleen het licht.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij een duetplissé bewegen het bovenste en het onderste deel onafhankelijk van elkaar. U kunt boven openen en onder gesloten houden, of andersom. Handig als u daglicht wilt zonder van buitenaf zichtbaar te zijn.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Een soort voor glazen balkons en bijzondere ramen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het plissé voor glazen balkons wordt gemaakt met een speciaal montagesysteem voor schuine of vaste beglazing. Kies voor zulke vlakken dit soort in plaats van een standaardmodel. Ook voor serres, dakramen en vergelijkbare schuine ruiten moet het montagetype apart worden gekozen; de montagetypen worden in een aparte gids uitgelegd.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bediening: handmatig of gemotoriseerd"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De meeste soorten bedient u met de hand, met koord en handgreep. Voor moeilijk bereikbare ramen of extra gemak kunt u een gemotoriseerd mechanisme overwegen; de bedieningsopties legt u bij het bestellen vast. Deze keuze staat los van het stoftype en verandert hoe het gordijn wordt bediend, niet hoe het met licht omgaat.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Nadat u een soort hebt gekozen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elk soort wordt op maat gemaakt; standaardmaten van de plank bestaan niet. De maten van uw raam voert u in bij het bestellen. Wilt u de stof zien, leg dan een monster in uw winkelwagen. In onze servicegebieden kunt u een gratis opmetafspraak maken en het soort ter plaatse met het team kiezen; naar andere provincies verzenden wij per pakketdienst.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Welk soort plisségordijn laat het meeste licht door?",
+                            "answer": "<p>Het standaard plissé met een transparante stof laat het meeste licht door. Het past bij woonkamers en keukens die overdag licht moeten blijven.</p>"
+                        },
+                        {
+                            "question": "Welk soort past bij een slaapkamer?",
+                            "answer": "<p>Wilt u volledige duisternis, dan is een verduisterend plissé de juiste keuze. Wie overdag flexibel wil blijven, kan ook het tweelaagse dag-en-nacht plissé overwegen.</p>"
+                        },
+                        {
+                            "question": "Wat is het verschil tussen honingraat en standaard plissé?",
+                            "answer": "<p>De cellenstof van een honingraatplissé helpt warmteverlies te beperken, terwijl een standaard plissé alleen het licht regelt. Is thermisch comfort belangrijk, dan valt honingraat op.</p>"
+                        },
+                        {
+                            "question": "Wat is een duetplissé?",
+                            "answer": "<p>Bij een duetplissé bewegen het bovenste en het onderste deel onafhankelijk van elkaar. Zo kunt u een deel van het raam open en het andere deel gesloten houden.</p>"
+                        },
+                        {
+                            "question": "Welk plissé gebruikt u voor een glazen balkon?",
+                            "answer": "<p>Het plissé voor glazen balkons wordt gemaakt met een speciaal montagesysteem voor schuine en vaste beglazing. Voor zulke vlakken kiest u dit soort.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

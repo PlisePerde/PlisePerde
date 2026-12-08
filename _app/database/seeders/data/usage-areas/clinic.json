@@ -1,0 +1,551 @@
+{
+ "kind": "usage_area",
+ "group": "health_education",
+ "locales": {
+  "tr": {
+   "title": "Klinik Plise Perde",
+   "slug": "klinik-plise-perde",
+   "summary": "Muayene odalarında mahremiyet esastır. Plise perde cam hizasında örtü sağlar, silinebilir kumaşla bakımı kolaylaştırır.",
+   "meta_title": "Klinik Plise Perde | Mahremiyet ve Düzenli Görünüm",
+   "meta_description": "Klinik ve muayenehane camlarında hasta mahremiyetini koruyan, gün ışığını kontrol eden ve kolay silinen ölçüye özel plise perde.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Klinikte Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Muayene odasında hasta, pencere önünden geçen herkesin gözüne açık olmak istemez. Oda yine de loş ve kapalı hâle gelmemeli; hekim ve hasta için yeterli ışık gerekir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p><strong>Üstten ve alttan açılan model</strong> alt bölümü kapalı tutarak sokaktan görüşü keser, üstten gelen ışıkla odayı aydınlık bırakır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bekleme, muayene ve danışma alanında aynı kumaş ve renk kullanıldığında klinik tek düzende görünür.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Klinik İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Muayene ve Tedavi Odaları"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dışarıdan görünürlüğü kesmek için yarı karartma kumaş uygundur. Işığa duyarlı cihazlı ya da ekranlı odalarda tam karartma kumaş seçilebilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hastanın uzandığı konum dışarıdan fark edilmemelidir. Alt bölümü kapalı kalan model bu görüşü keser, hekimin ihtiyaç duyduğu gün ışığını geçirir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Bekleme ve Danışma"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gün ışığı kumaşı bekleme alanında sert ışığı yumuşatır. Danışma önündeki cam ekranlı çalışma alanındaysa yarı karartma kumaş parlamayı azaltır. Her iki alanda da düz yüzeyli, nemli bezle silinebilen kumaş günlük temizliği kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Güvenli Mekanizma"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kablosuz yay gergili sistemde sarkan kordon yoktur. Çocuk ve yaşlı hastaların geldiği klinikte bu, dolanma riskini azaltır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yüksek duran ya da mobilyanın arkasında kalan cam için uzaktan kumandalı motorlu seçenek uygundur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Klinik Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Muayene odasında cam önü çoğu zaman cihaz ya da mobilyayla doludur. Ölçü alırken perdenin açılıp kapanacağı alanı bu eşyalardan bağımsız düşünün ve engelleri not edin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cam kapı ve yan bölme gibi farklı camların her biri ayrı ölçülür. Delmeden cam kanadına montaj boya ve çerçeve yüzeyini korur; kiralık muayenehanede tadilat gerektirmez. Çok odalı klinik için toplu sipariş ve kurumsal teklifi satış ekibimizden alabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Muayene odasında mahremiyet sağlar mı?",
+       "answer": "<p>Evet. Alt bölümü kapalı kalan model dışarıdan görüşü keser, üstten ışık girmeye devam eder.</p>"
+      },
+      {
+       "question": "Kumaş silinerek temizlenir mi?",
+       "answer": "<p>Düz yüzeyli, nemli bezle silinebilen kumaş seçenekleri bulunur. Sipariş sırasında kumaşın bu özelliğini kontrol edin.</p>"
+      },
+      {
+       "question": "Kordon yerine kablosuz sistem var mı?",
+       "answer": "<p>Evet. Yay gergili kablosuz mekanizmada sarkan ip olmaz.</p>"
+      },
+      {
+       "question": "Işığa duyarlı cihazın olduğu odada karartma yapılır mı?",
+       "answer": "<p>Tam karartma kumaş odayı gün ışığına karşı belirgin biçimde karartır.</p>"
+      },
+      {
+       "question": "Çok odalı klinik için toplu sipariş verilebilir mi?",
+       "answer": "<p>Evet. Kurumsal teklif için satış ekibimizle iletişime geçebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Clinic",
+   "slug": "pleated-blind-for-clinic",
+   "summary": "Privacy is essential in exam rooms. A pleated blind covers the window at glass level, and wipeable fabric makes upkeep easy.",
+   "meta_title": "Pleated Blind for Clinic | Privacy and a Tidy Look",
+   "meta_description": "Made-to-measure pleated blinds for clinic and practice windows that protect patient privacy, control daylight and wipe clean easily.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Clinic?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In an exam room, patients do not want to be exposed to everyone walking past the window. The room should still not turn dim and closed; both the doctor and the patient need enough light.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The <strong>model that opens from the top and the bottom</strong> keeps the lower part closed to block views from the street, while light from above keeps the room bright.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>When the same fabric and color are used in the waiting, exam and reception areas, the clinic looks uniform.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Clinic?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Exam and Treatment Rooms"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Room-darkening fabric is a good choice for cutting visibility from outside. In rooms with light-sensitive equipment or screens, blackout fabric can be chosen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The position in which a patient lies down must not be noticeable from outside. A model whose lower part stays closed blocks that view while letting through the daylight the doctor needs.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Waiting and Reception Areas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Light-filtering fabric softens harsh light in the waiting area. If the window in front of the reception desk is in a work area with screens, room-darkening fabric reduces glare. In both areas, smooth fabric that wipes clean with a damp cloth makes daily cleaning easy.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "A Safe Mechanism"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The cordless, spring-tensioned system has no hanging cord. In a clinic that sees children and older patients, this reduces the risk of tangling.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For windows set high or hidden behind furniture, the remote-controlled motorized option is a good choice.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Clinic Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In an exam room, the area in front of the window is often filled with equipment or furniture. When measuring, think of the space the blind needs to open and close as separate from these items, and note any obstacles.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Different windows, such as a glass door and a side panel, are each measured separately. No-drill mounting on the sash protects the paint and the frame, and requires no renovation in a rented practice. For a clinic with many rooms, you can get a bulk order and a corporate quote from our sales team.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does it provide privacy in an exam room?",
+       "answer": "<p>Yes. A model whose lower part stays closed blocks the view from outside while light still comes in from the top.</p>"
+      },
+      {
+       "question": "Can the fabric be cleaned by wiping?",
+       "answer": "<p>There are smooth fabric options that wipe clean with a damp cloth. Check that the fabric has this feature when you order.</p>"
+      },
+      {
+       "question": "Is there a cordless system instead of a cord?",
+       "answer": "<p>Yes. The spring-tensioned cordless mechanism has no hanging cord.</p>"
+      },
+      {
+       "question": "Can a room with light-sensitive equipment be darkened?",
+       "answer": "<p>Blackout fabric darkens the room noticeably against daylight.</p>"
+      },
+      {
+       "question": "Can I place a bulk order for a clinic with many rooms?",
+       "answer": "<p>Yes. For a corporate quote, you can contact our sales team.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Klinik",
+   "slug": "plissee-fuer-klinik",
+   "summary": "In Behandlungsräumen ist Diskretion wichtig. Das Plissee deckt auf Fensterhöhe ab, und abwischbares Gewebe erleichtert die Pflege.",
+   "meta_title": "Plissee für Klinik | Diskretion und gepflegter Eindruck",
+   "meta_description": "Plissee nach Maß für Klinik- und Praxisfenster: schützt die Privatsphäre der Patienten, steuert das Tageslicht und lässt sich leicht abwischen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee in der Klinik geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Behandlungsraum möchte der Patient nicht den Blicken aller ausgesetzt sein, die am Fenster vorbeigehen. Der Raum soll trotzdem nicht dunkel und abgeschlossen wirken; Arzt und Patient brauchen genügend Licht.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das <strong>von oben und von unten zu öffnende Modell</strong> hält den unteren Teil geschlossen, unterbindet so den Einblick von der Straße und lässt den Raum durch das von oben einfallende Licht hell.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wenn in Warte-, Behandlungs- und Anmeldebereich dasselbe Gewebe in derselben Farbe verwendet wird, wirkt die Klinik einheitlich.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell für die Klinik?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Untersuchungs- und Behandlungsräume"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Um Einblicke von außen zu verhindern, eignet sich ein Gewebe mit Verdunkelung (Dimout). In Räumen mit lichtempfindlichen Geräten oder Bildschirmen kann ein Blackout-Gewebe gewählt werden.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Lage, in der der Patient liegt, darf von außen nicht erkennbar sein. Das Modell mit geschlossenem unterem Teil verhindert diesen Einblick und lässt das Tageslicht durch, das der Arzt braucht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wartebereich und Anmeldung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Tageslichtgewebe mildert im Wartebereich grelles Licht. Ist der Arbeitsplatz an der Anmeldung mit einem Bildschirm ausgestattet, verringert ein Gewebe mit Verdunkelung (Dimout) die Blendung. In beiden Bereichen erleichtert ein Gewebe mit glatter Oberfläche, das sich feucht abwischen lässt, die tägliche Reinigung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sicherer Mechanismus"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim kabellosen System mit Federspannung gibt es keine herabhängende Kordel. In einer Klinik, in die auch Kinder und ältere Patienten kommen, verringert das die Gefahr, sich zu verfangen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für hoch sitzende oder hinter Möbeln liegende Fenster eignet sich die motorisierte Variante mit Fernbedienung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Klinikfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Behandlungsraum ist der Platz vor dem Fenster oft mit Geräten oder Möbeln gefüllt. Denken Sie beim Aufmaß den Bereich, in dem das Plissee auf- und zugeht, unabhängig von diesen Gegenständen und notieren Sie die Hindernisse.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Verschiedene Fenster wie Glastür und seitliches Element werden jeweils einzeln gemessen. Die Montage am Fensterflügel ohne Bohren schont Lack und Rahmen und erfordert in gemieteten Praxisräumen keinen Umbau. Für Kliniken mit mehreren Räumen erhalten Sie Sammelbestellungen und Firmenangebote von unserem Vertriebsteam.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Bietet es im Behandlungsraum Diskretion?",
+       "answer": "<p>Ja. Das Modell mit geschlossenem unterem Teil verhindert den Einblick von außen, während von oben weiter Licht hereinkommt.</p>"
+      },
+      {
+       "question": "Lässt sich das Gewebe feucht abwischen?",
+       "answer": "<p>Es gibt Gewebe mit glatter Oberfläche, die sich feucht abwischen lassen. Prüfen Sie diese Eigenschaft bei der Bestellung.</p>"
+      },
+      {
+       "question": "Gibt es ein kabelloses System statt einer Kordel?",
+       "answer": "<p>Ja. Beim kabellosen Mechanismus mit Federspannung gibt es keine herabhängende Schnur.</p>"
+      },
+      {
+       "question": "Lässt sich ein Raum mit lichtempfindlichen Geräten verdunkeln?",
+       "answer": "<p>Ein Blackout-Gewebe verdunkelt den Raum gegenüber dem Tageslicht deutlich.</p>"
+      },
+      {
+       "question": "Kann ich für eine Klinik mit mehreren Räumen eine Sammelbestellung aufgeben?",
+       "answer": "<p>Ja. Für ein Firmenangebot wenden Sie sich bitte an unser Vertriebsteam.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour clinique",
+   "slug": "store-plisse-pour-clinique",
+   "summary": "En salle de consultation, l’intimité est essentielle. Le store plissé couvre la vitre à son niveau, et son tissu lavable en facilite l’entretien.",
+   "meta_title": "Store plissé clinique | Intimité et aspect soigné",
+   "meta_description": "Store plissé sur mesure pour vitres de cliniques et de cabinets : il protège l’intimité des patients, maîtrise la lumière du jour et s’essuie facilement.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une clinique ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En salle de consultation, le patient ne veut pas être exposé aux yeux de tous ceux qui passent devant la fenêtre. La pièce ne doit pourtant pas devenir sombre et fermée : le médecin et le patient ont besoin de suffisamment de lumière.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le <strong>modèle top-down/bottom-up</strong> garde la partie basse fermée et coupe la vue depuis la rue, tout en laissant la pièce claire grâce à la lumière venue d’en haut.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Quand le même tissu et la même couleur sont utilisés dans les espaces d’attente, de consultation et d’accueil, la clinique offre un aspect uniforme.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une clinique ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salles de consultation et de soins"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour couper la visibilité depuis l’extérieur, un tissu semi-occultant convient. Dans les pièces équipées d’appareils sensibles à la lumière ou d’écrans, on peut choisir un tissu blackout.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La position du patient allongé ne doit pas être perceptible depuis l’extérieur. Le modèle dont la partie basse reste fermée coupe cette vue tout en laissant passer la lumière du jour dont le médecin a besoin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Attente et accueil"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans la salle d’attente, le tissu tamisant adoucit la lumière dure. Si la vitre devant l’accueil se trouve dans une zone de travail sur écran, un tissu semi-occultant réduit les reflets. Dans les deux espaces, un tissu lisse, lavable à l’éponge humide, facilite le nettoyage quotidien.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mécanisme sûr"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le système sans fil à ressort n’a aucun cordon pendant. Dans une clinique qui reçoit des enfants et des patients âgés, cela réduit le risque d’accrochage.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour une vitre placée en hauteur ou cachée derrière un meuble, l’option motorisée et télécommandée convient.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de clinique"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une salle de consultation, le devant de la vitre est souvent occupé par des appareils ou des meubles. Lors de la prise de mesures, pensez à l’espace où le store s’ouvrira et se fermera indépendamment de ces objets, et notez les obstacles.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Chaque vitre différente, comme une porte vitrée ou une cloison latérale, se mesure séparément. La pose sans perçage sur l’ouvrant protège la peinture et le cadre : aucuns travaux ne sont nécessaires dans un cabinet loué. Pour une clinique à plusieurs salles, vous pouvez obtenir une commande groupée et une offre professionnelle auprès de notre équipe commerciale.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Assure-t-il l’intimité en salle de consultation ?",
+       "answer": "<p>Oui. Le modèle dont la partie basse reste fermée coupe la vue de l’extérieur, et la lumière continue d’entrer par le haut.</p>"
+      },
+      {
+       "question": "Le tissu se nettoie-t-il à l’éponge ?",
+       "answer": "<p>Il existe des tissus lisses, lavables à l’éponge humide. Vérifiez cette caractéristique du tissu lors de la commande.</p>"
+      },
+      {
+       "question": "Existe-t-il un système sans cordon ?",
+       "answer": "<p>Oui. Le mécanisme sans fil à ressort n’a aucun cordon pendant.</p>"
+      },
+      {
+       "question": "Peut-on obscurcir une pièce où se trouvent des appareils sensibles à la lumière ?",
+       "answer": "<p>Un tissu blackout protège nettement la pièce de la lumière du jour.</p>"
+      },
+      {
+       "question": "Peut-on passer une commande groupée pour une clinique à plusieurs salles ?",
+       "answer": "<p>Oui. Pour une offre professionnelle, contactez notre équipe commerciale.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Kliniek",
+   "slug": "plissegordijn-voor-kliniek",
+   "summary": "In spreekkamers staat privacy voorop. Een plisségordijn geeft afscherming op raamhoogte en is dankzij afneembare stof gemakkelijk te onderhouden.",
+   "meta_title": "Plisségordijn voor kliniek | Privacy en netheid",
+   "meta_description": "Plisségordijn op maat voor klinieken en praktijkruimtes: beschermt de privacy van patiënten, regelt het daglicht en is gemakkelijk schoon te vegen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een kliniek?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een spreekkamer wil een patiënt niet zichtbaar zijn voor iedereen die langs het raam loopt. De kamer mag toch niet schemerig en afgesloten worden; arts en patiënt hebben voldoende licht nodig.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het <strong>model dat van boven en van onderen opent</strong> houdt het onderste deel gesloten en weert zo het zicht vanaf de straat, terwijl het licht van boven de kamer helder houdt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Worden in wacht-, spreek- en receptieruimte dezelfde stof en kleur gebruikt, dan oogt de kliniek eenduidig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een kliniek?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Spreek- en behandelkamers"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Om het zicht van buitenaf te blokkeren, is verduisterende stof (dimout) geschikt. In kamers met lichtgevoelige apparatuur of beeldschermen kan volledig verduisterende stof worden gekozen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De positie waarin de patiënt ligt, mag van buiten niet te zien zijn. Het model met een gesloten onderste deel blokkeert dit zicht en laat het daglicht door dat de arts nodig heeft.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wachtruimte en receptie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lichtfilterende stof verzacht in de wachtruimte fel licht. Staat het raam bij de receptie in een werkruimte met beeldschermen, dan vermindert verduisterende stof (dimout) de schittering. In beide ruimtes maakt stof met een gladde structuur die met een vochtige doek kan worden afgenomen het dagelijks schoonmaken gemakkelijk.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Veilig mechanisme"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het koordloze systeem met veerspanning heeft geen hangend koord. In een kliniek waar kinderen en oudere patiënten komen, verkleint dit het risico op verstrikking.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor ramen die hoog zitten of achter meubilair verdwijnen, is de gemotoriseerde uitvoering met afstandsbediening geschikt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor klinikramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor het raam van een spreekkamer staan vaak apparatuur of meubels. Denk bij het opmeten aan de ruimte waarin het gordijn open- en dichtgaat, los van deze spullen, en noteer de obstakels.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Verschillende ramen, zoals een glazen deur en een zijpaneel, worden elk apart opgemeten. Montage zonder boren op de raamvleugel spaart verf en kozijn; in een gehuurde praktijk is geen verbouwing nodig. Voor een kliniek met meerdere kamers kunt u bij ons verkoopteam een bulkbestelling en een zakelijke offerte aanvragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Zorgt het voor privacy in de spreekkamer?",
+       "answer": "<p>Ja. Het model met een gesloten onderste deel weert het zicht van buitenaf, terwijl er bovenin licht blijft binnenvallen.</p>"
+      },
+      {
+       "question": "Kan de stof schoon worden geveegd?",
+       "answer": "<p>Er zijn stoffen met een gladde structuur die met een vochtige doek kunnen worden afgenomen. Controleer bij het bestellen of de stof deze eigenschap heeft.</p>"
+      },
+      {
+       "question": "Is er een koordloos systeem in plaats van een koord?",
+       "answer": "<p>Ja. Het koordloze mechanisme met veerspanning heeft geen hangend koord.</p>"
+      },
+      {
+       "question": "Kan een kamer met lichtgevoelige apparatuur worden verduisterd?",
+       "answer": "<p>Volledig verduisterende stof maakt de kamer tegen daglicht merkbaar donker.</p>"
+      },
+      {
+       "question": "Kan voor een kliniek met meerdere kamers een bulkbestelling worden geplaatst?",
+       "answer": "<p>Ja. Neem voor een zakelijke offerte contact op met ons verkoopteam.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

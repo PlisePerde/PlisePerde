@@ -1,0 +1,566 @@
+{
+ "kind": "service_offering",
+ "offering": "measurement",
+ "locales": {
+  "tr": {
+   "title": "Ücretsiz Ölçü Alma Desteği",
+   "slug": "olcu-alma-destegi",
+   "summary": "Ölçüyü kendiniz alın ya da hizmet bölgelerinde ekibe bırakın; perdeniz pencerenize doğru en ve boyla üretilsin.",
+   "meta_title": "Ölçü Alma Desteği | Doğru Ölçü, Tam Oturan Perde",
+   "meta_description": "Plise perde ölçüsünü ölçü rehberiyle kendiniz alabilir ya da hizmet bölgelerinde yerinde ölçüm hizmetini seçebilirsiniz. Süreci ve ayrıntıları inceleyin.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ölçü Alma Desteği Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde ölçüye özel üretilir. Bu yüzden siparişteki en ve boy değeri, perdenin camınıza oturmasını doğrudan belirler. Ölçü alma desteği, bu değere güvenle ulaşmanız için iki yol sunar: ölçüyü kendiniz alırsınız ya da hizmet bölgelerinde ölçümü ekibe bırakırsınız.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kendi ölçüsünü almak isteyenler, bulunduğu ilde ekip hizmeti olmayanlar ve değerinden emin olmak isteyenler için uygundur. Perde cam kanadına delmeden monte edildiği için ölçü de pencerenin tamamına değil, <strong>cam kanadına</strong> göre alınır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ölçü alma desteği bir zorunluluk değil, sipariş öncesi güvence adımıdır. Ölçüsünden emin olan müşteri doğrudan sihirbaza geçebilir; tereddüdü olan ise sipariş vermeden önce destek isteyebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ölçü Süreci Nasıl İşler?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Sitedeki ölçü rehberini açın. Sihirbazda “Nasıl ölçerim?” bağlantısı da aynı rehbere götürür.",
+      "Cam kanadınızın en ve boy ölçüsünü rehberdeki adımlara göre alın ve not edin.",
+      "Sihirbazda ölçüyü santimetre olarak girin. İzin verilen en ve boy sınırı alanın yanında görünür; sınır dışı bir değer girilemez.",
+      "Dilerseniz siparişin hizmet adımında yerinde ölçümü seçin. Bu seçenek yalnız hizmet bölgelerinde sunulur.",
+      "Ölçüler tamamlanınca siparişi verin. Üretim, ölçü girilmeden başlamaz."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sihirbazda hazır bir varsayılan ölçü bulunmaz. Her değeri pencerenize bakarak siz girersiniz, bu da yanlışlıkla standart bir ölçüyle sipariş vermenizi önler.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ölçü, perdenin pencereye oturup oturmayacağını belirleyen en önemli veridir. Bu yüzden değerleri girmeden önce bir kez daha kontrol etmek, üretim sonrası düzeltme ihtiyacını ortadan kaldırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ölçü Alırken Dikkat Edilecekler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kendiniz Ölçecekseniz"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ayrıntılı yöntem, kullanılacak araç ve ölçü noktaları ölçü rehberindedir. Rehberi adım adım izlemeniz yeterlidir. Emin olamadığınız bir değer olursa siparişi vermeden önce WhatsApp yazışması ya da iletişim sayfası üzerinden sorabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yerinde Ölçüm Seçecekseniz"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hizmet bölgelerinde ölçüyü ekip alır. Bu, siparişte hizmet adımında seçilen bir hizmettir ve bedel durumu sayfadaki hizmet panelinde ayardan görünür. Ekibin sahada aldığı ölçü son ölçüdür ve siparişinize yazılır. Yerinde ölçüm seçilen siparişte üretim, bu ölçü girilene kadar başlamaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Şekilli Camlar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli, üçgen, trapez ve yuvarlak camlar standart ölçüyle yapılmaz. Bu camlar için özel ölçü gerekir. Pencereniz böyleyse işe önce ölçü rehberine bakarak başlayın, kararsız kalırsanız hizmet bölgesindeyseniz keşif randevusu, değilseniz yazışma yoluyla destek isteyin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Ölçüyü kendim alsam yeterli olur mu?",
+       "answer": "<p>Evet, ölçü rehberini izleyerek alınan ölçüyle sipariş verebilirsiniz. Rehber, ölçünün cam kanadına göre nasıl alınacağını anlatır.</p>"
+      },
+      {
+       "question": "Yerinde ölçüm her ilde yapılıyor mu?",
+       "answer": "<p>Hayır, yerinde ölçüm yalnız hizmet bölgelerinde yapılır. Diğer illerde ölçü rehberiyle kendiniz ölçersiniz, sorularınız için yazışma yoluyla destek alabilirsiniz.</p>"
+      },
+      {
+       "question": "Ölçü santimetre mi, milimetre mi girilir?",
+       "answer": "<p>Sihirbaz ölçüyü santimetre olarak ister. İzin verilen en ve boy sınırı alanın yanında görünür.</p>"
+      },
+      {
+       "question": "Ekibin aldığı ölçü ile benim ölçüm farklı çıkarsa hangisi geçerli olur?",
+       "answer": "<p>Yerinde ölçüm seçtiyseniz ekibin sahada aldığı ölçü son ölçüdür ve siparişe o yazılır.</p>"
+      },
+      {
+       "question": "Şekilli camlara perde yapılır mı?",
+       "answer": "<p>Evet, eğimli, üçgen, trapez ve yuvarlak camlar için özel ölçüyle üretim yapılır. Bu camlarda ölçü rehberine bakıp destek istemeniz önerilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Free Measurement Support",
+   "slug": "free-measurement-support",
+   "summary": "Take the measurements yourself or leave them to our team in the service regions, so your blind is made to the right width and height.",
+   "meta_title": "Measurement Support | Right Size, Perfect Fit",
+   "meta_description": "Measure your pleated blind yourself with the measuring guide, or choose on-site measuring in the service regions. See the process and details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is Measurement Support?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pleated blinds are made to measure. That is why the width and height in your order directly decide how well the blind fits your window. Measurement support offers two ways to get these values with confidence: you take the measurements yourself, or you leave them to our team in the service regions.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>It suits those who want to measure themselves, those whose province has no team service and those who want to be sure of their values. Because the blind is mounted on the window sash without drilling, the measurements are taken not for the whole window but for the <strong>window sash</strong>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Measurement support is not a requirement but a reassurance step before ordering. Customers who are sure of their measurements can go straight to the configurator; those with doubts can ask for support before ordering.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How the Measuring Process Works"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Open the measuring guide on the site. The “How do I measure?” link in the configurator leads to the same guide.",
+      "Take the width and height of your window sash following the steps in the guide and write them down.",
+      "Enter the measurements in centimeters in the configurator. The allowed width and height range appears next to the field, and a value outside it cannot be entered.",
+      "If you wish, choose on-site measuring in the service step of the order. This option is offered only in the service regions.",
+      "Place the order once the measurements are complete. Production does not start before the measurements are entered."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The configurator has no ready-made default measurement. You enter every value by looking at your own window, which prevents you from ordering with a standard size by mistake.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The measurement is the most important data point in deciding whether the blind will fit the window. That is why checking the values once more before entering them removes the need for corrections after production.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Consider When Measuring"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "If You Will Measure Yourself"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The detailed method, the tools to use and the measuring points are in the measuring guide. Simply follow the guide step by step. If you are unsure about a value, you can ask through WhatsApp messaging or the contact page before placing your order.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "If You Choose On-Site Measuring"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the service regions, our team takes the measurements. This is a service selected in the service step of the order, and whether a fee applies is shown from the settings in the service panel on the page. The measurement our team takes on site is the final one and is written into your order. For an order with on-site measuring, production does not start until this measurement is entered.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Shaped Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sloped, triangular, trapezoid and round windows cannot be made with a standard measurement. These windows need a custom measurement. If your window is like this, start with the measuring guide; if you are still unsure, request a survey appointment if you are in a service region, or ask for support by messaging us if you are not.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is it enough if I measure myself?",
+       "answer": "<p>Yes, you can order with measurements taken by following the measuring guide. The guide explains how to measure for the window sash.</p>"
+      },
+      {
+       "question": "Is on-site measuring available in every province?",
+       "answer": "<p>No, on-site measuring is available only in the service regions. In other provinces, you measure yourself with the measuring guide, and you can get help with your questions by messaging us.</p>"
+      },
+      {
+       "question": "Do I enter the measurement in centimeters or millimeters?",
+       "answer": "<p>The configurator asks for the measurement in centimeters. The allowed width and height range appears next to the field.</p>"
+      },
+      {
+       "question": "If the team’s measurement differs from mine, which one applies?",
+       "answer": "<p>If you chose on-site measuring, the measurement our team takes on site is the final one and is written into the order.</p>"
+      },
+      {
+       "question": "Can blinds be made for shaped windows?",
+       "answer": "<p>Yes, sloped, triangular, trapezoid and round windows are made with a custom measurement. For these windows, we recommend consulting the measuring guide and asking for support.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Kostenlose Messhilfe",
+   "slug": "kostenlose-messhilfe",
+   "summary": "Messen Sie selbst oder überlassen Sie es in den Servicegebieten dem Team, damit Ihr Plissee in Breite und Höhe genau passt.",
+   "meta_title": "Messhilfe | Das richtige Maß, ein passendes Plissee",
+   "meta_description": "Das Maß des Plissees können Sie mit der Messanleitung selbst nehmen oder in den Servicegebieten das Aufmaß vor Ort wählen. Lesen Sie den Ablauf.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist die Messhilfe?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Plissee wird maßgefertigt. Deshalb entscheiden Breite und Höhe in der Bestellung unmittelbar darüber, ob es zu Ihrem Fenster passt. Die Messhilfe bietet zwei Wege zu einem verlässlichen Maß: Sie messen selbst, oder Sie überlassen das Aufmaß in den Servicegebieten dem Team.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sie eignet sich für alle, die selbst messen möchten, für alle, die in ihrer Region keinen Teamservice haben, und für alle, die ihres Maßes sicher sein wollen. Da das Plissee ohne Bohren montiert wird, messen Sie nicht das ganze Fenster, sondern den <strong>Glasflügel</strong>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Messhilfe ist keine Pflicht, sondern ein Sicherheitsschritt vor der Bestellung. Wer sich seines Maßes sicher ist, geht direkt zum Konfigurator; bei Zweifeln können Sie vor der Bestellung Unterstützung anfordern.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So läuft das Messen ab"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Öffnen Sie die Messanleitung auf der Website. Auch der Link „Wie messe ich?“ im Konfigurator führt zu derselben Anleitung.",
+      "Nehmen Sie Breite und Höhe Ihres Glasflügels nach den Schritten der Anleitung auf und notieren Sie sie.",
+      "Geben Sie das Maß im Konfigurator in Zentimetern ein. Die zulässige Breite und Höhe sehen Sie neben dem Feld; Werte außerhalb dieser Grenzen lassen sich nicht eingeben.",
+      "Wenn Sie möchten, wählen Sie im Bestellschritt „Leistungen“ das Aufmaß vor Ort. Diese Option gibt es nur in den Servicegebieten.",
+      "Schließen Sie die Bestellung ab, sobald alle Maße vorliegen. Die Fertigung beginnt nicht ohne Maßangabe."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Konfigurator gibt es kein voreingestelltes Standardmaß. Sie geben jeden Wert mit Blick auf Ihr Fenster ein, sodass Sie nicht versehentlich mit einem Standardmaß bestellen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Maß ist die wichtigste Angabe dafür, ob das Plissee zum Fenster passt. Wenn Sie die Werte vor der Eingabe noch einmal prüfen, vermeiden Sie spätere Korrekturen nach der Fertigung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Darauf sollten Sie beim Messen achten"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wenn Sie selbst messen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die genaue Methode, das Werkzeug und die Messpunkte stehen in der Messanleitung. Es genügt, ihr Schritt für Schritt zu folgen. Bei einem Wert, dessen Sie nicht sicher sind, können Sie vor der Bestellung über den WhatsApp-Chat oder die Kontaktseite nachfragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wenn Sie das Aufmaß vor Ort wählen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In den Servicegebieten nimmt das Team das Maß. Dies ist eine Leistung, die Sie im Bestellschritt „Leistungen“ wählen; ob sie etwas kostet, zeigt der Leistungsbereich der Seite aus den Einstellungen. Das vom Team vor Ort genommene Maß ist das endgültige Maß und wird in Ihre Bestellung eingetragen. Bei einer Bestellung mit Aufmaß vor Ort beginnt die Fertigung erst, wenn dieses Maß vorliegt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Formfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Schräge, dreieckige, trapezförmige und runde Fenster werden nicht mit Standardmaß gefertigt. Dafür ist ein Sondermaß nötig. Wenn Ihr Fenster so geformt ist, beginnen Sie mit der Messanleitung. Bleiben Zweifel, bitten Sie im Servicegebiet um einen Beratungstermin, sonst um Unterstützung per Chat.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Reicht es, wenn ich selbst messe?",
+       "answer": "<p>Ja, Sie können mit dem Maß bestellen, das Sie nach der Messanleitung genommen haben. Die Anleitung erklärt, wie am Glasflügel gemessen wird.</p>"
+      },
+      {
+       "question": "Wird das Aufmaß vor Ort in jeder Region angeboten?",
+       "answer": "<p>Nein, das Aufmaß vor Ort gibt es nur in den Servicegebieten. In anderen Regionen messen Sie mit der Messanleitung selbst und erhalten bei Fragen Unterstützung per Chat.</p>"
+      },
+      {
+       "question": "Gebe ich das Maß in Zentimetern oder Millimetern ein?",
+       "answer": "<p>Der Konfigurator verlangt das Maß in Zentimetern. Die zulässige Breite und Höhe sehen Sie neben dem Feld.</p>"
+      },
+      {
+       "question": "Welches Maß gilt, wenn das Maß des Teams von meinem abweicht?",
+       "answer": "<p>Wenn Sie das Aufmaß vor Ort gewählt haben, ist das vom Team genommene Maß das endgültige und wird in die Bestellung eingetragen.</p>"
+      },
+      {
+       "question": "Werden auch Formfenster mit Plissees ausgestattet?",
+       "answer": "<p>Ja, für schräge, dreieckige, trapezförmige und runde Fenster wird mit Sondermaß gefertigt. Bei diesen Fenstern empfiehlt es sich, die Messanleitung zu lesen und Unterstützung anzufordern.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Aide à la prise de mesures gratuite",
+   "slug": "aide-a-la-prise-de-mesures-gratuite",
+   "summary": "Prenez les mesures vous-même ou confiez-les à l’équipe dans nos zones d’intervention, pour un store ajusté à votre fenêtre.",
+   "meta_title": "Aide à la prise de mesures | Un store bien ajusté",
+   "meta_description": "Prenez vous-même les mesures de votre store plissé avec le guide, ou choisissez la prise de mesures sur place dans nos zones d’intervention. Voir le détail.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu’est-ce que l’aide à la prise de mesures ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé est fabriqué sur mesure. La largeur et la hauteur saisies à la commande déterminent donc directement l’ajustement du store à votre vitrage. L’aide à la prise de mesures vous offre deux voies pour obtenir ces valeurs en confiance : vous mesurez vous-même, ou vous confiez les mesures à l’équipe dans nos zones d’intervention.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Elle convient à ceux qui veulent mesurer eux-mêmes, à ceux qui habitent un département sans équipe sur place et à ceux qui veulent s’assurer de leurs valeurs. Comme le store se pose sans perçage sur le vantail, la mesure se prend sur le <strong>vantail</strong> et non sur l’ensemble de la fenêtre.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’aide à la prise de mesures n’est pas une obligation, mais une étape de sécurité avant la commande. Si vous êtes sûr de vos mesures, vous pouvez passer directement à l’assistant, et en cas de doute, vous pouvez demander de l’aide avant de commander.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment se déroule la prise de mesures ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Ouvrez le guide de mesure du site. Le lien « Comment mesurer ? » de l’assistant mène au même guide.",
+      "Prenez la largeur et la hauteur de votre vantail en suivant les étapes du guide, et notez-les.",
+      "Dans l’assistant, saisissez les mesures en centimètres. Les limites de largeur et de hauteur autorisées s’affichent à côté du champ, et une valeur hors limites ne peut pas être saisie.",
+      "Si vous le souhaitez, choisissez la prise de mesures sur place à l’étape des services de la commande. Cette option n’est proposée que dans nos zones d’intervention.",
+      "Une fois les mesures complètes, passez la commande. La fabrication ne démarre pas tant que les mesures ne sont pas saisies."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’assistant n’affiche aucune mesure par défaut. Vous saisissez chaque valeur en regardant votre fenêtre, ce qui évite de commander par erreur avec une mesure standard.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La mesure est la donnée la plus importante pour savoir si le store s’ajustera à la fenêtre. Vérifier une dernière fois les valeurs avant de les saisir évite d’avoir à corriger après la fabrication.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Points d’attention pour les mesures"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Si vous mesurez vous-même"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La méthode détaillée, les outils à utiliser et les points de mesure figurent dans le guide de mesure. Il suffit de le suivre pas à pas. En cas de doute sur une valeur, vous pouvez poser la question par WhatsApp ou via la page de contact avant de commander.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Si vous choisissez la prise de mesures sur place"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans nos zones d’intervention, l’équipe prend les mesures. C’est un service que l’on choisit à l’étape des services de la commande, et son tarif s’affiche, d’après les réglages, dans le panneau des services de la page. La mesure relevée par l’équipe sur place fait foi et est inscrite dans votre commande. Pour une commande avec prise de mesures sur place, la fabrication ne démarre qu’une fois cette mesure saisie.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vitrages de forme particulière"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les vitrages inclinés, triangulaires, trapézoïdaux et ronds ne se font pas avec une mesure standard. Ils demandent une mesure spécifique. Si votre fenêtre est de ce type, commencez par consulter le guide de mesure. En cas de doute, demandez un rendez-vous d’étude si vous êtes en zone d’intervention, sinon de l’aide par écrit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Suffit-il que je prenne moi-même les mesures ?",
+       "answer": "<p>Oui, vous pouvez commander avec les mesures prises d’après le guide de mesure. Il explique comment mesurer sur le vantail.</p>"
+      },
+      {
+       "question": "La prise de mesures sur place est-elle proposée dans tous les départements ?",
+       "answer": "<p>Non, elle n’est proposée que dans nos zones d’intervention. Ailleurs, vous mesurez vous-même avec le guide et pouvez obtenir de l’aide par écrit pour vos questions.</p>"
+      },
+      {
+       "question": "Les mesures se saisissent-elles en centimètres ou en millimètres ?",
+       "answer": "<p>L’assistant demande les mesures en centimètres. Les limites de largeur et de hauteur autorisées s’affichent à côté du champ.</p>"
+      },
+      {
+       "question": "Si la mesure de l’équipe diffère de la mienne, laquelle fait foi ?",
+       "answer": "<p>Si vous avez choisi la prise de mesures sur place, la mesure relevée par l’équipe fait foi et c’est elle qui est inscrite dans la commande.</p>"
+      },
+      {
+       "question": "Fait-on des stores pour les vitrages de forme particulière ?",
+       "answer": "<p>Oui, les vitrages inclinés, triangulaires, trapézoïdaux et ronds sont fabriqués avec une mesure spécifique. Pour ces vitrages, il est conseillé de consulter le guide de mesure et de demander de l’aide.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Gratis Meetondersteuning",
+   "slug": "gratis-meetondersteuning",
+   "summary": "Meet zelf of laat het team in de servicegebieden meten, zodat uw gordijn in de juiste breedte en hoogte voor uw raam wordt gemaakt.",
+   "meta_title": "Meetondersteuning | Juiste maat, perfecte pasvorm",
+   "meta_description": "Meet uw plisségordijn zelf op met de meetgids of kies in onze servicegebieden voor opmeting ter plaatse. Bekijk het proces en de details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is meetondersteuning?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn wordt op maat gemaakt. Daarom bepalen de breedte en de hoogte in de bestelling direct hoe het gordijn in uw raam past. Meetondersteuning biedt twee wegen om deze waarden met vertrouwen te bepalen: u meet zelf, of u laat het meten in de servicegebieden over aan het team.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het is geschikt voor wie zelf wil meten, voor wie in een provincie woont waar geen teamservice is en voor wie zeker wil zijn van de maat. Omdat het gordijn zonder boren op het glasvlak wordt gemonteerd, wordt er niet gemeten op het hele raam, maar op het <strong>glasvlak</strong>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Meetondersteuning is geen verplichting maar een zekerheidsstap vóór de bestelling. Wie zeker is van de maat, kan direct naar de configurator; wie twijfelt, kan vóór het bestellen om hulp vragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe verloopt het meetproces?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Open de meetgids op de site. In de configurator leidt ook de link ‘Hoe meet ik?’ naar dezelfde gids.",
+      "Meet de breedte en hoogte van uw glasvlak volgens de stappen in de gids en noteer ze.",
+      "Voer de maat in centimeters in de configurator in. De toegestane breedte en hoogte staan naast het veld; een waarde buiten de limiet kunt u niet invoeren.",
+      "Wilt u dat, kies dan in de dienstenstap van de bestelling voor opmeting ter plaatse. Deze optie wordt alleen in de servicegebieden aangeboden.",
+      "Plaats de bestelling zodra de maten compleet zijn. De productie begint niet zolang er geen maat is ingevoerd."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de configurator staat geen kant-en-klare standaardmaat. U voert elke waarde in door naar uw raam te kijken, zodat u niet per ongeluk met een standaardmaat bestelt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De maat is het belangrijkste gegeven dat bepaalt of het gordijn in het raam past. Controleer de waarden daarom nog een keer voordat u ze invoert; dan hoeft er na de productie niets te worden gecorrigeerd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar let u op bij het meten?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Als u zelf meet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De gedetailleerde methode, het gereedschap en de meetpunten staan in de meetgids. Het volstaat de gids stap voor stap te volgen. Bent u over een waarde niet zeker, dan kunt u vóór de bestelling een vraag stellen via WhatsApp of via de contactpagina.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Als u opmeting ter plaatse kiest"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de servicegebieden meet het team. Dit is een dienst die u in de dienstenstap van de bestelling kiest; of er kosten aan verbonden zijn, ziet u in het dienstenpaneel op de pagina, afkomstig uit de instellingen. De maat die het team ter plaatse neemt, is de definitieve maat en wordt in uw bestelling vastgelegd. Bij een bestelling met opmeting ter plaatse begint de productie niet voordat deze maat is ingevoerd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ramen met een bijzondere vorm"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Schuine, driehoekige, trapeziumvormige en ronde ramen worden niet met een standaardmaat gemaakt. Voor deze ramen is een speciale maat nodig. Is uw raam zo, begin dan met de meetgids; blijft u twijfelen, vraag dan hulp: een adviesgesprek als u in een servicegebied woont, en anders via een bericht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is het genoeg als ik zelf meet?",
+       "answer": "<p>Ja, u kunt bestellen met een maat die u volgens de meetgids hebt genomen. De gids legt uit hoe u de maat op het glasvlak neemt.</p>"
+      },
+      {
+       "question": "Wordt er in elke provincie ter plaatse gemeten?",
+       "answer": "<p>Nee, opmeting ter plaatse vindt alleen plaats in de servicegebieden. Elders meet u zelf met de meetgids en kunt u voor vragen hulp krijgen via een bericht.</p>"
+      },
+      {
+       "question": "Voer ik de maat in centimeters of millimeters in?",
+       "answer": "<p>De configurator vraagt de maat in centimeters. De toegestane breedte en hoogte staan naast het veld.</p>"
+      },
+      {
+       "question": "Welke maat geldt als mijn maat afwijkt van die van het team?",
+       "answer": "<p>Hebt u opmeting ter plaatse gekozen, dan is de maat die het team ter plaatse neemt de definitieve maat en wordt die in de bestelling vastgelegd.</p>"
+      },
+      {
+       "question": "Kunnen er gordijnen voor ramen met een bijzondere vorm worden gemaakt?",
+       "answer": "<p>Ja, voor schuine, driehoekige, trapeziumvormige en ronde ramen wordt op speciale maat geproduceerd. Bij deze ramen raden wij aan de meetgids te raadplegen en hulp te vragen.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

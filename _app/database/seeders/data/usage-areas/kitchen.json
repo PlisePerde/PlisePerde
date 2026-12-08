@@ -1,0 +1,471 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Mutfak Plise Perde",
+   "slug": "mutfak-plise-perde",
+   "summary": "Mutfakta buhar, yağ buğusu ve tezgâh yakınlığı belirleyicidir; nemli bezle silinebilen, delmeden takılan plise perde bu ortama uyar.",
+   "meta_title": "Mutfak Plise Perde | Silinebilir, Tezgâhı Kapatmaz",
+   "meta_description": "Mutfak camları için nemli bezle silinebilen kumaş seçenekleri, tezgâhı kapatmayan top-down kullanım ve delmeden montaj bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mutfakta Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mutfak, perde için en zorlu odalardan biridir. Yemek buharı, yağ buğusu ve sık havalandırma kumaşı yıpratır; kalın ve kıvrımlı perdeler kiri de kolay tutar. Kolay temizlenmeyen bir perde çok geçmeden gözden düşer.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perdede düz yüzeyli, toz tutmayan ve antistatik kumaş seçenekleri vardır. Nemli bezle silinebilen bir kumaşta temizlik, tezgâh silerken yapılan küçük bir harekete dönüşür; fon perdesi gibi yıkamak gerekmez.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mutfak İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Silinebilir Gün Işığı Kumaşı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mutfak camı çoğu zaman komşu pencerelere ya da sokağa bakar. Gün ışığı kumaşı doğal aydınlığı korurken dışarıdan içeriye net bakışı keser. Yüzeyi düz ve silinebilir olan kumaş, yağ buğusunun bıraktığı ince tabakayı temizlemeyi kolaylaştırır. Renk seçerken mutfağın ışığına bakın: açık tonlar ferah görünür, ancak lekeyi daha erken gösterir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tezgâh Hizası İçin Top-Down Kullanım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cam tezgâhın hemen üstündeyse perdeyi alttan yukarı çekmek yerine üstten aşağı indirebilirsiniz. Tezgâh hizası kapalı kalırken üst camdan gün ışığı girmeye devam eder; hem görülme sorunu çözülür hem de yemek hazırlarken aydınlık kaybolmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ocak Yakınındaki Camlar İçin Dikkat"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ocağın hemen yanındaki camlarda perdeyi açık alevden uzak tutun. Ocak ve davlumbaz düzenine bakarak kumaşla ocak arasında güvenli bir mesafe bırakmak gerekir. Şüpheniz varsa pencere ölçüsüyle birlikte bize danışın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mutfak Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mutfak pencereleri çoğunlukla küçüktür ve evyenin ya da tezgâhın üstünde yer alır. Cam üzerine delmeden (klemmfix) takılan perde fayansta, mermerde ya da çerçevede delik açmaz ve kanatla birlikte açılır. Ölçü alırken pencere ile tezgâh arasındaki boşluğa ve musluğun yüksekliğine bakın; perde armatüre değmemelidir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kanatlı pencerelerde her kanada ayrı perde takıldığı için havalandırırken yalnız açılan kanadın perdesini toplayabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Mutfakta plise perde yağ tutar mı?",
+       "answer": "<p>Düz yüzeyli ve antistatik kumaşlar toz ve yağ buğusunu zor tutar. Yine de zamanla ince bir tabaka oluşabilir; nemli bezle silinebilen kumaş seçerseniz temizlik kolaydır.</p>"
+      },
+      {
+       "question": "Ocak yanındaki pencereye takılır mı?",
+       "answer": "<p>Takılabilir, ancak perdeyi açık alevden uzak tutmak gerekir. Ocak ile pencere arasındaki mesafeye göre ölçü ve kumaş birlikte değerlendirilmelidir.</p>"
+      },
+      {
+       "question": "Mutfak için hangi kumaş türü daha uygundur?",
+       "answer": "<p>Silinebilir gün ışığı kumaşı çoğu mutfakta işe yarar; ışık alır, görüntüyü keser. Güneş doğrudan geliyorsa yarı karartma da düşünülebilir.</p>"
+      },
+      {
+       "question": "Tezgâhı kapatmadan perdeyi kullanabilir miyim?",
+       "answer": "<p>Top-down modelde perde üstten indirilir, alt kısım açık kalır. Tezgâh üstündeki camlarda bu kullanım çoğunlukla en rahat çözümdür.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Kitchen",
+   "slug": "pleated-blind-for-kitchen",
+   "summary": "In the kitchen, steam, grease vapor and counter proximity decide everything. A wipeable pleated blind that installs without drilling suits this setting.",
+   "meta_title": "Pleated Blind for Kitchen | Wipeable, Clears the Counter",
+   "meta_description": "Fabric options that wipe clean with a damp cloth for kitchen windows, top-down use that keeps the counter clear and no-drill installation details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for the Kitchen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The kitchen is one of the hardest rooms for a blind. Cooking steam, grease vapor and frequent airing wear on the fabric, and thick, pleated curtains collect dirt easily. A blind that is not easy to clean soon falls out of favor.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pleated blinds come in smooth, dust-repellent and antistatic fabric options. With fabric that wipes clean with a damp cloth, cleaning becomes a small motion made while wiping the counter; there is no need to wash it like a curtain.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for the Kitchen?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wipeable Light-Filtering Fabric"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A kitchen window often faces neighboring windows or the street. Light-filtering fabric keeps natural brightness while cutting a clear view from outside to inside. A fabric with a smooth, wipeable surface makes it easier to clean the thin film that grease vapor leaves behind. When choosing a color, look at the kitchen's light: light tones look airy but show stains sooner.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Top-Down Use at Counter Level"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If the window sits right above the counter, you can lower the blind from the top instead of pulling it up from the bottom. Counter level stays covered while daylight keeps coming in through the upper glass; the visibility problem is solved, and the brightness does not disappear while you prepare food.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Care for Windows Near the Stove"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On windows right next to the stove, keep the blind away from an open flame. Looking at the stove and range hood layout, you need to leave a safe distance between the fabric and the stove. If you are unsure, ask us along with the window size.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Kitchen Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kitchen windows are usually small and sit above the sink or the counter. A blind mounted on the glass without drilling (clip-fix) does not make holes in the tiles, the marble or the frame, and it opens together with the sash. When measuring, look at the gap between the window and the counter and at the height of the faucet; the blind should not touch the faucet.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On windows with sashes, a separate blind is fitted to each sash, so when airing the room you can gather only the blind on the sash that opens.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does a pleated blind collect grease in the kitchen?",
+       "answer": "<p>Smooth and antistatic fabrics hold dust and grease vapor poorly. Even so, a thin film may form over time; if you choose fabric that wipes clean with a damp cloth, cleaning is easy.</p>"
+      },
+      {
+       "question": "Can it be fitted to a window next to the stove?",
+       "answer": "<p>It can, but the blind must be kept away from an open flame. The size and the fabric should be considered together with the distance between the stove and the window.</p>"
+      },
+      {
+       "question": "Which fabric type suits the kitchen best?",
+       "answer": "<p>Wipeable light-filtering fabric works in most kitchens; it lets light in and cuts the view. If the sun comes in directly, room-darkening fabric can also be considered.</p>"
+      },
+      {
+       "question": "Can I use the blind without covering the counter?",
+       "answer": "<p>With a top-down model, the blind is lowered from the top and the lower part stays open. On windows above a counter, this is usually the most comfortable solution.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Küche",
+   "slug": "plissee-fuer-kueche",
+   "summary": "In der Küche zählen Dampf, Fettdunst und die Nähe zur Arbeitsplatte; ein feucht abwischbares Plissee ohne Bohren passt in diese Umgebung.",
+   "meta_title": "Plissee für Küche | Abwischbar, Arbeitsplatte frei",
+   "meta_description": "Feucht abwischbare Gewebe für Küchenfenster, Top-down-Nutzung, die die Arbeitsplatte freihält, und Hinweise zur Montage ohne Bohren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee in der Küche geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Küche ist einer der anspruchsvollsten Räume für einen Vorhang. Kochdampf, Fettdunst und häufiges Lüften setzen dem Gewebe zu; dicke, faltenreiche Vorhänge nehmen außerdem leicht Schmutz auf. Ein Vorhang, der sich nicht leicht reinigen lässt, hat bald ausgedient.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim Plissee gibt es Gewebe mit glatter Oberfläche, die keinen Staub binden, und antistatische Varianten. Bei einem Gewebe, das sich feucht abwischen lässt, wird die Reinigung zu einem kleinen Handgriff beim Abwischen der Arbeitsplatte; waschen müssen Sie es nicht wie eine Gardine.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell für die Küche?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Abwischbares Tageslichtgewebe"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Küchenfenster geht oft zu Nachbarfenstern oder zur Straße. Ein Tageslichtgewebe erhält die natürliche Helligkeit und hält zugleich den klaren Blick von außen ab. Ein Gewebe mit glatter, abwischbarer Oberfläche erleichtert es, den feinen Film zu reinigen, den Fettdunst hinterlässt. Achten Sie bei der Farbwahl auf das Licht der Küche: Helle Töne wirken frisch, zeigen Flecken aber früher.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Top-down-Nutzung auf Höhe der Arbeitsplatte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sitzt das Fenster direkt über der Arbeitsplatte, können Sie das Plissee, statt es von unten nach oben zu ziehen, von oben nach unten herablassen. Die Höhe der Arbeitsplatte bleibt verdeckt, während durch das obere Glas weiter Tageslicht hereinkommt; so ist das Problem der Einsicht gelöst, und beim Kochen geht die Helligkeit nicht verloren.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hinweis für Fenster neben dem Herd"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An Fenstern direkt neben dem Herd halten Sie das Plissee von offener Flamme fern. Je nach Anordnung von Herd und Dunstabzugshaube muss zwischen Gewebe und Herd ein sicherer Abstand bleiben. Wenn Sie unsicher sind, fragen Sie uns zusammen mit dem Fenstermaß.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Küchenfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Küchenfenster sind meist klein und liegen über der Spüle oder der Arbeitsplatte. Das ohne Bohren (Klemmfix) am Glas befestigte Plissee bohrt weder in Fliesen noch in Marmor oder Rahmen und öffnet sich mit dem Flügel. Achten Sie beim Aufmaß auf den Abstand zwischen Fenster und Arbeitsplatte und auf die Höhe des Wasserhahns; das Plissee darf die Armatur nicht berühren.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Fenstern mit mehreren Flügeln wird an jedem Flügel ein eigenes Plissee angebracht; beim Lüften können Sie nur das Plissee des geöffneten Flügels zusammenschieben.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Nimmt ein Plissee in der Küche Fett auf?",
+       "answer": "<p>Gewebe mit glatter Oberfläche und antistatische Gewebe binden Staub und Fettdunst nur schwer. Mit der Zeit kann sich dennoch ein feiner Film bilden; bei einem Gewebe, das sich feucht abwischen lässt, ist die Reinigung einfach.</p>"
+      },
+      {
+       "question": "Lässt es sich an einem Fenster neben dem Herd anbringen?",
+       "answer": "<p>Ja, doch das Plissee muss von offener Flamme ferngehalten werden. Maß und Gewebe sollten nach dem Abstand zwischen Herd und Fenster gemeinsam beurteilt werden.</p>"
+      },
+      {
+       "question": "Welche Gewebeart eignet sich am besten für die Küche?",
+       "answer": "<p>Ein abwischbares Tageslichtgewebe bewährt sich in den meisten Küchen; es lässt Licht herein und hält Einblicke ab. Bei direkter Sonne kommt auch ein Gewebe mit Verdunkelung (Dimout) in Betracht.</p>"
+      },
+      {
+       "question": "Kann ich das Plissee nutzen, ohne die Arbeitsplatte zu verdecken?",
+       "answer": "<p>Beim Top-down-Modell wird das Plissee von oben herabgelassen, während der untere Teil frei bleibt. An Fenstern über der Arbeitsplatte ist das meist die bequemste Lösung.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour cuisine",
+   "slug": "store-plisse-pour-cuisine",
+   "summary": "En cuisine, vapeur, buée grasse et proximité du plan de travail comptent. Le store plissé lavable à l’éponge humide, posé sans perçage, s’y adapte.",
+   "meta_title": "Store plissé cuisine | Lavable, libère le plan de travail",
+   "meta_description": "Tissus lavables à l’éponge humide pour les vitres de cuisine, usage top-down qui dégage le plan de travail et informations sur le montage sans perçage.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une cuisine ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La cuisine est l’une des pièces les plus difficiles pour un store. La vapeur de cuisson, la buée grasse et les aérations fréquentes usent le tissu, et les rideaux épais et ondulés retiennent aussi facilement la saleté. Un store qui ne se nettoie pas facilement est vite délaissé.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé existe en tissus lisses, qui ne retiennent pas la poussière, et en options antistatiques. Avec un tissu lavable à l’éponge humide, le nettoyage se résume à un petit geste quand on essuie le plan de travail : pas besoin de le laver comme un voilage.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une cuisine ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tissu tamisant lavable"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La vitre de cuisine donne souvent sur des fenêtres voisines ou sur la rue. Un tissu tamisant garde la clarté naturelle tout en coupant les regards directs vers l’intérieur. Un tissu à surface lisse et lavable permet de nettoyer facilement le fin film déposé par la buée grasse. Pour la couleur, regardez la lumière de votre cuisine : les teintes claires paraissent aérées, mais montrent plus tôt les taches.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Usage top-down à hauteur du plan de travail"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si la vitre est juste au-dessus du plan de travail, vous pouvez baisser le store par le haut plutôt que le remonter par le bas. La partie à hauteur du plan de travail reste fermée tandis que la lumière du jour entre par la vitre du haut : on règle la question des regards sans perdre la clarté pendant la préparation des repas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Attention aux vitres proches des feux"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les vitres juste à côté des feux, gardez le store à l’écart de la flamme nue. Selon l’agencement de la plaque et de la hotte, il faut laisser une distance de sécurité entre le tissu et la plaque. En cas de doute, consultez-nous avec les dimensions de la fenêtre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de cuisine"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les fenêtres de cuisine sont le plus souvent petites et situées au-dessus de l’évier ou du plan de travail. Posé sans perçage (Klemmfix) sur la vitre, le store ne perce ni la faïence, ni le marbre, ni le cadre, et s’ouvre avec l’ouvrant. En mesurant, regardez l’espace entre la fenêtre et le plan de travail ainsi que la hauteur du robinet : le store ne doit pas toucher la robinetterie.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur les fenêtres à plusieurs vantaux, un store distinct se pose sur chaque vantail : pour aérer, vous pouvez replier seulement le store du vantail qui s’ouvre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Le store plissé retient-il la graisse en cuisine ?",
+       "answer": "<p>Les tissus lisses et antistatiques retiennent difficilement la poussière et la buée grasse. Un fin film peut toutefois se former avec le temps : avec un tissu lavable à l’éponge humide, le nettoyage est facile.</p>"
+      },
+      {
+       "question": "Peut-on le poser sur la fenêtre à côté des feux ?",
+       "answer": "<p>Oui, mais il faut garder le store à l’écart de la flamme nue. Les dimensions et le tissu s’évaluent ensemble selon la distance entre la plaque et la fenêtre.</p>"
+      },
+      {
+       "question": "Quel type de tissu convient le mieux à une cuisine ?",
+       "answer": "<p>Un tissu tamisant lavable convient dans la plupart des cuisines : il laisse entrer la lumière et coupe la vue. Si le soleil frappe directement, le semi-occultant peut aussi être envisagé.</p>"
+      },
+      {
+       "question": "Puis-je utiliser le store sans couvrir le plan de travail ?",
+       "answer": "<p>Avec le modèle top-down, le store se baisse par le haut et la partie basse reste dégagée. Sur les vitres au-dessus du plan de travail, c’est le plus souvent la solution la plus commode.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Keuken",
+   "slug": "plissegordijn-voor-keuken",
+   "summary": "In de keuken bepalen stoom, vetdamp en de nabijheid van het aanrecht de keuze; een afneembaar plisségordijn zonder boren past bij deze omgeving.",
+   "meta_title": "Plisségordijn voor keuken | Afneembaar, aanrecht vrij",
+   "meta_description": "Voor keukenramen: afneembare stof, top-down-gebruik dat het aanrecht vrijlaat en montage zonder boren. Lees waar u op moet letten bij de keuze.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor de keuken?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De keuken is een van de lastigste ruimtes voor een gordijn. Kookstoom, vetdamp en vaak ventileren tasten de stof aan; dikke gordijnen met plooien houden ook gemakkelijk vuil vast. Een gordijn dat niet gemakkelijk schoon te maken is, wordt snel een doorn in het oog.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een plisségordijn zijn er stoffen met een gladde structuur, die geen stof vasthouden en antistatisch zijn. Bij een stof die met een vochtige doek kan worden afgenomen, wordt schoonmaken een kleine handeling tijdens het afnemen van het aanrecht; u hoeft het niet te wassen als een vitrage.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor de keuken?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Afneembare lichtfilterende stof"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een keukenraam kijkt vaak uit op de ramen van de buren of op de straat. Lichtfilterende stof behoudt het natuurlijke licht en blokkeert het heldere zicht van buiten naar binnen. Stof met een gladde, afneembare structuur maakt het gemakkelijk om de dunne laag vetdamp schoon te vegen. Kijk bij de kleurkeuze naar het licht in de keuken: lichte tinten ogen ruim, maar laten vlekken eerder zien.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Top-down-gebruik op aanrechthoogte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Zit het raam vlak boven het aanrecht, dan kunt u het gordijn van boven naar beneden laten zakken in plaats van van onderaf omhoog te trekken. Het deel op aanrechthoogte blijft gesloten, terwijl er door het bovenste glas daglicht blijft binnenvallen; zo is het zicht van buiten opgelost en blijft het licht tijdens het koken behouden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Let op bij ramen vlak bij het fornuis"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Houd het gordijn bij ramen vlak naast het fornuis uit de buurt van open vuur. Kijk naar de opstelling van fornuis en afzuigkap en laat een veilige afstand tussen stof en fornuis. Twijfelt u, vraag het ons dan samen met de maat van het raam.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor keukenramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Keukenramen zijn meestal klein en zitten boven de gootsteen of het aanrecht. Een gordijn dat met klemmfix zonder boren op het glas wordt gemonteerd, boort geen gaten in tegels, marmer of kozijn en gaat met de raamvleugel mee open. Let bij het opmeten op de ruimte tussen het raam en het aanrecht en op de hoogte van de kraan; het gordijn mag de kraan niet raken.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij ramen met meerdere vleugels komt op elke vleugel een apart gordijn, zodat u bij het ventileren alleen het gordijn van de geopende vleugel hoeft op te schuiven.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Houdt een plisségordijn in de keuken vet vast?",
+       "answer": "<p>Stoffen met een gladde structuur en antistatische stoffen houden stof en vetdamp moeilijk vast. Na verloop van tijd kan er toch een dun laagje ontstaan; kiest u een stof die met een vochtige doek kan worden afgenomen, dan is schoonmaken gemakkelijk.</p>"
+      },
+      {
+       "question": "Kan het op een raam vlak naast het fornuis?",
+       "answer": "<p>Dat kan, maar het gordijn moet uit de buurt van open vuur blijven. Maat en stof moeten samen worden bekeken, afhankelijk van de afstand tussen fornuis en raam.</p>"
+      },
+      {
+       "question": "Welk stoftype is het meest geschikt voor de keuken?",
+       "answer": "<p>Afneembare lichtfilterende stof voldoet in de meeste keukens: ze laat licht door en blokkeert het zicht. Valt de zon direct binnen, dan kunt u ook verduisterende stof (dimout) overwegen.</p>"
+      },
+      {
+       "question": "Kan ik het gordijn gebruiken zonder het aanrecht te bedekken?",
+       "answer": "<p>Bij het top-down-model wordt het gordijn van boven naar beneden gelaten en blijft het onderste deel open. Bij ramen boven het aanrecht is dit meestal de handigste oplossing.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

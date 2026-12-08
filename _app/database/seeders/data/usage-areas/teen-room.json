@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Genç Odası Plise Perde",
+   "slug": "genc-odasi-plise-perde",
+   "summary": "Genç odası hem çalışma hem dinlenme odasıdır. Plise perde ekran parlamasını kısar, gece tam karartma sağlar ve odanın sade görünümüne uyar.",
+   "meta_title": "Genç Odası Plise Perde | Ders ve Uyku Dengesi",
+   "meta_description": "Genç odası için plise perde: ekran parlamasını azaltan kumaşlar, gece için tam karartma, sade görünüm ve delmeden montaj bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Genç Odasında Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Genç odası aynı anda çalışma masası, uyku alanı ve sosyal alandır. Gün içinde pencere önündeki masada ekran ya da kitap parlaması sorun olur, gece ise sokak ışığı uykuyu bölebilir. Odanın küçük olması durumunda perdenin yer kaplamaması da avantajdır; kumaş katlanıp camın üstünde ya da altında toplanır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde gün ışığını süzen kumaşla ders saatini, tam karartma kumaşla uyku saatini ayrı ayrı yönetmeye imkân verir. Sade görünümü odayı çocuksu göstermez. Zevkler hızla değiştiği için sade bir renk seçmek perdeyi uzun süre kullanmayı kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Genç Odası İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Çalışma Masası Önündeki Cam"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Masa pencerenin önündeyse gün ışığını süzen ya da yarı karartma kumaş ekran yansımasını azaltır. Üstten ve alttan açılan model, alt kısım kapalıyken gün ışığı almaya imkân verir ve karşı binadan görünmeyi önler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gece Karartması"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gece tam karanlık isteniyorsa tam karartma kumaş seçin. Kenarlarda ince ışık çizgileri kalabilir. Gün doğumunun erken olduğu yaz aylarında bu kumaş uyku saatini korumaya yardım eder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kablosuz Güvenlik ve Motorlu Seçenek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sarkan ip olmadığı için kablosuz sistem, odaya girip çıkan küçük kardeşler açısından da pratiktir. Motorlu seçenek yataktan ya da masadan kalkmadan perdeyi yönetmeyi sağlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Genç Odası Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pencere önüne masa ya da yatak konacaksa ölçü almadan önce yerleşimi netleştirin ve pencere kolunun yerini işaretleyin. Delmeden (klemmfix) montaj, oda düzeni değiştiğinde ya da taşınırken perdeyi sökmeyi kolaylaştırır. Balkon kapılı ya da geniş camlı odalarda her kanada ayrı perde takılır; motorlu seçenekte birden fazla cam tek kumandayla yönetilebilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş numunesi isteyerek rengi odanın gerçek ışığında görebilirsiniz; duvar rengiyle uyumlu sade tonlar genellikle uzun süre sıkmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Genç odasında ders çalışırken hangi kumaş uygun?",
+       "answer": "<p>Gün ışığını süzen ya da yarı karartma kumaş ekran yansımasını azaltır ve odayı aydınlık tutar.</p>"
+      },
+      {
+       "question": "Gece tam karanlık sağlar mı?",
+       "answer": "<p>Tam karartma kumaşla oda belirgin biçimde karartılır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+      },
+      {
+       "question": "Pencere önündeki masaya perde engel olur mu?",
+       "answer": "<p>Perde cam kanadına takılır; ölçü sırasında pencere kolunun ve kasanın yeri hesaba katılır.</p>"
+      },
+      {
+       "question": "Motorlu perde genç odası için uygun mu?",
+       "answer": "<p>Uzaktan kumandalı motorlu seçenek masadan ya da yataktan kalkmadan perdeyi yönetmeye imkân verir.</p>"
+      },
+      {
+       "question": "Delmeden takılır mı?",
+       "answer": "<p>Evet. Delmeden (klemmfix) montaj cam kanadında iz bırakmaz; taşınırken perdeyi söküp yeni eve götürebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Teens Room",
+   "slug": "pleated-blind-for-teens-room",
+   "summary": "A teen's room is both a study and a place to rest. A pleated blind cuts screen glare, gives full blackout at night and suits the room's simple look.",
+   "meta_title": "Pleated Blind for Teen's Room | Balancing Study and Sleep",
+   "meta_description": "Pleated blinds for a teen's room: fabrics that reduce screen glare, full blackout for night, a simple look and no-drill installation details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Teen's Room?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A teen's room is a study desk, a sleeping area and a social space at the same time. During the day, screen or book glare at the desk in front of the window is a problem, and at night street light can interrupt sleep. If the room is small, it is also an advantage that the blind takes no space; the fabric folds and gathers above or below the glass.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind lets you manage study hours with light-filtering fabric and sleep hours with blackout fabric. Its simple look does not make the room seem childish. Because tastes change quickly, choosing a simple color makes it easier to keep using the blind for a long time.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Teen's Room?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "The Window in Front of the Desk"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If the desk is in front of the window, fabric that filters daylight or room-darkening fabric reduces screen reflections. The model that opens from the top and the bottom lets daylight in while the lower part is closed, and it prevents being seen from the building opposite.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Darkening at Night"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you want full darkness at night, choose blackout fabric. Thin lines of light may remain at the edges. In summer, when the sun rises early, this fabric helps protect sleep.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cordless Safety and Motorized Option"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because there is no hanging cord, the cordless system is also practical for younger siblings who come and go in the room. The motorized option lets you operate the blind without getting up from the bed or the desk.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Teen's Room Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If a desk or bed will go in front of the window, settle the layout before measuring and mark the position of the window handle. No-drill (clip-fix) installation makes it easy to take the blind down when the room layout changes or when you move. In rooms with a balcony door or wide windows, a separate blind is fitted to each sash; with the motorized option, several windows can be managed with one remote.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>By asking for a fabric sample, you can see the color in the room's real light; simple tones that suit the wall color usually do not get tiresome for a long time.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Which fabric suits studying in a teen's room?",
+       "answer": "<p>Fabric that filters daylight or room-darkening fabric reduces screen reflections and keeps the room bright.</p>"
+      },
+      {
+       "question": "Does it give full darkness at night?",
+       "answer": "<p>With blackout fabric, the room is noticeably darkened; thin lines of light may remain at the edges.</p>"
+      },
+      {
+       "question": "Will the blind get in the way of a desk in front of the window?",
+       "answer": "<p>The blind mounts on the window sash; the position of the window handle and the frame is taken into account when measuring.</p>"
+      },
+      {
+       "question": "Is a motorized blind suitable for a teen's room?",
+       "answer": "<p>The remote-controlled motorized option lets you operate the blind without getting up from the desk or the bed.</p>"
+      },
+      {
+       "question": "Can it be installed without drilling?",
+       "answer": "<p>Yes. No-drill (clip-fix) installation leaves no marks on the sash, and you can take the blind down and bring it to a new home when you move.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Jugendzimmer",
+   "slug": "plissee-fuer-jugendzimmer",
+   "summary": "Das Jugendzimmer ist Arbeits- und Ruheraum zugleich. Das Plissee mildert die Bildschirmblendung, verdunkelt nachts vollständig und passt zum schlichten Raum.",
+   "meta_title": "Plissee fürs Jugendzimmer | Lernen und Schlafen",
+   "meta_description": "Plissee fürs Jugendzimmer: Gewebe gegen Bildschirmblendung, vollständige Verdunkelung für die Nacht, schlichte Optik und Hinweise zur Montage ohne Bohren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Jugendzimmer geeignet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Jugendzimmer ist Schreibtisch, Schlafplatz und Treffpunkt in einem. Tagsüber stört am Schreibtisch vor dem Fenster die Blendung auf Bildschirm oder Buch, nachts kann das Straßenlicht den Schlaf unterbrechen. Ist das Zimmer klein, ist es zudem von Vorteil, dass das Plissee keinen Platz braucht; das Gewebe faltet sich zusammen und sammelt sich oben oder unten am Fenster.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mit einem Gewebe, das das Tageslicht filtert, lässt sich die Lernzeit, mit einem Blackout-Gewebe die Schlafenszeit gesondert regeln. Die schlichte Optik lässt das Zimmer nicht kindlich wirken. Da sich der Geschmack schnell ändert, erleichtert eine schlichte Farbe, das Plissee lange zu nutzen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Jugendzimmer"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Das Fenster am Schreibtisch"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Steht der Schreibtisch vor dem Fenster, verringert ein Tageslichtgewebe oder ein Gewebe mit Verdunkelung (Dimout) die Spiegelung auf dem Bildschirm. Das Modell, das sich von oben und von unten öffnen lässt, erlaubt bei geschlossenem unterem Teil, Tageslicht zu bekommen, und verhindert Einblicke vom Gebäude gegenüber.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Verdunkelung für die Nacht"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Soll es nachts völlig dunkel sein, wählen Sie ein Blackout-Gewebe. An den Rändern können schmale Lichtlinien bleiben. In den Sommermonaten, in denen die Sonne früh aufgeht, hilft dieses Gewebe, die Schlafenszeit zu schützen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kabellose Sicherheit und motorisierte Variante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da keine Schnur herabhängt, ist das kabellose System auch im Hinblick auf kleine Geschwister praktisch, die ins Zimmer kommen und gehen. Mit der motorisierten Variante lässt sich das Plissee bedienen, ohne vom Bett oder vom Schreibtisch aufzustehen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Jugendzimmerfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Soll vor dem Fenster ein Schreibtisch oder ein Bett stehen, klären Sie die Anordnung vor dem Aufmaß und markieren Sie die Stelle des Fenstergriffs. Die Montage ohne Bohren (Klemmfix) erleichtert es, das Plissee abzunehmen, wenn sich die Zimmeranordnung ändert oder Sie umziehen. In Räumen mit Balkontür oder großen Fenstern wird an jedem Flügel ein eigenes Plissee angebracht; bei der motorisierten Variante lassen sich mehrere Fenster mit einer Fernbedienung steuern.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wenn Sie ein Gewebemuster anfordern, sehen Sie die Farbe im echten Licht des Zimmers; schlichte Töne, die zur Wandfarbe passen, werden in der Regel nicht so schnell langweilig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Welches Gewebe eignet sich im Jugendzimmer zum Lernen?",
+       "answer": "<p>Ein Gewebe, das das Tageslicht filtert, oder ein Gewebe mit Verdunkelung (Dimout) verringert die Spiegelung auf dem Bildschirm und hält den Raum hell.</p>"
+      },
+      {
+       "question": "Wird es nachts völlig dunkel?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird der Raum deutlich verdunkelt; an den Rändern können schmale Lichtlinien bleiben.</p>"
+      },
+      {
+       "question": "Stört das Plissee den Schreibtisch am Fenster?",
+       "answer": "<p>Das Plissee wird am Fensterflügel befestigt; beim Aufmaß werden die Stellen von Fenstergriff und Rahmen berücksichtigt.</p>"
+      },
+      {
+       "question": "Eignet sich die motorisierte Variante für ein Jugendzimmer?",
+       "answer": "<p>Mit der motorisierten Variante mit Fernbedienung lässt sich das Plissee bedienen, ohne vom Schreibtisch oder vom Bett aufzustehen.</p>"
+      },
+      {
+       "question": "Lässt es sich ohne Bohren anbringen?",
+       "answer": "<p>Ja. Die Klemmfix-Montage ohne Bohren hinterlässt am Fensterflügel keine Spuren; beim Umzug können Sie das Plissee abnehmen und ins neue Zuhause mitnehmen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour chambre d'ado",
+   "slug": "store-plisse-pour-chambre-d-ado",
+   "summary": "La chambre d’ado sert à la fois au travail et au repos. Le store plissé réduit l’éblouissement sur les écrans, obscurcit la nuit et garde un aspect sobre.",
+   "meta_title": "Store plissé chambre d’ado | Travail et sommeil",
+   "meta_description": "Store plissé pour chambre d’ado : tissus qui réduisent l’éblouissement sur écran, blackout pour la nuit, aspect sobre et infos de montage sans perçage.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une chambre d’ado"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La chambre d’un adolescent est à la fois bureau, coin sommeil et espace social. Dans la journée, le reflet sur l’écran ou le livre est un problème à la table devant la fenêtre, et la nuit l’éclairage de la rue peut troubler le sommeil. Dans une petite chambre, il est aussi avantageux que le store ne prenne pas de place : le tissu se replie en haut ou en bas de la vitre.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avec un tissu tamisant, le store plissé gère l’heure des devoirs, et avec un tissu blackout, l’heure du sommeil. Son aspect sobre ne fait pas enfantin à la chambre. Les goûts changeant vite, choisir une couleur sobre permet de garder le store longtemps.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une chambre d’ado"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vitre devant le bureau"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si la table est devant la fenêtre, un tissu tamisant ou semi-occultant réduit le reflet sur l’écran. Le modèle top-down/bottom-up, avec la partie basse fermée, laisse entrer la lumière du jour et évite d’être vu depuis l’immeuble d’en face.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Obscurité la nuit"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si l’on veut l’obscurité totale la nuit, choisissez un tissu blackout. De fins liserés de lumière peuvent subsister sur les bords. En été, quand le jour se lève tôt, ce tissu aide à préserver l’heure de sommeil.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sécurité du sans fil et option motorisée"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sans cordon pendant, le système sans fil est aussi pratique pour les petits frères et sœurs qui entrent et sortent de la chambre. L’option motorisée permet de commander le store sans se lever du lit ou du bureau.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de chambre d’ado"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si un bureau ou un lit doit être placé devant la fenêtre, arrêtez la disposition avant la prise de mesures et repérez l’emplacement de la poignée. Le montage sans perçage (Klemmfix) facilite le démontage du store lors d’un changement d’agencement ou d’un déménagement. Dans les pièces avec porte-fenêtre ou grandes vitres, un store distinct se pose sur chaque vantail, et avec l’option motorisée plusieurs vitres peuvent se commander avec une seule télécommande.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En demandant un échantillon de tissu, vous pouvez voir la couleur sous la lumière réelle de la pièce : les tons sobres, accordés à la couleur des murs, lassent généralement peu.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Quel tissu convient pour travailler dans une chambre d’ado ?",
+       "answer": "<p>Un tissu tamisant ou semi-occultant réduit le reflet sur l’écran et garde la pièce claire.</p>"
+      },
+      {
+       "question": "Assure-t-il l’obscurité totale la nuit ?",
+       "answer": "<p>Avec un tissu blackout, la pièce est nettement obscurcie, mais de fins liserés de lumière peuvent subsister sur les bords.</p>"
+      },
+      {
+       "question": "Gêne-t-il le bureau placé devant la fenêtre ?",
+       "answer": "<p>Le store se fixe sur l’ouvrant. Lors de la prise de mesures, on tient compte de l’emplacement de la poignée de la fenêtre et du dormant.</p>"
+      },
+      {
+       "question": "Un store motorisé convient-il à une chambre d’ado ?",
+       "answer": "<p>L’option motorisée et télécommandée permet de commander le store sans se lever du bureau ou du lit.</p>"
+      },
+      {
+       "question": "Se pose-t-il sans perçage ?",
+       "answer": "<p>Oui. Le montage sans perçage (Klemmfix) ne laisse aucune trace sur l’ouvrant, et en cas de déménagement, vous pouvez démonter le store et l’emporter dans le nouveau logement.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Jongerenkamer",
+   "slug": "plissegordijn-voor-jongerenkamer",
+   "summary": "Een jongerenkamer is werk- en rustkamer tegelijk. Een plisségordijn dempt schermschittering, verduistert 's nachts en past bij een rustige inrichting.",
+   "meta_title": "Plisségordijn voor jongerenkamer | Leren en slapen",
+   "meta_description": "Plisségordijn voor de jongerenkamer: stoffen die schermschittering verminderen, volledige verduistering 's nachts, rustige uitstraling en montage zonder boren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor de jongerenkamer?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een jongerenkamer is tegelijk werkplek, slaapruimte en sociale ruimte. Overdag is schittering van het scherm of boek op het bureau voor het raam een probleem, 's nachts kan straatlicht de slaap verstoren. Is de kamer klein, dan is het ook een voordeel dat het gordijn geen ruimte inneemt; de stof vouwt op en ligt boven of onder aan het raam.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Met een plisségordijn kunt u de leesuren regelen met lichtfilterende stof en de slaapuren met blackout-stof. De rustige uitstraling maakt de kamer niet kinderachtig. Omdat de smaak snel verandert, is een neutrale kleur handig om het gordijn lang te kunnen gebruiken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor de jongerenkamer?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Raam voor het bureau"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Staat het bureau voor het raam, dan vermindert lichtfilterende of verduisterende stof (dimout) de reflectie op het scherm. Het model dat van boven en van onderen opent, laat bij een gesloten onderste deel daglicht binnen en voorkomt dat men vanaf het gebouw aan de overkant naar binnen kijkt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Verduistering 's nachts"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wilt u 's nachts volledige duisternis, kies dan blackout-stof. Aan de randen kunnen dunne lichtstrepen overblijven. In de zomermaanden, als de zon vroeg opkomt, helpt deze stof het slaapritme te beschermen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Koordloze veiligheid en gemotoriseerde uitvoering"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat er geen hangend koord is, is het koordloze systeem ook praktisch voor jongere broertjes en zusjes die de kamer in en uit lopen. Met de gemotoriseerde uitvoering bedient u het gordijn zonder van bed of bureau op te staan.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor ramen in de jongerenkamer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Komt er een bureau of bed voor het raam, leg dan vóór het opmeten de indeling vast en markeer de plek van de raamgreep. Montage zonder boren (klemmfix) maakt het gemakkelijk om het gordijn te demonteren als de kamerindeling verandert of u verhuist. In kamers met een balkondeur of grote ramen komt op elke vleugel een apart gordijn; bij de gemotoriseerde uitvoering kunnen meerdere ramen met één afstandsbediening worden bediend.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Met een stofstaal ziet u de kleur in het echte licht van de kamer; rustige tinten die bij de wandkleur passen, vervelen meestal niet snel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Welke stof is geschikt voor huiswerk in de jongerenkamer?",
+       "answer": "<p>Lichtfilterende of verduisterende stof (dimout) vermindert de reflectie op het scherm en houdt de kamer licht.</p>"
+      },
+      {
+       "question": "Wordt het 's nachts helemaal donker?",
+       "answer": "<p>Met blackout-stof wordt de kamer merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+      },
+      {
+       "question": "Zit het gordijn het bureau voor het raam in de weg?",
+       "answer": "<p>Het gordijn wordt op de raamvleugel bevestigd; bij het opmeten wordt rekening gehouden met de plek van de raamgreep en het kozijn.</p>"
+      },
+      {
+       "question": "Is een gemotoriseerd gordijn geschikt voor een jongerenkamer?",
+       "answer": "<p>Met de gemotoriseerde uitvoering met afstandsbediening bedient u het gordijn zonder van het bureau of bed op te staan.</p>"
+      },
+      {
+       "question": "Kan het zonder boren worden bevestigd?",
+       "answer": "<p>Ja. Montage zonder boren (klemmfix) laat geen sporen op de raamvleugel achter; bij een verhuizing kunt u het gordijn demonteren en meenemen naar het nieuwe huis.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

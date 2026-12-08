@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "special_structure",
+ "locales": {
+  "tr": {
+   "title": "Isı Yalıtımlı Plise Perde",
+   "slug": "isi-yalitimli-plise-perde",
+   "summary": "Cam kışın ısıyı dışarı, yazın sıcağı içeri taşır. Petek dokulu plise perde camla oda arasına hava katmanı koyarak yalıtıma yardımcı olur.",
+   "meta_title": "Isı Yalıtımlı Plise Perde | Petek Kumaş",
+   "meta_description": "Petek (hücresel) kumaşlı plise perde camla oda arasında hava katmanı oluşturur. Kumaş seçimi, ışık düzeyi ve ölçüye özel montaj bilgileri burada.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Isı Yalıtımı İçin Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cam, duvara göre ısıyı çok daha kolay geçirir. Kışın pencere yakınındaki hava soğur, yazın güneş odayı camdan ısıtır. Tek camlı eski binalarda, geniş camlı salonlarda ve kuzeye bakan odalarda bu fark daha çok hissedilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Petek (honeycomb) kumaşın hücrelerinde durgun hava kalır ve camla oda arasında ek bir tampon oluşturur; bu, yalıtıma yardımcı olur. Perde cam ya da duvar yalıtımının yerini tutmaz, mevcut yalıtımı tamamlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yalıtım İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Petek Kumaş Yapısı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hücresel kumaş, tek katlı kumaşa göre camın önünde daha kalın bir hava katmanı oluşturur. Isı kaybının en çok hissedildiği odadan başlamak, bütçeyi en verimli kullanmanın yoludur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Işık Düzeyi Seçimi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Petek kumaş gün ışığını süzen, yarı karartma ya da tam karartma düzeyinde seçilebilir. Güneye ve batıya bakan camlarda karartmalı kumaş yazın içeri giren sıcağı da kısar; kuzey odalarında ışık geçiren kumaş gün ışığını korur. Perdeyi gün içinde doğru saatte indirmek önemlidir. Motorlu seçenek bunu her gün elle yapma zahmetini ortadan kaldırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Geniş ve Çok Camlı Odalar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde kanat bazında çalıştığı için geniş camlarda her kanada ayrı perde takılır. Motorlu seçenekte birden fazla cam tek noktadan yönetilir. Üstten ve alttan açılan modelde alt bölüm kapalıyken üstten gün ışığı alınır; mahremiyet korunur, oda aydınlık kalır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yalıtımlı Perde İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde, cam kanadına göre ölçüye özel üretilir. Delmeden (klemmfix) montajla kanatla birlikte hareket eder ve kiralık evde iz bırakmaz. İsterseniz çift cam arasına montaj da seçilebilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Çatı katındaki eğimli camlar ve şekilli pencereler için özel ölçüyle üretim yapılır. Ölçüyü rehberdeki adımlara göre alın; kumaş numunesiyle rengi odanın kendi ışığında görebilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Petek kumaş ne işe yarar?",
+       "answer": "<p>Hücrelerin içindeki hava katmanı cam ile oda arasında tampon oluşturur ve ısı geçişini yavaşlatmaya yardımcı olur.</p>"
+      },
+      {
+       "question": "Perde cam yalıtımının yerini tutar mı?",
+       "answer": "<p>Hayır. Plise perde mevcut yalıtımı tamamlar; çift cam ya da duvar yalıtımı gibi bir yapı çözümü değildir.</p>"
+      },
+      {
+       "question": "Yaz aylarında da işe yarar mı?",
+       "answer": "<p>Güneş alan camlarda yarı karartma ya da tam karartma kumaş, içeri giren sıcağı azaltmaya yardımcı olur.</p>"
+      },
+      {
+       "question": "Kiralık evde kullanılabilir mi?",
+       "answer": "<p>Evet. Delmeden montaj sayesinde cam kanadında iz bırakmadan takılır ve taşınırken sökülebilir.</p>"
+      },
+      {
+       "question": "Geniş pencerelere nasıl uygulanır?",
+       "answer": "<p>Her cam kanadına ayrı perde takılır. Motorlu seçenekte birden fazla kanat tek kumandayla yönetilebilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Heat-Insulated Pleated Blind",
+   "slug": "heat-insulated-pleated-blind",
+   "summary": "Glass lets heat out in winter and in during summer. Honeycomb pleated blinds put an air layer between the glass and the room to help with insulation.",
+   "meta_title": "Heat-Insulating Pleated Blind | Honeycomb Fabric",
+   "meta_description": "A pleated blind with honeycomb (cellular) fabric creates an air layer between the glass and the room. Fabric choice, light level and made-to-measure mounting.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for Thermal Insulation?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Glass lets heat through far more easily than a wall. In winter the air near the window cools, and in summer the sun heats the room through the glass. This difference is felt most in old single-glazed buildings, living rooms with large windows and north-facing rooms.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Still air stays in the cells of honeycomb fabric and forms an extra buffer between the glass and the room; this helps with insulation. A blind does not replace glass or wall insulation; it complements the insulation you already have.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for Insulation?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Honeycomb Fabric Structure"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cellular fabric creates a thicker air layer in front of the glass than single-layer fabric. Starting with the room where heat loss is felt most is the most efficient way to use your budget.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Choosing the Light Level"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honeycomb fabric can be chosen in light-filtering, room-darkening or blackout levels. On windows facing south and west, darkening fabric also reduces the heat coming in during summer; in north-facing rooms, fabric that lets light through keeps the daylight. It is important to lower the blind at the right hour of the day. The motorized option removes the effort of doing this by hand every day.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wide and Multi-Window Rooms"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because a pleated blind works sash by sash, a separate blind is fitted to each sash on wide windows. With the motorized option, several windows are managed from a single point. With the model that opens from the top and the bottom, daylight comes in from above while the lower part is closed; privacy is kept, and the room stays bright.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing an Insulating Blind"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The blind is made to measure for the window sash. With no-drill (clip-fix) mounting it moves with the sash and leaves no marks in a rented home. You can also choose mounting between double glazing.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For sloped attic windows and shaped windows, custom-measured production is available. Take the measurement following the steps in the guide; with a fabric sample, you can see the color in the room's own light.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "What is honeycomb fabric for?",
+       "answer": "<p>The layer of air inside the cells forms a buffer between the glass and the room and helps slow heat transfer.</p>"
+      },
+      {
+       "question": "Does the blind replace glass insulation?",
+       "answer": "<p>No. A pleated blind complements the insulation you already have; it is not a structural solution like double glazing or wall insulation.</p>"
+      },
+      {
+       "question": "Does it also help in summer?",
+       "answer": "<p>On windows that get the sun, room-darkening or blackout fabric helps reduce the heat coming in.</p>"
+      },
+      {
+       "question": "Can it be used in a rented home?",
+       "answer": "<p>Yes. Thanks to no-drill mounting, it goes on without leaving marks on the sash and can be taken down when you move.</p>"
+      },
+      {
+       "question": "How is it applied to wide windows?",
+       "answer": "<p>A separate blind is fitted to each window sash. With the motorized option, several sashes can be managed with one remote.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Wärmedämmendes Plissee",
+   "slug": "waermedaemmendes-plissee",
+   "summary": "Glas leitet im Winter die Wärme nach außen und im Sommer die Hitze nach innen. Ein Plissee aus Wabenstoff bildet eine Luftschicht und unterstützt die Dämmung.",
+   "meta_title": "Wärmedämmendes Plissee | Wabenstoff",
+   "meta_description": "Plissee aus Wabenstoff bildet zwischen Glas und Raum eine Luftschicht. Hier finden Sie Hinweise zu Gewebewahl, Lichtgrad und Montage nach Maß.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee für die Wärmedämmung geeignet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Glas leitet Wärme viel leichter als eine Wand. Im Winter kühlt die Luft am Fenster ab, im Sommer heizt die Sonne den Raum durch das Glas auf. In alten Gebäuden mit Einfachverglasung, in Wohnzimmern mit großen Fenstern und in Räumen nach Norden ist dieser Unterschied besonders spürbar.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In den Zellen des Wabenstoffs (Honeycomb) bleibt ruhende Luft zurück und bildet zwischen Glas und Raum einen zusätzlichen Puffer; das unterstützt die Dämmung. Das Plissee ersetzt weder die Dämmung des Glases noch die der Wand, sondern ergänzt die vorhandene Dämmung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell zur Dämmung"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Aufbau des Wabenstoffs"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Zellenstoff bildet vor dem Fenster eine dickere Luftschicht als ein einlagiges Gewebe. Wer in dem Raum beginnt, in dem der Wärmeverlust am stärksten zu spüren ist, setzt das Budget am wirksamsten ein.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wahl des Lichtgrads"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wabenstoff lässt sich als Tageslichtgewebe, mit Verdunkelung (Dimout) oder als Blackout-Gewebe wählen. An Fenstern nach Süden und Westen hält ein verdunkelndes Gewebe im Sommer auch die einströmende Hitze zurück; in Räumen nach Norden erhält ein lichtdurchlässiges Gewebe das Tageslicht. Wichtig ist, das Plissee zur richtigen Tageszeit herabzulassen. Die motorisierte Variante erspart Ihnen die Mühe, das jeden Tag von Hand zu tun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Große Räume und Räume mit vielen Fenstern"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da das Plissee flügelweise arbeitet, wird an großen Fenstern an jedem Flügel ein eigenes Plissee angebracht. Bei der motorisierten Variante werden mehrere Fenster von einer Stelle aus gesteuert. Beim von oben und von unten zu öffnenden Modell kommt bei geschlossenem unterem Teil von oben Tageslicht herein; die Privatsphäre bleibt gewahrt, und der Raum bleibt hell.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für gedämmte Plissees"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee wird nach dem Maß des Fensterflügels gefertigt. Mit der Klemmfix-Montage ohne Bohren bewegt es sich mit dem Flügel und hinterlässt in Mietwohnungen keine Spuren. Auf Wunsch ist auch die Montage zwischen den Scheiben möglich.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für schräge Fenster im Dachgeschoss und für Sonderformen wird nach Sondermaß gefertigt. Nehmen Sie das Maß nach den Schritten der Anleitung; mit einem Gewebemuster sehen Sie die Farbe im eigenen Licht des Raumes.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Wozu dient Wabenstoff?",
+       "answer": "<p>Die Luftschicht in den Zellen bildet zwischen Glas und Raum einen Puffer und trägt dazu bei, den Wärmedurchgang zu verlangsamen.</p>"
+      },
+      {
+       "question": "Ersetzt das Plissee die Dämmung des Glases?",
+       "answer": "<p>Nein. Das Plissee ergänzt die vorhandene Dämmung; es ist keine bauliche Lösung wie Doppelverglasung oder Wanddämmung.</p>"
+      },
+      {
+       "question": "Hilft es auch im Sommer?",
+       "answer": "<p>An Fenstern mit Sonne trägt ein Gewebe mit Verdunkelung (Dimout) oder ein Blackout-Gewebe dazu bei, die einströmende Hitze zu verringern.</p>"
+      },
+      {
+       "question": "Lässt es sich in einer Mietwohnung verwenden?",
+       "answer": "<p>Ja. Dank der Montage ohne Bohren wird es ohne Spuren am Fensterflügel befestigt und lässt sich beim Umzug abnehmen.</p>"
+      },
+      {
+       "question": "Wie wird es an großen Fenstern angebracht?",
+       "answer": "<p>An jedem Fensterflügel wird ein eigenes Plissee befestigt. Bei der motorisierten Variante lassen sich mehrere Flügel mit einer Fernbedienung steuern.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé isolant thermique",
+   "slug": "store-plisse-isolant-thermique",
+   "summary": "La vitre laisse sortir la chaleur en hiver et entrer celle de l’été. Le store plissé nid d’abeille place une couche d’air entre vitre et pièce et aide l’isolation.",
+   "meta_title": "Store plissé isolant thermique | Nid d’abeille",
+   "meta_description": "Le store plissé en tissu nid d’abeille (alvéolaire) crée une couche d’air entre la vitre et la pièce. Choix du tissu, niveau de lumière et montage sur mesure.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi un store plissé pour l’isolation thermique"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le verre laisse passer la chaleur bien plus facilement que le mur. En hiver, l’air près de la fenêtre se refroidit, en été, le soleil chauffe la pièce à travers la vitre. Cette différence se sent davantage dans les anciens bâtiments à simple vitrage, dans les salons à grandes vitres et dans les pièces orientées au nord.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les cellules du tissu nid d’abeille (honeycomb), de l’air reste immobile et forme un tampon supplémentaire entre la vitre et la pièce, ce qui contribue à l’isolation. Le store ne remplace pas l’isolation de la vitre ou du mur, il complète l’isolation existante.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour l’isolation"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Structure du tissu nid d’abeille"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu alvéolaire forme devant la vitre une couche d’air plus épaisse qu’un tissu à une seule couche. Commencer par la pièce où l’on sent le plus la perte de chaleur est la façon la plus efficace d’employer son budget.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Choix du niveau de lumière"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu nid d’abeille existe en version tamisante, semi-occultante ou blackout. Sur les vitres orientées au sud et à l’ouest, un tissu occultant réduit aussi la chaleur qui entre en été, tandis que dans les pièces au nord, un tissu qui laisse passer la lumière garde la clarté du jour. Il importe de baisser le store à la bonne heure de la journée. L’option motorisée évite d’avoir à le faire à la main chaque jour.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pièces larges et à nombreuses vitres"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé fonctionnant vantail par vantail, un store distinct se pose sur chaque vantail des grandes vitres. Avec l’option motorisée, plusieurs vitres se commandent depuis un seul point. Avec le modèle top-down/bottom-up, la lumière du jour entre par le haut quand la partie basse est fermée : l’intimité est préservée et la pièce reste claire.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour un store isolant"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store est fabriqué sur mesure d’après l’ouvrant. Posé sans perçage (Klemmfix), il suit le mouvement de l’ouvrant et ne laisse aucune trace dans un logement loué. Le montage entre double vitrage peut aussi être choisi.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les vitres inclinées sous les combles et les fenêtres de forme, la fabrication se fait avec une mesure spéciale. Prenez la mesure en suivant les étapes du guide : avec l’échantillon de tissu, vous pouvez voir la couleur sous la lumière propre de la pièce.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "À quoi sert le tissu nid d’abeille ?",
+       "answer": "<p>La couche d’air à l’intérieur des cellules forme un tampon entre la vitre et la pièce et contribue à ralentir le passage de la chaleur.</p>"
+      },
+      {
+       "question": "Le store remplace-t-il l’isolation de la vitre ?",
+       "answer": "<p>Non. Le store plissé complète l’isolation existante : il n’est pas une solution de construction comme le double vitrage ou l’isolation des murs.</p>"
+      },
+      {
+       "question": "Est-il aussi utile en été ?",
+       "answer": "<p>Sur les vitres ensoleillées, un tissu semi-occultant ou blackout contribue à réduire la chaleur qui entre.</p>"
+      },
+      {
+       "question": "Peut-on l’utiliser dans un logement loué ?",
+       "answer": "<p>Oui. Grâce au montage sans perçage, il se fixe sans laisser de trace sur l’ouvrant et peut être démonté lors d’un déménagement.</p>"
+      },
+      {
+       "question": "Comment l’appliquer aux grandes fenêtres ?",
+       "answer": "<p>Un store distinct se pose sur chaque vantail. Avec l’option motorisée, plusieurs vantaux peuvent se commander avec une seule télécommande.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Warmte-isolerend Plisségordijn",
+   "slug": "warmte-isolerend-plissegordijn",
+   "summary": "Glas voert in de winter warmte af en laat in de zomer hitte binnen. Een plisségordijn met honingraatstof helpt de isolatie door een luchtlaag voor het glas.",
+   "meta_title": "Warmte-isolerend plisségordijn | Honingraatstof",
+   "meta_description": "Plisségordijn met honingraatstof (cellenstructuur) vormt een luchtlaag tussen glas en kamer. Hier vindt u stofkeuze, lichtniveau en maatinformatie.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor warmte-isolatie?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Glas geeft warmte veel gemakkelijker door dan een muur. In de winter koelt de lucht bij het raam af, in de zomer verwarmt de zon de kamer door het glas. In oude gebouwen met enkel glas, in woonkamers met grote ramen en in kamers op het noorden merkt u dit verschil het meest.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de cellen van honingraatstof blijft stilstaande lucht zitten, die een extra buffer tussen glas en kamer vormt; dat helpt bij de isolatie. Het gordijn vervangt de isolatie van glas of muur niet, maar vult de bestaande isolatie aan.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor isolatie?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Structuur van honingraatstof"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Celstof vormt voor het glas een dikkere luchtlaag dan enkellaagse stof. Beginnen in de kamer waar het warmteverlies het meest merkbaar is, is de efficiëntste manier om het budget te besteden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Keuze van het lichtniveau"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honingraatstof is te kiezen in lichtfilterende, verduisterende (dimout) of volledig verduisterende uitvoering. Bij ramen op het zuiden en westen houdt verduisterende stof ook de warmte tegen die in de zomer binnenkomt; in kamers op het noorden behoudt lichtdoorlatende stof het daglicht. Het is belangrijk om het gordijn op het juiste uur van de dag te laten zakken. De gemotoriseerde uitvoering neemt het gedoe weg om dit elke dag met de hand te doen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Brede kamers en kamers met veel ramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat de plisségordijn per raamvleugel werkt, komt bij brede ramen op elke vleugel een apart gordijn. Bij de gemotoriseerde uitvoering worden meerdere ramen vanaf één punt bediend. Bij het model dat van boven en van onderen opent, valt er bovenin daglicht binnen terwijl het onderste deel gesloten is; de privacy blijft behouden en de kamer blijft licht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor isolerende gordijnen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het gordijn wordt op maat gemaakt naar de raamvleugel. Met montage zonder boren (klemmfix) beweegt het met de vleugel mee en laat het in een huurwoning geen sporen achter. Als u wilt, kan ook montage tussen dubbel glas worden gekozen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor schuine ramen op zolder en gevormde ramen wordt op maat geproduceerd. Meet op volgens de stappen in de wijzer; met een stofstaal ziet u de kleur in het eigen licht van de kamer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Waar is honingraatstof goed voor?",
+       "answer": "<p>De luchtlaag in de cellen vormt een buffer tussen glas en kamer en helpt de warmteoverdracht te vertragen.</p>"
+      },
+      {
+       "question": "Vervangt het gordijn de isolatie van het glas?",
+       "answer": "<p>Nee. Een plisségordijn vult de bestaande isolatie aan; het is geen bouwkundige oplossing zoals dubbel glas of muurisolatie.</p>"
+      },
+      {
+       "question": "Helpt het ook in de zomer?",
+       "answer": "<p>Bij ramen die zon krijgen, helpt verduisterende stof (dimout) of blackout-stof de binnenkomende warmte te verminderen.</p>"
+      },
+      {
+       "question": "Kan het in een huurwoning worden gebruikt?",
+       "answer": "<p>Ja. Dankzij montage zonder boren wordt het zonder sporen op de raamvleugel bevestigd en kan het bij een verhuizing worden gedemonteerd.</p>"
+      },
+      {
+       "question": "Hoe pas ik het toe op brede ramen?",
+       "answer": "<p>Op elke raamvleugel komt een apart gordijn. Bij de gemotoriseerde uitvoering kunnen meerdere vleugels met één afstandsbediening worden bediend.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

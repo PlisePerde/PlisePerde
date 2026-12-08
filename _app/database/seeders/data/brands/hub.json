@@ -1,0 +1,95 @@
+{
+    "kind": "brand_hub",
+    "locales": {
+        "tr": {
+            "title": "Markalar",
+            "slug": "markalar",
+            "summary": "Sitedeki ürünlerin markaları ve ürün sayfaları.",
+            "meta_title": "Markalar — Plise Perde",
+            "meta_description": "Sitedeki ürünlerin markalarını görün; her markanın sayfasında ürünlerini inceleyebilirsiniz.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Markalarımız"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bu sayfada sitede ürünleri bulunan markalar listelenir. Bir markanın sayfasına girerek o markanın ürünlerini görebilir, istediğiniz ürüne geçebilirsiniz.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Brands",
+            "slug": "brands",
+            "summary": "The brands of the products on the site, each with its own page.",
+            "meta_title": "Brands — Pleated Blind",
+            "meta_description": "See the brands of the products on the site; each brand page lists its products.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Our Brands"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>This page lists the brands whose products are on the site. Open a brand to see its products and go on to the one you want.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Marken",
+            "slug": "marken",
+            "summary": "Die Marken der Produkte im Shop, jeweils mit eigener Seite.",
+            "meta_title": "Marken — Plissee",
+            "meta_description": "Sehen Sie die Marken der Produkte im Shop; jede Markenseite listet ihre Produkte.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Unsere Marken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Diese Seite listet die Marken, deren Produkte im Shop erhältlich sind. Öffnen Sie eine Marke, um ihre Produkte zu sehen und zum gewünschten Produkt zu gelangen.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Marques",
+            "slug": "marques",
+            "summary": "Les marques des produits de la boutique, chacune avec sa page.",
+            "meta_title": "Marques — Store plissé",
+            "meta_description": "Découvrez les marques des produits de la boutique ; chaque page de marque liste ses produits.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Nos marques"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cette page liste les marques dont les produits sont en boutique. Ouvrez une marque pour voir ses produits et accéder à celui que vous voulez.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Merken",
+            "slug": "merken",
+            "summary": "De merken van de producten in de winkel, elk met een eigen pagina.",
+            "meta_title": "Merken — Plisségordijn",
+            "meta_description": "Bekijk de merken van de producten in de winkel; elke merkpagina toont de producten.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Onze merken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Deze pagina toont de merken waarvan de producten in de winkel staan. Open een merk om de producten te zien en door te gaan naar het product van uw keuze.</p>"
+                }
+            ]
+        }
+    }
+}

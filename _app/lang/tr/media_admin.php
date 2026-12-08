@@ -1,0 +1,45 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'upload_type_refused' => 'Dosyanın gerçek türü izin verilen görsel türlerinden biri değil.',
+    'upload_pixels_refused' => 'Görsel en fazla :megapixels megapiksel (milyon piksel) olabilir. Daha küçük bir kopyasını yükleyin.',
+    'base_name' => 'Dosya Adı',
+    'base_name_hint' => 'Boşsa dosyanın kendi adı kullanılır. Kamera adı gibi anlamsız adlar için zorunludur.',
+    'rename' => 'Yeniden Adlandır',
+    'rename_hint' => 'Dosya adı yazdığınız addan üretilir. Eski görsel adresi yeni ada yönlendirilir.',
+    'change_folder' => 'Klasör Değiştir',
+    'download' => 'İndir',
+    'archive' => 'Arşivle',
+    'archive_hint' => 'Arşivlenen görsel kullanıldığı sayfalarda görünmeye devam eder; yalnız varsayılan listeden ve görsel seçicilerden çıkar.',
+    'unarchive' => 'Arşivden Çıkar',
+    'archive_filter' => 'Arşiv',
+    'archived' => 'Arşivdekiler',
+    'not_archived' => 'Arşivde Olmayanlar',
+    'retry_conversions' => 'Dönüşümleri Yeniden Dene',
+    'retry_started' => 'Dönüşümler yeniden sıraya alındı.',
+    'conversions' => 'Dönüşümler',
+    'conversions_done' => 'Tamamlandı',
+    'conversions_missing' => 'Tamamlanmadı (:done/:expected). Vitrin yalnız tamamlanan boyutları gösterir.',
+    'conversions_none' => 'Bu dosya türü dönüştürülmez.',
+    'resolution' => 'Çözünürlük',
+    'uploaded_by' => 'Yükleyen',
+    'tags' => 'Etiketler',
+    'tag' => 'Etiketle',
+    'untag' => 'Etiketi Kaldır',
+    'show_list' => 'Liste Görünümü',
+    'show_grid' => 'Izgara Görünümü',
+    'trash_in_use' => '{1} Seçilenlerden :count dosya toplam :uses yerde kullanılıyor; kullanımdaki dosya çöpe atılmaz.|[2,*] Seçilenlerden :count dosya toplam :uses yerde kullanılıyor; kullanımdaki dosyalar çöpe atılmaz.',
+    'filepond' => [
+        'types_refused' => ':types dosyası yükleyin.',
+        'upload_failed' => 'Dosya yüklenemedi; geçerli bir dosya olduğundan ve boyut sınırını aşmadığından emin olun.',
+        'processing_error' => 'Yüklerken hata oluştu',
+        'types' => ['image/jpeg' => 'JPG', 'image/png' => 'PNG', 'image/webp' => 'WebP', 'image/gif' => 'GIF', 'image/svg+xml' => 'SVG', 'application/pdf' => 'PDF'],
+    ],
+    'errors' => [
+        'type_refused' => 'Dosyanın gerçek türü izin verilen görsel türlerinden biri değil.',
+        'pixels_refused' => 'Görselin piksel boyutu sınırı aşıyor; daha küçük bir kopyasını yükleyin.',
+        'meaningless_name' => 'Dosya adı görseli anlatmıyor (ör. IMG_2034). "Dosya adı" alanına anlamlı bir ad yazıp yeniden yükleyin.',
+    ],
+];

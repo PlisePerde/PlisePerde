@@ -1,0 +1,380 @@
+{
+    "kind": "catalog_hub",
+    "locales": {
+        "tr": {
+            "title": "Perde Katalogları",
+            "slug": "katalog",
+            "summary": "Plise, honeycomb ve düet perde kataloglarının farkını öğrenin; mekânınıza uygun grubu seçerek incelemeye başlayın.",
+            "meta_title": "Perde Katalogları: Plise, Honeycomb, Düet",
+            "meta_description": "Plise, honeycomb ve düet perde kataloglarının farkları, kime uygun oldukları ve hangisinden başlamanız gerektiği bu sayfada özetleniyor.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Üç Katalog, Üç Farklı Çözüm"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde, harmonika gibi katlanan tek katmanlı bir kumaştan oluşur. Honeycomb perde, kumaşın içinde petek hücreler barındırır. Düet perde ise tek sistemde iki kumaş katmanı sunar.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Üçü de ölçüye özel üretilir. Ölçüye özel üretildiği için ölçüyü sipariş sırasında kendiniz girersiniz; ölçü rehberi sitede vardır ve hizmet bölgelerinde keşif randevusu ücretsizdir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hangisinden Başlamalısınız?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Sade, pratik ve her odaya uyan bir çözüm arıyorsanız plise perde katalogundan başlayın.",
+                        "Isı ve ses yalıtımına yardımcı olacak bir yapı istiyorsanız honeycomb kataloğuna göz atın.",
+                        "Gündüz yumuşak ışık, gece tam karanlık istiyorsanız düet kataloğunu inceleyin."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Katalogları Nasıl Kullanırsınız?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Her katalog sayfası, grubun nasıl çalıştığını ve hangi kumaş seçeneklerini sunduğunu anlatır. Sayfanın altında o gruptaki ürünleri görür, beğendiğiniz ürünün ayrıntısına geçebilirsiniz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kararsız kaldığınızda kumaş numunesi isteyebilirsiniz; numune sipariş vermenizi gerektirmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Üç katalog arasındaki temel fark nedir?",
+                            "answer": "<p>Plise tek katmanlıdır, honeycomb hücreli yapısıyla yalıtıma yönelir, düet ise iki ayrı katmanı tek sistemde birleştirir.</p>"
+                        },
+                        {
+                            "question": "Katalogdaki ürünler ölçüye özel mi üretilir?",
+                            "answer": "<p>Evet. Genişlik ve yüksekliği sipariş sırasında siz girersiniz; ölçü rehberi sitede yer alır.</p>"
+                        },
+                        {
+                            "question": "Ölçü almakta zorlanırsam ne yapabilirim?",
+                            "answer": "<p>Hizmet bölgelerinde keşif randevusu ücretsizdir. Ayrıca sitedeki ölçü rehberinden adım adım yararlanabilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Rengi görmeden karar vermek zorunda mıyım?",
+                            "answer": "<p>Hayır. Kumaş numunesini sepete ekleyerek isteyebilir, rengi kendi ışığınızda görebilirsiniz.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Blind Catalogues",
+            "slug": "catalog",
+            "summary": "Learn how pleated, honeycomb and duette blind catalogs differ, then pick the group that suits your space and start browsing.",
+            "meta_title": "Blind Catalogs: Pleated, Honeycomb, Duette",
+            "meta_description": "See how the pleated, honeycomb and duette blind catalogs differ, who each one suits and which one to start with, all summarized on this page.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Three Catalogs, Three Different Solutions"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pleated blind is made of a single layer of fabric that folds like an accordion. A honeycomb blind has honeycomb-shaped cells inside the fabric. A duette blind offers two fabric layers in a single system.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>All three are made to measure. Because every blind is made to measure, you enter the size yourself when you order; a measuring guide is available on the site, and the survey appointment is free in our service areas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Which One Should You Start With?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "If you want a simple, practical solution that suits any room, start with the pleated blind catalog.",
+                        "If you want a structure that helps with heat and sound insulation, take a look at the honeycomb catalog.",
+                        "If you want soft light by day and full darkness at night, browse the duette catalog."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How to Use the Catalogs"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Each catalog page explains how the group works and which fabric options it offers. At the bottom of the page you can see the products in that group and open the details of any product you like.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If you cannot decide, you can request a fabric sample; a sample does not obligate you to place an order.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "What is the main difference between the three catalogs?",
+                            "answer": "<p>Pleated blinds have a single layer, honeycomb blinds focus on insulation with their cellular structure, and duette blinds combine two separate layers in a single system.</p>"
+                        },
+                        {
+                            "question": "Are the products in the catalogs made to measure?",
+                            "answer": "<p>Yes. You enter the width and height yourself when you order; a measuring guide is available on the site.</p>"
+                        },
+                        {
+                            "question": "What can I do if I have trouble measuring?",
+                            "answer": "<p>The survey appointment is free in our service areas. You can also follow the measuring guide on the site step by step.</p>"
+                        },
+                        {
+                            "question": "Do I have to decide without seeing the color?",
+                            "answer": "<p>No. You can request a fabric sample by adding it to your cart and see the color in your own light.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Jalousien-Kataloge",
+            "slug": "katalog",
+            "summary": "Lernen Sie den Unterschied zwischen Plissee-, Wabenplissee- und Duette-Katalogen kennen und beginnen Sie mit der Gruppe, die zu Ihrem Raum passt.",
+            "meta_title": "Jalousien-Kataloge: Plissee, Wabenplissee, Duette",
+            "meta_description": "Auf dieser Seite erfahren Sie, worin sich Plissee-, Wabenplissee- und Duette-Kataloge unterscheiden, für wen sie geeignet sind und womit Sie beginnen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Drei Kataloge, drei Lösungen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Plissee besteht aus einem einlagigen Stoff, der wie eine Ziehharmonika gefaltet wird. Ein Wabenplissee trägt im Stoff wabenförmige Kammern. Ein Duette-Plissee bietet zwei Stofflagen in einem System.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Alle drei werden nach Maß gefertigt. Da die Ware nach Maß gefertigt wird, geben Sie das Maß bei der Bestellung selbst ein; eine Messanleitung finden Sie auf der Website, und in den Servicegebieten ist der Aufmaßtermin kostenlos.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Womit sollten Sie beginnen?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Wenn Sie eine schlichte, praktische Lösung für jeden Raum suchen, beginnen Sie mit dem Plissee-Katalog.",
+                        "Wenn Sie eine Konstruktion wünschen, die Wärme- und Schalldämmung unterstützt, werfen Sie einen Blick in den Wabenplissee-Katalog.",
+                        "Wenn Sie tagsüber weiches Licht und nachts völlige Dunkelheit möchten, sehen Sie sich den Duette-Katalog an."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie nutzen Sie die Kataloge?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jede Katalogseite erklärt, wie die jeweilige Gruppe funktioniert und welche Stoffoptionen sie bietet. Unterhalb der Seite sehen Sie die Produkte der Gruppe und können zu den Details des Produkts wechseln, das Ihnen gefällt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wenn Sie unentschlossen sind, können Sie ein Stoffmuster anfordern; ein Muster setzt keine Bestellung voraus.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Was ist der grundlegende Unterschied zwischen den drei Katalogen?",
+                            "answer": "<p>Das Plissee ist einlagig, das Wabenplissee zielt mit seiner Kammerstruktur auf Dämmung ab, und das Duette-Plissee vereint zwei getrennte Lagen in einem System.</p>"
+                        },
+                        {
+                            "question": "Werden die Produkte im Katalog nach Maß gefertigt?",
+                            "answer": "<p>Ja. Breite und Höhe geben Sie bei der Bestellung selbst ein; eine Messanleitung finden Sie auf der Website.</p>"
+                        },
+                        {
+                            "question": "Was kann ich tun, wenn mir das Messen schwerfällt?",
+                            "answer": "<p>In den Servicegebieten ist der Aufmaßtermin kostenlos. Zusätzlich können Sie der Messanleitung auf der Website Schritt für Schritt folgen.</p>"
+                        },
+                        {
+                            "question": "Muss ich mich entscheiden, ohne die Farbe zu sehen?",
+                            "answer": "<p>Nein. Sie können ein Stoffmuster in den Warenkorb legen und die Farbe in Ihrem eigenen Licht beurteilen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Gordijncatalogi",
+            "slug": "catalogus",
+            "summary": "Ontdek het verschil tussen plissé-, honingraat- en duette-gordijncatalogi en kies de groep die bij uw ruimte past.",
+            "meta_title": "Gordijncatalogi: plissé, honingraat en duette",
+            "meta_description": "Op deze pagina leest u wat de plissé-, honingraat- en duette-gordijncatalogi onderscheidt, voor wie ze geschikt zijn en waarmee u het best begint.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Drie catalogi, drie oplossingen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijn bestaat uit één laag stof die als een harmonica opvouwt. Een honingraatgordijn heeft cellen in de stof, zoals in een honingraat. Een duettegordijn biedt twee stoflagen in één systeem.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Alle drie worden op maat gemaakt. U voert de maten zelf in bij het bestellen; de meetgids staat op de site en in de servicegebieden is een gratis afspraak om de maten op te nemen mogelijk.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarmee kunt u het best beginnen?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Zoekt u een eenvoudige, praktische oplossing die in elke kamer past, begin dan bij de plisségordijn-catalogus.",
+                        "Wilt u een constructie die helpt bij warmte- en geluidsisolatie, bekijk dan de honingraatcatalogus.",
+                        "Wilt u overdag zacht licht en 's nachts volledige duisternis, bekijk dan de duettecatalogus."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe gebruikt u de catalogi?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elke cataloguspagina legt uit hoe de groep werkt en welke stofopties er zijn. Onderaan de pagina ziet u de producten uit die groep en gaat u door naar de details van het product dat u bevalt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Twijfelt u, dan kunt u een stofstaal aanvragen; een staal aanvragen betekent niet dat u iets hoeft te bestellen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Wat is het belangrijkste verschil tussen de drie catalogi?",
+                            "answer": "<p>Plissé heeft één laag, honingraat richt zich met zijn celstructuur op isolatie en duette combineert twee afzonderlijke lagen in één systeem.</p>"
+                        },
+                        {
+                            "question": "Worden de producten in de catalogus op maat gemaakt?",
+                            "answer": "<p>Ja. U voert de breedte en hoogte zelf in bij het bestellen; de meetgids staat op de site.</p>"
+                        },
+                        {
+                            "question": "Wat kan ik doen als meten lastig is?",
+                            "answer": "<p>In de servicegebieden is een afspraak om de maten op te nemen gratis. Daarnaast kunt u stap voor stap de meetgids op de site volgen.</p>"
+                        },
+                        {
+                            "question": "Moet ik beslissen zonder de kleur te zien?",
+                            "answer": "<p>Nee. U kunt een stofstaal aan de winkelwagen toevoegen en de kleur in uw eigen licht bekijken.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Catalogues de stores",
+            "slug": "catalogue",
+            "summary": "Découvrez la différence entre les catalogues plissé, nid d’abeille et duo, puis choisissez le groupe adapté à votre pièce pour commencer.",
+            "meta_title": "Catalogues de stores : plissé, nid d’abeille, duo",
+            "meta_description": "Les différences entre les catalogues de stores plissés, nid d’abeille et duo, à qui ils s’adressent et par lequel commencer : tout est résumé ici.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Trois catalogues, trois solutions"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le store plissé se compose d’un tissu à une seule couche, plié en accordéon. Le store plissé nid d’abeille renferme des alvéoles en forme de rayon de miel dans le tissu. Le store plissé duo réunit deux couches de tissu dans un seul système.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Tous trois sont fabriqués sur mesure. Les dimensions se saisissent vous-même à la commande. Le guide de mesure est disponible sur le site, et la visite de relevé est gratuite dans les zones de service.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Par lequel commencer ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Si vous cherchez une solution sobre, pratique et adaptée à toutes les pièces, commencez par le catalogue de stores plissés.",
+                        "Si vous souhaitez une structure qui contribue à l’isolation thermique et phonique, découvrez le catalogue de stores plissés nid d’abeille.",
+                        "Si vous voulez une lumière douce le jour et une obscurité totale la nuit, consultez le catalogue de stores plissés duo."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment utiliser les catalogues ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Chaque page de catalogue explique le fonctionnement du groupe et les tissus proposés. En bas de page, vous voyez les produits du groupe et pouvez ouvrir la fiche de celui qui vous plaît.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si vous hésitez, vous pouvez demander un échantillon de tissu, l’échantillon n’oblige pas à passer commande.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Quelle est la principale différence entre les trois catalogues ?",
+                            "answer": "<p>Le plissé n’a qu’une seule couche, le nid d’abeille mise sur ses alvéoles pour l’isolation, et le duo associe deux couches distinctes dans un même système.</p>"
+                        },
+                        {
+                            "question": "Les produits du catalogue sont-ils fabriqués sur mesure ?",
+                            "answer": "<p>Oui. Vous saisissez la largeur et la hauteur à la commande. Le guide de mesure est disponible sur le site.</p>"
+                        },
+                        {
+                            "question": "Que faire si j’ai du mal à prendre les mesures ?",
+                            "answer": "<p>La visite de relevé est gratuite dans les zones de service. Vous pouvez aussi suivre pas à pas le guide de mesure du site.</p>"
+                        },
+                        {
+                            "question": "Dois-je choisir sans voir la couleur ?",
+                            "answer": "<p>Non. Vous pouvez demander un échantillon de tissu en l’ajoutant au panier et voir la couleur sous votre propre lumière.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

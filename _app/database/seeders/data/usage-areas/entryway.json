@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Antre Plise Perde",
+   "slug": "antre-plise-perde",
+   "summary": "Dar antre ve kapı yanı camlarında ışığı korur, dışarıdan bakışı keser; ölçüye özel, delmeden takılan kompakt plise perde.",
+   "meta_title": "Antre Plise Perde | Dar Camda Mahremiyet",
+   "meta_description": "Antre, kapı yanı ve vasistas camlarında mahremiyet sağlayan, dar ölçüye özel üretilen ve delmeden takılan plise perde seçenekleri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Antrede Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Antrelerde pencere azdır; gün ışığı çoğunlukla kapının yan camından, kapı üstündeki vasistastan ya da koridor camından gelir. Bu camlar dar ve uzundur, apartman girişine veya sokağa bakar. Işık gerekir ama dışarıdan içerinin görülmesi istenmez.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Apartman girişine bakan camda ışık gece de yandığı için içerisi dışarıdan kolayca görünür. Bu yüzden antrede perdeyi yalnızca gündüz değil, akşam ışığında da düşünmek gerekir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dar ve uzun camlara hazır perde bulmak zordur; ölçüye özel üretim bu sorunu çözer. Gün ışığı kumaşı antreye aydınlık verirken görüşü azaltır; <strong>top-down</strong> modelde üst kısım açık kalarak ışık girmeye devam eder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Antre İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kapı Yanı ve Vasistas Camları"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dar kapı yanı camında gün ışığı ya da yarı karartma kumaş, giriş alanını loş bırakmadan mahremiyet sağlar. Vasistas ve kapı üstü camda ışığı korumak için hafif kumaş tercih edin. Vasistasa ulaşmak için merdiven gerekiyorsa motorlu ve uzaktan kumandalı seçenek pratiktir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kapı Kanadındaki Cama Perde"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kapı kanadındaki cama takılan perde kapıyla birlikte hareket eder. Kablosuz mekanizmada kapı hareketinde dolaşacak ip bulunmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Dar Mekânda Renk Seçimi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Açık tonlar antreyi daha geniş gösterir, koyu tonlar ışığı daha çok kısar. Numuneyi kapının yanında, giriş ışığında görmek renk uyumunu sipariş öncesinde kontrol etmenizi sağlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Antre Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dar camda en ve boyu cam kanadından ayrı yazın. Klemmfix ile delmeden takılan sistem kapı panelini ve doğramayı delmez. Yuvarlak, trapez ya da eğimli antre camları özel ölçüyle üretilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Apartman girişine bakan camda perdeyi sık açıp kapatmayacaksanız sabit bir yükseklikte bırakabilirsiniz; mahremiyet düzeni her gün aynı kalır. Kapı sık kullanılıyorsa kapı kanadındaki cam için ölçüyü verirken kapının açılma yönünü de not edin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kapı yanındaki dar camlara uygun mu?",
+       "answer": "<p>Evet. Perde cam ölçünüze göre üretildiği için dar camlara da takılabilir.</p>"
+      },
+      {
+       "question": "Kapı kanadındaki cama takılabilir mi?",
+       "answer": "<p>Evet. Kapı kanadındaki cama takılan perde kapıyla birlikte hareket eder.</p>"
+      },
+      {
+       "question": "Antrede mahremiyet sağlar mı?",
+       "answer": "<p>Yarı karartma ya da tam karartma kumaşla görüş büyük ölçüde engellenir. Top-down modelde üstten ışık girer.</p>"
+      },
+      {
+       "question": "Kapı panelini deler mi?",
+       "answer": "<p>Hayır. Klemmfix ile cam kanadına delmeden takılır.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Hallway",
+   "slug": "pleated-blind-for-hallway",
+   "summary": "A compact, made-to-measure, no-drill pleated blind keeps light on narrow hallway and door-side windows while blocking views from outside.",
+   "meta_title": "Pleated Blind for Hallway | Privacy on Narrow Glass",
+   "meta_description": "Pleated blind options for hallway, door-side and transom windows: made to narrow measurements, no-drill installation and privacy from outside.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Hallway?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hallways have few windows; daylight mostly comes through the glass beside the door, the transom above it or a corridor window. These windows are narrow and tall, and they face the building entrance or the street. Light is needed, but you do not want people to see in from outside.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a window facing an apartment entrance, the light is on at night too, so the inside is easy to see from outside. That is why in a hallway you should think about the blind not only by day but also in the evening light.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ready-made blinds are hard to find for narrow, tall windows; made-to-measure production solves this. Light-filtering fabric brightens the hallway while reducing visibility; with a <strong>top-down</strong> model, the upper part stays open, so light keeps coming in.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Hallway?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Door-Side and Transom Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a narrow door-side window, light-filtering or room-darkening fabric gives privacy without leaving the entrance dim. For transom and over-door glass, choose a light fabric to keep the light. If you need a ladder to reach the transom, the motorized, remote-controlled option is practical.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Blinds for Glass in the Door Leaf"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A blind fitted to the glass in a door leaf moves with the door. With a cordless mechanism, there is no cord to swing around when the door moves.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Choosing Color in a Narrow Space"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Light tones make a hallway look wider, while dark tones cut more light. Seeing the sample next to the door, in the entrance light, lets you check the color match before you order.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Hallway Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a narrow window, write down the width and height separately from the sash. A system that mounts on the sash with clip-fix (no drilling) does not drill into the door panel or the frame. Round, trapezoid or sloped hallway windows are made to custom measurements.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a window facing an apartment entrance, if you will not open and close the blind often, you can leave it at a fixed height; the privacy arrangement then stays the same every day. If the door is used often, note which way it opens when giving the measurement for the glass in the door leaf.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is it suitable for narrow windows beside the door?",
+       "answer": "<p>Yes. Because the blind is made to your window's size, it can be fitted to narrow windows as well.</p>"
+      },
+      {
+       "question": "Can it be fitted to the glass in a door leaf?",
+       "answer": "<p>Yes. A blind fitted to the glass in a door leaf moves with the door.</p>"
+      },
+      {
+       "question": "Does it provide privacy in a hallway?",
+       "answer": "<p>With room-darkening or blackout fabric, the view is largely blocked. With a top-down model, light comes in from above.</p>"
+      },
+      {
+       "question": "Does it drill into the door panel?",
+       "answer": "<p>No. It mounts on the window sash with clip-fix, without drilling.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Flur",
+   "slug": "plissee-fuer-flur",
+   "summary": "An schmalen Flur- und Türseitenfenstern erhält das Plissee das Licht und hält Blicke von außen ab; kompakt, nach Maß und ohne Bohren montiert.",
+   "meta_title": "Plissee für den Flur | Sichtschutz am schmalen Fenster",
+   "meta_description": "Plissee für Flur-, Türseiten- und Kippfenster: bietet Sichtschutz, wird nach schmalem Sondermaß gefertigt und ohne Bohren montiert.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Flur geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Flur gibt es nur wenige Fenster; das Tageslicht kommt meist durch das Seitenfenster der Tür, das Oberlicht über der Tür oder das Flurfenster. Diese Fenster sind schmal und hoch und gehen zum Treppenhaus oder zur Straße. Licht ist erwünscht, doch der Einblick von außen nicht.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An einem Fenster zum Hauseingang ist es auch nachts hell, sodass man von außen leicht hineinsehen kann. Deshalb sollte man im Flur das Plissee nicht nur bei Tag, sondern auch bei abendlichem Licht betrachten.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für schmale, hohe Fenster ist ein fertiges Plissee schwer zu finden; die Maßanfertigung löst dieses Problem. Ein Tageslichtgewebe gibt dem Flur Helligkeit und verringert die Sicht; beim <strong>Top-down</strong>-Modell bleibt der obere Teil offen, sodass weiter Licht hereinkommt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell für den Flur?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Türseitenfenster und Kippfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am schmalen Türseitenfenster sorgt ein Tageslichtgewebe oder ein Gewebe mit Verdunkelung (Dimout) für Sichtschutz, ohne den Eingangsbereich zu verdunkeln. Für Kipp- und Oberlichter wählen Sie zum Erhalt des Lichts ein leichtes Gewebe. Wenn man für das Kippfenster eine Leiter braucht, ist die motorisierte Variante mit Fernbedienung praktisch.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plissee an der Glasfläche des Türflügels"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Plissee an der Glasfläche des Türflügels bewegt sich mit der Tür. Beim kabellosen Mechanismus gibt es keine Schnur, die sich beim Bewegen der Tür verfangen könnte.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Farbwahl im engen Raum"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Helle Töne lassen den Flur breiter wirken, dunkle halten mehr Licht zurück. Das Muster neben der Tür im Licht des Eingangs zu sehen, hilft Ihnen, die Farbabstimmung vor der Bestellung zu prüfen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Flurfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Geben Sie bei schmalen Fenstern Breite und Höhe am Fensterflügel getrennt an. Das mit Klemmfix ohne Bohren befestigte System durchbohrt weder Türblatt noch Rahmen. Runde, trapezförmige oder schräge Flurfenster werden nach Sondermaß gefertigt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wenn Sie das Plissee am Fenster zum Hauseingang nicht oft öffnen und schließen, können Sie es in einer festen Höhe belassen; der Sichtschutz bleibt dann jeden Tag gleich. Bei einer oft benutzten Tür notieren Sie bei der Maßangabe für das Glas im Türflügel auch die Öffnungsrichtung der Tür.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Eignet es sich für schmale Fenster neben der Tür?",
+       "answer": "<p>Ja. Da das Plissee nach Ihrem Fenstermaß gefertigt wird, lässt es sich auch an schmalen Fenstern anbringen.</p>"
+      },
+      {
+       "question": "Lässt es sich an der Glasfläche im Türflügel anbringen?",
+       "answer": "<p>Ja. Ein Plissee an der Glasfläche des Türflügels bewegt sich mit der Tür.</p>"
+      },
+      {
+       "question": "Bietet es im Flur Sichtschutz?",
+       "answer": "<p>Mit einem Gewebe mit Verdunkelung (Dimout) oder mit Blackout werden Einblicke weitgehend verhindert. Beim Top-down-Modell kommt oben Licht herein.</p>"
+      },
+      {
+       "question": "Wird das Türblatt angebohrt?",
+       "answer": "<p>Nein. Mit Klemmfix wird das Plissee ohne Bohren am Fensterflügel befestigt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour entrée",
+   "slug": "store-plisse-pour-entree",
+   "summary": "Dans les petites vitres d’entrée et de côté de porte, le store plissé compact, sur mesure et sans perçage, garde la lumière et coupe les regards.",
+   "meta_title": "Store plissé entrée | Intimité sur vitre étroite",
+   "meta_description": "Store plissé sur mesure, sans perçage, pour entrées, vitres latérales de porte et impostes : il assure l’intimité sur les vitres étroites.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une entrée ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les entrées ont peu de fenêtres. La lumière du jour vient surtout de la vitre latérale de la porte, de l’imposte au-dessus ou d’une vitre du couloir. Ces vitres sont étroites et hautes, et donnent sur le palier ou sur la rue. On veut de la lumière, mais on ne veut pas qu’on voie l’intérieur de l’extérieur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une vitre donnant sur le palier, la lumière reste allumée le soir et l’intérieur se voit facilement de l’extérieur. Dans une entrée, il faut donc penser au store non seulement de jour, mais aussi à la lumière du soir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Trouver un store prêt à poser pour des vitres étroites et hautes est difficile : la fabrication sur mesure résout ce problème. Le tissu tamisant éclaire l’entrée tout en réduisant la vue. Avec le modèle <strong>top-down</strong>, la partie haute reste ouverte et la lumière continue d’entrer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une entrée ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vitres latérales de porte et impostes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une vitre latérale étroite, un tissu tamisant ou semi-occultant assure l’intimité sans assombrir l’entrée. Pour une imposte ou une vitre au-dessus de la porte, préférez un tissu léger afin de garder la lumière. Si l’accès à l’imposte exige un escabeau, l’option motorisée et télécommandée est pratique.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Store sur la vitre du vantail de porte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store posé sur la vitre du vantail de porte suit le mouvement de la porte. Avec le mécanisme sans fil, aucun cordon ne vient s’accrocher quand la porte bouge.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Choix de la couleur dans un petit espace"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les teintes claires font paraître l’entrée plus grande, les teintes foncées atténuent davantage la lumière. Voir l’échantillon près de la porte, sous la lumière de l’entrée, permet de vérifier l’harmonie des couleurs avant de commander.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres d’entrée"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une vitre étroite, relevez séparément la largeur et la hauteur sur l’ouvrant. Le système fixé sans perçage avec Klemmfix ne perce ni le panneau de porte ni le dormant. Les vitres d’entrée rondes, trapézoïdales ou inclinées sont fabriquées avec une mesure spéciale.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur une vitre donnant sur le palier, si vous n’ouvrez pas souvent le store, vous pouvez le laisser à une hauteur fixe : l’intimité reste la même chaque jour. Si la porte est très utilisée, notez aussi le sens d’ouverture de la porte en donnant la mesure de la vitre du vantail.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Convient-il aux vitres étroites à côté de la porte ?",
+       "answer": "<p>Oui. Fabriqué à la dimension de votre vitre, le store se pose aussi sur les vitres étroites.</p>"
+      },
+      {
+       "question": "Peut-on le poser sur la vitre du vantail de porte ?",
+       "answer": "<p>Oui. Le store posé sur la vitre du vantail suit le mouvement de la porte.</p>"
+      },
+      {
+       "question": "Assure-t-il l’intimité dans l’entrée ?",
+       "answer": "<p>Un tissu semi-occultant ou blackout bloque largement la vue. Avec le modèle top-down, la lumière entre par le haut.</p>"
+      },
+      {
+       "question": "Perce-t-il le panneau de porte ?",
+       "answer": "<p>Non. Avec Klemmfix, il se fixe sur l’ouvrant sans perçage.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Hal",
+   "slug": "plissegordijn-voor-hal",
+   "summary": "Voor smalle hallen en ramen naast de deur: een compacte plisségordijn op maat, zonder boren gemonteerd, houdt het licht binnen en blikken buiten.",
+   "meta_title": "Plisségordijn voor hal | Privacy bij smalle ramen",
+   "meta_description": "Plisségordijn voor hal, ramen naast de deur en bovenlichten: geeft privacy, wordt op smalle maat gemaakt en zonder boren gemonteerd. Bekijk de opties.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor de hal?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een hal zijn weinig ramen; het daglicht komt meestal door het zijraam naast de deur, het bovenlicht boven de deur of het raam in de gang. Deze ramen zijn smal en lang en kijken uit op de portiek of de straat. U hebt licht nodig, maar wilt niet dat men van buiten naar binnen kan kijken.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een raam dat op de portiek uitkijkt, brandt het licht ook 's nachts, waardoor het interieur van buiten gemakkelijk te zien is. Daarom moet u in de hal het gordijn niet alleen overdag, maar ook bij avondlicht bekijken.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor smalle, lange ramen is een kant-en-klaar gordijn moeilijk te vinden; productie op maat lost dat op. Lichtfilterende stof maakt de hal licht en vermindert het zicht; bij het <strong>top-down</strong>-model blijft het bovenste deel open, zodat er licht blijft binnenvallen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor de hal?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ramen naast de deur en bovenlichten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een smal raam naast de deur geeft lichtfilterende of verduisterende stof (dimout) privacy zonder de entree schemerig te maken. Kies voor bovenlichten en ramen boven de deur een lichte stof om het licht te behouden. Is er een ladder nodig om bij het bovenlicht te komen, dan is de gemotoriseerde uitvoering met afstandsbediening praktisch.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gordijn voor het glas in de deurvleugel"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een gordijn op het glas van de deurvleugel beweegt met de deur mee. Bij het koordloze mechanisme is er geen koord dat bij het bewegen van de deur kan verstrikken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kleurkeuze in een smalle ruimte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lichte tinten laten de hal breder lijken, donkere houden meer licht tegen. Wilt u de kleur vóór het bestellen controleren, bekijk het stofstaal dan naast de deur bij het licht van de entree.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor halramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Geef bij een smal raam breedte en hoogte apart op, gemeten aan de raamvleugel. Een systeem dat met klemmfix zonder boren wordt bevestigd, doorboort het deurpaneel en het kozijn niet. Ronde, trapeziumvormige of schuine halramen worden op maat gemaakt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Als u het gordijn bij een raam dat op de portiek uitkijkt niet vaak opent en sluit, kunt u het op een vaste hoogte laten hangen; de privacy blijft dan elke dag hetzelfde. Wordt de deur veel gebruikt, noteer dan bij de maat voor het glas in de deurvleugel ook de openingsrichting van de deur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is het geschikt voor smalle ramen naast de deur?",
+       "answer": "<p>Ja. Omdat het gordijn op de maat van uw raam wordt gemaakt, kan het ook op smalle ramen worden gemonteerd.</p>"
+      },
+      {
+       "question": "Kan het op het glas in de deurvleugel worden bevestigd?",
+       "answer": "<p>Ja. Een gordijn dat op het glas van de deurvleugel zit, beweegt met de deur mee.</p>"
+      },
+      {
+       "question": "Geeft het privacy in de hal?",
+       "answer": "<p>Met verduisterende stof (dimout) of blackout-stof wordt het zicht grotendeels geblokkeerd. Bij het top-down-model valt er bovenin licht binnen.</p>"
+      },
+      {
+       "question": "Wordt het deurpaneel doorboord?",
+       "answer": "<p>Nee. Het gordijn wordt met klemmfix zonder boren op de raamvleugel bevestigd.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,89 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Services\Seo\Schema;
+
+use App\Settings\ContactSettings;
+use App\Settings\GeneralSettings;
+use App\Settings\SeoSettings;
+use Illuminate\Support\Carbon;
+
+/**
+ * The shop as a local business (SD-21…SD-24): address, position, opening hours, dated exceptions and map from the contact
+ * settings, so the structured data, the footer, the contact page, the mirrors and llms.txt show the same facts.
+ */
+final readonly class StoreNode
+{
+    private const array DAYS = ['mon' => 'Monday', 'tue' => 'Tuesday', 'wed' => 'Wednesday', 'thu' => 'Thursday', 'fri' => 'Friday', 'sat' => 'Saturday', 'sun' => 'Sunday'];
+
+    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo) {}
+
+    /**
+     * @return array<string, mixed>
+     */
+    public function toArray(string $url): array
+    {
+        $contact = $this->contact;
+        $shop = [
+            '@type' => $this->seo->local_business_type !== '' ? $this->seo->local_business_type : config()->string('seo.local_business_type'),
+            '@id' => $this->context->storeId(),
+            'name' => $this->general->brand_name,
+            'url' => $url,
+            'telephone' => $contact->phone_e164,
+            'email' => $contact->email,
+            'address' => ['@type' => 'PostalAddress', 'streetAddress' => trim($contact->address_street.' '.$contact->address_neighbourhood), 'postalCode' => $contact->address_postal_code, 'addressLocality' => $contact->address_district, 'addressRegion' => $contact->address_city, 'addressCountry' => $contact->address_country],
+            'hasMap' => $contact->maps_url,
+            'parentOrganization' => ['@id' => $this->context->organizationId()],
+            'geo' => is_numeric($contact->latitude) && is_numeric($contact->longitude) ? ['@type' => 'GeoCoordinates', 'latitude' => (float) $contact->latitude, 'longitude' => (float) $contact->longitude] : null,
+            'openingHoursSpecification' => $this->weekly(),
+            'specialOpeningHoursSpecification' => $this->dated(),
+        ];
+
+        return array_filter($shop, static fn (mixed $value): bool => ! in_array($value, ['', null, []], true));
+    }
+
+    /**
+     * @return list<array<string, string>>
+     */
+    private function weekly(): array
+    {
+        $hours = [];
+
+        foreach (self::DAYS as $key => $day) {
+            /** @var list<array{string, string}> $ranges */
+            $ranges = $this->contact->opening_hours[$key] ?? [];
+
+            foreach ($ranges as $range) {
+                $hours[] = ['@type' => 'OpeningHoursSpecification', 'dayOfWeek' => 'https://schema.org/'.$day, 'opens' => $range[0], 'closes' => $range[1]];
+            }
+        }
+
+        return $hours;
+    }
+
+    /**
+     * Today's and later dated exceptions (SD-23); a closed day is written with the same opening and closing time 00:00.
+     *
+     * @return list<array<string, string>>
+     */
+    private function dated(): array
+    {
+        $today = Carbon::now($this->general->timezone)->toDateString();
+        $special = [];
+
+        foreach ($this->contact->special_hours as $date => $ranges) {
+            if ((string) $date < $today || ! is_array($ranges)) {
+                continue;
+            }
+
+            foreach ($ranges === [] ? [['00:00', '00:00']] : $ranges as $range) {
+                if (is_array($range) && isset($range[0], $range[1])) {
+                    $special[] = ['@type' => 'OpeningHoursSpecification', 'validFrom' => (string) $date, 'validThrough' => (string) $date, 'opens' => (string) $range[0], 'closes' => (string) $range[1]];
+                }
+            }
+        }
+
+        return $special;
+    }
+}

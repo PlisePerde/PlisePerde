@@ -1,0 +1,516 @@
+{
+ "kind": "usage_area",
+ "group": "health_education",
+ "locales": {
+  "tr": {
+   "title": "Anaokulu Plise Perde",
+   "slug": "anaokulu-plise-perde",
+   "summary": "Anaokulunda çocukların ulaşabileceği ip riski ve uyku saatinin ışığı birlikte düşünülmelidir. Kablosuz, karartmalı plise perde ikisine de cevap verir.",
+   "meta_title": "Anaokulu Plise Perde | Kablosuz ve Karartmalı",
+   "meta_description": "Anaokulu ve kreş için kablosuz plise perde: sarkan ip olmayan mekanizma, uyku odası karartması, silinebilir kumaş ve toplu sipariş bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Anaokulunda Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Anaokulunda çocuklar günün büyük bölümünü yerde, pencerelerin hemen yanında geçirir. Sarkan ip ya da zincir bu yaşta ciddi bir risktir. Kablosuz, yay gergili plise perdede dolanabilecek bir kordon bulunmaz; perde elle ya da motorla yönetilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İkinci sorun uyku saatidir. Öğle uykusunda sınıfın gün ışığına açık kalması çocukların uykuya dalmasını zorlaştırır. Karartma kumaşlı perde uyku odasını loş tutar, gün ışığını süzen kumaşlar oyun alanını aydınlık bırakır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Anaokulu İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Uyku Odası ve Dinlenme Alanı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uyku odalarında tam karartma ya da yarı karartma kumaş seçilir. Alt kısım kapalıyken üstten ışık veren top-down kullanım, öğretmenin odayı tamamen karartmadan çocukları görmesine imkân verir. Kumaşı seçerken sınıfın yönünü düşünün: doğuya bakan sınıfta sabah, batıya bakan sınıfta öğleden sonra güneşi sorun olur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sınıf ve Oyun Salonu"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sınıfta ve oyun salonunda gün ışığını süzen kumaş ışığı yumuşatır, dışarıyı kapatmaz. Düz yüzeyli, nemli bezle silinebilen kumaşlar parmak izi ve toz için pratiktir. Geniş camlı sınıflarda her kanada ayrı perde takılır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yemekhane ve Koridor"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Yemekhane: nemli bezle silinebilir, düz yüzeyli kumaş",
+      "Koridor ve giriş: sık kullanıma uygun, kablosuz mekanizma",
+      "Öğretmen ve müdür odaları: gün ışığı kumaşı, isteğe bağlı motorlu seçenek"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Anaokulu Camları İçin Ölçü, Montaj ve Toplu Sipariş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Her cam kanadı için ayrı ölçü alınır ve perdeler delmeden (klemmfix) kanada takılır. Tüm camların ölçüsünü tek listede, sınıf adıyla toplamak siparişin eksiksiz hazırlanmasını kolaylaştırır. Motorlu seçenekte uzaktan kumanda öğretmenin elinde olur; kumandayı çocukların ulaşamayacağı yerde saklayın.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Birden fazla şubesi olan ya da tüm sınıfları yenileyen kurumlar için satış ekibi kurumsal ve toplu sipariş teklifi hazırlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Anaokulunda ipsiz perde neden tercih edilir?",
+       "answer": "<p>Sarkan ip ya da zincir küçük çocuklar için dolanma riski taşır. Kablosuz, yay gergili sistemde ulaşılabilecek bir kordon yoktur.</p>"
+      },
+      {
+       "question": "Uyku saatinde sınıf karartılabilir mi?",
+       "answer": "<p>Tam karartma kumaşla oda belirgin biçimde karartılır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+      },
+      {
+       "question": "Perdeler kolay temizlenir mi?",
+       "answer": "<p>Düz yüzeyli ve silinebilir kumaş seçenekleri nemli bezle silinir; toz tutmayan antistatik seçenekler de bulunur.</p>"
+      },
+      {
+       "question": "Birden fazla sınıf için toplu sipariş verilebilir mi?",
+       "answer": "<p>Evet. Kurumsal ve toplu siparişlerde satış ekibi cam sayısına ve kumaş tercihlerine göre teklif hazırlar.</p>"
+      },
+      {
+       "question": "Motorlu seçenek anaokulunda uygun mu?",
+       "answer": "<p>Uzaktan kumandalı motorlu perde birden fazla camı tek hareketle yönetmeyi sağlar; kumandayı çocukların ulaşamayacağı yerde saklayın.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Kindergarten",
+   "slug": "pleated-blind-for-kindergarten",
+   "summary": "In a kindergarten, the risk of cords within children's reach and the light at nap time must be considered together. A cordless, blackout pleated blind answers both.",
+   "meta_title": "Pleated Blind for Kindergarten | Cordless and Blackout",
+   "meta_description": "Cordless pleated blinds for kindergartens and daycare: a mechanism with no hanging cord, nap room blackout, wipeable fabric and bulk order details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Kindergarten?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a kindergarten, children spend most of the day on the floor, right beside the windows. A hanging cord or chain is a serious risk at this age. A cordless, spring-tensioned pleated blind has no cord to get tangled in; the blind is operated by hand or by motor.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The second issue is nap time. When the classroom stays open to daylight during the midday nap, it is harder for children to fall asleep. Blinds with blackout fabric keep the nap room dim, while fabrics that filter daylight keep the play area bright.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Kindergarten?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nap Room and Rest Area"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In nap rooms, blackout or room-darkening fabric is chosen. With top-down use, where light comes in from the top while the lower part is closed, the teacher can see the children without darkening the room completely. When choosing the fabric, think about which way the classroom faces: in an east-facing classroom the morning sun is the problem, and in a west-facing one it is the afternoon sun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Classroom and Playroom"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the classroom and the playroom, fabric that filters daylight softens the light without shutting out the outdoors. Smooth fabrics that wipe clean with a damp cloth are practical for fingerprints and dust. In classrooms with wide windows, a separate blind is fitted to each sash.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Dining Hall and Corridor"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Dining hall: smooth fabric that wipes clean with a damp cloth",
+      "Corridor and entrance: a cordless mechanism suited to frequent use",
+      "Teacher and principal offices: light-filtering fabric, with an optional motorized choice"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring, Installing and Bulk Ordering for Kindergarten Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Each window sash is measured separately, and the blinds are fitted to the sash without drilling (clip-fix). Collecting the measurements of all the windows in a single list, labeled by classroom name, makes it easier to prepare the order completely. With the motorized option, the remote stays in the teacher's hands; keep the remote where children cannot reach it.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For institutions with multiple branches or those renewing all of their classrooms, the sales team prepares a corporate and bulk order quote.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Why is a cordless blind preferred in a kindergarten?",
+       "answer": "<p>A hanging cord or chain carries a tangling risk for small children. A cordless, spring-tensioned system has no cord within reach.</p>"
+      },
+      {
+       "question": "Can the classroom be darkened at nap time?",
+       "answer": "<p>With blackout fabric, the room is noticeably darkened; thin lines of light may remain at the edges.</p>"
+      },
+      {
+       "question": "Are the blinds easy to clean?",
+       "answer": "<p>Smooth, wipeable fabric options are wiped with a damp cloth; there are also antistatic options that repel dust.</p>"
+      },
+      {
+       "question": "Can a bulk order be placed for several classrooms?",
+       "answer": "<p>Yes. For corporate and bulk orders, the sales team prepares a quote according to the number of windows and the fabric preferences.</p>"
+      },
+      {
+       "question": "Is the motorized option suitable for a kindergarten?",
+       "answer": "<p>A remote-controlled motorized blind lets you manage several windows in one motion; keep the remote where children cannot reach it.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Kindergarten",
+   "slug": "plissee-fuer-kindergarten",
+   "summary": "Im Kindergarten müssen Schnurgefahr in Kinderhöhe und Licht zur Schlafenszeit zusammen bedacht werden. Ein kabelloses, verdunkelndes Plissee deckt beides ab.",
+   "meta_title": "Plissee für Kindergarten | Kabellos, verdunkelnd",
+   "meta_description": "Kabelloses Plissee für Kindergarten und Kita: Mechanismus ohne herabhängende Schnur, Verdunkelung im Schlafraum, abwischbares Gewebe, Sammelbestellung.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Kindergarten geeignet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Kindergarten verbringen die Kinder den größten Teil des Tages am Boden, gleich neben den Fenstern. Eine herabhängende Schnur oder Kette ist in diesem Alter ein ernstes Risiko. Beim kabellosen Plissee mit Federspannung gibt es keine Kordel, in der man sich verfangen könnte; es wird von Hand oder per Motor bedient.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das zweite Problem ist die Schlafenszeit. Bleibt der Gruppenraum beim Mittagsschlaf dem Tageslicht ausgesetzt, fällt das Einschlafen schwerer. Ein verdunkelndes Plissee hält den Schlafraum dämmrig, Gewebe, die das Tageslicht filtern, lassen den Spielbereich hell.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell für den Kindergarten"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schlafraum und Ruhebereich"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Schlafräumen wählt man ein Blackout-Gewebe oder ein Gewebe mit Verdunkelung (Dimout). Beim Top-down-Einsatz, bei dem der untere Teil geschlossen bleibt und oben Licht hereinkommt, kann die Erzieherin die Kinder sehen, ohne den Raum völlig zu verdunkeln. Denken Sie bei der Gewebewahl an die Ausrichtung des Gruppenraums: In einem Raum nach Osten ist es die Morgensonne, in einem Raum nach Westen die Nachmittagssonne, die stört.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gruppenraum und Spielhalle"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Gruppenraum und in der Spielhalle macht ein Gewebe, das das Tageslicht filtert, das Licht weicher, ohne die Außenwelt auszusperren. Gewebe mit glatter Oberfläche, die sich feucht abwischen lassen, sind praktisch bei Fingerabdrücken und Staub. In Räumen mit großen Fenstern wird an jedem Flügel ein eigenes Plissee angebracht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Speisesaal und Flur"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Speisesaal: glattes Gewebe, das sich feucht abwischen lässt",
+      "Flur und Eingang: für häufige Nutzung geeignet, kabelloser Mechanismus",
+      "Erzieher- und Leitungszimmer: Tageslichtgewebe, auf Wunsch motorisierte Variante"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß, Montage und Sammelbestellung für Kindergartenfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für jeden Fensterflügel wird das Maß einzeln genommen, und die Plissees werden ohne Bohren (Klemmfix) am Flügel befestigt. Die Maße aller Fenster in einer Liste mit dem Namen des Gruppenraums zusammenzustellen, erleichtert es, die Bestellung vollständig vorzubereiten. Bei der motorisierten Variante hat die Erzieherin die Fernbedienung in der Hand; bewahren Sie sie außerhalb der Reichweite der Kinder auf.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für Einrichtungen mit mehreren Standorten oder solche, die alle Gruppenräume erneuern, erstellt das Vertriebsteam ein Angebot für Firmen und Sammelbestellung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Warum wird im Kindergarten ein Plissee ohne Schnur bevorzugt?",
+       "answer": "<p>Eine herabhängende Schnur oder Kette birgt für kleine Kinder die Gefahr, sich zu verfangen. Beim kabellosen System mit Federspannung gibt es keine erreichbare Kordel.</p>"
+      },
+      {
+       "question": "Lässt sich der Gruppenraum zur Schlafenszeit verdunkeln?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird der Raum deutlich verdunkelt; an den Rändern können schmale Lichtlinien bleiben.</p>"
+      },
+      {
+       "question": "Lassen sich die Plissees leicht reinigen?",
+       "answer": "<p>Gewebe mit glatter Oberfläche, die sich abwischen lassen, werden mit einem feuchten Tuch gereinigt; es gibt auch antistatische Varianten, die keinen Staub binden.</p>"
+      },
+      {
+       "question": "Kann ich für mehrere Gruppenräume eine Sammelbestellung aufgeben?",
+       "answer": "<p>Ja. Bei Firmenangeboten und Sammelbestellungen erstellt das Vertriebsteam ein Angebot nach Fensterzahl und Gewebewünschen.</p>"
+      },
+      {
+       "question": "Ist die motorisierte Variante im Kindergarten geeignet?",
+       "answer": "<p>Mit dem motorisierten Plissee mit Fernbedienung lassen sich mehrere Fenster mit einem Handgriff steuern; bewahren Sie die Fernbedienung außerhalb der Reichweite der Kinder auf.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour maternelle",
+   "slug": "store-plisse-pour-maternelle",
+   "summary": "En maternelle, il faut penser au risque des cordons à portée des enfants et à la lumière de la sieste. Un store plissé sans fil et occultant répond aux deux.",
+   "meta_title": "Store plissé maternelle | Sans fil et occultant",
+   "meta_description": "Store plissé sans fil pour maternelles et crèches : mécanisme sans cordon pendant, occultation du dortoir, tissu lavable et infos sur la commande groupée.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une maternelle"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En maternelle, les enfants passent l’essentiel de la journée au sol, juste à côté des fenêtres. Un cordon ou une chaînette pendante est à cet âge un risque sérieux. Le store plissé sans fil, à ressort, n’a aucun cordon dans lequel s’emmêler : il se commande à la main ou au moteur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le deuxième problème est l’heure de la sieste. Si la classe reste ouverte à la lumière du jour, les enfants s’endorment difficilement. Un store occultant garde le dortoir tamisé, tandis que les tissus qui filtrent la lumière du jour laissent l’espace de jeu clair.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une maternelle"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Dortoir et espace de repos"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les dortoirs, on choisit un tissu blackout ou semi-occultant. L’usage top-down, qui laisse entrer la lumière par le haut quand la partie basse est fermée, permet à l’enseignant de voir les enfants sans obscurcir totalement la pièce. Pour choisir le tissu, pensez à l’orientation de la classe : dans une classe orientée à l’est, le soleil du matin pose problème, dans une classe orientée à l’ouest, celui de l’après-midi.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Classe et salle de jeux"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En classe et dans la salle de jeux, un tissu tamisant adoucit la lumière sans fermer sur l’extérieur. Les tissus lisses, lavables à l’éponge humide, sont pratiques contre les traces de doigts et la poussière. Dans les classes à grandes vitres, un store distinct se pose sur chaque vantail.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Réfectoire et couloir"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Réfectoire : tissu lisse, lavable à l’éponge humide",
+      "Couloir et entrée : mécanisme sans fil, adapté à un usage fréquent",
+      "Bureaux de l’enseignant et de la direction : tissu tamisant, option motorisée possible"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure, pose et commande groupée pour les vitres de maternelle"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La mesure se prend pour chaque ouvrant, et les stores se fixent sans perçage (Klemmfix) sur l’ouvrant. Rassembler les dimensions de toutes les vitres dans une seule liste, avec le nom de la classe, facilite la préparation complète de la commande. Avec l’option motorisée, la télécommande reste à la main de l’enseignant : rangez-la hors de portée des enfants.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les établissements à plusieurs sites ou qui rénovent toutes leurs classes, l’équipe commerciale prépare une offre professionnelle pour commande groupée.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Pourquoi préfère-t-on les stores sans cordon en maternelle ?",
+       "answer": "<p>Un cordon ou une chaînette pendante présente un risque d’étranglement pour les jeunes enfants. Le système sans fil à ressort n’a aucun cordon à leur portée.</p>"
+      },
+      {
+       "question": "Peut-on obscurcir la classe à l’heure de la sieste ?",
+       "answer": "<p>Avec un tissu blackout, la pièce est nettement obscurcie, mais de fins liserés de lumière peuvent subsister sur les bords.</p>"
+      },
+      {
+       "question": "Les stores se nettoient-ils facilement ?",
+       "answer": "<p>Les tissus lisses et lavables s’essuient à l’éponge humide. Il existe aussi des options antistatiques qui retiennent moins la poussière.</p>"
+      },
+      {
+       "question": "Peut-on passer une commande groupée pour plusieurs classes ?",
+       "answer": "<p>Oui. Pour les commandes professionnelles et groupées, l’équipe commerciale prépare une offre selon le nombre de vitres et les choix de tissu.</p>"
+      },
+      {
+       "question": "L’option motorisée convient-elle en maternelle ?",
+       "answer": "<p>Le store motorisé télécommandé permet de commander plusieurs vitres d’un seul geste. Rangez la télécommande hors de portée des enfants.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Kleuterschool",
+   "slug": "plissegordijn-voor-kleuterschool",
+   "summary": "In een kleuterschool tellen koorden binnen bereik en licht tijdens het slaapuurtje allebei. Een koordloos verduisterend gordijn lost beide op.",
+   "meta_title": "Plisségordijn voor kleuterschool | Koordloos, verduisterend",
+   "meta_description": "Koordloze plisségordijn voor kleuterschool en kinderopvang: mechanisme zonder hangend koord, verduistering van de slaapzaal, afneembare stof en bulkbestelling.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een kleuterschool?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een kleuterschool brengen kinderen het grootste deel van de dag op de grond door, vlak bij de ramen. Een hangend koord of een ketting is op deze leeftijd een serieus risico. Bij een koordloze plisségordijn met veerspanning is er geen koord waarin iemand kan verstrikken; het gordijn wordt met de hand of met een motor bediend.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het tweede probleem is het slaapuurtje. Als het lokaal tijdens het middagslaapje open staat voor daglicht, vallen kinderen moeilijker in slaap. Een gordijn met verduisterende stof houdt de slaapzaal schemerig, terwijl lichtfilterende stoffen de speelruimte licht laten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een kleuterschool?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Slaapzaal en rustruimte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In slaapzalen wordt blackout of verduisterende stof (dimout) gekozen. Met een top-down-gebruik, waarbij het onderste deel gesloten blijft en bovenin licht binnenvalt, kan de leerkracht de kinderen zien zonder de zaal volledig te verduisteren. Denk bij de stofkeuze aan de ligging van het lokaal: in een lokaal op het oosten is de ochtendzon een probleem, in een lokaal op het westen de middagzon.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Klaslokaal en speelzaal"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In het lokaal en de speelzaal verzacht lichtfilterende stof het licht zonder buiten af te sluiten. Stoffen met een gladde structuur die met een vochtige doek kunnen worden afgenomen, zijn praktisch bij vingerafdrukken en stof. In lokalen met grote ramen wordt op elke raamvleugel een apart gordijn geplaatst.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Eetzaal en gang"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Eetzaal: afneembare stof met een gladde structuur",
+      "Gang en entree: geschikt voor intensief gebruik, koordloos mechanisme",
+      "Kamers van leerkrachten en directie: lichtfilterende stof, eventueel met motoruitvoering"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat, montage en bulkbestelling voor ramen van kleuterscholen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor elke raamvleugel wordt een aparte maat opgenomen en de gordijnen worden zonder boren (klemmfix) op de vleugel bevestigd. Als u de maten van alle ramen in één lijst met de naam van het lokaal verzamelt, kan de bestelling gemakkelijker volledig worden voorbereid. Bij de gemotoriseerde uitvoering heeft de leerkracht de afstandsbediening in handen; bewaar de afstandsbediening buiten het bereik van kinderen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor instellingen met meerdere vestigingen of die alle lokalen vernieuwen, stelt het verkoopteam een zakelijke offerte voor een bulkbestelling op.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Waarom wordt in een kleuterschool een koordloos gordijn verkozen?",
+       "answer": "<p>Een hangend koord of een ketting vormt voor jonge kinderen een risico op verstrikking. Bij het koordloze systeem met veerspanning is er geen koord dat binnen bereik hangt.</p>"
+      },
+      {
+       "question": "Kan het lokaal tijdens het slaapuurtje worden verduisterd?",
+       "answer": "<p>Met blackout-stof wordt het lokaal merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+      },
+      {
+       "question": "Zijn de gordijnen gemakkelijk schoon te maken?",
+       "answer": "<p>Opties met een gladde structuur die afneembaar zijn, worden met een vochtige doek afgenomen; er zijn ook antistatische opties die geen stof vasthouden.</p>"
+      },
+      {
+       "question": "Kan een bulkbestelling voor meerdere lokalen worden geplaatst?",
+       "answer": "<p>Ja. Bij zakelijke bestellingen en bulkbestellingen stelt het verkoopteam een offerte op naar het aantal ramen en de stofvoorkeuren.</p>"
+      },
+      {
+       "question": "Is de gemotoriseerde uitvoering geschikt voor een kleuterschool?",
+       "answer": "<p>Een gemotoriseerd gordijn met afstandsbediening maakt het mogelijk meerdere ramen in één handeling te bedienen; bewaar de afstandsbediening buiten het bereik van kinderen.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

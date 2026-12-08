@@ -1,0 +1,545 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Tavan Plise Perde",
+   "slug": "tavan-plise-perde",
+   "summary": "Kış bahçeleri, çatı pencereleri ve skylight camları için yatay/eğimli montaja özel gerilimli sistem.",
+   "meta_title": "Tavan Plise Perde | Kış Bahçesi ve Çatı Camı",
+   "meta_description": "Tavan plise perde sistemleri: kış bahçesi, skylight ve çatı pencereleri için gerilimli, sarkmaz ve motorlu opsiyonlu özel üretim çözümler.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Güneş Kontrolü: Üstten gelen güneşi keserek kış bahçesini yaşanır alana dönüştürür.",
+      "Gerilimli Tel Sistemi: Çift yönlü gergin teller kumaşı her açıda düz tutar, sarkma olmaz.",
+      "Isı Yalıtımı: Honeycomb kumaşla yazın serin, kışın sıcak tutan cam bariyeri.",
+      "Motorlu Seçenek: Yüksek ve ulaşılmaz camlar için kumandalı/otomasyonlu kontrol."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tavan Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tavan plise perde, yatay veya eğimli cam yüzeylerde kullanılmak üzere geliştirilmiş, çift yönlü gerilim telli özel bir plise sistemidir. Yerçekimine karşı çalışabildiği için kış bahçesi tavanları, çatı pencereleri (rooflight/skylight) ve eğimli üst camlarda sarkma yapmadan yıllarca formunu korur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sistemde kumaş, iki yandan geçen gerilim telleri sayesinde her açıda gergin tutulur. Perde istenen konumda durur; ne kendi ağırlığıyla kapanır ne de gevşeyip sarkar. Manuel (çubukla veya taşıyıcı profilden) ve motorlu versiyonları mevcuttur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Sarkmaz yapı:</strong> Gerilimli tel sistemi, kumaşı yatay ve eğimli her pozisyonda düz tutar.",
+      "<strong>Isı kontrolü:</strong> Kış bahçesinde yaz aşırı ısınmasını %70’e kadar azaltır; kışın ısı kaybını keser.",
+      "<strong>Motorlu opsiyon:</strong> Uzaktan kumanda veya akıllı ev entegrasyonu ile ulaşılması zor tavanları yönetin.",
+      "<strong>Özel formlar:</strong> Eğimli, üçgen ve trapez tavan camlarına özel üretim yapılır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Kış bahçesi tavanları",
+      "Çatı pencereleri (skylight, rooflight)",
+      "Eğimli üst cam yüzeyler",
+      "Veranda ve teras üstü camlar",
+      "Teras kapama sistemleri"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tavan veya eğimli yüzeye özel aparatlarla monte edilir. Keşif aşamasında eğim açısı ve cam formu ölçülür; üretim bu ölçülere göre yapılır. Motorlu versiyonda elektrik hattı yakınlığı kontrol edilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Tavan plise perde sarkma yapar mı?",
+       "answer": "<p>Hayır. Gerilim teli sistemi sayesinde kumaş her pozisyonda gergin kalır; yatay montajda bile yıllar içinde form kaybı yaşanmaz.</p>"
+      },
+      {
+       "question": "Ulaşamadığım yüksek camı nasıl açıp kapatacağım?",
+       "answer": "<p>Manuel sistemlerde uzatma çubuğuyla kontrol edilir; motorlu versiyonda ise uzaktan kumanda veya duvar şalteri kullanılır.</p>"
+      },
+      {
+       "question": "Kış bahçesi çok mu ısınıyor? Plise çözer mi?",
+       "answer": "<p>Evet. Tavan camlarından gelen direkt güneş ısı yükünün en büyük kaynağıdır. Reflektif/honeycomb plise kumaşları bu ısının büyük bölümünü keserek iç ortamı belirgin şekilde serinletir.</p>"
+      },
+      {
+       "question": "Eğimli çatı penceresine olur mu?",
+       "answer": "<p>Evet, tavan sistemimiz 0-90 derece arası eğimlerde çalışır. Eğim açısına göre doğru gerilim yapılandırması yapılır.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Ceiling Pleated Blind",
+   "slug": "ceiling-pleated-blind",
+   "summary": "Tensioned system special for horizontal/sloped mounting for winter gardens, roof windows and skylight glass.",
+   "meta_title": "Ceiling Pleated Blind | Winter Garden and Roof Glass",
+   "meta_description": "Ceiling pleated blind systems: tensioned, sag-free and optionally motorised custom solutions for winter gardens, skylights and roof windows.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sun Control: Cuts sunlight coming from above, turning the winter garden into a liveable space.",
+      "Tensioned Cord System: Dual-direction tension cords keep the fabric flat at every angle, no sagging.",
+      "Heat Insulation: Glass barrier that keeps cool in summer and warm in winter with honeycomb fabric.",
+      "Motorised Option: Remote-controlled/automated control for high and unreachable glass."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Ceiling Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The ceiling pleated blind is a special pleated system with dual-direction tension cords developed for use on horizontal or sloped glass surfaces. Since it can work against gravity, it preserves its shape for years without sagging on winter garden ceilings, roof windows (rooflight/skylight) and sloped upper glass.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the system, the fabric is kept taut at every angle thanks to tension cords passing from both sides. The blind stays in the desired position; it neither closes by its own weight nor loosens and sags. Manual (with rod or carrier profile) and motorised versions are available.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Sag-free structure:</strong> The tensioned cord system keeps the fabric flat in every horizontal and sloped position.",
+      "<strong>Heat control:</strong> Reduces summer overheating in winter gardens by up to 70%; cuts winter heat loss.",
+      "<strong>Motorised option:</strong> Manage hard-to-reach ceilings with remote control or smart home integration.",
+      "<strong>Custom forms:</strong> Custom production is made for sloped, triangular and trapezoid ceiling glass."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Conservatory ceilings",
+      "Roof windows (skylights, rooflights)",
+      "Sloped upper glass surfaces",
+      "Veranda and terrace overhead glazing",
+      "Terrace covering systems"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mounted with special fittings for ceiling or sloped surfaces. The slope angle and glass shape are measured at the survey stage; production is made to these measurements. For the motorised version, proximity to a power line is checked.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does a ceiling pleated blind sag?",
+       "answer": "<p>No. Thanks to the tension cord system, the fabric stays taut in every position; even in horizontal mounting, there is no shape loss over the years.</p>"
+      },
+      {
+       "question": "How will I open and close glass I cannot reach?",
+       "answer": "<p>In manual systems it is controlled with an extension rod; in the motorised version, a remote control or wall switch is used.</p>"
+      },
+      {
+       "question": "Is the winter garden too hot? Does pleated solve it?",
+       "answer": "<p>Yes. Direct sunlight from roof glass is the biggest source of heat load. Reflective/honeycomb pleated fabrics cut a large part of this heat, noticeably cooling the indoor environment.</p>"
+      },
+      {
+       "question": "Does it work on sloped roof windows?",
+       "answer": "<p>Yes, our ceiling system works at slopes between 0-90 degrees. The correct tension configuration is made according to the slope angle.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Deckenplissee",
+   "slug": "deckenplissee",
+   "summary": "Gespannntes System speziell für horizontale/schräge Montage für Wintergärten, Dachfenster und Oberlichter.",
+   "meta_title": "Deckenplissee | Wintergarten und Dachverglasung",
+   "meta_description": "Deckenplissee-Systeme: gespannte, durchhangsfreie und optional motorisierte Maßanfertigungen für Wintergärten, Oberlichter und Dachfenster.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sonnenkontrolle: Schneidet das von oben einfallende Sonnenlicht und verwandelt den Wintergarten in einen bewohnbaren Raum.",
+      "Spannseilsystem: Doppelseitige Spannseile halten den Stoff in jedem Winkel glatt, kein Durchhängen.",
+      "Wärmedämmung: Glasbarriere, die mit Wabenstoff im Sommer kühl und im Winter warm hält.",
+      "Motorisierte Option: Fernbedienung/Automatisierung für hohe und unerreichbare Verglasungen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das Decken-Plissee-System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Decken-Plissee ist ein spezielles Plissee-System mit doppelseitigen Spannseilen, das für horizontale oder geneigte Glasflächen entwickelt wurde. Da es gegen die Schwerkraft arbeiten kann, behält es auf Wintergartendecken, Dachfenstern (Rooflight/Skylight) und geneigten Oberverglasungen jahrelang seine Form ohne durchzuhängen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im System wird der Stoff dank der von beiden Seiten verlaufenden Spannseile in jedem Winkel gespannt gehalten. Das Plissee bleibt in der gewünschten Position; es schließt weder durch sein eigenes Gewicht noch lockert es sich und hängt durch. Manuelle (mit Stab oder Trägerprofil) und motorisierte Versionen sind erhältlich.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Durchhangfreier Aufbau:</strong> Das Spannseilsystem hält den Stoff in jeder horizontalen und geneigten Position glatt.",
+      "<strong>Wärmeregulierung:</strong> Reduziert die sommerliche Überhitzung im Wintergarten um bis zu 70%; unterbricht den Wärmeverlust im Winter.",
+      "<strong>Motorisierte Option:</strong> Steuern Sie schwer erreichbare Decken per Fernbedienung oder Smart-Home-Integration.",
+      "<strong>Sonderformen:</strong> Maßanfertigung für geneigte, dreieckige und trapezförmige Deckengläser."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wintergartendächer",
+      "Dachfenster (Oberlichter)",
+      "Geneigte obere Glasflächen",
+      "Veranda- und Terrassendachverglasungen",
+      "Terrassenüberdachungssysteme"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wird mit Spezialbeschlägen für Decken- oder geneigte Flächen montiert. Neigungswinkel und Glasform werden in der Aufmaßphase erfasst; die Fertigung erfolgt nach diesen Maßen. Bei der motorisierten Version wird die Nähe eines Stromanschlusses geprüft.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Hängt ein Decken-Plissee durch?",
+       "answer": "<p>Nein. Dank des Spannseilsystems bleibt der Stoff in jeder Position gespannt; selbst bei horizontaler Montage entsteht über Jahre keine Formveränderung.</p>"
+      },
+      {
+       "question": "Wie öffne und schließe ich eine unerreichbare Verglasung?",
+       "answer": "<p>Bei manuellen Systemen wird es mit einem Verlängerungsstab gesteuert; in der motorisierten Version werden Fernbedienung oder Wandschalter verwendet.</p>"
+      },
+      {
+       "question": "Ist der Wintergarten zu heiß? Löst Plissee das Problem?",
+       "answer": "<p>Ja. Direktes Sonnenlicht durch Dachverglasung ist die größte Wärmequelle. Reflektierende/Waben-Plissee-Stoffe schneiden einen großen Teil dieser Wärme ab und kühlen den Innenraum spürbar.</p>"
+      },
+      {
+       "question": "Funktioniert es an geneigten Dachfenstern?",
+       "answer": "<p>Ja, unser Deckensystem funktioniert bei Neigungen zwischen 0-90 Grad. Je nach Neigungswinkel wird die richtige Spannkonfiguration gewählt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plafondplisségordijn",
+   "slug": "plafondplissegordijn",
+   "summary": "Gespannen systeem speciaal voor horizontale/schuine montage voor serres, dakramen en dakvensters.",
+   "meta_title": "Plafondplisségordijn | Serre en Dakbeglazing",
+   "meta_description": "Plafondplissé-systemen: gespannen, doorzak-vrije en optioneel gemotoriseerde maatwerkoplossingen voor serres, dakramen en dakvensters.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Zoncontrole: Snijdt het van boven invallende zonlicht en maakt de wintertuin bewoonbaar.",
+      "Spanningsdraad-systeem: Tweerichtings-spanningsdraden houden de stof in elke hoek glad, geen doorzakking.",
+      "Warmte-isolatie: Glasbarrière die met honingraatstof in de zomer koel en in de winter warm houdt.",
+      "Gemotoriseerde optie: Afstandsbediening/automatisering voor hoge en onbereikbare beglazing."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het plafond-plissé-systeem?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het plafond-plissé is een speciaal plissé-systeem met tweerichtings-spanningsdraden, ontwikkeld voor horizontale of schuine glasoppervlakken. Omdat het tegen de zwaartekracht kan werken, behoudt het op wintertuinplafonds, dakramen (rooflight/skylight) en schuine bovenverglasungen jahrelang zijn vorm zonder door te zakken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In het systeem wordt de stof dankzij de van beide zijden verlopende spanningsdraden in elke hoek gespannen gehouden. Het gordijn blijft op de gewenste positie; het sluit noch door zijn eigen gewicht noch maakt het los en zakt door. Handmatige (met stang of dragerprofiel) en gemotoriseerde versies zijn beschikbaar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Doorzak-vrije constructie:</strong> Het spanningsdraad-systeem houdt de stof in elke horizontale en schuine positie glad.",
+      "<strong>Warmteregeling:</strong> Vermindert de zomerse oververhitting in de wintertuin met tot 70%; stopt het warmteverlies in de winter.",
+      "<strong>Gemotoriseerde optie:</strong> Beheer moeilijk bereikbare plafonds met afstandsbediening of smart-home-integratie.",
+      "<strong>Speciale vormen:</strong> Maatwerk voor schuine, driehoekige en trapeziumvormige plafondbeglazing."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wintertuindaken",
+      "Dakramen (daklichten)",
+      "Hellende bovenste glasvlakken",
+      "Veranda- en terrasoverkappingen",
+      "Terrasoverkappingssystemen"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wordt gemonteerd met speciale bevestigingen voor plafond- of hellende vlakken. De hellingshoek en glasvorm worden in de inmeetfase gemeten; de productie gebeurt op basis van deze maten. Bij de gemotoriseerde versie wordt de nabijheid van een stroomaansluiting gecontroleerd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Zakt een plafond-plissé door?",
+       "answer": "<p>Nee. Dankzij het spanningsdraad-systeem blijft de stof in elke positie gespannen; zelfs bij horizontale montage ontstaat er over jaren geen vormverlies.</p>"
+      },
+      {
+       "question": "Hoe open en sluit ik een onbereikbare beglazing?",
+       "answer": "<p>Bij handmatige systemen wordt het met een verlengstang bediend; in de gemotoriseerde versie worden afstandsbediening of wandschakelaar gebruikt.</p>"
+      },
+      {
+       "question": "Is de wintertuin te heet? Lost plissé het probleem op?",
+       "answer": "<p>Ja. Direct zonlicht door dakbeglazing is de grootste warmtebron. Reflecterende/honingraat-plissé-stoffen snijden een groot deel van deze warmte af en koelen de binnenruimte merkbaar.</p>"
+      },
+      {
+       "question": "Werkt het op schuine dakramen?",
+       "answer": "<p>Ja, ons plafondsysteem werkt bij hellingen tussen 0-90 graden. Afhankelijk van de hellingshoek wordt de juiste spanningconfiguratie gekozen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé de plafond",
+   "slug": "store-plisse-de-plafond",
+   "summary": "Système tendu spécial pour pose horizontale/inclinée pour vérandas, fenêtres de toit et verrières.",
+   "meta_title": "Store plissé de plafond | Véranda et vitrage de toit",
+   "meta_description": "Systèmes de store plissé de plafond : solutions sur mesure tendues, sans affaissement et optionnellement motorisées pour vérandas, verrières et fenêtres de toit.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Contrôle du soleil: Coupe la lumière du soleil venant d'en haut, transformant la véranda en espace habitable.",
+      "Système de câbles de tension: Câbles de tension bidirectionnels maintiennent le tissu plat à chaque angle, sans affaissement.",
+      "Isolation thermique: Barrière vitrée qui garde au frais en été et au chaud en hiver avec tissu nid d'abeille.",
+      "Option motorisée: Contrôle télécommandé/automatisé pour vitrages hauts et inaccessibles."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé de plafond ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé de plafond est un système de store plissé spécial avec des câbles de tension bidirectionnels, développé pour les surfaces vitrées horizontales ou inclinées. Comme il peut travailler contre la gravité, il conserve sa forme pendant des années sans s'affaisser sur les plafonds de véranda, les fenêtres de toit (rooflight/skylight) et les vitrages supérieurs inclinés.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans le système, le tissu est maintenu tendu à chaque angle grâce aux câbles de tension passant des deux côtés. Le store reste à la position souhaitée ; il ne se ferme ni par son propre poids ni ne se relâche et ne s'affaisse. Des versions manuelles (avec tige ou profil porteur) et motorisées sont disponibles.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Structure sans affaissement :</strong> Le système de câbles de tension maintient le tissu plat dans chaque position horizontale et inclinée.",
+      "<strong>Contrôle thermique :</strong> Réduit la surchauffe estivale en véranda jusqu'à 70% ; coupe les pertes de chaleur en hiver.",
+      "<strong>Option motorisée :</strong> Gérez les plafonds difficiles d'accès avec télécommande ou intégration maison connectée.",
+      "<strong>Formes spéciales :</strong> Fabrication sur mesure pour vitrages de plafond inclinés, triangulaires et trapézoïdaux."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Toits de vérandas",
+      "Fenêtres de toit (skylights, rooflights)",
+      "Surfaces vitrées supérieures en pente",
+      "Vitrages de toit de véranda et terrasse",
+      "Systèmes de couverture de terrasse"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fixé avec des pièces spéciales pour surfaces de plafond ou inclinées. L'angle d'inclinaison et la forme du vitrage sont mesurés lors de la visite technique ; la fabrication suit ces mesures. Pour la version motorisée, la proximité d'une alimentation électrique est vérifiée.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Un store plissé de plafond s'affaisse-t-il ?",
+       "answer": "<p>Non. Grâce au système de câbles de tension, le tissu reste tendu dans chaque position ; même en pose horizontale, aucune déformation ne se produit au fil des ans.</p>"
+      },
+      {
+       "question": "Comment ouvrir et fermer un vitrage inaccessible ?",
+       "answer": "<p>Dans les systèmes manuels, il se contrôle avec une tige rallonge ; dans la version motorisée, on utilise une télécommande ou un interrupteur mural.</p>"
+      },
+      {
+       "question": "La véranda est-elle trop chaude ? Le plissé résout-il le problème ?",
+       "answer": "<p>Oui. La lumière directe du soleil par le vitrage de toit est la plus grande source de chaleur. Les tissus plissés réfléchissants/nid d'abeille coupent une grande partie de cette chaleur, refroidissant nettement l'intérieur.</p>"
+      },
+      {
+       "question": "Fonctionne-t-il sur les fenêtres de toit inclinées ?",
+       "answer": "<p>Oui, notre système de plafond fonctionne pour des inclinaisons entre 0-90 degrés. La configuration de tension correcte est faite selon l'angle d'inclinaison.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,606 @@
+{
+ "kind": "service_offering",
+ "offering": "sample",
+ "locales": {
+  "tr": {
+   "title": "Ücretsiz Kumaş Numunesi",
+   "slug": "numune",
+   "summary": "Kumaşın dokusunu, rengini ve ışık geçirgenliğini kendi pencerenizin ışığında görmek için kumaş numunesi isteyin.",
+   "meta_title": "Kumaş Numunesi | Rengi Evinizde Görün",
+   "meta_description": "Plise perde kumaş numunesini sepete ekleyin; doku, renk ve ışık geçirgenliğini kendi pencerenizin ışığında karşılaştırarak karar verin.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kumaş Numunesi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş numunesi, seçtiğiniz plise perde kumaşından bir parçanın adresinize gönderilmesidir. Ekran renkleri ışığa ve cihaza göre değiştiği için bir rengin gerçekte nasıl durduğunu ancak elinizde tutarak görürsünüz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde kumaşları yalnızca renkle değil, dokuyla da ayrışır. Aynı tonun mat ve parlak hâli odada çok farklı görünebilir. Numune sayesinde bu farkı satın almadan önce fark edersiniz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Numune, kararsız kaldığınız her durumda işe yarar: açık renkler arasında seçim yaparken, odanın ışığına uyum ararken ya da dokuyu elle hissetmek isterken. <strong>Numune sipariş vermeyi zorunlu kılmaz.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Numune Nasıl İstenir?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Kumaş numuneleri sayfasından ilgilendiğiniz kumaşı seçin.",
+      "Kumaş numunesini sepete ekleyin.",
+      "Sipariş akışında ödeme adımına geçin.",
+      "Numune zarfı adresinize gönderilir; kargo ücreti numune zarfı için ayrı bir kurala bağlıdır.",
+      "Gelen numuneyi gün içinde farklı saatlerde pencerenizin önünde inceleyin."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Numune sitede ayrı bir ürün olarak yer alır. Bedeli ve kargo ücreti sayfanın yan panelinde ayarlardan güncel olarak görünür; bedel sıfır olabilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Numune geldikten sonra karar vermek için acele etmeniz gerekmez. Dilerseniz kumaşı birkaç gün pencerenizin yanında bırakıp farklı saatlerde bakabilirsiniz. Beğendiğiniz kumaşla siparişe geçmek için ölçünüzü ürün sayfasında girersiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Numune Seçerken Dikkat Edilecekler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kumaş Türü"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş türü, odanın kullanım amacına göre seçilir. Yatak odasında karanlık, çalışma odasında dengeli gün ışığı, salonda ise ferah bir görünüm öne çıkabilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gün ışığı, yarı karartma, blackout, screen ve petek kumaşlar farklı ışık geçirgenliği sunar. Odanın amacına göre birkaç türden numune istemek karşılaştırmayı kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sipariş Başına Numune Sınırı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aynı kumaştan siparişte tek numune eklenebilir. Sipariş başına numune sayısının da bir üst sınırı vardır; güncel sınırı yan panelde görürsünüz. Seçeneklerinizi önceden daraltmanız işinizi kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Işık ve Zemin"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aynı kumaş, kuzeye bakan bir odada ve güneş alan bir odada çok farklı görünür. Bu yüzden numuneyi perdeyi asacağınız odada incelemeniz önemlidir. Birden çok oda için perde alacaksanız her oda için ayrı değerlendirme yapın.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Numuneyi cam kanadının yanında tutun ve duvar rengiyle birlikte değerlendirin. Sabah ve akşam ışığında görünümü farklı olabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Numune istemek için üye olmam gerekir mi?",
+       "answer": "<p>Numuneyi sepete eklersiniz ve sipariş akışındaki adımları tamamlarsınız. Gerekli bilgiler akış sırasında istenir.</p>"
+      },
+      {
+       "question": "Numune sipariş vermeyi zorunlu kılar mı?",
+       "answer": "<p>Hayır. Numune yalnızca karar vermenizi kolaylaştırır; sonrasında sipariş vermek zorunda değilsiniz.</p>"
+      },
+      {
+       "question": "Aynı kumaştan birden fazla numune alabilir miyim?",
+       "answer": "<p>Aynı kumaştan siparişte tek numune eklenebilir. Farklı kumaşlardan numune ekleyebilirsiniz; ancak sipariş başına bir üst sınır vardır.</p>"
+      },
+      {
+       "question": "Numune ücretli mi?",
+       "answer": "<p>Numune bedeli ve kargo ücreti ayarlardan gelir ve sayfanın yan panelinde görünür. Güncel durumu sipariş vermeden önce görebilirsiniz.</p>"
+      },
+      {
+       "question": "Hangi kumaşlar için numune var?",
+       "answer": "<p>Gün ışığı, yarı karartma, blackout, screen ve petek kumaş türleri için numune istenebilir.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Free Fabric Sample",
+   "slug": "free-fabric-sample",
+   "summary": "Request a fabric sample to see the texture, color and light transmission of the fabric in the light of your own window.",
+   "meta_title": "Fabric Sample | See the Color at Home",
+   "meta_description": "Add a pleated blind fabric sample to your cart and compare its texture, color and light transmission in the light of your own window before you decide.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is a Fabric Sample?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A fabric sample is a piece of the pleated blind fabric you have chosen, sent to your address. Because colors on a screen change with the light and the device, you can only see how a color really looks when you hold it in your hand.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pleated blind fabrics differ not only in color but also in texture. A matte and a glossy version of the same shade can look very different in a room. With a sample, you notice this difference before you buy.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A sample helps whenever you are undecided: when choosing between light colors, looking for a match with the light in your room, or wanting to feel the texture by hand. <strong>Requesting a sample does not oblige you to place an order.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How to Request a Sample"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Choose the fabric you are interested in on the fabric samples page.",
+      "Add the fabric sample to your cart.",
+      "Continue to the payment step in the order flow.",
+      "The sample envelope is sent to your address; the shipping fee for the sample envelope follows a separate rule.",
+      "When it arrives, look at the sample in front of your window at different times of the day."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The sample appears on the site as a separate product. Its price and shipping fee are shown up to date from the settings in the side panel of the page; the price can be zero.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Once the sample arrives, there is no need to rush your decision. If you like, you can leave the fabric next to your window for a few days and look at it at different times. To order with the fabric you liked, you enter your measurements on the product page.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Consider When Choosing a Sample"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Fabric Type"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The fabric type is chosen according to how the room is used. Darkness may matter most in a bedroom, balanced daylight in a study, and a bright, airy look in a living room.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Light-filtering, room-darkening, blackout, screen and honeycomb fabrics offer different levels of light transmission. Requesting samples of a few types that suit the purpose of the room makes comparison easier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sample Limit per Order"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Only one sample of the same fabric can be added to an order. There is also an upper limit on the number of samples per order; you can see the current limit in the side panel. Narrowing down your options beforehand makes things easier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Light and Surroundings"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The same fabric looks very different in a north-facing room and in a sunny one. That is why it matters to examine the sample in the room where you will hang the blind. If you are buying for several rooms, evaluate each room separately.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hold the sample next to the window sash and judge it together with the color of the wall. Its appearance may differ in morning and evening light.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Do I need to be a member to request a sample?",
+       "answer": "<p>You add the sample to your cart and complete the steps in the order flow. The required information is requested during the flow.</p>"
+      },
+      {
+       "question": "Does requesting a sample oblige me to place an order?",
+       "answer": "<p>No. A sample only makes your decision easier; you do not have to place an order afterward.</p>"
+      },
+      {
+       "question": "Can I get more than one sample of the same fabric?",
+       "answer": "<p>Only one sample of the same fabric can be added to an order. You can add samples of different fabrics, but there is an upper limit per order.</p>"
+      },
+      {
+       "question": "Is the sample paid?",
+       "answer": "<p>The sample price and shipping fee come from the settings and appear in the side panel of the page. You can see the current status before placing your order.</p>"
+      },
+      {
+       "question": "Which fabrics are available as samples?",
+       "answer": "<p>Samples can be requested for light-filtering, room-darkening, blackout, screen and honeycomb fabric types.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Kostenloses Stoffmuster",
+   "slug": "kostenloses-stoffmuster",
+   "summary": "Fordern Sie ein Stoffmuster an, um Struktur, Farbe und Lichtdurchlässigkeit im Licht Ihres eigenen Fensters zu beurteilen.",
+   "meta_title": "Stoffmuster | Die Farbe bei Ihnen zu Hause sehen",
+   "meta_description": "Legen Sie das Plissee-Stoffmuster in den Warenkorb und vergleichen Sie Struktur, Farbe und Lichtdurchlässigkeit im Licht Ihres eigenen Fensters.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist ein Stoffmuster?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim Stoffmuster wird Ihnen ein Stück des gewählten Plisseestoffs an Ihre Adresse geschickt. Da Bildschirmfarben je nach Licht und Gerät abweichen, sehen Sie erst in der Hand, wie eine Farbe wirklich wirkt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plisseestoffe unterscheiden sich nicht nur in der Farbe, sondern auch in der Struktur. Derselbe Farbton kann matt und glänzend im Raum sehr verschieden aussehen. Mit dem Muster bemerken Sie diesen Unterschied schon vor dem Kauf.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Muster hilft in jeder Situation, in der Sie unentschlossen sind: bei der Wahl zwischen hellen Farben, bei der Abstimmung auf das Licht im Raum oder wenn Sie die Struktur fühlen möchten. <strong>Ein Stoffmuster verpflichtet nicht zu einer Bestellung.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So fordern Sie ein Stoffmuster an"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Wählen Sie auf der Seite der Stoffmuster den Stoff, der Sie interessiert.",
+      "Legen Sie das Stoffmuster in den Warenkorb.",
+      "Gehen Sie im Bestellablauf zum Zahlungsschritt.",
+      "Der Musterumschlag wird an Ihre Adresse geschickt; für die Versandkosten des Musters gilt eine eigene Regelung.",
+      "Prüfen Sie das Muster im Lauf des Tages zu verschiedenen Zeiten vor Ihrem Fenster."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Muster ist auf der Website ein eigener Artikel. Preis und Versandkosten werden im Seitenbereich aus den Einstellungen aktuell angezeigt; der Preis kann auch null betragen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Nach Erhalt des Musters müssen Sie sich nicht beeilen. Sie können den Stoff gern einige Tage am Fenster liegen lassen und ihn zu unterschiedlichen Zeiten ansehen. Für die Bestellung mit dem gewählten Stoff geben Sie Ihr Maß auf der Produktseite ein.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Darauf sollten Sie bei der Musterwahl achten"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Stoffart"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Stoffart richtet sich nach dem Zweck des Raums. Im Schlafzimmer steht Dunkelheit im Vordergrund, im Arbeitszimmer ausgewogenes Tageslicht, im Wohnzimmer ein luftiger Eindruck.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tageslicht-, Verdunkelungs-(Dimout-), Blackout-, Screen- und Wabenstoffe bieten unterschiedliche Lichtdurchlässigkeit. Wenn Sie je nach Raumzweck mehrere Arten anfordern, fällt der Vergleich leichter.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Musterlimit pro Bestellung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vom selben Stoff kann pro Bestellung nur ein Muster hinzugefügt werden. Außerdem gibt es eine Obergrenze für die Zahl der Muster pro Bestellung; die aktuelle Grenze sehen Sie im Seitenbereich. Es erleichtert Ihnen die Sache, wenn Sie Ihre Auswahl vorher eingrenzen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Licht und Umgebung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Derselbe Stoff sieht in einem Nordzimmer ganz anders aus als in einem sonnigen Raum. Deshalb ist es wichtig, das Muster in dem Raum zu prüfen, in dem das Plissee hängen soll. Wenn Sie für mehrere Räume bestellen, beurteilen Sie jeden Raum einzeln.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Halten Sie das Muster neben den Glasflügel und beurteilen Sie es zusammen mit der Wandfarbe. Im Morgen- und Abendlicht kann der Eindruck abweichen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Muss ich mich registrieren, um ein Muster anzufordern?",
+       "answer": "<p>Sie legen das Muster in den Warenkorb und durchlaufen die Schritte des Bestellablaufs. Die nötigen Angaben werden dort abgefragt.</p>"
+      },
+      {
+       "question": "Verpflichtet ein Stoffmuster zu einer Bestellung?",
+       "answer": "<p>Nein. Das Muster erleichtert nur Ihre Entscheidung; Sie müssen danach nichts bestellen.</p>"
+      },
+      {
+       "question": "Kann ich mehrere Muster vom selben Stoff erhalten?",
+       "answer": "<p>Vom selben Stoff kann pro Bestellung nur ein Muster hinzugefügt werden. Muster verschiedener Stoffe sind möglich, allerdings gibt es eine Obergrenze pro Bestellung.</p>"
+      },
+      {
+       "question": "Kostet das Muster etwas?",
+       "answer": "<p>Preis und Versandkosten des Musters stammen aus den Einstellungen und erscheinen im Seitenbereich. Den aktuellen Stand sehen Sie vor der Bestellung.</p>"
+      },
+      {
+       "question": "Für welche Stoffe gibt es Muster?",
+       "answer": "<p>Muster können für Tageslicht-, Verdunkelungs-(Dimout-), Blackout-, Screen- und Wabenstoffe angefordert werden.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Échantillon de tissu gratuit",
+   "slug": "echantillon-de-tissu-gratuit",
+   "summary": "Demandez un échantillon de tissu pour juger texture, couleur et transmission de la lumière à la lumière de votre propre fenêtre.",
+   "meta_title": "Échantillon de tissu | Voyez la couleur chez vous",
+   "meta_description": "Ajoutez un échantillon de tissu de store plissé au panier et comparez texture, couleur et transmission de la lumière à la lumière de votre fenêtre.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu’est-ce qu’un échantillon de tissu ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un échantillon de tissu est un morceau du tissu de store plissé que vous avez choisi, envoyé à votre adresse. Les couleurs à l’écran varient selon la lumière et l’appareil : on ne juge vraiment une couleur qu’en la tenant dans la main.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les tissus de store plissé se distinguent non seulement par la couleur, mais aussi par la texture. Une même teinte, mate ou brillante, peut paraître très différente dans une pièce. L’échantillon vous permet de le constater avant d’acheter.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’échantillon est utile chaque fois que vous hésitez : entre plusieurs teintes claires, pour harmoniser avec la lumière de la pièce ou simplement pour sentir la texture au toucher. <strong>L’échantillon n’oblige pas à commander.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment demander un échantillon ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Sur la page des échantillons de tissu, choisissez le tissu qui vous intéresse.",
+      "Ajoutez l’échantillon de tissu au panier.",
+      "Passez à l’étape de paiement dans le parcours de commande.",
+      "L’enveloppe d’échantillon est envoyée à votre adresse, et ses frais d’expédition répondent à une règle distincte.",
+      "À réception, examinez l’échantillon devant votre fenêtre à différents moments de la journée."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’échantillon figure sur le site comme un produit à part. Son prix et les frais d’expédition s’affichent à jour dans le panneau latéral de la page, d’après les réglages, et le prix peut être nul.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Une fois l’échantillon reçu, rien ne vous presse. Vous pouvez le laisser quelques jours près de votre fenêtre et le regarder à différentes heures. Pour commander le tissu que vous avez aimé, vous saisissez vos mesures sur la page du produit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bien choisir son échantillon"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Type de tissu"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le type de tissu se choisit selon l’usage de la pièce. Dans une chambre, on privilégiera l’obscurité, dans un bureau une lumière du jour équilibrée, dans un salon un aspect aéré.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les tissus tamisants, semi-occultants, blackout, screen et nid d’abeille offrent des transmissions de lumière différentes. Demander quelques types d’échantillons selon la vocation de la pièce facilite la comparaison.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Limite d’échantillons par commande"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un seul échantillon d’un même tissu peut être ajouté à une commande. Le nombre d’échantillons par commande est également plafonné, et vous voyez la limite actuelle dans le panneau latéral. Restreindre vos choix au préalable vous simplifie la tâche.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lumière et environnement"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un même tissu paraît très différent dans une pièce orientée au nord et dans une pièce ensoleillée. Il est donc important d’examiner l’échantillon dans la pièce où le store sera posé. Si vous équipez plusieurs pièces, évaluez chacune séparément.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tenez l’échantillon près du vantail et jugez-le avec la couleur du mur. Son aspect peut changer entre la lumière du matin et celle du soir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Faut-il un compte pour demander un échantillon ?",
+       "answer": "<p>Vous ajoutez l’échantillon au panier et suivez les étapes de la commande. Les informations nécessaires vous sont demandées en cours de parcours.</p>"
+      },
+      {
+       "question": "L’échantillon oblige-t-il à commander ?",
+       "answer": "<p>Non. L’échantillon sert uniquement à faciliter votre choix, et vous n’êtes pas tenu de commander ensuite.</p>"
+      },
+      {
+       "question": "Puis-je obtenir plusieurs échantillons du même tissu ?",
+       "answer": "<p>Une commande ne peut contenir qu’un seul échantillon d’un même tissu. Vous pouvez ajouter des échantillons de tissus différents, dans la limite fixée par commande.</p>"
+      },
+      {
+       "question": "L’échantillon est-il payant ?",
+       "answer": "<p>Le prix de l’échantillon et les frais d’expédition viennent des réglages et s’affichent dans le panneau latéral de la page. Vous voyez la situation à jour avant de commander.</p>"
+      },
+      {
+       "question": "Pour quels tissus existe-t-il des échantillons ?",
+       "answer": "<p>Vous pouvez demander des échantillons pour les tissus tamisants, semi-occultants, blackout, screen et nid d’abeille.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Gratis Stofmonster",
+   "slug": "gratis-stofmonster",
+   "summary": "Vraag een stofmonster aan om structuur, kleur en lichtdoorlatendheid te zien in het licht van uw eigen raam.",
+   "meta_title": "Stofmonster | Zie de kleur bij u thuis",
+   "meta_description": "Voeg een stofmonster van uw plisségordijn toe aan de winkelwagen en vergelijk structuur, kleur en lichtdoorlatendheid in het licht van uw eigen raam.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is een stofmonster?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een stofmonster is een stuk van de plisségordijnstof van uw keuze dat naar uw adres wordt gestuurd. Schermkleuren verschillen per licht en apparaat, dus hoe een kleur er echt uitziet, ziet u pas als u de stof in handen hebt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plisségordijnstoffen onderscheiden zich niet alleen door kleur, maar ook door structuur. Dezelfde tint kan er in matte en glanzende uitvoering in de kamer heel anders uitzien. Dankzij het monster ziet u dat verschil voordat u koopt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een monster helpt altijd als u twijfelt: bij de keuze tussen lichte kleuren, bij het zoeken naar een goede match met het licht in de kamer of als u de structuur wilt voelen. <strong>Een stofmonster verplicht u niet tot bestellen.</strong></p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe vraagt u een monster aan?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Kies op de pagina met stofmonsters de stof waarin u geïnteresseerd bent.",
+      "Voeg het stofmonster toe aan de winkelwagen.",
+      "Ga in het bestelproces door naar de betaalstap.",
+      "De monsterenvelop wordt naar uw adres verzonden; voor de verzendkosten van de monsterenvelop geldt een aparte regel.",
+      "Bekijk het ontvangen monster op verschillende momenten van de dag voor uw raam."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het monster staat op de site als apart product. De prijs en de verzendkosten ziet u actueel in de zijbalk van de pagina, afkomstig uit de instellingen; de prijs kan nul zijn.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Na ontvangst hoeft u niet te haasten met uw keuze. Wilt u, dan legt u de stof een paar dagen bij uw raam en bekijkt u haar op verschillende momenten. Voor de bestelling met de stof van uw keuze voert u uw maten in op de productpagina.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar let u op bij de keuze van een monster?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Soort stof"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De soort stof kiest u op basis van het gebruik van de kamer. In de slaapkamer gaat het om duisternis, in de werkkamer om evenwichtig daglicht en in de woonkamer om een luchtige uitstraling.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lichtfilterende, verduisterende (dimout), blackout-, screen- en honingraatstoffen laten elk een andere hoeveelheid licht door. Monsters van enkele soorten aanvragen maakt vergelijken eenvoudiger, afhankelijk van het doel van de kamer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Limiet aan monsters per bestelling"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Van dezelfde stof kunt u per bestelling één monster toevoegen. Ook het aantal monsters per bestelling heeft een maximum; de actuele limiet ziet u in de zijbalk. Het helpt als u uw keuzes vooraf al beperkt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Licht en ondergrond"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dezelfde stof ziet er in een kamer op het noorden heel anders uit dan in een kamer met zon. Bekijk het monster daarom in de kamer waar het gordijn komt te hangen. Koopt u gordijnen voor meerdere kamers, beoordeel dan elke kamer apart.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Houd het monster naast het glasvlak en beoordeel het samen met de kleur van de muur. Het kan er in het ochtend- en avondlicht anders uitzien.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Moet ik een account hebben om een monster aan te vragen?",
+       "answer": "<p>U voegt het monster toe aan de winkelwagen en doorloopt de stappen van het bestelproces. De benodigde gegevens worden tijdens het proces gevraagd.</p>"
+      },
+      {
+       "question": "Verplicht een monster me tot bestellen?",
+       "answer": "<p>Nee. Een monster maakt alleen uw keuze eenvoudiger; daarna bent u niet verplicht te bestellen.</p>"
+      },
+      {
+       "question": "Kan ik meerdere monsters van dezelfde stof krijgen?",
+       "answer": "<p>Van dezelfde stof kunt u per bestelling één monster toevoegen. Monsters van verschillende stoffen kunt u wel toevoegen, maar per bestelling geldt een maximum.</p>"
+      },
+      {
+       "question": "Kost een stofmonster geld?",
+       "answer": "<p>De prijs en de verzendkosten van het monster komen uit de instellingen en staan in de zijbalk van de pagina. De actuele situatie ziet u voordat u bestelt.</p>"
+      },
+      {
+       "question": "Van welke stoffen zijn monsters beschikbaar?",
+       "answer": "<p>U kunt monsters aanvragen van lichtfilterende, verduisterende (dimout), blackout-, screen- en honingraatstoffen.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

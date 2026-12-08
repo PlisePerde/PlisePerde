@@ -1,0 +1,590 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Eğimli Plise Perde",
+   "slug": "egimli-plise-perde",
+   "summary": "Eğimli cam yüzeyler ve çatı eğim pencereleri için kılavuz telli, açıya uyumlu özel sistem.",
+   "meta_title": "Eğimli Plise Perde | Çatı ve Açılı Camlar",
+   "meta_description": "Eğimli plise perde: Velux çatı pencereleri ve açılı form camlar için kılavuz telli, sarkmaz sistem. 0-90° uyum.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Kılavuz Tel Sistemi: Yan teller kumaşı eğim boyunca gergin ve cama paralel tutar.",
+      "Her Açıya Uyum: 0-90 derece arası tüm eğimlerde kaymadan çalışan gerilim düzeneği.",
+      "Pozisyon Sabitleme: Perdeyi istediğiniz konumda bırakın; yerçekimine rağmen durur.",
+      "Yalıtım Performansı: Eğimli çatı camlarında ısı kaybını ve güneş ısısını dengeler."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Eğimli Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğimli plise perde; yatay ile dikey arasındaki her açıdaki cam yüzeyde kullanılabilen, yan kılavuz telleriyle kumaşı gergin tutan sistemdir. Çatı eğim pencereleri, eğimli kış bahçesi kenarları ve açılı mimari camlarda standart perdelerin yapamadığı sıkı oturuşu sağlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş, iki yanından geçen ince çelik veya plastik kaplamalı kılavuz teller üzerinde hareket eder. Teller kumaşı eğim boyunca cama paralel tutar; perde hangi konumda bırakılırsa orada kalır. Yerçekimi etkisini tel gerilimi dengeler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>0-90° arası tüm açılar:</strong> Hafif eğimden tam yatay tavana kadar her açıda çalışır.",
+      "<strong>Cama paralel duruş:</strong> Eğimli yüzeyde bile kumaş camdan ayrılmaz, sarkmaz.",
+      "<strong>Konumda sabitlenme:</strong> Perdeyi yarıda bırakabilirsiniz; kaymaz.",
+      "<strong>Isı performansı:</strong> Honeycomb kumaşla eğimli çatı camlarında belirgin yalıtım sağlar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Açılı ve Geometrik Form Pencereler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aynı kılavuz telli düzenek, düzlemi eğik olmasa da formu açılı olan pencereler için de geçerlidir. Yamuk, beşgen ve çokgen camlarda kumaş açılı kenarlara göre özel kalıplanır; köşe dönüşlü ve asimetrik doğramalarda perde camın formunu takip eder. Piyasada \"açılı plise perde\" olarak anılan uygulamalar bu sistemin kapsamındadır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Eğimli çatı pencereleri (Velux tipi)",
+      "Kış bahçesi eğimli kenar camları",
+      "Mimari açılı cam yüzeyler",
+      "Çatı katı eğim pencereleri",
+      "Loft ve asma kat camları"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğim açısı ve cam ölçüleri alınarak üretim yapılır. Kılavuz teller doğramaya veya kasaya sabitlenir; PVC pencerelerde delmeden klipsli tel bağlantısı da mümkündür.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Eğimli plise perde ile tavan plise arasındaki fark nedir?",
+       "answer": "<p>İkisi de gerilim prensibiyle çalışır. Eğimli sistem yan kılavuz telleriyle cama paralel durur ve hafif-orta eğimlere uygunken; tavan sistemi tam yatay ve büyük yüzeyler için daha güçlü gerilim yapısına sahiptir.</p>"
+      },
+      {
+       "question": "Eğim açısını nasıl ölçerim?",
+       "answer": "<p>Telefonunuzun su terazisi/açı ölçer uygulamasıyla ya da basit bir açı ölçerle belirleyebilirsiniz. Kesin açıyı bilmeseniz de fotoğraf ve pencere markasıyla yönlendirme yapıyoruz.</p>"
+      },
+      {
+       "question": "Velux marka çatı pencereme olur mu?",
+       "answer": "<p>Evet. Velux, Fakro, Roto gibi çatı penceresi markalarının standart kasa ölçülerine göre özel üretim yapıyoruz; pencere kodunuzu iletmeniz yeterli.</p>"
+      },
+      {
+       "question": "Perde eğimde kayar mı?",
+       "answer": "<p>Hayır. Yan kılavuz telleri hem kumaşı hizalar hem de sürtünme dengesini sağlar; perde bıraktığınız pozisyonda sabit kalır.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Sloped Pleated Blind",
+   "slug": "sloped-pleated-blind",
+   "summary": "Special system with guide cords, angle-compatible for sloped glass surfaces and roof pitch windows.",
+   "meta_title": "Sloped Pleated Blind | Roof and Angled Glass",
+   "meta_description": "Sloped pleated blind: guide-corded, sag-free system for Velux roof windows and angled form glass. 0-90° compatibility.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Guide Cord System: Side cords keep the fabric taut along the slope and parallel to the glass.",
+      "Fits Every Angle: Tension mechanism that works without slipping at all slopes between 0-90 degrees.",
+      "Position Locking: Leave the blind at any position you want; it stays despite gravity.",
+      "Insulation Performance: Balances heat loss and sun heat on sloped roof glass."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Sloped Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The sloped pleated blind is a system that can be used on glass surfaces at any angle between horizontal and vertical, keeping the fabric taut with its side guide cords. It provides the tight fit that standard blinds cannot achieve on roof pitch windows, sloped winter garden edges and angled architectural glass.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The fabric moves on thin steel or plastic-coated guide cords passing from its two sides. The cords keep the fabric parallel to the glass along the slope; the blind stays where it is left. Gravity effect is balanced by cord tension.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>All angles between 0-90°:</strong> Works at every angle from slight slope to fully horizontal ceiling.",
+      "<strong>Parallel-to-glass position:</strong> Even on sloped surfaces the fabric does not separate from the glass, does not sag.",
+      "<strong>Position locking:</strong> You can leave the blind halfway; it does not slip.",
+      "<strong>Heat performance:</strong> Provides significant insulation on sloped roof glass with honeycomb fabric."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Angled and Geometric Form Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The same guide-corded mechanism also applies to windows whose plane is not tilted but whose form is angled. On trapezoid, pentagon and polygon glass, the fabric is specially moulded according to angled edges; on corner-turned and asymmetric frames the blind follows the glass form. Applications called \"sloped pleated blind\" in the market are within the scope of this system.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sloped roof windows (Velux type)",
+      "Conservatory sloped edge glazing",
+      "Architectural angled glass surfaces",
+      "Attic slope windows",
+      "Loft and mezzanine glazing"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Produced according to the slope angle and glass measurements. Guide cords are fixed to the frame or sash; on PVC windows a drill-free clip cord connection is also possible.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "What is the difference between sloped pleated blind and ceiling pleated?",
+       "answer": "<p>Both work on the tension principle. The sloped system stands parallel to the glass with side guide cords and is suitable for light-medium slopes; the ceiling system has a stronger tension structure for fully horizontal and large surfaces.</p>"
+      },
+      {
+       "question": "How do I measure the slope angle?",
+       "answer": "<p>You can determine it with your phone's level/angle measurement app or a simple angle measurer. Even if you do not know the exact angle, we guide you with a photo and window brand.</p>"
+      },
+      {
+       "question": "Does it work on my Velux roof window?",
+       "answer": "<p>Yes. We produce custom-made to standard case measurements of roof window brands like Velux, Fakro, Roto; it is enough to send us your window code.</p>"
+      },
+      {
+       "question": "Does the blind slip on the slope?",
+       "answer": "<p>No. The side guide cords both align the fabric and provide friction balance; the blind stays fixed at the position you leave it.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Schrägplissee",
+   "slug": "schraegplissee",
+   "summary": "Spezialsystem mit Führungsseilen, winkelkompatibel für schräge Glasflächen und Dachschrägenfenster.",
+   "meta_title": "Schrägplissee | Dach- und Schrägverglasung",
+   "meta_description": "Schrägplissee: führungsseiliges, durchhangfreies System für Velux-Dachfenster und schräge Formverglasung. 0-90° Kompatibilität.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Führungsschnursystem: Seitliche Schnüre halten den Stoff entlang der Neigung gespannt und parallel zum Glas.",
+      "Passform für jeden Winkel: Spannmechanismus, der bei allen Neigungen zwischen 0-90 Grad ohne Verrutschen funktioniert.",
+      "Positionsfixierung: Lassen Sie das Plissee an der gewünschten Position; es bleibt trotz Schwerkraft stehen.",
+      "Dämmleistung: Gleicht Wärmeverlust und Sonneneinstrahlung bei geneigten Dachverglasungen aus."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das schräge Plissee-System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das schräge Plissee ist ein System, das auf Glasflächen in jedem Winkel zwischen horizontal und vertikal eingesetzt werden kann und den Stoff mit seitlichen Führungsschnüren gespannt hält. Es bietet den engen Sitz, den Standardplissees bei Dachschrägenfenstern, schrägen Wintergartenseiten und winkligen Architekturverglasungen nicht erreichen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Stoff bewegt sich auf dünnen, stahl- oder kunststoffbeschichteten Führungsschnüren, die von seinen beiden Seiten verlaufen. Die Schnüre halten den Stoff entlang der Neigung parallel zum Glas; das Plissee bleibt dort, wo es gelassen wird. Die Schwerkraftwirkung wird durch die Schnurspannung ausgeglichen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Alle Winkel zwischen 0-90°:</strong> Funktioniert bei jeder Neigung von leichter Schräge bis zur vollständig horizontalen Decke.",
+      "<strong>Parallel zum Glas:</strong> Auch auf geneigten Flächen löst sich der Stoff nicht vom Glas, hängt nicht durch.",
+      "<strong>Positionsfixierung:</strong> Sie können das Plissee auf halbem Weg lassen; es rutscht nicht.",
+      "<strong>Wärmeleistung:</strong> Bietet bei geneigten Dachverglasungen mit Wabenstoff deutliche Dämmung."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Geneigte und geometrische Formfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Derselbe schnurgeführte Mechanismus gilt auch für Fenster, deren Ebene nicht geneigt ist, deren Form aber winklig ist. Bei Trapez-, Fünf- und Polygonverglasungen wird der Stoff nach den winkligen Kanten besonders geformt; bei eckgedrehten und asymmetrischen Rahmen folgt das Plissee der Glasform. Anwendungen, die im Markt als \"schräges Plissee\" bezeichnet werden, fallen in den Scope dieses Systems.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Geneigte Dachfenster (Velux-Typ)",
+      "Geneigte Wintergarten-Seitenverglasungen",
+      "Geneigte Architekturglasflächen",
+      "Dachschrägenfenster",
+      "Loft- und Galerieverglasungen"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wird nach Neigungswinkel und Glasmaßen gefertigt. Führungsseile werden am Rahmen oder Flügel befestigt; bei PVC-Fenstern ist auch eine bohrfreie Clip-Seilverbindung möglich.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Was ist der Unterschied zwischen schrägem Plissee und Deckenplissee?",
+       "answer": "<p>Beide arbeiten nach dem Spannprinzip. Das schräge System steht mit seitlichen Führungsschnüren parallel zum Glas und eignet sich für leichte bis mittlere Neigungen; das Deckensystem hat eine stärkere Spannstruktur für horizontale und große Flächen.</p>"
+      },
+      {
+       "question": "Wie messe ich den Neigungswinkel?",
+       "answer": "<p>Sie können ihn mit der Wasserwaagen-/Winkelmess-App Ihres Telefons oder einem einfachen Winkelmesser bestimmen. Auch wenn Sie den genauen Winkel nicht kennen, führen wir Sie mit Foto und Fenstermarke.</p>"
+      },
+      {
+       "question": "Passt es an mein Velux-Dachfenster?",
+       "answer": "<p>Ja. Wir fertigen maßgenau nach den Standardkassettenmaßen von Dachfenstermarken wie Velux, Fakro, Roto; es genügt, uns Ihren Fenstercode zu senden.</p>"
+      },
+      {
+       "question": "Rutscht das Plissee bei der Neigung?",
+       "answer": "<p>Nein. Die seitlichen Führungsschnüre richten den Stoff aus und sorgen für die Reibungsbalance; das Plissee bleibt an der Position, an der Sie es lassen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Schuinplisségordijn",
+   "slug": "schuinplissegordijn",
+   "summary": "Speciaal systeem met geleidingsdraden, hoekcompatibel voor schuine glasoppervlakken en dakhellingsramen.",
+   "meta_title": "Schuinplisségordijn | Dak- en schuine beglazing",
+   "meta_description": "Schuinplissé: geleidingsdraad-systeem, doorzak-vrij voor Velux-dakramen en schuine vormverglasung. 0-90° compatibiliteit.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Geleidedraad-systeem: Zijdelingse draden houden de stof langs de helling gespannen en parallel aan glas.",
+      "Passend voor elke hoek: Spanningsmechanisme dat bij alle hellingen tussen 0-90 graden zonder te glijden werkt.",
+      "Positiefvastzetting: Laat het gordijn op de gewenste positie; het blijft ondanks zwaartekracht staan.",
+      "Isolatieprestaties: Balanceert warmteverlies en zonnewarmte bij schuine dakbeglazing."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het schuine plissé-systeem?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het schuine plissé is een systeem dat op glasoppervlakken in elke hoek tussen horizontaal en verticaal kan worden gebruikt en de stof met zijdelingse geleidedraden gespannen houdt. Het biedt de strakke pasvorm die standaardplissés bij dakschaalramen, schuine wintertuinranden en hoekige architectonische beglazing niet bereiken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De stof beweegt op dunne, staal- of plastic-gecoate geleidedraden die van zijn beide zijden verlopen. De draden houden de stof langs de helling parallel aan het glas; het gordijn blijft waar het wordt gelaten. De zwaartekrachtwerking wordt door de drenspanning gecompenseerd.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Alle hoeken tussen 0-90°:</strong> Werkt bij elke helling van lichte schuinte tot volledig horizontaal plafond.",
+      "<strong>Parallel aan glas:</strong> Ook op schuine vlakken lost de stof zich niet van het glas, zakt niet door.",
+      "<strong>Positiefvastzetting:</strong> U kunt het gordijn halverwege laten; het glijdt niet.",
+      "<strong>Warmteprestaties:</strong> Biedt bij schuine dakbeglazing met honingraatstof significante isolatie."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schuine en geometrische vormramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hetzelfde dradgevoerde mechanisme geldt ook voor ramen waarvan het vlak niet hellend is maar de vorm hoekig. Bij trapezium-, vijfhoek- en polygoonbeglazing wordt de stof naar de hoekige randen speciaal gevormd; bij hoekgedraaide en asymmetrische kozijnen volgt het gordijn de glasvorm. Toepassingen die op de markt \"schuin plissé\" worden genoemd, vallen binnen de scope van dit systeem.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hellende dakramen (Velux-type)",
+      "Hellende zijbeglazing van wintertuinen",
+      "Hellende architectonische glasvlakken",
+      "Dakschaalramen",
+      "Loft- en galerijbeglazing"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wordt geproduceerd op basis van hellingshoek en glasmaat. Gidsdraden worden aan kozijn of vleugel bevestigd; bij PVC-ramen is ook een boorvrije clip-draadverbinding mogelijk.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Wat is het verschil tussen schuin plissé en plafondplissé?",
+       "answer": "<p>Beide werken op het spanningsprincipe. Het schuine systeem staat met zijdelingse geleidedraden parallel aan glas en is geschikt voor lichte tot matige hellingen; het plafondsysteem heeft een sterkere spanningsstructuur voor horizontale en grote vlakken.</p>"
+      },
+      {
+       "question": "Hoe meet ik de hellingshoek?",
+       "answer": "<p>U kunt het bepalen met de waterpas-/hoekmeet-app van uw telefoon of een eenvoudige hoekmeter. Ook als u de exacte hoek niet kent, begeleiden we u met foto en raammerk.</p>"
+      },
+      {
+       "question": "Past het op mijn Velux-dakraam?",
+       "answer": "<p>Ja. Wij produceren op maat naar de standaardkastmaten van dakraammerken zoals Velux, Fakro, Roto; het volstaat om ons uw raamcode te sturen.</p>"
+      },
+      {
+       "question": "Glijdt het gordijn bij de helling?",
+       "answer": "<p>Nee. De zijdelingse geleidedraden richten de stof uit en zorgen voor de wrijvingsbalans; het gordijn blijft op de positie waar u het laat.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé incliné",
+   "slug": "store-plisse-incline",
+   "summary": "Système spécial à cordons guides, compatible angle pour surfaces vitrées inclinées et fenêtres en pente de toit.",
+   "meta_title": "Store plissé incliné | Toit et vitrages inclinés",
+   "meta_description": "Store plissé incliné : système à cordons guides, sans affaissement pour fenêtres Velux et vitrages en forme inclinée. Compatibilité 0-90°.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Système de guide-fils: Les fils latéraux maintiennent le tissu tendu le long de la pente et parallèle au verre.",
+      "S'adapte à tout angle: Mécanisme de tension qui fonctionne sans glisser à toutes les inclinaisons entre 0-90 degrés.",
+      "Verrouillage de position: Laissez le store à la position souhaitée ; il reste malgré la gravité.",
+      "Performance d'isolation: Équilibre les pertes de chaleur et la chaleur du soleil sur les vitrages de toit inclinés."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé incliné ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé incliné est un système qui peut être utilisé sur les surfaces vitrées à tout angle entre l'horizontal et le vertical, maintenant le tissu tendu avec ses guide-fils latéraux. Il offre l'ajustement serré que les stores standard ne peuvent pas atteindre sur les fenêtres de toit en pente, les bords de véranda inclinés et les vitrages architecturaux anguleux.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu se déplace sur de fins guide-fils en acier ou revêtus de plastique passant de ses deux côtés. Les fils maintiennent le tissu parallèle au verre le long de la pente ; le store reste là où on le laisse. L'effet de la gravité est compensé par la tension des fils.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Tous les angles entre 0-90° :</strong> Fonctionne à toute inclinaison, de la légère pente au plafond totalement horizontal.",
+      "<strong>Position parallèle au verre :</strong> Même sur les surfaces inclinées, le tissu ne se sépare pas du verre, ne s'affaisse pas.",
+      "<strong>Verrouillage de position :</strong> Vous pouvez laisser le store à mi-chemin ; il ne glisse pas.",
+      "<strong>Performance thermique :</strong> Offre une isolation significative sur les vitrages de toit inclinés avec tissu nid d'abeille."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Fenêtres à forme inclinée et géométrique"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le même mécanisme à guide-fils s'applique aussi aux fenêtres dont le plan n'est pas incliné mais la forme est anguleuse. Sur les vitrages en trapèze, pentagone et polygone, le tissu est spécialement moulé selon les bords anguleux ; sur les cadres à angles tournés et asymétriques, le store suit la forme du verre. Les applications appelées \"store plissé incliné\" sur le marché relèvent de ce système.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fenêtres de toit en pente (type Velux)",
+      "Vitrages latéraux en pente de vérandas",
+      "Surfaces vitrées architecturales inclinées",
+      "Fenêtres en pente de combles",
+      "Vitrages de loft et de mezzanine"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fabriqué selon l'angle d'inclinaison et les dimensions du vitrage. Les cordons de guidage sont fixés à l'ouvrant ou au cadre ; sur les fenêtres PVC, une fixation de cordon par clip sans perçage est également possible.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Quelle est la différence entre store plissé incliné et store plissé de plafond ?",
+       "answer": "<p>Les deux fonctionnent sur le principe de la tension. Le système incliné se tient parallèle au verre avec les guide-fils latéraux et convient aux pentes légères à moyennes ; le système de plafond a une structure de tension plus forte pour les surfaces horizontales et grandes.</p>"
+      },
+      {
+       "question": "Comment mesurer l'angle d'inclinaison ?",
+       "answer": "<p>Vous pouvez le déterminer avec l'application de niveau/mesure d'angle de votre téléphone ou un simple rapporteur. Même si vous ne connaissez pas l'angle exact, nous vous guidons avec une photo et la marque de la fenêtre.</p>"
+      },
+      {
+       "question": "Convient-il à ma fenêtre de toit Velux ?",
+       "answer": "<p>Oui. Nous fabriquons sur mesure selon les mesures de caisson standard des marques de fenêtres de toit comme Velux, Fakro, Roto ; il suffit de nous envoyer votre code fenêtre.</p>"
+      },
+      {
+       "question": "Le store glisse-t-il sur la pente ?",
+       "answer": "<p>Non. Les guide-fils latéraux alignent le tissu et assurent l'équilibre de friction ; le store reste fixe à la position où vous le laissez.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

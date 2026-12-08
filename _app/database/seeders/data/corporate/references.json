@@ -1,0 +1,186 @@
+{
+    "kind": "corporate",
+    "key": "references",
+    "locales": {
+        "tr": {
+            "title": "Referanslarımız",
+            "slug": "referanslarimiz",
+            "summary": "Ölçüye özel plise perdelerimizi hangi mekânlar için ürettiğimizi ve proje taleplerinin nasıl ilerlediğini öğrenin.",
+            "meta_title": "Referanslarımız: Kurumsal Projeler ve Müşteriler",
+            "meta_description": "Konut, ofis, otel, okul ve sağlık kurumları için ölçüye özel plise perde üretimi; proje ve toplu sipariş süreci.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kimler İçin Üretiyoruz"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perdelerimizi konutlar, ofisler, oteller, okullar ve sağlık kurumları gibi farklı mekânlar için ölçüye göre üretiyoruz. Her mekânın ışık, mahremiyet ve kullanım ihtiyacı farklıdır; üretimi bu ihtiyaca göre planlarız.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Proje ve Toplu Sipariş"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Birden çok pencereli projelerde ölçü alma, üretim ve montaj tek planda yürütülür. Proje talebinizi iletişim sayfasından iletebilir, iş ortaklığı için bayilik sayfasına bakabilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Referans Bilgisi"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Proje adları ve müşteri bilgileri yalnızca ilgili kurumun izniyle paylaşılır. Referans talebiniz için bize ulaşabilirsiniz.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "References",
+            "slug": "references",
+            "summary": "Learn which kinds of spaces we make our made-to-measure pleated blinds for and how project requests are handled.",
+            "meta_title": "References: Corporate Projects and Clients",
+            "meta_description": "Made-to-measure pleated blinds for homes, offices, hotels, schools and healthcare facilities; how projects and bulk orders work.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Who We Make Them For"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>We make our pleated blinds to measure for different kinds of spaces, such as homes, offices, hotels, schools and healthcare facilities. Every space has its own needs for light, privacy and use, and we plan production around them.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Projects and Bulk Orders"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In projects with many windows, measuring, production and installation follow a single plan. You can send your project request through the contact page, and see the dealership page for partnerships.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Reference Information"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Project names and client details are shared only with the permission of the organisation concerned. Get in touch to ask for references.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Referenzen",
+            "slug": "referenzen",
+            "summary": "Erfahren Sie, für welche Räume wir unsere Plissees nach Maß fertigen und wie Projektanfragen ablaufen.",
+            "meta_title": "Referenzen: Unternehmensprojekte und Kunden",
+            "meta_description": "Plissees nach Maß für Wohnungen, Büros, Hotels, Schulen und Gesundheitseinrichtungen; so laufen Projekte und Großbestellungen ab.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Für wen wir fertigen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wir fertigen unsere Plissees nach Maß für unterschiedliche Räume, etwa Wohnungen, Büros, Hotels, Schulen und Gesundheitseinrichtungen. Jeder Raum hat eigene Anforderungen an Licht, Privatsphäre und Nutzung, und danach planen wir die Fertigung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Projekte und Großbestellungen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Projekten mit vielen Fenstern folgen Aufmaß, Fertigung und Montage einem gemeinsamen Plan. Ihre Projektanfrage senden Sie über die Kontaktseite; für eine Zusammenarbeit sehen Sie sich die Seite zum Partnerprogramm an.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Referenzauskunft"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Projektnamen und Kundendaten geben wir nur mit Zustimmung der jeweiligen Organisation weiter. Für Referenzauskünfte nehmen Sie bitte Kontakt mit uns auf.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Références",
+            "slug": "references",
+            "summary": "Découvrez pour quels types d’espaces nous fabriquons nos stores plissés sur mesure et comment les demandes de projet sont traitées.",
+            "meta_title": "Références : projets d’entreprise et clients",
+            "meta_description": "Stores plissés sur mesure pour logements, bureaux, hôtels, écoles et établissements de santé ; déroulement des projets et des commandes groupées.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pour qui nous fabriquons"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Nous fabriquons nos stores plissés sur mesure pour des espaces variés, comme les logements, les bureaux, les hôtels, les écoles et les établissements de santé. Chaque espace a ses propres besoins en lumière, en intimité et en usage, et nous organisons la fabrication en conséquence.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Projets et commandes groupées"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pour les projets comportant de nombreuses fenêtres, la prise de mesures, la fabrication et la pose suivent un plan unique. Envoyez votre demande de projet depuis la page de contact et consultez la page de la concession pour un partenariat.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Informations sur les références"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les noms de projets et les informations sur les clients ne sont communiqués qu’avec l’accord de l’organisation concernée. Contactez-nous pour toute demande de référence.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Referenties",
+            "slug": "referenties",
+            "summary": "Lees voor welke ruimtes wij onze plissé op maat maken en hoe projectaanvragen verlopen.",
+            "meta_title": "Referenties: bedrijfsprojecten en klanten",
+            "meta_description": "Plissé op maat voor woningen, kantoren, hotels, scholen en zorginstellingen; zo verlopen projecten en grote bestellingen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Voor wie wij maken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wij maken onze plissé op maat voor uiteenlopende ruimtes, zoals woningen, kantoren, hotels, scholen en zorginstellingen. Elke ruimte heeft eigen wensen voor licht, privacy en gebruik, en daar stemmen wij de productie op af.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Projecten en grote bestellingen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij projecten met veel ramen volgen opmeten, productie en montage één plan. Stuur uw projectaanvraag via de contactpagina en bekijk de pagina over dealerschap voor een samenwerking.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Referentie-informatie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Projectnamen en klantgegevens delen wij alleen met toestemming van de betreffende organisatie. Neem contact met ons op voor een referentieaanvraag.</p>"
+                }
+            ]
+        }
+    }
+}

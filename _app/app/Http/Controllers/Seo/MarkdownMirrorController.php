@@ -1,0 +1,53 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Http\Controllers\Seo;
+
+use App\Services\Localization\Locales;
+use App\Services\Routing\RedirectResolver;
+use App\Services\Seo\MarkdownMirror;
+use App\ValueObjects\ResolvedRedirect;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Http\Response;
+
+/**
+ * /{slug}.md and /{locale}/{slug}.md (AI-01…AI-10). A real 404 unless the public page exists and mirrors are on; the
+ * answer carries the canonical page in a Link header and is never marked noindex (AI-10).
+ */
+final readonly class MarkdownMirrorController
+{
+    public function __invoke(Request $request, MarkdownMirror $mirror, Locales $locales, RedirectResolver $redirects): Response|RedirectResponse
+    {
+        $slug = (string) $request->route('slug');
+        $locale = $request->route('locale');
+        $current = app()->getLocale();
+
+        // The default language has no prefix (like the HTML page): `/tr/x.md` would be a second address of the same text.
+        abort_if(is_string($locale) && ($locale !== $current || $locale === $locales->default()->code), 404);
+
+        $result = $mirror->for($slug, $current);
+
+        if ($result === null) {
+            // A page that moved keeps its mirror reachable: the old `.md` goes to the new page's `.md` in one 301.
+            $moved = $redirects->resolve(($current === $locales->default()->code ? '/' : '/'.$current.'/').$slug.'/');
+            abort_if(! $moved instanceof ResolvedRedirect, 404);
+            abort_if($moved->isGone() || $moved->targetPath === null, 410);
+            $moved->record?->recordHit();
+
+            // Not redirect()->to(): the target is an absolute address on the requested host.
+            return new RedirectResponse($request->getSchemeAndHttpHost().rtrim($moved->targetPath, '/').'.md', $moved->status);
+        }
+
+        $response = response($result['body'], 200, [
+            'Content-Type' => 'text/markdown; charset=utf-8',
+            'Link' => '<'.$result['canonical'].'>; rel="canonical"',
+            'ETag' => '"'.hash('xxh3', $result['body']).'"',
+            'Last-Modified' => $result['modified']->toRfc7231String(),
+        ]);
+        $response->isNotModified($request);
+
+        return $response;
+    }
+}

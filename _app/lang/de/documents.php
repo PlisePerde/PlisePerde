@@ -1,0 +1,55 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'order_summary' => 'Bestellübersicht',
+    'not_an_invoice' => 'Dieses Dokument ersetzt keine Rechnung.',
+    'production_sheet' => 'Fertigungsblatt',
+    'number' => 'Bestellnr.',
+    'product' => 'Produkt',
+    'size' => 'Maße',
+    'quantity' => 'Menge',
+    'amount' => 'Betrag',
+    'total' => 'Gesamtbetrag',
+    'due' => 'Fälligkeit',
+    'picking_list' => 'Kommissionierliste',
+    'shipping_label' => 'Versandetikett',
+    'recipient' => 'Empfänger',
+    'carrier' => 'Versanddienstleister',
+    'consolidated_picking_list' => 'Zusammengefasste Pickliste',
+    'printed_at' => 'Gedruckt am',
+    'order_count' => 'Anzahl Bestellungen',
+    'orders_column' => 'Bestellungen',
+    'units' => [
+        'mm' => 'mm',
+        'mm2' => 'mm²',
+        'piece' => 'Stk.',
+    ],
+    'warranty_certificate' => 'Garantieschein',
+    'delivered_on' => 'Lieferdatum',
+    'component' => 'Bauteil',
+    'warranty_period' => 'Garantiezeit',
+    'valid_until' => 'Gültig bis',
+    'months' => 'Monate',
+    'warranty_legal_note' => 'Dieser Garantieschein schränkt die gesetzlichen Verbraucherrechte und die Mängelhaftung nicht ein.',
+    'warranty_qr_hint' => 'QR-Code scannen, um eine Serviceanfrage zu öffnen.',
+    'components' => [
+        'motor' => 'Motor',
+        'mechanism' => 'Mechanik',
+        'fabric' => 'Stoff',
+        'profile' => 'Profil',
+    ],
+    'delivery_receipt' => [
+        'signature' => 'Unterschrift des Kunden',
+        'title' => 'Übergabeprotokoll',
+        'confirmed_at' => 'Bestätigt am',
+        'checklist' => 'Checkliste',
+        'not_applicable' => 'Nicht zutreffend: :reason',
+        'checked' => 'Geprüft',
+        'method' => [
+            'sms_code' => 'Vom Kunden per SMS-Code bestätigt',
+            'on_screen_signature' => 'Vom Kunden am Bildschirm bestätigt',
+        ],
+    ],
+];

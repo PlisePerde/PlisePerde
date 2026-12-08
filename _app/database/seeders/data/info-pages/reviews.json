@@ -1,0 +1,226 @@
+{
+    "kind": "info",
+    "key": "reviews",
+    "locales": {
+        "tr": {
+            "title": "Müşteri Yorumları",
+            "slug": "plise-perde-kullanici-yorumlari",
+            "summary": "Plise perde siparişi vermiş müşterilerin doğrulanmış yorumları. Yorumlar moderasyondan geçer, teşvik karşılığı yorum alınmaz.",
+            "meta_title": "Müşteri Yorumları: Doğrulanmış Alıcı Değerlendirmeleri",
+            "meta_description": "Plise perde siparişi vermiş müşterilerin doğrulanmış yorumlarını okuyun; yorumların nasıl toplandığını ve denetlendiğini öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Yorumlar Nasıl Doğrulanır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bu sayfada yalnızca sipariş vermiş müşterilerin yorumları yer alır. Her yorum yayımlanmadan önce moderasyondan geçer. Yorum karşılığında indirim, hediye ya da başka bir çıkar sağlanmaz; olumlu ve olumsuz değerlendirmeler aynı ölçüyle ele alınır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Kimler yorum yazabilir?",
+                            "answer": "Yalnızca sipariş vermiş müşteriler yorum yazabilir. Yorum, hesabınızdaki siparişle eşleştirilir."
+                        },
+                        {
+                            "question": "Yorumlar yayımlanmadan önce denetlenir mi?",
+                            "answer": "Evet. Her yorum moderasyondan geçer; hakaret, kişisel veri ya da konu dışı içerik barındıran yorumlar yayımlanmaz."
+                        },
+                        {
+                            "question": "Yorum karşılığında bir avantaj verilir mi?",
+                            "answer": "Hayır. Yorum yazmak için indirim, hediye ya da başka bir karşılık sunulmaz."
+                        },
+                        {
+                            "question": "Siparişim hakkında nasıl yorum yazarım?",
+                            "answer": "Hesabınıza giriş yapıp siparişlerinizden ilgili ürünü seçerek yorum yazabilirsiniz."
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Customer Reviews",
+            "slug": "customer-reviews",
+            "summary": "Verified reviews from customers who have placed an order. Every review is moderated and none is paid for with an incentive.",
+            "meta_title": "Customer Reviews: Verified Buyer Feedback",
+            "meta_description": "Read verified reviews from customers who ordered pleated blinds, and find out how reviews are collected and moderated.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Are Reviews Verified?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Only customers who have placed an order can leave a review here. Every review is moderated before it is published. Nothing is offered in return for a review, such as a discount or a gift, and positive and negative feedback are treated alike.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Who can write a review?",
+                            "answer": "Only customers who have placed an order. The review is matched to an order in your account."
+                        },
+                        {
+                            "question": "Are reviews checked before they appear?",
+                            "answer": "Yes. Each review is moderated; reviews containing abuse, personal data or off-topic content are not published."
+                        },
+                        {
+                            "question": "Is anything offered in return for a review?",
+                            "answer": "No. No discount, gift or other reward is given for writing a review."
+                        },
+                        {
+                            "question": "How do I review my order?",
+                            "answer": "Sign in to your account, open your orders and choose the product you want to review."
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Kundenbewertungen",
+            "slug": "kundenbewertungen",
+            "summary": "Verifizierte Bewertungen von Kunden, die bestellt haben. Jede Bewertung wird moderiert, Gegenleistungen gibt es nicht.",
+            "meta_title": "Kundenbewertungen: Verifizierte Käuferstimmen",
+            "meta_description": "Lesen Sie verifizierte Bewertungen von Kunden, die Plissees bestellt haben, und erfahren Sie, wie Bewertungen erfasst und geprüft werden.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie werden Bewertungen verifiziert?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hier können nur Kunden bewerten, die tatsächlich bestellt haben. Jede Bewertung wird vor der Veröffentlichung moderiert. Für eine Bewertung gibt es keine Gegenleistung wie Rabatt oder Geschenk; positive und negative Rückmeldungen werden gleich behandelt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Wer darf eine Bewertung schreiben?",
+                            "answer": "Nur Kunden, die bestellt haben. Die Bewertung wird einer Bestellung in Ihrem Konto zugeordnet."
+                        },
+                        {
+                            "question": "Werden Bewertungen vor der Veröffentlichung geprüft?",
+                            "answer": "Ja. Jede Bewertung wird moderiert; Beiträge mit Beleidigungen, persönlichen Daten oder fremden Themen werden nicht veröffentlicht."
+                        },
+                        {
+                            "question": "Gibt es etwas als Gegenleistung für eine Bewertung?",
+                            "answer": "Nein. Für eine Bewertung gibt es weder Rabatt noch Geschenk noch eine andere Belohnung."
+                        },
+                        {
+                            "question": "Wie bewerte ich meine Bestellung?",
+                            "answer": "Melden Sie sich in Ihrem Konto an, öffnen Sie Ihre Bestellungen und wählen Sie das Produkt, das Sie bewerten möchten."
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Avis clients",
+            "slug": "avis-clients",
+            "summary": "Avis vérifiés de clients ayant passé commande. Chaque avis est modéré et aucune contrepartie n’est offerte en échange.",
+            "meta_title": "Avis clients : retours d’acheteurs vérifiés",
+            "meta_description": "Consultez les avis vérifiés de clients ayant commandé des stores plissés et découvrez comment les avis sont recueillis et modérés.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment les avis sont-ils vérifiés ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Seuls les clients ayant passé commande peuvent déposer un avis ici. Chaque avis est modéré avant sa publication. Aucune contrepartie, comme une remise ou un cadeau, n’est proposée en échange d’un avis, et les retours positifs comme négatifs sont traités de la même façon.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Qui peut rédiger un avis ?",
+                            "answer": "Uniquement les clients ayant passé commande. L’avis est rattaché à une commande de votre compte."
+                        },
+                        {
+                            "question": "Les avis sont-ils contrôlés avant publication ?",
+                            "answer": "Oui. Chaque avis est modéré ; les messages contenant des insultes, des données personnelles ou un contenu hors sujet ne sont pas publiés."
+                        },
+                        {
+                            "question": "Une contrepartie est-elle offerte pour un avis ?",
+                            "answer": "Non. Aucune remise, aucun cadeau ni autre avantage n’est accordé pour rédiger un avis."
+                        },
+                        {
+                            "question": "Comment donner mon avis sur ma commande ?",
+                            "answer": "Connectez-vous à votre compte, ouvrez vos commandes et choisissez le produit à évaluer."
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Klantbeoordelingen",
+            "slug": "klantbeoordelingen",
+            "summary": "Geverifieerde beoordelingen van klanten die hebben besteld. Elke beoordeling wordt gemodereerd en er is geen beloning voor.",
+            "meta_title": "Klantbeoordelingen: geverifieerde ervaringen van kopers",
+            "meta_description": "Lees geverifieerde beoordelingen van klanten die plisségordijnen bestelden en ontdek hoe beoordelingen worden verzameld en gecontroleerd.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe worden beoordelingen geverifieerd?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Alleen klanten die daadwerkelijk hebben besteld, kunnen hier een beoordeling achterlaten. Elke beoordeling wordt voor publicatie gemodereerd. Er wordt niets aangeboden in ruil voor een beoordeling, zoals korting of een cadeau, en positieve en negatieve reacties worden gelijk behandeld.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Wie kan een beoordeling schrijven?",
+                            "answer": "Alleen klanten die hebben besteld. De beoordeling wordt gekoppeld aan een bestelling in uw account."
+                        },
+                        {
+                            "question": "Worden beoordelingen gecontroleerd voordat ze verschijnen?",
+                            "answer": "Ja. Elke beoordeling wordt gemodereerd; berichten met beledigingen, persoonsgegevens of een ander onderwerp worden niet gepubliceerd."
+                        },
+                        {
+                            "question": "Krijg ik iets in ruil voor een beoordeling?",
+                            "answer": "Nee. Voor het schrijven van een beoordeling is er geen korting, cadeau of andere beloning."
+                        },
+                        {
+                            "question": "Hoe beoordeel ik mijn bestelling?",
+                            "answer": "Log in op uw account, open uw bestellingen en kies het product dat u wilt beoordelen."
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

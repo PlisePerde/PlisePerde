@@ -1,0 +1,611 @@
+{
+ "kind": "service_offering",
+ "offering": "installation",
+ "locales": {
+  "tr": {
+   "title": "Ücretsiz Montaj",
+   "slug": "montaj",
+   "summary": "Hizmet bölgelerinde ekip perdenizi camınıza takar; diğer illerde ürün kargoyla gelir ve delmeden kendiniz monte edersiniz.",
+   "meta_title": "Montaj Hizmeti | Delmeden Cam Kanadına Montaj",
+   "meta_description": "Plise perde montajı hizmet bölgelerinde ekip tarafından yapılır; diğer illerde delmeden klemmfix ile kendiniz takarsınız. Süreç ve teslim onayı burada.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Hizmeti Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perdeniz cam kanadına <strong>delmeden</strong> takılır. Klemmfix sistemi sayesinde perde kanatla birlikte hareket eder, çerçeveye vida çakılmaz. Montaj hizmeti, bu işlemin hizmet bölgelerinde ekip tarafından yapılmasıdır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hizmet bölgelerinde yaşayanlar montajı ekibe bırakabilir. Diğer illerde ürün kargoyla adresinize gelir ve rehber eşliğinde kendiniz takarsınız. Montajın bedel durumu, sitedeki hizmet panelinde ayardan görünür.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Delmeden montaj, özellikle kiracılar ve çerçevesine dokunulmasını istemeyenler için önemli bir avantajdır. Perde gerektiğinde yerinden çıkarılabilir; cam kanadında iz bırakmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Nasıl İşler?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Siparişin hizmet adımında montajı seçin ya da randevu formundan montaj talebinizi iletin.",
+      "Ürününüz üretilir ve montaj için ekip adresinize gelir.",
+      "Ekip perdeyi cam kanadınıza delmeden takar ve çalışmasını kontrol eder.",
+      "Montaj sonunda ekip fotoğraf çeker ve kontrol listesini tamamlar.",
+      "Teslimi onaylarsınız: ekranda imzanızla ya da telefonunuza gelen kodla."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Onay verilmezse teslim tamamlanmış sayılmaz. Bu adım, işin sizin gözünüzün önünde ve sizin kabulünüzle bitmesini sağlar.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ekip hizmeti yalnız hizmet bölgelerinde verilir; bölge dışındaki adreslerde ürün kargoyla gönderilir ve rehberle takılır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montajda Dikkat Edilecekler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hizmet Bölgesindeyseniz"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Montajı ekip yapar. Pencerenizin çevresinde ekibin çalışabileceği boş bir alan bırakmanız işi kolaylaştırır. Takılan perdeyi birlikte açıp kapatarak kontrol edebilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hizmet Bölgesi Dışındaysanız"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kargo ile gelen perde, montaj rehberi eşliğinde takılmak üzere hazırdır. İşlem için matkap ya da özel bir kurulum gerekmez; sistem cam kanadına klemmfix ile oturur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Montajdan Önce Ölçü"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Montaj kadar ölçü de önemlidir. Perde, cam kanadına göre ölçülür. Ölçüden emin değilseniz önce ölçü alma desteği sayfasına göz atın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Montaj Sonrası"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde takıldıktan sonra kanatla birlikte açılıp kapanışını, kumaşın düzgün durduğunu ve yay gergili sistemin rahat çalıştığını gözden geçirin. Motorlu bir seçenek aldıysanız çalışmasını da birlikte deneyin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Montajı nereden isterim?",
+       "answer": "<p>Siparişte hizmet adımında seçebilir ya da randevu formundan talep iletebilirsiniz.</p>"
+      },
+      {
+       "question": "Perde takılırken camı veya çerçeveyi delmek gerekir mi?",
+       "answer": "<p>Hayır. Perde cam kanadına klemmfix ile delmeden monte edilir ve kanatla birlikte hareket eder.</p>"
+      },
+      {
+       "question": "Hizmet bölgem dışındaysam montajı nasıl yaparım?",
+       "answer": "<p>Ürün kargoyla gelir. Rehberdeki adımlarla perdeyi delmeden kendiniz takarsınız.</p>"
+      },
+      {
+       "question": "Montajın tamamlandığını nasıl onaylarım?",
+       "answer": "<p>Ekip fotoğraf çekip kontrol listesini tamamladıktan sonra onayınızı ister. Onayı ekranda imzanızla ya da telefonunuza gelen kodla verirsiniz.</p>"
+      },
+      {
+       "question": "Montaj bedeli var mı?",
+       "answer": "<p>Hizmetin bedel durumu, sayfadaki hizmet panelinde ayardan görünür. Seçiminizi yapmadan önce orada inceleyebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Free Installation",
+   "slug": "free-installation",
+   "summary": "In the service regions our team installs your blind on the window; elsewhere it arrives by cargo and you install it yourself without drilling.",
+   "meta_title": "Installation Service | Drill-Free Sash Mounting",
+   "meta_description": "Our team installs your pleated blind in the service regions; elsewhere you fit it yourself with clip-fix mounting (no drilling). See the process.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Installation Service?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Your pleated blind is mounted on the window sash <strong>without drilling</strong>. Thanks to the clip-fix system, the blind moves with the sash, and no screws are driven into the frame. The installation service means that our team carries out this work in the service regions.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>People in the service regions can leave installation to our team. In other provinces, the product arrives at your address by cargo and you install it yourself with the guide. Whether a fee applies to installation is shown from the settings in the service panel on the site.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Drill-free installation is an important advantage, especially for renters and anyone who does not want their frame touched. The blind can be removed when needed and leaves no marks on the window sash.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How Installation Works"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Choose installation in the service step of the order, or send your installation request through the appointment form.",
+      "Your product is made, and our team comes to your address for installation.",
+      "Our team fits the blind to your window sash without drilling and checks that it works.",
+      "At the end of installation, the team takes photos and completes a checklist.",
+      "You approve the delivery: with your signature on the screen or with a code sent to your phone."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If approval is not given, the delivery is not considered complete. This step ensures the job ends in front of you and with your acceptance.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The team service is provided only in the service regions; for addresses outside the regions, the product is shipped by cargo and installed with the guide.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Consider During Installation"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "If You Are in a Service Region"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Our team does the installation. Leaving some free space around your window for the team to work makes the job easier. You can check the installed blind by opening and closing it together.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "If You Are Outside the Service Regions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The blind that arrives by cargo is ready to be installed with the installation guide. You need no drill or special setup; the system sits on the window sash with clip-fix mounting.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Measuring Before Installation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Measuring matters as much as installation. The blind is measured for the window sash. If you are unsure about your measurements, first take a look at the measurement support page.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "After Installation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>After the blind is installed, check that it opens and closes with the sash, that the fabric hangs evenly and that the spring-tension system works smoothly. If you chose a motorized option, test its operation together as well.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Where do I request installation?",
+       "answer": "<p>You can choose it in the service step of your order, or send a request through the appointment form.</p>"
+      },
+      {
+       "question": "Do I need to drill into the glass or frame when installing the blind?",
+       "answer": "<p>No. The blind is mounted on the window sash with clip-fix mounting, without drilling, and it moves with the sash.</p>"
+      },
+      {
+       "question": "How do I install it if I am outside the service regions?",
+       "answer": "<p>The product arrives by cargo. You install the blind yourself without drilling, following the steps in the guide.</p>"
+      },
+      {
+       "question": "How do I confirm that installation is complete?",
+       "answer": "<p>After the team takes photos and completes the checklist, they ask for your approval. You give it with your signature on the screen or with a code sent to your phone.</p>"
+      },
+      {
+       "question": "Is there a fee for installation?",
+       "answer": "<p>Whether a fee applies to the service is shown from the settings in the service panel on the page. You can review it there before making your choice.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Kostenlose Montage",
+   "slug": "kostenlose-montage",
+   "summary": "In den Servicegebieten bringt das Team Ihr Plissee an; anderswo kommt es per Versand, und Sie montieren es ohne Bohren selbst.",
+   "meta_title": "Montage | Am Glasflügel ohne Bohren",
+   "meta_description": "In den Servicegebieten montiert das Team Ihr Plissee, anderswo bringen Sie es mit Klemmfix ohne Bohren selbst an. Ablauf und Abnahme finden Sie hier.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist die Montage?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ihr Plissee wird <strong>ohne Bohren</strong> am Glasflügel befestigt. Dank des Klemmfix-Systems bewegt sich das Plissee mit dem Flügel, und es werden keine Schrauben in den Rahmen gesetzt. Die Montageleistung bedeutet, dass das Team diesen Vorgang in den Servicegebieten übernimmt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wer in einem Servicegebiet wohnt, kann die Montage dem Team überlassen. In anderen Regionen kommt das Produkt per Versand zu Ihnen, und Sie bringen es mit der Anleitung selbst an. Ob die Montage etwas kostet, zeigt der Leistungsbereich der Website aus den Einstellungen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Montage ohne Bohren ist vor allem für Mieter und für alle ein Vorteil, die ihren Rahmen nicht anrühren möchten. Das Plissee lässt sich bei Bedarf wieder abnehmen und hinterlässt keine Spuren am Glasflügel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So läuft die Montage ab"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Wählen Sie die Montage im Bestellschritt „Leistungen“ oder senden Sie Ihre Montageanfrage über das Terminformular.",
+      "Ihr Produkt wird gefertigt, und das Team kommt zur Montage an Ihre Adresse.",
+      "Das Team befestigt das Plissee ohne Bohren am Glasflügel und prüft die Funktion.",
+      "Nach der Montage macht das Team Fotos und schließt die Checkliste ab.",
+      "Sie bestätigen die Übergabe: mit Ihrer Unterschrift auf dem Bildschirm oder mit einem Code, der auf Ihr Telefon kommt."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ohne Ihre Bestätigung gilt die Übergabe nicht als abgeschlossen. So endet die Arbeit vor Ihren Augen und mit Ihrer Abnahme.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Teamservice wird nur in den Servicegebieten erbracht; an Adressen außerhalb wird das Produkt per Versand geschickt und mit der Anleitung angebracht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Darauf sollten Sie bei der Montage achten"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wenn Sie im Servicegebiet wohnen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Team übernimmt die Montage. Es erleichtert die Arbeit, wenn Sie rund um das Fenster Platz zum Arbeiten lassen. Das angebrachte Plissee können Sie gemeinsam öffnen und schließen und so prüfen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wenn Sie außerhalb des Servicegebiets wohnen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das per Versand gelieferte Plissee ist bereit, mit der Montageanleitung angebracht zu werden. Dafür brauchen Sie weder Bohrmaschine noch besondere Einrichtung; das System sitzt mit Klemmfix am Glasflügel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Das Maß vor der Montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Maß ist ebenso wichtig wie die Montage. Das Plissee wird nach dem Glasflügel gemessen. Wenn Sie beim Maß unsicher sind, lesen Sie zuerst die Seite zur Messhilfe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nach der Montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Prüfen Sie nach der Montage, ob sich das Plissee mit dem Flügel öffnen und schließen lässt, der Stoff gleichmäßig hängt und das Federspannsystem leicht läuft. Haben Sie eine motorisierte Option gewählt, probieren Sie auch deren Funktion gemeinsam aus.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Wo bestelle ich die Montage?",
+       "answer": "<p>Sie können sie im Bestellschritt „Leistungen“ wählen oder per Terminformular anfragen.</p>"
+      },
+      {
+       "question": "Muss beim Anbringen in Glas oder Rahmen gebohrt werden?",
+       "answer": "<p>Nein. Das Plissee wird mit Klemmfix ohne Bohren am Glasflügel befestigt und bewegt sich mit dem Flügel.</p>"
+      },
+      {
+       "question": "Wie montiere ich, wenn ich außerhalb des Servicegebiets wohne?",
+       "answer": "<p>Das Produkt kommt per Versand. Mit den Schritten der Anleitung bringen Sie das Plissee ohne Bohren selbst an.</p>"
+      },
+      {
+       "question": "Wie bestätige ich, dass die Montage abgeschlossen ist?",
+       "answer": "<p>Nachdem das Team Fotos gemacht und die Checkliste abgeschlossen hat, bittet es um Ihre Bestätigung. Sie geben sie mit Ihrer Unterschrift auf dem Bildschirm oder mit einem Code, der auf Ihr Telefon kommt.</p>"
+      },
+      {
+       "question": "Kostet die Montage etwas?",
+       "answer": "<p>Ob die Leistung etwas kostet, zeigt der Leistungsbereich der Seite aus den Einstellungen. Dort können Sie es vor Ihrer Auswahl nachlesen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Pose gratuite",
+   "slug": "pose-gratuite",
+   "summary": "Dans nos zones d’intervention, l’équipe pose votre store, et ailleurs, il est expédié et vous le fixez vous-même, sans perçage.",
+   "meta_title": "Pose du store | Sans perçage sur le vantail",
+   "meta_description": "Pose assurée par l’équipe dans nos zones d’intervention. Ailleurs, vous installez vous-même le store sans perçage, avec Klemmfix. Étapes et validation ici.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu’est-ce que le service de pose ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Votre store plissé se fixe sur le vantail <strong>sans perçage</strong>. Grâce au système Klemmfix, le store suit le mouvement du vantail et aucune vis n’est enfoncée dans le cadre. Le service de pose consiste à confier cette opération à l’équipe, dans nos zones d’intervention.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vous habitez l’une de nos zones d’intervention, vous pouvez confier la pose à l’équipe. Ailleurs, le produit est expédié à votre adresse et vous le posez vous-même avec le guide. Le tarif de la pose s’affiche, d’après les réglages, dans le panneau des services du site.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La pose sans perçage est un atout important, notamment pour les locataires et pour ceux qui ne veulent pas qu’on touche à leur cadre. Le store peut être retiré au besoin et ne laisse aucune trace sur le vantail.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment se déroule la pose ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "À l’étape des services de la commande, choisissez la pose, ou envoyez votre demande de pose par le formulaire de rendez-vous.",
+      "Votre produit est fabriqué, puis l’équipe vient à votre adresse pour la pose.",
+      "L’équipe fixe le store sur votre vantail sans perçage et vérifie son fonctionnement.",
+      "À la fin de la pose, l’équipe prend des photos et complète la liste de contrôle.",
+      "Vous validez la livraison, par votre signature à l’écran ou avec un code reçu sur votre téléphone."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sans votre validation, la livraison n’est pas considérée comme terminée. Cette étape assure que le travail s’achève sous vos yeux et avec votre accord.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le service d’équipe n’est assuré que dans nos zones d’intervention, et pour les adresses hors zone, le produit est expédié et se pose avec le guide.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Points d’attention pour la pose"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Si vous êtes en zone d’intervention"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’équipe réalise la pose. Laisser un espace dégagé autour de la fenêtre facilite son travail. Vous pouvez ouvrir et fermer ensemble le store posé pour le vérifier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Si vous êtes hors zone d’intervention"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store reçu par expédition est prêt à être posé avec le guide de pose. Ni perceuse ni installation particulière ne sont nécessaires, car le système se fixe sur le vantail avec Klemmfix.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mesures avant la pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les mesures comptent autant que la pose. Le store se mesure d’après le vantail. Si vous avez un doute sur vos mesures, consultez d’abord la page d’aide à la prise de mesures.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Après la pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Une fois le store posé, vérifiez qu’il s’ouvre et se ferme avec le vantail, que le tissu tombe bien et que le système à ressort fonctionne sans effort. Si vous avez choisi une option motorisée, essayez aussi son fonctionnement ensemble.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Où puis-je demander la pose ?",
+       "answer": "<p>Vous pouvez la choisir à l’étape des services de la commande ou envoyer votre demande par le formulaire de rendez-vous.</p>"
+      },
+      {
+       "question": "Faut-il percer la vitre ou le cadre pour poser le store ?",
+       "answer": "<p>Non. Le store se fixe sans perçage sur le vantail avec Klemmfix et suit le mouvement du vantail.</p>"
+      },
+      {
+       "question": "Comment poser le store si je suis hors de vos zones d’intervention ?",
+       "answer": "<p>Le produit est expédié. Vous le posez vous-même sans perçage en suivant les étapes du guide.</p>"
+      },
+      {
+       "question": "Comment valider que la pose est terminée ?",
+       "answer": "<p>Une fois les photos prises et la liste de contrôle complétée, l’équipe vous demande votre validation. Vous la donnez par votre signature à l’écran ou avec un code reçu sur votre téléphone.</p>"
+      },
+      {
+       "question": "La pose est-elle payante ?",
+       "answer": "<p>Le tarif du service s’affiche, d’après les réglages, dans le panneau des services de la page. Vous pouvez le consulter avant de faire votre choix.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Gratis Montage",
+   "slug": "gratis-montage",
+   "summary": "In de servicegebieden hangt het team uw gordijn op; elders komt het product per pakketdienst en monteert u het zelf zonder boren.",
+   "meta_title": "Montageservice | Zonder boren op het glasvlak",
+   "meta_description": "Montage van plisségordijnen gebeurt in de servicegebieden door het team; elders hangt u ze zelf op zonder boren met klemmfix. Proces en akkoord hier.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is de montageservice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uw plisségordijn wordt <strong>zonder boren</strong> op het glasvlak bevestigd. Dankzij het klemmfix-systeem beweegt het gordijn mee met het raamvlak en worden er geen schroeven in het kozijn gedraaid. De montageservice betekent dat het team dit in de servicegebieden voor u doet.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wie in een servicegebied woont, kan de montage aan het team overlaten. Elders komt het product per pakketdienst bij u thuis en hangt u het zelf op met de handleiding. Of er kosten aan de montage verbonden zijn, ziet u in het dienstenpaneel op de site, afkomstig uit de instellingen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Klemmfix-montage zonder boren is vooral een voordeel voor huurders en voor wie niet wil dat aan het kozijn wordt gesleuteld. Het gordijn kan zo nodig worden verwijderd en laat geen sporen achter op het glasvlak.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe verloopt de montage?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Kies montage in de dienstenstap van de bestelling of stuur uw montageverzoek in via het afspraakformulier.",
+      "Uw product wordt geproduceerd en het team komt voor de montage naar uw adres.",
+      "Het team hangt het gordijn zonder boren aan uw glasvlak en controleert de werking.",
+      "Na de montage maakt het team foto's en rondt het de controlelijst af.",
+      "U bevestigt de oplevering: met uw handtekening op het scherm of met een code die u op uw telefoon ontvangt."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Zonder uw akkoord geldt de oplevering niet als voltooid. Zo wordt het werk afgerond in uw bijzijn en met uw instemming.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De teamservice wordt alleen in de servicegebieden verleend; op adressen buiten het gebied wordt het product per pakketdienst verzonden en met de handleiding opgehangen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar let u op bij de montage?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Als u in een servicegebied woont"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het team voert de montage uit. Het helpt als u rond uw raam ruimte vrijmaakt waar het team kan werken. U kunt het opgehangen gordijn samen openen en sluiten om het te controleren.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Als u buiten een servicegebied woont"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het per pakketdienst bezorgde gordijn is klaar om met de montagehandleiding te worden opgehangen. Een boormachine of speciale installatie is niet nodig; het systeem zit met klemmfix op het glasvlak.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Meten vóór de montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Meten is net zo belangrijk als montage. Het gordijn wordt op het glasvlak gemeten. Bent u niet zeker van de maat, bekijk dan eerst de pagina over meetondersteuning.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Na de montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Controleer na het ophangen of het gordijn met het raamvlak mee opent en sluit, of de stof er netjes bij hangt en of het veerspanningssysteem soepel werkt. Hebt u een motorische optie gekozen, probeer dan ook de werking samen uit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Waar vraag ik montage aan?",
+       "answer": "<p>U kunt het kiezen in de dienstenstap van de bestelling of een verzoek indienen via het afspraakformulier.</p>"
+      },
+      {
+       "question": "Moet ik in het glas of het kozijn boren om het gordijn op te hangen?",
+       "answer": "<p>Nee. Het gordijn wordt met klemmfix zonder boren op het glasvlak gemonteerd en beweegt mee met het raamvlak.</p>"
+      },
+      {
+       "question": "Hoe monteer ik als ik buiten een servicegebied woon?",
+       "answer": "<p>Het product komt per pakketdienst. Met de stappen in de handleiding hangt u het gordijn zelf op, zonder boren.</p>"
+      },
+      {
+       "question": "Hoe bevestig ik dat de montage klaar is?",
+       "answer": "<p>Nadat het team foto's heeft gemaakt en de controlelijst heeft afgerond, vraagt het om uw akkoord. U geeft dat met uw handtekening op het scherm of met een code op uw telefoon.</p>"
+      },
+      {
+       "question": "Kost de montage geld?",
+       "answer": "<p>Of er kosten aan de dienst verbonden zijn, ziet u in het dienstenpaneel op de pagina, afkomstig uit de instellingen. U kunt dat daar bekijken voordat u kiest.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+    "kind": "brand",
+    "brand": "FENETRE",
+    "locales": {
+        "tr": {
+            "title": "FENETRE",
+            "slug": "fenetre",
+            "summary": "FENETRE markalı, ölçüye özel üretilen plise perde sistemleri.",
+            "meta_title": "FENETRE — Plise Perde Sistemleri",
+            "meta_description": "FENETRE, ölçüye özel plise perde sistemlerinin markasıdır. Ürünleri inceleyin ve kendi ölçünüze göre sipariş verin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "FENETRE Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>FENETRE, ölçüye özel üretilen plise perde sistemlerinin markasıdır. Bu sayfada FENETRE markalı ürünleri bir arada görebilir, istediğiniz ürünün sayfasına geçebilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "FENETRE Plise Perdeler Nasıl Sipariş Edilir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ürün sayfasında pencerenizin genişliğini ve yüksekliğini girersiniz; perde bu ölçüye göre üretilir ve fiyat ölçüye göre hesaplanır. Ölçü almakta tereddüt ederseniz ölçü rehberine bakabilir veya bizimle iletişime geçebilirsiniz.</p>"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "FENETRE ürünleri hazır ölçüde mi satılır?",
+                            "answer": "<p>Hayır. FENETRE ürünleri girdiğiniz ölçüye göre üretilir.</p>"
+                        },
+                        {
+                            "question": "Kumaşı görmeden karar vermek zorunda mıyım?",
+                            "answer": "<p>Hayır. Kumaş numunesi isteyerek rengi ve dokuyu elinizde görebilirsiniz.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "FENETRE",
+            "slug": "fenetre",
+            "summary": "Custom-size pleated blind systems under the FENETRE brand.",
+            "meta_title": "FENETRE — Pleated Blind Systems",
+            "meta_description": "FENETRE is the brand of custom-size pleated blind systems. Browse the products and order to your own measurements.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is FENETRE?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>FENETRE is the brand of pleated blind systems made to size. This page brings the FENETRE products together so you can go on to the one you want.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Order FENETRE Pleated Blinds?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>On the product page you enter the width and height of your window; the blind is made to that size and the price is worked out from it. If you are unsure how to measure, see the measuring guide or contact us.</p>"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Are FENETRE products sold in standard sizes?",
+                            "answer": "<p>No. FENETRE products are made to the size you enter.</p>"
+                        },
+                        {
+                            "question": "Do I have to choose a fabric without seeing it?",
+                            "answer": "<p>No. You can ask for a fabric sample to see the colour and texture in your hands.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "FENETRE",
+            "slug": "fenetre",
+            "summary": "Plissee-Systeme nach Maß unter der Marke FENETRE.",
+            "meta_title": "FENETRE — Plissee-Systeme",
+            "meta_description": "FENETRE ist die Marke maßgefertigter Plissee-Systeme. Entdecken Sie die Produkte und bestellen Sie nach Ihren eigenen Maßen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist FENETRE?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>FENETRE ist die Marke maßgefertigter Plissee-Systeme. Auf dieser Seite finden Sie die Produkte der Marke FENETRE gebündelt und gelangen zum gewünschten Produkt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie bestellt man FENETRE-Plissees?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Auf der Produktseite geben Sie Breite und Höhe Ihres Fensters ein; das Plissee wird nach diesem Maß gefertigt und der Preis richtet sich danach. Wenn Sie beim Messen unsicher sind, lesen Sie die Messanleitung oder kontaktieren Sie uns.</p>"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Werden FENETRE-Produkte in Standardgrößen verkauft?",
+                            "answer": "<p>Nein. FENETRE-Produkte werden nach dem von Ihnen eingegebenen Maß gefertigt.</p>"
+                        },
+                        {
+                            "question": "Muss ich einen Stoff ohne ihn zu sehen auswählen?",
+                            "answer": "<p>Nein. Mit einem Stoffmuster sehen Sie Farbe und Struktur in der Hand.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "FENETRE",
+            "slug": "fenetre",
+            "summary": "Stores plissés sur mesure de la marque FENETRE.",
+            "meta_title": "FENETRE — Systèmes de stores plissés",
+            "meta_description": "FENETRE est la marque de systèmes de stores plissés sur mesure. Découvrez les produits et commandez selon vos propres dimensions.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce que FENETRE ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>FENETRE est la marque de systèmes de stores plissés fabriqués sur mesure. Cette page réunit les produits FENETRE pour vous permettre d’accéder à celui que vous voulez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment commander des stores plissés FENETRE ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sur la page du produit, vous saisissez la largeur et la hauteur de votre fenêtre ; le store est fabriqué à cette dimension et le prix en découle. Si vous hésitez sur la prise de mesures, consultez le guide de mesure ou contactez-nous.</p>"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Les produits FENETRE sont-ils vendus en dimensions standard ?",
+                            "answer": "<p>Non. Les produits FENETRE sont fabriqués selon la dimension que vous saisissez.</p>"
+                        },
+                        {
+                            "question": "Dois-je choisir un tissu sans le voir ?",
+                            "answer": "<p>Non. Avec un échantillon de tissu, vous voyez la couleur et la texture dans votre main.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "FENETRE",
+            "slug": "fenetre",
+            "summary": "Plisségordijnsystemen op maat onder het merk FENETRE.",
+            "meta_title": "FENETRE — Plisségordijnsystemen",
+            "meta_description": "FENETRE is het merk van plisségordijnsystemen op maat. Bekijk de producten en bestel op uw eigen maten.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is FENETRE?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>FENETRE is het merk van plisségordijnsystemen die op maat worden gemaakt. Deze pagina brengt de FENETRE-producten samen, zodat u kunt doorgaan naar het product van uw keuze.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe bestelt u FENETRE-plisségordijnen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Op de productpagina voert u de breedte en hoogte van uw raam in; het gordijn wordt op die maat gemaakt en de prijs volgt daaruit. Twijfelt u bij het meten, bekijk dan de meetgids of neem contact met ons op.</p>"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Worden FENETRE-producten in standaardmaten verkocht?",
+                            "answer": "<p>Nee. FENETRE-producten worden gemaakt op de maat die u invoert.</p>"
+                        },
+                        {
+                            "question": "Moet ik een stof kiezen zonder die te zien?",
+                            "answer": "<p>Nee. Met een stalen kunt u kleur en structuur in uw hand zien.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

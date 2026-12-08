@@ -1,0 +1,671 @@
+{
+    "kind": "info",
+    "key": "price_calculator",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Fiyat Hesaplama",
+            "slug": "plise-perde-fiyat-hesaplama",
+            "summary": "En ve boy ölçüsünü girerek plise perde fiyatını hesaplayın; ölçünün nasıl yuvarlandığını ve fiyatın nasıl bulunduğunu öğrenin.",
+            "meta_title": "Plise Perde Fiyat Hesaplama: Ölçüye Göre Fiyat",
+            "meta_description": "Plise perde fiyatı en ve boy ölçüsüne göre hesaplanır. Ölçünün nasıl verildiğini, yuvarlamayı ve metrekare kuralını öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perde Fiyatı Nasıl Hesaplanır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde ölçüye özel üretildiği için fiyat, perdenin en ve boy ölçüsüne göre belirlenir. Hesaplayıcı girdiğiniz en ve boy değerini alır, ölçüyü üretim adımına yuvarlar, alanı bulur ve ürünün fiyat kuralını uygulayarak sonucu gösterir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hesap iki kurala dayanır: alan 1 m² ve altındaysa sabit fiyat uygulanır; alan 1 m²'nin üstündeyse fiyat, alanın ürünün metrekare fiyatıyla çarpılmasıyla bulunur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ölçü Nasıl Verilir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüyü santimetre cinsinden, önce en sonra boy olarak girersiniz. Perdenin kaplayacağı alanı ölçün; en ve boyu birden çok noktadan kontrol edin ve değerler birbirinden farklıysa montaj şekline uygun olanı seçin.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "En: perdenin kaplayacağı alanın yatay ölçüsüdür.",
+                        "Boy: perdenin kaplayacağı alanın dikey ölçüsüdür.",
+                        "Ölçü, sipariş sırasında ürün sayfasındaki hesaplayıcıya yazılır; ürün ölçünüze göre üretilir.",
+                        "Aynı ölçüde birden çok perde istiyorsanız adedi ayrıca seçersiniz."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüden emin değilseniz hizmet bölgelerinde ücretsiz keşif randevusu isteyebilirsiniz. Diğer illere ürün kargoyla gönderilir; bu durumda ölçüyü sipariş vermeden önce kendiniz iki kez kontrol etmeniz yerinde olur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ölçü Neden Yukarı Yuvarlanır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Üretim belirli ölçü adımlarıyla yapılır. Girdiğiniz en ve boy, bir sonraki on santimetrelik adıma yukarı yuvarlanır; örneğin 83 santimetre, 90 santimetre olarak hesaba girer. Hesapta kullanılan ölçü bu nedenle girdiğiniz değerden büyük olabilir ve fark fiyata yansır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sabit Fiyat ve Metrekare Fiyatı Ne Zaman Uygulanır?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Yuvarlanmış alan 1 m² ve altındaysa: ürünün sabit fiyatı uygulanır; ölçü küçülse de fiyat değişmez.",
+                        "Yuvarlanmış alan 1 m²'nin üstündeyse: alan, ürünün metrekare fiyatıyla çarpılır."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Böylece küçük pencerelerde fiyat öngörülebilir kalır, büyük pencerelerde fiyat kaplanan alanla birlikte artar.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hesaplanan Fiyatı Neler Etkiler?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Seçtiğiniz ürün, kumaş ve renk: fiyat kuralı ürüne bağlıdır.",
+                        "En ve boy: yuvarlama sonrası alan fiyatı belirler.",
+                        "Adet: toplam tutar adetle birlikte değişir.",
+                        "Montaj şekli ve ürün için sunulan ek seçenekler.",
+                        "KDV: fiyatın KDV dâhil mi hariç mi gösterildiği fiyatın yanında belirtilir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hesaplamadan Siparişe Nasıl Geçilir?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Ürünü ve rengi seçin.",
+                        "En ve boy ölçünüzü santimetre cinsinden girin, adedi belirleyin.",
+                        "Montaj şeklini ve varsa ek seçenekleri seçin.",
+                        "Hesaplanan fiyatı ve yuvarlanmış ölçüyü kontrol edip ürünü sepete ekleyin.",
+                        "Rengi görmek isterseniz kumaş numunesini sepete ekleyerek isteyin; ardından teslimat ve ödeme adımlarını tamamlayın."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Plise perde fiyatı hangi ölçüye göre hesaplanır?",
+                            "answer": "<p>Fiyat, yukarı yuvarlanmış en ve boy ölçüsünden bulunan alana göre hesaplanır. Alan 1 m² ve altındaysa sabit fiyat, üstündeyse alan ile metrekare fiyatının çarpımı uygulanır.</p>"
+                        },
+                        {
+                            "question": "Küçük ölçülü perdelerin fiyatı neden aynı kalıyor?",
+                            "answer": "<p>Alan 1 m² ve altındaysa ürün için tanımlı sabit fiyat uygulanır. Ölçü bu sınırın altında küçülse de fiyat değişmez.</p>"
+                        },
+                        {
+                            "question": "Ölçüyü yanlış verirsem ne olur?",
+                            "answer": "<p>Perde girdiğiniz ölçüye göre üretildiği için ölçü belirleyicidir. Sipariş vermeden önce en ve boyu yeniden kontrol edin; emin değilseniz hizmet bölgelerinde keşif randevusu isteyebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Kumaş numunesini nasıl isterim?",
+                            "answer": "<p>Numuneyi sepete ekleyerek istersiniz. Böylece rengi ve dokuyu pencerenizin ışığında görüp ölçülü siparişinizi daha rahat verebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Hizmet bölgesi dışındayım, sipariş verebilir miyim?",
+                            "answer": "<p>Evet. Ürünler diğer illere kargoyla gönderilir. Keşif randevusu yalnız hizmet bölgelerinde verilir; bu yüzden ölçüyü kendiniz alıp hesaplayıcıya girersiniz.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Price Calculator",
+            "slug": "pleated-blind-price-calculator",
+            "summary": "Enter the width and height to calculate your pleated blind price, and learn how sizes are rounded and how the price is worked out.",
+            "meta_title": "Pleated Blind Price Calculator: Price by Size",
+            "meta_description": "The price of a pleated blind depends on its width and height. Learn how to give your size, how rounding works and the square metre rule.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Is the Price of a Pleated Blind Calculated?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pleated blinds are made to measure, so the price is set by the width and height you enter. The calculator takes both values, rounds them up to the next production step, works out the area and applies the price rule of the product you chose.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Two rules apply. If the area is 1 m² or less, a fixed price is charged. If it is above 1 m², the price is the area multiplied by the product's price per square metre.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Give Your Measurements?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Enter your size in centimetres, width first and then height. Measure the area the blind will cover, check width and height at several points, and if the values differ, use the one that suits your mounting type.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Width is the horizontal measurement of the area the blind will cover.",
+                        "Height is the vertical measurement of the same area.",
+                        "You enter the size in the calculator on the product page when you order; the blind is made to that size.",
+                        "If you need several blinds of the same size, you choose the quantity separately."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If you are unsure about a measurement, you can request a free on-site visit appointment in our service areas. Orders for other provinces are sent by courier, so it is wise to check your measurements twice before ordering.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Why Are Sizes Rounded Up?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Production follows set size steps. The width and height you enter are rounded up to the next ten-centimetre step, so 83 centimetres is calculated as 90 centimetres. The size used in the calculation can therefore be larger than the one you typed, and the difference is reflected in the price.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When Does the Fixed Price or the Square Metre Price Apply?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Rounded area of 1 m² or less: the product's fixed price applies, and a smaller size does not lower it.",
+                        "Rounded area above 1 m²: the area is multiplied by the product's price per square metre."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>This keeps prices predictable for small windows, while larger windows cost more as the covered area grows.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Affects the Calculated Price?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "The product, fabric and colour you choose, because the price rule belongs to the product.",
+                        "Width and height, since the rounded area sets the price.",
+                        "Quantity, which changes the total.",
+                        "The mounting type and any extra options offered for the product.",
+                        "VAT: the price is shown with or without VAT, and this is stated next to the price."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Go From the Calculation to an Order?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Choose the product and colour.",
+                        "Enter width and height in centimetres and set the quantity.",
+                        "Select the mounting type and any extra options.",
+                        "Check the calculated price and the rounded size, then add the blind to your cart.",
+                        "If you want to see the colour first, request a fabric sample by adding it to your cart, then complete delivery and payment."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Which size is the pleated blind price based on?",
+                            "answer": "<p>The price is based on the area of the rounded-up width and height. An area of 1 m² or less has a fixed price; above that, the area is multiplied by the price per square metre.</p>"
+                        },
+                        {
+                            "question": "Why does the price stay the same for small blinds?",
+                            "answer": "<p>When the area is 1 m² or less, the fixed price set for the product applies. A smaller size below that limit does not change it.</p>"
+                        },
+                        {
+                            "question": "What happens if I enter the wrong size?",
+                            "answer": "<p>The blind is made to the size you enter, so the measurement is decisive. Check width and height again before ordering, and if you are unsure, request a visit appointment in our service areas.</p>"
+                        },
+                        {
+                            "question": "How do I request a fabric sample?",
+                            "answer": "<p>You request a sample by adding it to your cart. That lets you see the colour and texture in the light of your own window before you place the made-to-measure order.</p>"
+                        },
+                        {
+                            "question": "Can I order if I live outside the service areas?",
+                            "answer": "<p>Yes. Products are sent to other provinces by courier. Visit appointments are offered only in the service areas, so you take the measurements yourself and enter them in the calculator.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Preisrechner",
+            "slug": "plissee-preisrechner",
+            "summary": "Geben Sie Breite und Höhe ein und berechnen Sie den Preis Ihres Plissees. So wird das Maß gerundet und der Preis ermittelt.",
+            "meta_title": "Plissee-Preisrechner: Preis nach Maß berechnen",
+            "meta_description": "Der Plissee-Preis richtet sich nach Breite und Höhe. Erfahren Sie, wie Sie Maße angeben, wie gerundet wird und wie die Quadratmeterregel gilt.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie wird der Preis eines Plissees berechnet?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plissees werden nach Maß gefertigt, daher richtet sich der Preis nach der eingegebenen Breite und Höhe. Der Rechner rundet beide Werte auf den nächsten Fertigungsschritt auf, ermittelt die Fläche und wendet die Preisregel des gewählten Produkts an.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Es gelten zwei Regeln: Beträgt die Fläche höchstens 1 m², gilt ein Festpreis. Liegt sie über 1 m², ergibt sich der Preis aus der Fläche mal dem Quadratmeterpreis des Produkts.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie geben Sie Ihre Maße an?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Geben Sie das Maß in Zentimetern an, zuerst die Breite, dann die Höhe. Messen Sie die Fläche, die das Plissee abdecken soll, und prüfen Sie Breite und Höhe an mehreren Stellen. Weichen die Werte ab, wählen Sie den Wert, der zu Ihrer Montageart passt.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Die Breite ist das waagerechte Maß der Fläche, die das Plissee abdecken soll.",
+                        "Die Höhe ist das senkrechte Maß derselben Fläche.",
+                        "Sie tragen das Maß bei der Bestellung in den Rechner auf der Produktseite ein; das Plissee wird in diesem Maß gefertigt.",
+                        "Benötigen Sie mehrere Plissees im gleichen Maß, wählen Sie die Stückzahl gesondert."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sind Sie bei einem Maß unsicher, können Sie in unseren Servicegebieten einen kostenlosen Vor-Ort-Beratungstermin anfragen. In andere Provinzen versenden wir per Paketdienst; prüfen Sie Ihre Maße dann vor der Bestellung am besten zweimal.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Warum werden Maße aufgerundet?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Fertigung erfolgt in festen Maßschritten. Breite und Höhe werden auf den nächsten Schritt von zehn Zentimetern aufgerundet; aus 83 Zentimetern werden also 90 Zentimeter. Das Rechenmaß kann deshalb größer sein als Ihre Eingabe, und der Unterschied wirkt sich auf den Preis aus.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann gilt der Festpreis, wann der Quadratmeterpreis?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Aufgerundete Fläche bis 1 m²: Es gilt der Festpreis des Produkts; ein kleineres Maß senkt ihn nicht.",
+                        "Aufgerundete Fläche über 1 m²: Die Fläche wird mit dem Quadratmeterpreis des Produkts multipliziert."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>So bleibt der Preis bei kleinen Fenstern gut kalkulierbar, während er bei größeren Fenstern mit der abgedeckten Fläche steigt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was beeinflusst den berechneten Preis?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Produkt, Stoff und Farbe, denn die Preisregel gehört zum Produkt.",
+                        "Breite und Höhe, da die aufgerundete Fläche den Preis bestimmt.",
+                        "Die Stückzahl, die den Gesamtbetrag verändert.",
+                        "Die Montageart und weitere Optionen, die für das Produkt angeboten werden.",
+                        "Die Mehrwertsteuer: Ob der Preis mit oder ohne Mehrwertsteuer angezeigt wird, steht neben dem Preis."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie kommen Sie von der Berechnung zur Bestellung?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Wählen Sie Produkt und Farbe.",
+                        "Geben Sie Breite und Höhe in Zentimetern ein und legen Sie die Stückzahl fest.",
+                        "Wählen Sie die Montageart und gegebenenfalls weitere Optionen.",
+                        "Prüfen Sie den berechneten Preis und das aufgerundete Maß und legen Sie das Plissee in den Warenkorb.",
+                        "Möchten Sie die Farbe zuerst sehen, legen Sie ein Stoffmuster in den Warenkorb und schließen Sie danach Lieferung und Zahlung ab."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Nach welchem Maß wird der Plissee-Preis berechnet?",
+                            "answer": "<p>Der Preis richtet sich nach der Fläche aus aufgerundeter Breite und Höhe. Bis 1 m² gilt ein Festpreis; darüber wird die Fläche mit dem Quadratmeterpreis multipliziert.</p>"
+                        },
+                        {
+                            "question": "Warum bleibt der Preis bei kleinen Plissees gleich?",
+                            "answer": "<p>Bei einer Fläche bis 1 m² gilt der für das Produkt festgelegte Festpreis. Ein kleineres Maß unterhalb dieser Grenze ändert ihn nicht.</p>"
+                        },
+                        {
+                            "question": "Was passiert, wenn ich ein falsches Maß eingebe?",
+                            "answer": "<p>Das Plissee wird in dem eingegebenen Maß gefertigt, daher ist das Maß entscheidend. Prüfen Sie Breite und Höhe vor der Bestellung erneut; bei Unsicherheit können Sie in unseren Servicegebieten einen Termin anfragen.</p>"
+                        },
+                        {
+                            "question": "Wie fordere ich ein Stoffmuster an?",
+                            "answer": "<p>Sie legen das Muster in den Warenkorb. So sehen Sie Farbe und Struktur im Licht Ihres eigenen Fensters, bevor Sie die Bestellung nach Maß aufgeben.</p>"
+                        },
+                        {
+                            "question": "Kann ich auch außerhalb der Servicegebiete bestellen?",
+                            "answer": "<p>Ja. Die Produkte werden per Paketdienst in andere Provinzen geliefert. Termine vor Ort gibt es nur in den Servicegebieten; Sie messen daher selbst und tragen die Maße in den Rechner ein.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Calculateur de prix de store plissé",
+            "slug": "calculateur-prix-store-plisse",
+            "summary": "Saisissez la largeur et la hauteur pour calculer le prix de votre store plissé, avec l’arrondi des dimensions et la règle du mètre carré.",
+            "meta_title": "Calculateur de prix de store plissé sur mesure",
+            "meta_description": "Le prix d’un store plissé dépend de sa largeur et de sa hauteur. Découvrez comment indiquer vos dimensions, l’arrondi et la règle du mètre carré.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment le prix d’un store plissé est-il calculé ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les stores plissés sont fabriqués sur mesure : le prix dépend donc de la largeur et de la hauteur saisies. Le calculateur arrondit ces deux valeurs au palier de fabrication supérieur, détermine la surface et applique la règle de prix du produit choisi.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Deux règles s’appliquent : si la surface ne dépasse pas 1 m², un prix fixe est appliqué ; au-delà de 1 m², le prix correspond à la surface multipliée par le prix du produit au mètre carré.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment indiquer vos dimensions ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Saisissez vos dimensions en centimètres, d’abord la largeur, puis la hauteur. Mesurez la zone que le store doit couvrir, contrôlez la largeur et la hauteur à plusieurs endroits et, si les valeurs diffèrent, retenez celle qui convient à votre type de pose.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "La largeur est la mesure horizontale de la zone à couvrir.",
+                        "La hauteur est la mesure verticale de cette même zone.",
+                        "Vous saisissez les dimensions dans le calculateur de la fiche produit au moment de la commande ; le store est fabriqué à ces dimensions.",
+                        "Si vous souhaitez plusieurs stores de mêmes dimensions, vous choisissez la quantité séparément."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>En cas de doute sur une mesure, vous pouvez demander un rendez-vous de visite gratuit dans nos zones de service. Les commandes pour les autres provinces sont expédiées par transporteur ; mieux vaut alors vérifier deux fois vos mesures avant de commander.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pourquoi les dimensions sont-elles arrondies au palier supérieur ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La fabrication suit des paliers de dimensions fixes. La largeur et la hauteur saisies sont arrondies au palier de dix centimètres supérieur : 83 centimètres sont donc calculés comme 90 centimètres. La dimension retenue peut ainsi dépasser votre saisie, et l’écart se retrouve dans le prix.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand appliquer le prix fixe ou le prix au mètre carré ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Surface arrondie de 1 m² ou moins : le prix fixe du produit s’applique, et une dimension plus petite ne le réduit pas.",
+                        "Surface arrondie supérieure à 1 m² : la surface est multipliée par le prix du produit au mètre carré."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le prix reste ainsi prévisible pour les petites fenêtres et augmente avec la surface couverte pour les grandes.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce qui influence le prix calculé ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Le produit, le tissu et la couleur choisis, car la règle de prix dépend du produit.",
+                        "La largeur et la hauteur, puisque la surface arrondie détermine le prix.",
+                        "La quantité, qui modifie le total.",
+                        "Le type de pose et les options proposées pour le produit.",
+                        "La TVA : le prix est affiché avec ou sans TVA, ce qui est indiqué à côté du prix."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment passer du calcul à la commande ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Choisissez le produit et la couleur.",
+                        "Saisissez la largeur et la hauteur en centimètres, puis la quantité.",
+                        "Sélectionnez le type de pose et les éventuelles options.",
+                        "Vérifiez le prix calculé et la dimension arrondie, puis ajoutez le store au panier.",
+                        "Pour voir d’abord la couleur, demandez un échantillon de tissu en l’ajoutant au panier, puis finalisez la livraison et le paiement."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Sur quelle dimension le prix d’un store plissé est-il calculé ?",
+                            "answer": "<p>Le prix repose sur la surface obtenue avec la largeur et la hauteur arrondies. Jusqu’à 1 m², un prix fixe s’applique ; au-delà, la surface est multipliée par le prix au mètre carré.</p>"
+                        },
+                        {
+                            "question": "Pourquoi le prix reste-t-il identique pour les petits stores ?",
+                            "answer": "<p>Lorsque la surface ne dépasse pas 1 m², le prix fixe défini pour le produit s’applique. Une dimension plus petite sous cette limite ne le modifie pas.</p>"
+                        },
+                        {
+                            "question": "Que se passe-t-il si je saisis une mauvaise dimension ?",
+                            "answer": "<p>Le store est fabriqué aux dimensions saisies, qui sont donc déterminantes. Vérifiez à nouveau la largeur et la hauteur avant de commander ; en cas de doute, demandez un rendez-vous dans nos zones de service.</p>"
+                        },
+                        {
+                            "question": "Comment demander un échantillon de tissu ?",
+                            "answer": "<p>Vous demandez l’échantillon en l’ajoutant au panier. Vous voyez ainsi la couleur et la texture à la lumière de votre fenêtre avant de passer la commande sur mesure.</p>"
+                        },
+                        {
+                            "question": "Puis-je commander en dehors des zones de service ?",
+                            "answer": "<p>Oui. Les produits sont expédiés par transporteur vers les autres provinces. Les rendez-vous de visite n’existent que dans les zones de service ; vous prenez donc les mesures vous-même et les saisissez dans le calculateur.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Prijscalculator voor plisségordijnen",
+            "slug": "plissegordijn-prijscalculator",
+            "summary": "Voer breedte en hoogte in om de prijs van uw plisségordijn te berekenen en lees hoe de maat wordt afgerond en de prijs ontstaat.",
+            "meta_title": "Prijscalculator plisségordijn: prijs op maat",
+            "meta_description": "De prijs van een plisségordijn hangt af van breedte en hoogte. Lees hoe u maten opgeeft, hoe er wordt afgerond en wat de vierkantemeterregel is.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe wordt de prijs van een plisségordijn berekend?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plisségordijnen worden op maat gemaakt, dus de prijs hangt af van de ingevoerde breedte en hoogte. De calculator rondt beide waarden naar boven af op de volgende productiestap, bepaalt de oppervlakte en past de prijsregel van het gekozen product toe.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Er gelden twee regels: bij een oppervlakte van ten hoogste 1 m² geldt een vaste prijs. Bij meer dan 1 m² is de prijs de oppervlakte maal de prijs per vierkante meter van het product.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe geeft u uw maten op?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Voer de maat in centimeters in, eerst de breedte en dan de hoogte. Meet het vlak dat het gordijn moet bedekken, controleer breedte en hoogte op meerdere plaatsen en kies bij afwijkende waarden de maat die bij uw montagewijze past.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "De breedte is de horizontale maat van het vlak dat het gordijn bedekt.",
+                        "De hoogte is de verticale maat van hetzelfde vlak.",
+                        "U voert de maat bij het bestellen in de calculator op de productpagina in; het gordijn wordt op die maat gemaakt.",
+                        "Wilt u meerdere gordijnen in dezelfde maat, dan kiest u het aantal apart."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Twijfelt u over een maat, dan kunt u in onze servicegebieden een gratis afspraak voor een adviesgesprek aan huis aanvragen. Bestellingen voor andere provincies worden verzonden; controleer uw maten dan vóór het bestellen het best twee keer.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarom worden maten naar boven afgerond?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De productie werkt met vaste maatstappen. Breedte en hoogte worden naar boven afgerond op de volgende stap van tien centimeter, dus 83 centimeter wordt als 90 centimeter berekend. De rekenmaat kan daardoor groter zijn dan wat u invoerde, en het verschil zit in de prijs.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer geldt de vaste prijs en wanneer de prijs per vierkante meter?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Afgeronde oppervlakte tot en met 1 m²: de vaste prijs van het product geldt; een kleinere maat verlaagt die niet.",
+                        "Afgeronde oppervlakte boven 1 m²: de oppervlakte wordt vermenigvuldigd met de prijs per vierkante meter van het product."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zo blijft de prijs bij kleine ramen voorspelbaar, terwijl hij bij grotere ramen meegroeit met de bedekte oppervlakte.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat beïnvloedt de berekende prijs?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Het gekozen product, de stof en de kleur, omdat de prijsregel bij het product hoort.",
+                        "Breedte en hoogte, want de afgeronde oppervlakte bepaalt de prijs.",
+                        "Het aantal, dat het totaalbedrag verandert.",
+                        "De montagewijze en eventuele extra opties voor het product.",
+                        "De btw: of de prijs inclusief of exclusief btw wordt getoond, staat naast de prijs."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe gaat u van berekening naar bestelling?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Kies het product en de kleur.",
+                        "Voer breedte en hoogte in centimeters in en bepaal het aantal.",
+                        "Kies de montagewijze en eventuele extra opties.",
+                        "Controleer de berekende prijs en de afgeronde maat en voeg het gordijn toe aan uw winkelwagen.",
+                        "Wilt u de kleur eerst zien, vraag dan een stofstaal aan door het in de winkelwagen te leggen en rond daarna levering en betaling af."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Op welke maat is de prijs van een plisségordijn gebaseerd?",
+                            "answer": "<p>De prijs is gebaseerd op de oppervlakte van de naar boven afgeronde breedte en hoogte. Tot en met 1 m² geldt een vaste prijs; daarboven wordt de oppervlakte vermenigvuldigd met de prijs per vierkante meter.</p>"
+                        },
+                        {
+                            "question": "Waarom blijft de prijs bij kleine gordijnen gelijk?",
+                            "answer": "<p>Bij een oppervlakte tot en met 1 m² geldt de vaste prijs die voor het product is bepaald. Een kleinere maat onder die grens verandert dat niet.</p>"
+                        },
+                        {
+                            "question": "Wat gebeurt er als ik een verkeerde maat invoer?",
+                            "answer": "<p>Het gordijn wordt gemaakt op de maat die u invoert, dus de maat is bepalend. Controleer breedte en hoogte vóór het bestellen opnieuw; bij twijfel kunt u in onze servicegebieden een afspraak aanvragen.</p>"
+                        },
+                        {
+                            "question": "Hoe vraag ik een stofstaal aan?",
+                            "answer": "<p>U vraagt het staal aan door het in de winkelwagen te leggen. Zo ziet u kleur en structuur in het licht van uw eigen raam voordat u de bestelling op maat plaatst.</p>"
+                        },
+                        {
+                            "question": "Kan ik bestellen als ik buiten de servicegebieden woon?",
+                            "answer": "<p>Ja. De producten worden naar andere provincies verzonden. Afspraken aan huis zijn er alleen in de servicegebieden; u meet dus zelf op en voert de maten in de calculator in.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

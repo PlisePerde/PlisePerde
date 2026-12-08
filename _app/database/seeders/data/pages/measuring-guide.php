@@ -1,0 +1,210 @@
+<?php
+
+declare(strict_types=1);
+use App\Services\Content\MeasuringGuide;
+
+/*
+| Measuring guide (T-4.10.02): how to measure a window for a made-to-measure blind. General practice only; size limits,
+| allowances and prices belong to the product pages and settings, never to this text.
+*/
+return [
+    'kind' => 'guide',
+    'template' => MeasuringGuide::TEMPLATE_KEY,
+    'locales' => [
+        'tr' => [
+            'title' => 'Plise Perde Ölçü Alma Rehberi',
+            'slug' => 'olcu-rehberi',
+            'summary' => 'Ölçüye özel perde için pencerenizi adım adım nasıl ölçeceğinizi, cam içi ve cam dışı montaj farkını ve sık yapılan hataları öğrenin.',
+            'blocks' => [
+                ['type' => 'paragraph', 'text' => 'Perdeniz ölçünüze göre üretildiği için doğru ölçü en önemli adımdır. Bu rehber genel uygulamayı anlatır; ürüne özgü ölçü sınırları ve notlar ürün sayfasında yer alır.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Başlamadan Önce'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Kumaş mezura yerine metal şerit metre kullanın.',
+                    'Ölçüleri milimetre ya da santimetre cinsinden, ondalığı atlamadan yazın.',
+                    'Her ölçüyü iki kez alın ve not edin; en / boy sırasını karıştırmayın.',
+                    'Her pencereyi ayrı ölçün; yan yana görünen pencereler bile birkaç milimetre farklı olabilir.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Montaj Şeklini Seçin'],
+                ['type' => 'paragraph', 'text' => 'Cam içi montajda perde pencere çerçevesinin iç boşluğuna, cam dışı montajda ise duvara ya da çerçevenin üstüne takılır. Cam içi montaj daha derli toplu görünür; cam dışı montaj ise pencereyi daha geniş kapatır ve ışık sızmasını azaltır.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Cam İçi Montaj İçin Ölçü'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Genişliği pencere boşluğunun üstünde, ortasında ve altında ölçün. En küçük değeri yazın.',
+                    'Yüksekliği solda, ortada ve sağda ölçün. En büyük değeri yazın.',
+                    'Boşluğun derinliğini ölçün ve ürün sayfasındaki en az montaj derinliğiyle karşılaştırın.',
+                    'Kol, kilit ve kasa çıkıntısı gibi engelleri not edin.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Cam Dışı Montaj İçin Ölçü'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Pencere boşluğunun genişliğini ve yüksekliğini ölçün.',
+                    'Perdenin boşluğu her kenardan birkaç santimetre taşıması için ölçüye pay ekleyin; önerilen payı ürün sayfasında bulabilirsiniz.',
+                    'Perdeyi takacağınız yüzeyin düz ve güvenle delinebildiğini kontrol edin.',
+                    'Radyatör, priz veya mobilya gibi engellerin perde hareketine engel olup olmadığına bakın.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Sık Yapılan Hatalar'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Genişliği yalnızca tek noktadan ölçmek.',
+                    'Cam içi montajda ölçüye pay eklemek; bu durumda perde boşluğa sığmayabilir.',
+                    'Kasa derinliğini kontrol etmemek.',
+                    'Ölçüyü ürün sayfasında istenen birimden farklı bir birimle girmek.',
+                ]],
+                ['type' => 'paragraph', 'text' => 'Ölçü alma konusunda tereddüt ederseniz sipariş vermeden önce bize ulaşın.'],
+            ],
+        ],
+        'en' => [
+            'title' => 'Measuring Guide for Pleated Blinds',
+            'slug' => 'measuring-guide',
+            'summary' => 'Learn how to measure your window step by step for a made-to-measure blind, the difference between inside and outside mounts and common mistakes.',
+            'blocks' => [
+                ['type' => 'paragraph', 'text' => 'Because your blind is made to your size, an accurate measurement is the most important step. This guide describes general practice; size limits and notes specific to a product are on its product page.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Before You Start'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Use a metal tape measure rather than a cloth one.',
+                    'Write down measurements in millimetres or centimetres, keeping every decimal.',
+                    'Measure each dimension twice and note it down; do not mix up width and height.',
+                    'Measure every window separately; even neighbouring windows can differ by a few millimetres.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Choose How to Mount'],
+                ['type' => 'paragraph', 'text' => 'An inside mount fits the blind within the window recess; an outside mount fixes it to the wall or the frame. An inside mount looks neater, while an outside mount covers more of the window and reduces light gaps.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Measuring for an Inside Mount'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Measure the width at the top, middle and bottom of the recess. Use the smallest value.',
+                    'Measure the height on the left, in the middle and on the right. Use the largest value.',
+                    'Measure the depth of the recess and compare it with the minimum mounting depth on the product page.',
+                    'Note obstacles such as handles, locks and protruding frames.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Measuring for an Outside Mount'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Measure the width and height of the opening.',
+                    'Add an allowance so the blind overlaps the opening by a few centimetres on each side; the recommended allowance is on the product page.',
+                    'Check that the surface is flat and that it can be drilled safely.',
+                    'Check that radiators, sockets or furniture will not obstruct the blind.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Common Mistakes'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Measuring the width at only one point.',
+                    'Adding an allowance for an inside mount, which may leave the blind too large for the recess.',
+                    'Not checking the depth of the recess.',
+                    'Entering the size in a unit other than the one the product page asks for.',
+                ]],
+                ['type' => 'paragraph', 'text' => 'If you are unsure about measuring, contact us before you order.'],
+            ],
+        ],
+        'de' => [
+            'title' => 'Messanleitung für Plissees',
+            'slug' => 'messanleitung',
+            'summary' => 'So messen Sie Ihr Fenster Schritt für Schritt für ein Maßplissee aus, den Unterschied zwischen Glasleisten- und Wandmontage und häufige Fehler.',
+            'blocks' => [
+                ['type' => 'paragraph', 'text' => 'Da Ihr Plissee nach Maß gefertigt wird, ist ein genaues Aufmaß der wichtigste Schritt. Diese Anleitung beschreibt die allgemeine Vorgehensweise; produktspezifische Maßgrenzen und Hinweise stehen auf der Produktseite.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Bevor Sie beginnen'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Verwenden Sie ein Metallmaßband statt eines Schneidermaßbands.',
+                    'Notieren Sie die Maße in Millimetern oder Zentimetern und lassen Sie keine Nachkommastelle weg.',
+                    'Messen Sie jedes Maß zweimal und notieren Sie es; verwechseln Sie Breite und Höhe nicht.',
+                    'Messen Sie jedes Fenster einzeln; selbst benachbarte Fenster können um einige Millimeter abweichen.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Montageart wählen'],
+                ['type' => 'paragraph', 'text' => 'Bei der Montage in der Glasleiste oder Fensterlaibung sitzt das Plissee innerhalb der Fensteröffnung, bei der Wand- oder Rahmenmontage davor. Die Montage in der Öffnung wirkt aufgeräumter; die Montage davor deckt das Fenster großzügiger ab und verringert Lichtspalten.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Aufmaß für die Montage in der Öffnung'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Messen Sie die Breite oben, in der Mitte und unten. Tragen Sie den kleinsten Wert ein.',
+                    'Messen Sie die Höhe links, in der Mitte und rechts. Tragen Sie den größten Wert ein.',
+                    'Messen Sie die Tiefe der Öffnung und vergleichen Sie sie mit der Mindesteinbautiefe auf der Produktseite.',
+                    'Notieren Sie Hindernisse wie Griffe, Schlösser und vorstehende Rahmen.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Aufmaß für die Montage vor der Öffnung'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Messen Sie Breite und Höhe der Öffnung.',
+                    'Geben Sie eine Zugabe hinzu, sodass das Plissee die Öffnung an jeder Seite um einige Zentimeter überlappt; die empfohlene Zugabe finden Sie auf der Produktseite.',
+                    'Prüfen Sie, ob die Fläche eben ist und sich gefahrlos bohren lässt.',
+                    'Prüfen Sie, ob Heizkörper, Steckdosen oder Möbel das Plissee behindern.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Häufige Fehler'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Die Breite nur an einer Stelle zu messen.',
+                    'Bei der Montage in der Öffnung eine Zugabe aufzuschlagen; das Plissee passt dann unter Umständen nicht hinein.',
+                    'Die Tiefe der Öffnung nicht zu prüfen.',
+                    'Das Maß in einer anderen Einheit einzugeben, als die Produktseite verlangt.',
+                ]],
+                ['type' => 'paragraph', 'text' => 'Wenn Sie beim Messen unsicher sind, kontaktieren Sie uns vor der Bestellung.'],
+            ],
+        ],
+        'fr' => [
+            'title' => 'Guide de mesure des stores plissés',
+            'slug' => 'guide-de-mesure',
+            'summary' => 'Apprenez à mesurer votre fenêtre pas à pas pour un store sur mesure, la différence entre pose en tableau et en applique, et les erreurs courantes.',
+            'blocks' => [
+                ['type' => 'paragraph', 'text' => 'Votre store étant fabriqué à vos dimensions, une prise de mesures précise est l\'étape la plus importante. Ce guide décrit la pratique générale ; les limites de dimensions et les remarques propres à un produit figurent sur sa fiche.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Avant de commencer'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Utilisez un mètre ruban en métal plutôt qu\'un mètre de couturière.',
+                    'Notez les mesures en millimètres ou en centimètres, sans omettre les décimales.',
+                    'Mesurez chaque dimension deux fois et notez-la ; ne confondez pas largeur et hauteur.',
+                    'Mesurez chaque fenêtre séparément ; même des fenêtres voisines peuvent différer de quelques millimètres.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Choisir le type de pose'],
+                ['type' => 'paragraph', 'text' => 'La pose en tableau place le store à l\'intérieur de l\'embrasure de la fenêtre ; la pose en applique le fixe sur le mur ou sur le cadre. La pose en tableau est plus discrète, tandis que la pose en applique couvre davantage la fenêtre et limite les passages de lumière.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Mesurer pour une pose en tableau'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Mesurez la largeur en haut, au milieu et en bas de l\'embrasure. Retenez la plus petite valeur.',
+                    'Mesurez la hauteur à gauche, au milieu et à droite. Retenez la plus grande valeur.',
+                    'Mesurez la profondeur de l\'embrasure et comparez-la à la profondeur minimale de pose indiquée sur la fiche produit.',
+                    'Notez les obstacles tels que poignées, serrures et cadres en saillie.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Mesurer pour une pose en applique'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Mesurez la largeur et la hauteur de l\'ouverture.',
+                    'Ajoutez une marge pour que le store déborde de quelques centimètres de chaque côté ; la marge recommandée figure sur la page du produit.',
+                    'Vérifiez que la surface est plane et qu\'on peut la percer sans risque.',
+                    'Vérifiez que radiateurs, prises ou meubles ne gênent pas le store.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Erreurs courantes'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Ne mesurer la largeur qu\'en un seul point.',
+                    'Ajouter une marge pour une pose en tableau, ce qui peut rendre le store trop grand pour l\'embrasure.',
+                    'Ne pas vérifier la profondeur de l\'embrasure.',
+                    'Saisir la dimension dans une autre unité que celle demandée sur la fiche produit.',
+                ]],
+                ['type' => 'paragraph', 'text' => 'Si vous avez un doute sur la prise de mesures, contactez-nous avant de commander.'],
+            ],
+        ],
+        'nl' => [
+            'title' => 'Meetgids voor plisségordijnen',
+            'slug' => 'meetgids',
+            'summary' => 'Lees stap voor stap hoe u uw raam opmeet voor een maatgemaakt plissé, wat het verschil is tussen montage in en op het kozijn en veelgemaakte fouten.',
+            'blocks' => [
+                ['type' => 'paragraph', 'text' => 'Omdat uw plissé op maat wordt gemaakt, is nauwkeurig meten de belangrijkste stap. Deze gids beschrijft de algemene werkwijze; productspecifieke maatgrenzen en opmerkingen staan op de productpagina.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Voordat u begint'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'Gebruik een metalen rolmaat in plaats van een lintmeter.',
+                    'Noteer de maten in millimeters of centimeters en laat geen decimalen weg.',
+                    'Meet elke maat twee keer en schrijf hem op; verwissel breedte en hoogte niet.',
+                    'Meet elk raam apart; zelfs naast elkaar liggende ramen kunnen enkele millimeters verschillen.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Kies de montagewijze'],
+                ['type' => 'paragraph', 'text' => 'Bij montage in de dagkant komt het plissé binnen de raamopening; bij montage op de muur of het kozijn zit het ervoor. Montage in de dagkant ziet er netter uit; montage ervoor bedekt het raam ruimer en beperkt lichtspleten.'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Meten voor montage in de dagkant'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Meet de breedte boven, in het midden en onder. Gebruik de kleinste waarde.',
+                    'Meet de hoogte links, in het midden en rechts. Gebruik de grootste waarde.',
+                    'Meet de diepte van de nis en vergelijk die met de minimale inbouwdiepte op de productpagina.',
+                    'Noteer obstakels zoals hendels, sloten en uitstekende kozijnen.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Meten voor montage op de muur of het kozijn'],
+                ['type' => 'list', 'ordered' => true, 'items' => [
+                    'Meet de breedte en hoogte van de opening.',
+                    'Tel een marge op, zodat het plissé de opening aan elke kant enkele centimeters overlapt; de aanbevolen marge vindt u op de productpagina.',
+                    'Controleer of het oppervlak vlak is en veilig kan worden geboord.',
+                    'Controleer of radiatoren, stopcontacten of meubels het plissé niet hinderen.',
+                ]],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Veelgemaakte fouten'],
+                ['type' => 'list', 'ordered' => false, 'items' => [
+                    'De breedte maar op één punt meten.',
+                    'Bij montage in de dagkant een marge optellen, waardoor het plissé mogelijk niet in de nis past.',
+                    'De diepte van de nis niet controleren.',
+                    'De maat invoeren in een andere eenheid dan de productpagina vraagt.',
+                ]],
+                ['type' => 'paragraph', 'text' => 'Twijfelt u over het meten, neem dan contact met ons op voordat u bestelt.'],
+            ],
+        ],
+    ],
+];

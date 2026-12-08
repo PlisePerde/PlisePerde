@@ -1,0 +1,555 @@
+{
+    "kind": "mounting",
+    "locales": {
+        "tr": {
+            "title": "Braketli Plise Perde",
+            "slug": "braketli-plise-perde",
+            "summary": "Braketli montajda ray, duvara, tavana veya doğramaya vidalanan L braketlere oturur. Sabit ve kanatsız camlar için de uygundur.",
+            "meta_title": "Braketli Plise Perde: Duvar ve Tavan Montajı",
+            "meta_description": "Braketli plise perde, L braketlerle duvara, tavana veya doğramaya monte edilir. Sabit camlarda da çalışır; adımlar ve dikkat edilecekler.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Braketli Montaj Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Braketli montajda L biçimli braketler duvara, tavana veya doğrama kasasına vidalanır; perdenin rayı bu braketlere klikle oturur. Perde doğramanın önüne taşar ve cam düzlemine bağlı kalmaz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bu nedenle braketli tip, diğer tiplerin uygulanamadığı <strong>sabit ve kanatsız camlarda</strong> da çalışır. Braket boyu seçilerek perdenin camdan uzaklığı ayarlanır.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Braketler perdeyi doğramanın önüne taşıdığı için pencere kolu ve kulp gibi detaylarla çakışma olmaz. Duvar, tavan ve doğrama arasında mekânın izin verdiği düzlemi seçebilirsiniz; bu esneklik braketli tipi çok yönlü kılar.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Tercih Edilir?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Sabit camlar, sürme camlar ve vitrin önleri",
+                        "Duvara ya da tavana monte edilecek perdeler",
+                        "Pencere kolu veya pervaz çıkıntısı olan doğramalar",
+                        "Perdeyi temizlik için sık söküp takmak isteyenler"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ray braketlere oturduğu için perde tek hareketle ayrılır; braketler yerinde kalır ve perde sonradan kolayca geri takılır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Braketli Perde Nasıl Takılır?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Braketlerin vidalanacağı yüzeyi seçin (duvar, tavan ya da doğrama) ve ray hizasını su terazisiyle işaretleyin.",
+                        "L braketleri işaretli noktalara vidalarla sabitleyin; duvarda uygun dübel kullanın.",
+                        "Braket derinliğinin, rayı pencere kolu ve pervazın önüne taşıyacak ölçüde olduğunu doğrulayın.",
+                        "Perdenin üst rayını braketlere yerleştirin ve klik sesini duyana kadar hafifçe itin.",
+                        "Perdeyi açıp kapatarak rayın sağlam oturduğunu ve kumaşın düzgün çalıştığını kontrol edin."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dikkat Edilecekler"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Vida İzi ve Yüzey"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Braketler vidalı olduğundan duvarda ya da doğramada delik izi kalır. Duvar yüzeyi braketi taşıyacak kadar sağlam olmalı; alçı gibi zayıf yüzeylerde uygun dübel gerekir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Braket Derinliği"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Çıkıntısı fazla olan doğramalarda daha uzun braket gerekir. Derinlik ihtiyacınızı sipariş sırasında belirtin; montaj tipi de aynı adımda seçilir. Emin değilseniz iletişim kanalları ya da hizmet bölgelerindeki keşif randevusu yol gösterir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Braketli montaj duvara mı doğramaya mı yapılır?",
+                            "answer": "<p>İkisi de olabilir. Braketler duvara, tavana veya doğrama kasasına vidalanır. Doğramaya vida girmesini istemiyorsanız duvar üstü konum tercih edilir.</p>"
+                        },
+                        {
+                            "question": "Braketli perde doğramadan ne kadar öne çıkar?",
+                            "answer": "<p>Seçtiğiniz braket boyuna bağlıdır. Mesafe, pencere kolu ve pervaz gibi çıkıntıları aşacak şekilde belirlenir.</p>"
+                        },
+                        {
+                            "question": "Perde söküldüğünde braketler kalır mı?",
+                            "answer": "<p>Evet. Ray braketlerden tek hareketle ayrılır, braketler yüzeyde vidalı kalır; böylece perdeyi temizlikten sonra kolayca geri takarsınız.</p>"
+                        },
+                        {
+                            "question": "Braketli montaj iz bırakır mı?",
+                            "answer": "<p>Evet, braketler vidalandığı için delik izi kalır. İz istemiyorsanız yapışkanlı veya kancalı montaj tiplerine bakabilirsiniz.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Bracket Pleated Blind",
+            "slug": "bracket-pleated-blind",
+            "summary": "In bracket installation, the rail sits on L brackets screwed to the wall, ceiling or frame. It also works on fixed, sashless glass.",
+            "meta_title": "Bracket Pleated Blind: Wall and Ceiling Mount",
+            "meta_description": "A bracket pleated blind is mounted with L brackets on a wall, ceiling or frame. It works on fixed glass too; see the steps and what to watch for.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is Bracket Installation?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In bracket installation, L-shaped brackets are screwed to the wall, ceiling or window frame, and the blind's rail clicks onto these brackets. The blind projects in front of the frame and is not tied to the plane of the glass.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>That is why the bracket type also works on <strong>fixed and sashless glass</strong>, where the other types cannot be used. By choosing the bracket length, you set how far the blind sits from the glass.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because the brackets carry the blind out in front of the frame, there is no clash with details such as the window handle. You can choose the plane that the space allows among the wall, the ceiling and the frame; this flexibility makes the bracket type versatile.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When Is It Preferred?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Fixed glass, sliding glass and storefronts",
+                        "Blinds to be mounted on a wall or ceiling",
+                        "Frames with a window handle or a protruding sill",
+                        "For those who want to take the blind down and put it back up often for cleaning"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because the rail sits on the brackets, the blind comes off in one motion; the brackets stay in place, and the blind is easy to put back later.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Is a Bracket Blind Installed?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Choose the surface where the brackets will be screwed (wall, ceiling or frame) and mark the rail line with a spirit level.",
+                        "Fix the L brackets to the marked points with screws; use suitable anchors on a wall.",
+                        "Confirm that the bracket depth is enough to carry the rail out in front of the window handle and the sill.",
+                        "Place the blind's top rail onto the brackets and push gently until you hear a click.",
+                        "Open and close the blind to check that the rail sits firmly and the fabric works smoothly."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Watch Out For"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Screw Marks and Surface"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because the brackets are screwed on, drill marks remain on the wall or frame. The wall surface must be solid enough to carry the bracket; on weak surfaces such as plaster, suitable anchors are needed.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Bracket Depth"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Frames with more protrusion need longer brackets. Specify the depth you need when you order; the installation type is chosen in the same step. If you are unsure, our contact channels or a survey appointment in our service areas will guide you.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Is bracket installation done on the wall or on the frame?",
+                            "answer": "<p>It can be either. The brackets are screwed to the wall, ceiling or window frame. If you do not want screws going into the frame, a position on the wall is preferred.</p>"
+                        },
+                        {
+                            "question": "How far does a bracket blind stand out from the frame?",
+                            "answer": "<p>It depends on the bracket length you choose. The distance is set so that it clears protrusions such as the window handle and the sill.</p>"
+                        },
+                        {
+                            "question": "Do the brackets stay when the blind is removed?",
+                            "answer": "<p>Yes. The rail comes off the brackets in one motion and the brackets stay screwed to the surface, so you can easily put the blind back after cleaning.</p>"
+                        },
+                        {
+                            "question": "Does bracket installation leave marks?",
+                            "answer": "<p>Yes, because the brackets are screwed on, drill marks remain. If you do not want marks, you can look at the adhesive or hook installation types.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee mit Winkel",
+            "slug": "plissee-mit-winkel",
+            "summary": "Bei der Montage mit Winkeln sitzt die Schiene auf L-Winkeln, die an Wand, Decke oder Rahmen geschraubt werden. Sie eignet sich auch für feste Scheiben ohne Flügel.",
+            "meta_title": "Plissee mit Winkeln: Wand- und Deckenmontage",
+            "meta_description": "Das Plissee mit Winkeln wird mit L-Winkeln an Wand, Decke oder Rahmen montiert. Es funktioniert auch an Festverglasungen; Schritte und wichtige Hinweise.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist die Montage mit Winkeln?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei der Montage mit Winkeln werden L-förmige Winkel an Wand, Decke oder Fensterrahmen geschraubt; die Schiene des Plissees rastet mit einem Klick auf diese Winkel. Das Plissee steht vor dem Rahmen und ist nicht an die Ebene der Scheibe gebunden.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Deshalb funktioniert diese Art auch an <strong>festen Scheiben ohne Flügel</strong>, an denen andere Arten nicht anwendbar sind. Mit der Länge des Winkels stellen Sie den Abstand des Plissees zur Scheibe ein.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da die Winkel das Plissee vor den Rahmen setzen, gibt es keine Kollisionen mit Details wie Fenstergriff und Olive. Zwischen Wand, Decke und Rahmen können Sie die Ebene wählen, die der Raum zulässt; diese Flexibilität macht die Montage mit Winkeln vielseitig.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann wird sie gewählt?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Feste Scheiben, Schiebescheiben und Bereiche vor Schaufenstern",
+                        "Plissees, die an Wand oder Decke montiert werden sollen",
+                        "Rahmen mit Fenstergriff oder vorstehender Verkleidung",
+                        "Wenn Sie das Plissee zum Reinigen häufig abnehmen und wieder anbringen möchten"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da die Schiene auf den Winkeln sitzt, lässt sich das Plissee mit einem Handgriff lösen; die Winkel bleiben an ihrem Platz, und das Plissee ist später leicht wieder angebracht.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "So montieren Sie ein Plissee mit Winkeln"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Wählen Sie die Fläche, an der die Winkel verschraubt werden (Wand, Decke oder Rahmen), und markieren Sie die Höhe der Schiene mit einer Wasserwaage.",
+                        "Befestigen Sie die L-Winkel mit Schrauben an den markierten Stellen; in der Wand verwenden Sie passende Dübel.",
+                        "Prüfen Sie, ob die Tiefe der Winkel die Schiene weit genug vor Fenstergriff und Verkleidung setzt.",
+                        "Setzen Sie die obere Schiene des Plissees auf die Winkel und drücken Sie leicht, bis Sie ein Klicken hören.",
+                        "Öffnen und schließen Sie das Plissee und prüfen Sie, ob die Schiene fest sitzt und der Stoff sauber läuft."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was zu beachten ist"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Schraubspuren und Fläche"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da die Winkel geschraubt werden, bleiben in Wand oder Rahmen Bohrspuren zurück. Die Wandfläche muss stabil genug sein, um den Winkel zu tragen; auf schwachen Flächen wie Gips ist ein passender Dübel nötig.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Tiefe der Winkel"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Rahmen mit stark vorstehenden Teilen werden längere Winkel gebraucht. Geben Sie den Bedarf an Tiefe bei der Bestellung an; die Montageart wird im selben Schritt gewählt. Wenn Sie unsicher sind, helfen unsere Kontaktkanäle oder der Besichtigungstermin in den Servicegebieten.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Wird die Montage mit Winkeln an der Wand oder am Rahmen vorgenommen?",
+                            "answer": "<p>Beides ist möglich. Die Winkel werden an Wand, Decke oder Fensterrahmen geschraubt. Wenn Sie keine Schrauben im Rahmen wünschen, wird die Lage an der Wand bevorzugt.</p>"
+                        },
+                        {
+                            "question": "Wie weit steht das Plissee mit Winkeln vom Rahmen ab?",
+                            "answer": "<p>Das hängt von der gewählten Länge der Winkel ab. Der Abstand wird so bestimmt, dass er Teile wie Fenstergriff und Verkleidung überwindet.</p>"
+                        },
+                        {
+                            "question": "Bleiben die Winkel zurück, wenn das Plissee abgenommen wird?",
+                            "answer": "<p>Ja. Die Schiene löst sich mit einem Handgriff von den Winkeln, die Winkel bleiben an der Fläche verschraubt; so bringen Sie das Plissee nach dem Reinigen leicht wieder an.</p>"
+                        },
+                        {
+                            "question": "Hinterlässt die Montage mit Winkeln Spuren?",
+                            "answer": "<p>Ja, da die Winkel geschraubt werden, bleiben Bohrspuren zurück. Wenn Sie keine Spuren möchten, sehen Sie sich die Montage mit Klebeband oder mit Haken an.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Plisségordijn met beugels",
+            "slug": "plissegordijn-met-beugels",
+            "summary": "Bij montage met beugels rust de rail op L-beugels die aan muur, plafond of kozijn zijn geschroefd. Ook geschikt voor vaste ramen zonder vleugel.",
+            "meta_title": "Plisségordijn met beugels: muur- en plafondmontage",
+            "meta_description": "Een plisségordijn met beugels wordt met L-beugels aan muur, plafond of kozijn bevestigd. Het werkt ook op vast glas; stappen en aandachtspunten.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is montage met beugels?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij montage met beugels worden L-vormige beugels aan de muur, het plafond of het kozijn geschroefd; de rail van het gordijn klikt op deze beugels. Het gordijn steekt voor het kozijn uit en is niet gebonden aan het vlak van het glas.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Daarom werkt het type met beugels ook bij <strong>vaste ramen zonder vleugel</strong>, waar andere typen niet kunnen worden toegepast. Met de lengte van de beugel stelt u de afstand van het gordijn tot het glas in.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat de beugels het gordijn voor het kozijn brengen, botst het niet met details zoals raamhendels en grepen. U kiest tussen muur, plafond en kozijn het vlak dat de ruimte toelaat; die flexibiliteit maakt het type met beugels veelzijdig.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer kiest u dit type?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Vaste ramen, schuifpuien en etalages",
+                        "Gordijnen die aan muur of plafond worden gemonteerd",
+                        "Kozijnen met een raamhendel of een uitstekende dorpel",
+                        "Wie het gordijn voor het schoonmaken vaak wil verwijderen en terughangen"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat de rail op de beugels rust, haalt u het gordijn met één beweging los; de beugels blijven zitten en het gordijn is daarna eenvoudig terug te hangen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zo monteert u met beugels"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Kies het oppervlak waaraan de beugels komen (muur, plafond of kozijn) en markeer de hoogte van de rail met een waterpas.",
+                        "Schroef de L-beugels op de gemarkeerde punten vast; gebruik in een muur een passende plug.",
+                        "Controleer of de diepte van de beugel de rail voorbij de raamhendel en de dorpel brengt.",
+                        "Plaats de bovenrail van het gordijn op de beugels en duw lichtjes aan tot u een klik hoort.",
+                        "Open en sluit het gordijn om te controleren of de rail stevig zit en de stof soepel werkt."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waar u op moet letten"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Schroefsporen en oppervlak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat de beugels worden vastgeschroefd, blijven er boorsporen achter in de muur of het kozijn. Het muuroppervlak moet sterk genoeg zijn om de beugel te dragen; bij zwakke oppervlakken zoals gips is een passende plug nodig.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Diepte van de beugel"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij kozijnen die ver uitsteken is een langere beugel nodig. Geef de gewenste diepte aan tijdens het bestellen; het montagetype kiest u in dezelfde stap. Bent u er niet zeker van, dan wijzen onze contactkanalen of de afspraak voor opmeten in de servicegebieden u de weg.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Wordt montage met beugels op de muur of op het kozijn gedaan?",
+                            "answer": "<p>Beide kunnen. De beugels worden aan de muur, het plafond of het kozijn geschroefd. Wilt u geen schroeven in het kozijn, dan verdient een plek op de muur de voorkeur.</p>"
+                        },
+                        {
+                            "question": "Hoever steekt het gordijn met beugels uit voor het kozijn?",
+                            "answer": "<p>Dat hangt af van de beugellengte die u kiest. De afstand wordt zo bepaald dat uitsteeksels zoals de raamhendel en de dorpel worden overbrugd.</p>"
+                        },
+                        {
+                            "question": "Blijven de beugels zitten als het gordijn wordt verwijderd?",
+                            "answer": "<p>Ja. De rail komt met één beweging los van de beugels en de beugels blijven op het oppervlak geschroefd; zo hangt u het gordijn na het schoonmaken eenvoudig terug.</p>"
+                        },
+                        {
+                            "question": "Laat montage met beugels sporen achter?",
+                            "answer": "<p>Ja, omdat de beugels worden vastgeschroefd blijven er boorsporen achter. Wilt u geen sporen, dan kunt u kijken naar montage met tape of haken.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Store plissé à consoles",
+            "slug": "store-plisse-a-consoles",
+            "summary": "Avec le montage à consoles, le rail se pose sur des consoles en L vissées au mur, au plafond ou au dormant. Il convient aussi aux vitrages fixes.",
+            "meta_title": "Store plissé à consoles : pose au mur et au plafond",
+            "meta_description": "Le store plissé à consoles se monte au mur, au plafond ou sur le dormant avec des consoles en L. Il convient aux vitrages fixes. Étapes et conseils.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce que le montage à consoles ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Avec le montage à consoles, des consoles en forme de L se vissent au mur, au plafond ou au cadre du dormant, et le rail du store s’y clipse. Le store déborde devant le dormant et ne dépend pas du plan de la vitre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>C’est pourquoi le type à consoles fonctionne aussi sur les <strong>vitrages fixes et sans ouvrant</strong>, là où les autres types ne s’appliquent pas. La longueur de la console permet de régler la distance entre le store et la vitre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les consoles portant le store en avant du dormant, il n’y a pas de conflit avec des éléments comme la poignée de fenêtre. Entre le mur, le plafond et le dormant, vous pouvez choisir le plan que l’espace permet : cette souplesse rend le type à consoles polyvalent.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand le choisir ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pour les vitrages fixes, les baies coulissantes et les devantures",
+                        "Pour les stores à monter au mur ou au plafond",
+                        "Pour les dormants avec une poignée de fenêtre ou une saillie de moulure",
+                        "Pour ceux qui veulent souvent déposer et reposer le store pour le nettoyer"
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le rail reposant sur les consoles, le store se détache en un seul geste : les consoles restent en place et le store se remet facilement en place ensuite.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment poser un store à consoles ?"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Choisissez la surface où les consoles seront vissées (mur, plafond ou dormant) et marquez l’alignement du rail au niveau à bulle.",
+                        "Fixez les consoles en L aux points marqués avec des vis, et utilisez des chevilles adaptées sur un mur.",
+                        "Vérifiez que la profondeur des consoles permet de porter le rail en avant de la poignée de fenêtre et de la moulure.",
+                        "Placez le rail supérieur du store sur les consoles et poussez doucement jusqu’au clic.",
+                        "Ouvrez et fermez le store pour contrôler que le rail tient bien et que le tissu fonctionne correctement."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Points d’attention"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Trace des vis et surface"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les consoles étant vissées, des traces de perçage restent sur le mur ou le dormant. La surface murale doit être assez solide pour porter la console : sur un support fragile comme le plâtre, une cheville adaptée est nécessaire.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Profondeur des consoles"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pour les dormants très saillants, il faut des consoles plus longues. Indiquez la profondeur nécessaire lors de la commande : le type de montage se choisit à la même étape. En cas de doute, nos moyens de contact ou le rendez-vous de visite dans nos zones de service vous guident.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Le montage à consoles se fait-il au mur ou sur le dormant ?",
+                            "answer": "<p>Les deux sont possibles. Les consoles se vissent au mur, au plafond ou au cadre du dormant. Si vous ne voulez pas de vis dans le dormant, on privilégie la position murale.</p>"
+                        },
+                        {
+                            "question": "De combien le store à consoles déborde-t-il du dormant ?",
+                            "answer": "<p>Cela dépend de la longueur de console choisie. La distance est déterminée de façon à dépasser les saillies comme la poignée de fenêtre et la moulure.</p>"
+                        },
+                        {
+                            "question": "Les consoles restent-elles en place quand on dépose le store ?",
+                            "answer": "<p>Oui. Le rail se détache des consoles en un seul geste, et les consoles restent vissées à la surface : vous remettez ainsi facilement le store en place après le nettoyage.</p>"
+                        },
+                        {
+                            "question": "Le montage à consoles laisse-t-il des traces ?",
+                            "answer": "<p>Oui, les consoles étant vissées, des traces de perçage subsistent. Si vous ne voulez pas de traces, vous pouvez regarder les montages adhésif ou à crochets.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

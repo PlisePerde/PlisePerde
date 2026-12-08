@@ -1,0 +1,71 @@
+<?php
+
+declare(strict_types=1);
+
+// Shopping components: applied filters, result count, sort, product sections, unit price, promo terms, cart confirmation, rating distribution, submit button, payment states, return guard and order confirmation.
+return [
+    'applied' => ['label' => 'Applied filters', 'clear_all' => 'Clear all', 'announce' => '{0} No filters applied.|{1} :count filter applied.|[2,*] :count filters applied.'],
+    'result_count' => ['none' => 'No products found.', 'all' => '{0} No products found.|{1} :count product|[2,*] :count products', 'range' => '{0} No products found.|{1} Showing :shown of :count product.|[2,*] Showing :shown of :count products.', 'loading' => 'Updating results.'],
+    'sort' => ['apply' => 'Sort'],
+    'section' => ['featured' => 'Featured products', 'related' => 'Related products', 'complementary' => 'Complementary products', 'recently_viewed' => 'Recently viewed', 'view_all' => 'View all'],
+    'unit_price' => [
+        'line' => ':price / :unit',
+        'spoken' => ':price per :unit',
+        'basis' => 'The price is calculated from the area of the size you enter.',
+        'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'pc'],
+        'unit_long' => ['m2' => 'square meter', 'metre' => 'meter', 'piece' => 'piece'],
+    ],
+    'promo_terms' => [
+        'summary' => 'Campaign terms',
+        'valid_between' => 'Valid from :from to :to.',
+        'valid_from' => 'Valid from :date.',
+        'valid_until' => 'Valid until :date.',
+        'upcoming' => 'This campaign has not started yet.',
+        'ended' => 'This campaign has ended.',
+        'minimum_basket' => 'Minimum cart value: :amount.',
+        'lowest_price' => '{1} Lowest price in the last day: :amount.|[2,*] Lowest price in the last :count days: :amount.',
+    ],
+    'added' => [
+        'region' => 'Cart notification',
+        'success' => 'Added to your cart.',
+        'error' => 'Could not add to your cart.',
+        'error_hint' => 'Please try again.',
+        'quantity' => 'Quantity: :count',
+        'subtotal' => 'Cart subtotal: :amount',
+        'view_cart' => 'View cart',
+        'checkout' => 'Checkout',
+        'continue' => 'Continue shopping',
+        'retry' => 'Try again',
+    ],
+    'rating' => [
+        'label' => 'Rating distribution',
+        'average' => ':average out of 5',
+        'stars' => '{1} :count star|[2,*] :count stars',
+        'filter' => 'Show only :stars-star reviews (:count)',
+        'clear' => 'Show all ratings',
+        'empty' => 'No reviews yet.',
+        'total' => '{1} :count review in total|[2,*] :count reviews in total',
+    ],
+    'submit' => ['busy' => 'Processing, please wait.', 'hint_once' => 'One click is enough; your request is sent only once.'],
+    'payment' => [
+        'label' => 'Payment status',
+        'reason' => 'Reason: :reason',
+        'processing' => ['title' => 'Your payment is being processed', 'message' => 'We are confirming your card payment. Please do not close or reload this page.'],
+        'verifying' => ['title' => 'Verifying your payment', 'message' => 'We are waiting for confirmation from your bank. This usually takes a few seconds.'],
+        'declined' => ['title' => 'Payment not approved', 'message' => 'Your bank did not approve the payment. No money has been taken.'],
+        'timed_out' => ['title' => 'Payment timed out', 'message' => 'The payment did not finish in time. Check with your bank before trying again so you are not charged twice.'],
+        'redirecting' => ['title' => 'Redirecting you to your bank', 'message' => 'You are being redirected to your bank for 3-D Secure verification. Do not close this window.'],
+        'session_expired' => ['title' => 'Your checkout session has expired', 'message' => 'For your security the session has ended. Your cart is saved.'],
+        'actions' => ['retry' => 'Try again', 'change_method' => 'Change payment method', 'restore_cart' => 'Restore my cart', 'sign_in' => 'Sign in again'],
+    ],
+    'return_guard' => ['heading' => 'Payment in progress', 'text' => 'Do not use the back button or close this page until the payment has finished. If you leave now, your order may stay unpaid.', 'back' => 'Return to checkout'],
+    'order_confirmation' => [
+        'heading' => 'Order received',
+        'number' => 'Order number',
+        'email_sent' => 'A confirmation was sent to :email.',
+        'email_pending' => 'A confirmation email is on its way.',
+        'next_heading' => 'What happens next',
+        'delivery' => 'Estimated delivery',
+        'documents' => 'Documents',
+    ],
+];

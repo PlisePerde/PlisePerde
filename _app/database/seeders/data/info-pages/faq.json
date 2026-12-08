@@ -1,0 +1,1045 @@
+{
+    "kind": "faq",
+    "key": "faq",
+    "locales": {
+        "tr": {
+            "title": "Sıkça Sorulan Sorular",
+            "slug": "sikca-sorulan-sorular",
+            "summary": "Sipariş, ölçü, montaj, ödeme, kargo, iade ve hesap konularında en çok sorulan soruların kısa yanıtları.",
+            "meta_title": "Sıkça Sorulan Sorular: Sipariş, Ölçü ve Montaj",
+            "meta_description": "Plise perde siparişi, ölçü alma, montaj, ödeme, kargo, iade ve hesap işlemleriyle ilgili en çok sorulan soruların yanıtlarını okuyun.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sıkça Sorulan Sorular Hangi Konuları Kapsar?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bu sayfada ölçüye özel plise perde siparişinin her aşamasıyla ilgili yanıtlar bulunur: sipariş ve ölçü girişi, ödeme ve fatura, kargo ve teslimat, iade ve ayıplı ürün, ölçü alma ve montaj, kullanım ve bakım, kuponlar, üyelik ve kişisel veriler.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Aradığınız Yanıtı Bulamadınız mı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sorunuz burada yoksa sipariş numaranız ya da ürün adıyla birlikte iletişim kanallarımızdan bize yazabilirsiniz. Hizmet bölgelerinde ücretsiz keşif randevusu da alabilirsiniz.</p>"
+                }
+            ]
+        },
+        "en": {
+            "title": "Frequently Asked Questions",
+            "slug": "frequently-asked-questions",
+            "summary": "Short answers to the most common questions about ordering, measuring, installation, payment, shipping, returns and your account.",
+            "meta_title": "FAQ: Ordering, Measuring and Installation",
+            "meta_description": "Read the answers to common questions about ordering made-to-measure pleated blinds, measuring, installation, payment, shipping, returns and accounts.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Do the Frequently Asked Questions Cover?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>This page answers questions about every stage of ordering a made-to-measure pleated blind: ordering and entering measurements, payment and invoices, shipping and delivery, returns and defective goods, measuring and installation, use and care, coupons, accounts and personal data.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Did You Not Find Your Answer?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If your question is not here, write to us through our contact channels with your order number or the product name. In our service areas you can also book a free site visit.</p>"
+                }
+            ]
+        },
+        "de": {
+            "title": "Häufig gestellte Fragen",
+            "slug": "haeufig-gestellte-fragen",
+            "summary": "Kurze Antworten auf die häufigsten Fragen zu Bestellung, Aufmaß, Montage, Zahlung, Versand, Rückgabe und Kundenkonto.",
+            "meta_title": "FAQ: Bestellung, Aufmaß und Montage",
+            "meta_description": "Antworten auf häufige Fragen zur Bestellung maßgefertigter Plissees, zum Aufmaß, zur Montage, Zahlung, zum Versand, zur Rückgabe und zum Konto.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welche Themen decken die häufigen Fragen ab?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Diese Seite beantwortet Fragen zu jedem Schritt der Bestellung eines maßgefertigten Plissees: Bestellung und Maßeingabe, Zahlung und Rechnung, Versand und Lieferung, Rückgabe und mangelhafte Ware, Aufmaß und Montage, Bedienung und Pflege, Gutscheine, Konto und personenbezogene Daten.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Keine passende Antwort gefunden?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Fehlt Ihre Frage, schreiben Sie uns über die Kontaktwege mit Ihrer Bestellnummer oder dem Produktnamen. In unseren Servicegebieten können Sie außerdem einen kostenlosen Vor-Ort-Termin vereinbaren.</p>"
+                }
+            ]
+        },
+        "fr": {
+            "title": "Questions fréquentes",
+            "slug": "foire-aux-questions",
+            "summary": "Réponses courtes aux questions les plus posées sur la commande, la prise de mesures, la pose, le paiement, la livraison, les retours et le compte.",
+            "meta_title": "FAQ : commande, mesures et pose",
+            "meta_description": "Lisez les réponses aux questions fréquentes sur la commande de stores plissés sur mesure, les mesures, la pose, le paiement, la livraison et les retours.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quels sujets couvrent les questions fréquentes ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cette page répond aux questions sur chaque étape de la commande d’un store plissé sur mesure : commande et saisie des dimensions, paiement et facture, expédition et livraison, retours et produits défectueux, prise de mesures et pose, utilisation et entretien, coupons, compte et données personnelles.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Vous n’avez pas trouvé votre réponse ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si votre question ne figure pas ici, écrivez-nous par nos canaux de contact en indiquant votre numéro de commande ou le nom du produit. Dans nos zones de service, vous pouvez aussi prendre rendez-vous pour une visite gratuite.</p>"
+                }
+            ]
+        },
+        "nl": {
+            "title": "Veelgestelde vragen",
+            "slug": "vaak-gestelde-vragen",
+            "summary": "Korte antwoorden op de meest gestelde vragen over bestellen, opmeten, montage, betaling, verzending, retour en uw account.",
+            "meta_title": "FAQ: bestellen, opmeten en montage",
+            "meta_description": "Lees de antwoorden op veelgestelde vragen over het bestellen van plisségordijnen op maat, opmeten, montage, betaling, verzending en retourneren.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welke onderwerpen behandelen de veelgestelde vragen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Deze pagina beantwoordt vragen over elke stap van het bestellen van een plisségordijn op maat: bestellen en maten invoeren, betaling en factuur, verzending en levering, retour en gebrekkige producten, opmeten en montage, gebruik en onderhoud, kortingscodes, account en persoonsgegevens.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Geen antwoord gevonden?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Staat uw vraag er niet bij, schrijf ons dan via onze contactkanalen met uw bestelnummer of de productnaam. In onze servicegebieden kunt u ook een gratis opnameafspraak maken.</p>"
+                }
+            ]
+        }
+    },
+    "faqs": [
+        {
+            "tr": {
+                "question": "Siparişi nasıl oluştururum?",
+                "answer": "<p>Ürün sayfasında kumaşı, renk ve montaj tercihlerini seçer, en ve boy ölçünüzü girip adedi belirler, ürünü sepete eklersiniz. Ödemeden önce sepet özetinde bütün seçimlerinizi bir kez daha kontrol edebilirsiniz.</p>"
+            },
+            "en": {
+                "question": "How do I place an order?",
+                "answer": "<p>On the product page you choose the fabric, colour and mounting options, enter the width and height, set the quantity and add the product to your cart. Before paying, you can review all of your choices once more in the cart summary.</p>"
+            },
+            "de": {
+                "question": "Wie gebe ich eine Bestellung auf?",
+                "answer": "<p>Auf der Produktseite wählen Sie Stoff, Farbe und Montageart, geben Breite und Höhe ein, legen die Stückzahl fest und legen das Produkt in den Warenkorb. Vor der Zahlung können Sie alle Angaben in der Warenkorbübersicht noch einmal prüfen.</p>"
+            },
+            "fr": {
+                "question": "Comment passer commande ?",
+                "answer": "<p>Sur la page du produit, vous choisissez le tissu, la couleur et le type de pose, vous saisissez la largeur et la hauteur, vous indiquez la quantité et vous ajoutez le produit au panier. Avant le paiement, vous pouvez revérifier tous vos choix dans le récapitulatif du panier.</p>"
+            },
+            "nl": {
+                "question": "Hoe plaats ik een bestelling?",
+                "answer": "<p>Op de productpagina kiest u de stof, de kleur en de montagewijze, voert u breedte en hoogte in, stelt u het aantal in en legt u het product in uw winkelmand. Voor het betalen kunt u al uw keuzes nog eens controleren in het overzicht van de winkelmand.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Ölçüler siparişe nasıl girilir?",
+                "answer": "<p>Ölçüler sipariş sırasında ürün sayfasındaki en ve boy alanlarına yazılır. Her ürün ölçünüze göre ayrıca üretildiği için sipariş özetindeki ölçüleri onaylamadan önce dikkatle kontrol etmeniz gerekir.</p>"
+            },
+            "en": {
+                "question": "How are the measurements entered in the order?",
+                "answer": "<p>You type the measurements into the width and height fields on the product page while ordering. Because every product is made to your size, please check the measurements in the order summary carefully before you confirm.</p>"
+            },
+            "de": {
+                "question": "Wie werden die Maße in der Bestellung angegeben?",
+                "answer": "<p>Die Maße tragen Sie beim Bestellen in die Felder für Breite und Höhe auf der Produktseite ein. Da jedes Produkt eigens nach Ihrem Maß gefertigt wird, prüfen Sie die Maße in der Bestellübersicht bitte sorgfältig, bevor Sie bestätigen.</p>"
+            },
+            "fr": {
+                "question": "Comment saisir les dimensions dans la commande ?",
+                "answer": "<p>Vous saisissez les dimensions au moment de la commande, dans les champs largeur et hauteur de la page du produit. Chaque produit étant fabriqué à vos mesures, vérifiez attentivement les dimensions du récapitulatif avant de confirmer.</p>"
+            },
+            "nl": {
+                "question": "Hoe voert u de maten in bij de bestelling?",
+                "answer": "<p>U vult de maten tijdens het bestellen in bij de velden voor breedte en hoogte op de productpagina. Omdat elk product op maat wordt gemaakt, controleert u de maten in het besteloverzicht zorgvuldig voordat u bevestigt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kumaş numunesi nasıl istenir?",
+                "answer": "<p>Numuneyi ürün sayfasından sepete ekleyerek istersiniz. Ekran görüntüsü kumaşın dokusunu ve tonunu birebir yansıtmayabilir; kumaşı pencerenizin önünde, gün boyunca değişen ışıkta görmek karar vermenizi kolaylaştırır.</p>"
+            },
+            "en": {
+                "question": "How do I request a fabric sample?",
+                "answer": "<p>You request a sample by adding it to your cart from the product page. A screen cannot show the texture and shade of a fabric exactly, so seeing the sample in front of your window in changing daylight makes the decision easier.</p>"
+            },
+            "de": {
+                "question": "Wie bestelle ich ein Stoffmuster?",
+                "answer": "<p>Ein Muster bestellen Sie, indem Sie es auf der Produktseite in den Warenkorb legen. Ein Bildschirm gibt Struktur und Farbton eines Stoffs nicht exakt wieder; das Muster vor Ihrem Fenster im wechselnden Tageslicht zu sehen, erleichtert die Entscheidung.</p>"
+            },
+            "fr": {
+                "question": "Comment demander un échantillon de tissu ?",
+                "answer": "<p>Vous demandez un échantillon en l’ajoutant au panier depuis la page du produit. Un écran ne restitue pas exactement la texture ni la teinte d’un tissu ; voir l’échantillon devant votre fenêtre, à la lumière changeante du jour, facilite le choix.</p>"
+            },
+            "nl": {
+                "question": "Hoe vraag ik een stalen aan?",
+                "answer": "<p>U vraagt een staal aan door het op de productpagina in uw winkelmand te leggen. Een beeldscherm geeft de structuur en de tint van een stof niet exact weer; het staal voor uw raam zien in wisselend daglicht maakt de keuze eenvoudiger.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Siparişim ne zaman üretime alınır?",
+                "answer": "<p>Siparişiniz, ödeme ve ürün seçimleriniz doğrulandıktan sonra üretime alınır. Eksik ya da belirsiz bilgi varsa sizinle iletişime geçilir ve bu durum hazırlık sürecini uzatabilir.</p>"
+            },
+            "en": {
+                "question": "When does my order go into production?",
+                "answer": "<p>Your order goes into production once the payment and your product choices have been verified. If information is missing or unclear, we contact you, which can extend the preparation time.</p>"
+            },
+            "de": {
+                "question": "Wann geht meine Bestellung in die Fertigung?",
+                "answer": "<p>Ihre Bestellung geht in die Fertigung, sobald Zahlung und Produktauswahl geprüft sind. Fehlen Angaben oder sind sie unklar, nehmen wir Kontakt mit Ihnen auf, was die Vorbereitung verlängern kann.</p>"
+            },
+            "fr": {
+                "question": "Quand ma commande part-elle en fabrication ?",
+                "answer": "<p>Votre commande part en fabrication une fois le paiement et vos choix de produit vérifiés. Si des informations manquent ou sont peu claires, nous vous contactons, ce qui peut allonger la préparation.</p>"
+            },
+            "nl": {
+                "question": "Wanneer gaat mijn bestelling in productie?",
+                "answer": "<p>Uw bestelling gaat in productie zodra de betaling en uw productkeuzes zijn gecontroleerd. Ontbreken er gegevens of zijn ze onduidelijk, dan nemen wij contact met u op, wat de voorbereiding kan verlengen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Üretime başlanan siparişte değişiklik yapabilir miyim?",
+                "answer": "<p>Üretim başladıktan sonra değişiklik her zaman mümkün olmaz; kumaş kesilmiş ya da profil ölçüye göre hazırlanmış olabilir. Talebinizi sipariş numaranızla iletin, uygulanabilir olup olmadığı değerlendirilsin.</p>"
+            },
+            "en": {
+                "question": "Can I change an order once production has started?",
+                "answer": "<p>Once production has begun, a change is not always possible, because the fabric may already be cut or the profile prepared to size. Send your request with your order number so we can assess whether it can be done.</p>"
+            },
+            "de": {
+                "question": "Kann ich eine Bestellung ändern, nachdem die Fertigung begonnen hat?",
+                "answer": "<p>Nach Beginn der Fertigung ist eine Änderung nicht immer möglich, da der Stoff bereits zugeschnitten oder das Profil auf Maß vorbereitet sein kann. Senden Sie Ihren Wunsch mit der Bestellnummer, dann prüfen wir, ob er umsetzbar ist.</p>"
+            },
+            "fr": {
+                "question": "Puis-je modifier une commande dont la fabrication a commencé ?",
+                "answer": "<p>Une fois la fabrication commencée, une modification n’est pas toujours possible : le tissu peut déjà être coupé ou le profilé préparé à la bonne dimension. Envoyez votre demande avec votre numéro de commande afin que nous vérifiions si elle est réalisable.</p>"
+            },
+            "nl": {
+                "question": "Kan ik een bestelling wijzigen nadat de productie is gestart?",
+                "answer": "<p>Zodra de productie is gestart, is wijzigen niet altijd mogelijk, omdat de stof al versneden of het profiel al op maat gemaakt kan zijn. Stuur uw verzoek met uw bestelnummer, dan beoordelen wij of het kan.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Siparişimi üretim başlamadan önce iptal edebilir miyim?",
+                "answer": "<p>Üretim başlamadıysa iptal talebinizi sipariş numaranızla iletebilirsiniz; siparişin o anki durumu kontrol edilir. Üretim hazırlığı başlamışsa sonuç ayrıca değerlendirilir.</p>"
+            },
+            "en": {
+                "question": "Can I cancel my order before production starts?",
+                "answer": "<p>If production has not started, you can send a cancellation request with your order number and we will check the current status of the order. If preparation has already begun, the outcome is assessed separately.</p>"
+            },
+            "de": {
+                "question": "Kann ich meine Bestellung stornieren, bevor die Fertigung beginnt?",
+                "answer": "<p>Wenn die Fertigung noch nicht begonnen hat, können Sie mit Ihrer Bestellnummer die Stornierung beantragen; wir prüfen den aktuellen Stand der Bestellung. Wurde die Vorbereitung bereits aufgenommen, wird das Ergebnis gesondert beurteilt.</p>"
+            },
+            "fr": {
+                "question": "Puis-je annuler ma commande avant le début de la fabrication ?",
+                "answer": "<p>Si la fabrication n’a pas commencé, vous pouvez envoyer votre demande d’annulation avec votre numéro de commande ; nous vérifions alors l’état actuel de la commande. Si la préparation est déjà engagée, le résultat est examiné séparément.</p>"
+            },
+            "nl": {
+                "question": "Kan ik mijn bestelling annuleren voordat de productie begint?",
+                "answer": "<p>Is de productie nog niet gestart, dan kunt u met uw bestelnummer een annuleringsverzoek indienen en controleren wij de actuele status van de bestelling. Is de voorbereiding al begonnen, dan wordt het resultaat afzonderlijk beoordeeld.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Sipariş durumumu nasıl takip ederim?",
+                "answer": "<p>Hesabınızdaki sipariş alanından siparişinizin güncel durumunu görebilirsiniz. Önemli aşamalarda kayıtlı e-posta adresinize bildirim gönderilir; sipariş numaranızı saklamanız destek taleplerini hızlandırır.</p>"
+            },
+            "en": {
+                "question": "How can I track the status of my order?",
+                "answer": "<p>You can see the current status of your order in the orders area of your account. Notifications are sent to your registered e-mail address at key stages, and keeping your order number to hand speeds up support requests.</p>"
+            },
+            "de": {
+                "question": "Wie kann ich den Status meiner Bestellung verfolgen?",
+                "answer": "<p>Den aktuellen Status sehen Sie im Bereich „Bestellungen“ Ihres Kontos. Zu wichtigen Zeitpunkten erhalten Sie eine Benachrichtigung an Ihre hinterlegte E-Mail-Adresse; mit Ihrer Bestellnummer gehen Supportanfragen schneller.</p>"
+            },
+            "fr": {
+                "question": "Comment suivre l’état de ma commande ?",
+                "answer": "<p>Vous consultez l’état actuel de votre commande dans l’espace commandes de votre compte. Une notification est envoyée à votre adresse e-mail enregistrée aux étapes importantes ; conserver votre numéro de commande accélère les demandes d’assistance.</p>"
+            },
+            "nl": {
+                "question": "Hoe volg ik de status van mijn bestelling?",
+                "answer": "<p>De actuele status ziet u in het bestellingenoverzicht van uw account. Bij belangrijke stappen ontvangt u een bericht op uw geregistreerde e-mailadres; met uw bestelnummer bij de hand verlopen supportvragen sneller.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Hangi ödeme yöntemlerini kullanabilirim?",
+                "answer": "<p>Kullanılabilir ödeme yöntemleri ödeme adımında güncel olarak gösterilir. O adımda listelenmeyen bir yöntemle ödeme yapılamaz.</p>"
+            },
+            "en": {
+                "question": "Which payment methods can I use?",
+                "answer": "<p>The available payment methods are shown up to date in the payment step. A method that is not listed there cannot be used.</p>"
+            },
+            "de": {
+                "question": "Welche Zahlungsarten stehen zur Verfügung?",
+                "answer": "<p>Die verfügbaren Zahlungsarten werden im Zahlungsschritt aktuell angezeigt. Eine dort nicht aufgeführte Zahlungsart kann nicht genutzt werden.</p>"
+            },
+            "fr": {
+                "question": "Quels modes de paiement puis-je utiliser ?",
+                "answer": "<p>Les modes de paiement disponibles s’affichent, à jour, à l’étape du paiement. Un mode qui n’y figure pas ne peut pas être utilisé.</p>"
+            },
+            "nl": {
+                "question": "Welke betaalmethoden kan ik gebruiken?",
+                "answer": "<p>De beschikbare betaalmethoden worden in de betaalstap actueel getoond. Een methode die daar niet staat, kunt u niet gebruiken.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Havale veya EFT ile ödeme yapabilir miyim?",
+                "answer": "<p>Banka havalesi sipariş sırasında sunuluyorsa seçebilirsiniz. Havale açıklamasına sipariş numaranızı yazın; ödeme, tutar hesaba geçtiğinde onaylanır ve sipariş bundan sonra ilerler.</p>"
+            },
+            "en": {
+                "question": "Can I pay by bank transfer?",
+                "answer": "<p>If bank transfer is offered during checkout, you can choose it. Put your order number in the transfer reference; the payment is confirmed once the amount reaches the account, and the order moves forward from then on.</p>"
+            },
+            "de": {
+                "question": "Kann ich per Überweisung bezahlen?",
+                "answer": "<p>Wird die Banküberweisung beim Bestellen angeboten, können Sie sie wählen. Geben Sie im Verwendungszweck Ihre Bestellnummer an; die Zahlung gilt als bestätigt, sobald der Betrag auf dem Konto eingegangen ist, und die Bestellung wird danach weiterbearbeitet.</p>"
+            },
+            "fr": {
+                "question": "Puis-je payer par virement bancaire ?",
+                "answer": "<p>Si le virement est proposé lors de la commande, vous pouvez le choisir. Indiquez votre numéro de commande dans le motif du virement ; le paiement est confirmé à réception du montant sur le compte, et la commande avance à partir de là.</p>"
+            },
+            "nl": {
+                "question": "Kan ik per bankoverschrijving betalen?",
+                "answer": "<p>Wordt overschrijving tijdens het afrekenen aangeboden, dan kunt u die kiezen. Vermeld uw bestelnummer in de omschrijving; de betaling is bevestigd zodra het bedrag op de rekening staat, en de bestelling gaat daarna verder.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kredi kartına taksit seçeneği var mı?",
+                "answer": "<p>Taksit seçenekleri bankanıza, kart türünüze ve ödeme altyapısına göre değişir. Kullanılabilir seçenekler ve varsa vade farkı, siparişi onaylamadan önce ödeme adımında gösterilir.</p>"
+            },
+            "en": {
+                "question": "Are instalments available on credit cards?",
+                "answer": "<p>Instalment options depend on your bank, your card type and the payment provider. The options available, and any added cost, are shown in the payment step before you confirm the order.</p>"
+            },
+            "de": {
+                "question": "Gibt es Ratenzahlung mit der Kreditkarte?",
+                "answer": "<p>Die Ratenzahlungsoptionen hängen von Ihrer Bank, Ihrer Kartenart und dem Zahlungsdienstleister ab. Die verfügbaren Optionen und etwaige Mehrkosten werden im Zahlungsschritt angezeigt, bevor Sie die Bestellung bestätigen.</p>"
+            },
+            "fr": {
+                "question": "Le paiement en plusieurs fois par carte est-il possible ?",
+                "answer": "<p>Les options de paiement échelonné dépendent de votre banque, du type de carte et du prestataire de paiement. Les options disponibles, ainsi que d’éventuels frais supplémentaires, s’affichent à l’étape du paiement avant la confirmation.</p>"
+            },
+            "nl": {
+                "question": "Is betalen in termijnen met een creditcard mogelijk?",
+                "answer": "<p>De termijnopties hangen af van uw bank, uw kaarttype en de betaaldienst. De beschikbare opties en eventuele extra kosten ziet u in de betaalstap, voordat u de bestelling bevestigt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Faturam ne zaman düzenlenir, bilgilerimi sonradan değiştirebilir miyim?",
+                "answer": "<p>Fatura, sipariş ve ödeme kayıtları doğrulandıktan sonra düzenlenir. Bilgileri fatura kesilmeden önce güncelleyebilirsiniz; kurumsal alımlarda unvan, adres ve vergi numarasını sipariş öncesinde kontrol edin.</p>"
+            },
+            "en": {
+                "question": "When is my invoice issued, and can I change the details afterwards?",
+                "answer": "<p>The invoice is issued after the order and payment records have been verified. You can update the details before the invoice is issued; for business purchases, check the company name, address and tax number before ordering.</p>"
+            },
+            "de": {
+                "question": "Wann wird meine Rechnung ausgestellt, und kann ich die Angaben nachträglich ändern?",
+                "answer": "<p>Die Rechnung wird ausgestellt, nachdem Bestellung und Zahlung geprüft wurden. Die Angaben können Sie vor der Ausstellung aktualisieren; bei geschäftlichen Käufen prüfen Sie Firmenname, Adresse und Steuernummer bitte vor der Bestellung.</p>"
+            },
+            "fr": {
+                "question": "Quand ma facture est-elle établie, et puis-je modifier les informations ensuite ?",
+                "answer": "<p>La facture est établie une fois la commande et le paiement vérifiés. Vous pouvez mettre à jour les informations avant son émission ; pour un achat professionnel, contrôlez la raison sociale, l’adresse et le numéro fiscal avant de commander.</p>"
+            },
+            "nl": {
+                "question": "Wanneer wordt mijn factuur opgemaakt, en kan ik de gegevens achteraf wijzigen?",
+                "answer": "<p>De factuur wordt opgemaakt nadat de bestelling en de betaling zijn gecontroleerd. U kunt de gegevens bijwerken voordat de factuur is opgemaakt; controleer bij zakelijke aankopen de bedrijfsnaam, het adres en het belastingnummer vóór het bestellen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kart bilgilerim sitenizde saklanıyor mu?",
+                "answer": "<p>Kart bilgileriniz sitemizin sunucusuna ulaşmaz; ödeme, güvenli ödeme sağlayıcısının sayfasında alınır. Kart numaranızı, güvenlik kodunuzu veya SMS doğrulama şifrenizi hiçbir mesajla paylaşmayın.</p>"
+            },
+            "en": {
+                "question": "Is my card information stored on your site?",
+                "answer": "<p>Your card details never reach our server; the payment is taken on the secure payment provider’s page. Never share your card number, security code or SMS verification code in any message.</p>"
+            },
+            "de": {
+                "question": "Werden meine Kartendaten auf Ihrer Website gespeichert?",
+                "answer": "<p>Ihre Kartendaten gelangen nicht auf unseren Server; die Zahlung wird auf der Seite des sicheren Zahlungsanbieters abgewickelt. Teilen Sie Kartennummer, Sicherheitscode oder SMS-Bestätigungscode niemals in einer Nachricht mit.</p>"
+            },
+            "fr": {
+                "question": "Mes données de carte sont-elles enregistrées sur votre site ?",
+                "answer": "<p>Vos données de carte n’arrivent jamais sur notre serveur ; le paiement est effectué sur la page du prestataire de paiement sécurisé. Ne communiquez jamais votre numéro de carte, votre code de sécurité ni votre code de validation par SMS dans un message.</p>"
+            },
+            "nl": {
+                "question": "Worden mijn kaartgegevens op uw site opgeslagen?",
+                "answer": "<p>Uw kaartgegevens bereiken onze server nooit; de betaling wordt afgehandeld op de pagina van de beveiligde betaaldienst. Deel uw kaartnummer, beveiligingscode of sms-verificatiecode nooit in een bericht.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Siparişim ne zaman kargoya verilir, takip numarasına nasıl ulaşırım?",
+                "answer": "<p>Üretimi ve kalite kontrolü biten sipariş paketlenip taşıyıcıya teslim edilir. Gönderi kaydı oluşunca takip numarası hesabınızda görünür ve kayıtlı iletişim kanalınıza iletilir.</p>"
+            },
+            "en": {
+                "question": "When is my order shipped, and how do I get the tracking number?",
+                "answer": "<p>Once production and quality control are finished, the order is packed and handed to the carrier. When the shipment is registered, the tracking number appears in your account and is sent to your registered contact channel.</p>"
+            },
+            "de": {
+                "question": "Wann wird meine Bestellung versandt, und wo finde ich die Sendungsnummer?",
+                "answer": "<p>Sind Fertigung und Qualitätskontrolle abgeschlossen, wird die Bestellung verpackt und dem Transportunternehmen übergeben. Sobald die Sendung erfasst ist, erscheint die Sendungsnummer in Ihrem Konto und wird an Ihren hinterlegten Kontakt gesendet.</p>"
+            },
+            "fr": {
+                "question": "Quand ma commande est-elle expédiée, et comment obtenir le numéro de suivi ?",
+                "answer": "<p>Une fois la fabrication et le contrôle qualité terminés, la commande est emballée et remise au transporteur. Dès l’enregistrement de l’envoi, le numéro de suivi apparaît dans votre compte et est transmis à votre canal de contact enregistré.</p>"
+            },
+            "nl": {
+                "question": "Wanneer wordt mijn bestelling verzonden, en waar vind ik het trackingnummer?",
+                "answer": "<p>Zijn productie en kwaliteitscontrole klaar, dan wordt de bestelling verpakt en aan de vervoerder overgedragen. Zodra de zending is geregistreerd, verschijnt het trackingnummer in uw account en wordt het naar uw geregistreerde contactkanaal gestuurd.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kargo ücreti nasıl hesaplanır?",
+                "answer": "<p>Kargo bedeli paket ölçüsüne, ağırlığa, teslimat adresine ve taşıyıcı koşullarına göre hesaplanır. Kesin tutar sipariş özetinde, ödemeyi onaylamadan önce görünür.</p>"
+            },
+            "en": {
+                "question": "How is the shipping cost calculated?",
+                "answer": "<p>The shipping cost depends on the package size, the weight, the delivery address and the carrier’s terms. The exact amount is shown in the order summary before you confirm payment.</p>"
+            },
+            "de": {
+                "question": "Wie werden die Versandkosten berechnet?",
+                "answer": "<p>Die Versandkosten richten sich nach Paketgröße, Gewicht, Lieferadresse und den Bedingungen des Transportunternehmens. Der genaue Betrag steht in der Bestellübersicht, bevor Sie die Zahlung bestätigen.</p>"
+            },
+            "fr": {
+                "question": "Comment les frais de livraison sont-ils calculés ?",
+                "answer": "<p>Les frais de livraison dépendent de la taille du colis, de son poids, de l’adresse de livraison et des conditions du transporteur. Le montant exact figure dans le récapitulatif de commande avant la confirmation du paiement.</p>"
+            },
+            "nl": {
+                "question": "Hoe worden de verzendkosten berekend?",
+                "answer": "<p>De verzendkosten hangen af van de afmetingen en het gewicht van het pakket, het afleveradres en de voorwaarden van de vervoerder. Het exacte bedrag ziet u in het besteloverzicht voordat u de betaling bevestigt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Hangi illere teslimat yapılıyor, keşif randevusu nasıl alınır?",
+                "answer": "<p>Hizmet bölgelerimizde ücretsiz keşif randevusu alabilirsiniz; diğer illere sipariş kargoyla gönderilir. Randevu için ürün sayfasındaki ya da hizmet bölgeleri sayfasındaki yönlendirmeleri kullanın.</p>"
+            },
+            "en": {
+                "question": "Which provinces do you deliver to, and how do I book a site visit?",
+                "answer": "<p>In our service areas you can book a free site visit; orders to other provinces are sent by cargo. To book, use the links on the product page or on the service areas page.</p>"
+            },
+            "de": {
+                "question": "In welche Regionen liefern Sie, und wie buche ich einen Vor-Ort-Termin?",
+                "answer": "<p>In unseren Servicegebieten können Sie einen kostenlosen Vor-Ort-Termin vereinbaren; in andere Provinzen wird die Bestellung per Paketversand geliefert. Den Termin buchen Sie über die Hinweise auf der Produktseite oder der Seite der Servicegebiete.</p>"
+            },
+            "fr": {
+                "question": "Où livrez-vous, et comment prendre rendez-vous pour une visite sur place ?",
+                "answer": "<p>Dans nos zones de service, vous pouvez prendre rendez-vous pour une visite gratuite ; les commandes pour les autres provinces sont expédiées par transporteur. Pour réserver, utilisez les liens de la page du produit ou de la page des zones de service.</p>"
+            },
+            "nl": {
+                "question": "Waar leveren jullie, en hoe plan ik een bezoek aan huis?",
+                "answer": "<p>In onze servicegebieden kunt u een gratis opnameafspraak maken; bestellingen voor andere provincies worden per vrachtdienst verzonden. U plant de afspraak via de verwijzingen op de productpagina of de pagina met servicegebieden.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Siparişim hasarlı teslim edilirse ne yapmalıyım?",
+                "answer": "<p>Paketi teslim alırken dışarıdan kontrol edin; belirgin hasar varsa mümkünse taşıyıcıya tutanak tutturun. Ambalajı atmadan hasarı fotoğraflayın ve sipariş numaranızla destek talebi oluşturun.</p>"
+            },
+            "en": {
+                "question": "What should I do if my order arrives damaged?",
+                "answer": "<p>Check the package from the outside when you receive it; if there is visible damage, ask the carrier to record it where possible. Photograph the damage without discarding the packaging and open a support request with your order number.</p>"
+            },
+            "de": {
+                "question": "Was tun, wenn meine Bestellung beschädigt ankommt?",
+                "answer": "<p>Prüfen Sie das Paket bei der Annahme von außen; bei sichtbaren Schäden lassen Sie diese nach Möglichkeit vom Zusteller protokollieren. Fotografieren Sie den Schaden, bevor Sie die Verpackung entsorgen, und eröffnen Sie mit Ihrer Bestellnummer eine Supportanfrage.</p>"
+            },
+            "fr": {
+                "question": "Que faire si ma commande arrive endommagée ?",
+                "answer": "<p>Contrôlez le colis de l’extérieur à la réception ; en cas de dommage visible, faites-le si possible consigner par le transporteur. Photographiez les dégâts sans jeter l’emballage et ouvrez une demande d’assistance avec votre numéro de commande.</p>"
+            },
+            "nl": {
+                "question": "Wat moet ik doen als mijn bestelling beschadigd aankomt?",
+                "answer": "<p>Controleer het pakket bij ontvangst van buiten; bij zichtbare schade laat u die zo mogelijk door de bezorger vastleggen. Fotografeer de schade zonder de verpakking weg te gooien en dien met uw bestelnummer een supportverzoek in.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Özel ölçü ürünlerde iade yapılabilir mi?",
+                "answer": "<p>Ölçünüze ve tercihlerinize göre hazırlanan ürünlerde cayma hakkı istisnası uygulanabilir; kesilen kumaş ve işlenen profil yeniden satılamaz. Ayıplı ürüne ilişkin yasal haklarınız bundan etkilenmez.</p>"
+            },
+            "en": {
+                "question": "Can made-to-measure products be returned?",
+                "answer": "<p>The exception to the right of withdrawal can apply to products made to your size and preferences, because cut fabric and processed profiles cannot be resold. Your statutory rights regarding defective goods are not affected.</p>"
+            },
+            "de": {
+                "question": "Können maßgefertigte Produkte zurückgegeben werden?",
+                "answer": "<p>Für nach Ihrem Maß und Ihren Wünschen gefertigte Produkte kann die Ausnahme vom Widerrufsrecht gelten, da zugeschnittener Stoff und bearbeitete Profile nicht weiterverkauft werden können. Ihre gesetzlichen Rechte bei mangelhafter Ware bleiben unberührt.</p>"
+            },
+            "fr": {
+                "question": "Les produits sur mesure peuvent-ils être retournés ?",
+                "answer": "<p>L’exception au droit de rétractation peut s’appliquer aux produits fabriqués selon vos dimensions et vos choix, car le tissu coupé et les profilés travaillés ne peuvent pas être revendus. Vos droits légaux relatifs aux produits défectueux ne sont pas affectés.</p>"
+            },
+            "nl": {
+                "question": "Kunnen op maat gemaakte producten worden geretourneerd?",
+                "answer": "<p>Voor producten die naar uw maat en voorkeuren zijn gemaakt kan de uitzondering op het herroepingsrecht gelden, omdat versneden stof en bewerkte profielen niet opnieuw kunnen worden verkocht. Uw wettelijke rechten bij gebrekkige producten blijven onverlet.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Yanlış ürün gönderilirse ne yapmalıyım?",
+                "answer": "<p>Sipariş numaranızla destek talebi oluşturun ve ürünü etiketiyle birlikte fotoğraflayın. Sipariş özeti, gelen ürünle karşılaştırılır ve uygun çözüm inceleme sonrasında size bildirilir.</p>"
+            },
+            "en": {
+                "question": "What should I do if I receive the wrong product?",
+                "answer": "<p>Open a support request with your order number and photograph the product together with its label. The order summary is compared with what arrived, and a suitable solution is communicated to you after the review.</p>"
+            },
+            "de": {
+                "question": "Was tun, wenn ich das falsche Produkt erhalte?",
+                "answer": "<p>Eröffnen Sie mit Ihrer Bestellnummer eine Supportanfrage und fotografieren Sie das Produkt samt Etikett. Die Bestellübersicht wird mit der gelieferten Ware abgeglichen, und eine passende Lösung teilen wir Ihnen nach der Prüfung mit.</p>"
+            },
+            "fr": {
+                "question": "Que faire si je reçois un mauvais produit ?",
+                "answer": "<p>Ouvrez une demande d’assistance avec votre numéro de commande et photographiez le produit avec son étiquette. Le récapitulatif de commande est comparé au produit reçu, et une solution adaptée vous est communiquée après examen.</p>"
+            },
+            "nl": {
+                "question": "Wat moet ik doen als ik het verkeerde product ontvang?",
+                "answer": "<p>Dien met uw bestelnummer een supportverzoek in en fotografeer het product samen met het etiket. Het besteloverzicht wordt vergeleken met wat is aangekomen, en na de beoordeling horen wij welke oplossing past.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Ürün ölçüsü siparişimden farklıysa ne yapmalıyım?",
+                "answer": "<p>Ürünü düz bir zeminde dikkatle ölçüp fotoğrafıyla birlikte destek talebine ekleyin. Sipariş özetinde onayladığınız ölçüler ile üretim kaydı karşılaştırılır; fark varsa çözüm bu incelemeye göre belirlenir.</p>"
+            },
+            "en": {
+                "question": "What should I do if the product size differs from my order?",
+                "answer": "<p>Measure the product carefully on a flat surface and add the measurements with a photo to a support request. The measurements you confirmed in the order summary are compared with the production record, and a solution follows from that review if there is a difference.</p>"
+            },
+            "de": {
+                "question": "Was tun, wenn das Maß vom bestellten abweicht?",
+                "answer": "<p>Messen Sie das Produkt sorgfältig auf einer ebenen Fläche und fügen Sie die Maße mit einem Foto Ihrer Supportanfrage bei. Die in der Bestellübersicht bestätigten Maße werden mit dem Fertigungsprotokoll verglichen; bei einer Abweichung richtet sich die Lösung nach dieser Prüfung.</p>"
+            },
+            "fr": {
+                "question": "Que faire si les dimensions du produit diffèrent de ma commande ?",
+                "answer": "<p>Mesurez soigneusement le produit sur une surface plane et joignez les mesures et une photo à une demande d’assistance. Les dimensions confirmées dans le récapitulatif de commande sont comparées au dossier de fabrication ; en cas d’écart, la solution découle de cet examen.</p>"
+            },
+            "nl": {
+                "question": "Wat moet ik doen als het product andere maten heeft dan besteld?",
+                "answer": "<p>Meet het product zorgvuldig op een vlakke ondergrond en voeg de maten met een foto toe aan een supportverzoek. De maten die u in het besteloverzicht bevestigde, worden vergeleken met het productiedossier; bij een verschil volgt de oplossing uit die beoordeling.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Ayıplı üründe hangi haklara sahibim?",
+                "answer": "<p>Ayıplı mal durumunda yasal seçimlik haklarınız vardır: koşullara göre sözleşmeden dönme, bedel indirimi, ücretsiz onarım ya da değişim isteyebilirsiniz. Başvurunuz ürün kayıtlarıyla birlikte değerlendirilir.</p>"
+            },
+            "en": {
+                "question": "What are my rights if a product is defective?",
+                "answer": "<p>If goods are defective you have statutory options: depending on the circumstances you may ask to withdraw from the contract, for a price reduction, or for free repair or replacement. Your request is assessed together with the product records.</p>"
+            },
+            "de": {
+                "question": "Welche Rechte habe ich bei einem mangelhaften Produkt?",
+                "answer": "<p>Bei mangelhafter Ware stehen Ihnen gesetzliche Wahlrechte zu: je nach Umständen können Sie den Rücktritt vom Vertrag, eine Minderung des Preises oder kostenlose Nachbesserung bzw. Ersatzlieferung verlangen. Ihr Antrag wird zusammen mit den Produktunterlagen geprüft.</p>"
+            },
+            "fr": {
+                "question": "Quels sont mes droits si un produit est défectueux ?",
+                "answer": "<p>En cas de produit défectueux, la loi vous donne plusieurs options : selon les circonstances, vous pouvez demander la résolution du contrat, une réduction du prix, ou une réparation ou un remplacement gratuits. Votre demande est examinée avec le dossier du produit.</p>"
+            },
+            "nl": {
+                "question": "Welke rechten heb ik bij een gebrekkig product?",
+                "answer": "<p>Bij een gebrekkig product hebt u wettelijke keuzemogelijkheden: afhankelijk van de omstandigheden kunt u ontbinding van de overeenkomst, een prijsvermindering of kosteloze reparatie of vervanging vragen. Uw verzoek wordt samen met de productgegevens beoordeeld.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Plise perde ölçüsü nasıl alınır?",
+                "answer": "<p>Ölçü, montaj yapılacak yüzeye göre değişir; genişliği ve yüksekliği farklı noktalardan ölçüp en küçük değeri esas alın. Ürün sayfasındaki ölçü rehberini izleyin; kararsız kalırsanız fotoğraf paylaşabilir ya da hizmet bölgelerinde keşif randevusu isteyebilirsiniz.</p>"
+            },
+            "en": {
+                "question": "How do I measure for a pleated blind?",
+                "answer": "<p>How you measure depends on the surface where the blind will be mounted; measure the width and height at several points and use the smallest value. Follow the measuring guide on the product page, and if you are unsure you can share photos or, in our service areas, ask for a site visit.</p>"
+            },
+            "de": {
+                "question": "Wie nehme ich das Maß für ein Plissee?",
+                "answer": "<p>Das Messen hängt von der Fläche ab, auf der das Plissee montiert wird; messen Sie Breite und Höhe an mehreren Stellen und nehmen Sie den kleinsten Wert. Folgen Sie der Messanleitung auf der Produktseite; sind Sie unsicher, können Sie Fotos senden oder in unseren Servicegebieten einen Vor-Ort-Termin anfragen.</p>"
+            },
+            "fr": {
+                "question": "Comment prendre les mesures d’un store plissé ?",
+                "answer": "<p>La prise de mesures dépend de la surface sur laquelle le store sera posé ; mesurez la largeur et la hauteur à plusieurs endroits et retenez la plus petite valeur. Suivez le guide de mesure de la page du produit ; en cas de doute, vous pouvez envoyer des photos ou, dans nos zones de service, demander une visite sur place.</p>"
+            },
+            "nl": {
+                "question": "Hoe meet ik op voor een plisségordijn?",
+                "answer": "<p>Het opmeten hangt af van het oppervlak waarop het gordijn komt; meet de breedte en de hoogte op meerdere punten en neem de kleinste waarde. Volg de meetgids op de productpagina; twijfelt u, dan kunt u foto’s sturen of in onze servicegebieden een bezoek aanvragen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Ölçüleri hangi birimle girmeliyim, küsurat için virgül mü nokta mı?",
+                "answer": "<p>Ölçüler santimetre cinsinden girilir. Küsuratlı değerde alanın gösterdiği biçimi kullanın; Türkçede virgül doğrudur, ancak alan örnek değerde nokta gösteriyorsa onu izleyin.</p>"
+            },
+            "en": {
+                "question": "Which unit should I use for measurements, and a comma or a point for decimals?",
+                "answer": "<p>Measurements are entered in centimetres. For decimal values use the format the field shows; if the field’s example uses a point, follow that.</p>"
+            },
+            "de": {
+                "question": "Welche Einheit gilt für die Maße, und Komma oder Punkt bei Dezimalwerten?",
+                "answer": "<p>Die Maße werden in Zentimetern eingegeben. Bei Dezimalwerten verwenden Sie das im Feld gezeigte Format; zeigt das Beispiel im Feld einen Punkt, richten Sie sich danach.</p>"
+            },
+            "fr": {
+                "question": "Quelle unité utiliser pour les mesures, et virgule ou point pour les décimales ?",
+                "answer": "<p>Les dimensions se saisissent en centimètres. Pour une valeur décimale, utilisez le format indiqué par le champ ; si l’exemple du champ affiche un point, suivez-le.</p>"
+            },
+            "nl": {
+                "question": "Welke eenheid gebruik ik voor de maten, en komma of punt bij decimalen?",
+                "answer": "<p>De maten voert u in centimeters in. Gebruik bij decimale waarden de notatie die het veld toont; toont het voorbeeld in het veld een punt, volg dat dan.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Ölçü gönderirken nelere dikkat etmeliyim?",
+                "answer": "<p>Her pencere için genişliği, yüksekliği ve adedi ayrı yazın, montaj yapılacak yüzeyin görünür olduğu bir fotoğraf ekleyin. Ölçü birimini ve panel sayısını göndermeden önce bir kez daha kontrol edin.</p>"
+            },
+            "en": {
+                "question": "What should I pay attention to when sending measurements?",
+                "answer": "<p>Write the width, height and quantity separately for each window and include a photo that clearly shows the mounting surface. Check the unit and the number of panels once more before sending.</p>"
+            },
+            "de": {
+                "question": "Worauf muss ich beim Senden der Maße achten?",
+                "answer": "<p>Geben Sie Breite, Höhe und Stückzahl für jedes Fenster getrennt an und fügen Sie ein Foto bei, auf dem die Montagefläche gut zu sehen ist. Prüfen Sie Einheit und Anzahl der Felder vor dem Absenden noch einmal.</p>"
+            },
+            "fr": {
+                "question": "À quoi faut-il faire attention en envoyant les mesures ?",
+                "answer": "<p>Indiquez séparément la largeur, la hauteur et la quantité pour chaque fenêtre, et joignez une photo où la surface de pose est bien visible. Revérifiez l’unité et le nombre de panneaux avant l’envoi.</p>"
+            },
+            "nl": {
+                "question": "Waar let ik op bij het doorgeven van maten?",
+                "answer": "<p>Geef de breedte, de hoogte en het aantal per raam apart door en voeg een foto toe waarop het montageoppervlak goed te zien is. Controleer de eenheid en het aantal vlakken nog eens voordat u verstuurt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kumaş ve profil rengini nasıl seçerim?",
+                "answer": "<p>Renk seçeneklerini ürün sayfasında görebilirsiniz. Işık koşulları rengin algısını değiştirdiği için kararsız kaldığınızda numune istemeniz en güvenli yoldur.</p>"
+            },
+            "en": {
+                "question": "How do I choose the fabric and profile colour?",
+                "answer": "<p>You can see the colour options on the product page. Because lighting changes how a colour looks, requesting a sample is the safest way when you are undecided.</p>"
+            },
+            "de": {
+                "question": "Wie wähle ich Stoff- und Profilfarbe aus?",
+                "answer": "<p>Die Farboptionen sehen Sie auf der Produktseite. Da das Licht die Farbwirkung verändert, ist ein Muster der sicherste Weg, wenn Sie unentschlossen sind.</p>"
+            },
+            "fr": {
+                "question": "Comment choisir la couleur du tissu et du profilé ?",
+                "answer": "<p>Vous voyez les coloris sur la page du produit. Comme l’éclairage modifie la perception d’une couleur, demander un échantillon est le plus sûr en cas d’hésitation.</p>"
+            },
+            "nl": {
+                "question": "Hoe kies ik de kleur van stof en profiel?",
+                "answer": "<p>De kleuropties ziet u op de productpagina. Omdat het licht de kleurindruk verandert, is een staal aanvragen de veiligste weg als u twijfelt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Plise perdeyi kendim takabilir miyim?",
+                "answer": "<p>Uygun sistemlerde montajı kendiniz yapabilirsiniz; ürünle gelen talimatı izleyin ve yüzeyin yapısına, vida noktalarına ve hizalamaya dikkat edin. Hizmet bölgelerinde montaj hizmetini siparişte de seçebilirsiniz.</p>"
+            },
+            "en": {
+                "question": "Can I install the pleated blind myself?",
+                "answer": "<p>With suitable systems you can install it yourself; follow the instructions supplied with the product and pay attention to the surface, the fixing points and the alignment. In our service areas you can also choose the installation service when ordering.</p>"
+            },
+            "de": {
+                "question": "Kann ich das Plissee selbst montieren?",
+                "answer": "<p>Bei geeigneten Systemen können Sie es selbst montieren; folgen Sie der mitgelieferten Anleitung und achten Sie auf Untergrund, Befestigungspunkte und Ausrichtung. In unseren Servicegebieten können Sie den Montageservice auch bei der Bestellung wählen.</p>"
+            },
+            "fr": {
+                "question": "Puis-je poser moi-même le store plissé ?",
+                "answer": "<p>Avec les systèmes adaptés, vous pouvez le poser vous-même ; suivez la notice fournie et soignez le support, les points de fixation et l’alignement. Dans nos zones de service, vous pouvez aussi choisir le service de pose lors de la commande.</p>"
+            },
+            "nl": {
+                "question": "Kan ik het plisségordijn zelf monteren?",
+                "answer": "<p>Bij geschikte systemen kunt u het zelf monteren; volg de meegeleverde handleiding en let op het oppervlak, de bevestigingspunten en de uitlijning. In onze servicegebieden kunt u bij het bestellen ook de montageservice kiezen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Vidalı, yapışkanlı ve diğer montaj türleri arasındaki fark nedir?",
+                "answer": "<p>Vidalı montaj yüzeye mekanik sabitleme sağlar ve delik izi bırakır; yapışkanlı ve kancalı türlerde delik açılmaz. Portraylı, braketli ve motorlu seçenekler de vardır; profil yapısına, yüzeye ve kullanım sıklığına göre seçin.</p>"
+            },
+            "en": {
+                "question": "What is the difference between screwed, adhesive and other mounting types?",
+                "answer": "<p>Screwed mounting fixes the blind mechanically to the surface and leaves drill marks, while adhesive and hook types need no drilling. Tension-wire, bracket and motorised options are also available; choose according to the profile, the surface and how often you use the blind.</p>"
+            },
+            "de": {
+                "question": "Worin unterscheiden sich Montage mit Schrauben, Klebemontage und andere Arten?",
+                "answer": "<p>Die Schraubmontage befestigt das Plissee mechanisch am Untergrund und hinterlässt Bohrlöcher; bei Klebe- und Hakenmontage wird nicht gebohrt. Es gibt außerdem Varianten mit Spannschnur, Winkeln und Motor; wählen Sie nach Profil, Untergrund und Nutzungshäufigkeit.</p>"
+            },
+            "fr": {
+                "question": "Quelle différence entre le montage vissé, adhésif et les autres types ?",
+                "answer": "<p>Le montage vissé fixe le store mécaniquement au support et laisse des trous, alors que les types adhésif et à crochets ne demandent aucun perçage. Il existe aussi des versions à câbles tendus, à équerres et motorisées ; choisissez selon le profilé, le support et la fréquence d’usage.</p>"
+            },
+            "nl": {
+                "question": "Wat is het verschil tussen montage met schroeven, plakken en andere typen?",
+                "answer": "<p>Montage met schroeven bevestigt het gordijn mechanisch aan het oppervlak en laat boorgaten achter; bij plak- en haakmontage hoeft u niet te boren. Er zijn ook varianten met spandraad, beugels en motor; kies op basis van het profiel, het oppervlak en hoe vaak u het gordijn gebruikt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Cam balkon için hangi montaj yöntemi uygundur?",
+                "answer": "<p>Cam balkonda panel yapısı ve profil yüzeyi belirleyicidir; her uygulama aynı yönteme uymaz. Ölçü ve fotoğraf paylaşırsanız ya da keşif randevusu alırsanız doğru seçenek daha kolay belirlenir.</p>"
+            },
+            "en": {
+                "question": "Which mounting method suits a glazed balcony?",
+                "answer": "<p>On a glazed balcony the panel structure and the profile surface decide; not every setup suits the same method. Sharing measurements and photos, or booking a site visit, makes it easier to pick the right option.</p>"
+            },
+            "de": {
+                "question": "Welche Montageart eignet sich für einen verglasten Balkon?",
+                "answer": "<p>Bei einem verglasten Balkon sind Paneelaufbau und Profiloberfläche entscheidend; nicht jede Situation passt zur selben Methode. Mit Maßen und Fotos oder einem Vor-Ort-Termin lässt sich die richtige Variante leichter bestimmen.</p>"
+            },
+            "fr": {
+                "question": "Quel type de pose convient à un balcon vitré ?",
+                "answer": "<p>Sur un balcon vitré, la structure des panneaux et la surface du profilé sont déterminantes ; toutes les situations ne conviennent pas à la même méthode. Avec des mesures et des photos, ou une visite sur place, le bon choix se détermine plus facilement.</p>"
+            },
+            "nl": {
+                "question": "Welke montagewijze past bij een glazen balkon?",
+                "answer": "<p>Bij een glazen balkon bepalen de opbouw van de panelen en het profieloppervlak de keuze; niet elke situatie past bij dezelfde methode. Met maten en foto’s, of een bezoek aan huis, is de juiste optie makkelijker te bepalen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Plise perde nasıl açılıp kapatılmalıdır?",
+                "answer": "<p>Perdeyi dengeli ve kontrollü hareketlerle kullanın, mekanizmaya ani kuvvet uygulamayın. Bir sıkışma hissederseniz zorlamayı bırakın; sorun sürerse destek talebi oluşturun.</p>"
+            },
+            "en": {
+                "question": "How should a pleated blind be opened and closed?",
+                "answer": "<p>Operate the blind with steady, controlled movements and do not apply sudden force to the mechanism. If you feel it catch, stop forcing it, and open a support request if the problem continues.</p>"
+            },
+            "de": {
+                "question": "Wie wird ein Plissee richtig geöffnet und geschlossen?",
+                "answer": "<p>Bedienen Sie das Plissee mit gleichmäßigen, kontrollierten Bewegungen und üben Sie keine ruckartige Kraft auf den Mechanismus aus. Klemmt es, hören Sie auf zu zwingen; besteht das Problem weiter, eröffnen Sie eine Supportanfrage.</p>"
+            },
+            "fr": {
+                "question": "Comment ouvrir et fermer correctement un store plissé ?",
+                "answer": "<p>Manœuvrez le store avec des mouvements réguliers et maîtrisés, sans à-coups sur le mécanisme. Si vous sentez un blocage, cessez de forcer ; si le problème persiste, ouvrez une demande d’assistance.</p>"
+            },
+            "nl": {
+                "question": "Hoe open en sluit ik een plisségordijn goed?",
+                "answer": "<p>Bedien het gordijn met rustige, beheerste bewegingen en zet geen plotselinge kracht op het mechanisme. Voelt u het haken, forceer dan niet; blijft het probleem bestaan, dien dan een supportverzoek in.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Ürünü temizlerken nelere dikkat etmeliyim?",
+                "answer": "<p>Temizlik yöntemi kumaş türüne göre değişir; ürünle birlikte verilen bakım talimatını izleyin. Sert kimyasallar ve aşındırıcı malzemelerden kaçının, profil yüzeylerini yumuşak bir bezle silin.</p>"
+            },
+            "en": {
+                "question": "What should I pay attention to when cleaning the product?",
+                "answer": "<p>The cleaning method depends on the fabric type, so follow the care instructions supplied with the product. Avoid harsh chemicals and abrasive materials, and wipe the profile surfaces with a soft cloth.</p>"
+            },
+            "de": {
+                "question": "Was muss ich beim Reinigen beachten?",
+                "answer": "<p>Die Reinigung hängt von der Stoffart ab; befolgen Sie die mitgelieferte Pflegeanleitung. Meiden Sie aggressive Chemikalien und scheuernde Materialien und wischen Sie die Profilflächen mit einem weichen Tuch ab.</p>"
+            },
+            "fr": {
+                "question": "À quoi faire attention lors du nettoyage ?",
+                "answer": "<p>Le nettoyage dépend du type de tissu ; suivez la notice d’entretien fournie avec le produit. Évitez les produits chimiques agressifs et les matériaux abrasifs, et essuyez les profilés avec un chiffon doux.</p>"
+            },
+            "nl": {
+                "question": "Waar let ik op bij het schoonmaken?",
+                "answer": "<p>De reiniging hangt af van het stoftype; volg de meegeleverde onderhoudsinstructies. Vermijd agressieve chemicaliën en schurende materialen en neem de profielen af met een zachte doek.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Mekanizma ile ilgili bir sorunda nasıl destek alırım?",
+                "answer": "<p>Sipariş numaranızı ve sorunu gösteren kısa bir video kaydını paylaşın; mekanizmayı zorlamayın. Sorun önce uzaktan incelenir, gerekirse parça değerlendirmesi ya da yerinde kontrol planlanır.</p>"
+            },
+            "en": {
+                "question": "How do I get support for a mechanism problem?",
+                "answer": "<p>Share your order number and a short video showing the problem, and do not force the mechanism. The problem is first reviewed remotely, and a parts assessment or an on-site check is arranged if needed.</p>"
+            },
+            "de": {
+                "question": "Wie erhalte ich Unterstützung bei einem Problem mit dem Mechanismus?",
+                "answer": "<p>Senden Sie Ihre Bestellnummer und ein kurzes Video, das das Problem zeigt, und wenden Sie keine Gewalt an. Das Problem wird zunächst aus der Ferne geprüft; bei Bedarf folgen eine Teilebewertung oder eine Kontrolle vor Ort.</p>"
+            },
+            "fr": {
+                "question": "Comment obtenir de l’aide en cas de problème de mécanisme ?",
+                "answer": "<p>Envoyez votre numéro de commande et une courte vidéo montrant le problème, sans forcer le mécanisme. Le problème est d’abord examiné à distance ; si nécessaire, une évaluation des pièces ou un contrôle sur place est organisé.</p>"
+            },
+            "nl": {
+                "question": "Hoe krijg ik hulp bij een probleem met het mechanisme?",
+                "answer": "<p>Stuur uw bestelnummer en een korte video van het probleem, en forceer het mechanisme niet. Het probleem wordt eerst op afstand bekeken; zo nodig volgt een beoordeling van onderdelen of een controle ter plaatse.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kullanım hatası nasıl değerlendirilir?",
+                "answer": "<p>Kullanım hatası kendiliğinden varsayılmaz. Fotoğraf, video, montaj bilgisi ve fiziksel bulgular birlikte incelenir; darbe, aşırı kuvvet ya da uygunsuz temizlik gibi etkenler ayrıca değerlendirilir.</p>"
+            },
+            "en": {
+                "question": "How is misuse assessed?",
+                "answer": "<p>Misuse is never simply assumed. Photos, video, installation details and physical findings are reviewed together, and causes such as impact, excessive force or unsuitable cleaning are assessed separately.</p>"
+            },
+            "de": {
+                "question": "Wie wird eine unsachgemäße Nutzung beurteilt?",
+                "answer": "<p>Eine unsachgemäße Nutzung wird nicht einfach unterstellt. Fotos, Videos, Montageangaben und der physische Befund werden gemeinsam geprüft; Ursachen wie Stoß, übermäßige Krafteinwirkung oder ungeeignete Reinigung werden gesondert bewertet.</p>"
+            },
+            "fr": {
+                "question": "Comment une mauvaise utilisation est-elle appréciée ?",
+                "answer": "<p>Une mauvaise utilisation n’est jamais présumée d’office. Photos, vidéo, informations de pose et constats matériels sont examinés ensemble, et des causes comme un choc, une force excessive ou un nettoyage inadapté sont évaluées séparément.</p>"
+            },
+            "nl": {
+                "question": "Hoe wordt oneigenlijk gebruik beoordeeld?",
+                "answer": "<p>Oneigenlijk gebruik wordt niet zomaar aangenomen. Foto’s, video, montagegegevens en fysieke bevindingen worden samen bekeken; oorzaken zoals een stoot, overmatige kracht of ongeschikte reiniging worden apart beoordeeld.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Satış sonrası destek talebi nasıl oluşturulur?",
+                "answer": "<p>Sipariş numaranızla birlikte sorunu kısaca yazın; fotoğraf veya video eklemek incelemeyi hızlandırır. Talep kaydedildikten sonra süreci yazılı olarak takip edebilirsiniz.</p>"
+            },
+            "en": {
+                "question": "How do I open an after-sales support request?",
+                "answer": "<p>Describe the issue briefly together with your order number; adding photos or a video speeds up the review. Once the request is recorded, you can follow the process in writing.</p>"
+            },
+            "de": {
+                "question": "Wie eröffne ich eine Supportanfrage nach dem Kauf?",
+                "answer": "<p>Beschreiben Sie das Anliegen kurz zusammen mit Ihrer Bestellnummer; Fotos oder ein Video beschleunigen die Prüfung. Ist die Anfrage erfasst, können Sie den Ablauf schriftlich nachverfolgen.</p>"
+            },
+            "fr": {
+                "question": "Comment ouvrir une demande d’assistance après-vente ?",
+                "answer": "<p>Décrivez brièvement le problème avec votre numéro de commande ; des photos ou une vidéo accélèrent l’examen. Une fois la demande enregistrée, vous pouvez suivre le déroulement par écrit.</p>"
+            },
+            "nl": {
+                "question": "Hoe dien ik een supportverzoek na aankoop in?",
+                "answer": "<p>Beschrijf het probleem kort samen met uw bestelnummer; foto’s of een video versnellen de beoordeling. Is het verzoek vastgelegd, dan kunt u het verloop schriftelijk volgen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "İndirim kuponunu nasıl kullanırım?",
+                "answer": "<p>Kupon kodunu sepet ya da ödeme ekranındaki ilgili alana girin. Geçerli bir kodda indirim toplam tutara yansır; siparişi onaylamadan önce yeni tutarı kontrol edin.</p>"
+            },
+            "en": {
+                "question": "How do I use a discount coupon?",
+                "answer": "<p>Enter the coupon code in the relevant field in the cart or the payment screen. With a valid code the discount is reflected in the total; check the new amount before you confirm the order.</p>"
+            },
+            "de": {
+                "question": "Wie löse ich einen Rabattgutschein ein?",
+                "answer": "<p>Geben Sie den Gutscheincode im entsprechenden Feld im Warenkorb oder auf der Zahlungsseite ein. Bei einem gültigen Code wird der Rabatt im Gesamtbetrag berücksichtigt; prüfen Sie den neuen Betrag, bevor Sie die Bestellung bestätigen.</p>"
+            },
+            "fr": {
+                "question": "Comment utiliser un coupon de réduction ?",
+                "answer": "<p>Saisissez le code du coupon dans le champ prévu du panier ou de l’écran de paiement. Avec un code valide, la réduction s’applique au total ; vérifiez le nouveau montant avant de confirmer la commande.</p>"
+            },
+            "nl": {
+                "question": "Hoe gebruik ik een kortingscode?",
+                "answer": "<p>Voer de code in bij het daarvoor bestemde veld in de winkelmand of op het betaalscherm. Met een geldige code wordt de korting in het totaal verwerkt; controleer het nieuwe bedrag voordat u de bestelling bevestigt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kuponlar hangi koşullarda geçerlidir?",
+                "answer": "<p>Her kuponun kapsamı farklıdır; geçerli ürünler, tarih aralığı ve varsa asgari sepet tutarı kampanya koşullarında yazar. Aksi belirtilmedikçe aynı siparişte birden fazla kupon birleştirilemez ve süresi dolan kupon yeniden kullanılamaz.</p>"
+            },
+            "en": {
+                "question": "Under what conditions are coupons valid?",
+                "answer": "<p>Each coupon has its own scope; the eligible products, the validity period and any minimum cart amount are stated in the campaign terms. Unless stated otherwise, several coupons cannot be combined in one order, and an expired coupon cannot be used again.</p>"
+            },
+            "de": {
+                "question": "Unter welchen Bedingungen sind Gutscheine gültig?",
+                "answer": "<p>Jeder Gutschein hat einen eigenen Geltungsbereich; gültige Produkte, Zeitraum und gegebenenfalls ein Mindestwarenwert stehen in den Aktionsbedingungen. Sofern nichts anderes angegeben ist, lassen sich mehrere Gutscheine in einer Bestellung nicht kombinieren, und ein abgelaufener Gutschein kann nicht erneut verwendet werden.</p>"
+            },
+            "fr": {
+                "question": "Dans quelles conditions les coupons sont-ils valables ?",
+                "answer": "<p>Chaque coupon a son propre périmètre ; les produits concernés, la période de validité et l’éventuel montant minimum du panier figurent dans les conditions de l’offre. Sauf mention contraire, plusieurs coupons ne se cumulent pas dans une même commande, et un coupon expiré ne peut plus servir.</p>"
+            },
+            "nl": {
+                "question": "Onder welke voorwaarden zijn kortingscodes geldig?",
+                "answer": "<p>Elke code heeft een eigen bereik; de geldige producten, de periode en een eventueel minimumbedrag staan in de actievoorwaarden. Tenzij anders vermeld, kunt u in één bestelling niet meerdere codes combineren, en een verlopen code kunt u niet opnieuw gebruiken.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Nasıl üye olabilirim?",
+                "answer": "<p>Üyelik formundaki zorunlu alanları doldurarak hesap oluşturabilirsiniz. E-posta adresinizi doğru yazın ve parolanızı başka platformlarda kullandığınız parolalardan farklı seçin.</p>"
+            },
+            "en": {
+                "question": "How can I sign up?",
+                "answer": "<p>You can create an account by filling in the required fields of the registration form. Enter your e-mail address correctly and choose a password different from those you use on other platforms.</p>"
+            },
+            "de": {
+                "question": "Wie kann ich mich registrieren?",
+                "answer": "<p>Sie legen ein Konto an, indem Sie die Pflichtfelder des Registrierungsformulars ausfüllen. Geben Sie Ihre E-Mail-Adresse korrekt ein und wählen Sie ein Passwort, das Sie nicht auf anderen Plattformen verwenden.</p>"
+            },
+            "fr": {
+                "question": "Comment créer un compte ?",
+                "answer": "<p>Vous créez un compte en remplissant les champs obligatoires du formulaire d’inscription. Saisissez correctement votre adresse e-mail et choisissez un mot de passe différent de ceux que vous utilisez ailleurs.</p>"
+            },
+            "nl": {
+                "question": "Hoe kan ik me registreren?",
+                "answer": "<p>U maakt een account aan door de verplichte velden van het registratieformulier in te vullen. Voer uw e-mailadres juist in en kies een wachtwoord dat u niet op andere platforms gebruikt.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Profil, adres ve fatura bilgilerimi nasıl güncellerim?",
+                "answer": "<p>Hesabınıza giriş yaptıktan sonra profil alanından iletişim, teslimat ve fatura bilgilerinizi düzenleyebilirsiniz. Verilmiş bir siparişteki değişiklikler ayrıca kontrol edilir.</p>"
+            },
+            "en": {
+                "question": "How do I update my profile, address and invoice details?",
+                "answer": "<p>After signing in, you can edit your contact, delivery and invoice details in the profile area. Changes to an order that has already been placed are checked separately.</p>"
+            },
+            "de": {
+                "question": "Wie aktualisiere ich Profil, Adresse und Rechnungsangaben?",
+                "answer": "<p>Nach der Anmeldung können Sie Kontakt-, Liefer- und Rechnungsangaben im Profilbereich bearbeiten. Änderungen an einer bereits aufgegebenen Bestellung werden gesondert geprüft.</p>"
+            },
+            "fr": {
+                "question": "Comment mettre à jour mon profil, mon adresse et mes informations de facturation ?",
+                "answer": "<p>Une fois connecté, vous modifiez vos coordonnées, votre adresse de livraison et vos informations de facturation dans l’espace profil. Les modifications d’une commande déjà passée sont contrôlées séparément.</p>"
+            },
+            "nl": {
+                "question": "Hoe werk ik mijn profiel, adres en factuurgegevens bij?",
+                "answer": "<p>Na het inloggen kunt u uw contact-, aflever- en factuurgegevens in het profielgedeelte aanpassen. Wijzigingen in een reeds geplaatste bestelling worden apart gecontroleerd.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Favorilerime eklediğim ürünleri nerede görürüm?",
+                "answer": "<p>Kaydettiğiniz ürünlere hesabınızdaki favoriler alanından ulaşırsınız. Favoriye eklemek sipariş oluşturmaz; ürünün seçenekleri ve stok durumu zamanla değişebilir.</p>"
+            },
+            "en": {
+                "question": "Where can I see the products I added to my favourites?",
+                "answer": "<p>You find your saved products in the favourites area of your account. Adding a favourite does not create an order, and a product’s options and availability can change over time.</p>"
+            },
+            "de": {
+                "question": "Wo sehe ich die Produkte, die ich zu den Favoriten hinzugefügt habe?",
+                "answer": "<p>Ihre gespeicherten Produkte finden Sie im Bereich „Favoriten“ Ihres Kontos. Das Hinzufügen zu den Favoriten löst keine Bestellung aus, und Optionen sowie Verfügbarkeit eines Produkts können sich mit der Zeit ändern.</p>"
+            },
+            "fr": {
+                "question": "Où voir les produits ajoutés à mes favoris ?",
+                "answer": "<p>Vous retrouvez vos produits enregistrés dans l’espace favoris de votre compte. Ajouter un favori ne crée pas de commande, et les options ou la disponibilité d’un produit peuvent évoluer.</p>"
+            },
+            "nl": {
+                "question": "Waar zie ik de producten die ik aan mijn favorieten heb toegevoegd?",
+                "answer": "<p>Uw opgeslagen producten vindt u in het favorietengedeelte van uw account. Een favoriet toevoegen plaatst geen bestelling, en de opties of beschikbaarheid van een product kunnen na verloop van tijd veranderen.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Bildirim ve ticari ileti tercihlerimi nasıl değiştiririm?",
+                "answer": "<p>Profil ayarlarındaki bildirim seçeneklerinden tercihlerinizi değiştirebilirsiniz. Sipariş sürecine ilişkin zorunlu bildirimler ile tanıtım iletileri farklı amaçlıdır; tanıtım iletilerini istediğiniz zaman durdurabilirsiniz.</p>"
+            },
+            "en": {
+                "question": "How do I change my notification and marketing message preferences?",
+                "answer": "<p>You can change your preferences in the notification options of your profile settings. Required order notifications and promotional messages serve different purposes, and you can stop promotional messages at any time.</p>"
+            },
+            "de": {
+                "question": "Wie ändere ich meine Benachrichtigungs- und Werbeeinstellungen?",
+                "answer": "<p>Ihre Einstellungen ändern Sie unter den Benachrichtigungsoptionen in den Profileinstellungen. Notwendige Bestellbenachrichtigungen und Werbenachrichten haben unterschiedliche Zwecke; Werbenachrichten können Sie jederzeit beenden.</p>"
+            },
+            "fr": {
+                "question": "Comment modifier mes préférences de notification et de messages commerciaux ?",
+                "answer": "<p>Vous modifiez vos préférences dans les options de notification des paramètres du profil. Les notifications indispensables au suivi de commande et les messages promotionnels ont des finalités différentes ; vous pouvez arrêter les messages promotionnels à tout moment.</p>"
+            },
+            "nl": {
+                "question": "Hoe wijzig ik mijn voorkeuren voor meldingen en reclameberichten?",
+                "answer": "<p>U wijzigt uw voorkeuren bij de meldingsopties in uw profielinstellingen. Noodzakelijke bestelmeldingen en reclameberichten dienen verschillende doelen; reclameberichten kunt u op elk moment stopzetten.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Şifremi unutursam ne yapmalıyım?",
+                "answer": "<p>Giriş ekranındaki şifre yenileme bağlantısını kullanın; talimatlar kayıtlı e-posta adresinize gönderilir. Güvenlik nedeniyle parolanızı kimseyle, destek ekibiyle de paylaşmayın.</p>"
+            },
+            "en": {
+                "question": "What should I do if I forget my password?",
+                "answer": "<p>Use the password reset link on the sign-in screen, and the instructions are sent to your registered e-mail address. For security reasons, do not share your password with anyone, including support.</p>"
+            },
+            "de": {
+                "question": "Was tun, wenn ich mein Passwort vergessen habe?",
+                "answer": "<p>Nutzen Sie den Link zum Zurücksetzen auf der Anmeldeseite; die Anleitung wird an Ihre hinterlegte E-Mail-Adresse gesendet. Aus Sicherheitsgründen geben Sie Ihr Passwort an niemanden weiter, auch nicht an den Support.</p>"
+            },
+            "fr": {
+                "question": "Que faire si j’ai oublié mon mot de passe ?",
+                "answer": "<p>Utilisez le lien de réinitialisation de l’écran de connexion ; les instructions sont envoyées à votre adresse e-mail enregistrée. Par sécurité, ne communiquez votre mot de passe à personne, pas même à l’assistance.</p>"
+            },
+            "nl": {
+                "question": "Wat moet ik doen als ik mijn wachtwoord vergeet?",
+                "answer": "<p>Gebruik de herstellink op het inlogscherm; de instructies worden naar uw geregistreerde e-mailadres gestuurd. Deel uw wachtwoord om veiligheidsredenen met niemand, ook niet met de support.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Kişisel verilerim nasıl korunuyor, KVKK kapsamındaki haklarımı nasıl kullanırım?",
+                "answer": "<p>Kişisel veriler yalnızca ilgili işlem amacıyla sınırlı biçimde işlenir ve teknik ile idari güvenlik önlemleri uygulanır. KVKK kapsamındaki taleplerinizi yazılı olarak iletebilirsiniz; ayrıntılar aydınlatma metni ve gizlilik politikası sayfalarındadır.</p>"
+            },
+            "en": {
+                "question": "How is my personal data protected, and how do I exercise my rights under data protection law?",
+                "answer": "<p>Personal data is processed only to the extent needed for the relevant purpose, and technical and organisational security measures are applied. You can send your data protection requests in writing; the details are in the privacy notice and the privacy policy pages.</p>"
+            },
+            "de": {
+                "question": "Wie werden meine personenbezogenen Daten geschützt, und wie übe ich meine Datenschutzrechte aus?",
+                "answer": "<p>Personenbezogene Daten werden nur im für den jeweiligen Zweck nötigen Umfang verarbeitet, und es gelten technische und organisatorische Sicherheitsmaßnahmen. Ihre Anfragen zum Datenschutz können Sie schriftlich einreichen; Einzelheiten stehen in den Seiten zu Datenschutzhinweis und Datenschutzerklärung.</p>"
+            },
+            "fr": {
+                "question": "Comment mes données personnelles sont-elles protégées, et comment exercer mes droits ?",
+                "answer": "<p>Les données personnelles ne sont traitées que dans la mesure nécessaire à la finalité concernée, et des mesures de sécurité techniques et organisationnelles s’appliquent. Vous pouvez adresser vos demandes relatives à vos données par écrit ; les détails figurent dans l’avis de confidentialité et la politique de confidentialité.</p>"
+            },
+            "nl": {
+                "question": "Hoe worden mijn persoonsgegevens beschermd, en hoe oefen ik mijn privacyrechten uit?",
+                "answer": "<p>Persoonsgegevens worden alleen verwerkt voor zover dat voor het betreffende doel nodig is, en er gelden technische en organisatorische beveiligingsmaatregelen. U kunt uw verzoeken over uw gegevens schriftelijk indienen; de details staan op de pagina’s met de privacyverklaring en het privacybeleid.</p>"
+            }
+        },
+        {
+            "tr": {
+                "question": "Çerez tercihlerimi nasıl yönetirim?",
+                "answer": "<p>Çerez tercih panelinden zorunlu olmayan kategorileri açabilir ya da kapatabilirsiniz. Zorunlu çerezler sitenin temel işlevleri için gerekir; analiz ve reklam çerezleri ayrı tercihlerle yönetilir.</p>"
+            },
+            "en": {
+                "question": "How do I manage my cookie preferences?",
+                "answer": "<p>In the cookie preferences panel you can switch non-essential categories on or off. Essential cookies are needed for the basic functions of the site, while analytics and advertising cookies are managed with separate preferences.</p>"
+            },
+            "de": {
+                "question": "Wie verwalte ich meine Cookie-Einstellungen?",
+                "answer": "<p>Im Cookie-Einstellungsfenster können Sie nicht notwendige Kategorien ein- oder ausschalten. Notwendige Cookies sind für die Grundfunktionen der Website erforderlich; Analyse- und Werbe-Cookies verwalten Sie über getrennte Einstellungen.</p>"
+            },
+            "fr": {
+                "question": "Comment gérer mes préférences en matière de cookies ?",
+                "answer": "<p>Dans le panneau des préférences, vous pouvez activer ou désactiver les catégories non essentielles. Les cookies essentiels sont nécessaires aux fonctions de base du site, tandis que les cookies d’analyse et de publicité se gèrent par des choix distincts.</p>"
+            },
+            "nl": {
+                "question": "Hoe beheer ik mijn cookievoorkeuren?",
+                "answer": "<p>In het cookievoorkeurenvenster kunt u niet-essentiële categorieën in- of uitschakelen. Essentiële cookies zijn nodig voor de basisfuncties van de site, terwijl analyse- en advertentiecookies met aparte keuzes worden beheerd.</p>"
+            }
+        }
+    ]
+}

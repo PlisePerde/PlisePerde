@@ -1,0 +1,55 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'order_summary' => 'Order summary',
+    'not_an_invoice' => 'This document is not an invoice.',
+    'production_sheet' => 'Production sheet',
+    'number' => 'Order no.',
+    'product' => 'Product',
+    'size' => 'Size',
+    'quantity' => 'Qty',
+    'amount' => 'Amount',
+    'total' => 'Total',
+    'due' => 'Due',
+    'picking_list' => 'Picking list',
+    'shipping_label' => 'Shipping label',
+    'recipient' => 'Recipient',
+    'carrier' => 'Carrier',
+    'consolidated_picking_list' => 'Consolidated Picking List',
+    'printed_at' => 'Printed at',
+    'order_count' => 'Number of orders',
+    'orders_column' => 'Orders',
+    'units' => [
+        'mm' => 'mm',
+        'mm2' => 'mm²',
+        'piece' => 'pcs',
+    ],
+    'warranty_certificate' => 'Warranty certificate',
+    'delivered_on' => 'Delivery date',
+    'component' => 'Component',
+    'warranty_period' => 'Warranty period',
+    'valid_until' => 'Valid until',
+    'months' => 'months',
+    'warranty_legal_note' => 'This certificate does not limit the consumer\'s statutory rights or the seller\'s liability for defects.',
+    'warranty_qr_hint' => 'Scan the QR code to open a service request.',
+    'components' => [
+        'motor' => 'Motor',
+        'mechanism' => 'Mechanism',
+        'fabric' => 'Fabric',
+        'profile' => 'Rail',
+    ],
+    'delivery_receipt' => [
+        'signature' => 'Customer signature',
+        'title' => 'Delivery Receipt',
+        'confirmed_at' => 'Confirmed at',
+        'checklist' => 'Checklist',
+        'not_applicable' => 'Not applicable: :reason',
+        'checked' => 'Checked',
+        'method' => [
+            'sms_code' => 'Confirmed by the customer with an SMS code',
+            'on_screen_signature' => 'Confirmed by the customer on screen',
+        ],
+    ],
+];

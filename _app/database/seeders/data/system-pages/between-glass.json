@@ -1,0 +1,545 @@
+{
+ "kind": "system",
+ "locales": {
+  "tr": {
+   "title": "Çift Cam Arası Plise Perde",
+   "slug": "cift-cam-arasi-plise-perde",
+   "summary": "İki cam arasına entegre edilen, tozdan ve temizlikten bağımsız hijyenik sistem. Manyetik veya motorlu kontrol.",
+   "meta_title": "Çift Cam Arası Plise Perde | Hijyenik Cam İçi",
+   "meta_description": "Çift cam arası plise perde: ısıcam içine entegre, tozlanmayan ve temizlik gerektirmeyen hijyenik sistem. Manyetik veya motorlu kontrol seçenekleri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Öne Çıkan Özellikler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Tam Hijyen: Cam içinde korunan kumaş tozlanmaz; hastane ve klinik standartlarına uygundur.",
+      "Temizlik Gerektirmez: Dış ortamla teması olmayan sistem ömür boyu bakım istemez.",
+      "Manyetik/Motorlu Kontrol: Cam üstü manyetik sürgü veya uzaktan kumandalı mekanizma seçenekleri.",
+      "Darbe Koruması: Çocuk, evcil hayvan ve yoğun kullanım alanlarında deformasyon riski yoktur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çift Cam Arası Plise Perde Sistemi Nedir?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Çift cam arası plise perde, plise kumaşın iki cam katmanı arasındaki boşluğa. Ünitenin içine — entegre edildiği sistemdir. Perde dış ortamla temas etmediği için tozlanmaz, kirlenmez ve el değmez; bu da onu hijyenin kritik olduğu mekanlarda eşsiz kılar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nasıl Çalışır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş, cam ünitesi (ısıcam) içindeki ray düzeneğinde hareket eder. Kontrol dışarıdan sağlanır: cam yüzeyinde kayan <strong>manyetik sürgü</strong>, kenarda konumlanan <strong>döner düğme/kordon</strong> veya tamamen <strong>motorlu/uzaktan kumandalı</strong> mekanizma. Sistem cam üretimi aşamasında üniteye gömülür veya mevcut ısıcam, plise entegreli yeni üniteyle değiştirilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantajları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Sıfır temizlik:</strong> Perde cam içinde olduğu için toz ve kir tutmaz; ömür boyu temizlik gerektirmez.",
+      "<strong>Maksimum hijyen:</strong> Hastane, klinik, mutfak ve çocuk odaları için idealdir.",
+      "<strong>Darbe koruması:</strong> Kumaş cam arkasında korunur; çarpma, çekilme ve evcil hayvan riski yoktur.",
+      "<strong>Isıcam performansı:</strong> Ünite yapısı korunduğu için yalıtım özellikleri sürer."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İdeal Kullanım Alanları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hastane, klinik ve muayenehaneler",
+      "Mutfak ve yemek alanları",
+      "Çocuk ve bebek odaları",
+      "Ofis ve toplantı odası camları",
+      "Evcil hayvanlı evler"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj Bilgisi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sistem ısıcam ünitesine gömülü üretilir; mevcut pencerelerde cam ünitesi yenisiyle değiştirilerek uygulanır. Cam ölçüsü ve ısıcam kalınlığı bazında üretim yapılır; yerinde keşif öneriyoruz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Mevcut pencereme çift cam arası plise takılabilir mi?",
+       "answer": "<p>Evet. Mevcut ısıcam ünitesi sökülür ve yerine plise entegreli yeni ünite takılır. Doğrama (PVC/alüminyum) değişmeden cam değişimiyle uygulanır.</p>"
+      },
+      {
+       "question": "Cam içindeki perde nasıl açılıp kapanıyor?",
+       "answer": "<p>Üç yöntem vardır: cam üzerinde kayan manyetik sürgü, kenar döner düğmesi veya motorlu uzaktan kumanda. Hepsi camı delmeden çalışır.</p>"
+      },
+      {
+       "question": "Perde bozulursa cama ulaşmak gerekir mi?",
+       "answer": "<p>Sistem sızdırmaz ünitededir; mekanizma ve kumaş endüstriyel dayanıklılıktadır. Arıza durumunda ünite servisimize gelir, yerinde müdahale gerekmez.</p>"
+      },
+      {
+       "question": "Isıcam yalıtımını bozar mı?",
+       "answer": "<p>Hayır. Ünite sızdırmazlık ve argon dolgu özelliklerini korur; hatta plise katmanı ek ısı bariyeri oluşturur.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Between-Glass Pleated Blind",
+   "slug": "between-glass-pleated-blind",
+   "summary": "Hygienic system integrated between two glass panes, independent of dust and cleaning. Magnetic or motorised control.",
+   "meta_title": "Between-Glass Pleated Blind | Hygienic In-Glass",
+   "meta_description": "Between-glass pleated blind: hygienic system integrated inside insulating glass, dust-free and requiring no cleaning. Magnetic or motorised control options.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Full Hygiene: Fabric protected inside glass does not collect dust; suitable for hospital and clinic standards.",
+      "Requires No Cleaning: System with no contact with the external environment requires no maintenance for life.",
+      "Magnetic/Motorised Control: Glass-top magnetic slider or remote-controlled mechanism options.",
+      "Impact Protection: No deformation risk in child, pet and heavy-use areas."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Is the Between-Glass Pleated Blind System?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The between-glass pleated blind is a system where the pleated fabric is integrated into the space between two glass panes — inside the unit. Since the blind does not contact the external environment, it does not collect dust, does not get dirty and is not touched; this makes it unique in places where hygiene is critical.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Does It Work?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The fabric moves in the rail assembly inside the glass unit (insulating glass). Control is provided from outside: the <strong>magnetic slider</strong> sliding on the glass surface, the <strong>rotary knob/cord</strong> positioned at the edge or the completely <strong>motorised/remote-controlled</strong> mechanism. The system is embedded in the unit at the glass production stage or the existing insulating glass is replaced with a new pleated-integrated unit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Zero cleaning:</strong> Since the blind is inside the glass, it does not collect dust and dirt; requires no cleaning for life.",
+      "<strong>Maximum hygiene:</strong> Ideal for hospitals, clinics, kitchens and children's rooms.",
+      "<strong>Impact protection:</strong> The fabric is protected behind the glass; no risk of bumping, pulling or pets.",
+      "<strong>Insulating glass performance:</strong> Since the unit structure is preserved, insulation properties continue."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideal Use Areas"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hospitals, clinics and surgeries",
+      "Kitchens and dining areas",
+      "Children's and baby rooms",
+      "Office and meeting room glazing",
+      "Homes with pets"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Information"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The system is produced embedded in the insulated glass unit; it is applied by replacing the glass unit in existing windows. Production is based on glass measurements and insulating glass thickness; we recommend an on-site survey.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Can between-glass pleated be installed on my existing window?",
+       "answer": "<p>Yes. The existing insulating glass unit is removed and replaced with a new pleated-integrated unit. It is applied with glass replacement without changing the frame (PVC/aluminium).</p>"
+      },
+      {
+       "question": "How does the blind inside the glass open and close?",
+       "answer": "<p>There are three methods: magnetic slider sliding on the glass, edge rotary knob or motorised remote control. All work without drilling the glass.</p>"
+      },
+      {
+       "question": "If the blind breaks, is it necessary to reach the glass?",
+       "answer": "<p>The system is in a sealed unit; the mechanism and fabric are of industrial durability. In case of malfunction, the unit comes to our service, no on-site intervention is needed.</p>"
+      },
+      {
+       "question": "Does it spoil the insulating glass insulation?",
+       "answer": "<p>No. The unit preserves its sealing and argon filling properties; in fact, the pleated layer creates an additional heat barrier.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Zwischenverglasungsplissee",
+   "slug": "zwischenverglasungsplissee",
+   "summary": "Hygienisches System, zwischen zwei Scheiben integriert, unabhängig von Staub und Reinigung. Magnetische oder motorisierte Steuerung.",
+   "meta_title": "Zwischenverglasungsplissee | Hygienisch im Glas",
+   "meta_description": "Zwischenverglasungsplissee: hygienisches System in Isolierglas integriert, staubfrei und reinigungsfrei. Magnetische oder motorisierte Steuerungsoptionen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hauptmerkmale"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Volle Hygiene: Im Glas geschützter Stoff zieht keinen Staub an; für Krankenhaus- und Klinikstandards geeignet.",
+      "Keine Reinigung nötig: System ohne Kontakt zur Außenumgebung erfordert lebenslang keine Wartung.",
+      "Magnet-/Motorsteuerung: Glas-Magnetgleiter oder ferngesteuerte Mechanismus-Optionen.",
+      "Stoßschutz: Kein Verformungsrisiko in Kinder-, Haustier- und stark frequentierten Bereichen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was ist das Plissee-System zwischen den Scheiben?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee zwischen den Scheiben ist ein System, bei dem der Plissee-Stoff in den Raum zwischen zwei Glasscheiben — in die Einheit — integriert ist. Da das Plissee nicht mit der Außenumgebung in Kontakt kommt, zieht es keinen Staub an, verschmutzt nicht und wird nicht berührt; das macht es in Bereichen, in denen Hygiene entscheidend ist, einzigartig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie funktioniert es?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Stoff bewegt sich in der Schienenkonstruktion innerhalb der Glasscheibe (Isolierglas). Die Steuerung erfolgt von außen: der <strong>Magnetgleiter</strong>, der auf der Glasoberfläche gleitet, der <strong>Drehknopf/die Schnur</strong> am Rand oder der vollständig <strong>motorisierte/fernbedienbare</strong> Mechanismus. Das System wird in der Glasproduktionsphase in die Einheit eingebettet oder das bestehende Isolierglas wird durch eine neue plissee-integrierte Einheit ersetzt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Null Reinigung:</strong> Da das Plissee im Glas ist, zieht es keinen Staub und Schmutz an; es erfordert lebenslang keine Reinigung.",
+      "<strong>Maximale Hygiene:</strong> Ideal für Krankenhäuser, Kliniken, Küchen und Kinderzimmer.",
+      "<strong>Stoßschutz:</strong> Der Stoff ist hinter dem Glas geschützt; es gibt kein Risiko von Anstoßen, Ziehen oder Haustieren.",
+      "<strong>Isolierglas-Leistung:</strong> Da die Einheitenstruktur erhalten bleibt, bleiben die Dämmungseigenschaften bestehen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale Einsatzbereiche"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Krankenhäuser, Kliniken und Praxen",
+      "Küchen und Essbereiche",
+      "Kinder- und Babyzimmer",
+      "Büro- und Besprechungszimmerverglasungen",
+      "Haushalte mit Haustieren"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montageinformationen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das System wird in das Isolierglas eingebaut; bei vorhandenen Fenstern erfolgt der Einbau durch den Austausch der Glaseinheit. Die Fertigung erfolgt nach Glasmaß und Isolierglasstärke; wir empfehlen eine Vor-Ort-Aufmaßaufnahme.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufig gestellte Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kann Plissee zwischen den Scheiben an meinem bestehenden Fenster angebracht werden?",
+       "answer": "<p>Ja. Die bestehende Isolierglasscheibe wird entfernt und durch eine neue plissee-integrierte Einheit ersetzt. Es wird durch Glastausch angewendet, ohne den Rahmen (PVC/Aluminium) zu ändern.</p>"
+      },
+      {
+       "question": "Wie öffnet und schließt sich das Plissee im Glas?",
+       "answer": "<p>Es gibt drei Methoden: Magnetgleiter auf dem Glas, Drehknopf am Rand oder motorisierte Fernbedienung. Alle funktionieren ohne Bohren des Glases.</p>"
+      },
+      {
+       "question": "Muss bei einem Defekt das Glas erreicht werden?",
+       "answer": "<p>Das System ist in einer abgedichteten Einheit; Mechanismus und Stoff sind von industrieller Haltbarkeit. Bei Fehlfunktion kommt die Einheit zu unserem Service, kein Vor-Ort-Einsatz nötig.</p>"
+      },
+      {
+       "question": "Beeinträchtigt es die Dämmung des Isolierglases?",
+       "answer": "<p>Nein. Die Einheit bewahrt ihre Abdichteigenschaften und Argonfüllung; die Plissee-Schicht bildet sogar eine zusätzliche Wärmebarriere.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Tussenbeglazing-plisségordijn",
+   "slug": "tussenbeglazing-plissegordijn",
+   "summary": "Hygiënisch systeem geïntegreerd tussen twee ruiten, onafhankelijk van stof en reiniging. Magnetische of gemotoriseerde bediening.",
+   "meta_title": "Tussenbeglazing-plisségordijn | Hygiënisch in glas",
+   "meta_description": "Tussenbeglazing-plissé: hygiënisch systeem in isolatieglas geïntegreerd, stofvrij en reinigingsvrij. Magnetische of gemotoriseerde bedieningsopties.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Belangrijkste kenmerken"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Volledige hygiëne: In glas beschermde stof trekt geen stof aan; geschikt voor ziekenhuis- en kliniekstandaarden.",
+      "Geen reiniging nodig: Systeem zonder contact met de buitenomgeving vereist levenslang geen onderhoud.",
+      "Magnetische/motorische bediening: Glas-magnetische schuif of afstandsbediening-mechanisme-opties.",
+      "Stootbescherming: Geen vervormingsrisico in kinder-, huisdier- en intensiefgebruikte ruimtes."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat is het plissé-systeem tussen de ruiten?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het plissé tussen de ruiten is een systeem waarbij de plissé-stof in de ruimte tussen twee glasplaten — in de unit — is geïntegreerd. Omdat het gordijn niet in contact komt met de buitenomgeving, trekt het geen stof aan, vervuilt niet en wordt niet aangeraakt; dat maakt het uniek op plaatsen waar hygiëne cruciaal is.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe werkt het?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De stof beweegt in de railconstructie binnen de glasunit (isolatieglas). De bediening gebeurt van buitenaf: de <strong>magnetische schuif</strong> die op het glasoppervlak glijdt, de <strong>draaiknop/draad</strong> aan de rand of het volledig <strong>gemotoriseerde/afstandsbediening</strong>-mechanisme. Het systeem wordt in de glasproductiefase in de unit ingebed of het bestaande isolatieglas wordt vervangen door een nieuwe plissé-geïntegreerde unit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Nul reiniging:</strong> Omdat het gordijn in het glas is, trekt het geen stof en vuil aan; het vereist levenslang geen reiniging.",
+      "<strong>Maximale hygiëne:</strong> Ideaal voor ziekenhuizen, klinieken, keukens en.kinderenkamers.",
+      "<strong>Stootbescherming:</strong> De stof is achter het glas beschermd; er is geen risico op stoten, trekken of huisdieren.",
+      "<strong>Isolatieglas-prestaties:</strong> Omdat de unitstructuur behouden blijft, blijven de isolatie-eigenschappen bestaan."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ideale gebruiksgebieden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Ziekenhuizen, klinieken en praktijken",
+      "Keukens en eethoeken",
+      "Kinder- en babykamers",
+      "Kantoor- en vergaderruimtes",
+      "Huishoudens met huisdieren"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage-informatie"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het systeem wordt in de isolerende glasunit geproduceerd; bij bestaande ramen wordt het toegepast door de glasunit te vervangen. Productie op basis van glasmaat en dikte van het isolatieglas; we raden een inmeetbeurt ter plaatse aan.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kan plissé tussen de ruiten op mijn bestaande raam worden gemonteerd?",
+       "answer": "<p>Ja. De bestaande isolatieglasunit wordt verwijderd en vervangen door een nieuwe plissé-geïntegreerde unit. Het wordt toegepast door glasvervanging zonder het frame (PVC/aluminium) te veranderen.</p>"
+      },
+      {
+       "question": "Hoe opent en sluit het gordijn in het glas zich?",
+       "answer": "<p>Er zijn drie methoden: magnetische schuif op het glas, rand-draaiknop of gemotoriseerde afstandsbediening. Alle werken zonder het glas te boren.</p>"
+      },
+      {
+       "question": "Moet bij een defect het glas worden bereikt?",
+       "answer": "<p>Het systeem is in een afgesloten unit; het mechanisme en de stof zijn van industriële duurzaamheid. Bij storing komt de unit naar onze service, geen ter plaatse ingrijpen nodig.</p>"
+      },
+      {
+       "question": "Bederft het de isolatie van het isolatieglas?",
+       "answer": "<p>Nee. De unit behoudt zijn afdichtingseigenschappen en argonvulling; de plissé-laag vormt zelfs een extra warmtebarrière.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé entre vitrages",
+   "slug": "store-plisse-entre-vitrages",
+   "summary": "Système hygiénique intégré entre deux vitrages, indépendant de la poussière et du nettoyage. Contrôle magnétique ou motorisé.",
+   "meta_title": "Store plissé entre vitrages | Hygiénique dans le vitrage",
+   "meta_description": "Store plissé entre vitrages : système hygiénique intégré dans le vitrage isolant, sans poussière ni nettoyage. Options de contrôle magnétique ou motorisé.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Caractéristiques principales"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hygiène totale: Tissu protégé dans le verre n'attire pas la poussière ; convient aux normes hospitalières et cliniques.",
+      "Aucun nettoyage requis: Système sans contact avec l'extérieur ne nécessite aucun entretien à vie.",
+      "Contrôle magnétique/motorisé: Options curseur magnétique sur verre ou mécanisme télécommandé.",
+      "Protection contre les chocs: Aucun risque de déformation dans les zones enfants, animaux et forte utilisation."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qu'est-ce que le système de store plissé entre les vitres ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé entre les vitres est un système où le tissu plissé est intégré dans l'espace entre deux vitres — à l'intérieur de l'unité. Comme le store ne touche pas l'environnement extérieur, il n'attire pas la poussière, ne se salit pas et n'est pas touché ; cela le rend unique dans les lieux où l'hygiène est critique.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment ça marche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu se déplace dans l'ensemble du rail à l'intérieur du vitrage (verre isolant). Le contrôle se fait de l'extérieur : le <strong>curseur magnétique</strong> glissant sur la surface vitrée, le <strong>bouton rotatif/cordon</strong> positionné au bord ou le mécanisme entièrement <strong>motorisé/télécommandé</strong>. Le système est intégré à l'unité au stade de production du verre ou le vitrage isolant existant est remplacé par une nouvelle unité intégrée au plissé.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Avantages"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Zéro nettoyage :</strong> Comme le store est dans le verre, il n'attire ni poussière ni saleté ; il ne nécessite aucun nettoyage à vie.",
+      "<strong>Hygiène maximale :</strong> Idéal pour hôpitaux, cliniques, cuisines et chambres d'enfants.",
+      "<strong>Protection contre les chocs :</strong> Le tissu est protégé derrière le verre ; aucun risque de heurt, de traction ou d'animaux.",
+      "<strong>Performance du vitrage isolant :</strong> Comme la structure de l'unité est préservée, les propriétés d'isolation perdurent."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Domaines d'utilisation idéaux"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hôpitaux, cliniques et cabinets médicaux",
+      "Cuisines et salles à manger",
+      "Chambres d'enfants et de bébé",
+      "Vitrages de bureaux et de salles de réunion",
+      "Foyers avec animaux"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Informations de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le système est fabriqué intégré dans le vitrage isolant ; il s'applique en remplaçant le vitrage dans les fenêtres existantes. La fabrication suit la mesure du vitrage et l'épaisseur du vitrage isolant ; nous recommandons une visite technique sur place.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Peut-on installer le plissé entre les vitres sur ma fenêtre existante ?",
+       "answer": "<p>Oui. L'unité de vitrage isolant existante est retirée et remplacée par une nouvelle unité intégrée au plissé. Elle s'applique par remplacement du verre sans changer le cadre (PVC/aluminium).</p>"
+      },
+      {
+       "question": "Comment le store dans le verre s'ouvre-t-il et se ferme-t-il ?",
+       "answer": "<p>Il y a trois méthodes : curseur magnétique glissant sur le verre, bouton rotatif au bord ou télécommande motorisée. Toutes fonctionnent sans percer le verre.</p>"
+      },
+      {
+       "question": "En cas de panne, faut-il accéder au verre ?",
+       "answer": "<p>Le système est dans une unité scellée ; le mécanisme et le tissu sont de durabilité industrielle. En cas de dysfonctionnement, l'unité vient chez notre service, aucune intervention sur place n'est nécessaire.</p>"
+      },
+      {
+       "question": "Gâte-t-il l'isolation du vitrage isolant ?",
+       "answer": "<p>Non. L'unité préserve ses propriétés d'étanchéité et de remplissage argon ; la couche plissée crée même une barrière thermique supplémentaire.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Prefabrik Ev Plise Perde",
+   "slug": "prefabrik-ev-plise-perde",
+   "summary": "Prefabrik ve konteyner evlerde ince duvara vida atmadan, cam kanadına delmeden takılan ve yer kaplamayan plise perde.",
+   "meta_title": "Prefabrik Ev Plise Perde | Delmeden Montaj",
+   "meta_description": "Prefabrik ev, bungalov ve konteyner camlarında duvara vida atmadan takılan, yer kaplamayan ve gerektiğinde sökülüp taşınabilen plise perde.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Prefabrik Evde Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Prefabrik evlerin ve bungalovların duvarları ince panelden oluşur. Bu duvarlara korniş ya da ray için vida atmak istenmez; ayrıca taşınabilir bir yapıda duvara dokunmayan çözüm daha makuldür.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Konteyner ev ve bungalovda iç hacim sınırlı olduğundan her santim değerlidir. Duvardan öne çıkan korniş ya da kalın bir perde küçük odayı daha da daraltır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde <strong>klemmfix</strong> ile cam kanadına delmeden takılır ve duvara dokunmaz. Cam düzleminde kaldığı için korniş gerektirmez, küçük iç mekânda temiz bir görünüm bırakır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Prefabrik Ev İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Isı Konforu İçin Petek Dokulu Kumaş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Petek dokulu kumaş cam ile oda arasında hava katmanı oluşturur ve yalıtıma yardımcı olur. Güneşi doğrudan alan pencerelerde yazın yarı karartma ya da daha yoğun bir kumaş seçilebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Küçük Pencerelerde Işık ve Mahremiyet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pencere sayısı az olan modüler yapıda top-down model alt kısmı kapalı tutup üstten gün ışığı alır. Bahçeye ya da yan parsele bakan pencerede üst kısım açık kalırsa gökyüzü görünür, alt kısım kapalı olduğu için içerisi dışarıdan seçilmez. Yatak bölümünde tam karartma kumaş kullanılabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Taşınabilir Yapılar İçin Mekanizma"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kablosuz, yay gergili sistemde sarkan ip yoktur; dar iç mekânda çocuk ve engelli güvenliği için de pratiktir. Taşıma öncesinde perdeyi sökmek en güvenli yoldur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Prefabrik Ev Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde ölçüsü cam kanadından alınır, duvar ölçüsü gerekmez. Yapıyı taşımanız gerekirse perde de delmeden takıldığı için kolayca çıkarılır. Ölçü rehberimiz adım adım nasıl ölçüleceğini gösterir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Şantiye ofisi ya da geçici konut gibi çok birimli kullanımlarda toplu sipariş için satış ekibimize ulaşabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Prefabrik evin ince duvarına zarar verir mi?",
+       "answer": "<p>Hayır. Klemmfix ile cam kanadına delmeden takılır; panele vida gerekmez.</p>"
+      },
+      {
+       "question": "Küçük bungalov odalarında yer kaplar mı?",
+       "answer": "<p>Cam düzleminde kaldığı için korniş hacmi gerektirmez.</p>"
+      },
+      {
+       "question": "Prefabrik evde yalıtıma katkısı olur mu?",
+       "answer": "<p>Petek dokulu kumaş cam ile oda arasında hava katmanı oluşturur ve yalıtıma yardımcı olur.</p>"
+      },
+      {
+       "question": "Taşınırken perdeyi de götürebilir miyim?",
+       "answer": "<p>Delmeden takıldığı için sökebilirsiniz. Yeni camın ölçüsü uygunsa başka yere takmak mümkündür.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Prefab House",
+   "slug": "pleated-blind-for-prefab-house",
+   "summary": "A pleated blind for prefab and container homes that mounts on the sash without drilling thin walls and takes up no space.",
+   "meta_title": "Pleated Blind for Prefab House | No-Drill Installation",
+   "meta_description": "A pleated blind for prefab, bungalow and container home windows that mounts without screws in the wall, takes up no space and can be removed and moved.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Prefab House?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The walls of prefab homes and bungalows are made of thin panels. You do not want to put screws into these walls for a cornice or track; in a portable structure, a solution that does not touch the wall also makes more sense.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In container homes and bungalows, the interior volume is limited, so every centimeter counts. A cornice that sticks out from the wall or a thick curtain makes a small room feel even smaller.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind mounts on the window sash with <strong>clip-fix</strong> without drilling and does not touch the wall. Because it stays in the plane of the glass, it needs no cornice and leaves a clean look in a small interior.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Prefab House?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Honeycomb-Textured Fabric for Thermal Comfort"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honeycomb-textured fabric creates an air layer between the glass and the room and helps with insulation. On windows that take the sun directly, room-darkening or a denser fabric can be chosen for summer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Light and Privacy in Small Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a modular building with few windows, a top-down model keeps the lower part closed and takes daylight from the top. On a window facing the garden or the neighboring plot, if the upper part stays open you can see the sky, and because the lower part is closed, the inside cannot be seen from outside. In the sleeping area, blackout fabric can be used.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "A Mechanism for Portable Structures"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The cordless, spring-tensioned system has no hanging cord; in a tight interior, it is also practical for the safety of children and people with disabilities. Taking the blind down before moving is the safest way.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Prefab House Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The blind measurement is taken from the window sash; no wall measurement is needed. If you need to move the structure, the blind is easy to remove too, since it mounts without drilling. Our measuring guide shows step by step how to measure.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For multi-unit uses such as a site office or temporary housing, you can reach our sales team for a bulk order.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Will it damage the thin wall of a prefab house?",
+       "answer": "<p>No. It mounts on the window sash with clip-fix, without drilling; no screws are needed in the panel.</p>"
+      },
+      {
+       "question": "Does it take up space in small bungalow rooms?",
+       "answer": "<p>Because it stays in the plane of the glass, it does not need the volume of a cornice.</p>"
+      },
+      {
+       "question": "Does it help with insulation in a prefab house?",
+       "answer": "<p>Honeycomb-textured fabric creates an air layer between the glass and the room and helps with insulation.</p>"
+      },
+      {
+       "question": "Can I take the blind with me when I move?",
+       "answer": "<p>Because it mounts without drilling, you can remove it. If the size of the new window fits, it can be mounted elsewhere.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Fertighaus",
+   "slug": "plissee-fuer-fertighaus",
+   "summary": "In Fertighäusern und Containerhäusern wird das Plissee ohne Schrauben in dünnen Wänden am Fensterflügel befestigt und braucht keinen Platz.",
+   "meta_title": "Plissee fürs Fertighaus | Montage ohne Bohren",
+   "meta_description": "Plissee für Fenster von Fertighäusern, Bungalows und Containern: ohne Schrauben in der Wand befestigt, platzsparend und beim Umzug abnehmbar.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Fertighaus geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Wände von Fertighäusern und Bungalows bestehen aus dünnen Paneelen. In solche Wände möchte man keine Schrauben für Gardinenstange oder Schiene setzen; bei einem transportablen Bauwerk ist außerdem eine Lösung sinnvoller, die die Wand nicht berührt.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Container- und Bungalowhäusern ist das Raumvolumen begrenzt, und jeder Zentimeter zählt. Eine Gardinenstange, die von der Wand absteht, oder ein dicker Vorhang macht den kleinen Raum noch enger.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee wird mit <strong>Klemmfix</strong> ohne Bohren am Fensterflügel befestigt und berührt die Wand nicht. Da es in der Ebene der Scheibe bleibt, braucht es keine Gardinenstange und hinterlässt im kleinen Innenraum einen sauberen Eindruck.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Fertighaus?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wabenstoff für den Wärmekomfort"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wabenstoff bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung. An Fenstern mit direkter Sonne kann im Sommer ein Gewebe mit Verdunkelung (Dimout) oder ein dichteres Gewebe gewählt werden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Licht und Sichtschutz an kleinen Fenstern"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei modularen Bauten mit wenigen Fenstern hält das Top-down-Modell den unteren Teil geschlossen und lässt oben Tageslicht herein. Bleibt an einem Fenster zum Garten oder zum Nachbargrundstück der obere Teil offen, sieht man den Himmel, und da der untere Teil geschlossen ist, lässt sich das Innere von außen nicht erkennen. Im Schlafbereich kann ein Blackout-Gewebe verwendet werden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mechanismus für transportable Bauten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim kabellosen System mit Federspannung gibt es keine herabhängende Schnur; im engen Innenraum ist das auch für die Sicherheit von Kindern und Menschen mit Behinderung praktisch. Das Plissee vor dem Transport abzunehmen, ist der sicherste Weg.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Fertighausfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Maß des Plissees wird am Fensterflügel genommen; ein Wandmaß ist nicht nötig. Müssen Sie das Bauwerk versetzen, lässt sich auch das Plissee leicht abnehmen, da es ohne Bohren befestigt ist. Unsere Anleitung zum Aufmaß zeigt Schritt für Schritt, wie Sie messen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Nutzung mit mehreren Einheiten, etwa als Baubüro oder Übergangsunterkunft, können Sie sich wegen einer Sammelbestellung an unser Vertriebsteam wenden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Beschädigt es die dünne Wand des Fertighauses?",
+       "answer": "<p>Nein. Mit Klemmfix wird es ohne Bohren am Fensterflügel befestigt; Schrauben im Paneel sind nicht nötig.</p>"
+      },
+      {
+       "question": "Braucht es in kleinen Bungalowzimmern Platz?",
+       "answer": "<p>Da es in der Ebene der Scheibe bleibt, braucht es keinen Raum für eine Gardinenstange.</p>"
+      },
+      {
+       "question": "Trägt es im Fertighaus zur Dämmung bei?",
+       "answer": "<p>Wabenstoff bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung.</p>"
+      },
+      {
+       "question": "Kann ich das Plissee beim Umzug mitnehmen?",
+       "answer": "<p>Da es ohne Bohren befestigt ist, können Sie es abnehmen. Passt das Maß des neuen Fensters, lässt es sich auch anderswo anbringen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour maison préfabriquée",
+   "slug": "store-plisse-pour-maison-prefabriquee",
+   "summary": "Dans les maisons préfabriquées et en conteneur, un store plissé qui se fixe sur l’ouvrant sans visser dans la cloison fine et ne prend pas de place.",
+   "meta_title": "Store plissé maison préfabriquée | Sans perçage",
+   "meta_description": "Store plissé pour vitres de maisons préfabriquées, bungalows et conteneurs : sans visser dans le mur, peu encombrant, démontable et transportable si besoin.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une maison préfabriquée ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les murs des maisons préfabriquées et des bungalows sont faits de panneaux fins. On ne veut pas y visser de tringle ni de rail, et dans une construction transportable, une solution qui ne touche pas le mur est plus raisonnable.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une maison en conteneur ou un bungalow, le volume intérieur est limité et chaque centimètre compte. Une tringle qui dépasse du mur ou un rideau épais rétrécit encore la petite pièce.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé se fixe sur l’ouvrant avec <strong>Klemmfix</strong>, sans perçage, et ne touche pas le mur. Restant dans le plan de la vitre, il n’exige pas de tringle et laisse un aspect net dans un petit espace intérieur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une maison préfabriquée ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tissu nid d’abeille pour le confort thermique"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tissu nid d’abeille crée une couche d’air entre la vitre et la pièce et contribue à l’isolation. Pour les fenêtres qui reçoivent directement le soleil, on peut choisir en été un tissu semi-occultant ou plus dense.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lumière et intimité sur les petites fenêtres"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une construction modulaire à peu de fenêtres, le modèle top-down garde la partie basse fermée et reçoit la lumière du jour par le haut. Sur une fenêtre donnant sur le jardin ou sur la parcelle voisine, si la partie haute reste ouverte, le ciel se voit, et comme la partie basse est fermée, l’intérieur ne se distingue pas de l’extérieur. Dans le coin couchage, un tissu blackout peut être utilisé.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mécanisme pour constructions transportables"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le système sans fil à ressort n’a aucun cordon pendant : dans un intérieur étroit, c’est aussi pratique pour la sécurité des enfants et des personnes à mobilité réduite. Avant un transport, démonter le store est le moyen le plus sûr.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de maison préfabriquée"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La dimension du store se prend sur l’ouvrant, sans besoin de mesurer le mur. Si vous devez déplacer la construction, le store, posé sans perçage, se retire facilement. Notre guide de mesure montre pas à pas comment mesurer.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les usages à plusieurs unités, comme un bureau de chantier ou un logement temporaire, vous pouvez contacter notre équipe commerciale pour une commande groupée.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Abîme-t-il le mur fin d’une maison préfabriquée ?",
+       "answer": "<p>Non. Avec Klemmfix, il se fixe sur l’ouvrant sans perçage : aucune vis dans le panneau.</p>"
+      },
+      {
+       "question": "Prend-il de la place dans les petites pièces d’un bungalow ?",
+       "answer": "<p>Restant dans le plan de la vitre, il n’exige pas le volume d’une tringle.</p>"
+      },
+      {
+       "question": "Contribue-t-il à l’isolation d’une maison préfabriquée ?",
+       "answer": "<p>Le tissu nid d’abeille crée une couche d’air entre la vitre et la pièce et contribue à l’isolation.</p>"
+      },
+      {
+       "question": "Puis-je emporter le store lors d’un déménagement ?",
+       "answer": "<p>Posé sans perçage, il se démonte. Si les dimensions de la nouvelle vitre conviennent, il est possible de le poser ailleurs.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Prefab Huis",
+   "slug": "plissegordijn-voor-prefab-huis",
+   "summary": "Een plisségordijn voor prefab- en containerwoningen: zonder schroeven in de dunne wand, op de raamvleugel bevestigd en zonder ruimte in te nemen.",
+   "meta_title": "Plisségordijn voor prefab huis | Montage zonder boren",
+   "meta_description": "Plisségordijn voor prefabwoningen, bungalows en containers: zonder schroeven in de wand gemonteerd, neemt geen ruimte in en is demonteerbaar.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een prefab huis?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De wanden van prefabwoningen en bungalows bestaan uit dunne panelen. In zulke wanden wil men geen schroeven voor een gordijnroede of rail zetten; bovendien is bij een verplaatsbaar gebouw een oplossing die de wand niet raakt verstandiger.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een containerwoning of bungalow is de binnenruimte beperkt, dus elke centimeter telt. Een gordijnroede die uit de wand steekt of een dik gordijn maakt een kleine kamer nog smaller.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn wordt met <strong>klemmfix</strong> zonder boren op de raamvleugel bevestigd en raakt de wand niet. Omdat het in het vlak van het raam blijft, is er geen gordijnroede nodig en geeft het in een kleine binnenruimte een opgeruimd beeld.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een prefab huis?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Honingraatstof voor thermisch comfort"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Honingraatstof vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie. Voor ramen die direct zon krijgen, kunt u in de zomer verduisterende stof (dimout) of een dichtere stof kiezen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Licht en privacy bij kleine ramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een modulair gebouw met weinig ramen houdt het top-down-model het onderste deel gesloten en laat het bovenin daglicht binnen. Bij een raam dat op de tuin of het naastgelegen perceel uitkijkt, blijft de lucht zichtbaar als het bovenste deel open blijft, terwijl het interieur door het gesloten onderste deel niet te zien is. In de slaapruimte kan blackout-stof worden gebruikt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mechanisme voor verplaatsbare gebouwen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het koordloze mechanisme met veerspanning heeft geen hangend koord; in een smalle binnenruimte is dat ook praktisch voor de veiligheid van kinderen en gebruikers met een beperking. Het gordijn vóór het transport demonteren is de veiligste manier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor ramen van prefab huizen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De maat van het gordijn wordt aan de raamvleugel opgenomen; een wandmaat is niet nodig. Moet u het gebouw verplaatsen, dan is het gordijn, omdat het zonder boren is bevestigd, gemakkelijk te verwijderen. Onze meetwijzer laat stap voor stap zien hoe u opmeet.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor gebruik in meerdere units, zoals een bouwkeet of tijdelijke woning, kunt u contact opnemen met ons verkoopteam voor een bulkbestelling.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Beschadigt het de dunne wand van een prefab huis?",
+       "answer": "<p>Nee. Het wordt met klemmfix zonder boren op de raamvleugel bevestigd; er zijn geen schroeven in het paneel nodig.</p>"
+      },
+      {
+       "question": "Neemt het ruimte in in kleine bungalowkamers?",
+       "answer": "<p>Omdat het in het vlak van het raam blijft, is er geen ruimte voor een gordijnroede nodig.</p>"
+      },
+      {
+       "question": "Draagt het bij aan de isolatie in een prefab huis?",
+       "answer": "<p>Honingraatstof vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie.</p>"
+      },
+      {
+       "question": "Kan ik het gordijn meenemen bij een verhuizing?",
+       "answer": "<p>Omdat het zonder boren is bevestigd, kunt u het demonteren. Past de maat van het nieuwe raam, dan is het ook elders te monteren.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

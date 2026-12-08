@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'price_min' => 'Lowest Price',
+    'price_max' => 'Highest Price',
+    'price_min_range' => 'Lowest price slider',
+    'price_max_range' => 'Highest price slider',
+    'decrease' => 'Decrease',
+    'increase' => 'Increase',
+    'date_hint' => 'Pick a date.',
+    'date_range_hint' => 'The date must be between :min and :max.',
+    'drop_hint' => 'Drag files here or choose them.',
+    'choose_files' => 'Choose Files',
+    'accepted_types' => 'Accepted types: :types',
+    'limits' => 'Up to :size per file, :count files at most',
+    'file_list' => 'Selected Files',
+    'remove_file' => 'Remove :name',
+    'upload_progress' => ':name upload progress',
+    'uploaded' => 'Uploaded',
+    'too_large' => ':name can be at most :size.',
+    'wrong_type' => ':name is not an accepted type.',
+    'too_many' => 'You can add up to :count files.',
+    'no_results' => 'No results found.',
+    'loading_results' => 'Loading results.',
+    'results_count' => ':count results available.',
+    'toggle_options' => 'Open Options',
+    'address_search' => 'Search Address',
+    'address_province' => 'Province',
+    'address_district' => 'District',
+    'address_street' => 'Street and Building',
+    'address_postal' => 'Postal Code',
+    'address_hint' => 'Start typing; choosing a suggestion fills the fields.',
+    'place_search' => 'Search District',
+    'place_search_hint' => 'Type a district or province; choosing a result fills both lists.',
+];

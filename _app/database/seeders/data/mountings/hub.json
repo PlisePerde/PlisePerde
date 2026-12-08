@@ -1,0 +1,360 @@
+{
+    "kind": "mounting_hub",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Montajı",
+            "slug": "plise-perde-montaji",
+            "summary": "Altı montaj tipinin farkını ve doğru tipi üç soruyla nasıl seçeceğinizi anlatan rehber.",
+            "meta_title": "Plise Perde Montaj Tipleri ve Seçim Rehberi",
+            "meta_description": "Vidalı, yapışkanlı, kancalı, portraylı, braketli ve motorlu montaj tiplerinin farkını öğrenin; üç soruyla size uygun olanı seçin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montaj Tipleri Neden Farklıdır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perde tek bir yöntemle takılmaz. Doğramaya vidalanan sistemler de vardır, delik açmadan tutunan ya da pencere kanadına asılan sistemler de. Doğru tip; doğramanın yapısına, perdenin çalışacağı yüzeye ve mekânın size ait olup olmamasına göre değişir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Her montaj tipinin kendi sayfası vardır. Orada tipin nasıl çalıştığını, hangi yüzeye uyduğunu ve kurulum adımlarını bulabilirsiniz. Bu sayfa ise seçim yapmanıza yardımcı olur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Üç Soruyla Doğru Tipi Seçin"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Delik açabilir misiniz? Kiralık evlerde ve delinmesi istenmeyen doğramalarda yapışkanlı ya da kancalı tip öne çıkar. Kalıcı bir bağlantı istiyorsanız vidalı tip uygundur.",
+                        "Yüzey neresi? Standart pencere doğramasına birçok tip uyar. Duvar ve tavana braketli tip, eğimli cam ve çatı penceresine portraylı tip gerekir.",
+                        "Konfor beklentiniz nedir? Uzaktan kumanda ve kolay kullanım istiyorsanız motorlu mekanizmayı değerlendirin; kumanda seçenekleri sipariş sırasında belirlenir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Siparişte Montaj Tipi"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Montaj tipi sipariş sırasında seçilir ya da belirtilir. Kararsızsanız hizmet bölgelerinde ücretsiz keşif randevusu alabilirsiniz; ekip adresinize gelir ve yüzeye bakarak uygun tipi birlikte belirleriz. Hizmet bölgesi dışındaysanız iletişim kanallarımızdan yardım isteyebilir, sitedeki ölçü rehberini kullanabilirsiniz.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Delik açmadan hangi montaj tipleri kullanılabilir?",
+                            "answer": "<p>Yapışkanlı tip doğramaya tutunur, kancalı tip açılır pencere kanadına asılır. İkisi de delik açmadan kurulur.</p>"
+                        },
+                        {
+                            "question": "Kiralık evde hangi montaj tipi uygundur?",
+                            "answer": "<p>Delik açmak istemiyorsanız yapışkanlı ya da kancalı tip uygundur. Yüzeyinize hangisinin uyduğunu ilgili tip sayfasından kontrol edebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Çatı penceresi ve eğimli camlar için hangi tip gerekir?",
+                            "answer": "<p>Bu camlar için portraylı tip kullanılır. Çerçeveli sistem kumaşı eğimli yüzeyde de yerinde tutar.</p>"
+                        },
+                        {
+                            "question": "Montajı siz mi yapıyorsunuz?",
+                            "answer": "<p>Hizmet bölgelerinde montaj hizmetini siparişte seçebilirsiniz. Diğer illerde ürün kargoyla gelir ve kendiniz takarsınız; ölçü rehberi ve tip sayfalarındaki adımlar size yol gösterir.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Installation",
+            "slug": "installation",
+            "summary": "A guide to the differences between the six installation types and how to choose the right one with three questions.",
+            "meta_title": "Pleated Blind Installation Types and How to Choose",
+            "meta_description": "Learn how screwed, adhesive, hook, portrait frame, bracket and motorized installation differ, then pick the one that suits you with three questions.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Why Do Installation Types Differ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pleated blinds are not mounted just one way. Some systems are screwed into the window frame, while others hold on without drilling or hang from the window sash. The right type depends on the structure of your frame, the surface the blind will work on, and whether you own the space.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Each installation type has its own page, where you can find how it works, which surfaces it suits, and the installation steps. This page helps you make the choice.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choose the Right Type with Three Questions"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Can you drill? For rentals and frames you would rather not drill, the adhesive or hook type stands out. If you want a permanent fixing, the screwed type is the right fit.",
+                        "What is the surface? Many types fit a standard window frame. You need the bracket type for walls and ceilings, and the portrait frame type for slanted glass and roof windows.",
+                        "What do you expect in terms of comfort? If you want a remote control and easy operation, consider the motorized mechanism; control options are chosen when you order."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Installation Type When Ordering"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>You choose or specify the installation type when you order. If you are unsure, you can book a free survey appointment in our service areas; our team comes to your address, looks at the surface, and we decide on the right type together. If you are outside our service areas, you can ask for help through our contact channels or use the measuring guide on the site.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Which installation types can be used without drilling?",
+                            "answer": "<p>The adhesive type sticks to the frame, and the hook type hangs from an opening window sash. Both are installed without drilling.</p>"
+                        },
+                        {
+                            "question": "Which installation type is suitable for a rental home?",
+                            "answer": "<p>If you do not want to drill, the adhesive or hook type is suitable. You can check which one fits your surface on the page for that type.</p>"
+                        },
+                        {
+                            "question": "Which type do I need for roof windows and slanted glass?",
+                            "answer": "<p>The portrait frame type is used for these windows. The framed system keeps the fabric in place on a slanted surface too.</p>"
+                        },
+                        {
+                            "question": "Do you do the installation yourselves?",
+                            "answer": "<p>In our service areas, you can choose the installation service when you order. In other provinces, the product arrives by cargo and you install it yourself; the measuring guide and the steps on the type pages will guide you.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Montage",
+            "slug": "plissees-montage",
+            "summary": "Ratgeber zu den sechs Montagearten und dazu, wie Sie mit drei Fragen die passende auswählen.",
+            "meta_title": "Plissee-Montagearten und Auswahlhilfe",
+            "meta_description": "Erfahren Sie, wie sich die Montage mit Schrauben, Klebeband, Haken, Portrait-Rahmen, Winkeln und Motor unterscheidet, und wählen Sie mit drei Fragen.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Warum unterscheiden sich die Montagearten?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Plissee wird nicht nur auf eine Weise angebracht. Es gibt Systeme, die in den Fensterrahmen geschraubt werden, und solche, die ohne Bohren halten oder am Fensterflügel eingehängt werden. Die richtige Art hängt von der Beschaffenheit des Rahmens, der Fläche, an der das Plissee arbeiten soll, und davon ab, ob die Räume Ihnen gehören.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jede Montageart hat eine eigene Seite. Dort finden Sie, wie die Art funktioniert, für welche Flächen sie geeignet ist und wie die Montage abläuft. Diese Seite hilft Ihnen bei der Auswahl.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Die richtige Art mit drei Fragen auswählen"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Können Sie bohren? In Mietwohnungen und bei Rahmen, die nicht angebohrt werden sollen, bieten sich die Montage mit Klebeband oder mit Haken an. Wenn Sie eine dauerhafte Befestigung wünschen, ist die Montage mit Schrauben geeignet.",
+                        "Um welche Fläche geht es? Zu einem Standard-Fensterrahmen passen viele Arten. Für Wand und Decke brauchen Sie die Montage mit Winkeln, für geneigte Scheiben und Dachfenster den Portrait-Rahmen.",
+                        "Welchen Komfort erwarten Sie? Wenn Sie Fernbedienung und einfache Bedienung möchten, ziehen Sie den Motorantrieb in Betracht; die Optionen für die Bedienung legen Sie bei der Bestellung fest."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montageart bei der Bestellung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Montageart wird bei der Bestellung ausgewählt oder angegeben. Wenn Sie unsicher sind, können Sie in den Servicegebieten einen kostenlosen Besichtigungstermin vereinbaren; unser Team kommt zu Ihnen, und wir bestimmen gemeinsam anhand der Fläche die passende Art. Wohnen Sie außerhalb der Servicegebiete, können Sie sich über unsere Kontaktkanäle beraten lassen und die Anleitung zum Aufmaß auf der Website nutzen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Welche Montagearten sind ohne Bohren möglich?",
+                            "answer": "<p>Die Montage mit Klebeband haftet am Rahmen, die Montage mit Haken wird am Flügel eines zu öffnenden Fensters eingehängt. Beide kommen ohne Bohren aus.</p>"
+                        },
+                        {
+                            "question": "Welche Montageart eignet sich für eine Mietwohnung?",
+                            "answer": "<p>Wenn Sie nicht bohren möchten, eignet sich die Montage mit Klebeband oder mit Haken. Auf der jeweiligen Seite der Montageart können Sie prüfen, welche zu Ihrer Fläche passt.</p>"
+                        },
+                        {
+                            "question": "Welche Art brauche ich für Dachfenster und geneigte Scheiben?",
+                            "answer": "<p>Für diese Scheiben wird der Portrait-Rahmen verwendet. Das System mit Rahmen hält den Stoff auch auf geneigten Flächen an seinem Platz.</p>"
+                        },
+                        {
+                            "question": "Übernehmen Sie die Montage?",
+                            "answer": "<p>In den Servicegebieten können Sie die Montage bei der Bestellung dazubuchen. In anderen Provinzen wird das Produkt per Fracht geliefert und Sie montieren es selbst; die Anleitung zum Aufmaß und die Schritte auf den Seiten der Montagearten helfen Ihnen dabei.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Montage van plisségordijnen",
+            "slug": "plisse-montage",
+            "summary": "Gids over de zes montagetypen en over hoe u met drie vragen het juiste type kiest.",
+            "meta_title": "Montagetypen plisségordijn en keuzehulp",
+            "meta_description": "Leer het verschil tussen montage met schroeven, tape, haken, portrait-kader, beugels en motor, en kies met drie vragen het type dat bij u past.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarom montagetypen verschillen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijn wordt niet op één manier opgehangen. Sommige systemen worden in het raamkozijn geschroefd, andere houden zonder boren vast of hangen aan de raamvleugel. Het juiste type hangt af van de opbouw van het kozijn, het oppervlak waarop het gordijn komt en de vraag of u de ruimte zelf bezit.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elk montagetype heeft een eigen pagina. Daar leest u hoe het type werkt, bij welk oppervlak het past en welke stappen de montage kent. Deze pagina helpt u vooral bij het kiezen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kies het juiste type met drie vragen"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Mag u boren? In huurwoningen en bij kozijnen waarin niet geboord mag worden, komt het type met tape of haken het best uit de verf. Wilt u een permanente bevestiging, dan past montage met schroeven.",
+                        "Welk oppervlak is het? Voor een standaard raamkozijn zijn er veel geschikte typen. Voor muur en plafond hebt u het type met beugels nodig, voor schuine ramen en dakramen het type met portrait-kader.",
+                        "Wat verwacht u qua comfort? Wilt u bediening op afstand en gebruiksgemak, overweeg dan het gemotoriseerde mechanisme; de bedieningsopties bepaalt u tijdens het bestellen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Montagetype bij de bestelling"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het montagetype kiest of vermeldt u tijdens het bestellen. Bent u er niet zeker van, dan kunt u in onze servicegebieden een gratis afspraak voor opmeten maken. Het team komt dan bij u langs, bekijkt het oppervlak en bepaalt samen met u het geschikte type. Woont u buiten het servicegebied, dan kunt u via onze contactkanalen hulp vragen en de meetgids op de site gebruiken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Welke montagetypen kunnen zonder boren worden gebruikt?",
+                            "answer": "<p>Het type met tape hecht aan het kozijn en het type met haken hangt aan de openslaande raamvleugel. Beide worden zonder boren geplaatst.</p>"
+                        },
+                        {
+                            "question": "Welk montagetype past bij een huurwoning?",
+                            "answer": "<p>Wilt u niet boren, dan zijn het type met tape en het type met haken geschikt. Op de pagina van het betreffende type kunt u nagaan welke bij uw oppervlak past.</p>"
+                        },
+                        {
+                            "question": "Welk type is nodig voor dakramen en schuine ramen?",
+                            "answer": "<p>Voor deze ramen wordt het type met portrait-kader gebruikt. Het systeem met kader houdt de stof ook op een schuin oppervlak op zijn plaats.</p>"
+                        },
+                        {
+                            "question": "Verzorgt u de montage zelf?",
+                            "answer": "<p>In de servicegebieden kunt u de montageservice bij het bestellen kiezen. In andere provincies wordt het product per koerier bezorgd en monteert u het zelf; de meetgids en de stappen op de typepagina’s helpen u daarbij.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Montage de stores plissés",
+            "slug": "plisses-montage",
+            "summary": "Guide des six types de montage et des trois questions qui permettent de choisir celui qui convient à votre fenêtre.",
+            "meta_title": "Montage de store plissé : types et guide de choix",
+            "meta_description": "Vissé, adhésif, à crochets, portrait, à consoles ou motorisé : découvrez les différences et choisissez le bon montage en trois questions.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pourquoi les types de montage diffèrent"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store plissé ne se pose pas d’une seule manière. Certains systèmes se vissent sur le dormant, d’autres tiennent sans percer ou s’accrochent à l’ouvrant de la fenêtre. Le bon type dépend de la structure du dormant, de la surface sur laquelle le store fonctionnera et du fait que vous soyez propriétaire ou non du logement.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Chaque type de montage a sa propre page, où vous trouverez son fonctionnement, les surfaces adaptées et les étapes de pose. Cette page-ci vous aide à faire votre choix.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choisissez le bon type en trois questions"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pouvez-vous percer ? Dans un logement loué ou sur un dormant que l’on préfère ne pas percer, le type adhésif ou à crochets s’impose. Si vous souhaitez une fixation durable, le type vissé convient.",
+                        "Quelle est la surface ? De nombreux types conviennent à un dormant de fenêtre standard. Pour un mur ou un plafond, il faut le type à consoles, et pour les vitrages inclinés et les fenêtres de toit, le type portrait.",
+                        "Quel niveau de confort attendez-vous ? Si vous souhaitez une télécommande et une utilisation facile, envisagez le mécanisme motorisé. Les options de commande se définissent lors de la commande."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Le type de montage dans la commande"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le type de montage se choisit ou s’indique lors de la commande. Si vous hésitez, vous pouvez prendre rendez-vous pour une visite gratuite dans nos zones de service : l’équipe se déplace chez vous, observe la surface et détermine avec vous le type adapté. Hors zone de service, vous pouvez demander de l’aide par nos moyens de contact et utiliser le guide de mesure du site.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Quels types de montage permettent de ne pas percer ?",
+                            "answer": "<p>Le type adhésif tient sur le dormant, et le type à crochets s’accroche à l’ouvrant d’une fenêtre ouvrante. Les deux se posent sans percer.</p>"
+                        },
+                        {
+                            "question": "Quel montage convient dans un logement loué ?",
+                            "answer": "<p>Si vous ne souhaitez pas percer, le type adhésif ou à crochets convient. Vous pouvez vérifier lequel s’adapte à votre surface sur la page du type concerné.</p>"
+                        },
+                        {
+                            "question": "Quel type faut-il pour une fenêtre de toit et des vitrages inclinés ?",
+                            "answer": "<p>Le type portrait est utilisé pour ces vitrages. Le système à cadre maintient aussi le tissu en place sur une surface inclinée.</p>"
+                        },
+                        {
+                            "question": "Assurez-vous la pose ?",
+                            "answer": "<p>Dans nos zones de service, vous pouvez choisir le service de pose lors de la commande. Dans les autres départements, le produit arrive par transporteur et vous le posez vous-même : le guide de mesure et les étapes des pages de chaque type vous accompagnent.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

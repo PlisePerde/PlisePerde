@@ -1,0 +1,345 @@
+{
+ "kind": "usage_area_hub",
+ "locales": {
+  "tr": {
+   "title": "Plise Perde Kullanım Alanları",
+   "slug": "plise-perde-kullanim-alanlari",
+   "summary": "Plise perde her mekâna uyar: konut, ticari yapılar, sağlık ve eğitim kurumları, araçlar ve şekilli camlar. Mekânınıza uygun çözümü keşfedin.",
+   "meta_title": "Plise Perde Kullanım Alanları: Ev, Ofis, Araç, Şekilli Cam",
+   "meta_description": "Plise perdenin kullanıldığı mekânlar: konut, ofis ve mağaza, hastane ve anaokulu, karavan ve tekne, eğimli ve üçgen camlar. Mekânınıza uygun çözümü bulun.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plise Perde Hangi Mekânlarda Kullanılır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde, akordeon gibi katlanan ve cam kanadına delmeden takılabilen bir perde sistemidir. Ölçüye özel üretildiği için standart perdenin zorlandığı yerlerde, yani dar, eğimli, tavandaki veya üçgen camlarda da çalışır. Bu yüzden kullanım alanı bir odayla sınırlı değildir: salondan ofise, karavandan hastaneye kadar her mekânın camı kendi ihtiyacını getirir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aşağıda mekânları yedi grupta topladık. Her sayfada o mekâna özgü ışık, mahremiyet, temizlik ve montaj konularını ve en çok sorulan soruları bulabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mekânınıza Uygun Plise Perde Nasıl Seçilir?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Işık ihtiyacını belirleyin: gün ışığı kumaşı yumuşak aydınlık, blackout kumaş tam karanlık verir.",
+      "Camın konumuna bakın: sokağa bakan camlarda alttan kapanıp üstten ışık alan top-down model mahremiyet ve aydınlığı birlikte sağlar.",
+      "Temizlik ve kullanım yoğunluğunu düşünün: mutfak, banyo ve ortak kullanım alanlarında silinebilir kumaş seçin.",
+      "Çocuk, yaşlı veya engelli kullanıcı varsa sarkan ipi olmayan kablosuz sistemi tercih edin.",
+      "Cam şekillidir veya ulaşılması zordur: eğimli, tavan ve üçgen camlar için ölçüye özel üretim ve gerekirse motorlu sistem düşünün."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Plise perde hangi mekânlarda kullanılır?",
+       "answer": "<p>Konutlarda, ofis ve mağaza gibi ticari yapılarda, hastane ve anaokulu gibi kurumlarda, karavan ve tekne gibi araçlarda ve eğimli, tavan veya üçgen gibi şekilli camlarda kullanılır. Tüm mekânları bu sayfadaki gruplarda bulabilirsiniz.</p>"
+      },
+      {
+       "question": "Her odaya aynı plise perde kumaşı mı seçilmeli?",
+       "answer": "<p>Hayır. Yatak odasında karartma, salonda yumuşak gün ışığı, mutfak ve banyoda silinebilir kumaş gibi her odanın ihtiyacı farklıdır. Bunu mekân sayfalarında ayrıntılı anlatıyoruz.</p>"
+      },
+      {
+       "question": "Şekilli ve eğimli camlara plise perde takılır mı?",
+       "answer": "<p>Evet. Plise perde ölçüye özel üretildiği için eğimli, tavan, üçgen ve trapez camlara uyarlanabilir. İlgili sayfalarda cam tipine göre ölçü ve montaj notlarını bulabilirsiniz.</p>"
+      },
+      {
+       "question": "Mekânım listede yoksa ne yapmalıyım?",
+       "answer": "<p>Liste her mekânı kapsamayabilir; plise perde ölçüye özel üretildiği için listede olmayan camlara da uygulanabilir. Bize ulaşın, mekânınıza ve camınıza uygun sistemi birlikte belirleyelim.</p>"
+      },
+      {
+       "question": "Perdeler hazır ölçüde mi üretiliyor?",
+       "answer": "<p>Hayır, perdeler camınızın ölçüsüne göre üretilir. Hizmet verdiğimiz bölgelerde keşif ve montajı ekibimiz yapar, diğer illere kargoyla gönderiyoruz ve ölçü ile montaj rehberi eşlik ediyor.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind Use Cases",
+   "slug": "use-cases",
+   "summary": "Pleated blinds suit every space: homes, commercial buildings, healthcare and education facilities, vehicles and shaped windows. Find the right fit.",
+   "meta_title": "Pleated Blind Uses: Home, Office, Vehicle, Shaped Glass",
+   "meta_description": "Where pleated blinds work: homes, offices and shops, hospitals and kindergartens, caravans and boats, sloped and triangular windows. Find your fit.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Where Are Pleated Blinds Used?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind folds like an accordion and mounts on the window sash without drilling. Because it is made to measure, it also works where standard blinds struggle: narrow, sloped, overhead and triangular windows. That is why its uses are not limited to one room. From the living room to the office, from the caravan to the hospital, every window brings its own needs.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Below, we have grouped the spaces into seven categories. Each page covers the light, privacy, cleaning and installation questions specific to that space, along with the questions people ask most.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How to Choose the Right Pleated Blind for Your Space"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Decide how much light you need: light-filtering fabric gives soft brightness, while blackout fabric gives full darkness.",
+      "Look at where the window sits: on street-facing windows, a top-down model that closes from the bottom and lets light in from the top gives privacy and brightness together.",
+      "Think about cleaning and how heavily the space is used: in kitchens, bathrooms and shared areas, choose a wipeable fabric.",
+      "If children, older adults or people with disabilities use the space, prefer a cordless system with no hanging cord.",
+      "If the window is shaped or hard to reach, choose made-to-measure production for sloped, overhead and triangular windows, and consider a motorized system if needed."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Where are pleated blinds used?",
+       "answer": "<p>They are used in homes, in commercial buildings such as offices and shops, in institutions such as hospitals and kindergartens, in vehicles such as caravans and boats, and on shaped windows such as sloped, overhead or triangular ones. You can find all of these spaces in the groups on this page.</p>"
+      },
+      {
+       "question": "Should every room get the same pleated blind fabric?",
+       "answer": "<p>No. Each room has different needs: blackout in the bedroom, soft daylight in the living room, wipeable fabric in the kitchen and bathroom. We explain this in detail on the individual space pages.</p>"
+      },
+      {
+       "question": "Can pleated blinds be fitted to shaped and sloped windows?",
+       "answer": "<p>Yes. Because pleated blinds are made to measure, they can be adapted to sloped, overhead, triangular and trapezoid windows. The relevant pages include measuring and installation notes for each window type.</p>"
+      },
+      {
+       "question": "What should I do if my space is not on the list?",
+       "answer": "<p>The list may not cover every space. Since pleated blinds are made to measure, they can also be fitted to windows that are not listed. Get in touch, and we will work out the right system for your space and window together.</p>"
+      },
+      {
+       "question": "Are the blinds made in ready-made sizes?",
+       "answer": "<p>No, the blinds are made to the size of your window. In the areas we serve, our team handles the survey and installation. For other provinces we ship by cargo, with a measuring and installation guide included.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Einsatzbereiche für Plissees",
+   "slug": "plissees-einsatzbereiche",
+   "summary": "Plissees passen in jeden Raum: Wohnungen, Gewerbe, Gesundheits- und Bildungseinrichtungen, Fahrzeuge und Sonderfenster. Finden Sie die passende Lösung.",
+   "meta_title": "Plissee Einsatzbereiche: Wohnen, Büro, Fahrzeug",
+   "meta_description": "Wo Plissees zum Einsatz kommen: Wohnräume, Büro und Laden, Klinik und Kindergarten, Wohnmobil und Boot, Schräg- und Dreiecksfenster.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "In welchen Räumen werden Plissees eingesetzt?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Plissee ist ein Faltrollo, das sich wie eine Ziehharmonika zusammenlegt und sich ohne Bohren am Fensterflügel befestigen lässt. Weil es nach Maß gefertigt wird, funktioniert es auch dort, wo ein Standardvorhang an seine Grenzen stößt: an schmalen, schrägen, Dach- oder Dreiecksfenstern. Der Einsatzbereich ist deshalb nicht auf einen Raum beschränkt: Vom Wohnzimmer bis zum Büro, vom Wohnmobil bis zur Klinik bringt jedes Fenster seine eigenen Anforderungen mit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Unten haben wir die Räume in sieben Gruppen zusammengefasst. Auf jeder Seite finden Sie die raumspezifischen Themen Licht, Sichtschutz, Reinigung und Montage sowie die am häufigsten gestellten Fragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So wählen Sie das passende Plissee für Ihren Raum"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Lichtbedarf klären: Ein lichtfilterndes Tageslichtgewebe sorgt für weiche Helligkeit, ein Blackout-Gewebe für völlige Dunkelheit.",
+      "Lage des Fensters beachten: Bei Fenstern zur Straße bietet das Top-down-Modell, das von unten schließt und oben Licht hereinlässt, Sichtschutz und Helligkeit zugleich.",
+      "Reinigung und Nutzungsintensität bedenken: In Küche, Bad und gemeinsam genutzten Bereichen empfiehlt sich ein abwischbares Gewebe.",
+      "Bei Kindern, älteren oder eingeschränkten Nutzern ist ein kabelloses System ohne herabhängende Schnur die bessere Wahl.",
+      "Bei Sonderfenstern oder schwer erreichbaren Fenstern: Für Schräg-, Dach- und Dreiecksfenster ist die Maßanfertigung ideal, bei Bedarf ergänzt durch ein motorisiertes System."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "In welchen Räumen werden Plissees eingesetzt?",
+       "answer": "<p>In Wohnungen, in gewerblichen Gebäuden wie Büros und Läden, in Einrichtungen wie Kliniken und Kindergärten, in Fahrzeugen wie Wohnmobilen und Booten sowie an Sonderfenstern wie Schräg-, Dach- oder Dreiecksfenstern. Alle Räume finden Sie in den Gruppen auf dieser Seite.</p>"
+      },
+      {
+       "question": "Sollte in jedem Raum dasselbe Plisseegewebe verwendet werden?",
+       "answer": "<p>Nein. Jeder Raum hat andere Anforderungen: Verdunkelung im Schlafzimmer, weiches Tageslicht im Wohnzimmer, abwischbares Gewebe in Küche und Bad. Das erläutern wir ausführlich auf den Raumseiten.</p>"
+      },
+      {
+       "question": "Lassen sich Plissees auch an Sonderformen und Schrägfenstern anbringen?",
+       "answer": "<p>Ja. Da Plissees nach Maß gefertigt werden, lassen sie sich an Schräg-, Dach-, Dreiecks- und Trapezfenster anpassen. Auf den jeweiligen Seiten finden Sie Hinweise zu Aufmaß und Montage je nach Fenstertyp.</p>"
+      },
+      {
+       "question": "Was kann ich tun, wenn mein Raum nicht in der Liste steht?",
+       "answer": "<p>Die Liste deckt vielleicht nicht jeden Raum ab. Da Plissees nach Maß gefertigt werden, lassen sie sich auch an Fenstern einsetzen, die hier nicht aufgeführt sind. Nehmen Sie Kontakt mit uns auf, dann bestimmen wir gemeinsam das passende System für Ihren Raum und Ihr Fenster.</p>"
+      },
+      {
+       "question": "Werden die Plissees in Standardgrößen hergestellt?",
+       "answer": "<p>Nein, die Plissees werden nach den Maßen Ihres Fensters gefertigt. In unseren Servicegebieten übernimmt unser Team Aufmaß und Montage, in andere Regionen versenden wir per Paket, begleitet von einer Anleitung zu Aufmaß und Montage.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Domaines d'utilisation des plissés",
+   "slug": "plisses-usages",
+   "summary": "Le store plissé convient à tous les espaces : habitat, commerces, santé, enseignement, véhicules et vitrages de forme. Trouvez la solution adaptée.",
+   "meta_title": "Store plissé : usages, de la maison à la vitre de forme",
+   "meta_description": "Les espaces où se pose le store plissé : habitat, bureaux et commerces, hôpitaux et maternelles, camping-cars et bateaux, vitres inclinées ou triangulaires.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Dans quels espaces utilise-t-on un store plissé ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé est un système qui se replie comme un accordéon et se fixe sur l’ouvrant sans perçage. Fabriqué sur mesure, il fonctionne aussi là où un store standard peine : vitres étroites, inclinées, en plafond ou triangulaires. Son usage ne se limite donc pas à une pièce : du salon au bureau, du camping-car à l’hôpital, la vitre de chaque espace a ses propres besoins.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Nous avons regroupé les espaces en sept catégories ci-dessous. Chaque page aborde la lumière, l’intimité, l’entretien et la pose propres à l’espace concerné, ainsi que les questions les plus fréquentes.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment choisir le store plissé adapté à votre espace ?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Définissez votre besoin en lumière : un tissu tamisant donne une clarté douce, un tissu blackout une obscurité totale.",
+      "Observez la position de la vitre : sur une vitre donnant sur la rue, le modèle top-down/bottom-up, qui se ferme par le bas tout en laissant entrer la lumière par le haut, concilie intimité et clarté.",
+      "Pensez à l’entretien et à l’intensité d’usage : en cuisine, en salle de bain et dans les espaces collectifs, choisissez un tissu lavable d’un coup d’éponge.",
+      "S’il y a des enfants, des personnes âgées ou à mobilité réduite, préférez le système sans fil, sans cordon pendant.",
+      "Si la vitre est de forme particulière ou difficile d’accès : pour les vitres inclinées, de plafond et triangulaires, optez pour une fabrication sur mesure et, si besoin, pour un système motorisé."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Dans quels espaces utilise-t-on un store plissé ?",
+       "answer": "<p>Dans les logements, les bâtiments commerciaux comme les bureaux et les boutiques, les établissements comme les hôpitaux et les écoles maternelles, les véhicules comme les camping-cars et les bateaux, ainsi que sur les vitrages de forme : inclinés, de plafond ou triangulaires. Vous retrouvez tous les espaces dans les catégories de cette page.</p>"
+      },
+      {
+       "question": "Faut-il choisir le même tissu de store plissé pour toutes les pièces ?",
+       "answer": "<p>Non. Chaque pièce a ses besoins : occultation en chambre, lumière du jour douce au salon, tissu lavable en cuisine et en salle de bain. Nous le détaillons dans les pages consacrées à chaque espace.</p>"
+      },
+      {
+       "question": "Peut-on poser un store plissé sur des vitres de forme ou inclinées ?",
+       "answer": "<p>Oui. Le store plissé étant fabriqué sur mesure, il s’adapte aux vitres inclinées, de plafond, triangulaires et trapézoïdales. Vous trouverez dans les pages concernées des conseils de mesure et de pose selon le type de vitre.</p>"
+      },
+      {
+       "question": "Que faire si mon espace ne figure pas dans la liste ?",
+       "answer": "<p>La liste ne couvre pas forcément tous les espaces. Le store plissé étant fabriqué sur mesure, il peut aussi équiper des vitres qui n’y figurent pas. Contactez-nous et nous déterminerons ensemble le système adapté à votre espace et à votre vitre.</p>"
+      },
+      {
+       "question": "Les stores sont-ils fabriqués dans des dimensions standard ?",
+       "answer": "<p>Non, les stores sont fabriqués aux dimensions de votre vitre. Dans les zones où nous intervenons, notre équipe réalise le relevé de mesures et la pose. Dans les autres départements, nous expédions par transporteur, avec un guide de mesure et de pose.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Toepassingsgebieden voor plisségordijnen",
+   "slug": "plisse-toepassingen",
+   "summary": "Plisségordijnen passen in vrijwel elke ruimte: woningen, bedrijfspanden, zorg- en onderwijsinstellingen, voertuigen en ramen met een bijzondere vorm.",
+   "meta_title": "Plisségordijn toepassingen: wonen, kantoor, voertuig",
+   "meta_description": "Waar plisségordijnen worden gebruikt: woningen, kantoren en winkels, ziekenhuizen en kleuterscholen, caravans en boten, schuine en driehoekige ramen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar worden plisségordijnen gebruikt?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn is een harmonicavormig gordijn dat zonder boren op het raamkozijn of de raamvleugel kan worden gemonteerd. Omdat het op maat wordt gemaakt, werkt het ook waar een standaardgordijn tekortschiet: bij smalle, schuine, plafondramen en driehoekige ramen. Het gebruik is dus niet beperkt tot één kamer: van woonkamer tot kantoor, van caravan tot ziekenhuis, elk raam stelt zijn eigen eisen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hieronder hebben we de ruimtes in zeven groepen ondergebracht. Op elke pagina vindt u de punten die voor die ruimte van belang zijn: licht, privacy, schoonmaken en montage, plus de meest gestelde vragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe kiest u het juiste plisségordijn voor uw ruimte?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Bepaal hoeveel licht u nodig hebt: lichtfilterende stof geeft zacht daglicht, blackout-stof zorgt voor volledige duisternis.",
+      "Kijk naar de ligging van het raam: bij ramen aan de straatkant geeft een top-down-model, dat van onderen sluit en bovenin licht binnenlaat, privacy en helderheid tegelijk.",
+      "Denk aan schoonmaken en intensief gebruik: kies in keuken, badkamer en gemeenschappelijke ruimtes een afneembare stof.",
+      "Zijn er kinderen, ouderen of gebruikers met een beperking? Kies dan een koordloos systeem zonder hangend koord.",
+      "Is het raam bijzonder gevormd of moeilijk bereikbaar? Voor schuine, plafond- en driehoekige ramen is productie op maat nodig, en eventueel een gemotoriseerd systeem."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Waar worden plisségordijnen gebruikt?",
+       "answer": "<p>In woningen, in bedrijfspanden zoals kantoren en winkels, in instellingen zoals ziekenhuizen en kleuterscholen, in voertuigen zoals caravans en boten en bij ramen met een bijzondere vorm, zoals schuine, plafond- of driehoekige ramen. Alle ruimtes vindt u in de groepen op deze pagina.</p>"
+      },
+      {
+       "question": "Moet voor elke kamer dezelfde plisségordijnstof worden gekozen?",
+       "answer": "<p>Nee. Elke kamer heeft andere wensen: verduistering in de slaapkamer, zacht daglicht in de woonkamer, een afneembare stof in keuken en badkamer. Dat leggen we per ruimte uitgebreid uit op de ruimtepagina's.</p>"
+      },
+      {
+       "question": "Kunnen plisségordijnen ook op ramen met een bijzondere vorm of een schuin raam?",
+       "answer": "<p>Ja. Omdat plisségordijnen op maat worden gemaakt, zijn ze aan te passen aan schuine, plafond-, driehoekige en trapeziumvormige ramen. Op de betreffende pagina's vindt u maat- en montagetips per raamtype.</p>"
+      },
+      {
+       "question": "Wat moet ik doen als mijn ruimte niet in de lijst staat?",
+       "answer": "<p>De lijst omvat misschien niet elke ruimte, maar omdat plisségordijnen op maat worden gemaakt, kunnen ze ook op ramen worden toegepast die er niet in staan. Neem contact met ons op, dan bepalen we samen het systeem dat bij uw ruimte en raam past.</p>"
+      },
+      {
+       "question": "Worden de gordijnen in standaardmaten gemaakt?",
+       "answer": "<p>Nee, de gordijnen worden op de maat van uw raam gemaakt. In de regio's waar wij werken, nemen onze medewerkers de opmeting en montage voor hun rekening; naar andere regio's sturen we ze per koerier, met een meet- en montagehandleiding erbij.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

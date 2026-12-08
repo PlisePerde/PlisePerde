@@ -1,0 +1,37 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'price_min' => 'Niedrigster Preis',
+    'price_max' => 'Höchster Preis',
+    'price_min_range' => 'Schieberegler für den niedrigsten Preis',
+    'price_max_range' => 'Schieberegler für den höchsten Preis',
+    'decrease' => 'Verringern',
+    'increase' => 'Erhöhen',
+    'date_hint' => 'Wählen Sie ein Datum.',
+    'date_range_hint' => 'Das Datum muss zwischen :min und :max liegen.',
+    'drop_hint' => 'Ziehen Sie Dateien hierher oder wählen Sie sie aus.',
+    'choose_files' => 'Dateien Auswählen',
+    'accepted_types' => 'Zulässige Typen: :types',
+    'limits' => 'Höchstens :size pro Datei, maximal :count Dateien',
+    'file_list' => 'Ausgewählte Dateien',
+    'remove_file' => ':name Entfernen',
+    'upload_progress' => 'Upload-Fortschritt von :name',
+    'uploaded' => 'Hochgeladen',
+    'too_large' => ':name darf höchstens :size groß sein.',
+    'wrong_type' => ':name hat keinen zulässigen Typ.',
+    'too_many' => 'Sie können höchstens :count Dateien hinzufügen.',
+    'no_results' => 'Keine Ergebnisse gefunden.',
+    'loading_results' => 'Ergebnisse werden geladen.',
+    'results_count' => ':count Ergebnisse verfügbar.',
+    'toggle_options' => 'Optionen Öffnen',
+    'address_search' => 'Adresse Suchen',
+    'address_province' => 'Provinz',
+    'address_district' => 'Bezirk',
+    'address_street' => 'Straße und Gebäude',
+    'address_postal' => 'Postleitzahl',
+    'address_hint' => 'Beginnen Sie zu tippen; ein Vorschlag füllt die Felder aus.',
+    'place_search' => 'Bezirk suchen',
+    'place_search_hint' => 'Bezirk oder Provinz eingeben; ein Treffer füllt beide Listen.',
+];

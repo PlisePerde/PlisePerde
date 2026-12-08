@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Çocuk Odası Plise Perde",
+   "slug": "cocuk-odasi-plise-perde",
+   "summary": "Çocuk odasında perdenin ilk işi güvenlik, ikincisi uyku düzenidir. İpsiz plise perde dolanma riskini kaldırır, karartma kumaş gündüz uykusunu korur.",
+   "meta_title": "Çocuk Odası Plise Perde | İpsiz ve Karartmalı",
+   "meta_description": "Çocuk ve bebek odaları için plise perde: ipsiz kablosuz mekanizma, gündüz uykusu için karartma, kolay silinen kumaş ve delmeden montaj bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çocuk Odasında Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Çocuk odasında perdenin sarkan ipi ve zinciri en büyük risktir. Kablosuz, yay gergili plise perdede dolanabilecek bir kordon yoktur; perde elle ya da motorla yönetilir. Yine de beşiği ve yatağı cam önünden uzak tutmak iyi bir alışkanlıktır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uyku düzeni ikinci konudur. Çocuklar öğle uykusuna güneşli bir saatte yatar ve ışık onları kolay uyandırır. Tam karartma kumaş odayı belirgin biçimde karartır; gün ışığı kumaşı ise oyun saatinde yumuşak ışık verir. Çocuk büyüdükçe ihtiyaç değişir: bebek döneminde karartma, okul çağında ışık süzen kumaş seçilebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çocuk Odası İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Bebek Odası"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bebek odasında gündüz uykusu için tam karartma kumaş uygundur. Alt kısım kapalıyken üstten ışık veren model, odayı loş tutarken bebeği uyandırmadan gün ışığını içeri alır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Okul Öncesi ve Okul Çağı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gün içinde oynayan ve ödev yapan çocukta gün ışığını süzen ya da yarı karartma kumaş uygundur. Düz yüzeyli, nemli bezle silinebilen kumaşlar boya, parmak izi ve toz için pratiktir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Motorlu Seçenek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uzaktan kumandalı motorlu perde, ebeveynin çocuğu uyandırmadan perdeyi yönetmesine olanak verir. Kumandayı çocukların ulaşamayacağı yerde saklayın. Pencerenin altında kalorifer peteği varsa perdeyi ısı kaynağından uzak tutun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çocuk Odası Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Delmeden (klemmfix) montaj kiralık evde iz bırakmaz ve çocuk büyüyüp oda değiştirdiğinde perdeyi başka cama taşımayı kolaylaştırır. Ölçü alırken pencere kolunun ve kasanın perdeye engel olmadığından emin olun. Geniş ya da balkon kapılı odalarda plise perde kanat bazında çalıştığı için her kanada ayrı perde takılır; birden fazla cam motorlu seçenekte tek kumandayla yönetilebilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş numunesi isteyerek rengi ve dokuyu odanın kendi ışığında görebilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Plise perde çocuk odası için güvenli mi?",
+       "answer": "<p>Kablosuz, yay gergili sistemde sarkan ip ve zincir yoktur; bu, dolanma riskini kaldırır. Beşik ve yatağı yine de camdan uzak tutmanız önerilir.</p>"
+      },
+      {
+       "question": "Gündüz uykusu için yeterince karartır mı?",
+       "answer": "<p>Tam karartma kumaşla oda belirgin biçimde karartılır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+      },
+      {
+       "question": "Renkli ve desenli seçenek var mı?",
+       "answer": "<p>Kumaş numunesinden renk ve doku seçebilirsiniz; çeşitler kumaşa göre değişir.</p>"
+      },
+      {
+       "question": "Perde nasıl temizlenir?",
+       "answer": "<p>Düz yüzeyli ve silinebilir kumaş seçenekleri nemli bezle silinir; toz tutmayan antistatik seçenekler de vardır.</p>"
+      },
+      {
+       "question": "Kiralık evde delmeden takılır mı?",
+       "answer": "<p>Evet. Delmeden montajda cam kanadında iz kalmaz, taşınırken perdeyi söküp götürebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Childrens Room",
+   "slug": "pleated-blind-for-childrens-room",
+   "summary": "In a children's room, a blind's first job is safety, the second is sleep. A cordless pleated blind removes the tangling risk, and blackout fabric protects naps.",
+   "meta_title": "Pleated Blind for Children's Room | Cordless and Blackout",
+   "meta_description": "Pleated blinds for children's rooms and nurseries: a cordless mechanism, blackout for naps, easy-wipe fabric and no-drill installation details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Children's Room?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a children's room, a hanging cord or chain is the biggest risk with a blind. A cordless, spring-tensioned pleated blind has no cord to get tangled in; the blind is operated by hand or by motor. Even so, it is a good habit to keep the crib and bed away from the window.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sleep routine is the second matter. Children go down for a nap at a sunny hour, and light wakes them easily. Blackout fabric darkens the room noticeably, while light-filtering fabric gives soft light at playtime. As the child grows, the need changes: blackout in the baby years, light-filtering fabric in the school years.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Children's Room?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nursery"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a nursery, blackout fabric suits daytime naps. A model that lets light in from the top while the lower part is closed keeps the room dim and still brings in daylight without waking the baby.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Preschool and School Age"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For a child who plays and does homework during the day, fabric that filters daylight or room-darkening fabric is a good choice. Smooth fabrics that wipe clean with a damp cloth are practical for paint, fingerprints and dust.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Motorized Option"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A remote-controlled motorized blind lets a parent operate the blind without waking the child. Keep the remote where children cannot reach it. If there is a radiator under the window, keep the blind away from the heat source.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Children's Room Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>No-drill (clip-fix) installation leaves no marks in a rented home and makes it easy to move the blind to another window when the child grows up and changes rooms. When measuring, make sure the window handle and the frame do not get in the blind's way. In wide rooms or rooms with a balcony door, because a pleated blind works sash by sash, a separate blind is fitted to each sash; with the motorized option, several windows can be managed with one remote.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>By asking for a fabric sample, you can see the color and texture in the room's own light.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is a pleated blind safe for a children's room?",
+       "answer": "<p>A cordless, spring-tensioned system has no hanging cord or chain, which removes the tangling risk. It is still recommended to keep the crib and bed away from the window.</p>"
+      },
+      {
+       "question": "Does it darken enough for daytime naps?",
+       "answer": "<p>With blackout fabric, the room is noticeably darkened; thin lines of light may remain at the edges.</p>"
+      },
+      {
+       "question": "Are there colored and patterned options?",
+       "answer": "<p>You can choose color and texture from the fabric sample; the range varies by fabric.</p>"
+      },
+      {
+       "question": "How is the blind cleaned?",
+       "answer": "<p>Smooth, wipeable fabric options are wiped with a damp cloth; there are also antistatic options that repel dust.</p>"
+      },
+      {
+       "question": "Can it be installed without drilling in a rented home?",
+       "answer": "<p>Yes. No-drill installation leaves no marks on the sash, and you can take the blind with you when you move.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Kinderzimmer",
+   "slug": "plissee-fuer-kinderzimmer",
+   "summary": "Im Kinderzimmer zählt zuerst die Sicherheit, dann der Schlafrhythmus. Ein Plissee ohne Schnur beseitigt die Gefahr, Verdunkelung schützt den Mittagsschlaf.",
+   "meta_title": "Plissee fürs Kinderzimmer | Ohne Schnur, verdunkelnd",
+   "meta_description": "Plissee für Kinder- und Babyzimmer: kabelloser Mechanismus ohne Schnur, Verdunkelung für den Mittagsschlaf, abwischbares Gewebe, Montage ohne Bohren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Kinderzimmer geeignet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Kinderzimmer sind herabhängende Schnur und Kette das größte Risiko eines Vorhangs. Beim kabellosen Plissee mit Federspannung gibt es keine Kordel, in der man sich verfangen könnte; es wird von Hand oder per Motor bedient. Dennoch ist es eine gute Gewohnheit, Kinderbett und Bett vom Fenster fernzuhalten.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Schlafrhythmus ist das zweite Thema. Kinder legen sich zum Mittagsschlaf zu sonniger Stunde hin, und das Licht weckt sie leicht. Ein Blackout-Gewebe verdunkelt den Raum deutlich; ein Tageslichtgewebe gibt in der Spielzeit weiches Licht. Mit dem Kind ändert sich der Bedarf: In der Babyzeit empfiehlt sich Verdunkelung, im Schulalter ein Gewebe, das das Licht filtert.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Kinderzimmer"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Babyzimmer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Babyzimmer eignet sich für den Mittagsschlaf ein Blackout-Gewebe. Das Modell, das bei geschlossenem unterem Teil oben Licht hereinlässt, hält den Raum dämmrig und bringt Tageslicht herein, ohne das Baby zu wecken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorschul- und Schulalter"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für Kinder, die tagsüber spielen und Hausaufgaben machen, eignet sich ein Gewebe, das das Tageslicht filtert, oder ein Gewebe mit Verdunkelung (Dimout). Gewebe mit glatter Oberfläche, die sich feucht abwischen lassen, sind praktisch bei Farbe, Fingerabdrücken und Staub.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Motorisierte Variante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mit dem motorisierten Plissee mit Fernbedienung können Eltern das Plissee bedienen, ohne das Kind zu wecken. Bewahren Sie die Fernbedienung außerhalb der Reichweite der Kinder auf. Befindet sich unter dem Fenster ein Heizkörper, halten Sie das Plissee von der Wärmequelle fern.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Kinderzimmerfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Montage ohne Bohren (Klemmfix) hinterlässt in Mietwohnungen keine Spuren und erleichtert es, das Plissee an ein anderes Fenster zu versetzen, wenn das Kind größer wird und das Zimmer wechselt. Stellen Sie beim Aufmaß sicher, dass Fenstergriff und Rahmen dem Plissee nicht im Weg sind. In breiten Räumen oder Räumen mit Balkontür arbeitet das Plissee flügelweise, daher wird für jeden Flügel ein eigenes Plissee angebracht; mehrere Fenster lassen sich bei der motorisierten Variante mit einer Fernbedienung steuern.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wenn Sie ein Gewebemuster anfordern, sehen Sie Farbe und Struktur im eigenen Licht des Zimmers.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Ist ein Plissee für das Kinderzimmer sicher?",
+       "answer": "<p>Beim kabellosen System mit Federspannung gibt es keine herabhängende Schnur und keine Kette; damit entfällt die Gefahr, sich zu verfangen. Es wird dennoch empfohlen, Kinderbett und Bett vom Fenster fernzuhalten.</p>"
+      },
+      {
+       "question": "Verdunkelt es genug für den Mittagsschlaf?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird der Raum deutlich verdunkelt; an den Rändern können schmale Lichtlinien bleiben.</p>"
+      },
+      {
+       "question": "Gibt es farbige und gemusterte Varianten?",
+       "answer": "<p>Anhand des Gewebemusters können Sie Farbe und Struktur wählen; die Auswahl hängt vom Gewebe ab.</p>"
+      },
+      {
+       "question": "Wie wird das Plissee gereinigt?",
+       "answer": "<p>Gewebe mit glatter Oberfläche, die sich abwischen lassen, werden mit einem feuchten Tuch gereinigt; es gibt auch antistatische Varianten, die keinen Staub binden.</p>"
+      },
+      {
+       "question": "Lässt es sich in einer Mietwohnung ohne Bohren anbringen?",
+       "answer": "<p>Ja. Bei der Montage ohne Bohren bleiben am Fensterflügel keine Spuren, und beim Umzug können Sie das Plissee abnehmen und mitnehmen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour chambre d'enfant",
+   "slug": "store-plisse-pour-chambre-d-enfant",
+   "summary": "En chambre d’enfant, la sécurité du store passe d’abord, le sommeil ensuite. Sans cordon, il écarte le risque d’étranglement, et le blackout protège la sieste.",
+   "meta_title": "Store plissé chambre d’enfant | Sans cordon",
+   "meta_description": "Store plissé pour chambres d’enfant et de bébé : mécanisme sans fil, sans cordon, occultation pour la sieste, tissu facile à essuyer et montage sans perçage.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à une chambre d’enfant"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une chambre d’enfant, le cordon ou la chaînette pendante est le plus grand risque. Le store plissé sans fil, à ressort, n’a aucun cordon dans lequel s’emmêler : il se commande à la main ou au moteur. Garder le berceau et le lit à l’écart de la vitre reste néanmoins une bonne habitude.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le rythme de sommeil est le second sujet. Les enfants font la sieste à une heure ensoleillée et la lumière les réveille facilement. Un tissu blackout plonge nettement la pièce dans le noir, tandis qu’un tissu tamisant donne une lumière douce pendant les jeux. À mesure que l’enfant grandit, le besoin change : blackout à l’âge de bébé, tissu qui filtre la lumière à l’âge scolaire.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour une chambre d’enfant"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Chambre de bébé"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une chambre de bébé, un tissu blackout convient pour la sieste. Le modèle qui laisse entrer la lumière par le haut, partie basse fermée, garde la pièce tamisée et fait entrer la lumière du jour sans réveiller le bébé.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Âge préscolaire et scolaire"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour l’enfant qui joue et fait ses devoirs dans la journée, un tissu tamisant ou semi-occultant convient. Les tissus lisses, lavables à l’éponge humide, sont pratiques contre la peinture, les traces de doigts et la poussière.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Option motorisée"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store motorisé télécommandé permet aux parents de le commander sans réveiller l’enfant. Rangez la télécommande hors de portée des enfants. S’il y a un radiateur sous la fenêtre, gardez le store à l’écart de la source de chaleur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de chambre d’enfant"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le montage sans perçage (Klemmfix) ne laisse aucune trace dans un logement loué et permet de transférer facilement le store sur une autre vitre quand l’enfant grandit et change de chambre. En mesurant, assurez-vous que la poignée de la fenêtre et le dormant ne gênent pas le store. Dans les pièces larges ou avec porte-fenêtre, le store plissé fonctionnant vantail par vantail, un store distinct se pose sur chaque vantail. Avec l’option motorisée, plusieurs vitres se commandent avec une seule télécommande.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En demandant un échantillon de tissu, vous pouvez voir la couleur et la texture sous la lumière propre de la pièce.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Le store plissé est-il sûr pour une chambre d’enfant ?",
+       "answer": "<p>Le système sans fil à ressort n’a ni cordon ni chaînette pendants : le risque d’étranglement disparaît. Il est tout de même recommandé de garder le berceau et le lit à l’écart de la vitre.</p>"
+      },
+      {
+       "question": "Obscurcit-il assez pour la sieste ?",
+       "answer": "<p>Avec un tissu blackout, la pièce est nettement obscurcie, mais de fins liserés de lumière peuvent subsister sur les bords.</p>"
+      },
+      {
+       "question": "Existe-t-il des options colorées et à motifs ?",
+       "answer": "<p>Vous pouvez choisir la couleur et la texture sur l’échantillon de tissu. Les variantes dépendent du tissu.</p>"
+      },
+      {
+       "question": "Comment nettoie-t-on le store ?",
+       "answer": "<p>Les tissus lisses et lavables s’essuient à l’éponge humide. Il existe aussi des options antistatiques qui retiennent moins la poussière.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer dans un logement loué ?",
+       "answer": "<p>Oui. Avec le montage sans perçage, l’ouvrant ne garde aucune trace, et en cas de déménagement vous pouvez démonter le store et l’emporter.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Kinderkamer",
+   "slug": "plissegordijn-voor-kinderkamer",
+   "summary": "In de kinderkamer komt veiligheid eerst en slaapritme tweede. Een koordloos gordijn neemt het risico op verstrikking weg, verduisterende stof beschermt het dutje.",
+   "meta_title": "Plisségordijn voor kinderkamer | Koordloos en verduisterend",
+   "meta_description": "Plisségordijn voor kinder- en babykamers: koordloos mechanisme, verduistering voor het dutje, afneembare stof en informatie over montage zonder boren.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor de kinderkamer?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een kinderkamer is een hangend koord of een ketting het grootste risico. Bij een koordloze plisségordijn met veerspanning is er geen koord waarin iemand kan verstrikken; het gordijn wordt met de hand of met een motor bediend. Het blijft wel een goede gewoonte om het ledikant en het bed uit de buurt van het raam te houden.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het slaapritme is het tweede punt. Kinderen gaan voor hun middagdutje op een zonnig uur naar bed en worden door licht gemakkelijk wakker. Blackout-stof maakt de kamer merkbaar donker; lichtfilterende stof geeft tijdens het spelen zacht licht. Naarmate het kind groeit, verandert de behoefte: in de babytijd verduistering, op schoolleeftijd stof die het licht filtert.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor de kinderkamer?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Babykamer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een babykamer is blackout-stof geschikt voor het dutje overdag. Een model dat onderin gesloten blijft en bovenin licht binnenlaat, houdt de kamer schemerig en laat daglicht binnen zonder de baby wakker te maken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Peuter- en schoolleeftijd"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor een kind dat overdag speelt en huiswerk maakt, zijn lichtfilterende of verduisterende stof (dimout) geschikt. Stoffen met een gladde structuur die met een vochtige doek kunnen worden afgenomen, zijn praktisch bij verf, vingerafdrukken en stof.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gemotoriseerde uitvoering"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Met een gemotoriseerd gordijn met afstandsbediening kunnen ouders het gordijn bedienen zonder het kind wakker te maken. Bewaar de afstandsbediening buiten het bereik van kinderen. Zit er onder het raam een radiator, houd het gordijn dan uit de buurt van de warmtebron.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor ramen in de kinderkamer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Montage zonder boren (klemmfix) laat in een huurwoning geen sporen na en maakt het gemakkelijk om het gordijn naar een ander raam mee te nemen als het kind groter wordt en van kamer wisselt. Zorg er bij het opmeten voor dat de raamgreep en het kozijn het gordijn niet in de weg zitten. In brede kamers of kamers met een balkondeur werkt de plisségordijn per raamvleugel, dus wordt op elke vleugel een apart gordijn geplaatst; meerdere ramen zijn bij de gemotoriseerde uitvoering met één afstandsbediening te bedienen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Door een stofstaal aan te vragen ziet u kleur en structuur in het eigen licht van de kamer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Is een plisségordijn veilig voor een kinderkamer?",
+       "answer": "<p>Bij het koordloze systeem met veerspanning zijn er geen hangend koord en ketting; dat neemt het risico op verstrikking weg. Het is toch aan te raden het ledikant en het bed uit de buurt van het raam te houden.</p>"
+      },
+      {
+       "question": "Verduistert het genoeg voor het middagdutje?",
+       "answer": "<p>Met blackout-stof wordt de kamer merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+      },
+      {
+       "question": "Zijn er opties met kleuren en patronen?",
+       "answer": "<p>U kunt kleur en structuur kiezen aan de hand van het stofstaal; het aanbod verschilt per stof.</p>"
+      },
+      {
+       "question": "Hoe wordt het gordijn schoongemaakt?",
+       "answer": "<p>Opties met een gladde structuur die afneembaar zijn, worden met een vochtige doek afgenomen; er zijn ook antistatische opties die geen stof vasthouden.</p>"
+      },
+      {
+       "question": "Kan het in een huurwoning zonder boren worden bevestigd?",
+       "answer": "<p>Ja. Bij montage zonder boren blijft er geen spoor op de raamvleugel achter en kunt u het gordijn bij een verhuizing meenemen.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

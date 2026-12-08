@@ -1,0 +1,546 @@
+{
+    "kind": "info",
+    "key": "colours",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Renkleri",
+            "slug": "plise-perde-renkleri",
+            "summary": "Profil ve kumaş rengini pencere çerçevesine, odanın ışığına ve dekorasyona göre nasıl seçeceğinizi anlatan renk rehberi.",
+            "meta_title": "Plise Perde Renkleri ve Renk Seçimi Rehberi",
+            "meta_description": "Plise perdede profil ve kumaş rengi nasıl seçilir? Çerçeve uyumu, oda ışığı ve kumaş etkisini öğrenin; numuneyle renkleri evinizde görün.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perdede Renk Seçimi Neden Önemlidir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plise perdede renk iki ayrı yerde karşınıza çıkar: kumaşın rengi ve perdeyi taşıyan profilin rengi. Kumaş, perdenin görünen gövdesidir ve odaya gelen ışığı ile mekânın havasını belirler. Profil ise perde kapalıyken ya da toplanmışken pencerenin kenarında kalır; bu yüzden çerçeveyle uyumu önemlidir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Üç şey seçimi yönlendirir: pencere çerçevesinin rengi, odanın duvar ve mobilya tonları, o odada ne kadar ışık istediğiniz. Önce profili çerçeveyle eşleştirin, sonra kumaş rengini odanın geri kalanıyla birlikte düşünün.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Profil Rengi Nasıl Seçilir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>En güvenli yol, profili pencere çerçevesinin rengine yakın seçmektir. Beyaz doğramada beyaz profil dikkat çekmeden birleşir. Koyu gri ya da siyah doğramada koyu profil çerçeveyi bölmeden devam eder. Ahşap görünümlü doğramada ise aynı sıcaklıktaki bir ton daha uyumlu durur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Çerçeve rengi karışıksa ya da perdeyi sonradan farklı bir doğramaya taşıyabilirsiniz diye düşünüyorsanız nötr bir ton tercih edin. Profil ve kumaş rengi birbirinden bağımsız seçilir; ikisinin aynı olması gerekmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kumaş Rengi Işığı ve Atmosferi Nasıl Değiştirir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Açık renkli kumaşlar ışığı yumuşatarak içeri alır ve odayı daha geniş gösterir. Koyu renkli kumaşlar ışığı daha çok tutar, odaya sakin ve sıcak bir hava verir. Ancak ışık geçirgenliğini belirleyen yalnızca renk değildir; kumaşın yapısı ve türü de aynı derecede etkilidir. Tam karartma isteyen biri koyu renkle yetinmemeli, karartma kumaşını seçmelidir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kumaş türüne göre sunulan renkler de değişir. Bu yüzden önce ışık ihtiyacınıza göre kumaş türünü, ardından o türün renkleri arasından odanıza uygun olanı seçmek en doğru sıradır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Odaya Göre Renk Seçimi"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Oturma odası: gün ışığını yumuşatan açık ve sıcak tonlar, duvar ve mobilyayla uyumlu nötr renkler iyi sonuç verir.",
+                        "Yatak odası: uykuyu bölmemesi için karartmalı kumaş ve sakin, nötr bir ton uygundur.",
+                        "Çocuk odası: yumuşak ve açık tonlar odayı ferah tutar; karartma gerekiyorsa kumaş türü buna göre seçilir.",
+                        "Mutfak ve banyo: açık ve silinmesi kolay görünen tonlar tercih edilir; nemli ortam için kumaş türünü de düşünün.",
+                        "Çalışma odası: ekran yansımasını azaltan, gözü yormayan nötr tonlar uygundur.",
+                        "Sinema ve oyun odası: tam karartma ve koyu bir ton, ışığın odaya sızmasını en aza indirir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Rengi Satın Almadan Önce Görmek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ekranda görünen renk; ekranın ayarına, gün ışığına ve odadaki aydınlatmaya göre gerçek rengten farklı görünebilir. Bu yüzden kararsız kaldığınız renkler için kumaş numunesi isteyin. Numune, ürün sayfasından sepete eklenerek talep edilir; elinize ulaşınca rengi kendi pencerenizin önünde, sabah ve akşam ışığında karşılaştırabilirsiniz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hizmet bölgelerinde ücretsiz keşif randevusu da alabilirsiniz; ekip adresinize gelir ve renk ile kumaş türünü yerinde birlikte değerlendirir. Diğer illere ürünler kargoyla gönderilir. Perdeler ölçüye özel üretilir ve ölçü sipariş sırasında girilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Profil rengi ile kumaş rengi aynı olmak zorunda mı?",
+                            "answer": "<p>Hayır. İkisi birbirinden bağımsız seçilir. Profili pencere çerçevesine, kumaşı odanın ışığına ve dekorasyonuna göre belirlemek en dengeli sonucu verir.</p>"
+                        },
+                        {
+                            "question": "Hangi renkteki kumaş daha çok ışık geçirir?",
+                            "answer": "<p>Aynı kumaş türünde açık renkler ışığı daha çok geçirir, koyu renkler daha az geçirir. Ancak asıl fark kumaş türünden gelir; tül yapıdaki bir kumaş koyu renkte bile karartma kumaşından fazla ışık geçirir.</p>"
+                        },
+                        {
+                            "question": "Ekranda gördüğüm renk gerçek renkle aynı mı?",
+                            "answer": "<p>Birebir aynı olmayabilir; ekran ayarları ve ortam ışığı rengi değiştirir. Kesin karar için kumaş numunesi isteyin ve rengi kendi pencerenizin önünde görün.</p>"
+                        },
+                        {
+                            "question": "Kumaş numunesini nasıl isteyebilirim?",
+                            "answer": "<p>Ürün sayfasından numuneyi sepete ekleyerek talep edersiniz. Hizmet bölgesindeyseniz ücretsiz keşif randevusuyla renkleri yerinde de görebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Kiralık evde nasıl bir renk seçmeliyim?",
+                            "answer": "<p>Nötr ve açık tonlar, farklı odalara ve ileride taşınacağınız evlere de uyum sağladığı için güvenli bir seçimdir. Profili çerçeve rengine yakın tutmak perdeyi daha az dikkat çekici yapar.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Colors",
+            "slug": "pleated-blind-colors",
+            "summary": "A guide to choosing profile and fabric colors by window frame, room light and decor, with tips for seeing them at home.",
+            "meta_title": "Pleated Blind Colors and How to Choose Them",
+            "meta_description": "How do you choose the profile and fabric color of a pleated blind? Learn how frames, room light and fabric affect the result, and order a swatch.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Why Does Color Matter for a Pleated Blind?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pleated blind has two colors to decide on: the fabric and the profile that carries it. The fabric is the part you see most. It sets how much light enters and how the room feels. The profile stays at the edge of the window whether the blind is open or closed, so it should sit well with the frame.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Three things guide the choice: the color of your window frame, the tones of the walls and furniture, and how much light you want in that room. Match the profile to the frame first, then pick the fabric color with the rest of the room in mind.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Choose the Profile Color?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The safest approach is to stay close to the frame color. On white frames a white profile blends in quietly. On dark gray or black frames a dark profile continues the line of the frame. On wood-look frames, a tone with the same warmth looks more natural.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If the frames are mixed, or you may move the blind to another window later, choose a neutral tone. Profile and fabric colors are chosen independently, so they do not have to match.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Does Fabric Color Change Light and Mood?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Light fabrics soften the daylight and let more of it in, which makes a room feel larger. Dark fabrics hold more light back and give a calm, warm atmosphere. Color is not the only factor, though: the construction and type of the fabric matter just as much. If you want full darkness, choose a blackout fabric rather than relying on a dark color.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The colors on offer also differ from one fabric type to another. The best order is to pick the fabric type by the light you need, then choose among that type's colors the one that suits your room.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choosing Colors Room by Room"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Living room: light and warm tones that soften daylight, or neutrals that match walls and furniture.",
+                        "Bedroom: a blackout fabric in a calm, neutral shade so light does not interrupt sleep.",
+                        "Children's room: soft, light tones keep the room airy; if you need darkness, choose the fabric type accordingly.",
+                        "Kitchen and bathroom: light tones that look easy to keep clean; consider the fabric type for humid rooms.",
+                        "Home office: neutral tones that reduce glare on screens and are easy on the eyes.",
+                        "Media or game room: full blackout in a dark tone keeps stray light to a minimum."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Seeing the Color Before You Decide"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A color on screen can look different from the real fabric, depending on your display, daylight and the lighting in the room. If you are unsure, request a fabric swatch. You add the swatch to your cart from the product page, and once it arrives you can compare the color at your own window in morning and evening light.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In our service areas you can also book a free survey visit, where the team looks at colors and fabric types with you on site. Orders outside the service areas are shipped by cargo. Every blind is made to measure, and you enter the measurements when you order.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Do the profile and the fabric have to be the same color?",
+                            "answer": "<p>No. They are chosen independently. Matching the profile to the window frame and the fabric to the room's light and decor gives the most balanced result.</p>"
+                        },
+                        {
+                            "question": "Which fabric colors let in more light?",
+                            "answer": "<p>Within the same fabric type, lighter colors let in more light and darker ones less. The bigger difference comes from the fabric type: a sheer fabric in a dark shade can still let in more light than a blackout fabric.</p>"
+                        },
+                        {
+                            "question": "Is the color on my screen the same as the real color?",
+                            "answer": "<p>Not exactly, because display settings and room light change how a color looks. For a final decision, request a fabric swatch and see the color in front of your own window.</p>"
+                        },
+                        {
+                            "question": "How can I request a fabric swatch?",
+                            "answer": "<p>Add the swatch to your cart from the product page. If you live in a service area, a free survey visit lets you see the colors on site as well.</p>"
+                        },
+                        {
+                            "question": "Which color is a safe choice for a rented home?",
+                            "answer": "<p>Neutral, light tones suit different rooms and later moves. Keeping the profile close to the frame color makes the blind less conspicuous.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Farben",
+            "slug": "plissee-farben",
+            "summary": "Ratgeber zur Wahl von Profil- und Stofffarbe nach Fensterrahmen, Raumlicht und Einrichtung, mit Tipps zum Ausprobieren zu Hause.",
+            "meta_title": "Plissee-Farben und Farbwahl: der Ratgeber",
+            "meta_description": "Wie wählen Sie Profil- und Stofffarbe beim Plissee? Erfahren Sie, wie Rahmen, Raumlicht und Stoff wirken, und bestellen Sie ein Stoffmuster.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Warum ist die Farbwahl beim Plissee wichtig?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beim Plissee entscheiden Sie über zwei Farben: die des Stoffs und die des Profils, das ihn trägt. Der Stoff ist der sichtbare Hauptteil. Er bestimmt, wie viel Licht in den Raum kommt und welche Stimmung entsteht. Das Profil bleibt am Fensterrand, ob das Plissee offen oder geschlossen ist, und sollte daher zum Rahmen passen.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Drei Dinge geben die Richtung vor: die Farbe Ihres Fensterrahmens, die Töne von Wänden und Möbeln und die Lichtmenge, die Sie in diesem Raum wünschen. Stimmen Sie zuerst das Profil auf den Rahmen ab und wählen Sie dann die Stofffarbe im Zusammenspiel mit dem übrigen Raum.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie wählen Sie die Profilfarbe?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Am sichersten bleiben Sie nah an der Rahmenfarbe. Bei weißen Rahmen fügt sich ein weißes Profil unauffällig ein. Bei dunkelgrauen oder schwarzen Rahmen setzt ein dunkles Profil die Linie des Rahmens fort. Bei Rahmen in Holzoptik wirkt ein Ton mit ähnlicher Wärme natürlicher.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sind die Rahmen uneinheitlich oder möchten Sie das Plissee später an einem anderen Fenster verwenden, wählen Sie einen neutralen Ton. Profil- und Stofffarbe werden unabhängig voneinander gewählt und müssen nicht übereinstimmen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie verändert die Stofffarbe Licht und Stimmung?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Helle Stoffe mildern das Tageslicht und lassen mehr davon durch, der Raum wirkt größer. Dunkle Stoffe halten mehr Licht zurück und schaffen eine ruhige, warme Atmosphäre. Die Farbe allein entscheidet aber nicht über die Lichtdurchlässigkeit; Aufbau und Art des Stoffs spielen eine ebenso große Rolle. Wer völlige Dunkelheit möchte, wählt einen Verdunkelungsstoff und verlässt sich nicht auf einen dunklen Farbton.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Auch das Farbangebot unterscheidet sich je nach Stoffart. Am besten wählen Sie zuerst die Stoffart nach dem gewünschten Licht und suchen dann aus deren Farben die passende für Ihren Raum aus.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Farbwahl nach Raum"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Wohnzimmer: helle, warme Töne, die das Tageslicht mildern, oder Neutraltöne passend zu Wänden und Möbeln.",
+                        "Schlafzimmer: ein Verdunkelungsstoff in einem ruhigen, neutralen Ton, damit Licht den Schlaf nicht stört.",
+                        "Kinderzimmer: sanfte, helle Töne halten den Raum luftig; für Dunkelheit wählen Sie die Stoffart entsprechend.",
+                        "Küche und Bad: helle Töne, die pflegeleicht wirken; für feuchte Räume lohnt ein Blick auf die Stoffart.",
+                        "Arbeitszimmer: neutrale Töne, die Spiegelungen auf Bildschirmen mindern und die Augen schonen.",
+                        "Heimkino und Spielzimmer: vollständige Verdunkelung in einem dunklen Ton hält Streulicht auf ein Minimum."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Die Farbe vor der Entscheidung sehen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Eine Farbe am Bildschirm kann vom echten Stoff abweichen, je nach Display, Tageslicht und Beleuchtung im Raum. Bei Unsicherheit fordern Sie ein Stoffmuster an. Sie legen das Muster auf der Produktseite in den Warenkorb; sobald es bei Ihnen ist, vergleichen Sie die Farbe am eigenen Fenster im Morgen- und Abendlicht.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In unseren Servicegebieten können Sie außerdem einen kostenlosen Beratungstermin vereinbaren, bei dem das Team Farben und Stoffarten vor Ort mit Ihnen anschaut. In andere Regionen versenden wir per Paketdienst. Jedes Plissee wird nach Maß gefertigt, und die Maße geben Sie bei der Bestellung ein.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Müssen Profil und Stoff dieselbe Farbe haben?",
+                            "answer": "<p>Nein. Beides wird unabhängig gewählt. Am ausgewogensten wirkt es, das Profil auf den Fensterrahmen und den Stoff auf Licht und Einrichtung des Raums abzustimmen.</p>"
+                        },
+                        {
+                            "question": "Welche Stofffarben lassen mehr Licht durch?",
+                            "answer": "<p>Innerhalb derselben Stoffart lassen helle Farben mehr Licht durch, dunkle weniger. Den größeren Unterschied macht die Stoffart: Ein transparenter Stoff in dunklem Ton kann immer noch mehr Licht durchlassen als ein Verdunkelungsstoff.</p>"
+                        },
+                        {
+                            "question": "Entspricht die Farbe am Bildschirm der echten Farbe?",
+                            "answer": "<p>Nicht genau, denn Displayeinstellungen und Raumlicht verändern den Farbeindruck. Für die endgültige Entscheidung fordern Sie ein Stoffmuster an und sehen die Farbe vor Ihrem eigenen Fenster.</p>"
+                        },
+                        {
+                            "question": "Wie kann ich ein Stoffmuster anfordern?",
+                            "answer": "<p>Legen Sie das Muster auf der Produktseite in den Warenkorb. Wohnen Sie in einem Servicegebiet, können Sie die Farben bei einem kostenlosen Beratungstermin auch vor Ort ansehen.</p>"
+                        },
+                        {
+                            "question": "Welche Farbe ist für eine Mietwohnung sicher?",
+                            "answer": "<p>Neutrale, helle Töne passen zu verschiedenen Räumen und späteren Umzügen. Ein Profil nahe der Rahmenfarbe lässt das Plissee weniger auffallen.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Couleurs de stores plissés",
+            "slug": "couleurs-stores-plisses",
+            "summary": "Guide pour choisir la couleur du profilé et du tissu selon le cadre de fenêtre, la lumière de la pièce et la décoration.",
+            "meta_title": "Couleurs de stores plissés : guide de choix",
+            "meta_description": "Comment choisir la couleur du profilé et du tissu d'un store plissé ? Cadre, lumière et tissu expliqués, avec un échantillon pour voir chez vous.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pourquoi la couleur compte pour un store plissé"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store plissé réunit deux couleurs à choisir : celle du tissu et celle du profilé qui le porte. Le tissu est la partie la plus visible. Il détermine la quantité de lumière qui entre et l'ambiance de la pièce. Le profilé reste au bord de la fenêtre, store ouvert ou fermé, et doit donc s'accorder avec le cadre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Trois éléments guident le choix : la couleur du cadre de la fenêtre, les tons des murs et des meubles, et la lumière souhaitée dans la pièce. Accordez d'abord le profilé au cadre, puis choisissez la couleur du tissu en pensant au reste de la pièce.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment choisir la couleur du profilé"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le plus sûr est de rester proche de la couleur du cadre. Sur un cadre blanc, un profilé blanc se fond discrètement. Sur un cadre gris foncé ou noir, un profilé sombre prolonge la ligne du cadre. Sur un cadre aspect bois, un ton de même chaleur paraît plus naturel.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si les cadres sont variés, ou si vous pensez déplacer le store plus tard sur une autre fenêtre, optez pour un ton neutre. Le profilé et le tissu se choisissent indépendamment : ils n'ont pas à être identiques.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment la couleur du tissu change la lumière et l'ambiance"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les tissus clairs adoucissent la lumière du jour et en laissent passer davantage, ce qui agrandit visuellement la pièce. Les tissus foncés retiennent plus de lumière et créent une atmosphère calme et chaleureuse. La couleur n'est toutefois pas seule en cause : la structure et le type du tissu comptent autant. Pour une obscurité totale, choisissez un tissu occultant plutôt que de compter sur une teinte sombre.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les coloris proposés varient aussi d'un type de tissu à l'autre. Le plus simple est de choisir d'abord le type de tissu selon la lumière voulue, puis la couleur qui convient à votre pièce parmi celles de ce type.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choisir la couleur pièce par pièce"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Salon : tons clairs et chaleureux qui adoucissent la lumière, ou neutres assortis aux murs et aux meubles.",
+                        "Chambre : un tissu occultant dans une teinte neutre et calme, pour que la lumière ne gêne pas le sommeil.",
+                        "Chambre d'enfant : des tons doux et clairs gardent la pièce aérée ; si vous voulez de l'obscurité, adaptez le type de tissu.",
+                        "Cuisine et salle de bains : des tons clairs, d'aspect facile à entretenir ; pensez au type de tissu pour les pièces humides.",
+                        "Bureau : des tons neutres qui limitent les reflets sur les écrans et reposent les yeux.",
+                        "Salle de cinéma ou de jeux : une occultation totale dans un ton sombre réduit au minimum la lumière parasite."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Voir la couleur avant de décider"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Une couleur à l'écran peut différer du tissu réel selon votre écran, la lumière du jour et l'éclairage de la pièce. En cas de doute, demandez un échantillon de tissu. Vous l'ajoutez au panier depuis la page du produit ; à réception, comparez la couleur devant votre propre fenêtre, à la lumière du matin et du soir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dans nos zones de service, vous pouvez aussi prendre rendez-vous pour une visite de repérage gratuite : l'équipe examine avec vous les couleurs et les types de tissu sur place. Hors de ces zones, les commandes partent par transporteur. Chaque store est fabriqué sur mesure et vous saisissez les dimensions lors de la commande.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Le profilé et le tissu doivent-ils avoir la même couleur ?",
+                            "answer": "<p>Non. Ils se choisissent indépendamment. Accorder le profilé au cadre de la fenêtre et le tissu à la lumière et à la décoration de la pièce donne le résultat le plus équilibré.</p>"
+                        },
+                        {
+                            "question": "Quelles couleurs de tissu laissent passer le plus de lumière ?",
+                            "answer": "<p>Dans un même type de tissu, les teintes claires laissent passer plus de lumière que les teintes foncées. La différence la plus nette vient toutefois du type de tissu : un voile de teinte sombre peut encore laisser passer plus de lumière qu'un tissu occultant.</p>"
+                        },
+                        {
+                            "question": "La couleur affichée à l'écran est-elle la couleur réelle ?",
+                            "answer": "<p>Pas exactement, car les réglages de l'écran et la lumière de la pièce modifient la perception. Pour décider, demandez un échantillon de tissu et voyez la couleur devant votre fenêtre.</p>"
+                        },
+                        {
+                            "question": "Comment demander un échantillon de tissu ?",
+                            "answer": "<p>Ajoutez l'échantillon au panier depuis la page du produit. Si vous habitez dans une zone de service, une visite de repérage gratuite permet aussi de voir les couleurs sur place.</p>"
+                        },
+                        {
+                            "question": "Quelle couleur choisir pour un logement en location ?",
+                            "answer": "<p>Les tons clairs et neutres s'adaptent à différentes pièces et à un futur déménagement. Un profilé proche de la couleur du cadre rend le store plus discret.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Kleuren van plisségordijnen",
+            "slug": "plissegordijn-kleuren",
+            "summary": "Gids voor het kiezen van profiel- en stofkleur op basis van raamkozijn, lichtinval en inrichting, met tips om kleuren thuis te zien.",
+            "meta_title": "Kleuren van plisségordijnen kiezen: de gids",
+            "meta_description": "Hoe kiest u de profiel- en stofkleur van een plisségordijn? Lees hoe kozijn, licht en stof werken en bestel een stofmonster om thuis te zien.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarom is kleur belangrijk bij een plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij een plisségordijn kiest u twee kleuren: die van de stof en die van het profiel dat de stof draagt. De stof is het meest zichtbare deel. Zij bepaalt hoeveel licht binnenkomt en welke sfeer de kamer krijgt. Het profiel blijft aan de rand van het raam zichtbaar, of het gordijn nu open of dicht is, en moet dus bij het kozijn passen.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Drie zaken sturen de keuze: de kleur van uw raamkozijn, de tinten van wanden en meubels en de hoeveelheid licht die u in die ruimte wilt. Stem eerst het profiel af op het kozijn en kies daarna de stofkleur in samenhang met de rest van de kamer.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe kiest u de profielkleur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De veiligste keuze ligt dicht bij de kleur van het kozijn. Bij witte kozijnen valt een wit profiel nauwelijks op. Bij donkergrijze of zwarte kozijnen zet een donker profiel de lijn van het kozijn voort. Bij kozijnen in houtlook oogt een tint met dezelfde warmte natuurlijker.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zijn de kozijnen gemengd, of verhuist het gordijn later misschien naar een ander raam, kies dan een neutrale tint. Profiel en stof kiest u los van elkaar; ze hoeven niet dezelfde kleur te hebben.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe verandert de stofkleur licht en sfeer?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Lichte stoffen temperen het daglicht en laten er meer van door, waardoor de kamer ruimer lijkt. Donkere stoffen houden meer licht tegen en geven een rustige, warme sfeer. Kleur alleen bepaalt de lichtdoorlatendheid echter niet: de opbouw en het type stof wegen even zwaar. Wilt u volledige duisternis, kies dan een verduisterende stof in plaats van te vertrouwen op een donkere kleur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ook het kleurenaanbod verschilt per stoftype. Kies daarom eerst het stoftype op basis van het licht dat u nodig hebt en zoek daarna uit de kleuren van dat type de tint die bij uw kamer past.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kleurkeuze per kamer"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Woonkamer: lichte, warme tinten die het daglicht temperen, of neutrale kleuren die bij wanden en meubels passen.",
+                        "Slaapkamer: een verduisterende stof in een rustige, neutrale tint, zodat licht de slaap niet verstoort.",
+                        "Kinderkamer: zachte, lichte tinten houden de kamer luchtig; wilt u verduistering, kies dan het stoftype daarop.",
+                        "Keuken en badkamer: lichte tinten die gemakkelijk schoon ogen; denk bij vochtige ruimtes aan het stoftype.",
+                        "Werkkamer: neutrale tinten die weerspiegeling op schermen verminderen en de ogen sparen.",
+                        "Thuisbioscoop en speelkamer: volledige verduistering in een donkere tint beperkt strooilicht tot het minimum."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "De kleur zien voordat u beslist"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een kleur op het scherm kan afwijken van de echte stof, afhankelijk van uw beeldscherm, het daglicht en de verlichting in de kamer. Twijfelt u, vraag dan een stofmonster aan. U legt het monster op de productpagina in uw winkelwagen; zodra het bij u is, vergelijkt u de kleur voor uw eigen raam in ochtend- en avondlicht.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In onze servicegebieden kunt u bovendien een gratis opmetafspraak maken, waarbij het team ter plaatse met u naar kleuren en stoftypen kijkt. Buiten die gebieden verzenden wij per pakketdienst. Elk gordijn wordt op maat gemaakt en de maten voert u in bij het bestellen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Moeten profiel en stof dezelfde kleur hebben?",
+                            "answer": "<p>Nee. U kiest ze los van elkaar. Het profiel afstemmen op het raamkozijn en de stof op het licht en de inrichting van de kamer geeft het meest evenwichtige resultaat.</p>"
+                        },
+                        {
+                            "question": "Welke stofkleuren laten meer licht door?",
+                            "answer": "<p>Binnen hetzelfde stoftype laten lichte kleuren meer licht door dan donkere. Het grootste verschil komt echter van het stoftype: een transparante stof in een donkere tint kan nog altijd meer licht doorlaten dan een verduisterende stof.</p>"
+                        },
+                        {
+                            "question": "Is de kleur op mijn scherm gelijk aan de echte kleur?",
+                            "answer": "<p>Niet precies, want schermsinstellingen en kamerlicht veranderen hoe een kleur eruitziet. Vraag voor een definitieve keuze een stofmonster aan en bekijk de kleur voor uw eigen raam.</p>"
+                        },
+                        {
+                            "question": "Hoe vraag ik een stofmonster aan?",
+                            "answer": "<p>Leg het monster op de productpagina in uw winkelwagen. Woont u in een servicegebied, dan kunt u de kleuren bij een gratis opmetafspraak ook ter plaatse bekijken.</p>"
+                        },
+                        {
+                            "question": "Welke kleur is veilig voor een huurwoning?",
+                            "answer": "<p>Neutrale, lichte tinten passen bij verschillende kamers en een latere verhuizing. Een profiel dat dicht bij de kozijnkleur ligt, valt minder op.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

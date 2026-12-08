@@ -1,0 +1,55 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'order_summary' => 'Besteloverzicht',
+    'not_an_invoice' => 'Dit document vervangt geen factuur.',
+    'production_sheet' => 'Productiebon',
+    'number' => 'Bestelnr.',
+    'product' => 'Product',
+    'size' => 'Afmetingen',
+    'quantity' => 'Aantal',
+    'amount' => 'Bedrag',
+    'total' => 'Totaal',
+    'due' => 'Streefdatum',
+    'picking_list' => 'Pluklijst',
+    'shipping_label' => 'Verzendlabel',
+    'recipient' => 'Ontvanger',
+    'carrier' => 'Vervoerder',
+    'consolidated_picking_list' => 'Gecombineerde picklijst',
+    'printed_at' => 'Afgedrukt op',
+    'order_count' => 'Aantal bestellingen',
+    'orders_column' => 'Bestellingen',
+    'units' => [
+        'mm' => 'mm',
+        'mm2' => 'mm²',
+        'piece' => 'st.',
+    ],
+    'warranty_certificate' => 'Garantiebewijs',
+    'delivered_on' => 'Leverdatum',
+    'component' => 'Onderdeel',
+    'warranty_period' => 'Garantietermijn',
+    'valid_until' => 'Geldig tot',
+    'months' => 'maanden',
+    'warranty_legal_note' => 'Dit garantiebewijs beperkt de wettelijke rechten van de consument en de aansprakelijkheid voor gebreken niet.',
+    'warranty_qr_hint' => 'Scan de QR-code om een serviceaanvraag te openen.',
+    'components' => [
+        'motor' => 'Motor',
+        'mechanism' => 'Bedieningsmechanisme',
+        'fabric' => 'Stof',
+        'profile' => 'Profiel',
+    ],
+    'delivery_receipt' => [
+        'signature' => 'Handtekening van de klant',
+        'title' => 'Opleverbon',
+        'confirmed_at' => 'Bevestigd op',
+        'checklist' => 'Checklist',
+        'not_applicable' => 'Niet van toepassing: :reason',
+        'checked' => 'Gecontroleerd',
+        'method' => [
+            'sms_code' => 'Door de klant bevestigd met een sms-code',
+            'on_screen_signature' => 'Door de klant op het scherm bevestigd',
+        ],
+    ],
+];

@@ -1,0 +1,71 @@
+<?php
+
+declare(strict_types=1);
+
+// Shopping components: applied filters, result count, sort, product sections, unit price, promo terms, cart confirmation, rating distribution, submit button, payment states, return guard and order confirmation.
+return [
+    'applied' => ['label' => 'Angewendete Filter', 'clear_all' => 'Alle zurücksetzen', 'announce' => '{0} Keine Filter angewendet.|{1} :count Filter angewendet.|[2,*] :count Filter angewendet.'],
+    'result_count' => ['none' => 'Keine Produkte gefunden.', 'all' => '{0} Keine Produkte gefunden.|{1} :count Produkt|[2,*] :count Produkte', 'range' => '{0} Keine Produkte gefunden.|{1} :shown von :count Produkt wird angezeigt.|[2,*] :shown von :count Produkten werden angezeigt.', 'loading' => 'Ergebnisse werden aktualisiert.'],
+    'sort' => ['apply' => 'Sortieren'],
+    'section' => ['featured' => 'Empfohlene Produkte', 'related' => 'Ähnliche Produkte', 'complementary' => 'Passende Ergänzungen', 'recently_viewed' => 'Zuletzt angesehen', 'view_all' => 'Alle anzeigen'],
+    'unit_price' => [
+        'line' => ':price / :unit',
+        'spoken' => ':price pro :unit',
+        'basis' => 'Der Preis richtet sich nach der Fläche der von Ihnen eingegebenen Maße.',
+        'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'Stk.'],
+        'unit_long' => ['m2' => 'Quadratmeter', 'metre' => 'Meter', 'piece' => 'Stück'],
+    ],
+    'promo_terms' => [
+        'summary' => 'Kampagnenbedingungen',
+        'valid_between' => 'Gültig vom :from bis :to.',
+        'valid_from' => 'Gültig ab :date.',
+        'valid_until' => 'Gültig bis :date.',
+        'upcoming' => 'Diese Kampagne hat noch nicht begonnen.',
+        'ended' => 'Diese Kampagne ist beendet.',
+        'minimum_basket' => 'Mindestbestellwert: :amount.',
+        'lowest_price' => '{1} Niedrigster Preis des letzten Tages: :amount.|[2,*] Niedrigster Preis der letzten :count Tage: :amount.',
+    ],
+    'added' => [
+        'region' => 'Warenkorb-Hinweis',
+        'success' => 'Zum Warenkorb hinzugefügt.',
+        'error' => 'Der Artikel konnte nicht hinzugefügt werden.',
+        'error_hint' => 'Bitte versuchen Sie es erneut.',
+        'quantity' => 'Menge: :count',
+        'subtotal' => 'Zwischensumme: :amount',
+        'view_cart' => 'Warenkorb ansehen',
+        'checkout' => 'Zur Kasse',
+        'continue' => 'Weiter einkaufen',
+        'retry' => 'Erneut versuchen',
+    ],
+    'rating' => [
+        'label' => 'Bewertungsverteilung',
+        'average' => ':average von 5',
+        'stars' => '{1} :count Stern|[2,*] :count Sterne',
+        'filter' => 'Nur Bewertungen mit :stars Sternen anzeigen (:count)',
+        'clear' => 'Alle Bewertungen anzeigen',
+        'empty' => 'Noch keine Bewertungen.',
+        'total' => '{1} :count Bewertung insgesamt|[2,*] :count Bewertungen insgesamt',
+    ],
+    'submit' => ['busy' => 'Wird verarbeitet, bitte warten.', 'hint_once' => 'Ein Klick genügt; Ihre Anfrage wird nur einmal gesendet.'],
+    'payment' => [
+        'label' => 'Zahlungsstatus',
+        'reason' => 'Grund: :reason',
+        'processing' => ['title' => 'Ihre Zahlung wird verarbeitet', 'message' => 'Wir bestätigen Ihre Kartenzahlung. Bitte schließen oder aktualisieren Sie diese Seite nicht.'],
+        'verifying' => ['title' => 'Ihre Zahlung wird geprüft', 'message' => 'Wir warten auf die Bestätigung Ihrer Bank. Das dauert in der Regel nur wenige Sekunden.'],
+        'declined' => ['title' => 'Zahlung nicht genehmigt', 'message' => 'Ihre Bank hat die Zahlung nicht genehmigt. Es wurde kein Geld abgebucht.'],
+        'timed_out' => ['title' => 'Zeitüberschreitung bei der Zahlung', 'message' => 'Die Zahlung wurde nicht rechtzeitig abgeschlossen. Prüfen Sie bei Ihrer Bank, bevor Sie es erneut versuchen, damit nicht doppelt abgebucht wird.'],
+        'redirecting' => ['title' => 'Weiterleitung zu Ihrer Bank', 'message' => 'Sie werden zur 3-D-Secure-Prüfung an Ihre Bank weitergeleitet. Schließen Sie dieses Fenster nicht.'],
+        'session_expired' => ['title' => 'Ihre Bestellsitzung ist abgelaufen', 'message' => 'Zu Ihrer Sicherheit wurde die Sitzung beendet. Ihr Warenkorb ist gespeichert.'],
+        'actions' => ['retry' => 'Erneut versuchen', 'change_method' => 'Zahlungsart ändern', 'restore_cart' => 'Warenkorb wiederherstellen', 'sign_in' => 'Erneut anmelden'],
+    ],
+    'return_guard' => ['heading' => 'Zahlung läuft', 'text' => 'Verwenden Sie nicht die Zurück-Taste und schließen Sie diese Seite nicht, bis die Zahlung abgeschlossen ist. Wenn Sie jetzt gehen, bleibt Ihre Bestellung möglicherweise unbezahlt.', 'back' => 'Zurück zur Kasse'],
+    'order_confirmation' => [
+        'heading' => 'Bestellung erhalten',
+        'number' => 'Bestellnummer',
+        'email_sent' => 'Eine Bestätigung wurde an :email gesendet.',
+        'email_pending' => 'Eine Bestätigungs-E-Mail ist unterwegs.',
+        'next_heading' => 'Wie es weitergeht',
+        'delivery' => 'Voraussichtliche Lieferung',
+        'documents' => 'Dokumente',
+    ],
+];

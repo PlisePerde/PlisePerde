@@ -1,0 +1,55 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'order_summary' => 'Sipariş Özeti',
+    'not_an_invoice' => 'Bu belge fatura yerine geçmez.',
+    'production_sheet' => 'İmalat Kâğıdı',
+    'number' => 'Sipariş No',
+    'product' => 'Ürün',
+    'size' => 'Ölçü',
+    'quantity' => 'Adet',
+    'amount' => 'Tutar',
+    'total' => 'Toplam',
+    'due' => 'Termin',
+    'picking_list' => 'Toplama Listesi',
+    'shipping_label' => 'Kargo Etiketi',
+    'recipient' => 'Alıcı',
+    'carrier' => 'Kargo Firması',
+    'consolidated_picking_list' => 'Birleşik Toplama Listesi',
+    'printed_at' => 'Basım Zamanı',
+    'order_count' => 'Sipariş Sayısı',
+    'orders_column' => 'Siparişler',
+    'units' => [
+        'mm' => 'mm',
+        'mm2' => 'mm²',
+        'piece' => 'adet',
+    ],
+    'warranty_certificate' => 'Garanti Belgesi',
+    'delivered_on' => 'Teslim Tarihi',
+    'component' => 'Parça',
+    'warranty_period' => 'Garanti Süresi',
+    'valid_until' => 'Bitiş Tarihi',
+    'months' => 'ay',
+    'warranty_legal_note' => 'Bu belge, tüketicinin yasal haklarını ve ayıplı mal sorumluluğunu sınırlamaz.',
+    'warranty_qr_hint' => 'Servis talebi için QR kodu okutun.',
+    'components' => [
+        'motor' => 'Motor',
+        'mechanism' => 'Mekanizma',
+        'fabric' => 'Kumaş',
+        'profile' => 'Profil',
+    ],
+    'delivery_receipt' => [
+        'signature' => 'Müşteri İmzası',
+        'title' => 'Teslim Tutanağı',
+        'confirmed_at' => 'Onay Zamanı',
+        'checklist' => 'Kontrol Listesi',
+        'not_applicable' => 'Uygulanamaz: :reason',
+        'checked' => 'Kontrol Edildi',
+        'method' => [
+            'sms_code' => 'Müşteri SMS Koduyla Onayladı',
+            'on_screen_signature' => 'Müşteri Ekranda Onayladı',
+        ],
+    ],
+];

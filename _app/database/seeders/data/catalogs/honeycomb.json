@@ -1,0 +1,461 @@
+{
+    "category": "honeycomb-plise-perde",
+    "kind": "catalog",
+    "locales": {
+        "tr": {
+            "title": "Honeycomb Perde Katalog",
+            "slug": "honeycomb-perde-katalog",
+            "summary": "Honeycomb perde nedir, hücre yapısı nasıl çalışır ve hangi mekânlara uygundur? Seçim için gerekenler bu sayfada.",
+            "meta_title": "Honeycomb Perde Katalog: Seçim Rehberi",
+            "meta_description": "Petek hücreli honeycomb perdenin nasıl çalıştığını, tek ve çift hücre seçeneklerini ve doğru seçim için dikkat edilecekleri öğrenin.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Honeycomb Perde Nedir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Honeycomb perde, petek biçimli hücrelerden oluşan bir kumaşla üretilir. Hücrelerin içinde kalan hava katmanı, pencere ile oda arasında bir tampon oluşturur. Bu yapı ısı ve ses yalıtımına yardımcı olabilir ve ısı kaybını azaltmaya destek verir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Soğuk gelen pencereler, klima kullanılan odalar ve gürültülü cadde kenarındaki evler için uygun bir seçimdir. Üst-alt çift yönlü kontrol seçenekleriyle perdeyi ihtiyacınıza göre açabilirsiniz.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel üretildiği için ölçüyü sipariş sırasında kendiniz girersiniz; ölçü rehberi sitede vardır ve hizmet bölgelerinde keşif randevusu ücretsizdir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kumaş ve Işık Seçenekleri"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tek hücreli kumaş: Hafif yapısıyla yalıtıma destek olurken gün ışığını süzer.",
+                        "Çift hücreli kumaş: İki sıra hücre sunar; yalıtım beklentisi yüksek mekânlar için düşünülmüştür.",
+                        "Blackout honeycomb: Hücre içindeki katman ışığı büyük ölçüde keser; yatak odaları için uygundur.",
+                        "Yarı geçirgen kumaşlar: Gün ışığını yumuşatır ve odada aydınlık bir atmosfer korur."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Doğru Seçimi Yapmak İçin"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Hangi oda için seçiyorsunuz? Yatak ve çocuk odalarında blackout, oturma odasında yarı geçirgen kumaş düşünebilirsiniz.",
+                        "Yalıtım beklentiniz nedir? Beklentiniz yüksekse çift hücreli seçeneği değerlendirin.",
+                        "Hangi cephede kullanılacak? Soğuk veya gürültülü cepheler yapıdan daha çok fayda sağlar.",
+                        "Nasıl kontrol etmek istersiniz? Zincirli, ipsiz ve motorlu seçenekler arasından seçim yapabilirsiniz."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Rengi Nasıl Karar Verirsiniz?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ekran renkleri, bulunduğunuz mekânın ışığına göre farklı görünebilir. Kumaş numunesi isteyerek rengi kendi ışığınızda görebilirsiniz. Numune istemek, sipariş vermenizi gerektirmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sık Sorulan Sorular"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Honeycomb perde plise perdeden farklı mıdır?",
+                            "answer": "<p>Görünüşleri benzer olsa da honeycomb kumaşın içinde hücre boşlukları bulunur. Bu yapı yalıtıma yardımcı olabilir; plise ise tek katmanlıdır.</p>"
+                        },
+                        {
+                            "question": "Honeycomb perde ısı kaybını azaltır mı?",
+                            "answer": "<p>Hücrelerdeki hava katmanı ısı geçişini azaltmaya yardımcı olabilir. Sonuç, pencerenin yapısına ve montaja göre değişir.</p>"
+                        },
+                        {
+                            "question": "Tek ve çift hücre arasında nasıl seçim yaparım?",
+                            "answer": "<p>Daha hafif bir yapı istiyorsanız tek hücreyi, yalıtıma daha fazla önem veriyorsanız çift hücreyi seçebilirsiniz.</p>"
+                        },
+                        {
+                            "question": "Honeycomb perde hangi odalar için uygundur?",
+                            "answer": "<p>Soğuk gelen pencereler, yatak odaları ve çocuk odaları için uygundur. Gürültülü cephelerde de tercih edilebilir.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "title": "Honeycomb Blind Catalogue",
+            "slug": "honeycomb-blind-catalogue",
+            "summary": "What is a honeycomb blind, how does its cell structure work and which spaces suit it? Find what you need to choose here.",
+            "meta_title": "Honeycomb Blind Catalog: Buying Guide",
+            "meta_description": "Learn how honeycomb blinds work, what single and double cell options are available, and what to consider when choosing the right one.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Is a Honeycomb Blind?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A honeycomb blind is made with a fabric formed of honeycomb-shaped cells. The layer of air trapped inside the cells creates a buffer between the window and the room. This structure can help with heat and sound insulation and may help reduce heat loss.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>It is a good choice for cold windows, air-conditioned rooms and homes on a noisy street. With top-down bottom-up control options, you can open the blind as your needs require.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Because every blind is made to measure, you enter the size yourself when you order; a measuring guide is available on the site, and the survey appointment is free in our service areas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fabric and Light Options"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Single cell fabric: Its light structure supports insulation while filtering daylight.",
+                        "Double cell fabric: Offers two rows of cells; designed for spaces with high insulation expectations.",
+                        "Blackout honeycomb: The layer inside the cell blocks most of the light; suitable for bedrooms.",
+                        "Semi-sheer fabrics: Soften daylight and keep the room feeling bright."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Choosing the Right One"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Which room will you use it in? You might consider blackout for bedrooms and kids' rooms, and a semi-sheer fabric for the living room.",
+                        "What are your insulation expectations? If they are high, consider the double cell option.",
+                        "Which side of the house will it be on? Cold or noisy sides benefit more from this structure.",
+                        "How do you want to operate it? You can choose among chain, cordless and motorized options."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do You Decide on a Color?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Colors on a screen can look different in the light of your own space. By requesting a fabric sample, you can see the color in your own light. Requesting a sample does not obligate you to place an order.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Frequently Asked Questions"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Is a honeycomb blind different from a pleated blind?",
+                            "answer": "<p>Although they look similar, honeycomb fabric has cell cavities inside. This structure can help with insulation; a pleated blind has a single layer.</p>"
+                        },
+                        {
+                            "question": "Does a honeycomb blind reduce heat loss?",
+                            "answer": "<p>The layer of air in the cells can help reduce heat transfer. The result varies with the structure of the window and the installation.</p>"
+                        },
+                        {
+                            "question": "How do I choose between single and double cell?",
+                            "answer": "<p>If you want a lighter structure, choose single cell; if insulation matters more to you, choose double cell.</p>"
+                        },
+                        {
+                            "question": "Which rooms are honeycomb blinds suitable for?",
+                            "answer": "<p>They suit cold windows, bedrooms and kids' rooms. They can also be a good choice on noisy sides of the house.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "de": {
+            "title": "Wabenplissee-Katalog",
+            "slug": "wabenplissee-katalog",
+            "summary": "Was ist ein Wabenplissee, wie funktioniert die Kammerstruktur und für welche Räume eignet es sich? Alles für Ihre Auswahl finden Sie hier.",
+            "meta_title": "Wabenplissee-Katalog: Auswahlhilfe",
+            "meta_description": "Erfahren Sie, wie ein Wabenplissee mit wabenförmigen Kammern funktioniert, welche Ein- und Zweikammer-Optionen es gibt und worauf Sie achten sollten.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was ist ein Wabenplissee?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Wabenplissee wird aus einem Stoff mit wabenförmigen Kammern gefertigt. Die Luftschicht in den Kammern wirkt als Puffer zwischen Fenster und Raum. Diese Struktur kann die Wärme- und Schalldämmung unterstützen und dazu beitragen, Wärmeverluste zu verringern.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Es ist eine passende Wahl für kalte Fenster, klimatisierte Räume und Wohnungen an lauten Straßen. Mit der beidseitigen Bedienung von oben und unten können Sie das Plissee je nach Bedarf öffnen.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Da die Ware nach Maß gefertigt wird, geben Sie das Maß bei der Bestellung selbst ein; eine Messanleitung finden Sie auf der Website, und in den Servicegebieten ist der Aufmaßtermin kostenlos.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stoff- und Lichtoptionen"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Einkammer-Stoff: Filtert mit seiner leichten Bauweise das Tageslicht und unterstützt die Dämmung.",
+                        "Zweikammer-Stoff: Bietet zwei Kammerreihen; gedacht für Räume mit hohen Dämmerwartungen.",
+                        "Verdunkelndes Wabenplissee: Die Lage in der Kammer hält das Licht weitgehend ab; geeignet für Schlafzimmer.",
+                        "Lichtdurchlässige Stoffe: Machen das Tageslicht weicher und erhalten eine helle Atmosphäre im Raum."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Für die richtige Wahl"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Für welchen Raum wählen Sie aus? Für Schlaf- und Kinderzimmer können Sie einen verdunkelnden Stoff erwägen, für das Wohnzimmer einen lichtdurchlässigen.",
+                        "Was erwarten Sie von der Dämmung? Sind die Erwartungen hoch, prüfen Sie die Zweikammer-Option.",
+                        "An welcher Fassadenseite wird es eingesetzt? Kalte oder laute Seiten profitieren stärker von dieser Bauweise.",
+                        "Wie möchten Sie das Plissee bedienen? Sie können zwischen Kettenzug, Systemen ohne Schnur und motorisierten Antrieben wählen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie entscheiden Sie sich für eine Farbe?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Bildschirmfarben können je nach Licht in Ihren Räumen anders wirken. Mit einem Stoffmuster sehen Sie die Farbe in Ihrem eigenen Licht. Ein Muster anzufordern, verpflichtet Sie nicht zu einer Bestellung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Unterscheidet sich ein Wabenplissee von einem Plissee?",
+                            "answer": "<p>Obwohl sie sich optisch ähneln, hat das Wabenplissee Hohlräume im Stoff. Diese Struktur kann die Dämmung unterstützen; das Plissee dagegen ist einlagig.</p>"
+                        },
+                        {
+                            "question": "Verringert ein Wabenplissee den Wärmeverlust?",
+                            "answer": "<p>Die Luftschicht in den Kammern kann dazu beitragen, den Wärmedurchgang zu verringern. Das Ergebnis hängt von der Bauweise des Fensters und von der Montage ab.</p>"
+                        },
+                        {
+                            "question": "Wie wähle ich zwischen Einkammer- und Zweikammer-Stoff?",
+                            "answer": "<p>Wenn Sie eine leichtere Bauweise möchten, wählen Sie die Einkammer-Variante; legen Sie mehr Wert auf Dämmung, wählen Sie die Zweikammer-Variante.</p>"
+                        },
+                        {
+                            "question": "Für welche Räume eignet sich ein Wabenplissee?",
+                            "answer": "<p>Es eignet sich für kalte Fenster, Schlafzimmer und Kinderzimmer. Auch an lauten Fassadenseiten kann es bevorzugt werden.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "nl": {
+            "title": "Honingraat-plisségordijn-catalogus",
+            "slug": "honingraat-plissegordijn-catalogus",
+            "summary": "Wat is een honingraat-plisségordijn, hoe werkt de celstructuur en voor welke ruimtes is het geschikt? Alles voor uw keuze op deze pagina.",
+            "meta_title": "Honingraat-plisségordijn-catalogus: keuzegids",
+            "meta_description": "Lees hoe een honingraat-plisségordijn met cellen werkt, welke enkele en dubbele celopties er zijn en waarop u let om de juiste keuze te maken.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat is een honingraat-plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een honingraat-plisségordijn wordt gemaakt van stof met cellen in de vorm van een honingraat. De luchtlaag in de cellen vormt een buffer tussen het raam en de kamer. Deze structuur kan helpen bij warmte- en geluidsisolatie en ondersteunt het beperken van warmteverlies.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het is een goede keuze voor ramen die koud aanvoelen, kamers met airconditioning en woningen aan een rumoerige straat. Met de bediening van boven en van onder kunt u het gordijn openen zoals het u uitkomt.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Omdat de producten op maat worden gemaakt, voert u de maten zelf in bij het bestellen; de meetgids staat op de site en in de servicegebieden is een gratis afspraak om de maten op te nemen mogelijk.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Stof- en lichtopties"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Stof met enkele cel: de lichte constructie ondersteunt de isolatie en filtert het daglicht.",
+                        "Stof met dubbele cel: biedt twee rijen cellen; bedoeld voor ruimtes met hoge isolatieverwachtingen.",
+                        "Verduisterend honingraatgordijn: de laag in de cel houdt het licht grotendeels tegen; geschikt voor slaapkamers.",
+                        "Lichtdoorlatende stoffen: verzachten het daglicht en houden de kamer licht en open."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarop let u bij de keuze?"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Voor welke kamer kiest u? In slaap- en kinderkamers kunt u verduisterend overwegen, in de woonkamer een lichtdoorlatende stof.",
+                        "Wat verwacht u van de isolatie? Is de verwachting hoog, overweeg dan de dubbele cel.",
+                        "Aan welke gevel komt het gordijn? Koude of rumoerige gevels hebben het meeste baat bij deze constructie.",
+                        "Hoe wilt u het gordijn bedienen? U kunt kiezen uit bediening met ketting, zonder koord en motorisch."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe bepaalt u de kleur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Schermkleuren kunnen er anders uitzien, afhankelijk van het licht in uw ruimte. Met een stofstaal ziet u de kleur in uw eigen licht. Een staal aanvragen betekent niet dat u iets hoeft te bestellen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgestelde vragen"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Verschilt een honingraatgordijn van een plisségordijn?",
+                            "answer": "<p>Ze lijken op elkaar, maar de honingraatstof heeft holle cellen. Deze structuur kan helpen bij isolatie; een plisségordijn heeft één laag.</p>"
+                        },
+                        {
+                            "question": "Beperkt een honingraatgordijn warmteverlies?",
+                            "answer": "<p>De luchtlaag in de cellen kan helpen de warmteoverdracht te beperken. Het resultaat hangt af van de constructie van het raam en van de montage.</p>"
+                        },
+                        {
+                            "question": "Hoe kies ik tussen enkele en dubbele cel?",
+                            "answer": "<p>Wilt u een lichtere constructie, kies dan de enkele cel; hecht u meer waarde aan isolatie, dan kunt u de dubbele cel kiezen.</p>"
+                        },
+                        {
+                            "question": "Voor welke kamers is een honingraatgordijn geschikt?",
+                            "answer": "<p>Het is geschikt voor ramen die koud aanvoelen, slaapkamers en kinderkamers. Ook aan rumoerige gevels is het een goede keuze.</p>"
+                        }
+                    ]
+                }
+            ]
+        },
+        "fr": {
+            "title": "Catalogue de stores plissés nid d’abeille",
+            "slug": "catalogue-de-stores-plisses-nid-d-abeille",
+            "summary": "Qu’est-ce qu’un store nid d’abeille, comment fonctionnent ses alvéoles et à quelles pièces convient-il ? Tout pour choisir est ici.",
+            "meta_title": "Catalogue de stores nid d’abeille : guide de choix",
+            "meta_description": "Découvrez le fonctionnement du store nid d’abeille à alvéoles, les options à une ou deux rangées et les points à vérifier pour bien choisir.",
+            "blocks": [
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Qu’est-ce qu’un store plissé nid d’abeille ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le store plissé nid d’abeille est fabriqué dans un tissu formé d’alvéoles en forme de rayon de miel. La couche d’air emprisonnée dans les alvéoles crée un tampon entre la fenêtre et la pièce. Cette structure peut contribuer à l’isolation thermique et phonique et aider à limiter les déperditions de chaleur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>C’est un choix adapté aux fenêtres froides, aux pièces climatisées et aux logements donnant sur une rue bruyante. Grâce aux options de commande haut-bas à double sens, vous ouvrez le store selon vos besoins.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sur mesure, vos dimensions se saisissent vous-même à la commande. Le guide de mesure est disponible sur le site, et la visite de relevé est gratuite dans les zones de service.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Tissus et options de lumière"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tissu à alvéole simple : de structure légère, il filtre la lumière du jour tout en contribuant à l’isolation.",
+                        "Tissu à double alvéole : propose deux rangées d’alvéoles, pensé pour les pièces où les attentes d’isolation sont élevées.",
+                        "Nid d’abeille occultant : la couche placée dans les alvéoles coupe l’essentiel de la lumière, adapté aux chambres.",
+                        "Tissus semi-transparents : adoucissent la lumière du jour et gardent une atmosphère lumineuse dans la pièce."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pour bien choisir"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pour quelle pièce choisissez-vous ? Pour les chambres d’adulte et d’enfant, pensez à l’occultant, pour le salon, à un tissu semi-transparent.",
+                        "Quelles sont vos attentes en matière d’isolation ? Si elles sont élevées, envisagez l’option à double alvéole.",
+                        "Sur quelle façade sera-t-il posé ? Les façades froides ou bruyantes profitent davantage de cette structure.",
+                        "Comment souhaitez-vous le manœuvrer ? Vous pouvez choisir entre des options à chaînette, sans cordon et motorisées."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment choisir la couleur ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les couleurs à l’écran peuvent paraître différentes selon la lumière de votre pièce. En demandant un échantillon de tissu, vous voyez la couleur sous votre propre lumière. Demander un échantillon n’oblige pas à passer commande.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Questions fréquentes"
+                },
+                {
+                    "type": "faq",
+                    "items": [
+                        {
+                            "question": "Le store nid d’abeille est-il différent du store plissé ?",
+                            "answer": "<p>Leur aspect est proche, mais le tissu nid d’abeille renferme des cavités alvéolaires. Cette structure peut contribuer à l’isolation, le plissé, lui, n’a qu’une seule couche.</p>"
+                        },
+                        {
+                            "question": "Le store nid d’abeille réduit-il les déperditions de chaleur ?",
+                            "answer": "<p>La couche d’air dans les alvéoles peut aider à réduire le transfert de chaleur. Le résultat varie selon la structure de la fenêtre et la pose.</p>"
+                        },
+                        {
+                            "question": "Comment choisir entre alvéole simple et double ?",
+                            "answer": "<p>Si vous voulez une structure plus légère, choisissez l’alvéole simple, si l’isolation compte davantage pour vous, choisissez la double alvéole.</p>"
+                        },
+                        {
+                            "question": "Pour quelles pièces le store nid d’abeille convient-il ?",
+                            "answer": "<p>Il convient aux fenêtres froides, aux chambres d’adulte et d’enfant. Il peut aussi être préféré sur les façades bruyantes.</p>"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

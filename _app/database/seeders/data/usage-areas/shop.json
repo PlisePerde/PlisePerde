@@ -1,0 +1,556 @@
+{
+ "kind": "usage_area",
+ "group": "commercial",
+ "locales": {
+  "tr": {
+   "title": "Mağaza Plise Perde",
+   "slug": "magaza-plise-perde",
+   "summary": "Vitrin güneşi ürünleri soldurur, arka alan ise müşteri gözünden saklanmalıdır. Plise perde ikisini de cam hizasında çözer.",
+   "meta_title": "Mağaza Plise Perde | Vitrin ve Arka Alan Kontrolü",
+   "meta_description": "Mağaza vitrininde güneş kontrolü, depo ve kabin camlarında görsel düzen: ölçüye özel plise perdenin mağazada nasıl kullanıldığını okuyun.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mağazada Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mağaza camı iki iş görür: sokağa ürünü gösterir, içeriye de güneş getirir. Öğleden sonra vitrine dik gelen ışık kumaşı, deriyi ve ambalajı zamanla soldurabilir. Perde bu yüzden süs değil, ürünü koruyan bir araçtır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde cam hizasında durur, vitrin derinliğinden yer çalmaz. <strong>Üstten ve alttan açılan model</strong> alt bölümü kapalı tutarak sokak seviyesinden bakışı keser; üstten giren ışık mağazayı aydınlık bırakır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perdeyi seçmeden önce vitrinin hangi yöne baktığına ve güneşi gün içinde hangi saatte en sert aldığına bakın. Hangi camlara perde takılacağını bu gözlem belirler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mağaza İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vitrin Camı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ürün sergilenen camda gün ışığı ya da screen kumaş güneşi süzer, dışarıdan vitrine bakabilmeyi korur. Güneş vitrine yan yönden giriyorsa perdeyi yalnız o yöndeki cam bölümlerinde indirmeniz yeterlidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Depo ve Kabin Tarafı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Müşterinin görmemesi gereken alanlara bakan camlarda yarı karartma ya da tam karartma kumaş uygundur. Stok alanında düz yüzeyli, nemli bezle silinebilen kumaş bakımı kolaylaştırır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kabin ve deneme alanına bakan camda üstten ve alttan açılan model alt bölümü kapalı tutar. Mahremiyet korunur, üstten gelen ışık alanı aydınlık bırakır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kapanış Düzeni"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Gece kapanışında tam karartma kumaş içeriyi dışarıdan büyük ölçüde gizler",
+      "Motorlu ve uzaktan kumandalı seçenek birden fazla camı tek hareketle kapatır",
+      "Kablosuz yay gergili mekanizmada sarkan kordon yoktur"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mağaza Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vitrin camı geniştir. Plise perde kanat bazında çalıştığı için her cam bölümüne ayrı perde takılır ve yalnız güneş alan bölüm kapatılır. Ölçüyü alırken her bölümün genişliğini ve yüksekliğini ayrı yazın; raf ve teşhir ekipmanı gibi engelleri not edin.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde cam ile teşhir arasındaki dar aralıkta çalışacağından, katlanmış hâlde ne kadar yer tutacağını da hesaba katın. Montaj delmeden cam kanadına yapıldığı için kiralık dükkânda çerçeveye iz bırakmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Güneşten solmaya karşı yardımcı olur mu?",
+       "answer": "<p>Perde güneş ışığını süzdüğü ya da kestiği için ürünlerin doğrudan ışık almasını azaltır. Etkisi kumaşın yoğunluğuna ve camın yönüne bağlıdır.</p>"
+      },
+      {
+       "question": "Vitrindeki bütün camlara aynı perde takılır mı?",
+       "answer": "<p>Evet. Her cam bölümüne ayrı perde takılır; aynı kumaş kullanıldığında cephe düzenli görünür.</p>"
+      },
+      {
+       "question": "Kapanışta içerisi dışarıdan görünür mü?",
+       "answer": "<p>Tam karartma kumaş içeriyi büyük ölçüde gizler. Motorlu modelde birden fazla perde tek kumandayla kapatılır.</p>"
+      },
+      {
+       "question": "Kiralık dükkâna delmeden takılabilir mi?",
+       "answer": "<p>Evet. Montaj cam kanadına yapıldığı için duvara ve çerçeveye delik açılmaz.</p>"
+      },
+      {
+       "question": "Çok şubeli işletmeler sipariş verebilir mi?",
+       "answer": "<p>Toplu sipariş ve kurumsal teklif için satış ekibimizle iletişime geçebilirsiniz.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Shop",
+   "slug": "pleated-blind-for-shop",
+   "summary": "Display windows fade merchandise in the sun, while the back area should stay out of customers' sight. A pleated blind solves both at glass level.",
+   "meta_title": "Pleated Blind for Shop | Display and Back Area Control",
+   "meta_description": "Sun control in the shop window and visual order on storeroom and fitting room glass: read how made-to-measure pleated blinds are used in a shop.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Shop?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A shop window does two jobs: it shows the product to the street and lets the sun in. Light that hits the display at a steep angle in the afternoon can fade fabric, leather and packaging over time. So a blind here is not decoration but a tool that protects the product.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind stays at glass level and takes no space from the depth of the display. The <strong>model that opens from the top and the bottom</strong> keeps the lower part closed to block views from street level, while light entering from above keeps the shop bright.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Before choosing a blind, look at which way the display faces and at what hour of the day it takes the harshest sun. This observation decides which windows get a blind.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Shop?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Display Window"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On glass where products are displayed, light-filtering or screen fabric filters the sun and keeps the view into the display from outside. If the sun enters the display from the side, it is enough to lower the blind only on the glass sections on that side.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Storeroom and Fitting Room Side"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On windows facing areas customers should not see, room-darkening or blackout fabric is a good choice. In the stock area, smooth fabric that wipes clean with a damp cloth makes upkeep easier.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On glass facing the fitting room and try-on area, the model that opens from the top and the bottom keeps the lower part closed. Privacy is kept, and light from above keeps the area bright.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Closing-Time Routine"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "At closing, blackout fabric hides the interior from outside to a large extent",
+      "The motorized, remote-controlled option closes several windows in one motion",
+      "The cordless, spring-tensioned mechanism has no hanging cord"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Shop Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The display glass is wide. Because a pleated blind works sash by sash, a separate blind is fitted to each glass section, and only the section that gets the sun is covered. When measuring, write down the width and height of each section separately, and note obstacles such as shelves and display equipment.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Since the blind will work in the narrow gap between the glass and the display, also factor in how much space it takes up when folded. Because installation is done on the sash without drilling, no marks are left on the frame in a leased shop.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Does it help against sun fading?",
+       "answer": "<p>Because the blind filters or cuts sunlight, it reduces the direct light that products receive. The effect depends on the density of the fabric and the direction of the glass.</p>"
+      },
+      {
+       "question": "Is the same blind fitted to all the glass in the display?",
+       "answer": "<p>Yes. A separate blind is fitted to each glass section; when the same fabric is used, the facade looks orderly.</p>"
+      },
+      {
+       "question": "Can the inside be seen from outside at closing time?",
+       "answer": "<p>Blackout fabric hides the interior to a large extent. With the motorized model, several blinds are closed with one remote.</p>"
+      },
+      {
+       "question": "Can it be fitted to a rented shop without drilling?",
+       "answer": "<p>Yes. Because it mounts on the window sash, no holes are made in the wall or the frame.</p>"
+      },
+      {
+       "question": "Can multi-location businesses place an order?",
+       "answer": "<p>For bulk orders and a corporate quote, you can contact our sales team.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Geschäft",
+   "slug": "plissee-fuer-geschaeft",
+   "summary": "Die Sonne am Schaufenster lässt Waren ausbleichen, und der rückwärtige Bereich soll den Blicken der Kunden entzogen sein. Das Plissee löst beides auf Fensterhöhe.",
+   "meta_title": "Plissee fürs Geschäft | Schaufenster und Lager im Griff",
+   "meta_description": "Sonnenschutz am Schaufenster, Sichtordnung an Lager- und Kabinenfenstern: So wird ein Plissee nach Maß im Geschäft eingesetzt.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Geschäft geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Schaufenster hat zwei Aufgaben: Es zeigt der Straße die Ware und lässt zugleich die Sonne herein. Das am Nachmittag senkrecht auf das Schaufenster fallende Licht kann Stoffe, Leder und Verpackungen mit der Zeit ausbleichen. Das Plissee ist deshalb kein Schmuck, sondern ein Mittel, die Ware zu schützen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee bleibt in Fensterhöhe und nimmt dem Schaufenster keine Tiefe. Beim <strong>von oben und von unten zu öffnenden Modell</strong> bleibt der untere Teil geschlossen und hält so Blicke aus Straßenhöhe ab; das von oben einfallende Licht lässt das Geschäft hell.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bevor Sie das Plissee wählen, achten Sie darauf, in welche Richtung das Schaufenster zeigt und zu welcher Tageszeit es die härteste Sonne bekommt. Diese Beobachtung entscheidet, an welchen Fenstern ein Plissee angebracht wird.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Geschäft?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schaufenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Am Fenster, in dem Ware ausgestellt wird, filtert ein Tageslicht- oder Screen-Gewebe die Sonne und erhält den Blick von außen auf das Schaufenster. Fällt die Sonne seitlich ins Schaufenster, genügt es, das Plissee nur an den Fensterabschnitten auf dieser Seite herabzulassen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lager- und Kabinenseite"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An Fenstern zu Bereichen, die Kunden nicht sehen sollen, eignet sich ein Gewebe mit Verdunkelung (Dimout) oder ein Blackout-Gewebe. Im Lagerbereich erleichtert ein Gewebe mit glatter Oberfläche, das sich feucht abwischen lässt, die Pflege.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An Fenstern zu Umkleide- und Anprobebereich hält das von oben und von unten zu öffnende Modell den unteren Teil geschlossen. Die Privatsphäre bleibt gewahrt, und das von oben einfallende Licht hält den Bereich hell.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Ladenschluss"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Beim Ladenschluss am Abend verbirgt ein Blackout-Gewebe das Innere weitgehend vor Blicken von außen",
+      "Bei der motorisierten Variante mit Fernbedienung werden mehrere Fenster mit einem Handgriff geschlossen",
+      "Beim kabellosen Mechanismus mit Federspannung gibt es keine herabhängende Kordel"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Geschäftsfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Schaufenster ist breit. Da das Plissee flügelweise arbeitet, wird an jedem Fensterabschnitt ein eigenes Plissee angebracht, und nur der Abschnitt mit Sonne wird geschlossen. Geben Sie beim Aufmaß Breite und Höhe jedes Abschnitts einzeln an; notieren Sie Hindernisse wie Regale und Präsentationsausstattung.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da das Plissee im schmalen Raum zwischen Fenster und Auslage arbeitet, bedenken Sie auch, wie viel Platz es im zusammengefalteten Zustand braucht. Weil die Montage ohne Bohren am Fensterflügel erfolgt, hinterlässt sie in gemieteten Läden keine Spuren am Rahmen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Hilft es gegen das Ausbleichen durch die Sonne?",
+       "answer": "<p>Da das Plissee das Sonnenlicht filtert oder abhält, trifft weniger direktes Licht auf die Waren. Die Wirkung hängt von der Dichte des Gewebes und der Ausrichtung des Fensters ab.</p>"
+      },
+      {
+       "question": "Wird an allen Fenstern des Schaufensters dasselbe Plissee angebracht?",
+       "answer": "<p>Ja. An jedem Fensterabschnitt wird ein eigenes Plissee befestigt; mit demselben Gewebe wirkt die Fassade geordnet.</p>"
+      },
+      {
+       "question": "Ist das Innere nach Ladenschluss von außen sichtbar?",
+       "answer": "<p>Ein Blackout-Gewebe verbirgt das Innere weitgehend. Bei der motorisierten Variante werden mehrere Plissees mit einer Fernbedienung geschlossen.</p>"
+      },
+      {
+       "question": "Lässt es sich in einem gemieteten Laden ohne Bohren anbringen?",
+       "answer": "<p>Ja. Da die Montage am Fensterflügel erfolgt, wird weder in die Wand noch in den Rahmen gebohrt.</p>"
+      },
+      {
+       "question": "Können Betriebe mit mehreren Filialen bestellen?",
+       "answer": "<p>Für Sammelbestellung und Firmenangebot wenden Sie sich bitte an unser Vertriebsteam.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour magasin",
+   "slug": "store-plisse-pour-magasin",
+   "summary": "Le soleil de la vitrine décolore les produits, et l’arrière-boutique doit rester hors de vue des clients. Le store plissé règle les deux au niveau de la vitre.",
+   "meta_title": "Store plissé magasin | Vitrine et arrière-boutique",
+   "meta_description": "Maîtrise du soleil en vitrine, ordre visuel sur les vitres de réserve et de cabine : comment utiliser un store plissé sur mesure dans un magasin.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à un magasin ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La vitre d’un magasin a deux rôles : montrer le produit à la rue et faire entrer le soleil à l’intérieur. L’après-midi, la lumière qui frappe la vitrine de plein fouet peut décolorer à la longue les tissus, le cuir et les emballages. Le store n’est donc pas un ornement, mais un outil qui protège le produit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé reste au niveau de la vitre et ne prend rien à la profondeur de la vitrine. Le <strong>modèle top-down/bottom-up</strong> garde la partie basse fermée et coupe les regards au niveau de la rue, tandis que la lumière entrant par le haut laisse le magasin clair.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avant de choisir le store, regardez l’orientation de la vitrine et l’heure à laquelle le soleil y est le plus dur. Cette observation détermine sur quelles vitres poser un store.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour un magasin ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vitre de la vitrine"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur la vitre où les produits sont exposés, un tissu tamisant ou screen filtre le soleil et garde la possibilité de regarder la vitrine de l’extérieur. Si le soleil entre en vitrine de côté, il suffit de baisser le store sur les seules sections de vitre de ce côté.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Réserve et côté cabines"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur les vitres donnant sur des zones que le client ne doit pas voir, un tissu semi-occultant ou blackout convient. Dans la zone de stock, un tissu lisse, lavable à l’éponge humide, facilite l’entretien.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur la vitre donnant sur la cabine d’essayage, le modèle top-down/bottom-up garde la partie basse fermée. L’intimité est préservée, et la lumière venue d’en haut garde la zone claire.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Organisation à la fermeture"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "À la fermeture le soir, un tissu blackout cache en grande partie l’intérieur depuis l’extérieur",
+      "L’option motorisée et télécommandée ferme plusieurs vitres d’un seul geste",
+      "Le mécanisme sans fil à ressort n’a aucun cordon pendant"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de magasin"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La vitrine est large. Le store plissé fonctionnant vantail par vantail, un store distinct se pose sur chaque section de vitre et seule la section ensoleillée est fermée. En mesurant, notez séparément la largeur et la hauteur de chaque section, ainsi que les obstacles comme les étagères et le matériel de présentation.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store travaillant dans l’étroit espace entre la vitre et la présentation, tenez aussi compte de la place qu’il occupe une fois replié. La pose se faisant sur l’ouvrant sans perçage, elle ne laisse aucune trace sur le cadre d’une boutique louée.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Aide-t-il contre la décoloration due au soleil ?",
+       "answer": "<p>Le store filtrant ou coupant la lumière du soleil, les produits reçoivent moins de lumière directe. L’effet dépend de la densité du tissu et de l’orientation de la vitre.</p>"
+      },
+      {
+       "question": "Le même store se pose-t-il sur toutes les vitres de la vitrine ?",
+       "answer": "<p>Oui. Un store distinct se pose sur chaque section de vitre : avec le même tissu, la façade garde un aspect ordonné.</p>"
+      },
+      {
+       "question": "L’intérieur se voit-il de l’extérieur à la fermeture ?",
+       "answer": "<p>Un tissu blackout cache en grande partie l’intérieur. Avec le modèle motorisé, plusieurs stores se ferment avec une seule télécommande.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer dans une boutique louée ?",
+       "answer": "<p>Oui. La pose se faisant sur l’ouvrant, ni le mur ni le cadre ne sont percés.</p>"
+      },
+      {
+       "question": "Les commerces à plusieurs sites peuvent-ils commander ?",
+       "answer": "<p>Pour une commande groupée et une offre professionnelle, contactez notre équipe commerciale.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Winkel",
+   "slug": "plissegordijn-voor-winkel",
+   "summary": "De etalagezon laat producten verkleuren en de achterruimte moet uit het zicht van klanten blijven. Een plisségordijn lost beide op raamhoogte op.",
+   "meta_title": "Plisségordijn voor winkel | Etalage en achterruimte",
+   "meta_description": "Zonwering voor de etalage en een nette uitstraling bij ramen van magazijn en pasruimte: zo gebruikt u een plisségordijn op maat in uw winkel.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een winkel?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een winkelraam doet twee dingen: het toont het product aan de straat en brengt de zon naar binnen. Licht dat 's middags loodrecht op de etalage valt, kan stoffen, leer en verpakkingen na verloop van tijd laten verkleuren. Een gordijn is daarom geen versiering, maar een middel om het product te beschermen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn blijft op raamhoogte en neemt geen ruimte weg uit de etalagediepte. Het <strong>model dat van boven en van onderen opent</strong> houdt het onderste deel gesloten en weert zo het zicht vanaf straatniveau; het licht dat bovenin binnenkomt houdt de winkel helder.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kijk voor u een gordijn kiest naar de richting waarop de etalage uitkijkt en naar het uur waarop de zon het hardst schijnt. Deze observatie bepaalt voor welke ramen een gordijn nodig is.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een winkel?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Etalageruit"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een ruit waarin producten worden uitgestald, filtert lichtfilterende of screenstof de zon en blijft het zicht op de etalage van buiten behouden. Valt de zon van opzij in de etalage, dan volstaat het om het gordijn alleen op de ruitdelen aan die kant te laten zakken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Magazijn en pasruimte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor ramen die uitkijken op ruimtes die klanten niet mogen zien, is verduisterende stof (dimout) of blackout-stof geschikt. In de voorraadruimte maakt stof met een gladde structuur die met een vochtige doek kan worden afgenomen het onderhoud gemakkelijk.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij een raam dat uitkijkt op de pas- en proefruimte houdt het model dat van boven en van onderen opent het onderste deel gesloten. De privacy blijft behouden en het licht van boven houdt de ruimte helder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Sluiting aan het einde van de dag"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Bij sluiting 's avonds verbergt blackout-stof het interieur grotendeels voor de buitenwereld",
+      "De gemotoriseerde uitvoering met afstandsbediening sluit meerdere ramen in één handeling",
+      "Het koordloze mechanisme met veerspanning heeft geen hangend koord"
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor winkelramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een etalageruit is breed. Omdat een plisségordijn per raamvleugel werkt, komt op elk ruitdeel een apart gordijn en wordt alleen het deel gesloten dat zon krijgt. Geef bij het opmeten breedte en hoogte van elk deel apart op en noteer obstakels zoals schappen en displayapparatuur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat het gordijn in de smalle ruimte tussen het raam en de uitstalling werkt, moet u ook rekening houden met de ruimte die het opgevouwen inneemt. Omdat de montage zonder boren op de raamvleugel gebeurt, blijven er in een gehuurd pand geen sporen op het kozijn achter.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Helpt het tegen verkleuring door de zon?",
+       "answer": "<p>Omdat het gordijn zonlicht filtert of tegenhoudt, vermindert het direct licht op de producten. Het effect hangt af van de dichtheid van de stof en de richting van het raam.</p>"
+      },
+      {
+       "question": "Komt op alle ruiten van de etalage hetzelfde gordijn?",
+       "answer": "<p>Ja. Op elk ruitdeel komt een apart gordijn; bij dezelfde stof ziet de gevel er verzorgd uit.</p>"
+      },
+      {
+       "question": "Is het interieur bij sluiting van buiten te zien?",
+       "answer": "<p>Blackout-stof verbergt het interieur grotendeels. Bij de gemotoriseerde uitvoering worden meerdere gordijnen met één afstandsbediening gesloten.</p>"
+      },
+      {
+       "question": "Kan het in een gehuurd winkelpand zonder boren worden bevestigd?",
+       "answer": "<p>Ja. Omdat de montage op de raamvleugel gebeurt, worden er geen gaten in de wand of het kozijn geboord.</p>"
+      },
+      {
+       "question": "Kunnen ketens met meerdere vestigingen bestellen?",
+       "answer": "<p>Voor een bulkbestelling en een zakelijke offerte kunt u contact opnemen met ons verkoopteam.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

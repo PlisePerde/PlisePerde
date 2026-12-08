@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "vehicle",
+ "locales": {
+  "tr": {
+   "title": "Gemi Plise Perde",
+   "slug": "gemi-plise-perde",
+   "summary": "Gemi ve yat kabinlerinde camlar küçük, şekilli ve hareketlidir. Ölçüye özel plise perde bu camlara oturur, kabini karartır ve ışığı süzer.",
+   "meta_title": "Gemi Plise Perde | Lumbuz ve Kabin Çözümü",
+   "meta_description": "Gemi ve yat kabinleri için ölçüye özel plise perde: lumbuz ve şekilli camlar, vardiya uykusu için karartma, kablosuz mekanizma ve toplu sipariş.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Gemide Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gemi ve yat kabinlerinde pencereler çoğunlukla standart dışıdır. Yuvarlak lumbuzlar, eğimli bordalar ve küçük kare camlar hazır perdelerin işine gelmez. Plise perde ölçüye özel üretildiği için camın kendi biçimine göre hazırlanır; yuvarlak, trapez ve eğimli camlar için özel ölçü verilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İkinci dert hareket ve ışıktır. Seyir sırasında sallanan bir ortamda sarkan ip ya da zincir hem takılma riski taşır hem de sürekli sallanır; kablosuz, yay gergili sistemde böyle bir kordon yoktur. Vardiyalı çalışan mürettebat gündüz uyurken kabinin karartılması gerekir. Dar kabinde yer de önemlidir: perde katlanarak camın önünde ince bir şerit olarak toplanır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Gemi İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kamara ve Yatak Bölümü"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Uyku kamaralarında tam karartma kumaş seçilir. Gündüz uyuyan vardiya çalışanları için kabini belirgin biçimde karartır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon ve Ortak Alanlar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Salonda gün ışığını süzen ya da yarı karartma kumaş denizden yansıyan parlamayı kısar, dışarıyı tamamen kapatmaz. Mutfak ve ıslak hacimlerde yüzeyi düz, nemli bezle silinebilir kumaş tercih edin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kablosuz ve Motorlu Seçenek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sarkan ip olmadığı için kamaralarda dolanma ve takılma riski azalır. Motorlu seçenekte uzaktan kumanda birden fazla camı tek noktadan yönetir. Kabin sayısı fazlaysa her kamaraya aynı kumaşı seçmek düzen sağlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Gemi Camları İçin Ölçü, Montaj ve Toplu Sipariş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lumbuz ve şekilli camlarda özel ölçü gerekir; ölçü rehberindeki adımları izleyin. Montaj delmeden (klemmfix) yapılabildiği için gövdede ya da çerçevede delik açılmaz; çift cam arası montaj seçeneği de vardır.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Filo ya da yat işletmeleri için tüm kabinlerin ölçüsünü kabin numarasıyla tek listede toplayın; satış ekibi cam sayısı ve kumaş seçimine göre kurumsal teklif hazırlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Lumbuz gibi yuvarlak camlara plise perde yapılır mı?",
+       "answer": "<p>Evet. Yuvarlak, trapez, üçgen ve eğimli camlar için özel ölçüyle üretim yapılır.</p>"
+      },
+      {
+       "question": "Seyir sırasında perde sallanır mı?",
+       "answer": "<p>Kablosuz, yay gergili sistemde sarkan ip ya da zincir yoktur; perde cam kanadında durur.</p>"
+      },
+      {
+       "question": "Vardiya uykusu için kamara karartılabilir mi?",
+       "answer": "<p>Tam karartma kumaşla kabin gündüz belirgin biçimde karartılır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+      },
+      {
+       "question": "Tuzlu ve nemli ortamda bakım nasıl yapılır?",
+       "answer": "<p>Düz yüzeyli kumaşlar nemli bezle silinir. Perdeyi düzenli silmeniz yeterli bakımdır.</p>"
+      },
+      {
+       "question": "Birden fazla kabin için toplu sipariş verilebilir mi?",
+       "answer": "<p>Evet. Filo ve yat projeleri için satış ekibi kurumsal teklif hazırlar.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Ship",
+   "slug": "pleated-blind-for-ship",
+   "summary": "In ship and yacht cabins, windows are small, shaped and moving. A made-to-measure pleated blind fits them, darkens the cabin and filters light.",
+   "meta_title": "Pleated Blind for Ship | Porthole and Cabin Solution",
+   "meta_description": "Made-to-measure pleated blinds for ship and yacht cabins: portholes and shaped windows, blackout for shift sleep, a cordless mechanism and bulk orders.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Ship?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In ship and yacht cabins, windows are mostly nonstandard. Round portholes, sloped hull windows and small square panes do not suit ready-made blinds. Because a pleated blind is made to measure, it is prepared to the shape of the window itself; custom measurements are given for round, trapezoid and sloped windows.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The second problem is movement and light. In a swaying environment at sea, a hanging cord or chain is a snagging risk and keeps swinging; the cordless, spring-tensioned system has no such cord. When crew on shifts sleep during the day, the cabin needs to be darkened. Space matters in a narrow cabin too: the blind folds and gathers into a thin strip in front of the window.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Ship?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cabin and Sleeping Area"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In sleeping cabins, blackout fabric is chosen. For shift workers who sleep during the day, it darkens the cabin noticeably; thin lines of light may remain at the edges.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon and Shared Areas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In the salon, light-filtering or room-darkening fabric reduces glare reflected off the sea without shutting out the outdoors. In the galley and wet areas, choose smooth fabric that wipes clean with a damp cloth.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cordless and Motorized Option"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because there is no hanging cord, the risk of tangling and snagging in cabins is reduced. With the motorized option, a remote controls several windows from a single point. If there are many cabins, choosing the same fabric for every cabin keeps things orderly.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring, Installing and Bulk Ordering for Ship Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Portholes and shaped windows need a custom measurement; follow the steps in the measuring guide. Because installation can be done without drilling (clip-fix), no holes are made in the hull or the frame; there is also an option to mount between double glazing.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For fleet or yacht operators, collect the measurements of all cabins in a single list with cabin numbers; the sales team prepares a corporate quote according to the number of windows and the fabric selection.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Can a pleated blind be made for round windows like portholes?",
+       "answer": "<p>Yes. Custom-measured production is available for round, trapezoid, triangular and sloped windows.</p>"
+      },
+      {
+       "question": "Does the blind swing around while underway?",
+       "answer": "<p>The cordless, spring-tensioned system has no hanging cord or chain; the blind stays on the window sash.</p>"
+      },
+      {
+       "question": "Can a cabin be darkened for shift sleep?",
+       "answer": "<p>With blackout fabric, the cabin is noticeably darkened during the day; thin lines of light may remain at the edges.</p>"
+      },
+      {
+       "question": "How is it cared for in a salty, humid environment?",
+       "answer": "<p>Smooth fabrics are wiped with a damp cloth. Wiping the blind regularly is enough care.</p>"
+      },
+      {
+       "question": "Can a bulk order be placed for several cabins?",
+       "answer": "<p>Yes. For fleet and yacht projects, the sales team prepares a corporate quote.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Schiff",
+   "slug": "plissee-fuer-schiff",
+   "summary": "In Schiffs- und Yachtkabinen sind Fenster klein, geformt und in Bewegung. Ein Plissee nach Maß passt, verdunkelt die Kabine und filtert das Licht.",
+   "meta_title": "Plissee fürs Schiff | Lösung für Bullauge und Kabine",
+   "meta_description": "Plissee nach Maß für Schiffs- und Yachtkabinen: Bullaugen und Sonderfenster, Verdunkelung für den Schichtschlaf, kabelloser Mechanismus, Sammelbestellung.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee auf dem Schiff geeignet"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Schiffs- und Yachtkabinen sind die Fenster meist nicht genormt. Runde Bullaugen, schräge Bordwände und kleine quadratische Fenster passen nicht zu Fertigvorhängen. Da das Plissee nach Maß gefertigt wird, wird es der Form des Fensters angepasst; für runde, trapezförmige und schräge Fenster wird ein Sondermaß angegeben.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das zweite Problem sind Bewegung und Licht. In einer Umgebung, die auf See schaukelt, birgt eine herabhängende Schnur oder Kette die Gefahr, sich zu verfangen, und schwingt zudem ständig; beim kabellosen System mit Federspannung gibt es keine solche Kordel. Bei Besatzungen im Schichtdienst muss die Kabine verdunkelt werden, wenn tagsüber geschlafen wird. In einer engen Kabine zählt auch der Platz: Das Plissee faltet sich zusammen und bleibt als schmaler Streifen vor dem Fenster.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Schiff"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schlafkabine und Schlafbereich"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Schlafkabinen wird ein Blackout-Gewebe gewählt. Für Schichtarbeiter, die tagsüber schlafen, verdunkelt es die Kabine deutlich; an den Rändern können schmale Lichtlinien bleiben.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon und Gemeinschaftsbereiche"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Salon dämpft ein Gewebe, das das Tageslicht filtert, oder ein Gewebe mit Verdunkelung (Dimout) die vom Wasser reflektierte Blendung, ohne die Außenwelt ganz auszusperren. In Küche und feuchten Räumen wählen Sie ein Gewebe mit glatter Oberfläche, das sich feucht abwischen lässt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Kabellose und motorisierte Variante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da keine Schnur herabhängt, verringert sich in den Kabinen die Gefahr, sich zu verfangen. Bei der motorisierten Variante steuert die Fernbedienung mehrere Fenster von einer Stelle aus. Bei vielen Kabinen sorgt dasselbe Gewebe in jeder Kabine für Ordnung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß, Montage und Sammelbestellung für Schiffsfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Bullaugen und Sonderformen ist ein Sondermaß nötig; folgen Sie den Schritten der Anleitung zum Aufmaß. Da die Montage ohne Bohren (Klemmfix) erfolgt, wird weder in den Rumpf noch in den Rahmen gebohrt; auch die Montage zwischen den Scheiben ist möglich.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für Flotten oder Yachtbetriebe tragen Sie die Maße aller Kabinen mit der Kabinennummer in einer Liste zusammen; das Vertriebsteam erstellt ein Firmenangebot nach Fensterzahl und Gewebewahl.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Ist ein Plissee auch an runden Fenstern wie Bullaugen möglich?",
+       "answer": "<p>Ja. Für runde, trapezförmige, dreieckige und schräge Fenster erfolgt die Fertigung nach Sondermaß.</p>"
+      },
+      {
+       "question": "Schwingt das Plissee auf See?",
+       "answer": "<p>Beim kabellosen System mit Federspannung gibt es weder eine herabhängende Schnur noch eine Kette; das Plissee bleibt am Fensterflügel.</p>"
+      },
+      {
+       "question": "Lässt sich die Kabine für den Schichtschlaf verdunkeln?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird die Kabine tagsüber deutlich verdunkelt; an den Rändern können schmale Lichtlinien bleiben.</p>"
+      },
+      {
+       "question": "Wie pflegt man das Plissee in salziger, feuchter Umgebung?",
+       "answer": "<p>Gewebe mit glatter Oberfläche werden mit einem feuchten Tuch abgewischt. Das Plissee regelmäßig abzuwischen, genügt als Pflege.</p>"
+      },
+      {
+       "question": "Kann ich für mehrere Kabinen eine Sammelbestellung aufgeben?",
+       "answer": "<p>Ja. Für Flotten- und Yachtprojekte erstellt das Vertriebsteam ein Firmenangebot.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour navire",
+   "slug": "store-plisse-pour-navire",
+   "summary": "Dans les cabines de navires et de yachts, les vitres sont petites, de forme et mouvantes. Le store plissé sur mesure s’y ajuste, obscurcit et filtre la lumière.",
+   "meta_title": "Store plissé navire | Hublots et cabines",
+   "meta_description": "Store plissé sur mesure pour cabines de navires et de yachts : hublots et vitres de forme, occultation pour le sommeil des équipages, mécanisme sans fil.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à un navire"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les cabines de navires et de yachts, les fenêtres sont le plus souvent hors standard. Hublots ronds, murailles inclinées et petites vitres carrées ne conviennent pas aux stores prêts à poser. Le store plissé étant fabriqué sur mesure, il se prépare d’après la forme propre de la vitre : une mesure spéciale se donne pour les vitres rondes, trapézoïdales et inclinées.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le second souci est le mouvement et la lumière. En navigation, dans un environnement qui bouge, un cordon ou une chaînette pendante présente un risque d’accrochage et balance sans cesse. Le système sans fil à ressort n’a pas de tel cordon. L’équipage qui travaille par quarts dort le jour : la cabine doit alors être obscurcie. Dans une cabine étroite, la place compte aussi : le store se replie en une fine bande devant la vitre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour un navire"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cabine et coin couchage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les cabines de couchage, on choisit un tissu blackout. Pour les équipiers de quart qui dorment le jour, il obscurcit nettement la cabine, même si de fins liserés de lumière peuvent subsister sur les bords.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Carré et espaces communs"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans le carré, un tissu tamisant ou semi-occultant atténue l’éblouissement des reflets de l’eau sans fermer complètement sur l’extérieur. À la cuisine et dans les zones humides, préférez un tissu à surface lisse, lavable à l’éponge humide.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Options sans fil et motorisée"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sans cordon pendant, le risque de s’emmêler et de s’accrocher diminue dans les cabines. Avec l’option motorisée, la télécommande commande plusieurs vitres depuis un seul point. Si les cabines sont nombreuses, choisir le même tissu pour chacune apporte de l’ordre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure, pose et commande groupée pour les vitres de navire"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les hublots et les vitres de forme, une mesure spéciale est nécessaire : suivez les étapes du guide de mesure. La pose pouvant se faire sans perçage (Klemmfix), ni la coque ni le cadre ne sont percés, et l’option de montage entre double vitrage existe aussi.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les flottes et les exploitants de yachts, réunissez les dimensions de toutes les cabines dans une seule liste avec le numéro de cabine : l’équipe commerciale prépare une offre professionnelle selon le nombre de vitres et le choix de tissu.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Peut-on poser un store plissé sur des vitres rondes comme un hublot ?",
+       "answer": "<p>Oui. Pour les vitres rondes, trapézoïdales, triangulaires et inclinées, la fabrication se fait sur mesure.</p>"
+      },
+      {
+       "question": "Le store balance-t-il en navigation ?",
+       "answer": "<p>Le système sans fil à ressort n’a ni cordon ni chaînette pendants : le store reste sur l’ouvrant de la vitre.</p>"
+      },
+      {
+       "question": "Peut-on obscurcir la cabine pour le sommeil des quarts ?",
+       "answer": "<p>Avec un tissu blackout, la cabine est nettement obscurcie de jour, mais de fins liserés de lumière peuvent subsister sur les bords.</p>"
+      },
+      {
+       "question": "Comment l’entretenir dans un milieu salin et humide ?",
+       "answer": "<p>Les tissus lisses s’essuient à l’éponge humide. Essuyer régulièrement le store suffit comme entretien.</p>"
+      },
+      {
+       "question": "Peut-on passer une commande groupée pour plusieurs cabines ?",
+       "answer": "<p>Oui. Pour les projets de flottes et de yachts, l’équipe commerciale prépare une offre professionnelle.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Schip",
+   "slug": "plissegordijn-voor-schip",
+   "summary": "In scheeps- en jachthutten zijn de ramen klein, gevormd en bewegelijk. Een plisségordijn op maat sluit daarop aan, verduistert de hut en filtert het licht.",
+   "meta_title": "Plisségordijn voor schip | Patrijspoort en hut",
+   "meta_description": "Plisségordijn op maat voor scheeps- en jachthutten: patrijspoorten en gevormde ramen, verduistering voor diensten, koordloos mechanisme en bulkbestelling.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een schip?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In scheeps- en jachthutten zijn de ramen meestal niet-standaard. Ronde patrijspoorten, schuine rompramen en kleine vierkante ramen passen niet bij kant-en-klare gordijnen. Omdat een plisségordijn op maat wordt gemaakt, wordt het op de eigen vorm van het raam afgestemd; voor ronde, trapeziumvormige en schuine ramen wordt een speciale maat opgegeven.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het tweede probleem is beweging en licht. In een omgeving die tijdens de vaart schommelt, is een hangend koord of een ketting een risico om ergens in te blijven haken en blijft het voortdurend zwaaien; bij het koordloze systeem met veerspanning is er zo'n koord niet. Bemanningsleden die in ploegendienst werken, hebben overdag een verduisterde hut nodig om te slapen. Ook ruimte is belangrijk in een smalle hut: het gordijn vouwt op en ligt als dunne strook voor het raam.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een schip?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Slaaphut en slaapgedeelte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In slaaphutten wordt blackout-stof gekozen. Voor ploegendienst die overdag slaapt, wordt de hut merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salon en gemeenschappelijke ruimtes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de salon dempen lichtfilterende of verduisterende stof (dimout) de weerkaatsing van het water, zonder buiten helemaal af te sluiten. In de keuken en in natte ruimtes kiest u het best stof met een gladde structuur die met een vochtige doek kan worden afgenomen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Koordloze en gemotoriseerde uitvoering"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat er geen hangend koord is, neemt het risico op verstrikking en haken in de hutten af. Met de gemotoriseerde uitvoering bedient de afstandsbediening meerdere ramen vanaf één punt. Bij veel hutten brengt dezelfde stof in elke hut orde.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat, montage en bulkbestelling voor scheepsramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor patrijspoorten en gevormde ramen is een speciale maat nodig; volg de stappen in de meetwijzer. Omdat de montage zonder boren (klemmfix) kan, worden er geen gaten in de romp of het kozijn geboord; er is ook een montageoptie tussen dubbel glas.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor rederijen of jachtbedrijven verzamelt u de maten van alle hutten met het hutnummer in één lijst; het verkoopteam stelt een zakelijke offerte op naar het aantal ramen en de stofkeuze.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kan een plisségordijn op ronde ramen zoals een patrijspoort?",
+       "answer": "<p>Ja. Voor ronde, trapeziumvormige, driehoekige en schuine ramen wordt op maat geproduceerd.</p>"
+      },
+      {
+       "question": "Gaat het gordijn heen en weer zwaaien tijdens de vaart?",
+       "answer": "<p>Bij het koordloze systeem met veerspanning is er geen hangend koord of ketting; het gordijn blijft op de raamvleugel.</p>"
+      },
+      {
+       "question": "Kan de hut worden verduisterd voor slapen in ploegendienst?",
+       "answer": "<p>Met blackout-stof wordt de hut overdag merkbaar donker; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+      },
+      {
+       "question": "Hoe onderhoudt u het in een zoute en vochtige omgeving?",
+       "answer": "<p>Stoffen met een gladde structuur worden met een vochtige doek afgenomen. Het gordijn regelmatig afnemen is voldoende onderhoud.</p>"
+      },
+      {
+       "question": "Kan een bulkbestelling voor meerdere hutten worden geplaatst?",
+       "answer": "<p>Ja. Voor rederijen en jachtprojecten stelt het verkoopteam een zakelijke offerte op.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

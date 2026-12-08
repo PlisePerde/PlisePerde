@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'conflict' => 'Cette demande de commande a déjà été envoyée avec d’autres informations. Vérifiez le total et confirmez de nouveau.',
+    'cart_changed' => 'Votre panier a été modifié dans un autre onglet ou sur un autre appareil. Vérifiez-le et confirmez de nouveau.',
+    'price_updated' => 'Prix actualisé (ancien prix unitaire : :old).',
+    'merge_capped' => 'À la connexion, la quantité de :count lignes fusionnées a été réduite au maximum autorisé.',
+    'no_html' => 'Le HTML n’est pas autorisé dans ce champ.',
+    'stage_locked' => 'Cette étape s’ouvre une fois les étapes précédentes terminées.',
+    'return_to_cart' => 'Revenir au panier et modifier',
+    'continue' => 'Continuer',
+    'stages' => [
+        'address' => 'Adresse',
+        'delivery' => 'Livraison',
+        'payment' => 'Paiement',
+        'consent' => 'Notes et accords',
+        'summary' => 'Récapitulatif et code promo',
+    ],
+    'neighbourhood' => 'Quartier',
+    'directions' => 'Indications d’accès (facultatif)',
+    'visit_title' => 'Créneau de pose souhaité',
+    'visit_hint' => 'Choisissez le jour et le moment de la journée qui vous conviennent. Le rendez-vous est confirmé après la fabrication.',
+    'visit_date' => 'Jour souhaité',
+    'coupon_apply' => 'Appliquer le code',
+    'coupon_applied' => 'Code appliqué.',
+    'coupon_needs_details' => 'Terminez les étapes précédentes avant d’appliquer un code.',
+    'coupon_dropped' => 'Le code a été retiré ; vérifiez le nouveau total et confirmez de nouveau.',
+    'discount' => 'Remise',
+    'order_total' => 'Total à payer',
+    'nothing_to_pay' => 'Rien à payer ; l’étape de paiement est ignorée.',
+    'total_changed_title' => 'Le total de la commande a changé',
+    'total_changed_line' => 'Ancien total :old, nouveau total :new.',
+    'privacy_read' => 'En confirmant, vous déclarez avoir lu la politique de confidentialité :',
+    'line_out_of_stock' => 'Le stock n’est plus suffisant pour cette ligne.',
+    'line_service_area' => 'Ce service n’est pas disponible à votre adresse. Retirez la ligne pour continuer.',
+    'edit_line' => 'Modifier',
+    'capped' => 'La quantité a été réduite au maximum autorisé.',
+];

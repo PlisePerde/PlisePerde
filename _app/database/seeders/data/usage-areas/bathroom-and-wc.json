@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "housing",
+ "locales": {
+  "tr": {
+   "title": "Banyo ve WC Plise Perde",
+   "slug": "banyo-ve-wc-plise-perde",
+   "summary": "Banyo ve WC camlarında nem ve mahremiyet derdine çözüm: nemli bezle silinen kumaşlı, delmeden takılan plise perde.",
+   "meta_title": "Banyo ve WC Plise Perde | Nemde Mahremiyet",
+   "meta_description": "Banyo ve WC camları için nemli bezle silinebilen kumaş, küçük ve yüksek camlara uygun ölçü ve delmeden montaj seçeneklerini inceleyin.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Banyoda Plise Perde Neden Uygun?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Banyo perdesi iki işi birden görmelidir: buğu ve neme dayanmak, camdan içerinin görünmesini önlemek. Banyo camları çoğunlukla küçük, yüksekte ya da buzludur. Buzlu cam da her zaman yetmez; akşam ışık yandığında silüet dışarıdan seçilebilir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde seçmeden önce camın konumuna bakın. Duşa yakın camda su sıçraması, lavabonun yanındaki camda yalnızca buğu söz konusudur; beklentiniz buna göre değişir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde ölçüye özel üretildiği için küçük ve alışılmadık camlara tam oturur. <strong>Top-down</strong> modelde alt kısım kapalı kalır, üstten gün ışığı girer; mahremiyetten vazgeçmeden banyo aydınlık kalır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Banyo ve WC İçin Hangi Kumaş ve Model?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Nemli Ortamda Silinebilir Kumaş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Düz yüzeyli, toz tutmayan ve nemli bezle silinebilen kumaşlar banyoda bakımı kolaylaştırır. Kumaşın doğrudan su sıçramasına maruz kalmaması için duş ile cam arasındaki mesafeyi düşünün; kullanım sonrası havalandırmak da yüzeyi temiz tutar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mahremiyet Düzeyi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sokağa ya da komşu pencereye bakan banyo camlarında yarı karartma ya da tam karartma kumaş seçilebilir. Gün ışığı kumaşı daha aydınlık bırakır ama silüet geçirebilir. Banyoda ışık gece de yandığı için perdeyi hem gündüz hem akşam hâliyle düşünün.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Küçük WC Camlarında Sade Çözüm"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>WC ve küçük banyo pencerelerinde ip ya da kordon istemeyenler için kablosuz, yay gergili mekanizma uygundur; ıslak elle de tek elle ayarlanabilir. Ulaşılması zor yüksek camlarda motorlu seçenek değerlendirilebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Banyo Camları İçin Ölçü ve Montaj"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Klemmfix ile cam kanadına delmeden takılan sistem kiralık evde iz bırakmaz. Küçük, yüksek ya da şekilli camlar için özel ölçü verebilirsiniz; en ve boyu cam kanadından ayrı ayrı alın.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kumaş numunesini banyonun kendi ışığında görmek doğru rengi seçmenizi kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Banyodaki nemde plise perde kullanılır mı?",
+       "answer": "<p>Nemli bezle silinebilen kumaşlar seçilebilir. Duşun doğrudan sıçrattığı suyla temastan kaçınmak ve düzenli havalandırmak kumaşı uzun süre temiz tutar.</p>"
+      },
+      {
+       "question": "Küçük banyo camına takılır mı?",
+       "answer": "<p>Evet. Perde cam ölçünüze göre üretildiği için küçük, dar ya da yüksek camlara uygulanabilir.</p>"
+      },
+      {
+       "question": "Banyoda yeterli mahremiyet sağlar mı?",
+       "answer": "<p>Yarı karartma ya da tam karartma kumaşla görüş büyük ölçüde engellenir. Top-down modelde alt kısım kapalı kalır, üstten ışık girer.</p>"
+      },
+      {
+       "question": "Delmeden takmak mümkün mü?",
+       "answer": "<p>Evet. Klemmfix ile cam kanadına delmeden takılır; fayansa vida atmanız gerekmez.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Bathroom and WC",
+   "slug": "pleated-blind-for-bathroom-and-wc",
+   "summary": "Moisture and privacy are the big concerns for bathroom and WC windows. A pleated blind with wipeable fabric and no-drill mounting solves both.",
+   "meta_title": "Pleated Blind for Bathroom and WC | Privacy in Humidity",
+   "meta_description": "Explore wipe-clean fabric, sizing for small and high windows, and no-drill mounting options for pleated blinds in bathroom and WC windows.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for the Bathroom?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A bathroom blind has two jobs: it must withstand steam and humidity, and it must keep people from seeing in. Bathroom windows are usually small, set high or frosted. Frosted glass is not always enough, because when the light is on in the evening, a silhouette can still be seen from outside.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Before choosing a blind, look at where the window sits. A window near the shower gets water splashes, while one beside the sink only gets steam, so your expectations will differ accordingly.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Because pleated blinds are made to measure, they fit small and unusual windows exactly. With a <strong>top-down</strong> model, the lower part stays closed while daylight comes in from the top, so the bathroom stays bright without giving up privacy.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for Bathrooms and WCs?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wipeable Fabric in a Humid Space"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Smooth, dust-repellent fabrics that can be wiped with a damp cloth make bathroom upkeep easy. To keep the fabric from taking direct splashes, consider the distance between the shower and the window. Airing the room after use also keeps the surface clean.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Level of Privacy"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On bathroom windows facing the street or a neighboring window, you can choose room-darkening or blackout fabric. Light-filtering fabric leaves the room brighter but can let a silhouette show through. Because the bathroom light is also on at night, think about how the blind will look both by day and in the evening.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "A Simple Solution for Small WC Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For WC and small bathroom windows where you want no cord or string, a cordless, spring-tensioned mechanism is a good choice. It can be adjusted with one hand, even a wet one. For high windows that are hard to reach, a motorized option may be worth considering.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring and Installing for Bathroom Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A system that mounts on the window sash with clip-fix (no drilling) leaves no marks in a rented home. For small, high or shaped windows you can order a custom size. Measure the width and height separately on the sash.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Seeing a fabric sample in the bathroom's own light makes it easier to pick the right color.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Can pleated blinds be used in a humid bathroom?",
+       "answer": "<p>You can choose fabrics that wipe clean with a damp cloth. Avoiding direct contact with water splashed from the shower and airing the room regularly will keep the fabric clean for a long time.</p>"
+      },
+      {
+       "question": "Does it fit a small bathroom window?",
+       "answer": "<p>Yes. Because the blind is made to your window's size, it can be fitted to small, narrow or high windows.</p>"
+      },
+      {
+       "question": "Does it give enough privacy in the bathroom?",
+       "answer": "<p>With room-darkening or blackout fabric, the view is largely blocked. With a top-down model, the lower part stays closed while light comes in from the top.</p>"
+      },
+      {
+       "question": "Is it possible to install it without drilling?",
+       "answer": "<p>Yes. It mounts on the window sash with clip-fix, so you do not need to drill into the tiles.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Bad und WC",
+   "slug": "plissee-fuer-bad-und-wc",
+   "summary": "Feuchtigkeit und Sichtschutz an Bad- und WC-Fenstern: ein Plissee mit feucht abwischbarem Gewebe, das sich ohne Bohren anbringen lässt.",
+   "meta_title": "Plissee für Bad und WC | Sichtschutz bei Nässe",
+   "meta_description": "Plissee für Bad- und WC-Fenster: feucht abwischbares Gewebe, Maße für kleine und hohe Fenster sowie Montage ohne Bohren im Überblick.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Bad geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Badvorhang muss zwei Dinge leisten: Dampf und Feuchtigkeit standhalten und Einblicke von außen verhindern. Badfenster sind meist klein, sitzen hoch oder bestehen aus Milchglas. Auch Milchglas reicht nicht immer aus; wenn abends das Licht brennt, lassen sich Silhouetten von außen erkennen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Achten Sie vor der Auswahl auf die Lage des Fensters. Bei einem Fenster nahe der Dusche ist mit Spritzwasser zu rechnen, bei einem Fenster neben dem Waschbecken nur mit Dampf; Ihre Anforderungen unterscheiden sich entsprechend.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Da das Plissee nach Maß gefertigt wird, passt es genau in kleine und ungewöhnliche Fenster. Beim <strong>Top-down</strong>-Modell bleibt der untere Teil geschlossen, während oben Tageslicht hereinkommt; das Bad bleibt hell, ohne auf Sichtschutz zu verzichten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell für Bad und WC?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Abwischbares Gewebe für feuchte Räume"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gewebe mit glatter Oberfläche, die keinen Staub binden und sich feucht abwischen lassen, erleichtern die Pflege im Bad. Damit das Gewebe nicht direkt von Spritzwasser getroffen wird, sollten Sie den Abstand zwischen Dusche und Fenster bedenken; auch regelmäßiges Lüften nach der Nutzung hält die Oberfläche sauber.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Grad des Sichtschutzes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Badfenstern zur Straße oder zum Nachbarfenster können Sie ein Gewebe mit Verdunkelung (Dimout) oder ein Blackout-Gewebe wählen. Ein Tageslichtgewebe lässt den Raum heller, kann aber Silhouetten durchscheinen lassen. Da im Bad auch nachts Licht brennt, sollten Sie das Plissee sowohl bei Tag als auch am Abend betrachten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Schlichte Lösung für kleine WC-Fenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wer an WC- und kleinen Badfenstern keine Schnur oder Kordel möchte, ist mit einem kabellosen System mit Federspannung gut beraten; es lässt sich auch mit nassen Händen mit einer Hand verstellen. Für schwer erreichbare, hohe Fenster kann eine motorisierte Variante infrage kommen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß und Montage für Badfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Klemmfix-Montage am Fensterflügel ohne Bohren hinterlässt in Mietwohnungen keine Spuren. Für kleine, hohe oder besonders geformte Fenster können Sie Sondermaße angeben; nehmen Sie Breite und Höhe jeweils getrennt am Fensterflügel.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Gewebemuster im eigenen Licht des Badezimmers anzusehen, erleichtert die Wahl der richtigen Farbe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kann ich ein Plissee in der Feuchtigkeit des Badezimmers verwenden?",
+       "answer": "<p>Sie können feucht abwischbare Gewebe wählen. Direkten Kontakt mit Spritzwasser der Dusche sollten Sie vermeiden; regelmäßiges Lüften hält das Gewebe lange sauber.</p>"
+      },
+      {
+       "question": "Passt es an ein kleines Badfenster?",
+       "answer": "<p>Ja. Da das Plissee nach Ihrem Fenstermaß gefertigt wird, lässt es sich an kleine, schmale oder hohe Fenster anpassen.</p>"
+      },
+      {
+       "question": "Bietet es im Bad ausreichend Sichtschutz?",
+       "answer": "<p>Mit einem Gewebe mit Verdunkelung (Dimout) oder Blackout werden Einblicke weitgehend verhindert. Beim Top-down-Modell bleibt der untere Teil geschlossen, während oben Licht hereinkommt.</p>"
+      },
+      {
+       "question": "Ist eine Montage ohne Bohren möglich?",
+       "answer": "<p>Ja. Mit Klemmfix wird das Plissee ohne Bohren am Fensterflügel befestigt; Sie müssen keine Schrauben in die Fliesen setzen.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour salle de bain et WC",
+   "slug": "store-plisse-pour-salle-de-bain-et-wc",
+   "summary": "Humidité et intimité dans la salle de bain et les WC : un store plissé en tissu lavable à l’éponge humide, posé sans perçage.",
+   "meta_title": "Store plissé salle de bain et WC | Intimité",
+   "meta_description": "Pour les vitres de salle de bain et de WC : tissu lavable à l’éponge humide, mesures adaptées aux vitres petites et hautes, montage sans perçage.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à la salle de bain ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un store de salle de bain doit remplir deux rôles : résister à la buée et à l’humidité, et empêcher de voir l’intérieur depuis l’extérieur. Les vitres de salle de bain sont souvent petites, hautes ou dépolies. Or le verre dépoli ne suffit pas toujours : le soir, quand la lumière est allumée, une silhouette peut se deviner de l’extérieur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avant de choisir, observez la position de la vitre. Près de la douche, elle reçoit des éclaboussures. À côté du lavabo, seulement de la buée. Votre attente change en conséquence.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fabriqué sur mesure, le store plissé épouse les vitres petites et inhabituelles. Avec le modèle <strong>top-down</strong>, la partie basse reste fermée et la lumière entre par le haut : la salle de bain reste claire sans sacrifier l’intimité.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour la salle de bain et les WC ?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tissu lavable en milieu humide"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les tissus lisses, qui ne retiennent pas la poussière et se nettoient à l’éponge humide, facilitent l’entretien en salle de bain. Pour que le tissu ne reçoive pas directement les éclaboussures, pensez à la distance entre la douche et la vitre. Aérer après usage garde aussi la surface propre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Niveau d’intimité"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les vitres de salle de bain donnant sur la rue ou sur une fenêtre voisine, on peut choisir un tissu semi-occultant ou blackout. Un tissu tamisant laisse plus de clarté, mais peut laisser passer les silhouettes. Comme la lumière reste allumée le soir, pensez au store aussi bien de jour que de soir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Solution sobre pour les petites vitres de WC"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour les petites fenêtres de WC et de salle d’eau, celles et ceux qui ne veulent ni cordon ni ficelle apprécieront le mécanisme sans fil à ressort, qui se règle d’une seule main, même mouillée. Pour les vitres hautes d’accès difficile, l’option motorisée peut être envisagée.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure et pose pour les vitres de salle de bain"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le système fixé sur l’ouvrant sans perçage (Klemmfix) ne laisse aucune trace dans un logement loué. Pour les vitres petites, hautes ou de forme, vous pouvez commander une mesure spéciale. Relevez la largeur et la hauteur séparément sur l’ouvrant.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voir l’échantillon de tissu sous l’éclairage propre de la salle de bain aide à choisir la bonne couleur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Peut-on utiliser un store plissé dans l’humidité d’une salle de bain ?",
+       "answer": "<p>On peut choisir des tissus lavables à l’éponge humide. Éviter le contact direct avec les éclaboussures de la douche et aérer régulièrement garde le tissu propre longtemps.</p>"
+      },
+      {
+       "question": "Le store se pose-t-il sur une petite vitre de salle de bain ?",
+       "answer": "<p>Oui. Fabriqué à la dimension de votre vitre, il s’adapte aux vitres petites, étroites ou hautes.</p>"
+      },
+      {
+       "question": "Assure-t-il assez d’intimité en salle de bain ?",
+       "answer": "<p>Un tissu semi-occultant ou blackout bloque largement la vue. Avec le modèle top-down, la partie basse reste fermée et la lumière entre par le haut.</p>"
+      },
+      {
+       "question": "Peut-on le poser sans percer ?",
+       "answer": "<p>Oui. Avec Klemmfix, il se fixe sur l’ouvrant sans perçage : inutile de visser dans le carrelage.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Badkamer en WC",
+   "slug": "plissegordijn-voor-badkamer-en-wc",
+   "summary": "Vocht en privacy bij badkamer- en wc-ramen: een plisségordijn met stof die u met een vochtige doek afneemt en dat zonder boren wordt gemonteerd.",
+   "meta_title": "Plisségordijn voor badkamer en WC | Privacy bij vocht",
+   "meta_description": "Voor badkamer- en wc-ramen: stof die u met een vochtige doek afneemt, maten voor kleine en hooggelegen ramen en montage zonder boren. Bekijk de opties.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor de badkamer?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een badkamergordijn moet twee dingen tegelijk kunnen: tegen damp en vocht bestand zijn en voorkomen dat men naar binnen kan kijken. Badkamerramen zijn meestal klein, hooggelegen of van matglas. Matglas is niet altijd genoeg: als 's avonds het licht brandt, is het silhouet van buiten te onderscheiden.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kijk vóór het kiezen van een gordijn naar de plek van het raam. Bij een raam vlak bij de douche kan er water spatten, bij een raam naast de wastafel gaat het alleen om condens; uw verwachtingen verschillen dus per situatie.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Omdat een plisségordijn op maat wordt gemaakt, past het precies op kleine en ongebruikelijke ramen. Bij het <strong>top-down</strong>-model blijft het onderste deel gesloten en valt er bovenin daglicht naar binnen; de badkamer blijft licht zonder dat u privacy inlevert.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor badkamer en WC?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Afneembare stof in een vochtige ruimte"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Stoffen met een gladde structuur, die geen stof vasthouden en met een vochtige doek kunnen worden afgenomen, maken het onderhoud in de badkamer gemakkelijk. Denk aan de afstand tussen douche en raam, zodat de stof niet direct met spatwater in aanraking komt; na gebruik ventileren houdt het oppervlak ook schoon.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Mate van privacy"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor badkamerramen die op de straat of op een raam van de buren uitkijken, kunt u kiezen voor verduisterende stof (dimout) of volledig verduisterende blackout-stof. Lichtfilterende stof laat het ruimer licht, maar kan een silhouet doorlaten. Omdat het licht in de badkamer ook 's nachts brandt, kijkt u het best naar het gordijn zowel overdag als 's avonds.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Eenvoudige oplossing voor kleine wc-ramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor wc- en kleine badkamerramen is een koordloos mechanisme met veerspanning geschikt, voor wie geen koord of ketting wil; het is ook met natte handen met één hand te bedienen. Voor hooggelegen ramen die moeilijk te bereiken zijn, kan de gemotoriseerde uitvoering worden overwogen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat en montage voor badkamerramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een systeem dat met klemmfix zonder boren op de raamvleugel wordt bevestigd, laat in een huurwoning geen sporen na. Voor kleine, hooggelegen of bijzonder gevormde ramen kunt u een maat op maat opgeven; meet breedte en hoogte apart op de raamvleugel.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Als u een stofstaal in het eigen licht van de badkamer bekijkt, kiest u gemakkelijker de juiste kleur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Kan een plisségordijn in het vocht van de badkamer worden gebruikt?",
+       "answer": "<p>U kunt stoffen kiezen die met een vochtige doek afneembaar zijn. Direct contact met spatwater van de douche vermijden en regelmatig ventileren houdt de stof lang schoon.</p>"
+      },
+      {
+       "question": "Past het ook op een klein badkamerraam?",
+       "answer": "<p>Ja. Omdat het gordijn op de maat van uw raam wordt gemaakt, is het toe te passen op kleine, smalle of hooggelegen ramen.</p>"
+      },
+      {
+       "question": "Biedt het voldoende privacy in de badkamer?",
+       "answer": "<p>Met verduisterende stof (dimout) of blackout-stof wordt het zicht grotendeels geblokkeerd. Bij het top-down-model blijft het onderste deel gesloten en valt er bovenin licht binnen.</p>"
+      },
+      {
+       "question": "Kan het zonder boren worden bevestigd?",
+       "answer": "<p>Ja. Het gordijn wordt met klemmfix zonder boren op de raamvleugel bevestigd; u hoeft geen schroeven in de tegels te zetten.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

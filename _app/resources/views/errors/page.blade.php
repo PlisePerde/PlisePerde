@@ -1,0 +1,2 @@
+{{-- The full error page, or the self-contained one when the storefront shell cannot be built (STF-02-0109). --}}
+{{ rescue(static fn (): \Illuminate\Support\HtmlString => new \Illuminate\Support\HtmlString(view('errors.partials.full', ['code' => $code, 'exception' => $exception ?? null])->render()), static fn (): \Illuminate\Support\HtmlString => new \Illuminate\Support\HtmlString(view('errors.minimal', ['code' => $code])->render()), false) }}

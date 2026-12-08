@@ -1,0 +1,491 @@
+{
+ "kind": "usage_area",
+ "group": "commercial",
+ "locales": {
+  "tr": {
+   "title": "Otel Plise Perde",
+   "slug": "otel-plise-perde",
+   "summary": "Otel odasında misafir konforu ışık, ses ve temizlikle ölçülür. Karartmalı, ipsiz ve kolay silinen plise perde bu beklentileri birlikte karşılar.",
+   "meta_title": "Otel Plise Perde | Karartma ve Kolay Bakım",
+   "meta_description": "Otel odaları için plise perde: tam karartma, ipsiz sessiz çalışma, kolay silinen kumaş, motorlu seçenek ve oda bazlı toplu sipariş bilgileri.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Otelde Plise Perde Neden Uygun"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gece sokak ışığı ve sabah erken güneş misafirin uykusunu bölebilir; kalın kumaşlı klasik perde ise toz tutar ve temizliği zorlaştırır. Plise perde sade görünür, cama oturur ve oda temizliğinde ek yük çıkarmaz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İşletme açısından ikinci konu bakımdır. Düz yüzeyli ve silinebilir kumaşlar temizlik personelinin nemli bezle hızlıca silmesine imkân verir. Kablosuz yay gergili sistemde ip ve zincir yoktur; misafir çocukların takılma riski olmaz. Motorlu seçenekte birden fazla cam tek kumandayla yönetilebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Otel İçin Hangi Kumaş ve Model"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Misafir Odaları"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Odalarda tam karartma kumaş uyku konforunu sağlar. Gündüz mahremiyet için üstten ve alttan açılan model kullanışlıdır: alt kısım kapalıyken üstten ışık girer, karşı binadan görünmezsiniz. Farklı cephelere bakan camlara farklı kumaş seçmek mümkündür; güneş alan cepheye tam karartma, gölgede kalan cepheye gün ışığı kumaşı gibi.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lobi, Restoran ve Toplantı Salonu"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Geniş camlarda gün ışığını süzen kumaş güneş parlamasını azaltır. Salon ve toplantı odalarında motorlu seçenek birden fazla camı tek kumandayla yönetmek için pratiktir. Sık kullanılan alanlarda düz yüzeyli kumaş parmak izi ve tozu silmeyi kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Banyo ve Nemli Bölümler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Nem alan bölümlerde düz yüzeyli, nemli bezle silinebilir kumaş seçin. Perdenin doğrudan su sıçrayan noktaya gelmemesine dikkat edin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Otel Camları İçin Ölçü, Montaj ve Toplu Sipariş"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Otel projelerinde oda tipleri çoğunlukla tekrar eder, ancak her camın ölçüsü yerinde doğrulanmalıdır. Montaj delmeden (klemmfix) yapıldığı için pencere çerçevesinde iz kalmaz. Ölçü listesini oda numarasıyla hazırlarsanız hangi perdenin hangi odaya gideceği karışmaz.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Toplu sipariş ve kurumsal teklif için satış ekibi oda sayısı, kumaş seçimi ve takvim bilgisiyle çalışır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Sorulan Sorular"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Otel odasında tam karanlık sağlanır mı?",
+       "answer": "<p>Tam karartma kumaşla oda belirgin biçimde karartılır; kenarlarda ince ışık çizgileri kalabilir.</p>"
+      },
+      {
+       "question": "Plise perde otelde nasıl temizlenir?",
+       "answer": "<p>Düz yüzeyli seçenekler nemli bezle silinebilir. Antistatik kumaş seçenekleri toz tutmasını azaltır.</p>"
+      },
+      {
+       "question": "Birden fazla odaya aynı anda perde yapılabilir mi?",
+       "answer": "<p>Evet. Oda bazında ölçü alınır ve satış ekibi toplu sipariş için kurumsal teklif hazırlar.</p>"
+      },
+      {
+       "question": "Motorlu perde otel odası için uygun mu?",
+       "answer": "<p>Uzaktan kumandalı motorlu seçenek misafire ve personele kolaylık sağlar; birden fazla cam gruplandırılabilir.</p>"
+      },
+      {
+       "question": "Nemli bölümlerde kullanılabilir mi?",
+       "answer": "<p>Düz yüzeyli ve nemli bezle silinebilir kumaş seçilirse kullanılabilir; perdeyi doğrudan su sıçrayan yerden uzak tutun.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "en": {
+   "title": "Pleated Blind for Hotel",
+   "slug": "pleated-blind-for-hotel",
+   "summary": "Guest comfort in a hotel room is measured by light, noise and cleanliness. A blackout, cordless, easy-wipe pleated blind meets these expectations together.",
+   "meta_title": "Pleated Blind for Hotel | Blackout and Easy Care",
+   "meta_description": "Pleated blinds for hotel rooms: full blackout, quiet cordless operation, easy-wipe fabric, a motorized option and room-by-room bulk order details.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Are Pleated Blinds a Good Fit for a Hotel?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Street light at night and the early morning sun can interrupt a guest's sleep, while a classic blind in thick fabric collects dust and is hard to clean. A pleated blind looks simple, sits snugly on the window and adds no extra burden to room cleaning.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For the business, the second issue is upkeep. Smooth, wipeable fabrics let housekeeping staff wipe them quickly with a damp cloth. With a cordless, spring-tensioned system there are no cords or chains, so there is no snagging risk for guests' children. With the motorized option, several windows can be managed with a single remote.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Fabric and Model for a Hotel?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Guest Rooms"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In rooms, blackout fabric provides sleeping comfort. For daytime privacy, the model that opens from the top and the bottom is handy: with the lower part closed, light comes in from the top, and you cannot be seen from the building opposite. You can choose different fabrics for windows facing different sides, such as blackout for the side that gets the sun and light-filtering fabric for the side in shade.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lobby, Restaurant and Meeting Room"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On wide windows, fabric that filters daylight reduces sun glare. In halls and meeting rooms, the motorized option is practical for managing several windows with one remote. In heavily used areas, smooth fabric makes it easy to wipe off fingerprints and dust.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Bathrooms and Humid Areas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In areas that take on humidity, choose smooth fabric that wipes clean with a damp cloth. Make sure the blind does not sit where water splashes directly.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Measuring, Installing and Bulk Ordering for Hotel Windows"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In hotel projects, room types mostly repeat, but the size of each window should be verified on site. Because installation is done without drilling (clip-fix), no marks are left on the window frame. If you prepare the measurement list by room number, there is no mix-up about which blind goes to which room.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For bulk orders and corporate quotes, the sales team works from the number of rooms, the fabric selection and the schedule.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Frequently Asked Questions"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Can a hotel room be made completely dark?",
+       "answer": "<p>With blackout fabric, the room is noticeably darkened; thin lines of light may remain at the edges.</p>"
+      },
+      {
+       "question": "How is a pleated blind cleaned in a hotel?",
+       "answer": "<p>Smooth options can be wiped with a damp cloth. Antistatic fabric options reduce dust buildup.</p>"
+      },
+      {
+       "question": "Can blinds be made for several rooms at once?",
+       "answer": "<p>Yes. Measurements are taken room by room, and the sales team prepares a corporate quote for the bulk order.</p>"
+      },
+      {
+       "question": "Is a motorized blind suitable for a hotel room?",
+       "answer": "<p>The remote-controlled motorized option is convenient for guests and staff; several windows can be grouped.</p>"
+      },
+      {
+       "question": "Can it be used in humid areas?",
+       "answer": "<p>It can be, if you choose smooth fabric that wipes clean with a damp cloth; keep the blind away from places where water splashes directly.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee für Hotel",
+   "slug": "plissee-fuer-hotel",
+   "summary": "Im Hotelzimmer bemisst sich der Gästekomfort an Licht, Ruhe und Sauberkeit. Ein verdunkelndes, schnurloses, leicht abwischbares Plissee erfüllt das zugleich.",
+   "meta_title": "Plissee fürs Hotel | Verdunkelung, einfache Pflege",
+   "meta_description": "Plissee für Hotelzimmer: vollständige Verdunkelung, leiser Betrieb ohne Schnur, leicht abwischbares Gewebe, motorisierte Variante und Sammelbestellung.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum ist ein Plissee im Hotel geeignet?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Nachts kann das Straßenlicht und morgens die frühe Sonne den Schlaf der Gäste stören; ein klassischer Vorhang aus dickem Stoff nimmt dagegen Staub auf und erschwert die Reinigung. Ein Plissee wirkt schlicht, sitzt am Fenster und macht bei der Zimmerreinigung keine zusätzliche Arbeit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für den Betrieb ist die Pflege das zweite Thema. Gewebe mit glatter Oberfläche, die sich abwischen lassen, erlauben dem Reinigungspersonal, sie schnell mit einem feuchten Tuch abzuwischen. Beim kabellosen System mit Federspannung gibt es keine Schnur und keine Kette; für Kinder der Gäste besteht keine Gefahr, sich zu verfangen. Bei der motorisierten Variante lassen sich mehrere Fenster mit einer Fernbedienung steuern.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welches Gewebe und welches Modell fürs Hotel"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gästezimmer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In den Zimmern sorgt ein Blackout-Gewebe für Schlafkomfort. Tagsüber ist für den Sichtschutz das Modell nützlich, das sich von oben und von unten öffnen lässt: Bei geschlossenem unterem Teil kommt von oben Licht herein, und man ist vom Gebäude gegenüber nicht einsehbar. An Fenstern zu verschiedenen Fassaden können unterschiedliche Gewebe gewählt werden, zum Beispiel Blackout an der sonnigen Seite und ein Tageslichtgewebe an der Schattenseite.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lobby, Restaurant und Tagungsraum"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An breiten Fenstern verringert ein Gewebe, das das Tageslicht filtert, die Sonnenblendung. In Sälen und Tagungsräumen ist die motorisierte Variante praktisch, um mehrere Fenster mit einer Fernbedienung zu steuern. In stark genutzten Bereichen lassen sich Fingerabdrücke und Staub von einem Gewebe mit glatter Oberfläche leicht abwischen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Bad und feuchte Bereiche"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wählen Sie in feuchten Bereichen ein Gewebe mit glatter Oberfläche, das sich feucht abwischen lässt. Achten Sie darauf, dass das Plissee nicht an einer Stelle hängt, an die Spritzwasser gelangt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Aufmaß, Montage und Sammelbestellung für Hotelfenster"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In Hotelprojekten wiederholen sich die Zimmertypen meist, dennoch sollte das Maß jedes Fensters vor Ort geprüft werden. Da die Montage ohne Bohren (Klemmfix) erfolgt, bleiben am Fensterrahmen keine Spuren. Wenn Sie die Maßliste mit der Zimmernummer erstellen, kommt es nicht zu Verwechslungen, welches Plissee in welches Zimmer gehört.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Für Sammelbestellung und Firmenangebot arbeitet das Vertriebsteam mit Angaben zu Zimmerzahl, Gewebewahl und Zeitplan.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Wird das Hotelzimmer vollständig dunkel?",
+       "answer": "<p>Mit einem Blackout-Gewebe wird der Raum deutlich verdunkelt; an den Rändern können schmale Lichtlinien bleiben.</p>"
+      },
+      {
+       "question": "Wie wird das Plissee im Hotel gereinigt?",
+       "answer": "<p>Varianten mit glatter Oberfläche lassen sich feucht abwischen. Antistatische Gewebe binden weniger Staub.</p>"
+      },
+      {
+       "question": "Lassen sich mehrere Zimmer gleichzeitig ausstatten?",
+       "answer": "<p>Ja. Das Maß wird zimmerweise genommen, und das Vertriebsteam erstellt für die Sammelbestellung ein Firmenangebot.</p>"
+      },
+      {
+       "question": "Eignet sich das motorisierte Plissee für ein Hotelzimmer?",
+       "answer": "<p>Die motorisierte Variante mit Fernbedienung erleichtert es Gästen und Personal; mehrere Fenster lassen sich gruppieren.</p>"
+      },
+      {
+       "question": "Kann es in feuchten Bereichen verwendet werden?",
+       "answer": "<p>Ja, wenn ein Gewebe mit glatter Oberfläche gewählt wird, das sich feucht abwischen lässt; halten Sie das Plissee von Stellen fern, an die Wasser spritzt.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé pour hôtel",
+   "slug": "store-plisse-pour-hotel",
+   "summary": "En chambre d’hôtel, le confort se mesure à la lumière, au bruit et à la propreté. Un store plissé occultant, sans cordon et facile à essuyer répond à tout cela.",
+   "meta_title": "Store plissé hôtel | Occultation et entretien facile",
+   "meta_description": "Store plissé pour chambres d’hôtel : blackout, fonctionnement silencieux sans cordon, tissu facile à essuyer, option motorisée et commande groupée par chambre.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le store plissé convient-il à un hôtel"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La nuit, l’éclairage de la rue et, le matin, le soleil trop précoce peuvent troubler le sommeil du client, alors qu’un rideau classique en tissu épais retient la poussière et complique le nettoyage. Le store plissé a un aspect sobre, épouse la vitre et n’ajoute aucune charge au ménage des chambres.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le second sujet, pour l’exploitant, est l’entretien. Les tissus lisses et lavables permettent au personnel de nettoyage de les essuyer rapidement d’une éponge humide. Le système sans fil à ressort n’a ni cordon ni chaînette, donc aucun risque d’accrochage pour les enfants des clients. Avec l’option motorisée, plusieurs vitres se commandent avec une seule télécommande.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quel tissu et quel modèle pour un hôtel"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Chambres des clients"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les chambres, un tissu blackout assure le confort de sommeil. Pour l’intimité de jour, le modèle top-down/bottom-up est utile : la partie basse fermée laisse entrer la lumière par le haut, sans vis-à-vis avec l’immeuble d’en face. On peut choisir des tissus différents pour des vitres orientées différemment, par exemple du blackout sur la façade ensoleillée et un tissu tamisant sur la façade à l’ombre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hall, restaurant et salle de réunion"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sur les grandes vitres, un tissu tamisant, qui filtre la lumière du jour, réduit l’éblouissement. Dans les salons et salles de réunion, l’option motorisée est pratique pour commander plusieurs vitres avec une seule télécommande. Dans les zones très fréquentées, un tissu lisse facilite l’essuyage des traces de doigts et de la poussière.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Salle de bain et zones humides"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les zones exposées à l’humidité, choisissez un tissu lisse, lavable à l’éponge humide. Veillez à ce que le store ne se trouve pas au point exact des éclaboussures.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mesure, pose et commande groupée pour les vitres d’hôtel"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans les projets hôteliers, les types de chambres se répètent le plus souvent, mais les dimensions de chaque vitre doivent être vérifiées sur place. La pose se faisant sans perçage (Klemmfix), le cadre de la fenêtre ne garde aucune trace. Si vous préparez la liste de mesures par numéro de chambre, il n’y a pas de confusion sur le store destiné à chaque chambre.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour la commande groupée et l’offre professionnelle, l’équipe commerciale travaille à partir du nombre de chambres, du choix de tissu et du calendrier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Questions fréquentes"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Obtient-on l’obscurité totale dans une chambre d’hôtel ?",
+       "answer": "<p>Un tissu blackout plonge nettement la chambre dans le noir, mais de fins liserés de lumière peuvent subsister sur les bords.</p>"
+      },
+      {
+       "question": "Comment nettoie-t-on le store plissé dans un hôtel ?",
+       "answer": "<p>Les modèles lisses s’essuient à l’éponge humide. Les tissus antistatiques retiennent moins la poussière.</p>"
+      },
+      {
+       "question": "Peut-on équiper plusieurs chambres en même temps ?",
+       "answer": "<p>Oui. La mesure se prend par chambre et l’équipe commerciale prépare une offre professionnelle pour la commande groupée.</p>"
+      },
+      {
+       "question": "Un store motorisé convient-il à une chambre d’hôtel ?",
+       "answer": "<p>L’option motorisée et télécommandée facilite la vie des clients et du personnel, et plusieurs vitres peuvent être regroupées.</p>"
+      },
+      {
+       "question": "Peut-on l’utiliser dans les zones humides ?",
+       "answer": "<p>Oui, si l’on choisit un tissu lisse, lavable à l’éponge humide. Gardez le store à l’écart des éclaboussures directes.</p>"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn voor Hotel",
+   "slug": "plissegordijn-voor-hotel",
+   "summary": "Gastcomfort in een hotelkamer wordt gemeten aan licht, geluid en netheid. Een verduisterend, koordloos en afneembaar plisségordijn voldoet aan al die wensen.",
+   "meta_title": "Plisségordijn voor hotel | Verduisteren, gemakkelijk",
+   "meta_description": "Plisségordijn voor hotelkamers: volledige verduistering, stille koordloze werking, afneembare stof, motoruitvoering en informatie over bulkbestellingen.",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom is een plisségordijn geschikt voor een hotel?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Straatlicht 's nachts en de vroege zon 's ochtends kunnen de slaap van een gast verstoren; een klassiek gordijn van dikke stof houdt daarentegen stof vast en bemoeilijkt het schoonmaken. Een plisségordijn oogt eenvoudig, sluit netjes op het raam aan en geeft bij de kamerreiniging geen extra werk.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor de exploitant is onderhoud het tweede punt. Stoffen met een gladde structuur die kunnen worden afgenomen, stellen het schoonmaakpersoneel in staat ze snel met een vochtige doek schoon te vegen. Bij het koordloze systeem met veerspanning zijn er geen koord en ketting; kinderen van gasten kunnen er dus niet in verstrikt raken. Bij de gemotoriseerde uitvoering kunnen meerdere ramen met één afstandsbediening worden bediend.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke stof en welk model voor een hotel?"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Gastenkamers"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de kamers zorgt blackout-stof voor slaapcomfort. Voor privacy overdag is het model dat van boven en van onderen opent handig: bij een gesloten onderste deel valt er bovenin licht binnen en kijkt men niet naar binnen vanaf het gebouw aan de overkant. Voor ramen op verschillende gevels kunt u verschillende stoffen kiezen, bijvoorbeeld blackout op de gevel met zon en lichtfilterende stof op de gevel in de schaduw.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lobby, restaurant en vergaderzaal"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij grote ramen vermindert lichtfilterende stof de zonneschittering. In zalen en vergaderkamers is de gemotoriseerde uitvoering praktisch om meerdere ramen met één afstandsbediening te bedienen. In veelgebruikte ruimtes maakt stof met een gladde structuur het afnemen van vingerafdrukken en stof gemakkelijk.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Badkamer en vochtige ruimtes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kies in ruimtes met veel vocht stof met een gladde structuur die met een vochtige doek kan worden afgenomen. Let erop dat het gordijn niet op een plek hangt waar direct water spat.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Maat, montage en bulkbestelling voor hotelramen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In hotelprojecten komen de kamertypen meestal terug, maar de maat van elk raam moet ter plaatse worden gecontroleerd. Omdat de montage zonder boren (klemmfix) gebeurt, blijven er geen sporen op het raamkozijn achter. Als u de maatlijst per kamernummer opstelt, raakt niet in de war welk gordijn voor welke kamer is.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor een bulkbestelling en een zakelijke offerte werkt het verkoopteam met het aantal kamers, de stofkeuze en de planning.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgestelde vragen"
+    },
+    {
+     "type": "faq",
+     "items": [
+      {
+       "question": "Wordt de hotelkamer helemaal donker?",
+       "answer": "<p>Met blackout-stof wordt de kamer merkbaar verduisterd; aan de randen kunnen dunne lichtstrepen overblijven.</p>"
+      },
+      {
+       "question": "Hoe wordt een plisségordijn in een hotel schoongemaakt?",
+       "answer": "<p>Opties met een gladde structuur kunnen met een vochtige doek worden afgenomen. Antistatische stoffen vermindern het vasthouden van stof.</p>"
+      },
+      {
+       "question": "Kunnen gordijnen voor meerdere kamers tegelijk worden gemaakt?",
+       "answer": "<p>Ja. De maat wordt per kamer opgenomen en het verkoopteam stelt voor een bulkbestelling een zakelijke offerte op.</p>"
+      },
+      {
+       "question": "Is een gemotoriseerd gordijn geschikt voor een hotelkamer?",
+       "answer": "<p>De gemotoriseerde uitvoering met afstandsbediening is gemakkelijk voor gast en personeel; meerdere ramen kunnen worden gegroepeerd.</p>"
+      },
+      {
+       "question": "Kan het in vochtige ruimtes worden gebruikt?",
+       "answer": "<p>Ja, als u stof met een gladde structuur kiest die met een vochtige doek kan worden afgenomen; houd het gordijn uit de buurt van plekken waar direct water spat.</p>"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

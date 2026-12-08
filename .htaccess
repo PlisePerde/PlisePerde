@@ -1,0 +1,53 @@
+# php -- BEGIN cPanel-generated handler, do not edit
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php85 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
+
+# No directory listing, whether or not content negotiation is loaded.
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews
+    </IfModule>
+
+    RewriteEngine On
+
+    # The application folder and every dot file (.env, .git ...) answer 403; .well-known stays for the certificate checks.
+    RewriteRule ^_app(/|$) - [F,L]
+    RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+
+    # Nothing in the upload folder is ever run (security.md): script files there answer 403.
+    RewriteRule ^storage/.*\.(php\d*|phtml|pht|phps|phar|cgi|pl|py|sh)(/|$) - [F,L,NC]
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Handle X-XSRF-Token Header
+    RewriteCond %{HTTP:x-xsrf-token} .
+    RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
+
+    # Send Requests To Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+
+# Long-lived caching for files whose address changes with their content (caching-performance.md section 4.5, ONB-12):
+# hashed Vite builds, media addresses that carry a version (?v=…), the fingerprinted app icons and the brand
+# files of the settings pages (a new upload gets a new random name).
+<IfModule mod_headers.c>
+    # The server does not tell which PHP version it runs.
+    Header always unset X-Powered-By
+    <If "%{REQUEST_URI} =~ m#^/build/#">
+        Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
+    </If>
+    <If "%{REQUEST_URI} =~ m#^/media/# && %{QUERY_STRING} =~ /(^|&)v=/">
+        Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
+    </If>
+    <If "%{REQUEST_URI} =~ m#^/storage/(pwa/icons|branding)/#">
+        Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
+    </If>
+</IfModule>

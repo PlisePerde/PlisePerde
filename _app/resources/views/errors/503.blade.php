@@ -1,0 +1,2 @@
+{{-- The maintenance page, or the self-contained one when the compiled stylesheet cannot be resolved (ERR-03). --}}
+{{ rescue(static fn (): \Illuminate\Support\HtmlString => new \Illuminate\Support\HtmlString(view('errors.maintenance', get_defined_vars())->render()), static fn (): \Illuminate\Support\HtmlString => new \Illuminate\Support\HtmlString(view('errors.minimal', ['code' => 503])->render()), false) }}

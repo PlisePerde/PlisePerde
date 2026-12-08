@@ -1,0 +1,71 @@
+<?php
+
+declare(strict_types=1);
+
+// Shopping components: applied filters, result count, sort, product sections, unit price, promo terms, cart confirmation, rating distribution, submit button, payment states, return guard and order confirmation.
+return [
+    'applied' => ['label' => 'Toegepaste filters', 'clear_all' => 'Alles wissen', 'announce' => '{0} Geen filters toegepast.|{1} :count filter toegepast.|[2,*] :count filters toegepast.'],
+    'result_count' => ['none' => 'Geen producten gevonden.', 'all' => '{0} Geen producten gevonden.|{1} :count product|[2,*] :count producten', 'range' => '{0} Geen producten gevonden.|{1} :shown van :count product wordt getoond.|[2,*] :shown van :count producten worden getoond.', 'loading' => 'Resultaten worden bijgewerkt.'],
+    'sort' => ['apply' => 'Sorteren'],
+    'section' => ['featured' => 'Uitgelichte producten', 'related' => 'Gerelateerde producten', 'complementary' => 'Passende aanvullingen', 'recently_viewed' => 'Onlangs bekeken', 'view_all' => 'Alles bekijken'],
+    'unit_price' => [
+        'line' => ':price / :unit',
+        'spoken' => ':price per :unit',
+        'basis' => 'De prijs wordt berekend op basis van de oppervlakte van de maten die u invult.',
+        'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'st.'],
+        'unit_long' => ['m2' => 'vierkante meter', 'metre' => 'meter', 'piece' => 'stuk'],
+    ],
+    'promo_terms' => [
+        'summary' => 'Campagnevoorwaarden',
+        'valid_between' => 'Geldig van :from tot :to.',
+        'valid_from' => 'Geldig vanaf :date.',
+        'valid_until' => 'Geldig tot :date.',
+        'upcoming' => 'Deze campagne is nog niet begonnen.',
+        'ended' => 'Deze campagne is afgelopen.',
+        'minimum_basket' => 'Minimaal winkelmandbedrag: :amount.',
+        'lowest_price' => '{1} Laagste prijs van de afgelopen dag: :amount.|[2,*] Laagste prijs van de afgelopen :count dagen: :amount.',
+    ],
+    'added' => [
+        'region' => 'Winkelmandmelding',
+        'success' => 'Toegevoegd aan uw winkelmand.',
+        'error' => 'Kon niet aan uw winkelmand worden toegevoegd.',
+        'error_hint' => 'Probeer het opnieuw.',
+        'quantity' => 'Aantal: :count',
+        'subtotal' => 'Subtotaal winkelmand: :amount',
+        'view_cart' => 'Winkelmand bekijken',
+        'checkout' => 'Afrekenen',
+        'continue' => 'Verder winkelen',
+        'retry' => 'Opnieuw proberen',
+    ],
+    'rating' => [
+        'label' => 'Verdeling van beoordelingen',
+        'average' => ':average van 5',
+        'stars' => '{1} :count ster|[2,*] :count sterren',
+        'filter' => 'Alleen beoordelingen met :stars sterren tonen (:count)',
+        'clear' => 'Alle beoordelingen tonen',
+        'empty' => 'Nog geen beoordelingen.',
+        'total' => '{1} :count beoordeling in totaal|[2,*] :count beoordelingen in totaal',
+    ],
+    'submit' => ['busy' => 'Bezig met verwerken, een ogenblik geduld.', 'hint_once' => 'Eén klik is genoeg; uw verzoek wordt maar één keer verzonden.'],
+    'payment' => [
+        'label' => 'Betaalstatus',
+        'reason' => 'Reden: :reason',
+        'processing' => ['title' => 'Uw betaling wordt verwerkt', 'message' => 'We bevestigen uw kaartbetaling. Sluit of vernieuw deze pagina niet.'],
+        'verifying' => ['title' => 'Uw betaling wordt gecontroleerd', 'message' => 'We wachten op bevestiging van uw bank. Dit duurt meestal een paar seconden.'],
+        'declined' => ['title' => 'Betaling niet goedgekeurd', 'message' => 'Uw bank heeft de betaling niet goedgekeurd. Er is geen geld afgeschreven.'],
+        'timed_out' => ['title' => 'Betaling verlopen', 'message' => 'De betaling is niet op tijd afgerond. Controleer bij uw bank voordat u het opnieuw probeert, zodat er niet dubbel wordt afgeschreven.'],
+        'redirecting' => ['title' => 'Doorverwijzing naar uw bank', 'message' => 'U wordt doorgestuurd naar uw bank voor 3-D Secure-verificatie. Sluit dit venster niet.'],
+        'session_expired' => ['title' => 'Uw bestelsessie is verlopen', 'message' => 'Voor uw veiligheid is de sessie beëindigd. Uw winkelmand is bewaard.'],
+        'actions' => ['retry' => 'Opnieuw proberen', 'change_method' => 'Betaalmethode wijzigen', 'restore_cart' => 'Mijn winkelmand herstellen', 'sign_in' => 'Opnieuw inloggen'],
+    ],
+    'return_guard' => ['heading' => 'Betaling bezig', 'text' => 'Gebruik de terugknop niet en sluit deze pagina niet totdat de betaling is afgerond. Als u nu weggaat, blijft uw bestelling mogelijk onbetaald.', 'back' => 'Terug naar afrekenen'],
+    'order_confirmation' => [
+        'heading' => 'Bestelling ontvangen',
+        'number' => 'Bestelnummer',
+        'email_sent' => 'Er is een bevestiging verzonden naar :email.',
+        'email_pending' => 'Er is een bevestigingsmail onderweg.',
+        'next_heading' => 'Hoe het verder gaat',
+        'delivery' => 'Verwachte levering',
+        'documents' => 'Documenten',
+    ],
+];
