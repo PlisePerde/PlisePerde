@@ -122,7 +122,7 @@
 <body @class(['flex min-h-screen min-h-dvh flex-col bg-surface text-text-strong', 'shell-body-end' => $showTabs]) data-page-type="{{ $pageType }}" data-error-title-prefix="{{ __('ds2_checkout.error_title_prefix') }}" data-shareable="{{ $shareable }}" data-active-tab="{{ $activeTab }}" data-authenticated="{{ auth()->check() ? 1 : 0 }}" data-install-dismiss-days="{{ app(\App\Settings\AppearanceSettings::class)->install_prompt_dismiss_days }}" @unless (app(\App\Settings\AppearanceSettings::class)->tv_mode_enabled) data-tv-off @endunless data-locale="{{ app()->getLocale() }}" data-favorites-toggle-url="{{ route('favorites.toggle') }}" data-favorites-sync-url="{{ route('favorites.sync') }}" data-worker-url="{{ route('pwa.worker') }}" data-i18n="{{ app(\App\Services\Localization\JsTranslations::class)->attribute($jsComponents) }}">
     <x-store.skip-links />
     {{-- Early in the document so the banner is the first region the keyboard reaches (accessibility.md); it is fixed to the bottom. --}}
-    @persist('cookie-consent')
+    @persist($persistKeys->cookieConsent($locale))
         <livewire:store.cookie-consent />
     @endpersist
     @php($announcement = app(\App\Services\Store\AnnouncementBar::class)->current(app()->getLocale()))

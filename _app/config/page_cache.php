@@ -8,6 +8,9 @@ declare(strict_types=1);
 return [
     'enabled' => filter_var(env('PAGE_CACHE_ENABLED', true), FILTER_VALIDATE_BOOLEAN),
 
+    // Seconds one request of `pages:warm` may take (a cold page renders in about a second or two).
+    'warm_timeout_seconds' => 30,
+
     // Safety net only: content changes orphan entries earlier by bumping a cache version.
     'ttl_seconds' => 86400,
 

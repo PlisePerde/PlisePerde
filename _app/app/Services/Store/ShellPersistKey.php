@@ -35,6 +35,14 @@ final readonly class ShellPersistKey
     }
 
     /**
+     * The cookie banner: it prints its words in the page language, so the language names it.
+     */
+    public function cookieConsent(string $locale): string
+    {
+        return $this->name('cookie-consent', [$locale]);
+    }
+
+    /**
      * @param  array<int, mixed>  $content
      */
     private function name(string $bar, array $content): string
