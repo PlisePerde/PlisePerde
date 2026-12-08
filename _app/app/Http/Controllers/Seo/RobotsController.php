@@ -16,9 +16,9 @@ use App\Settings\IntegrationSettings;
 use Illuminate\Http\Response;
 
 /**
- * robots.txt: private flows are disallowed, the admin path is never mentioned (PM-11, SR-12). Every AI bot gets its own
- * group because a bot that matches a named group ignores the `*` group (RFC 9309): an allowed bot repeats every private
- * path (AI-19), a switched-off bot blocks everything (AI-20).
+ * robots.txt: private flows are disallowed, the admin path is never mentioned (PM-11, SR-12). An allowed AI bot has no group
+ * of its own and follows the `*` group (a named group would make it ignore `*`, RFC 9309); only a switched-off bot gets a
+ * group, which blocks everything (AI-19, AI-20).
  */
 final readonly class RobotsController
 {
@@ -48,9 +48,11 @@ final readonly class RobotsController
 
         foreach (config()->array('ai_bots.bots') as $bot) {
             $name = (string) $bot['name'];
-            $lines[] = '';
-            $lines[] = 'User-agent: '.$name;
-            $lines = [...$lines, ...(($this->aiBots->rules[$name] ?? 'allow') === 'disallow' ? ['Disallow: /'] : $paths)];
+
+            // An allowed bot has no group of its own: it falls back to the `*` group above, which already closes the private paths.
+            if (($this->aiBots->rules[$name] ?? 'allow') === 'disallow') {
+                $lines = [...$lines, '', 'User-agent: '.$name, 'Disallow: /'];
+            }
         }
 
         $lines[] = '';
