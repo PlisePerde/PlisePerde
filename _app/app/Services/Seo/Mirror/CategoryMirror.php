@@ -37,8 +37,9 @@ final readonly class CategoryMirror
 
     /**
      * @param  \Closure(string, bool): string  $linkTo  the address of a slug: its mirror when the second argument says it has one
+     * @param  list<array{name: string, url: string}>  $contextual  the related pages of the category (ADR-0789)
      */
-    public function render(Category $category, string $locale, string $canonical, \Closure $linkTo): string
+    public function render(Category $category, string $locale, string $canonical, \Closure $linkTo, array $contextual = []): string
     {
         $limit = max(1, $this->appearance->products_per_page);
         $products = $category->products()->with('translations')->where('status', PublicationStatus::Published)->orderByPivot('sort_order')->inCatalogOrder()->get();
@@ -74,6 +75,7 @@ final readonly class CategoryMirror
             'products' => $listed,
             'others' => array_values(array_filter(array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $linkTo($link['slug'], true)], $this->related->categories($locale)), static fn (array $link): bool => $link['url'] !== $canonical && $link['name'] !== (string) $category->translated('name', $locale))),
             'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($category), $locale)),
+            'contextual' => $contextual,
         ]);
     }
 }

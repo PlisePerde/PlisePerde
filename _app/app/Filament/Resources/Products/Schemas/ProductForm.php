@@ -16,6 +16,7 @@ use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
 use App\Filament\Schemas\PublicImageUpload;
 use App\Filament\Schemas\QuantityInput;
+use App\Filament\Schemas\RelatedLinksSection;
 use App\Filament\Schemas\RichTextField;
 use App\Filament\Schemas\SeoSection;
 use App\Filament\Schemas\TranslationReviewFields;
@@ -150,6 +151,7 @@ final class ProductForm
                     ))->columnSpanFull(),
             ]),
             SeoSection::faqSection(),
+            RelatedLinksSection::make(),
             SeoSection::make(),
         ], [
             FormLayout::aside(__('form_layout.cards.status'), [

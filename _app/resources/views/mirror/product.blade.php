@@ -87,4 +87,5 @@ _{!! __('reviews.edited_for_privacy') !!}_
 @endforeach
 @endif
 
+@include('mirror.partials.related')
 @include('mirror.partials.contact')

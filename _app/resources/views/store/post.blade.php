@@ -56,6 +56,8 @@
         </nav>
     @endif
 
+    @include('store.partials.related-links', ['type' => 'post', 'id' => $relatedSourceId])
+
     <x-store.faq :items="$faq" />
 
     <x-slot:footer>

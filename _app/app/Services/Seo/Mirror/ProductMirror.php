@@ -57,9 +57,12 @@ final readonly class ProductMirror
         private ContentUrl $urls,
     ) {}
 
-    public function render(Product $product, string $locale, string $canonical): string
+    /**
+     * @param  list<array{name: string, url: string}>  $contextual  the related pages of the product (ADR-0789)
+     */
+    public function render(Product $product, string $locale, string $canonical, array $contextual = []): string
     {
-        return $this->renderer->inLocale($locale, function () use ($product, $locale, $canonical): string {
+        return $this->renderer->inLocale($locale, function () use ($product, $locale, $canonical, $contextual): string {
             $breakdown = $this->prices->for($product);
             $specifications = $this->extras->specifications($product);
 
@@ -81,6 +84,7 @@ final readonly class ProductMirror
                 'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($product), $locale)),
                 'questions' => array_map(fn (array $item): array => ['question' => $this->oneLine($item['question']), 'answer' => $this->oneLine($item['answer']), 'edited' => $item['edited']], $this->questions->published($product->id)),
                 'answerer' => $this->general->brand_name,
+                'contextual' => $contextual,
             ]);
         });
     }

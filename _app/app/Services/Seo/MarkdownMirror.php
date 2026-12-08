@@ -17,6 +17,8 @@ use App\Services\Content\AuthorPages;
 use App\Services\Content\BrandPages;
 use App\Services\Content\FaqItems;
 use App\Services\Content\PageBlocks;
+use App\Services\Content\RelatedLinks\RelatedLink;
+use App\Services\Content\RelatedLinks\RelatedLinkSets;
 use App\Services\Content\RichText;
 use App\Services\Legal\LegalPages;
 use App\Services\Localization\Locales;
@@ -127,11 +129,12 @@ final readonly class MarkdownMirror
             $model instanceof Page => 'page',
             default => 'post',
         };
+        $contextual = $this->contextualLinks($type, (int) $model->getKey(), $locale);
         $body = $this->cached($type, (int) $model->getKey(), $locale, fn (): string => match (true) {
-            $model instanceof Product => $this->products->render($model, $locale, $canonical),
-            $model instanceof Category => $this->categories->render($model, $locale, $canonical, fn (string $target, bool $mirrored): string => $mirrored ? $this->url($target, $locale) : $this->urls->absolute($target, $locale)),
-            default => $this->article($model, $locale, $canonical),
-        }, $model instanceof Product ? $this->products->questionContext($model->id) : '');
+            $model instanceof Product => $this->products->render($model, $locale, $canonical, $contextual),
+            $model instanceof Category => $this->categories->render($model, $locale, $canonical, fn (string $target, bool $mirrored): string => $mirrored ? $this->url($target, $locale) : $this->urls->absolute($target, $locale), $contextual),
+            default => $this->article($model, $locale, $canonical, $contextual),
+        }, ($model instanceof Product ? $this->products->questionContext($model->id) : '').json_encode($contextual, JSON_THROW_ON_ERROR));
         $updated = $model->getAttribute('updated_at');
         $modified = $this->freshness->observe($type, (string) $model->getKey(), $locale, $this->fingerprints->of($model, $locale), $updated instanceof CarbonInterface ? $updated : null);
 
@@ -220,6 +223,17 @@ final readonly class MarkdownMirror
     public function hasPage(string $page, string $locale): bool
     {
         return $this->seo->markdown_mirrors_enabled && $this->pageVisible($page, $locale);
+    }
+
+    /**
+     * The mirror address of a public helper page (cart, search, sign-in …) named by the last segment of its own address, for the
+     * HTML page's `rel="alternate"` link; null for any other address or while mirrors are switched off.
+     */
+    public function utilityUrl(string $slug, string $locale): ?string
+    {
+        $id = $this->seo->markdown_mirrors_enabled ? $this->utility->find($slug, $locale) : null;
+
+        return $id === null ? null : rtrim($this->utility->canonical($id, $locale), '/').'.md';
     }
 
     public function pageUrl(string $page, string $locale): string
@@ -417,13 +431,41 @@ final readonly class MarkdownMirror
     }
 
     /**
-     * A CMS page or a blog post with its text from the block document.
+     * The related pages the engine chose for this page (ADR-0789, AI-34), each with its mirror address when the target has one.
+     *
+     * @return list<array{name: string, url: string}>
      */
-    private function article(Model $model, string $locale, string $canonical): string
+    private function contextualLinks(string $type, int $id, string $locale): array
+    {
+        return array_map(fn (RelatedLink $link): array => ['name' => $link->name, 'url' => $this->addressOfPath($link->url, $locale)], app(RelatedLinkSets::class)->for($type, $id, $locale));
+    }
+
+    /**
+     * @param  list<array{name: string, url: string}>  $links
+     * @return list<array{name: string, url: string}>
+     */
+    private function withoutRepeats(array $links): array
+    {
+        $seen = [];
+
+        return array_values(array_filter($links, static function (array $link) use (&$seen): bool {
+            $new = ! isset($seen[$link['url']]);
+            $seen[$link['url']] = true;
+
+            return $new;
+        }));
+    }
+
+    /**
+     * A CMS page or a blog post with its text from the block document.
+     *
+     * @param  list<array{name: string, url: string}>  $contextual
+     */
+    private function article(Model $model, string $locale, string $canonical, array $contextual = []): string
     {
         assert($model instanceof Page || $model instanceof Post);
 
-        return $this->renderer->inLocale($locale, function () use ($model, $locale, $canonical): string {
+        return $this->renderer->inLocale($locale, function () use ($model, $locale, $canonical, $contextual): string {
             $translation = $model->translation($locale);
             $summary = $translation?->getAttribute($model instanceof Page ? 'summary' : 'excerpt');
             $blocks = (array) ($translation?->getAttribute('content_blocks')['blocks'] ?? []);
@@ -445,7 +487,7 @@ final readonly class MarkdownMirror
                 'facts' => $facts,
                 'body' => BlocksMarkdown::render(array_values(array_filter($blocks, static fn (mixed $block): bool => is_array($block) && ($block['type'] ?? null) !== 'faq'))),
                 'faq' => array_map(static fn (array $item): array => ['question' => $item['question'], 'answer' => RichText::plain($item['answer'])], [...PageBlocks::faqItems(['blocks' => $blocks]), ...$this->resolver->faqOf($this->resolver->row(SeoTarget::of($model), $locale)), ...($model instanceof Page ? $this->faqs->forPage($model->kind, $locale) : [])]),
-                'related' => $model instanceof Post ? array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->url($link['slug'], $locale)], $this->related->categories($locale)) : [],
+                'related' => $this->withoutRepeats([...($model instanceof Post ? array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->url($link['slug'], $locale)], $this->related->categories($locale)) : []), ...$contextual]),
             ]);
         });
     }

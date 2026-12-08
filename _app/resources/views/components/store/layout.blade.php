@@ -7,6 +7,8 @@
     // The resolver composes the final robots value even for pages without SEO fields, so a non-indexable language is noindex everywhere (SEO-01, SEO-19).
     $robots = $seo?->robots ?? app(\App\Services\Seo\SeoMetaResolver::class)->composeRobots($robots, app()->getLocale());
 
+    $markdownUrl ??= app(\App\Services\Seo\MarkdownMirror::class)->utilityUrl(basename(trim(request()->path(), '/')), app()->getLocale());
+
     if ($storePage !== null) {
         $routeAlternates = app(\App\Services\Seo\RouteAlternates::class);
         $canonical ??= $routeAlternates->canonical($storePage);

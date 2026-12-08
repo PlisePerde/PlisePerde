@@ -49,6 +49,7 @@ final readonly class BrandController
         $questions = [...PageBlocks::faqItems(['blocks' => $blocks]), ...$seo->faq];
 
         return view('store.brand', [
+            'relatedSourceId' => $page->id,
             'title' => $translation->title,
             'summary' => $translation->summary,
             'blocks' => $this->blockData->fill($blocks, $locale),

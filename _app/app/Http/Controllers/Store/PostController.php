@@ -65,6 +65,7 @@ final readonly class PostController implements ContentTypePage
         $modified = ($post->content_updated_at ?? $post->published_at)?->toIso8601String();
 
         return [
+            'relatedSourceId' => $post->id,
             'cover' => app(PostCovers::class)->of([$post->id], $locale)[$post->id] ?? null,
             'alternates' => $this->alternates->for($post, $locale),
             'title' => $translation->title,

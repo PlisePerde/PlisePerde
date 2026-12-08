@@ -175,6 +175,8 @@
         </x-store.tabs>
     </section>
 
+    @include('store.partials.related-links', ['type' => 'product', 'id' => $relatedSourceId])
+
     <x-store.faq :items="$faq" />
 
     <div class="container-page [&:has(>div>*)]:pb-section">

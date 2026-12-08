@@ -15,6 +15,7 @@ use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
 use App\Filament\Schemas\PublicationScheduleFields;
 use App\Filament\Schemas\PublicImageUpload;
+use App\Filament\Schemas\RelatedLinksSection;
 use App\Filament\Schemas\SeoSection;
 use App\Filament\Support\DiscardDraftAction;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
@@ -68,6 +69,7 @@ final class PostResource extends Resource
                 TextInput::make($prefix.'.category_label')->label(__('admin.posts.category'))->helperText(__('admin.posts.category_hint'))->maxLength(80),
             ]),
             SeoSection::faqSection(),
+            RelatedLinksSection::make(),
             SeoSection::make()->columnSpanFull(),
         ], [
             FormLayout::aside(__('form_layout.cards.status'), [

@@ -13,6 +13,7 @@ use App\Filament\Schemas\ContentBlocksTabs;
 use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
 use App\Filament\Schemas\PublicationScheduleFields;
+use App\Filament\Schemas\RelatedLinksSection;
 use App\Filament\Schemas\SeoSection;
 use App\Filament\Support\DiscardDraftAction;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
@@ -61,6 +62,7 @@ final class CorporatePageResource extends Resource
                 ->visible(static fn (?Page $record): bool => $record?->corporate?->corporate_key === CorporatePageKey::BankAccounts),
             ContentBlocksTabs::card('admin.pages', 'summary'),
             SeoSection::faqSection(),
+            RelatedLinksSection::make(),
             SeoSection::make()->columnSpanFull(),
         ], [
             FormLayout::aside(__('form_layout.cards.status'), [

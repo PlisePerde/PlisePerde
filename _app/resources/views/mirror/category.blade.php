@@ -29,4 +29,5 @@
 @endforeach
 
 @endif
+@include('mirror.partials.related')
 @include('mirror.partials.contact')

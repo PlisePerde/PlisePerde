@@ -22,6 +22,8 @@
 
     <x-store.recently-viewed />
 
+    @include('store.partials.related-links', ['type' => 'category', 'id' => $categoryId])
+
     <x-store.faq :items="$faq" />
 
     <x-slot:footer>

@@ -42,6 +42,7 @@ use App\Notifications\Auth\BrandedResetPassword;
 use App\Observers\ContentSlugObserver;
 use App\Observers\IndexNowObserver;
 use App\Observers\LocaleRoutesObserver;
+use App\Observers\RelatedLinksObserver;
 use App\Rules\AllowedUploadMime;
 use App\Services\Audit\ConsoleCommandName;
 use App\Services\Audit\SettingsAuditScope;
@@ -319,6 +320,10 @@ final class AppServiceProvider extends ServiceProvider
         Page::observe(IndexNowObserver::class);
         Post::observe(IndexNowObserver::class);
         Page::observe(ContentSlugObserver::class);
+        Product::observe(RelatedLinksObserver::class);
+        Category::observe(RelatedLinksObserver::class);
+        Page::observe(RelatedLinksObserver::class);
+        Post::observe(RelatedLinksObserver::class);
         Post::observe(ContentSlugObserver::class);
         $this->app->make(RateLimits::class)->register();
         // MUS-64: the password rules of every form live here once (security.md §5).

@@ -388,6 +388,8 @@
         @endif
     @endif
 
+    @include('store.partials.related-links', ['type' => 'page', 'id' => $relatedSourceId])
+
     <x-store.faq :items="$faq" />
 
     <x-slot:footer>

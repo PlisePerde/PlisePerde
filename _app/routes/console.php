@@ -48,6 +48,8 @@ Schedule::command('ops:health-digest')->weeklyOn(1, config()->string('ops.schedu
 Schedule::command('ops:log-scan')->weeklyOn(1, config()->string('ops.schedule.log_scan_at'))->timezone($shopTimezone)->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('ops:reconcile', [PurchaseReceiptsCheck::KEY, ShipmentQuantitiesCheck::KEY, MaterialShortagesCheck::KEY, CodRefusalCheck::KEY, CodCollectionCheck::KEY, OutboxAgeCheck::KEY, WebhookAgeCheck::KEY, HolidayCalendarCheck::KEY])->dailyAt(config()->string('ops.schedule.inventory_reconcile_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('ops:reconcile', [OpenReservationsCheck::KEY])->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
+// Related-link suggestions follow the content (ADR-0789); only pages whose text or pool of targets changed are recomputed, before the warm-up renders them.
+Schedule::command('related-links:refresh')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.long'));
 // Content changes and releases empty the page cache; asking every sitemap page once an hour keeps the first visitor of any page and language off a cold render.
 Schedule::command('pages:warm', ['--concurrency' => config('page_cache.warm_concurrency')])->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.long'))->runInBackground();
 Schedule::command('carts:expire')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));

@@ -157,6 +157,7 @@ final readonly class PageController implements ContentTypePage
         };
 
         return [
+            'relatedSourceId' => $page->id,
             'info' => $info,
             'corporateCards' => $corporateCards,
             'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership ? ['href' => $this->corporate->dealerApplicationPath($locale), 'label' => (string) __('store.corporate.dealer.action', [], $locale)] : null, 'hub' => $hub],

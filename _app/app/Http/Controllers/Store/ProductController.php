@@ -109,6 +109,7 @@ final readonly class ProductController implements ContentTypePage
         $seo = $this->seo->resolve(SeoTarget::of($product), $locale, 'product', $name, $this->text->descriptions($product, $locale), $robots);
 
         return view('store.product', [
+            'relatedSourceId' => $product->id,
             'alternates' => $this->alternates->for($product, $locale, $slugs),
             'breadcrumbs' => $this->jsonLd->crumbs($trail),
             'jsonLd' => $this->jsonLd->product($product, $name, $this->text->short($product, $locale), $url, $trail, $ratingSummary, $reviews, $locale, $seo->faq, $variant),

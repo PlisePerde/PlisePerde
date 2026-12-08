@@ -14,6 +14,7 @@ use App\Filament\Schemas\ContentBlocksTabs;
 use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
 use App\Filament\Schemas\PublicationScheduleFields;
+use App\Filament\Schemas\RelatedLinksSection;
 use App\Filament\Schemas\SeoSection;
 use App\Filament\Support\DiscardDraftAction;
 use App\Models\District;
@@ -69,6 +70,7 @@ final class ServiceRegionResource extends Resource
                 ->visible(static fn (?Page $record): bool => self::modeOf($record) !== null),
             ContentBlocksTabs::card('admin.pages', 'summary', mainOnly: true),
             SeoSection::faqSection(mainOnly: true),
+            RelatedLinksSection::make(mainOnly: true),
             SeoSection::make(mainOnly: true)->columnSpanFull(),
         ], [
             FormLayout::aside(__('form_layout.cards.status'), [
