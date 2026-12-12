@@ -154,7 +154,6 @@ return [
     'category_empty_hint' => 'Nous préparons cette collection. En attendant, découvrez nos autres collections de stores plissés sur mesure.',
     'cart' => [
         'room' => 'Nom de la fenêtre ou de la pièce (facultatif)',
-        'copy' => 'Copier et changer seulement la taille',
         'remove' => 'Retirer',
         'removed' => ':name a été retiré du panier.',
         'undo' => 'Annuler',

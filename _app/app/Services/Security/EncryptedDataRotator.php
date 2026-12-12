@@ -24,6 +24,7 @@ final readonly class EncryptedDataRotator
         'customer_addresses' => ['national_id'],
         'order_addresses' => ['national_id'],
         'returns' => ['refund_account_iban'],
+        'app_devices' => ['token'],
     ];
 
     private const int CHUNK = 200;

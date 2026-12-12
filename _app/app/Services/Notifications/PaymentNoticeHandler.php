@@ -21,7 +21,7 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class PaymentNoticeHandler implements OutboxHandler
 {
-    public function __construct(private OrderMailDelivery $delivery, private OrderSms $orderSms) {}
+    public function __construct(private OrderMailDelivery $delivery, private OrderSms $orderSms, private OrderPush $orderPush) {}
 
     public function handle(string $eventId, array $payload): void
     {
@@ -36,6 +36,7 @@ final readonly class PaymentNoticeHandler implements OutboxHandler
         if (($payload['kind'] ?? null) === PaymentNotices::PAYMENT_FAILED) {
             // Optional and off by default (CK-028); the event is the step, so a repeat queues nothing twice.
             $this->orderSms->send('payment_failed', $order, 'failed-'.$eventId, unlessCancelled: true);
+            $this->orderPush->send('payment_failed', $order, 'failed-'.$eventId, unlessCancelled: true);
         }
 
         if ($mail instanceof Mailable) {
@@ -69,6 +70,7 @@ final readonly class PaymentNoticeHandler implements OutboxHandler
 
         // The SMS has its own persistent key, so a repeat of the event queues it once and a missing e-mail address does not stop it.
         $this->orderSms->send('bank_transfer_instructions', $order, 'opened', ['iban' => (string) $payment->iban_snapshot], unlessCancelled: true);
+        $this->orderPush->send('bank_transfer_instructions', $order, 'opened', unlessCancelled: true);
 
         return new BankTransferInstructionsMail($order, ['bank_name' => (string) $payment->bank_name_snapshot, 'account_holder' => (string) $payment->account_holder_snapshot, 'iban' => (string) $payment->iban_snapshot]);
     }

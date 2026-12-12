@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Livewire\Store;
 
+use App\Services\AppDevices\StoreAppAgent;
 use App\Services\Consent\ConsentLifetime;
 use App\Services\Consent\ConsentRecorder;
 use App\Settings\IntegrationSettings;
@@ -57,6 +58,10 @@ final class CookieConsent extends Component
 
     private function store(?string $previousId, bool $analytics, bool $marketing, string $action): void
     {
+        // Inside the store app only the necessary cookies run: the app reports no advertising or analytics (app store privacy declaration, spec 092 R16).
+        $inApp = StoreAppAgent::sent(request());
+        $analytics = $analytics && ! $inApp;
+        $marketing = $marketing && ! $inApp;
         $choice = app(ConsentRecorder::class)->record($previousId, $analytics, $marketing, $action, app()->getLocale(), Auth::id() === null ? null : (int) Auth::id());
 
         $this->dispatch('consent-saved', id: $choice['id'], analytics: $choice['analytics'], marketing: $choice['marketing'], version: $choice['version']);

@@ -10,6 +10,7 @@ use App\Mail\ReturnStatusMail;
 use App\Models\Order;
 use App\Services\Messaging\MessageKey;
 use App\Services\Notifications\MemberNews;
+use App\Services\Notifications\OrderPush;
 use App\Services\Notifications\OrderSms;
 use App\Services\Notifications\TeamEventAlerts;
 use App\Services\Outbox\HandledEvents;
@@ -24,7 +25,7 @@ use Throwable;
  */
 final readonly class ReturnStatusNotificationHandler implements OutboxHandler
 {
-    public function __construct(private TeamEventAlerts $teamAlerts, private ReturnHistory $history, private OrderSms $orderSms, private MemberNews $news, private HandledEvents $handled) {}
+    public function __construct(private TeamEventAlerts $teamAlerts, private ReturnHistory $history, private OrderSms $orderSms, private OrderPush $orderPush, private MemberNews $news, private HandledEvents $handled) {}
 
     public function handle(string $eventId, array $payload): void
     {
@@ -52,6 +53,7 @@ final readonly class ReturnStatusNotificationHandler implements OutboxHandler
             if ($status !== ReturnStatus::Refunded && ! $this->noParcelCameBack($status, (int) $return->id) && ReturnStatusMail::supports($status)) {
                 // Optional and off by default (CK-028); has its own key per event, so a missing e-mail address does not stop it.
                 $this->orderSms->send('return_status', $order, $status->value.'-'.$eventId, ['status' => (string) __('sms.return_states.'.$status->value, [], $order->locale)]);
+                $this->orderPush->send('return_status', $order, $status->value.'-'.$eventId, ['status' => (string) __('sms.return_states.'.$status->value, [], $order->locale)]);
             }
 
             if ($status !== ReturnStatus::Refunded && ! $this->noParcelCameBack($status, (int) $return->id) && ReturnStatusMail::supports($status) && is_string($email) && $email !== '') {

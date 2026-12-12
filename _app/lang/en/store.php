@@ -154,7 +154,6 @@ return [
     'category_empty_hint' => 'We are preparing this collection. In the meantime, browse our other made-to-measure pleated blind collections.',
     'cart' => [
         'room' => 'Window or room name (optional)',
-        'copy' => 'Copy and change only the size',
         'remove' => 'Remove',
         'removed' => ':name was removed from your cart.',
         'undo' => 'Undo',

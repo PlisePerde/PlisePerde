@@ -104,7 +104,10 @@
                     </ul>
                 @endif
                 @foreach ($regionHub['districts'] as $group)
-                    <x-store.title-block :title="__('store.service_regions.districts_heading', ['province' => $group['province']])" :level="3" role="card" />
+                    @php
+                        $districtsHeading = __('store.service_regions.districts_heading', ['province' => $group['province']]);
+                    @endphp
+                    <x-store.title-block :title="$districtsHeading" :level="3" role="card" />
                     <ul class="flex flex-wrap gap-2" data-region-districts>
                         @foreach ($group['places'] as $place)
                             <li><x-store.chip :href="$place['path']">{{ $place['name'] }}</x-store.chip></li>

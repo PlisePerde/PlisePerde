@@ -5,7 +5,6 @@ declare(strict_types=1);
 // Strings of design system 2.0 (spec 064), checkout package.
 
 return [
-    'exempt_short' => 'Cayma hakkı kapsamı dışındadır; açıklaması listenin altındadır.',
     'no_delivery_choice' => 'Bu adımda seçmeniz gereken bir teslimat seçeneği yok.',
     'upload' => ['photos' => 'Fotoğraflar', 'videos' => 'Videolar'],
     'bar' => [

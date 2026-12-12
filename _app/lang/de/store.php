@@ -154,7 +154,6 @@ return [
     'category_empty_hint' => 'Diese Kollektion ist in Vorbereitung. Entdecken Sie in der Zwischenzeit unsere anderen Plissee-Kollektionen nach Maß.',
     'cart' => [
         'room' => 'Name des Fensters oder Raums (optional)',
-        'copy' => 'Kopieren und nur das Maß ändern',
         'remove' => 'Entfernen',
         'removed' => ':name wurde aus dem Warenkorb entfernt.',
         'undo' => 'Rückgängig',

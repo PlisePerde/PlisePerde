@@ -6,6 +6,9 @@ declare(strict_types=1);
 return [
     'title' => 'My saved sizes',
     'hint' => 'Kept on this device; prices are calculated again when opened.',
+    'add' => 'Add to Cart',
+    'edit' => 'Edit',
+    'add_failed' => 'Could not add it to the cart. You can choose again on the product page.',
     'remove' => 'Remove',
     'keep' => 'Save this size',
     'mail' => 'Email it to myself',

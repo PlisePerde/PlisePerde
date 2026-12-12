@@ -8,6 +8,7 @@ use App\Services\Localization\ShopClock;
 use App\Services\Production\ProductionOutlook;
 use App\Settings\ContactSettings;
 use Carbon\CarbonImmutable;
+use Illuminate\Support\Str;
 
 /**
  * The line of the product page that says an order placed today is handed to the carrier tomorrow, by the shop's own clock, and how
@@ -63,7 +64,7 @@ final readonly class ProductDispatchNotice
 
     private function isOpen(CarbonImmutable $day): bool
     {
-        $weekday = strtolower($day->settings(['locale' => 'en'])->isoFormat('ddd'));
+        $weekday = Str::lower($day->settings(['locale' => 'en'])->isoFormat('ddd'));
 
         return ! empty($this->contact->opening_hours[$weekday]);
     }

@@ -38,6 +38,8 @@ return [
     'messaging' => [
         'mail_from_address' => 'Bütün e-postalar bu adresten gider. Marka veya iletişim e-postası değişince burayı da güncelleyin; boş bırakılırsa iletişim e-postası kullanılır.',
         'mail_from_name' => 'Alıcının gelen kutusunda gördüğü ad. Marka adı değişince burayı da güncelleyin; boş bırakılırsa marka adı kullanılır.',
+        'apns_private_key' => 'Apple geliştirici hesabındaki Anahtarlar bölümünden indirilen .p8 dosyasının tüm metni. Apple dosyayı yalnız bir kez verir; kaydedildikten sonra bu alan gizli kalır, boş bırakırsanız eski anahtar korunur.',
+        'apns_bundle_id' => 'iOS uygulamasının kimliği; app/ios/Support/Config.xcconfig içindeki APP_BUNDLE_ID ile aynı olmalıdır.',
         'sms_balance_alert_threshold' => 'SMS sağlayıcınızın bildirdiği bakiye birimi. Bakiye bu değerin altına inince uyarı verilir.',
         'quiet_hours_end' => 'Başlangıç ve bitiş aynı saat yazılırsa sessiz saat kapanır.',
         'daily_automated_message_cap' => '0 yazılırsa bütün otomatik iletiler durur. Sınırsız olması için boş bırakın.',

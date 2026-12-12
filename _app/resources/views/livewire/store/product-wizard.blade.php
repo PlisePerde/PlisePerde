@@ -88,8 +88,13 @@
                 @endif
                     @if (app(\App\Settings\CartSettings::class)->room_names_enabled)
                         <x-store.field name="roomName" :label="__('store.cart.room')" :hide-label="true">
-                            <x-store.input name="roomName" :placeholder="__('store.cart.room')" maxlength="120" autocomplete="off" enterkeyhint="done" wire:model.blur="roomName" x-on:input.debounce.500ms="$wire.rememberRoomName($el.value)" />
+                            <x-store.input name="roomName" list="room-suggestions" :placeholder="__('store.cart.room')" maxlength="120" autocomplete="off" enterkeyhint="done" wire:model.blur="roomName" x-on:input.debounce.500ms="$wire.rememberRoomName($el.value)" />
                         </x-store.field>
+                        <datalist id="room-suggestions">
+                            @foreach ($this->roomSuggestions() as $suggestion)
+                                <option value="{{ $suggestion }}"></option>
+                            @endforeach
+                        </datalist>
                     @endif
                     {{-- Width and height take the room, the number stays as wide as its two buttons and the field; the number stretches to the height of the two fields. --}}
                     <div class="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] items-stretch gap-field-gap" x-intersect:enter="sizeInView = true" x-intersect:leave="sizeInView = false">
@@ -116,7 +121,7 @@
                             @if ($helpVideos !== [])
                                 {{-- One button opens the two how-to videos downward; they stay closed until asked for. --}}
                                 <div x-data="{ open: false }" class="flex min-w-0 flex-col gap-title-desc">
-                                    <button type="button" class="tap store-button store-button-secondary store-button-md w-full text-sm" x-on:click="open = ! open" x-bind:aria-expanded="open" aria-controls="wizard-help-videos" data-help-videos-toggle>{{ __('wizard.help_open') }}</button>
+                                    <x-store.button variant="secondary" class="w-full" x-on:click="open = ! open" x-bind:aria-expanded="open" aria-controls="wizard-help-videos" data-help-videos-toggle>{{ __('wizard.help_open') }}</x-store.button>
                                     <div id="wizard-help-videos" x-show="open" x-collapse x-cloak>
                                 {{-- The two how-to videos stand side by side: picture on the start side, name beside it. --}}
                                 <div class="grid grid-cols-2 items-stretch gap-title-desc">
@@ -243,8 +248,13 @@
                 @if (! $madeToMeasure)
                     @if (app(\App\Settings\CartSettings::class)->room_names_enabled)
                         <x-store.field name="roomName" :label="__('store.cart.room')" :hide-label="true">
-                            <x-store.input name="roomName" :placeholder="__('store.cart.room')" maxlength="120" autocomplete="off" enterkeyhint="done" wire:model.blur="roomName" x-on:input.debounce.500ms="$wire.rememberRoomName($el.value)" />
+                            <x-store.input name="roomName" list="room-suggestions" :placeholder="__('store.cart.room')" maxlength="120" autocomplete="off" enterkeyhint="done" wire:model.blur="roomName" x-on:input.debounce.500ms="$wire.rememberRoomName($el.value)" />
                         </x-store.field>
+                        <datalist id="room-suggestions">
+                            @foreach ($this->roomSuggestions() as $suggestion)
+                                <option value="{{ $suggestion }}"></option>
+                            @endforeach
+                        </datalist>
                     @endif
                     <x-store.quantity :quantity="$quantity" :max="$this->maxQuantity" />
                 @endif

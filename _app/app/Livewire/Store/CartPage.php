@@ -9,7 +9,6 @@ use App\Livewire\Concerns\EntersCartCoupon;
 use App\Livewire\Concerns\ManagesCartLines;
 use App\Livewire\Concerns\ShowsGroupChangeNotice;
 use App\Models\Cart;
-use App\Models\CartItem;
 use App\Rules\PlainText;
 use App\Services\Automations\RestoredCartCheck;
 use App\Services\Cart\CartPriceCheck;
@@ -19,11 +18,9 @@ use App\Services\Cart\FreeShippingProgress;
 use App\Services\Offers\OfferService;
 use App\Services\Payments\WhatsAppOrderLink;
 use App\Services\Production\DeliveryDateEstimator;
-use App\Settings\CartSettings;
 use App\Settings\CheckoutSettings;
 use Carbon\CarbonImmutable;
 use Illuminate\Contracts\View\View;
-use Illuminate\Support\Facades\Validator;
 use Livewire\Component;
 
 /**
@@ -37,8 +34,6 @@ final class CartPage extends Component
     use ShowsGroupChangeNotice;
 
     /** `cart_items.room_label` length. */
-    private const int ROOM_NAME_LENGTH = 120;
-
     public string $note = '';
 
     /** How many lines a sign-in merge cut to the line limit, told once (SPT-13). */
@@ -68,52 +63,6 @@ final class CartPage extends Component
 
             $this->forgetCart();
         }
-    }
-
-    public function roomNamesShown(): bool
-    {
-        return app(CartSettings::class)->room_names_enabled;
-    }
-
-    /**
-     * @return list<string> the names the shop offers while the customer types, in the page language
-     */
-    public function roomSuggestions(): array
-    {
-        $text = app(CartSettings::class)->room_suggestions[app()->getLocale()] ?? '';
-
-        return array_values(array_filter(array_map(trim(...), explode(',', $text)), static fn (string $name): bool => $name !== ''));
-    }
-
-    public function nameRoom(int $itemId, string $name): void
-    {
-        abort_unless($this->roomNamesShown(), 404);
-        $field = 'room-'.$itemId;
-        $this->resetErrorBag($field);
-        $checked = Validator::make(['name' => $name], ['name' => ['nullable', 'string', 'max:'.self::ROOM_NAME_LENGTH, new PlainText]], attributes: ['name' => __('store.cart.room')]);
-
-        if ($checked->fails()) {
-            $this->addError($field, (string) $checked->errors()->first('name'));
-
-            return;
-        }
-
-        $cart = $this->cart;
-        $item = $cart instanceof Cart ? CartItem::inCart($itemId, $cart->id) : null;
-
-        if (! $cart instanceof Cart || ! $item instanceof CartItem) {
-            return;
-        }
-
-        $current = app(CurrentCart::class)->forWriting();
-
-        try {
-            app(CartService::class)->nameRoom($cart, $item, $name, $current['user'], $current['token']);
-        } catch (CartVersionConflictException) {
-            $this->dispatch('toast', message: __('checkout_flow.cart_changed'), type: 'error');
-        }
-
-        $this->forgetCart();
     }
 
     /**

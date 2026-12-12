@@ -90,7 +90,7 @@
                                         :unit-price="$line['unit'].($line['dealer'] ? ' · '.__('store.cart.dealer_price') : '')" :total="$line['line']"
                                         :issues="$lineIssues">
                                         <x-slot:notice>
-                                            @include('store.checkout.line-notes', ['line' => $line, 'showExempt' => false])
+                                            @include('store.checkout.line-notes', ['line' => $line])
                                         </x-slot:notice>
                                         {{-- A made-to-measure line is rarely bought twice, so the panel has no stepper; the cart page keeps it. --}}
                                         @if ($line['service'] || $line['quantity'] > 1)

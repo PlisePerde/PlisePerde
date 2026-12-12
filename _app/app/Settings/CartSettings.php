@@ -12,8 +12,6 @@ final class CartSettings extends Settings
 
     public int $member_ttl_days;
 
-    public bool $line_copy_enabled;
-
     public bool $room_names_enabled;
 
     /** @var array<string, string> language => window or room names offered while typing, separated by commas */

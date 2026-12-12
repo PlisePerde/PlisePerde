@@ -21,8 +21,8 @@ final class OptionGroupSeeder extends Seeder
         'fabric' => ['display' => OptionDisplayMode::Swatch, 'names' => ['tr' => 'Kumaş', 'en' => 'Fabric', 'de' => 'Stoff', 'fr' => 'Tissu', 'nl' => 'Stof']],
         'mechanism' => ['display' => OptionDisplayMode::List, 'names' => ['tr' => 'Mekanizma', 'en' => 'Mechanism', 'de' => 'Bedienung', 'fr' => 'Mécanisme', 'nl' => 'Bediening']],
         'remote' => ['display' => OptionDisplayMode::List, 'names' => ['tr' => 'Kumanda', 'en' => 'Remote control', 'de' => 'Fernbedienung', 'fr' => 'Télécommande', 'nl' => 'Afstandsbediening']],
-        'mounting' => ['display' => OptionDisplayMode::List, 'names' => ['tr' => 'Montaj şekli', 'en' => 'Mounting type', 'de' => 'Montageart', 'fr' => 'Type de pose', 'nl' => 'Montagewijze']],
-        'profile_colour' => ['display' => OptionDisplayMode::Swatch, 'names' => ['tr' => 'Profil rengi', 'en' => 'Profile color', 'de' => 'Profilfarbe', 'fr' => 'Couleur du profilé', 'nl' => 'Profielkleur']],
+        'mounting' => ['display' => OptionDisplayMode::List, 'names' => ['tr' => 'Montaj Tipi', 'en' => 'Mounting type', 'de' => 'Montageart', 'fr' => 'Type de pose', 'nl' => 'Montagewijze']],
+        'profile_colour' => ['display' => OptionDisplayMode::Swatch, 'names' => ['tr' => 'Profil Rengi', 'en' => 'Profile color', 'de' => 'Profilfarbe', 'fr' => 'Couleur du profilé', 'nl' => 'Profielkleur']],
     ];
 
     public function run(): void

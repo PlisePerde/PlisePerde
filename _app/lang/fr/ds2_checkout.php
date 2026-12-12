@@ -5,7 +5,6 @@ declare(strict_types=1);
 // Strings of design system 2.0 (spec 064), checkout package.
 
 return [
-    'exempt_short' => 'Exclu du droit de rétractation ; voir la note sous la liste.',
     'no_delivery_choice' => 'Aucune option de livraison à choisir à cette étape.',
     'upload' => ['photos' => 'Photos', 'videos' => 'Vidéos'],
     'bar' => [

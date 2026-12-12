@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class DeliveryDateChangedHandler implements OutboxHandler
 {
-    public function __construct(private OrderMailDelivery $delivery, private OrderSms $orderSms) {}
+    public function __construct(private OrderMailDelivery $delivery, private OrderSms $orderSms, private OrderPush $orderPush) {}
 
     public function handle(string $eventId, array $payload): void
     {
@@ -25,6 +25,7 @@ final readonly class DeliveryDateChangedHandler implements OutboxHandler
         if ($order instanceof Order && $change !== null && (bool) $change->notify_customer) {
             // Optional and off by default (CK-028); the change is the step.
             $this->orderSms->send('delivery_date_changed', $order, 'change-'.$change->id, ['date' => CarbonImmutable::parse(substr((string) $change->new_date, 0, 10))->settings(['locale' => $order->locale])->isoFormat('LL')], unlessCancelled: true);
+            $this->orderPush->send('delivery_date_changed', $order, 'change-'.$change->id, ['date' => CarbonImmutable::parse(substr((string) $change->new_date, 0, 10))->settings(['locale' => $order->locale])->isoFormat('LL')], unlessCancelled: true);
             $this->delivery->once($eventId, $order, new DeliveryDateChangedMail($order, $change->previous_date === null ? null : substr((string) $change->previous_date, 0, 10), substr((string) $change->new_date, 0, 10), (string) $change->note));
         }
     }

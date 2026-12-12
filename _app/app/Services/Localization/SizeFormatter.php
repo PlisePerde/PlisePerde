@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Localization;
 
 use App\Services\Catalog\DimensionParser;
+use Illuminate\Support\HtmlString;
 
 /**
  * Single place that turns stored millimetres (and opening-hour pairs) into reader-facing text. Joiners and units come from
@@ -31,11 +32,35 @@ final readonly class SizeFormatter
     }
 
     /**
+     * Width and height each named, for a place with room to say which is which, e.g. "Genişlik: 120,5 cm | Yükseklik: 180 cm"; the two
+     * names are set in bold, so the result is markup that is escaped here and may be printed as it is.
+     */
+    public function labelledCentimetreSize(int $widthMm, int $heightMm, string $locale): HtmlString
+    {
+        $text = (string) __('size_format.labelled_centimetre_size', [
+            'width_label' => '<strong>'.e(__('size_format.width_label', [], $locale)).'</strong>',
+            'height_label' => '<strong>'.e(__('size_format.height_label', [], $locale)).'</strong>',
+            'width' => e($this->number($widthMm, $locale)),
+            'height' => e($this->number($heightMm, $locale)),
+        ], $locale);
+
+        return new HtmlString($text);
+    }
+
+    /**
      * Width and height on a customer document: centimetres with exactly one decimal, so every sheet reads alike ("120,0 × 145,0 cm", DOK-15).
      */
     public function documentSize(int $widthMm, int $heightMm, string $locale): string
     {
         return (string) __('size_format.centimetre_size', ['width' => $this->oneDecimal($widthMm, $locale), 'height' => $this->oneDecimal($heightMm, $locale)], $locale);
+    }
+
+    /**
+     * The room or window name the shopper gave on the product page, its label in bold: markup that is escaped here and may be printed as it is.
+     */
+    public function labelledRoom(string $room, string $locale): HtmlString
+    {
+        return new HtmlString('<strong>'.e(__('size_format.room_label', [], $locale)).'</strong> '.e($room));
     }
 
     private function oneDecimal(int $millimetres, string $locale): string

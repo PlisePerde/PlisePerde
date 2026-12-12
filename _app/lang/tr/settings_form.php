@@ -35,7 +35,7 @@ return [
         'tax' => ['display' => 'Fiyat ve KDV Gösterimi'],
         'other' => 'Diğer Değerler',
         'general' => ['brand' => 'Marka ve Adres', 'images' => 'Marka Görselleri', 'developer' => 'Geliştirici Bilgisi', 'panel' => 'Yönetim Paneli', 'dealer' => 'Bayi Numaralandırma'],
-        'messaging' => ['channels' => 'Kanallar', 'email' => 'E-Posta', 'mail_health' => 'E-Posta Teslim Edilebilirliği', 'sms' => 'SMS', 'sms_notices' => 'İsteğe Bağlı SMS Bildirimleri', 'whatsapp' => 'WhatsApp', 'iys' => 'İYS', 'delivery' => 'Gönderim Kuralları'],
+        'messaging' => ['channels' => 'Kanallar', 'email' => 'E-Posta', 'mail_health' => 'E-Posta Teslim Edilebilirliği', 'sms' => 'SMS', 'sms_notices' => 'İsteğe Bağlı SMS Bildirimleri', 'whatsapp' => 'WhatsApp', 'push' => 'Uygulama Bildirimi (Apple)', 'iys' => 'İYS', 'delivery' => 'Gönderim Kuralları'],
         'payments' => ['iyzico' => 'iyzico', 'paytr' => 'PayTR', 'bank_transfer' => 'Havale/EFT', 'card' => 'Kart Ödemesi', 'cash_on_delivery' => 'Kapıda Ödeme', 'whatsapp' => 'WhatsApp ile Sipariş'],
         'shipping' => ['carriers' => 'Kargo Firmaları ve Takip', 'fees' => 'Ücretler ve Paket Ölçüleri', 'samples' => 'Numune Zarfı'],
         'services' => ['area' => 'Hizmet Bölgesi', 'services' => 'Montaj ve Ölçü Alma', 'appointments' => 'Randevular', 'samples' => 'Kumaş Numunesi'],

@@ -20,12 +20,13 @@ final class SettingsSectionLayout
             'dealer' => ['dealer_code_prefix', 'dealer_code_previous_prefixes', 'dealer_code_min_digits', 'dealer_number_start'],
         ],
         'messaging' => [
-            'channels' => ['mail_enabled', 'sms_enabled', 'whatsapp_enabled'],
+            'channels' => ['mail_enabled', 'sms_enabled', 'whatsapp_enabled', 'push_enabled'],
             'email' => ['mail_from_address', 'mail_from_name', 'smtp_credentials', 'email_webhook_secret', 'email_webhook_secret_previous'],
             'mail_health' => ['mail_dkim_selector', 'mail_spf_status', 'mail_dkim_status', 'mail_dmarc_status', 'mail_health_window_days', 'mail_bounce_alert_permille', 'mail_complaint_alert_permille'],
             'sms' => ['sms_provider', 'netgsm_mode', 'netgsm_username', 'netgsm_password', 'netgsm_webhook_secret', 'sms_sender_header', 'sms_otp_enabled', 'sms_balance_alert_threshold'],
             'sms_notices' => ['sms_return_status_enabled', 'sms_payment_failed_enabled', 'sms_in_production_enabled', 'sms_delivery_date_changed_enabled'],
             'whatsapp' => ['whatsapp_business_account_id', 'whatsapp_phone_number_id', 'whatsapp_access_token', 'whatsapp_app_secret', 'whatsapp_app_secret_previous', 'whatsapp_webhook_verify_token'],
+            'push' => ['apns_team_id', 'apns_key_id', 'apns_bundle_id', 'apns_private_key'],
             'iys' => ['iys_enabled', 'iys_provider', 'iys_brand_code', 'iys_credentials'],
             'delivery' => ['quiet_hours_start', 'quiet_hours_end', 'daily_automated_message_cap', 'channel_fallback'],
         ],
@@ -91,7 +92,7 @@ final class SettingsSectionLayout
         ],
         'cart' => [
             'lifetime' => ['guest_ttl_days', 'member_ttl_days'],
-            'lines' => ['line_copy_enabled', 'room_names_enabled', 'room_suggestions', 'coupon_in_cart_enabled', 'saved_list_enabled', 'share_enabled'],
+            'lines' => ['room_names_enabled', 'room_suggestions', 'coupon_in_cart_enabled', 'saved_list_enabled', 'share_enabled'],
             'confirmation' => ['measure_confirmation_enabled', 'measure_confirmation_text'],
         ],
         'catalog' => [

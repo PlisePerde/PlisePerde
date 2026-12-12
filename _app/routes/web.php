@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use App\Http\Controllers\Api\CatalogController;
+use App\Http\Controllers\AppShell\AppleAppSiteAssociationController;
 use App\Http\Controllers\Messaging\EmailWebhookController;
 use App\Http\Controllers\Messaging\SmsWebhookController;
 use App\Http\Controllers\Messaging\WhatsAppWebhookController;
@@ -23,6 +24,7 @@ use App\Http\Controllers\Seo\RobotsController;
 use App\Http\Controllers\Seo\SitemapController;
 use App\Http\Controllers\Seo\TdmRepController;
 use App\Http\Controllers\Shipping\ShippingWebhookController;
+use App\Http\Controllers\Store\AppDeviceController;
 use App\Http\Controllers\Store\BannerClickController;
 use App\Http\Controllers\Store\BlogAuthorController;
 use App\Http\Controllers\Store\BlogController;
@@ -137,6 +139,7 @@ Route::get('/_styleguide/livewire/{name}/', [StyleguideController::class, 'livew
 Route::get('/_styleguide/pdf/{key}/', [StyleguideController::class, 'pdf'])->name('store.styleguide.pdf');
 
 Route::get('/.well-known/security.txt', SecurityTxtController::class)->name('security.txt');
+Route::get('/.well-known/apple-app-site-association', AppleAppSiteAssociationController::class)->name('apple-app-site-association');
 Route::get('/.well-known/tdmrep.json', TdmRepController::class)->middleware('conditional')->name('tdmrep');
 Route::post('/csp-report', CspReportController::class)->middleware('throttle:csp-report')->name('csp.report');
 // Real-user Core Web Vitals beacon (T-4.8.03); a technical endpoint, so no trailing slash.
@@ -152,6 +155,7 @@ Route::get('/webhooks/whatsapp', [WhatsAppWebhookController::class, 'verify'])->
 Route::post('/webhooks/whatsapp', [WhatsAppWebhookController::class, 'receive'])->middleware('throttle:webhooks')->name('webhooks.whatsapp');
 
 Route::post('/samples/add', FabricSampleController::class)->middleware('throttle:storefront-actions')->name('samples.add');
+Route::post('/app/device', [AppDeviceController::class, 'store'])->middleware('throttle:storefront-actions')->name('app-device.store');
 Route::post('/region', RegionController::class)->middleware('throttle:storefront-actions')->name('region.select');
 Route::post('/favorites/toggle', [FavoritesController::class, 'toggle'])->middleware('throttle:storefront-actions')->name('favorites.toggle');
 Route::post('/favorites/sync', [FavoritesController::class, 'sync'])->middleware('throttle:storefront-actions')->name('favorites.sync');

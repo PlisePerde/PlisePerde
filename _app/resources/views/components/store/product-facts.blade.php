@@ -5,7 +5,7 @@
     @if ($rowFacts !== [])
         <div class="grid min-w-0 grid-flow-col auto-cols-fr divide-x divide-border border border-border *:min-w-0 *:px-2 *:py-title-desc max-sm:grid-flow-row max-sm:divide-x-0 max-sm:divide-y" data-product-facts>
             @foreach ($rowFacts as $fact)
-                <p class="type-data break-words" data-product-fact="{{ $fact['key'] }}">@isset($fact['region'])<span class="inline-flex items-center gap-1.5 align-middle"><span>{{ $fact['page_label'] ?? $fact['label'] }}: <bdi>{{ $fact['value'] }}</bdi></span><x-store.flag :tag="'und-'.$fact['region']" :only-drawn="true" class="w-[calc(--spacing(5.25)*0.8)]" /></span>@else{{ $fact['page_label'] ?? $fact['label'] }}: <bdi>{{ $fact['value'] }}</bdi>@endisset</p>
+                <p class="type-data break-words" data-product-fact="{{ $fact['key'] }}">@isset($fact['region'])<span class="inline-flex items-center gap-1.5 align-middle"><span>{{ $fact['page_label'] ?? $fact['label'] }}: <bdi>{{ $fact['value'] }}</bdi></span><x-store.flag :tag="'und-'.$fact['region']" :only-drawn="true" class="fact-flag" /></span>@else{{ $fact['page_label'] ?? $fact['label'] }}: <bdi>{{ $fact['value'] }}</bdi>@endisset</p>
             @endforeach
         </div>
     @endif

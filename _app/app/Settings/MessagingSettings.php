@@ -62,6 +62,17 @@ final class MessagingSettings extends Settings
 
     public ?string $whatsapp_webhook_verify_token = null;
 
+    /** Notifications of the store app (spec 092); APNs identifies the app by team, key and bundle, and signs with the private key (a .p8 file's text). */
+    public bool $push_enabled;
+
+    public ?string $apns_team_id = null;
+
+    public ?string $apns_key_id = null;
+
+    public ?string $apns_bundle_id = null;
+
+    public ?string $apns_private_key = null;
+
     public string $quiet_hours_start;
 
     public string $quiet_hours_end;
@@ -114,6 +125,7 @@ final class MessagingSettings extends Settings
             'email_webhook_secret_previous',
             'iys_brand_code',
             'iys_credentials',
+            'apns_private_key',
             'whatsapp_access_token',
             'whatsapp_app_secret',
             'whatsapp_app_secret_previous',

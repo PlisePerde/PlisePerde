@@ -120,7 +120,10 @@ return new class extends Migration
         }
     }
 
-    public function down(): void {}
+    public function down(): void
+    {
+        // The previous texts broke the rules; nothing is restored.
+    }
 
     private function rewrite(Builder $row, stdClass $current, string $name, string $title, string $description): void
     {

@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Filament\Pages\Settings;
 
+use App\Enums\AppPlatform;
+use App\Models\AppDevice;
 use App\Models\User;
 use App\Services\Invoicing\ProviderMessageRedactor;
 use App\Services\Messaging\AdminTestSend;
@@ -36,6 +38,12 @@ final class MessagingSettingsPage extends GroupSettingsPage
     {
         return $schema->components([
             $this->settingsForm(),
+            Section::make(__('order_ops.push_check.title'))->description(__('order_ops.push_check.help'))->collapsible()->schema([
+                TextEntry::make('push_devices')->label(__('order_ops.push_check.title'))->hiddenLabel()->state(static fn (): string => (string) __('order_ops.push_check.count', [
+                    'ios' => AppDevice::query()->reachable()->where('platform', AppPlatform::Ios->value)->count(),
+                    'android' => AppDevice::query()->reachable()->where('platform', AppPlatform::Android->value)->count(),
+                ])),
+            ]),
             Section::make(__('order_ops.delivery_check.title'))->description(__('order_ops.delivery_check.help'))->collapsible()->collapsed()->schema([
                 TextEntry::make('dns_checklist')->label(__('order_ops.delivery_check.title'))->hiddenLabel()->listWithLineBreaks()->bulleted()->state(static fn (): array => array_values((array) __('order_ops.delivery_check.records'))),
             ]),
@@ -69,6 +77,24 @@ final class MessagingSettingsPage extends GroupSettingsPage
 
                     return (string) __('order_ops.delivery_check.sms_sent');
                 })),
+            Action::make('testPush')->label(__('order_ops.push_check.action'))->color('gray')->visible($may)
+                ->requiresConfirmation()->modalDescription(__('order_ops.delivery_check.saved_only'))
+                ->action(function (): void {
+                    abort_unless(self::canAccess(), 403);
+
+                    try {
+                        $count = app(AdminTestSend::class)->sendPush(self::actor(), app()->getLocale(), (string) __('order_ops.push_check.title_prefix'));
+                        Notification::make()->success()->title(__('order_ops.push_check.sent', ['count' => $count]))->send();
+                    } catch (Throwable $exception) {
+                        $reason = in_array($exception->getMessage(), ['no_device', 'no_service'], true) ? $exception->getMessage() : null;
+
+                        if ($reason === null) {
+                            report($exception);
+                        }
+
+                        Notification::make()->danger()->persistent()->title(__('order_ops.delivery_check.failed'))->body($reason === null ? ProviderMessageRedactor::redact($exception->getMessage()) : __('order_ops.push_check.'.$reason))->send();
+                    }
+                }),
         ];
     }
 

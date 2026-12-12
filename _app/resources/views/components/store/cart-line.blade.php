@@ -1,4 +1,4 @@
-@props(['variant' => 'full', 'name', 'href' => null, 'picture' => null, 'meta' => [], 'choices' => [], 'unitPrice' => null, 'total' => null, 'issues' => []])
+@props(['variant' => 'full', 'name', 'href' => null, 'picture' => null, 'meta' => [], 'choices' => [], 'unitPrice' => null, 'total' => null, 'issues' => [], 'zoomPicture' => false, 'room' => null])
 
 @php
     $variant = in_array($variant, ['full', 'compact', 'summary'], true) ? $variant : 'full';
@@ -50,23 +50,25 @@
 @else
 <div {{ $attributes->class(['flex min-w-0 flex-wrap items-start gap-action', 'border-b border-border pb-card' => $variant !== 'summary']) }} data-cart-line="{{ $variant }}">
     @if ($picture !== null)
-        <x-store.line-picture :picture="$image" :colour="$colour" />
+        <x-store.line-picture :picture="$image" :colour="$colour" :zoom="$zoomPicture" :alt="$name" />
     @endif
     <div class="flex min-w-0 flex-1 basis-40 flex-col gap-title-desc-tight">
-        <p class="type-item-title min-w-0 wrap-anywhere">
-            @if ($href !== null)
-                <x-store.link :href="$href" :mark="false" class="underline-offset-2 hover:underline">{{ $name }}</x-store.link>
-            @else
-                {{ $name }}
+        <div class="flex min-w-0 flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+            <p class="type-item-title min-w-0 wrap-anywhere">
+                @if ($href !== null)
+                    <x-store.link :href="$href" :mark="false" class="underline-offset-2 hover:underline">{{ $name }}</x-store.link>
+                @else
+                    {{ $name }}
+                @endif
+            </p>
+            @if (filled($room))
+                <p class="type-data min-w-0 break-words wrap-anywhere" data-line-room>{{ $room }}</p>
             @endif
-        </p>
+        </div>
         @foreach ($lines as $line)
             <p class="type-data break-words wrap-anywhere">{{ $line }}</p>
         @endforeach
         <x-store.line-choices :choices="$choices" />
-        @if ($unitPrice !== null)
-            <p class="type-caption" data-cart-line-unit>{{ __('store.wizard.unit_price') }}: {{ $unitPrice }}</p>
-        @endif
         @isset($notice)
             <div class="type-body flex min-w-0 flex-col gap-title-desc-tight">{{ $notice }}</div>
         @endisset
@@ -78,13 +80,20 @@
                 @endif
             </div>
         @endforeach
-        @if (isset($quantity) || $total !== null)
+        @if (isset($quantity) || $total !== null || $unitPrice !== null)
             <div class="flex flex-wrap items-center justify-between gap-action">
                 @isset($quantity)
                     <div class="min-w-0">{{ $quantity }}</div>
                 @endisset
-                @if ($total !== null)
-                    <p class="type-price ms-auto shrink-0" data-cart-line-total>{{ $total }}</p>
+                @if ($total !== null || $unitPrice !== null)
+                    <div class="ms-auto flex shrink-0 flex-col items-end">
+                        @if ($unitPrice !== null)
+                            <p class="type-price tabular-nums" data-cart-line-unit><span class="sr-only">{{ __('store.wizard.unit_price') }}: </span>{{ $unitPrice }}</p>
+                        @endif
+                        @if ($total !== null)
+                            <p class="type-price" data-cart-line-total>{{ $total }}</p>
+                        @endif
+                    </div>
                 @endif
             </div>
         @endif

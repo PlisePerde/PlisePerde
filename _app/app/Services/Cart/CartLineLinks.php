@@ -26,16 +26,6 @@ final readonly class CartLineLinks
     }
 
     /**
-     * The same choices without the size, for the next window of the same curtain (S-04).
-     */
-    public function copy(CartItem $item, Product $product, string $locale): ?string
-    {
-        return $product->type !== ProductType::MadeToMeasure || $item->parent_line_hash !== null
-            ? null
-            : $this->url($item, $locale, [], withSize: false);
-    }
-
-    /**
      * Only a made-to-measure line has a configuration to edit; services follow their parent line.
      */
     public function edit(CartItem $item, Product $product, string $locale): ?string
@@ -48,7 +38,7 @@ final readonly class CartLineLinks
     /**
      * @param  array<string, string>  $extra
      */
-    private function url(CartItem $item, string $locale, array $extra, bool $withSize = true): ?string
+    private function url(CartItem $item, string $locale, array $extra): ?string
     {
         $slug = Slug::query()->where('product_id', $item->product_id)->where('locale', $locale)->value('slug');
 
@@ -59,7 +49,7 @@ final readonly class CartLineLinks
         $names = $this->names($locale);
         $query = [];
 
-        if ($withSize && $item->width_mm !== null && $item->height_mm !== null) {
+        if ($item->width_mm !== null && $item->height_mm !== null) {
             $query[$names['width']] = $item->width_mm;
             $query[$names['height']] = $item->height_mm;
         }

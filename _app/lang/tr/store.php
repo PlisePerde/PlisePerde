@@ -154,7 +154,6 @@ return [
     'category_empty_hint' => 'Bu koleksiyonu hazırlıyoruz. Bu arada, ölçünüze özel üretilen diğer perde koleksiyonlarımıza göz atın.',
     'cart' => [
         'room' => 'Pencere veya Oda Adı (isteğe bağlı)',
-        'copy' => 'Kopyala, Yalnız Ölçüyü Değiştir',
         'remove' => 'Kaldır',
         'removed' => ':name sepetten kaldırıldı.',
         'undo' => 'Geri Al',

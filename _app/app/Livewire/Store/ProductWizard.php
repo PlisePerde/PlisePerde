@@ -42,6 +42,7 @@ use App\Services\Pricing\WizardPriceLimiter;
 use App\Services\Regions\BaseCurrency;
 use App\Services\Regions\CurrentFxRate;
 use App\Services\Store\WizardSteps;
+use App\Settings\CartSettings;
 use Carbon\CarbonImmutable;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Collection;
@@ -141,6 +142,16 @@ final class ProductWizard extends Component
     /** The shopper's own name for the window or room this line is for; it travels with the cart line (CartService::nameRoom) and stays in the session of that product, so a refresh does not lose it. */
     #[Session(key: 'wizard-room-name-{productId}')]
     public string $roomName = '';
+
+    /**
+     * @return list<string> the names the shop offers while the shopper types the room name, in the page language
+     */
+    public function roomSuggestions(): array
+    {
+        $text = app(CartSettings::class)->room_suggestions[app()->getLocale()] ?? '';
+
+        return array_values(array_filter(array_map(trim(...), explode(',', $text)), static fn (string $name): bool => $name !== ''));
+    }
 
     /** The quantity of the line just added, while the "add another size" panel shows; null otherwise. */
     #[Locked]

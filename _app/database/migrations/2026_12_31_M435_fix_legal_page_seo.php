@@ -82,7 +82,10 @@ return new class extends Migration
         }
     }
 
-    public function down(): void {}
+    public function down(): void
+    {
+        // The previous texts broke the rules; nothing is restored.
+    }
 
     private function fits(string $text, string $name, int $min, int $max): bool
     {

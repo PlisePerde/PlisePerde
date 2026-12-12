@@ -154,7 +154,6 @@ return [
     'category_empty_hint' => 'We bereiden deze collectie voor. Bekijk in de tussentijd onze andere plissécollecties op maat.',
     'cart' => [
         'room' => 'Naam van raam of kamer (optioneel)',
-        'copy' => 'Kopiëren en alleen de maat wijzigen',
         'remove' => 'Verwijderen',
         'removed' => ':name is uit uw winkelwagen verwijderd.',
         'undo' => 'Ongedaan maken',

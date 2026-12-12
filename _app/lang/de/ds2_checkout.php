@@ -5,7 +5,6 @@ declare(strict_types=1);
 // Strings of design system 2.0 (spec 064), checkout package.
 
 return [
-    'exempt_short' => 'Vom Widerrufsrecht ausgeschlossen; Erläuterung unter der Liste.',
     'no_delivery_choice' => 'In diesem Schritt ist keine Lieferoption zu wählen.',
     'upload' => ['photos' => 'Fotos', 'videos' => 'Videos'],
     'bar' => [

@@ -10,5 +10,5 @@
 @endif
 <x-store.tab-bar :items="$shellTabs" />
 <x-store.install-prompt />
-<div hidden data-install-dismiss-days="{{ app(\App\Settings\AppearanceSettings::class)->install_prompt_dismiss_days }}" @unless (app(\App\Settings\AppearanceSettings::class)->tv_mode_enabled) data-tv-off @endunless></div>
+<div hidden data-app-agent="{{ config('app_shell.agent_token') }}" data-install-dismiss-days="{{ app(\App\Settings\AppearanceSettings::class)->install_prompt_dismiss_days }}" @unless (app(\App\Settings\AppearanceSettings::class)->tv_mode_enabled) data-tv-off @endunless></div>
 @include('partials.app-status')

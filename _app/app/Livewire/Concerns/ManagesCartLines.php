@@ -22,8 +22,8 @@ use App\Services\Checkout\CartDiscountSummary;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\SizeFormatter;
 use App\Services\Pricing\PriceDisplay;
-use App\Settings\CartSettings;
 use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Support\HtmlString;
 use Livewire\Attributes\Computed;
 use Livewire\Attributes\Locked;
 use Livewire\Attributes\On;
@@ -168,7 +168,7 @@ trait ManagesCartLines
     public array $repricedItemIds = [];
 
     /**
-     * @return list<array{picture: ResponsiveImage|null, colour: string|null, choices: list<string>, id: int, name: string, quantity: int, size: string|null, unit: string, line: string, dealer: bool, service: bool, exempt: bool, priceChanged: bool, issue: string|null, fixUrl: string|null, priceUpdated: string|null, editUrl: string|null, copyUrl: string|null, room: string|null, keepUrl: string|null}>
+     * @return list<array{picture: ResponsiveImage|null, colour: string|null, choices: list<string>, id: int, name: string, quantity: int, size: string|null, sizeLabelled: HtmlString|null, roomLabelled: HtmlString|null, unit: string, line: string, dealer: bool, service: bool, exempt: bool, priceChanged: bool, issue: string|null, fixUrl: string|null, priceUpdated: string|null, editUrl: string|null, room: string|null, keepUrl: string|null}>
      */
     public function lines(): array
     {
@@ -188,7 +188,6 @@ trait ManagesCartLines
         $zone = $display->zone($cart);
         $links = app(CartLineLinks::class);
         $details = app(CartLineDetails::class)->for($this->cartItems, $this->lineProducts, $locale);
-        $cartSettings = app(CartSettings::class);
 
         foreach ($this->cartItems as $item) {
             $product = $this->lineProducts->get($item->product_id);
@@ -200,6 +199,7 @@ trait ManagesCartLines
                 'name' => $product instanceof Product ? (string) ($product->translated('name', $locale) ?? '') : '',
                 'quantity' => $item->quantity,
                 'size' => $item->width_mm === null ? null : $sizes->centimetreSize($item->width_mm, (int) $item->height_mm, $locale),
+                'sizeLabelled' => $item->width_mm === null ? null : $sizes->labelledCentimetreSize($item->width_mm, (int) $item->height_mm, $locale),
                 'unit' => $formatter->format($display->money($amounts->unit($item, $product, $zone), $zone), $locale),
                 'line' => $formatter->format($display->money($amounts->line($item, $product, $zone), $zone), $locale),
                 'dealer' => $amounts->isDealerPriced($item),
@@ -212,8 +212,8 @@ trait ManagesCartLines
                 'priceUpdated' => $item->previous_unit_price_minor === null || $item->previous_unit_price_minor === $item->quoted_unit_price_minor || ! $product instanceof Product ? null
                     : (string) __('checkout_flow.price_updated', ['old' => $formatter->format($display->money($display->shown($item->previous_unit_price_minor, $product, $zone, ownDisplay: false), $zone), $locale)]),
                 'editUrl' => isset($issues[$item->id]) || ! $product instanceof Product ? null : $links->edit($item, $product, $locale),
-                'copyUrl' => ! $cartSettings->line_copy_enabled || isset($issues[$item->id]) || ! $product instanceof Product ? null : $links->copy($item, $product, $locale),
                 'room' => $item->room_label,
+                'roomLabelled' => filled($item->room_label) ? $sizes->labelledRoom((string) $item->room_label, $locale) : null,
                 // The address that rebuilds the line; "save for later" and sharing keep nothing but it.
                 'keepUrl' => $item->parent_line_hash !== null || isset($issues[$item->id]) || ! $product instanceof Product ? null : $links->configuration($item, $locale),
             ];

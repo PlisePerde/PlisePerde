@@ -16,6 +16,7 @@ final readonly class ChannelReadiness
         'mail_enabled' => ['smtp_credentials'],
         'sms_enabled' => ['netgsm_username', 'netgsm_password', 'sms_sender_header'],
         'whatsapp_enabled' => ['whatsapp_business_account_id', 'whatsapp_phone_number_id', 'whatsapp_access_token'],
+        'push_enabled' => ['apns_team_id', 'apns_key_id', 'apns_bundle_id', 'apns_private_key'],
     ];
 
     private const string ONLY_PROVIDER_WITH_ACCOUNT = 'netgsm';

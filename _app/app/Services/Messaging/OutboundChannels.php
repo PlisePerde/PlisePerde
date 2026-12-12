@@ -8,12 +8,12 @@ use App\Settings\MessagingSettings;
 use Throwable;
 
 /**
- * Whether a channel may send at all: `messaging.mail_enabled`, `sms_enabled`, `whatsapp_enabled` (BLD-06). This is also
+ * Whether a channel may send at all: `messaging.mail_enabled`, `sms_enabled`, `whatsapp_enabled`, `push_enabled` (BLD-06, ADR-0800). This is also
  * what `ops:disable-outbound` closes before a restore rehearsal (BCK-11).
  */
 final readonly class OutboundChannels
 {
-    private const array SWITCHES = ['email' => 'mail_enabled', 'sms' => 'sms_enabled', 'whatsapp' => 'whatsapp_enabled'];
+    private const array SWITCHES = ['email' => 'mail_enabled', 'sms' => 'sms_enabled', 'whatsapp' => 'whatsapp_enabled', 'push' => 'push_enabled'];
 
     public const string CLOSED = 'channel_disabled';
 

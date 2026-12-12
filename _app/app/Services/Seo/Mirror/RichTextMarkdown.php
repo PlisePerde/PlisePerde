@@ -9,6 +9,7 @@ use DOMDocument;
 use DOMElement;
 use DOMNode;
 use DOMText;
+use Illuminate\Support\Str;
 
 /**
  * Editor-written rich text as Markdown for the mirrors: headings, paragraphs, lists, tables, quotes, emphasis and links keep their
@@ -62,7 +63,7 @@ final class RichTextMarkdown
 
     private function block(DOMElement $element, string $siteUrl): string
     {
-        $name = strtolower($element->tagName);
+        $name = $this->tag($element);
 
         return match (true) {
             isset(self::HEADINGS[$name]) => self::HEADINGS[$name].' '.$this->inline($element, $siteUrl)."\n\n",
@@ -78,12 +79,12 @@ final class RichTextMarkdown
 
     private function list(DOMElement $list, string $siteUrl, int $depth): string
     {
-        $ordered = strtolower($list->tagName) === 'ol';
+        $ordered = $this->tag($list) === 'ol';
         $number = 0;
         $out = '';
 
         foreach ($list->childNodes as $item) {
-            if (! $item instanceof DOMElement || strtolower($item->tagName) !== 'li') {
+            if (! $item instanceof DOMElement || $this->tag($item) !== 'li') {
                 continue;
             }
 
@@ -92,7 +93,7 @@ final class RichTextMarkdown
             $out .= str_repeat('  ', $depth).$marker.' '.$this->itemText($item, $siteUrl)."\n";
 
             foreach ($item->childNodes as $child) {
-                if ($child instanceof DOMElement && in_array(strtolower($child->tagName), ['ul', 'ol'], true)) {
+                if ($child instanceof DOMElement && in_array($this->tag($child), ['ul', 'ol'], true)) {
                     $out .= $this->list($child, $siteUrl, $depth + 1);
                 }
             }
@@ -109,7 +110,7 @@ final class RichTextMarkdown
         $parts = [];
 
         foreach ($item->childNodes as $child) {
-            if ($child instanceof DOMElement && in_array(strtolower($child->tagName), ['ul', 'ol'], true)) {
+            if ($child instanceof DOMElement && in_array($this->tag($child), ['ul', 'ol'], true)) {
                 continue;
             }
 
@@ -127,7 +128,7 @@ final class RichTextMarkdown
             $cells = [];
 
             foreach ($row->childNodes as $cell) {
-                if ($cell instanceof DOMElement && in_array(strtolower($cell->tagName), ['th', 'td'], true)) {
+                if ($cell instanceof DOMElement && in_array($this->tag($cell), ['th', 'td'], true)) {
                     $cells[] = str_replace('|', '\\|', $this->inline($cell, $siteUrl));
                 }
             }
@@ -182,7 +183,7 @@ final class RichTextMarkdown
 
         $inner = $this->inline($node, $siteUrl);
 
-        return match (strtolower($node->tagName)) {
+        return match ($this->tag($node)) {
             'strong', 'b' => $inner === '' ? '' : '**'.$inner.'**',
             'em', 'i' => $inner === '' ? '' : '*'.$inner.'*',
             'br' => ' ',
@@ -207,5 +208,13 @@ final class RichTextMarkdown
     private function squash(string $text): string
     {
         return trim((string) preg_replace('/\s+/u', ' ', $text));
+    }
+
+    /**
+     * The lower-case name of an HTML element: an ASCII identifier, never Turkish text.
+     */
+    private function tag(DOMElement $element): string
+    {
+        return Str::lower($element->tagName);
     }
 }

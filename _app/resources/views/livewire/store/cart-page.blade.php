@@ -19,7 +19,6 @@
         @php $discounted = $this->discountedSubtotal(); @endphp
         @php $payable = $discounted ?? $this->subtotal(); @endphp
         @php $checkoutUrl = app(\App\Services\Routing\StorePages::class)->url('checkout'); @endphp
-        @php $suggestRooms = $this->roomNamesShown(); @endphp
         <div class="grid grid-cols-1 gap-group lg:grid-cols-3 lg:items-start">
             <div class="flex min-w-0 flex-col gap-stack lg:col-span-2">
                 @php $shared = array_values(array_map(static fn (array $line): array => ['name' => trim($line['name'].' · '.$line['size'], ' ·'), 'url' => $line['keepUrl']], array_filter($lines, static fn (array $line): bool => $line['keepUrl'] !== null))); @endphp
@@ -28,71 +27,49 @@
                 @endif
                 <ul role="list" class="flex min-w-0 flex-col gap-stack">
                     @foreach ($lines as $line)
-                        @php $roomField = $suggestRooms && ! $line['service']; @endphp
                         @php
                             $lineName = trim($line['name'].' · '.$line['size'], ' ·');
                             $lineIssues = $line['issue'] === null ? [] : [['message' => $line['issue'], 'url' => $line['fixUrl']]];
                         @endphp
                         <li class="min-w-0" wire:key="cart-line-{{ $line['id'] }}">
-                            <x-store.cart-line variant="full" :name="$line['name']" :picture="$line['service'] ? null : ($line['picture'] ?? $line['colour'] ?? false)"
-                                :meta="[$line['service'] ? __('store.cart.service') : null, $line['size']]" :choices="$line['choices']"
-                                :unit-price="$line['unit'].($line['dealer'] ? ' · '.__('store.cart.dealer_price') : '')" :total="$line['line']"
+                            <x-store.cart-line variant="full" :zoom-picture="true" :room="$line['roomLabelled']" :name="$line['name']" :picture="$line['service'] ? null : ($line['picture'] ?? $line['colour'] ?? false)"
+                                :meta="[$line['service'] ? __('store.cart.service') : null, $line['sizeLabelled']]" :choices="$line['choices']"
+                                :unit-price="$line['unit'].($line['dealer'] ? ' · '.__('store.cart.dealer_price') : '')"
                                 :issues="$lineIssues">
                                 <x-slot:notice>
-                                    @include('store.checkout.line-notes', ['line' => $line, 'showRoom' => ! $roomField])
-                                    @if ($roomField)
-                                        <x-store.field name="room-{{ $line['id'] }}" :label="__('store.cart.room')" :error="$errors->first('room-'.$line['id']) ?: null" class="max-w-xs">
-                                            <x-store.input name="room-{{ $line['id'] }}" value="{{ $line['room'] }}" maxlength="120" list="room-suggestions" autocomplete="off" enterkeyhint="done" wire:change="nameRoom({{ $line['id'] }}, $event.target.value)" :error="$errors->first('room-'.$line['id']) ?: null" />
-                                        </x-store.field>
-                                    @endif
+                                    @include('store.checkout.line-notes', ['line' => $line, 'showRoom' => false])
                                 </x-slot:notice>
                                 <x-slot:quantity>
                                     @if ($line['service'])
                                         <p class="type-data" data-service-quantity>{{ __('store.quantity') }}: {{ $line['quantity'] }}</p>
                                     @else
-                                        <x-store.quantity :compact="true" :item-name="$line['name']" :quantity="$line['quantity']" :decrease-action="'setQuantity('.$line['id'].', '.($line['quantity'] - 1).')'" :increase-action="'setQuantity('.$line['id'].', '.($line['quantity'] + 1).')'" :set-action="'setQuantity('.$line['id'].', :value)'" wire:key="qty-{{ $line['id'] }}" wire:loading.attr="aria-busy" wire:target="setQuantity" />
+                                        <x-store.quantity :compact="true" :remove-at-one="true" :small="true" :item-name="$line['name']" :quantity="$line['quantity']" :decrease-action="'setQuantity('.$line['id'].', '.($line['quantity'] - 1).')'" :increase-action="'setQuantity('.$line['id'].', '.($line['quantity'] + 1).')'" :set-action="'setQuantity('.$line['id'].', :value)'" wire:key="qty-{{ $line['id'] }}" wire:loading.attr="aria-busy" wire:target="setQuantity" />
                                     @endif
                                 </x-slot:quantity>
                                 <x-slot:actions>
                                     @if ($line['editUrl'])
                                         <x-store.link :standalone="true" class="type-body text-text-strong underline" :href="$line['editUrl']" data-edit-line>{{ __('checkout_flow.edit_line') }}<span class="sr-only">: {{ $lineName }}</span></x-store.link>
                                     @endif
-                                    @if ($line['copyUrl'])
-                                        <x-store.link :standalone="true" class="type-body text-text-strong underline" :href="$line['copyUrl']" data-copy-line>{{ __('store.cart.copy') }}<span class="sr-only">: {{ $lineName }}</span></x-store.link>
-                                    @endif
                                     @if ($line['keepUrl'] !== null && app(\App\Settings\CartSettings::class)->saved_list_enabled)
-                                        <x-store.button variant="link" x-data="keepCartLine({{ \Illuminate\Support\Js::from($lineName) }}, {{ \Illuminate\Support\Js::from($line['keepUrl']) }}, {{ \Illuminate\Support\Js::from(__('saved.saved')) }}, {{ $line['id'] }})" x-on:click="later()" data-keep-line>{{ __('saved.later') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>
+                                        <x-store.button variant="link" x-data="keepCartLine({{ \Illuminate\Support\Js::from($lineName) }}, {{ \Illuminate\Support\Js::from($line['keepUrl']) }}, {{ \Illuminate\Support\Js::from(__('saved.saved')) }}, {{ $line['id'] }}, {{ \Illuminate\Support\Js::from((string) $line['room']) }})" x-on:click="later()" data-keep-line>{{ __('saved.later') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>
                                     @endif
                                     @if ($line['service'])
                                         <x-store.button variant="link" wire:click="setQuantity({{ $line['id'] }}, 0)">{{ __('store.cart.remove_service') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>
-                                    @else
-                                        <x-store.button variant="link" wire:click="setQuantity({{ $line['id'] }}, 0)" data-remove-line>{{ __('store.cart.remove') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>
                                     @endif
                                 </x-slot:actions>
                             </x-store.cart-line>
                         </li>
                     @endforeach
                 </ul>
-                @include('store.checkout.exempt-notice', ['lines' => $lines])
-                @if ($suggestRooms && $this->roomSuggestions() !== [])
-                    <datalist id="room-suggestions">
-                        @foreach ($this->roomSuggestions() as $suggestion)
-                            <option value="{{ $suggestion }}"></option>
-                        @endforeach
-                    </datalist>
-                @endif
                 @php $bar = $this->shippingBar(); @endphp
                 @if ($bar)
                     <x-store.free-shipping-progress :threshold-minor="$bar['thresholdMinor']" :current-minor="$bar['currentMinor']" :currency="$bar['currency']" class="border border-border p-card" />
                 @endif
-                @if ($this->couponFieldShown())
-                    <x-store.coupon-field :collapsed="true" data-cart-coupon name="couponInput" model="couponInput" submit="applyCartCoupon" remove="removeCartCoupon" :state="$appliedCoupon !== null ? 'applied' : ($errors->has('couponInput') ? 'invalid' : 'idle')" :code="$appliedCoupon" :error="$errors->first('couponInput') ?: null" />
-                @endif
+            </div>
+            <div class="checkout-summary flex min-w-0 flex-col gap-stack">
                 <x-store.field name="cart-note" :label="__('store.cart.note')" :error="$errors->first('note') ?: null" class="max-w-xl">
                     <x-store.input name="cart-note" wire:model="note" wire:change="saveNote" enterkeyhint="done" :error="$errors->first('note') ?: null" />
                 </x-store.field>
-            </div>
-            <div class="checkout-summary min-w-0">
                 <x-store.order-summary :title="__('store.checkout.summary')" wire:loading.attr="aria-busy" wire:target="setQuantity,applyCartCoupon,removeCartCoupon,undoRemoval">
                     <x-slot:items>
                         @php
@@ -111,12 +88,11 @@
                         @endif
                     </x-slot:items>
                     <x-slot:notes>
-                        @php $taxLabel = $this->taxLabel(); @endphp
+                    @if ($this->couponFieldShown())
+                        <x-store.coupon-field :collapsed="true" data-cart-coupon name="couponInput" model="couponInput" submit="applyCartCoupon" remove="removeCartCoupon" :state="$appliedCoupon !== null ? 'applied' : ($errors->has('couponInput') ? 'invalid' : 'idle')" :code="$appliedCoupon" :error="$errors->first('couponInput') ?: null" />
+                    @endif
                         @php $currencyNotice = $this->currencyNotice(); @endphp
                         @php $delivery = $this->deliveryRange(); @endphp
-                        @if ($taxLabel)
-                            <p class="type-caption" data-tax-label>{{ $taxLabel }}</p>
-                        @endif
                         @if ($currencyNotice)
                             <p class="type-caption" data-currency-notice>{{ $currencyNotice }}</p>
                         @endif

@@ -36,6 +36,7 @@ final readonly class OrderStatusNotificationHandler implements OutboxHandler
         private CustomerInbox $inbox,
         private CustomerLinks $links,
         private OrderSms $orderSms,
+        private OrderPush $orderPush,
         private TeamEventAlerts $teamAlerts,
         private TemplateStates $states,
     ) {}
@@ -107,6 +108,7 @@ final readonly class OrderStatusNotificationHandler implements OutboxHandler
 
         if ($template !== null) {
             $this->orderSms->send($template, $order, $status->value, unlessCancelled: $status !== OrderStatus::Cancelled);
+            $this->orderPush->send($template, $order, $status->value, unlessCancelled: $status !== OrderStatus::Cancelled);
         }
     }
 

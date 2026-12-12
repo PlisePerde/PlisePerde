@@ -5,7 +5,6 @@ declare(strict_types=1);
 // Strings of design system 2.0 (spec 064), checkout package.
 
 return [
-    'exempt_short' => 'Not covered by the right of withdrawal; see the note below the list.',
     'no_delivery_choice' => 'There is no delivery option to choose at this step.',
     'upload' => ['photos' => 'Photos', 'videos' => 'Videos'],
     'bar' => [
