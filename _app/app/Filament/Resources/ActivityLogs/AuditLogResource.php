@@ -6,6 +6,7 @@ namespace App\Filament\Resources\ActivityLogs;
 
 use App\Filament\Resources\ActivityLogs\Pages\ListAuditLogs;
 use App\Filament\Resources\ActivityLogs\Pages\ViewAuditLog;
+use App\Models\Activity as AuditEntry;
 use App\Services\Audit\AuditCauserLabel;
 use App\Services\Audit\AuditLabels;
 use Filament\Forms\Components\TextInput;
@@ -94,7 +95,7 @@ final class AuditLogResource extends ActivitylogResource
 
             // The plugin prints raw keys and the internal id; the detail names log, event and record as the list does (ADM-03).
             if ($component instanceof TextInput && $component->getName() === 'subject_type') {
-                $component->afterStateHydrated(static fn (TextInput $field, ?Model $record): TextInput => $field->state($record instanceof Activity && $record->subject_type !== null ? AuditLabels::subjectType($record->subject_type).self::publicIdSuffix($record) : '-'));
+                $component->afterStateHydrated(static fn (TextInput $field, ?Model $record): TextInput => $field->state($record instanceof AuditEntry && $record->recordedSubjectType() !== null ? AuditLabels::subjectType($record->recordedSubjectType()).self::publicIdSuffix($record) : '-'));
             }
 
             if ($component instanceof TextEntry && $component->getName() === 'event') {
@@ -144,13 +145,15 @@ final class AuditLogResource extends ActivitylogResource
         return TextColumn::make('subject_type')
             ->label(__('activitylog::tables.columns.subject_type.label'))
             ->placeholder('-')
-            ->formatStateUsing(static function (?string $state, Activity $record): string {
-                if ($state === null || $state === '') {
+            ->formatStateUsing(static function (?string $state, AuditEntry $record): string {
+                $type = $record->recordedSubjectType();
+
+                if ($type === null) {
                     return '-';
                 }
 
                 $subject = $record->subject;
-                $label = AuditLabels::subjectType($state);
+                $label = AuditLabels::subjectType($type);
 
                 if ($subject === null) {
                     return $label.__('activitylog::tables.columns.subject_type.deleted');

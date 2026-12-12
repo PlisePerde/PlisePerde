@@ -90,10 +90,6 @@ final readonly class NegativeSurchargeGuard
 
     private function lowestBase(Product $product, int $area): int
     {
-        if ($product->pricing_strategy === PricingStrategy::Matrix) {
-            return (int) DB::table('price_matrix_cells')->whereIn('price_matrix_id', DB::table('price_matrices')->where('product_id', $product->id)->select('id'))->min('amount_minor');
-        }
-
         $variant = (int) DB::table('product_variants')->where('product_id', $product->id)->min('base_price_minor');
 
         return $product->pricing_strategy === PricingStrategy::Area ? $this->rounding->ratio(bcmul((string) $variant, (string) $area, 0), config()->integer('pricing.square_metre_mm2')) : $variant;

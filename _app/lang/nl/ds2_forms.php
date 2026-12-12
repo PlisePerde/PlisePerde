@@ -15,7 +15,7 @@ return [
     'wizard' => [
         'step_number' => 'Stap :number',
         'step_of' => 'Stap :current van :total',
-        'change' => 'Wijzigen',
+        'change' => 'Bewerken',
         'total' => 'Totaalprijs: :price',
         'updating' => 'De prijs wordt bijgewerkt.',
     ],

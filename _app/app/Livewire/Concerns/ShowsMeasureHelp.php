@@ -7,21 +7,14 @@ namespace App\Livewire\Concerns;
 use App\Data\Media\ResponsiveImage;
 use App\Models\Option;
 use App\Services\Media\ResponsiveImages;
-use App\Settings\CatalogSettings;
 
 /**
- * Help at the size step (W-04, W-05, W-06): how to measure for the chosen values, their drawing, the clearance they need and
- * the three point measurement. The component declares `groups`, `choices`, `widthInput` and `heightInput`.
+ * Help at the size step (W-04, W-06): how to measure for the chosen values, their drawing, and the clearance they need. The component declares `groups`, `choices`, `widthInput` and `heightInput`.
  */
 trait ShowsMeasureHelp
 {
-    private const int MEASURE_POINTS = 3;
-
     /** @var array<int, string> option id => the clearance the visitor measured, in millimetres */
     public array $clearances = [];
-
-    /** @var array<string, array<int, string>> axis => the lengths measured at three points */
-    public array $sizePoints = ['width' => [], 'height' => []];
 
     /**
      * The chosen values that have something to say about measuring.
@@ -54,46 +47,6 @@ trait ShowsMeasureHelp
         }
 
         return $help;
-    }
-
-    public function threePointsOffered(): bool
-    {
-        return app(CatalogSettings::class)->three_point_measurement_enabled;
-    }
-
-    /**
-     * Takes the smallest of the lengths measured at three points as the size; a made-to-measure blind must fit the narrowest spot.
-     */
-    public function useSmallestLength(string $axis): void
-    {
-        if (! $this->threePointsOffered() || ! in_array($axis, ['width', 'height'], true)) {
-            return;
-        }
-
-        $lengths = [];
-
-        foreach (array_slice($this->sizePoints[$axis] ?? [], 0, self::MEASURE_POINTS, true) as $typed) {
-            $millimetres = $this->parseLength($typed);
-
-            if ($millimetres !== null && $millimetres > 0) {
-                $lengths[$typed] = $millimetres;
-            }
-        }
-
-        if ($lengths === []) {
-            return;
-        }
-
-        asort($lengths);
-        $smallest = (string) array_key_first($lengths);
-
-        if ($axis === 'width') {
-            $this->widthInput = $smallest;
-            $this->updatedWidthInput($smallest);
-        } else {
-            $this->heightInput = $smallest;
-            $this->updatedHeightInput($smallest);
-        }
     }
 
     private function clearanceTooSmall(Option $option): bool

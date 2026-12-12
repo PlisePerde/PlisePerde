@@ -161,4 +161,34 @@ final class PageBlocks
 
         return implode("\n\n", $paragraphs);
     }
+
+    /**
+     * The first numbered list of the body with the heading above it: the steps a how-to page walks through, word for word, so the
+     * structured data repeats only what the page shows. Null while the page has no numbered list.
+     *
+     * @param  array<int|string, mixed>  $blocks
+     * @return array{name: string, steps: list<string>}|null
+     */
+    public static function firstSteps(array $blocks): ?array
+    {
+        $name = '';
+
+        foreach ($blocks as $block) {
+            if (! is_array($block)) {
+                continue;
+            }
+
+            if (($block['type'] ?? null) === 'heading' && is_string($block['text'] ?? null)) {
+                $name = $block['text'];
+            }
+
+            if (($block['type'] ?? null) === 'list' && ($block['ordered'] ?? false) === true && $name !== '') {
+                $steps = array_values(array_filter(array_map(static fn (mixed $item): string => RichText::plain((string) $item), (array) ($block['items'] ?? [])), static fn (string $step): bool => $step !== ''));
+
+                return $steps === [] ? null : ['name' => $name, 'steps' => $steps];
+            }
+        }
+
+        return null;
+    }
 }

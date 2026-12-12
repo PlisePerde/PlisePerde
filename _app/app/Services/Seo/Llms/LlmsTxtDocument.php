@@ -7,6 +7,7 @@ namespace App\Services\Seo\Llms;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\LlmsHeader;
 use App\Services\Seo\LlmsIndex;
+use App\Services\Seo\MarkdownEscape;
 use App\Services\Seo\MarkdownMirror;
 use App\Settings\GeneralSettings;
 use App\Settings\IntegrationSettings;
@@ -58,16 +59,20 @@ final readonly class LlmsTxtDocument
             $lines = [...$lines, '', '## '.self::OPTIONAL_HEADING, ...$optional];
         }
 
-        return implode("\n", $lines)."\n";
+        return MarkdownEscape::html(implode("\n", $lines))."\n";
     }
 
     /**
-     * @param  array{name: string, slug: string, description: string|null}  $entry
+     * @param  array{name: string, slug: string, description: string|null, brand?: true}  $entry
      */
     private function line(array $entry, string $locale): string
     {
-        $url = $this->mirror->for($entry['slug'], $locale) === null ? $this->urls->absolute($entry['slug'], $locale) : $this->mirror->url($entry['slug'], $locale);
+        $url = match (true) {
+            isset($entry['brand']) => $this->mirror->hasBrand($entry['slug'], $locale) ? $this->mirror->brandUrl($entry['slug'], $locale) : $this->urls->brandAbsolute($entry['slug'], $locale),
+            $this->mirror->for($entry['slug'], $locale) === null => $this->urls->absolute($entry['slug'], $locale),
+            default => $this->mirror->url($entry['slug'], $locale),
+        };
 
-        return '- ['.$entry['name'].']('.$url.')'.($entry['description'] === null ? '' : ': '.$entry['description']);
+        return '- ['.MarkdownEscape::inline($entry['name']).']('.$url.')'.($entry['description'] === null ? '' : ': '.$entry['description']);
     }
 }

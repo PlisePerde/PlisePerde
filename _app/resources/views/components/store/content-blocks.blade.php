@@ -1,8 +1,10 @@
-@props(['blocks'])
+@props(['blocks', 'anchored' => false])
 
 @php
     // Headings, paragraphs and lists that follow each other share one prose column, so editor text keeps its own rhythm.
     $groups = [];
+    $anchors = $anchored ? \App\Services\Content\HeadingAnchors::of($blocks) : [];
+    $anchorIndex = 0;
 
     foreach ($blocks as $block) {
         $textual = in_array($block['type'], ['heading', 'paragraph', 'list'], true);
@@ -22,10 +24,11 @@
             <x-store.prose>
                 @foreach ($group['blocks'] as $block)
                     @if ($block['type'] === 'heading')
+                        @php($anchor = $anchors[$anchorIndex++] ?? null)
                         @if ($block['level'] === 3)
-                            <h3 class="type-card-title">{{ $block['text'] }}</h3>
+                            <h3 class="type-card-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h3>
                         @else
-                            <h2 class="type-section-title">{{ $block['text'] }}</h2>
+                            <h2 class="type-section-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h2>
                         @endif
                     @elseif ($block['type'] === 'paragraph')
                         {{ \App\Services\Content\RichText::render($block['text']) }}

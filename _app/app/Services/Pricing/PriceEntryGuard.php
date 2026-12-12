@@ -45,7 +45,6 @@ final readonly class PriceEntryGuard
     public function hasStoredPrices(): bool
     {
         return DB::table('product_variants')->where('base_price_minor', '<>', 0)->exists()
-            || DB::table('price_matrix_cells')->exists()
             || DB::table('options')->where('price_adjustment_minor', '<>', 0)->exists()
             // Every other amount the help text names: dealer price lists, option surcharges per product and fixed campaign amounts (CY-03).
             || DB::table('customer_group_prices')->where('price_minor', '<>', 0)->exists()

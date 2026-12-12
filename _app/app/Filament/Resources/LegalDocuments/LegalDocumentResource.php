@@ -5,13 +5,16 @@ declare(strict_types=1);
 namespace App\Filament\Resources\LegalDocuments;
 
 use App\Enums\LegalVersionStatus;
+use App\Filament\Resources\LegalDocuments\Pages\EditLegalDocument;
 use App\Filament\Resources\LegalDocuments\Pages\ListLegalDocuments;
 use App\Filament\Resources\LegalDocuments\Pages\ViewLegalDocument;
 use App\Filament\Resources\LegalDocuments\RelationManagers\VersionsRelationManager;
+use App\Filament\Schemas\SeoSection;
 use App\Models\LegalDocument;
 use App\Services\Legal\LegalPages;
 use App\Services\Localization\Locales;
 use BackedEnum;
+use Filament\Actions\EditAction;
 use Filament\Actions\ViewAction;
 use Filament\Infolists\Components\TextEntry;
 use Filament\Resources\Resource;
@@ -91,7 +94,7 @@ final class LegalDocumentResource extends Resource
                         : $query),
             ])
             ->defaultSort('id')
-            ->recordActions([ViewAction::make()]);
+            ->recordActions([ViewAction::make(), EditAction::make()->label(__('seo_panel.section'))]);
     }
 
     public static function infolist(Schema $schema): Schema
@@ -104,6 +107,11 @@ final class LegalDocumentResource extends Resource
         ]);
     }
 
+    public static function form(Schema $schema): Schema
+    {
+        return $schema->columns(1)->components([SeoSection::make()->collapsed(false)->columnSpanFull()]);
+    }
+
     public static function getRelations(): array
     {
         return [VersionsRelationManager::class];
@@ -114,6 +122,7 @@ final class LegalDocumentResource extends Resource
         return [
             'index' => ListLegalDocuments::route('/'),
             'view' => ViewLegalDocument::route('/{record}'),
+            'edit' => EditLegalDocument::route('/{record}/edit'),
         ];
     }
 

@@ -7,6 +7,7 @@ namespace App\Services\Messaging\Mail;
 use App\Models\Order;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\SizeFormatter;
+use App\Services\Orders\OrderTotalRows;
 use App\ValueObjects\Money;
 use Illuminate\Support\Facades\DB;
 
@@ -16,7 +17,7 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class OrderMailSummary
 {
-    public function __construct(private MoneyFormatter $money, private SizeFormatter $sizes) {}
+    public function __construct(private MoneyFormatter $money, private SizeFormatter $sizes, private OrderTotalRows $rows) {}
 
     /**
      * @return array{lines: list<array{name: string, size: string|null, quantity: int, total: string}>, totals: list<array{label: string, amount: string, strong: bool}>}
@@ -32,22 +33,11 @@ final readonly class OrderMailSummary
             'total' => $format((int) $item->total_minor),
         ])->all());
 
-        $amounts = [
-            'subtotal' => (int) $order->subtotal_minor,
-            'discount' => -1 * (int) $order->discount_minor,
-            'shipping' => (int) $order->shipping_gross_minor - (int) $order->shipping_discount_minor,
-            'tax' => (int) $order->tax_minor,
-            'total' => (int) $order->total_minor,
-        ];
-        $totals = [];
-
-        foreach ($amounts as $key => $minor) {
-            if ($key === 'discount' && $minor === 0) {
-                continue;
-            }
-
-            $totals[] = ['label' => (string) __('mail.summary.'.$key, [], $order->locale), 'amount' => $format($minor), 'strong' => $key === 'total'];
-        }
+        $totals = array_map(fn (array $row): array => [
+            'label' => (string) __('order_page.summary.totals.'.$row['key'], [], $order->locale),
+            'amount' => $format($row['minor']),
+            'strong' => $row['key'] === 'total',
+        ], $this->rows->for($order));
 
         return ['lines' => $lines, 'totals' => $totals];
     }

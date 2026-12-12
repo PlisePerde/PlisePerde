@@ -12,6 +12,7 @@ use App\Services\Pricing\PriceDisplay;
 use App\Services\Pricing\ProductAvailability;
 use App\Services\Reviews\RatingAverage;
 use App\Services\Store\NewArrivals;
+use App\Services\Store\ProductBadgeTexts;
 use App\Services\Store\ProductPageExtras;
 use App\ValueObjects\Money;
 
@@ -50,7 +51,7 @@ final readonly class ProductComparison
         $rows = [
             (string) __('product_compare.rows.price') => $this->price($card, $product),
             (string) __('product_compare.rows.availability') => (string) __($this->availability->isInStock($product) ? 'product_compare.in_stock' : 'product_compare.out_of_stock'),
-            (string) __('product_compare.rows.production') => (string) __($product->type->isWithdrawalExempt() ? 'product_page.badge.made_to_measure' : 'product_compare.ready_made'),
+            (string) __('product_compare.rows.production') => $product->type->isWithdrawalExempt() ? app(ProductBadgeTexts::class)->madeToMeasure() : (string) __('product_compare.ready_made'),
         ];
 
         if ($card['ratingCount'] > 0) {

@@ -30,14 +30,15 @@ final readonly class RefundService
     /**
      * @param  array<int, int>  $itemAmounts  order_item_id => refunded amount (tax included), may be empty for an order-level refund
      * @param  array<int, int>  $quantities  order_item_id => returned pieces
+     * @param  string|null  $operationKey  a key derived from what is being refunded; asking again with the same key never opens a second refund
      * @return string public id of the refund
      */
-    public function refund(Order $order, PaymentProvider $provider, int $amountMinor, string $reasonCode, array $itemAmounts = [], ?int $actorId = null, ?int $returnId = null, array $quantities = [], ?ShippingRefund $shipping = null): string
+    public function refund(Order $order, PaymentProvider $provider, int $amountMinor, string $reasonCode, array $itemAmounts = [], ?int $actorId = null, ?int $returnId = null, array $quantities = [], ?ShippingRefund $shipping = null, ?string $operationKey = null): string
     {
-        $prepared = $this->prepare($order, null, 'refund:'.Str::ulid(), $amountMinor, $reasonCode, $itemAmounts, $actorId, $returnId, $quantities, $shipping);
+        $prepared = $this->prepare($order, null, $operationKey ?? 'refund:'.Str::ulid(), $amountMinor, $reasonCode, $itemAmounts, $actorId, $returnId, $quantities, $shipping);
 
         if ($prepared === null) {
-            throw RefundNotAllowedException::noCapture();
+            throw $operationKey === null ? RefundNotAllowedException::noCapture() : RefundNotAllowedException::alreadyRequested();
         }
 
         $this->settlement->send($prepared['operation_id'], $prepared['provider_payment_id'], $amountMinor, $provider, 'sync_response');

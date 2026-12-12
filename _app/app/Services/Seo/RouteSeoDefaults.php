@@ -24,6 +24,10 @@ final readonly class RouteSeoDefaults
         return match ($routeKey) {
             SeoTarget::ROUTE_HOME => ['title' => $this->general->brand_name, 'description' => $this->general->brand_slogan[$locale] ?? null, 'page_type' => 'home'],
             SeoTarget::ROUTE_BLOG_INDEX => ['title' => (string) __('store.blog.title', [], $locale), 'description' => (string) __('store.blog.intro', [], $locale), 'page_type' => 'blog'],
+            SeoTarget::STORE_PAGE_PREFIX.'contact' => ['title' => (string) __('contact_page.title', [], $locale), 'description' => (string) __('contact_page.intro', [], $locale), 'page_type' => 'content'],
+            SeoTarget::STORE_PAGE_PREFIX.'site-map' => ['title' => (string) __('layout.sitemap.title', [], $locale), 'description' => (string) __('layout.sitemap.intro', [], $locale), 'page_type' => 'content'],
+            SeoTarget::STORE_PAGE_PREFIX.'appointment.request' => ['title' => (string) __('store.appointment.title', [], $locale), 'description' => null, 'page_type' => 'appointment'],
+            SeoTarget::STORE_PAGE_PREFIX.'dealer.application' => ['title' => (string) __('store.dealer.title', [], $locale), 'description' => null, 'page_type' => 'dealer-application'],
             default => throw new InvalidArgumentException("The fixed page {$routeKey} has no SEO defaults."),
         };
     }

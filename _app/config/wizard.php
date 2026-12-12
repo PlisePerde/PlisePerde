@@ -7,11 +7,6 @@ return [
     'service_kinds' => ['installation', 'measurement'],
 
     /*
-    | Option groups that share one step on a phone when they follow each other (Q-09: "Montaj ve profil").
-    */
-    'shared_steps' => [['mounting', 'profile_colour']],
-
-    /*
     | Query-string names of the product wizard per language (SHB-21): width and height in millimetres, chosen option values,
     | quantity, chosen services, the open step and the cart line being edited. Only these names are read from the address; anything else is ignored.
     */

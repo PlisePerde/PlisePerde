@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Production;
 
+use App\Models\Product;
 use App\Settings\ProductionSettings;
 use Illuminate\Support\Facades\DB;
 
@@ -17,6 +18,11 @@ final readonly class SizeTolerance
     public const string PLACEHOLDER = ':tolerance';
 
     public function __construct(private ProductionSettings $production) {}
+
+    public function forProduct(Product $product): int
+    {
+        return $product->tolerance_mm ?? $this->production->cut_tolerance_mm;
+    }
 
     public function forOrderItem(int $orderItemId): int
     {

@@ -16,6 +16,7 @@ use App\Models\Contracts\ReviewableTranslations;
 use App\Observers\ListingCacheObserver;
 use App\Observers\PriceVersionObserver;
 use App\Observers\ProductPublicationObserver;
+use App\Observers\ProductVideoObserver;
 use Carbon\CarbonImmutable;
 use Database\Factories\ProductFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -54,15 +55,24 @@ use Spatie\MediaLibrary\HasMedia;
  * @property array{related?: list<int|string>, complementary?: list<int|string>, guide_page_id?: int|string|null}|null $curation
  * @property bool $has_electrics
  * @property int|null $production_lead_days
- * @property int|null $default_price_matrix_id
+ * @property int|null $production_lead_days_min
  * @property int $price_version
  * @property int|null $package_padding_mm
  * @property string|null $brand
+ * @property string|null $video_url
+ * @property string|null $video_file
+ * @property string|null $measure_video_url
+ * @property string|null $install_video_url
+ * @property CarbonImmutable|null $measure_video_added_at
+ * @property CarbonImmutable|null $install_video_added_at
+ * @property CarbonImmutable|null $video_added_at
+ * @property string|null $origin_country_code
+ * @property string|null $hs_code
  * @property CarbonImmutable|null $published_at
  * @property CarbonImmutable|null $archived_at
  */
-#[ObservedBy([PriceVersionObserver::class, ListingCacheObserver::class, ProductPublicationObserver::class])]
-#[Fillable(['public_id', 'type', 'pricing_strategy', 'is_fixed_price_exception', 'status', 'tax_class_id', 'price_vat_display', 'default_width_mm', 'default_height_mm', 'min_width_mm', 'max_width_mm', 'min_height_mm', 'max_height_mm', 'min_billable_area_mm2', 'tolerance_mm', 'has_stock_tracking', 'production_lead_days', 'default_price_matrix_id', 'price_version', 'package_padding_mm', 'brand', 'published_at', 'archived_at', 'hs_code', 'origin_country_code', 'has_cords', 'has_electrics', 'curation'])]
+#[ObservedBy([PriceVersionObserver::class, ListingCacheObserver::class, ProductPublicationObserver::class, ProductVideoObserver::class])]
+#[Fillable(['public_id', 'type', 'pricing_strategy', 'is_fixed_price_exception', 'status', 'tax_class_id', 'price_vat_display', 'default_width_mm', 'default_height_mm', 'min_width_mm', 'max_width_mm', 'min_height_mm', 'max_height_mm', 'min_billable_area_mm2', 'tolerance_mm', 'has_stock_tracking', 'production_lead_days', 'production_lead_days_min', 'price_version', 'package_padding_mm', 'brand', 'published_at', 'archived_at', 'hs_code', 'origin_country_code', 'has_cords', 'has_electrics', 'curation', 'video_url', 'video_file', 'measure_video_url', 'install_video_url'])]
 final class Product extends Model implements HasMedia, ReviewableTranslations
 {
     /** @use HasFactory<ProductFactory> */
@@ -94,6 +104,9 @@ final class Product extends Model implements HasMedia, ReviewableTranslations
             'has_cords' => 'boolean',
             'has_electrics' => 'boolean',
             'published_at' => 'datetime',
+            'video_added_at' => 'datetime',
+            'measure_video_added_at' => 'datetime',
+            'install_video_added_at' => 'datetime',
             'archived_at' => 'datetime',
         ];
     }
@@ -132,14 +145,6 @@ final class Product extends Model implements HasMedia, ReviewableTranslations
     public function variants(): HasMany
     {
         return $this->hasMany(ProductVariant::class);
-    }
-
-    /**
-     * @return HasMany<PriceMatrix, $this>
-     */
-    public function priceMatrices(): HasMany
-    {
-        return $this->hasMany(PriceMatrix::class);
     }
 
     /**

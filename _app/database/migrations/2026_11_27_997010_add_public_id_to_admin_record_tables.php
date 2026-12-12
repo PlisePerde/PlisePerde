@@ -42,7 +42,7 @@ return new class extends Migration
     {
         $binary = DB::getDriverName() === 'sqlite' ? 'BINARY' : 'utf8mb4_0900_bin';
 
-        foreach (array_keys(self::TABLES) as $table) {
+        foreach ($this->existingTables() as $table) {
             Schema::table($table, function (Blueprint $blueprint) use ($binary): void {
                 $blueprint->char('public_id', 26)->collation($binary)->nullable()->after('id');
             });
@@ -64,7 +64,9 @@ return new class extends Migration
 
     public function down(): void
     {
-        foreach (self::TABLES as $table => $index) {
+        foreach ($this->existingTables() as $table) {
+            $index = self::TABLES[$table];
+
             Schema::table($table, function (Blueprint $blueprint) use ($index): void {
                 $blueprint->dropUnique($index);
             });
@@ -77,6 +79,16 @@ return new class extends Migration
         $this->restoreSqliteChecks();
     }
 
+    /**
+     * The tables of the list that still exist: a table dropped by a later release (the price tables) has nothing left to change.
+     *
+     * @return list<string>
+     */
+    private function existingTables(): array
+    {
+        return array_values(array_filter(array_keys(self::TABLES), static fn (string $table): bool => Schema::hasTable($table)));
+    }
+
     private function restoreSqliteChecks(): void
     {
         if (DB::getDriverName() !== 'sqlite') {
@@ -84,6 +96,10 @@ return new class extends Migration
         }
 
         foreach (self::SQLITE_CHECKS as $table => $checks) {
+            if (! Schema::hasTable($table)) {
+                continue;
+            }
+
             SqliteCheckRebuilder::add($table, $checks);
         }
     }

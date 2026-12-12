@@ -99,7 +99,6 @@ return [
         'contact_message' => 'İletişim Mesajı',
         'bank_transfer_payment' => 'Havale Ödemesi',
         'installation_team' => 'Montaj Ekibi',
-        'price_matrix' => 'Fiyat Tablosu',
         'offer' => 'Teklif',
         'activity' => 'Denetim Kaydı',
     ],

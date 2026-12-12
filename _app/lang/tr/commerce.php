@@ -86,7 +86,9 @@ return [
         'warranty_text' => 'Ürünler garanti kapsamındadır.',
         'returns_label' => 'İade Bilgisi',
         'returns_text' => 'İade koşulları sipariş öncesinde açıkça belirtilir.',
-        'made_to_measure_label' => 'Ölçüye Özel Üretim',
+        'own_production_label' => 'Kendi Üretimimiz',
+        'own_production_text' => 'Perdeleri kendimiz üretiriz; aracı yoktur.',
+        'made_to_measure_label' => 'Özel Ölçü Üretim',
         'made_to_measure_text' => 'Her perde siparişteki ölçüye göre üretilir.',
     ],
     'empty_results' => [

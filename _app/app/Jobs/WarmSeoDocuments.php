@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Jobs;
 
 use App\Enums\QueueName;
+use App\Services\Operations\MemoryLimit;
 use App\Services\Seo\SeoDocumentWarmer;
 use Illuminate\Contracts\Queue\ShouldBeUnique;
 use Illuminate\Contracts\Queue\ShouldQueue;
@@ -42,6 +43,9 @@ final class WarmSeoDocuments implements ShouldBeUnique, ShouldQueue
 
     public function handle(SeoDocumentWarmer $warmer): void
     {
+        // Every sitemap page of every language is rendered here; the worker command line is often left on the 128M default.
+        app(MemoryLimit::class)->atLeast(config()->string('ops.queue_worker.memory_limit'));
+
         $warmer->warm();
     }
 }

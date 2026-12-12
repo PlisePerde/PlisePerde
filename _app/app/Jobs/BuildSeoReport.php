@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Jobs;
 
 use App\Enums\QueueName;
+use App\Services\Operations\MemoryLimit;
 use App\Services\Seo\SeoReportSnapshot;
 use Illuminate\Contracts\Queue\ShouldBeUnique;
 use Illuminate\Contracts\Queue\ShouldQueue;
@@ -43,6 +44,9 @@ final class BuildSeoReport implements ShouldBeUnique, ShouldQueue
 
     public function handle(SeoReportSnapshot $snapshot): void
     {
+        // The audit holds the whole catalogue; the worker command line is often left on the 128M default.
+        app(MemoryLimit::class)->atLeast(config()->string('ops.queue_worker.memory_limit'));
+
         $snapshot->build();
     }
 }

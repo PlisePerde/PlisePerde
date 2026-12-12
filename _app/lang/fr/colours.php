@@ -29,7 +29,7 @@ return [
         'taken' => 'L’un des produits choisis appartient à une autre série de couleurs.',
     ],
     'product' => [
-        'colour' => 'Couleur',
+        'colour' => 'Couleur du tissu',
         'material' => 'Matière',
         'material_hint' => 'N’indiquez que la matière réelle. Si le champ reste vide, rien n’est affiché.',
         'gtin' => 'Code-barres (GTIN)',

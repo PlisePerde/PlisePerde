@@ -48,6 +48,8 @@ final readonly class SecurityHeaders
         }
 
         $response->headers->set('Permissions-Policy', config()->string('security.permissions_policy'));
+        // PHP names itself in this header (expose_php); public/.htaccess drops it on Apache, this covers every other server and the local one.
+        header_remove('X-Powered-By');
 
         // Technical endpoints are not pages (url-rules.md §11).
         if (! $response->headers->has('X-Robots-Tag') && $request->routeIs(...config()->array('urls.noindex_routes'))) {
@@ -85,7 +87,10 @@ final readonly class SecurityHeaders
      */
     private function extraSources(Request $request): array
     {
-        $sources = app(AnalyticsCspSources::class)->forStorefront();
+        $sources = $this->merged(app(AnalyticsCspSources::class)->forStorefront(), [
+            'frame-src' => [config()->string('uploads.product_video.embed_host')],
+            'img-src' => [config()->string('uploads.product_video.cover_host')],
+        ]);
 
         return $this->merged($this->merged($sources, $this->turnstileSources($request)), app(ViteDevCspSources::class)->sources());
     }

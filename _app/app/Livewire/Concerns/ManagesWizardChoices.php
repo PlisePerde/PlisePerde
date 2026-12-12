@@ -33,6 +33,7 @@ trait ManagesWizardChoices
 
         $this->choices = $this->clearHiddenChoices($this->knownChoices([...$this->choices, $group => $valueKey]));
         $this->announceOptionPictures();
+        $this->dispatch('wizard-advance');
     }
 
     /**

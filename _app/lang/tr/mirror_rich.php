@@ -5,6 +5,7 @@ declare(strict_types=1);
 return [
     'category' => 'Kategori',
     'assurances' => 'Güvence ve İade',
+    'dispatch' => 'Kargoya Teslim',
     'delivery' => 'Teslimat',
     'square_metre_price' => 'Metrekare Fiyatı',
     'safety' => 'Güvenlik Bilgisi',

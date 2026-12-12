@@ -18,7 +18,7 @@ return new class extends Migration
         Schema::table('privacy_requests', function (Blueprint $table): void {
             $column = $table->string('response_channel', 16)->nullable();
 
-            if (DB::getDriverName() !== 'sqlite') {
+            if (in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
                 $column->collation('utf8mb4_0900_bin');
             }
 

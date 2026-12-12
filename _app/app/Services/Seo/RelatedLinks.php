@@ -31,6 +31,16 @@ final readonly class RelatedLinks
     }
 
     /**
+     * The guide the editor picked for one product, and nothing else: a product without a pick shows no guide section.
+     *
+     * @return list<array{name: string, url: string, slug: string}>
+     */
+    public function chosenGuide(string $locale, ?int $pageId): array
+    {
+        return $pageId === null ? [] : $this->links(Page::query()->with('translations')->whereKey($pageId)->where('status', PublicationStatus::Published)->get(), 'page_id', 'title', $locale);
+    }
+
+    /**
      * @return list<array{name: string, url: string, slug: string}>
      */
     public function guides(string $locale, ?int $chosenPageId = null): array

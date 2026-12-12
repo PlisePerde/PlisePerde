@@ -11,6 +11,7 @@ use App\Filament\Concerns\SavesSeoMetadata;
 use App\Filament\Resources\Products\ProductListActions;
 use App\Filament\Resources\Products\ProductResource;
 use App\Filament\Resources\Products\ProductSiteLink;
+use App\Filament\Resources\Products\Schemas\ProductForm;
 use App\Filament\Resources\Products\Widgets\ProductReadinessWidget;
 use App\Filament\Schemas\ContentBlocksState;
 use App\Models\Product;
@@ -35,7 +36,7 @@ final class EditProduct extends EditRecord
     #[\Override]
     protected ?bool $hasDatabaseTransactions = true;
 
-    /** @var array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: list<string>, colour_ids: list<int>, colour_series_id: ?int}|null */
+    /** @var array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: array<string, list<string>>, colour_ids: list<int>, colour_series_id: ?int}|null */
     private ?array $submitted = null;
 
     /** @var array<string, array<int|string, mixed>> */
@@ -93,6 +94,11 @@ final class EditProduct extends EditRecord
 
         if ($record instanceof Product && $record->published_at !== null) {
             unset($data['type']);
+        }
+
+        // The form does not send the price columns of a role without `edit_prices`; a tampered request is dropped here as well.
+        if (! ProductForm::mayEditPrices()) {
+            $data = array_diff_key($data, array_flip(ProductForm::PRICE_COLUMNS));
         }
 
         $this->submitted = app(ProductFormState::class)->read($this->form->getRawState(), (array) ($data['translations'] ?? []));

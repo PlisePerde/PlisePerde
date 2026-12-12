@@ -15,11 +15,12 @@ use App\Services\Seo\SeoMetaResolver;
 use App\Services\Store\CategoryHeaderFacts;
 use App\Services\Store\ProductText;
 use App\Settings\AppearanceSettings;
+use App\Settings\GeneralSettings;
 use App\ValueObjects\SeoTarget;
 
 /**
  * The category mirror: at most one page of products (`appearance.products_per_page`), only indexable ones (AI-08), each linking
- * its mirror when it answers and its page otherwise, with the starting price the page shows.
+ * its mirror when it answers and its page otherwise, with the starting price the page shows, then the text under the list as Markdown.
  */
 final readonly class CategoryMirror
 {
@@ -33,6 +34,8 @@ final readonly class CategoryMirror
         private ProductText $text,
         private CategoryHeaderFacts $headerFacts,
         private RelatedLinks $related,
+        private RichTextMarkdown $markdown,
+        private GeneralSettings $general,
     ) {}
 
     /**
@@ -73,6 +76,7 @@ final readonly class CategoryMirror
             'canonical' => $canonical,
             'facts' => $this->headerFacts->chips($category, $products->count(), $locale),
             'products' => $listed,
+            'body' => $this->markdown->convert($category->translated('lower_text', $locale), $this->general->site_url),
             'others' => array_values(array_filter(array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $linkTo($link['slug'], true)], $this->related->categories($locale)), static fn (array $link): bool => $link['url'] !== $canonical && $link['name'] !== (string) $category->translated('name', $locale))),
             'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($category), $locale)),
             'contextual' => $contextual,

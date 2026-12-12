@@ -10,7 +10,6 @@ use App\Models\Product;
 use App\Models\ProductVariant;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Pricing\StartingPrice;
-use App\Services\Warranty\ProductWarranty;
 use App\ValueObjects\Money;
 
 /**
@@ -19,27 +18,49 @@ use App\ValueObjects\Money;
  */
 final readonly class ProductAssurances
 {
-    public function __construct(private ProductWarranty $warranty, private StartingPrice $prices, private PriceDisplay $display) {}
+    public function __construct(private ProductPageExtras $extras, private StartingPrice $prices, private PriceDisplay $display) {}
 
     /**
      * @return list<array{icon: string, label: string, text: string}>
      */
-    public function trustItems(Product $product, bool $madeToMeasure, ?int $withdrawalDays): array
+    public function trustItems(Product $product, bool $madeToMeasure): array
     {
-        $items = [['icon' => 'lock-closed', 'label' => __('commerce.trust.secure_payment_label'), 'text' => __('commerce.trust.secure_payment_text')]];
-        $months = max(array_column($this->warranty->for($product->id), 'months') ?: [0]);
-
-        if ($months > 0) {
-            $items[] = ['icon' => 'shield-check', 'label' => __('commerce.trust.warranty_label'), 'text' => trans_choice('product_assurance.warranty_text', $months, ['months' => $months])];
-        }
-
-        $items[] = ['icon' => 'arrow-uturn-left', 'label' => __('commerce.trust.returns_label'), 'text' => $withdrawalDays === null ? __('commerce.trust.returns_text') : trans_choice('product_assurance.returns_text', $withdrawalDays, ['days' => $withdrawalDays])];
+        $items = [
+            ['icon' => 'lock-closed', 'label' => __('commerce.trust.secure_payment_label'), 'text' => __('commerce.trust.secure_payment_text')],
+            ['icon' => 'building-storefront', 'label' => __('commerce.trust.own_production_label'), 'text' => __('commerce.trust.own_production_text')],
+        ];
 
         if ($madeToMeasure) {
             $items[] = ['icon' => 'scissors', 'label' => __('commerce.trust.made_to_measure_label'), 'text' => __('commerce.trust.made_to_measure_text')];
         }
 
-        return $items;
+        $warranty = $this->warrantyItem($product);
+
+        return $warranty === null ? $items : [...$items, $warranty];
+    }
+
+    /**
+     * The warranty every part of the product has: the shortest term of its warranty records, in whole years when it is one.
+     *
+     * @return array{icon: string, label: string, text: string}|null
+     */
+    private function warrantyItem(Product $product): ?array
+    {
+        $terms = array_filter(array_column($this->extras->warrantyTerms($product), 'months'), static fn (int $months): bool => $months > 0);
+
+        if ($terms === []) {
+            return null;
+        }
+
+        $months = min($terms);
+        $key = $months % 12 === 0 ? 'years' : 'months';
+        $count = $key === 'years' ? intdiv($months, 12) : $months;
+
+        return [
+            'icon' => 'shield-check',
+            'label' => trans_choice('product_assurance.warranty_'.$key.'_label', $count, [$key => $count]),
+            'text' => trans_choice('product_assurance.warranty_'.$key.'_text', $count, [$key => $count]),
+        ];
     }
 
     /**

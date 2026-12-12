@@ -38,7 +38,7 @@ final readonly class BlogAuthorController
         $bio = $stored === null ? null : RichText::plain($stored);
         $description = $bio === null || $bio === '' ? (string) __('seo.author.intro', ['name' => $name]) : (string) preg_replace('/\s+/u', ' ', $bio);
         $url = $this->authors->url($author, $locale);
-        $trail = $this->jsonLd->trail($locale, $name, $url, [['name' => (string) __('store.blog.title'), 'url' => $this->pages->url('blog', [], $locale)]]);
+        $trail = $this->jsonLd->trail($locale, $name, $url, [['name' => (string) __('store.blog.title'), 'url' => $this->pages->path('blog', $locale)]]);
 
         return view('store.blog-author', [
             'name' => $name,

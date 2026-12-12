@@ -34,13 +34,14 @@ final readonly class BusinessInfo
     {
         $coordinates = is_numeric($this->contact->latitude) && is_numeric($this->contact->longitude) ? $this->contact->latitude.', '.$this->contact->longitude : '';
 
-        return array_filter([
+        // Markdown readers may render raw HTML, so no markup from a stored value reaches the mirror or llms files.
+        return array_filter(array_map(static fn (string $value): string => trim(strip_tags($value)), [
             (string) __('llms.fields.name', [], $locale) => $this->general->brand_name,
             (string) __('llms.fields.phone', [], $locale) => $this->contact->phone_e164,
             (string) __('llms.fields.email', [], $locale) => $this->contact->email,
             (string) __('llms.fields.address', [], $locale) => $this->address(),
             (string) __('llms.fields.coordinates', [], $locale) => $coordinates,
             (string) __('llms.fields.hours', [], $locale) => implode('; ', $this->hours->lines($locale)),
-        ], static fn (string $value): bool => $value !== '');
+        ]), static fn (string $value): bool => $value !== '');
     }
 }

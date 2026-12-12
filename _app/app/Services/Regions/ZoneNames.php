@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Regions;
 
 use App\Models\Zone;
+use App\Services\Cache\CacheVersions;
 use App\Services\Localization\Locales;
 use Illuminate\Support\Facades\DB;
 
@@ -40,6 +41,9 @@ final readonly class ZoneNames
 
                 DB::table('zone_translations')->updateOrInsert(['zone_id' => $zone->id, 'locale' => $locale], ['name' => $name]);
             }
+
+            // Query-builder writes fire no model event; zone names appear on guest pages.
+            app(CacheVersions::class)->bumpContentAfterCommit();
         });
     }
 }

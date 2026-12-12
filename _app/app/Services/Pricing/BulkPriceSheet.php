@@ -183,7 +183,7 @@ final readonly class BulkPriceSheet
     private function problem(string $type, string $id, string $price, array $seen): ?string
     {
         return match (true) {
-            ! in_array($type, ['variant', 'matrix_cell', 'option_override', 'option_value'], true) => 'unknown_type',
+            ! in_array($type, ['variant', 'option_override', 'option_value'], true) => 'unknown_type',
             preg_match('/^\d{1,18}$/', $id) !== 1 => 'bad_id',
             preg_match(self::AMOUNT_PATTERN, $price) !== 1 => 'bad_price',
             isset($seen[$type.':'.$id]) => 'duplicate',
@@ -238,10 +238,6 @@ final readonly class BulkPriceSheet
 
             foreach (DB::table('product_variants')->whereIn('id', $of('variant'))->get(['id', 'sku_key']) as $row) {
                 $labels['variant:'.$row->id] = (string) $row->sku_key;
-            }
-
-            foreach (DB::table('price_matrix_cells')->whereIn('id', $of('matrix_cell'))->get(['id', 'width_max_mm', 'height_max_mm']) as $row) {
-                $labels['matrix_cell:'.$row->id] = $row->width_max_mm.' x '.$row->height_max_mm.' mm';
             }
 
             foreach (DB::table('product_options as p')->join('options as o', 'o.id', '=', 'p.option_id')->whereIn('p.id', $of('option_override'))->get(['p.id', 'o.value_key']) as $row) {

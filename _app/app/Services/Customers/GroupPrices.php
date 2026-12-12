@@ -4,8 +4,6 @@ declare(strict_types=1);
 
 namespace App\Services\Customers;
 
-use App\Enums\PriceMatrixStatus;
-use App\Enums\PricingStrategy;
 use App\Enums\ProductType;
 use App\Exceptions\Customers\GroupPriceException;
 use App\Models\CustomerGroup;
@@ -18,14 +16,14 @@ use Illuminate\Support\Facades\DB;
 
 /**
  * Keeps the group price list (B2B-06…09): one entry per product or variant and group, in the product's own price form (a fixed
- * price or a price per square metre in kuruş, or a matrix of the product), every change audited.
+ * price or a price per square metre in kuruş), every change audited.
  */
 final readonly class GroupPrices
 {
     public function __construct(private AuditLogger $audit) {}
 
     /**
-     * @param  array<string, mixed>  $data  product_id, product_variant_id?, price_minor?, price_matrix_id?, valid_from?, valid_until?
+     * @param  array<string, mixed>  $data  product_id, product_variant_id?, price_minor?, valid_from?, valid_until?
      *
      * @throws GroupPriceException
      */
@@ -55,7 +53,7 @@ final readonly class GroupPrices
     }
 
     /**
-     * @param  array<string, mixed>  $data  price_minor?, price_matrix_id?, valid_from?, valid_until?
+     * @param  array<string, mixed>  $data  price_minor?, valid_from?, valid_until?
      *
      * @throws GroupPriceException
      */
@@ -76,7 +74,7 @@ final readonly class GroupPrices
 
     /**
      * @param  array<string, mixed>  $data
-     * @return array{price_minor: int|null, price_matrix_id: int|null}
+     * @return array{price_minor: int}
      *
      * @throws GroupPriceException
      */
@@ -90,20 +88,6 @@ final readonly class GroupPrices
             throw GroupPriceException::variantOfOtherProduct();
         }
 
-        if ($product->pricing_strategy === PricingStrategy::Matrix) {
-            $matrixId = isset($data['price_matrix_id']) ? (int) $data['price_matrix_id'] : null;
-
-            if ($matrixId === null) {
-                throw GroupPriceException::matrixRequired();
-            }
-
-            if (! DB::table('price_matrices')->where('id', $matrixId)->where('product_id', $product->id)->where('status', PriceMatrixStatus::Active->value)->exists()) {
-                throw GroupPriceException::matrixOfOtherProduct();
-            }
-
-            return ['price_minor' => null, 'price_matrix_id' => $matrixId];
-        }
-
         if (! isset($data['price_minor'])) {
             throw GroupPriceException::priceRequired();
         }
@@ -112,11 +96,11 @@ final readonly class GroupPrices
             throw GroupPriceException::priceNotPositive();
         }
 
-        return ['price_minor' => (int) $data['price_minor'], 'price_matrix_id' => null];
+        return ['price_minor' => (int) $data['price_minor']];
     }
 
     private function record(string $event, CustomerGroupPrice $price): void
     {
-        $this->audit->record('customers', $event, 'Group price '.$event, ['group_id' => $price->customer_group_id, 'scope_key' => $price->scope_key, 'price_minor' => $price->price_minor, 'price_matrix_id' => $price->price_matrix_id], $price);
+        $this->audit->record('customers', $event, 'Group price '.$event, ['group_id' => $price->customer_group_id, 'scope_key' => $price->scope_key, 'price_minor' => $price->price_minor], $price);
     }
 }

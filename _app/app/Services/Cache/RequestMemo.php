@@ -67,6 +67,17 @@ final class RequestMemo
         return $this->values[$key];
     }
 
+    public function has(string $key): bool
+    {
+        return array_key_exists($key, $this->values);
+    }
+
+    /** Drops one answer, for a value whose change is announced to the memo by its writer (a cache version bump). */
+    public function forget(string $key): void
+    {
+        unset($this->values[$key]);
+    }
+
     public function flush(): void
     {
         $this->values = [];

@@ -10,7 +10,7 @@ use App\Services\Catalog\DimensionParser;
 use App\Services\Localization\MoneyFormatter;
 
 /**
- * The words around the wizard's price: the size-rounding notice, VAT, the currency notice and the made-to-measure withdrawal exception.
+ * The words around the wizard's price: the size-rounding notice, VAT and the currency notice.
  */
 final readonly class WizardPriceNotices
 {
@@ -38,8 +38,8 @@ final readonly class WizardPriceNotices
     }
 
     /**
-     * VAT included on the home market, the currency notice while the zone's own currency has no rate (BLG-14a), and the made-to-measure
-     * withdrawal exception (FYT-44, KAT-35).
+     * The currency notice while the zone's own currency has no rate (BLG-14a). The made-to-measure
+     * withdrawal exception is not printed under the wizard price; the product page, the cart and the checkout carry it.
      *
      * @return list<string>
      */
@@ -47,18 +47,8 @@ final readonly class WizardPriceNotices
     {
         $notices = [];
         $zone = $this->display->zone();
-        $label = $this->display->label($zone, $product);
-
-        if ($label !== null) {
-            $notices[] = $label;
-        }
-
         if ($this->display->currencyUnavailable($zone)) {
             $notices[] = (string) __('currency.shown_in_base', ['currency' => $this->display->currencyCode($zone)]);
-        }
-
-        if ($product->type->isWithdrawalExempt()) {
-            $notices[] = (string) __('store.wizard.withdrawal_exempt');
         }
 
         return $notices;

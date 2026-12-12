@@ -16,7 +16,7 @@
 
     @if (filled($lowerText))
         <section class="container-page section-space-bottom" data-category-text>
-            <x-store.prose class="max-w-(--container-prose)">{{ \App\Services\Content\RichText::render($lowerText) }}</x-store.prose>
+            <x-store.prose>{{ \App\Services\Content\RichText::render($lowerText) }}</x-store.prose>
         </section>
     @endif
 

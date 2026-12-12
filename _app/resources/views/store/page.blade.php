@@ -95,6 +95,22 @@
                         @endforeach
                     </ul>
                 @endif
+                @if ($regionHub['provinces'] !== [])
+                    <x-store.title-block :title="__('store.service_regions.provinces_heading')" :level="2" id="region-provinces-heading" />
+                    <ul class="flex flex-wrap gap-2" aria-labelledby="region-provinces-heading" data-region-provinces>
+                        @foreach ($regionHub['provinces'] as $province)
+                            <li><x-store.chip :href="$province['path']">{{ $province['name'] }}</x-store.chip></li>
+                        @endforeach
+                    </ul>
+                @endif
+                @foreach ($regionHub['districts'] as $group)
+                    <x-store.title-block :title="__('store.service_regions.districts_heading', ['province' => $group['province']])" :level="3" role="card" />
+                    <ul class="flex flex-wrap gap-2" data-region-districts>
+                        @foreach ($group['places'] as $place)
+                            <li><x-store.chip :href="$place['path']">{{ $place['name'] }}</x-store.chip></li>
+                        @endforeach
+                    </ul>
+                @endforeach
             </div>
         </section>
     @endif

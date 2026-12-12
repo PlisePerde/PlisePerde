@@ -1,102 +1,171 @@
-<x-store.layout :title="$name" :description="$description" :canonical="$canonical" :alternates="$alternates" :robots="$robots" page-type="product" :seo="$seo" :markdown-url="$markdownUrl" :json-ld="$jsonLd">
+<x-store.layout :title="$name" :description="$description" :canonical="$canonical" :alternates="$alternates" :robots="$robots" page-type="product" :seo="$seo" :markdown-url="$markdownUrl" :json-ld="$jsonLd" :keywords="collect($facts)->firstWhere('key', 'tags')['value'] ?? null">
     <x-store.analytics-event :event="$analyticsEvent" />
 
     <x-slot:header>
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="product" :schema="false" :title="$name" :description="$shortDescription" :breadcrumbs="$breadcrumbs" data-recent-product="{{ $productPublicId }}" />
+    <x-store.page-header type="product" :schema="false" :title="$name" :description="$tagline" :breadcrumbs="$breadcrumbs" data-recent-product="{{ $productPublicId }}" data-recent-limit="{{ max(1, app(\App\Settings\AppearanceSettings::class)->recently_viewed_count) }}" />
 
-    <section class="container-page section-space-bottom flex min-w-0 flex-wrap items-start gap-x-14 gap-y-group pt-stack">
+    @php
+        // The "new" badge sits on the picture; the other badges stay with the text.
+        $onPicture = array_flip(['new']);
+        $mediaBadges = array_intersect_key($badges, $onPicture);
+        // The made-to-measure badge sits in the top corner of the picture and explains itself in a hint; the other text badges stay beside the title.
+        $measureBadge = $badges['made-to-measure'] ?? null;
+        $textBadges = array_diff_key($badges, $onPicture, ['made-to-measure' => true]);
+        // Stock state and brand sit with the production time in the summary; the rest of the facts stay under the picture.
+        $availabilityFact = collect($facts)->firstWhere('key', 'availability');
+        $parcelKeys = ['weight', 'package'];
+        $otherFacts = array_values(array_filter($facts, static fn (array $fact): bool => ! in_array($fact['key'], ['availability', 'warranty', 'material', ...$parcelKeys], true)));
+        // The weight and the box are about the shipment, so they sit in the delivery tab.
+        $parcelFacts = array_values(array_filter($facts, static fn (array $fact): bool => in_array($fact['key'], $parcelKeys, true)));
+        $hasProductionLine = $isMadeToMeasure && $leadDays;
+    @endphp
+    <section class="container-page section-space flex min-w-0 flex-wrap items-start gap-x-14 gap-y-group">
         <div class="product-media flex min-w-0 flex-1 basis-[32rem] flex-col gap-title-desc">
-            <x-store.product-media :gallery="$gallery" :name="$name" />
+            <x-store.product-media :gallery="$gallery" :video="$video" :name="$name" :badges="$mediaBadges" :top-end="$measureBadge" :top-end-hint="__('product_page.badge.made_to_measure_hint')" />
+            @php
+                // The short facts sit in a divided row like the production row on the right; the tags are a line of their own below it.
+                $rowFacts = array_values(array_filter($otherFacts, static fn (array $fact): bool => $fact['key'] !== 'tags'));
+                $tagsFact = collect($otherFacts)->firstWhere('key', 'tags');
+            @endphp
+            <x-store.product-facts :row-facts="$rowFacts" :tags-fact="$tagsFact" class="max-sm:hidden" />
         </div>
 
-        <div class="flex min-w-0 flex-1 basis-[26rem] flex-col gap-group">
+        <div class="flex min-w-0 flex-1 basis-[26rem] flex-col gap-group" data-tooltip-bounds>
             <div class="flex min-w-0 flex-col gap-title-desc">
-                @if ($badges !== [])
-                    <ul role="list" class="flex flex-wrap gap-2">
-                        @foreach ($badges as $variant => $label)
-                            <li><x-store.badge :variant="$variant">{{ $label }}</x-store.badge></li>
-                        @endforeach
-                    </ul>
-                @endif
-                @if ($sku)
-                    <p class="type-data break-words">{{ __('product_page.sku') }}: <bdi dir="ltr" data-product-sku x-data="{ sku: @js($sku) }" x-on:product-sku-changed.window="sku = $event.detail.sku" x-text="sku">{{ $sku }}</bdi></p>
-                @endif
-                @if ($brandLink !== null)
-                    <p class="type-data break-words" data-product-brand>{{ __('store.brands.by') }} <x-store.link class="underline" :href="$brandLink['path']">{{ $brandLink['name'] }}</x-store.link></p>
-                @endif
-                @if ($colours !== [])
-                    <ul role="list" aria-label="{{ __('colours.product.colour') }}" class="flex min-w-0 flex-wrap items-center gap-3" data-product-colours>
-                        @foreach ($colours as $colour)
-                            <li class="type-body flex items-center gap-2">
-                                <svg aria-hidden="true" viewBox="0 0 20 20" class="size-5 shrink-0 border border-border-strong"><rect width="20" height="20" fill="{{ $colour['hex'] }}" /></svg>
-                                <span>{{ $colour['name'] }}</span>
-                            </li>
-                        @endforeach
-                    </ul>
-                @endif
-                <div class="flex min-w-0 flex-wrap gap-2">
-                    <x-store.button variant="secondary" size="sm" class="w-fit" data-favorite-toggle data-product="{{ $productPublicId }}" aria-pressed="false"><span data-favorite-label="off">{{ __('store.favorites.add') }}</span><span data-favorite-label="on" hidden>{{ __('store.favorites.remove') }}</span></x-store.button>
-                    @if ($shareShown)
-                        <x-store.button variant="secondary" size="sm" class="w-fit" data-shell-share><x-store.icon name="share" size="sm" />{{ __('store.pwa.share') }}</x-store.button>
+                <div class="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-title-desc">
+                    @if ($textBadges !== [])
+                        <ul role="list" class="flex flex-wrap gap-2">
+                            @foreach ($textBadges as $variant => $label)
+                                <li><x-store.badge :variant="$variant">{{ $label }}</x-store.badge></li>
+                            @endforeach
+                        </ul>
                     @endif
-                    <x-store.compare-toggle :id="$productPublicId" :name="$name" :url="$canonical" />
+                    @if ($colours !== [])
+                        <ul role="list" aria-label="{{ __('colours.product.colour') }}" class="flex min-w-0 flex-wrap items-center gap-3" data-product-colours>
+                            @foreach ($colours as $colour)
+                                <li class="flex items-center">
+                                    {{-- The name stays in the text for search engines and screen readers; the eye sees the swatch and, on hover or focus, "Fabric colour: name". --}}
+                                    <x-store.tooltip :id="'product-colour-tip-'.$loop->index" :text="__('colours.product.colour').': '.$colour['name']">
+                                        <span tabindex="0" class="inline-flex items-center">
+                                            <svg aria-hidden="true" viewBox="0 0 20 20" class="size-5 shrink-0 border border-border-strong"><rect width="20" height="20" fill="{{ $colour['hex'] }}" /></svg>
+                                            <span class="sr-only">{{ $colour['name'] }}</span>
+                                        </span>
+                                        <x-slot:visual>
+                                            {{-- The fabric colour as a square swatch, outlined so a dark colour shows on the dark hint. --}}
+                                            <svg aria-hidden="true" viewBox="0 0 16 16" class="size-4 shrink-0 border border-text-inverse/60" data-colour-swatch><rect width="16" height="16" fill="{{ $colour['hex'] }}" /></svg>
+                                        </x-slot:visual>
+                                    </x-store.tooltip>
+                                </li>
+                            @endforeach
+                        </ul>
+                    @endif
+                    <h2 class="type-section-title min-w-0 break-words" data-product-name>{{ $name }}</h2>
+                    @if ($ratingSummary)
+                        <p class="type-data min-w-0 md:ms-auto" data-product-rating>
+                            <a href="#panel-reviews" data-open-tab="reviews" class="tap flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 md:justify-end"><span class="sr-only">{{ __('product_page.facts.rating_label') }}:</span>
+                                <span class="border border-border-strong px-2 py-0.5 font-medium text-text-strong" data-rating-value>{{ \App\Services\Reviews\RatingAverage::display($ratingSummary['average'], app()->getLocale()) }}</span>
+                                <x-store.stars :value="$ratingSummary['average']" />
+                                <span class="min-w-0 break-words">{{ __('product_page.facts.rating_count', ['count' => $ratingSummary['count']]) }}</span>
+                                @if (app(\App\Services\Reviews\ReviewService::class)->withPhotosCount($productId) > 0)
+                                    <x-store.icon name="camera" size="sm" class="text-text-strong" data-rating-photos="" /><span class="sr-only">{{ __('product_page.facts.rating_photos') }}</span>
+                                @endif
+                            </a>
+                        </p>
+                    @endif
                 </div>
+                @if ($shortDescription)
+                    <div x-data="clampText" x-on:resize.window.debounce.150ms="measure()" class="mb-description-after min-w-0">
+                        <p id="product-short-description" x-ref="text" x-bind:class="{ 'line-clamp-2': overflowing && ! expanded }" class="type-description">{{ $shortDescription }}</p>
+                        <x-store.button variant="link" x-cloak x-show="overflowing" aria-controls="product-short-description" x-bind:aria-expanded="expanded" x-on:click="toggle()" x-text="expanded ? {{ \Illuminate\Support\Js::from(__('store.read_less')) }} : {{ \Illuminate\Support\Js::from(__('store.read_more')) }}">{{ __('store.read_more') }}</x-store.button>
+                    </div>
+                @endif
+                <div class="flex min-w-0 items-start gap-2" data-product-price-row>
+                    <div class="min-w-0 flex-1">
                 @if ($memberPrice ?? null)
-                    <div class="flex flex-col gap-2" data-product-price>
-                        <x-store.price :amount="$memberPrice" :starting-from="true" size="lg" />
-                        <p class="type-eyebrow" data-dealer-price>{{ __('store.cart.dealer_price') }}</p>
-                        @if ($priceBlock && $priceBlock['vatLabel'])
-                            <p class="type-caption">{{ $priceBlock['vatLabel'] }}</p>
-                        @endif
+                        <div class="flex flex-col gap-2" data-product-price>
+                            <x-store.price :amount="$memberPrice" :starting-from="true" size="lg" />
+                            <p class="type-eyebrow" data-dealer-price>{{ __('store.cart.dealer_price') }}</p>
+                            @if ($priceBlock && $priceBlock['vatLabel'])
+                                <p class="type-caption">{{ $priceBlock['vatLabel'] }}</p>
+                            @endif
+                        </div>
+                    @elseif ($priceBlock)
+                        <div class="flex flex-col gap-2" data-product-price>
+                            @if ($unitPrice !== null && $priceBlock['compareAt'] === null)
+                                <div class="flex min-w-0 flex-wrap items-center justify-between gap-x-2 gap-y-0 border border-border px-3 min-h-11 md:gap-x-group md:px-card" data-price-card>
+                                    <span class="type-label min-w-0 break-words">{{ __('shopping.unit_price.card_label') }}</span>
+                                    <x-store.price :amount="$priceBlock['price']" :starting-from="true" :quiet-label="true" size="lg" />
+                                </div>
+                            @else
+                                <x-store.price :amount="$priceBlock['price']" :compare-at="$priceBlock['compareAt']" :starting-from="true" :quiet-label="true" size="lg" />
+                            @endif
+                            @if ($priceBlock['saleEnds'])
+                                <p class="type-body" data-sale-ends>{{ $priceBlock['saleEnds'] }}</p>
+                            @endif
+                            @if ($priceBlock['saleLowestPrice'] !== null || $priceBlock['saleEndsAt'] !== null)
+                                <x-store.promo-terms :valid-from="$priceBlock['saleStartsAt']" :valid-until="$priceBlock['saleEndsAt']" :lowest-price="$priceBlock['saleLowestPrice']" />
+                            @endif
+                            @if ($priceBlock['cartBadge'])
+                                <p><x-store.badge variant="cart-discount">{{ $priceBlock['cartBadge'] }}</x-store.badge></p>
+                                <p class="type-caption" data-cart-condition>{{ $priceBlock['cartCondition'] }}</p>
+                            @endif
+                            @if ($priceBlock['installment'])
+                                <p class="type-body" data-installment-note>{{ $priceBlock['installment'] }}</p>
+                            @endif
+                        </div>
+                    @endif
                     </div>
-                @elseif ($priceBlock)
-                    <div class="flex flex-col gap-2" data-product-price>
-                        <x-store.price :amount="$priceBlock['price']" :compare-at="$priceBlock['compareAt']" :starting-from="true" size="lg" />
-                        @if ($defaultSize)
-                            <p class="type-body" data-default-size>{{ __('seo.default_size', ['size' => $defaultSize]) }}</p>
+                    <div class="flex shrink-0 flex-nowrap justify-end gap-1" data-product-tools>
+                        <x-store.tooltip id="tip-product-favorite" :text="__('store.favorites.add')" placement="start">
+                            <x-store.icon-button icon="heart" :label="__('store.favorites.add')" variant="outline" data-favorite-toggle data-product="{{ $productPublicId }}" data-tooltip-on="{{ __('store.favorites.remove') }}" data-tooltip-off="{{ __('store.favorites.add') }}" aria-pressed="false" aria-describedby="tip-product-favorite" class="aria-pressed:text-action-primary [&[aria-pressed=true]_svg]:fill-current" />
+                        </x-store.tooltip>
+                        @if ($shareShown)
+                            <x-store.tooltip id="tip-product-share" :text="__('store.pwa.share')" placement="start">
+                                <x-store.icon-button icon="share" :label="__('store.pwa.share')" variant="outline" data-shell-share aria-describedby="tip-product-share" />
+                            </x-store.tooltip>
                         @endif
-                        @if ($priceBlock['vatLabel'])
-                            <p class="type-caption">{{ $priceBlock['vatLabel'] }}@if ($priceBlock['vatGross'] !== null) · {{ $priceBlock['vatGross'] }}@endif</p>
+                        <x-store.tooltip id="tip-product-compare" :text="__('commerce.compare.toggle')" placement="start">
+                            <x-store.compare-toggle :id="$productPublicId" :name="$name" :url="$canonical" :icon-only="true" :large="true" />
+                        </x-store.tooltip>
+                    </div>
+                </div>
+                @if ($hasProductionLine || $brandLink !== null || $sku || $availabilityFact !== null)
+                    {{-- Four cells split by vertical rules, the same on every screen width: production, brand, stock code, stock state. --}}
+                    <div class="grid min-w-0 grid-flow-col auto-cols-fr divide-x divide-border border border-border *:min-w-0 *:px-2 *:py-title-desc" data-product-summary-row>
+                        @if ($hasProductionLine)
+                            <x-store.production-line :days="$leadDays" :text="$leadText" :estimated-date="$estimatedDelivery" />
                         @endif
-                        @if ($unitPrice !== null && $priceBlock['compareAt'] === null)
-                            <x-store.unit-price :amount="$unitPrice" unit="m2" :show-basis="true" />
+                        @if ($brandLink !== null)
+                            <p class="type-data break-words" data-product-brand>{{ __('store.brands.by') }} <x-store.link class="font-semibold underline" :href="$brandLink['path']">{{ $brandLink['name'] }}</x-store.link></p>
                         @endif
-                        @if ($priceBlock['saleEnds'])
-                            <p class="type-body" data-sale-ends>{{ $priceBlock['saleEnds'] }}</p>
+                        @if ($sku)
+                            <p class="type-data break-words">{{ __('product_page.sku') }}: <bdi dir="ltr" class="inline-block font-semibold" data-product-sku x-data="{ sku: @js($sku) }" x-on:product-sku-changed.window="sku = $event.detail.sku" x-text="sku">{{ $sku }}</bdi></p>
                         @endif
-                        @if ($priceBlock['saleLowestPrice'] !== null || $priceBlock['saleEndsAt'] !== null)
-                            <x-store.promo-terms :valid-from="$priceBlock['saleStartsAt']" :valid-until="$priceBlock['saleEndsAt']" :lowest-price="$priceBlock['saleLowestPrice']" />
-                        @endif
-                        @if ($priceBlock['cartBadge'])
-                            <p><x-store.badge variant="cart-discount">{{ $priceBlock['cartBadge'] }}</x-store.badge></p>
-                            <p class="type-caption" data-cart-condition>{{ $priceBlock['cartCondition'] }}</p>
-                        @endif
-                        @if ($priceBlock['installment'])
-                            <p class="type-body" data-installment-note>{{ $priceBlock['installment'] }}</p>
+                        @if ($availabilityFact !== null)
+                            <p class="type-data break-words" data-product-fact="availability">{{ $availabilityFact['label'] }}: <bdi class="inline-block font-semibold">{{ $availabilityFact['value'] }}</bdi></p>
                         @endif
                     </div>
                 @endif
-                @if ($isMadeToMeasure && $leadDays)
-                    <x-store.production-line :days="$leadDays" :estimated-date="$estimatedDelivery" />
-                @endif
-                @if ($isMadeToMeasure)
-                    <p class="type-body" data-withdrawal-exempt>{{ __('store.wizard.withdrawal_exempt') }}</p>
-                @elseif ($withdrawalDays !== null)
+                @if (! $isMadeToMeasure && $withdrawalDays !== null)
                     <p class="type-body" data-withdrawal-period>{{ trans_choice('store.wizard.withdrawal_period', $withdrawalDays, ['days' => $withdrawalDays]) }}</p>
                 @endif
                 <x-store.store-rating class="text-text-body" />
             </div>
 
-            <div class="min-w-0 border-t border-border pt-stack">
+            <div class="min-w-0">
                 @if ($isPurchasable)
                     <livewire:store.product-wizard :product-id="$productId" />
                 @else
                     <livewire:store.simple-add-to-cart :product-id="$productId" />
                 @endif
             </div>
+
+            @if ($dispatch !== null)
+                <x-store.dispatch-notice :notice="$dispatch" />
+            @endif
 
             <x-store.trust-badges :items="$trustItems" layout="grid" />
         </div>
@@ -118,23 +187,37 @@
     @endif
 
     @php
+        $hasLimits = \App\Services\Content\RichText::plain($limitations) !== '';
+        $hasSafety = app(\App\Services\Store\ProductSafetyContent::class)->for(is_string($safetyWarning) ? $safetyWarning : null, $safetyNotices) !== null;
+        $questionCount = count(app(\App\Services\Questions\ProductQuestionService::class)->published($productId));
         $tabs = array_filter([
             'description' => $description || $descriptionBlocks !== [] ? __('product_page.tabs.description') : null,
             'specs' => $specifications !== [] ? __('product_page.tabs.specs') : null,
             'delivery' => __('storefront_states.delivery_tab'),
+            'warranty' => $warranty !== [] ? __('product_page.warranty.title') : null,
+            'certificates' => $certificates !== [] ? __('eu_obligations.certificates') : null,
+            'limits' => $hasLimits ? __('wizard_details.limitations_title') : null,
+            'safety' => $hasSafety ? __('eu_obligations.safety_title') : null,
+            'faq' => $faq !== [] ? __('seo.faq') : null,
             'reviews' => $ratingSummary ? __('product_page.tabs.reviews').' ('.$ratingSummary['count'].')' : null,
-            'questions' => __('product_page.tabs.questions'),
+            'questions' => __('product_page.tabs.questions').($questionCount > 0 ? ' ('.$questionCount.')' : ''),
         ]);
     @endphp
+    @if ($rowFacts !== [] || $tagsFact)
+        {{-- On a phone the facts leave the picture's column, which the wizard follows, and sit right above the tabs. --}}
+        <div class="container-page section-space-bottom min-w-0 sm:hidden">
+            <x-store.product-facts :row-facts="$rowFacts" :tags-fact="$tagsFact" />
+        </div>
+    @endif
     <section class="container-page section-space-bottom min-w-0" aria-label="{{ __('product_page.tabs.label') }}">
         <x-store.tabs :tabs="$tabs" :folded="$sectionsFolded">
             @if ($description || $descriptionBlocks !== [])
                 <x-store.tab-panel id="description" :title="__('product_page.tabs.description')">
                     @if ($descriptionHtml)
-                        <x-store.prose class="max-w-(--container-prose)">{{ \App\Services\Content\RichText::render($descriptionHtml) }}</x-store.prose>
+                        <x-store.prose>{{ \App\Services\Content\RichText::render($descriptionHtml) }}</x-store.prose>
                     @endif
                     @if ($descriptionBlocks !== [])
-                        <div class="mt-stack max-w-(--container-prose) min-w-0" data-description-blocks><x-store.content-blocks :blocks="$descriptionBlocks" /></div>
+                        <div class="mt-stack min-w-0" data-description-blocks><x-store.content-blocks :blocks="$descriptionBlocks" /></div>
                     @endif
                 </x-store.tab-panel>
             @endif
@@ -145,9 +228,16 @@
                 </x-store.tab-panel>
             @endif
             <x-store.tab-panel id="delivery" :title="__('storefront_states.delivery_tab')">
-                <div class="type-body flex max-w-(--container-prose) min-w-0 flex-col gap-paragraph" data-delivery-tab>
+                <div class="type-body flex min-w-0 flex-col gap-paragraph" data-delivery-tab>
                     @if ($shippingNote !== null)
                         <p data-shipping-note>{{ $shippingNote }}</p>
+                    @endif
+                    @if ($parcelFacts !== [])
+                        <div data-product-parcel>
+                            @foreach ($parcelFacts as $fact)
+                                <p data-product-fact="{{ $fact['key'] }}">{{ $fact['label'] }}: <bdi>{{ $fact['value'] }}</bdi></p>
+                            @endforeach
+                        </div>
                     @endif
                     @if ($isMadeToMeasure)
                         <p>{{ __('store.wizard.withdrawal_exempt') }}</p>
@@ -164,6 +254,31 @@
                     @endif
                 </div>
             </x-store.tab-panel>
+            @if ($warranty !== [])
+                <x-store.tab-panel id="warranty" :title="__('product_page.warranty.title')">
+                    <x-store.product-warranty :rows="$warranty" bare />
+                </x-store.tab-panel>
+            @endif
+            @if ($certificates !== [])
+                <x-store.tab-panel id="certificates" :title="__('eu_obligations.certificates')">
+                    <x-store.certificates :certificates="$certificates" bare />
+                </x-store.tab-panel>
+            @endif
+            @if ($hasLimits)
+                <x-store.tab-panel id="limits" :title="__('wizard_details.limitations_title')">
+                    <x-store.product-limits :text="$limitations" bare />
+                </x-store.tab-panel>
+            @endif
+            @if ($hasSafety)
+                <x-store.tab-panel id="safety" :title="__('eu_obligations.safety_title')">
+                    <x-store.product-safety :warning="$safetyWarning" :notices="$safetyNotices" bare />
+                </x-store.tab-panel>
+            @endif
+            @if ($faq !== [])
+                <x-store.tab-panel id="faq" :title="__('seo.faq')">
+                    <x-store.faq :items="$faq" :bare="true" />
+                </x-store.tab-panel>
+            @endif
             @if ($ratingSummary)
                 <x-store.tab-panel id="reviews" :title="__('store.reviews.title')">
                     <livewire:store.product-reviews :product-id="$productId" :photos-only="$photoFilter['on']" :all-url="$photoFilter['offUrl']" :photos-url="$photoFilter['onUrl']" />
@@ -176,8 +291,6 @@
     </section>
 
     @include('store.partials.related-links', ['type' => 'product', 'id' => $relatedSourceId])
-
-    <x-store.faq :items="$faq" />
 
     <div class="container-page [&:has(>div>*)]:pb-section">
         <livewire:store.offer-strip :product-id="$productId" lazy />
@@ -225,14 +338,6 @@
     @if ($isMadeToMeasure && ($guarantee = app(\App\Services\Returns\MeasureGuarantee::class)->offer(app()->getLocale())) !== null)
         <div class="container-page pb-stack"><x-store.measure-guarantee :offer="$guarantee" /></div>
     @endif
-
-    @if ($certificates !== [])
-        <div class="container-page pb-stack"><x-store.certificates :certificates="$certificates" /></div>
-    @endif
-
-    <x-store.product-warranty :rows="$warranty" />
-    <x-store.product-limits :text="$limitations" />
-    <x-store.product-safety :warning="$safetyWarning" :notices="$safetyNotices" />
 
     <x-slot:footer>
         <x-store.footer />

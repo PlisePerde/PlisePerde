@@ -85,7 +85,13 @@ final readonly class OfficeUploadGuard
             return false;
         }
 
-        return ! $this->hasActiveContent($contents) && ! array_any($this->inflatedStreams($contents), fn (string $stream): bool => $this->hasActiveContent($stream));
+        if ($this->hasActiveContent($contents)) {
+            return false;
+        }
+
+        $streams = $this->inflatedStreams($contents);
+
+        return $streams !== null && ! array_any($streams, fn (string $stream): bool => $this->hasActiveContent($stream));
     }
 
     /**
@@ -99,35 +105,64 @@ final readonly class OfficeUploadGuard
     }
 
     /**
-     * Flate streams (object streams hide whole dictionaries) are expanded within a size budget and scanned as well; a stream that is not
-     * zlib data is skipped, raw streams are already covered by the scan of the file itself.
+     * Flate streams (object streams hide whole dictionaries) are expanded within a size budget and scanned as well. Every
+     * `stream` keyword is tried as the start of a stream, so a decoy `stream` inside a string or comment cannot swallow a real one;
+     * a stream that is not zlib data is skipped (raw streams are already covered by the scan of the file itself).
      *
-     * @return list<string>
+     * @return list<string>|null null when the streams together expand past the budget: what cannot be opened cannot be vouched for
      */
-    private function inflatedStreams(string $contents): array
+    private function inflatedStreams(string $contents): ?array
     {
         $budget = config()->integer('uploads.office_max_expanded_bytes');
         $streams = [];
 
-        if (preg_match_all('/stream\r?\n(.*?)endstream/s', $contents, $matches) === false) {
-            return [];
+        if (preg_match_all('/(?<!end)stream\r?\n/', $contents, $starts, PREG_OFFSET_CAPTURE) === false) {
+            return null;
         }
 
-        foreach ($matches[1] as $raw) {
-            $inflated = @zlib_decode($raw, $budget);
+        foreach ($starts[0] as [$keyword, $offset]) {
+            $begin = $offset + strlen((string) $keyword);
+            $end = strpos($contents, 'endstream', $begin);
+            $inflated = $this->inflate(substr($contents, $begin, ($end === false ? strlen($contents) : $end) - $begin), $budget);
 
-            if ($inflated === false) {
-                continue;
+            if ($inflated === null) {
+                return null;
             }
 
             $budget -= strlen($inflated);
             $streams[] = $inflated;
-
-            if ($budget <= 0) {
-                break;
-            }
         }
 
         return $streams;
+    }
+
+    /**
+     * @return string|null the expanded data (empty when it is not zlib data); null when it grows past the budget
+     */
+    private function inflate(string $raw, int $budget): ?string
+    {
+        $context = @inflate_init(ZLIB_ENCODING_DEFLATE);
+
+        if ($context === false) {
+            return '';
+        }
+
+        $inflated = '';
+
+        foreach (str_split($raw, 4096) as $chunk) {
+            $part = @inflate_add($context, $chunk);
+
+            if ($part === false) {
+                return '';
+            }
+
+            $inflated .= $part;
+
+            if (strlen($inflated) > $budget) {
+                return null;
+            }
+        }
+
+        return $inflated;
     }
 }

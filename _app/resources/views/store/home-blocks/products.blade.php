@@ -4,11 +4,7 @@
     <section class="section-space-top group/tabs min-w-0" x-data="storeTabs(@js(array_key_first($tabs)), @js(array_keys($tabs)))" aria-labelledby="home-new-title">
         <x-store.title-block :title="$block['title'] ?? __('store.home.new_title')" id="home-new-title" :eyebrow="trim($number.' / '.__('store.home.new_eyebrow'), ' /')" :description="__('store.home.new_description')" class="pb-group lg:flex-nowrap">
             <x-slot:actions>
-                <div role="tablist" aria-label="{{ __('store.home.categories') }}" x-cloak class="flex min-w-0 max-w-full gap-6 overflow-x-auto border-b border-(color:--tab-border)" x-on:keydown.right.prevent="step(1)" x-on:keydown.left.prevent="step(-1)" x-on:keydown.home.prevent="go(0)" x-on:keydown.end.prevent="go(ids.length - 1)">
-                    @foreach ($tabs as $id => $label)
-                        <button type="button" role="tab" id="tab-{{ $id }}" x-ref="{{ $id }}" aria-controls="panel-{{ $id }}" x-bind:aria-selected="active === @js($id)" x-bind:tabindex="active === @js($id) ? 0 : -1" x-bind:class="active === @js($id) ? 'tab-underline text-(color:--tab-fg-selected)' : 'text-(color:--tab-fg) hover:text-(color:--tab-fg-hover)'" x-on:click="active = @js($id)" class="tap type-label min-w-11 shrink-0 px-1 focus-visible:focus-ring-inset active:bg-(color:--tab-bg-active)">{{ $label }}</button>
-                    @endforeach
-                </div>
+                <x-store.tabs :tabs="$tabs" :list-only="true" :aria-label="__('store.home.categories')" class="min-w-0 max-w-full" />
             </x-slot:actions>
         </x-store.title-block>
         @foreach ($block['tabs'] as $tab)

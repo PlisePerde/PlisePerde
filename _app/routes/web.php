@@ -31,8 +31,10 @@ use App\Http\Controllers\Store\CardPaymentController;
 use App\Http\Controllers\Store\ContactController;
 use App\Http\Controllers\Store\FabricSampleController;
 use App\Http\Controllers\Store\FavoritesController;
+use App\Http\Controllers\Store\FormPageController;
 use App\Http\Controllers\Store\HomeController;
 use App\Http\Controllers\Store\HtmlSitemapController;
+use App\Http\Controllers\Store\LegacyReviewPhotoController;
 use App\Http\Controllers\Store\LegalPageController;
 use App\Http\Controllers\Store\LegalRedirectController;
 use App\Http\Controllers\Store\MovedMediaFileController;
@@ -72,18 +74,18 @@ Route::get('/', HomeController::class)->name('home');
 // Detailed health report for an outside watcher (monitoring.md section 2): no session, no cookie, token only.
 Route::get('/health.json', HealthReportController::class)->withoutMiddleware('web')->middleware('throttle:api')->name('ops.health-report');
 
-Route::get('/robots.txt', RobotsController::class)->middleware('conditional')->name('robots');
-Route::get('/ai.txt', AiTxtController::class)->middleware('conditional')->name('ai.txt');
+Route::get('/robots.txt', RobotsController::class)->middleware('conditional')->withoutMiddleware('web')->name('robots');
+Route::get('/ai.txt', AiTxtController::class)->middleware('conditional')->withoutMiddleware('web')->name('ai.txt');
 Route::get('/favicon.ico', FaviconController::class)->withoutMiddleware('web')->name('favicon');
-Route::get('/humans.txt', HumansTxtController::class)->middleware('conditional')->name('humans.txt');
-Route::get('/ads.txt', AdsTxtController::class)->middleware('conditional')->name('ads.txt');
-Route::get('/feed/google-products-{key}.tsv', MerchantFeedController::class)->where('key', '[a-z]{2}')->middleware(['throttle:crawlable', 'conditional'])->name('merchant.feed');
+Route::get('/humans.txt', HumansTxtController::class)->middleware('conditional')->withoutMiddleware('web')->name('humans.txt');
+Route::get('/ads.txt', AdsTxtController::class)->middleware('conditional')->withoutMiddleware('web')->name('ads.txt');
+Route::get('/feed/google-products-{key}.tsv', MerchantFeedController::class)->where('key', '[a-z]{2}')->middleware(['throttle:crawlable', 'conditional'])->withoutMiddleware('web')->name('merchant.feed');
 // Per-language llms files (ADR-0788, AI-12): the default language at the root, every other language under its code.
 foreach ([config()->string('store_pages.default_locale'), ...config()->array('store_pages.prefixed_locales')] as $llmsLocale) {
     $llmsPrefix = $llmsLocale === config()->string('store_pages.default_locale') ? '' : '/'.$llmsLocale;
     $llmsSuffix = $llmsLocale === config()->string('store_pages.default_locale') ? '' : '.'.$llmsLocale;
-    Route::get($llmsPrefix.'/llms.txt', LlmsTxtController::class)->defaults('locale', $llmsLocale)->middleware('conditional')->name('llms'.$llmsSuffix);
-    Route::get($llmsPrefix.'/llms-full.txt', LlmsFullTxtController::class)->defaults('locale', $llmsLocale)->middleware('conditional')->name('llms.full'.$llmsSuffix);
+    Route::get($llmsPrefix.'/llms.txt', LlmsTxtController::class)->defaults('locale', $llmsLocale)->middleware('conditional')->withoutMiddleware('web')->name('llms'.$llmsSuffix);
+    Route::get($llmsPrefix.'/llms-full.txt', LlmsFullTxtController::class)->defaults('locale', $llmsLocale)->middleware('conditional')->withoutMiddleware('web')->name('llms.full'.$llmsSuffix);
 }
 Route::get('/{key}.txt', IndexNowKeyController::class)->where('key', '[A-Za-z0-9]{8,128}')->name('indexnow.key');
 // The public read-only catalogue API (spec 060): anonymous, no session, rate limited, ETag; 404 while switched off.
@@ -110,10 +112,10 @@ foreach (config()->array('store_pages.prefixed_locales') as $prefixedLocale) {
 
 foreach ($sitemapLocales as $prefix => $locale) {
     $suffix = $locale === config()->string('store_pages.default_locale') ? '' : '.'.$locale;
-    Route::get($prefix.'/sitemap.xml', [SitemapController::class, 'index'])->defaults('locale', $locale)->middleware('conditional')->name('sitemap'.$suffix);
-    Route::get($prefix.'/sitemap.xsl', [SitemapController::class, 'stylesheet'])->defaults('locale', $locale)->name('sitemap.stylesheet'.$suffix);
-    Route::get($prefix.'/sitemap-{type}.xml', [SitemapController::class, 'show'])->defaults('locale', $locale)->where('type', '[a-z-]+')->middleware('conditional')->name('sitemap.show'.$suffix);
-    Route::get($prefix.'/sitemap-{type}-{page}.xml', [SitemapController::class, 'show'])->defaults('locale', $locale)->where(['type' => '[a-z-]+', 'page' => '[2-9]|[1-9][0-9]+'])->middleware('conditional')->name('sitemap.page'.$suffix);
+    Route::get($prefix.'/sitemap.xml', [SitemapController::class, 'index'])->defaults('locale', $locale)->middleware('conditional')->withoutMiddleware('web')->name('sitemap'.$suffix);
+    Route::get($prefix.'/sitemap.xsl', [SitemapController::class, 'stylesheet'])->defaults('locale', $locale)->withoutMiddleware('web')->name('sitemap.stylesheet'.$suffix);
+    Route::get($prefix.'/sitemap-{type}.xml', [SitemapController::class, 'show'])->defaults('locale', $locale)->where('type', '[a-z-]+')->middleware('conditional')->withoutMiddleware('web')->name('sitemap.show'.$suffix);
+    Route::get($prefix.'/sitemap-{type}-{page}.xml', [SitemapController::class, 'show'])->defaults('locale', $locale)->where(['type' => '[a-z-]+', 'page' => '[2-9]|[1-9][0-9]+'])->middleware('conditional')->withoutMiddleware('web')->name('sitemap.page'.$suffix);
 }
 
 // Technical files carry no visitor state, so they start no session and set no cookie: a shared cache may then keep them (GUVENLIK-01).
@@ -171,7 +173,11 @@ $defaultLocale = config()->string('store_pages.default_locale');
 foreach (config('store_pages.pages') as $key => $page) {
     foreach ($page['slugs'] as $locale => $slug) {
         $path = ($locale === $defaultLocale ? '/' : '/'.$locale.'/').$slug.'/'.(isset($page['suffix']) ? $page['suffix'].'/' : '');
-        $route = isset($page['view']) ? Route::view($path, $page['view']) : Route::get($path, $pageControllers[$page['controller']]);
+        $route = match (true) {
+            isset($page['view']) => Route::view($path, $page['view']),
+            isset($page['form']) => Route::get($path, FormPageController::class)->defaults('formPage', $key),
+            default => Route::get($path, $pageControllers[$page['controller']]),
+        };
         $route->name($locale === $defaultLocale ? $key : $key.'.'.$locale);
 
         if (in_array($key, ['order.thanks', 'card.payment'], true)) {
@@ -245,7 +251,8 @@ foreach (config()->array('urls.brand_segments') as $brandLocale => $brandSegment
         ->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->name($brandLocale === config()->string('store_pages.default_locale') ? 'brand' : 'brand.'.$brandLocale);
 }
 
-Route::get('/review-photos/{publicId}', ReviewPhotoController::class)->where('publicId', '[0-9A-Z]{26}')->middleware('throttle:review-photo')->name('review.photo');
+Route::get('/media/reviews/{fileName}', ReviewPhotoController::class)->where('fileName', '[a-z0-9][a-z0-9-]*\.webp')->middleware('throttle:review-photo')->name('review.photo');
+Route::get('/review-photos/{publicId}', LegacyReviewPhotoController::class)->where('publicId', '[0-9A-Za-z]{26}')->name('review.photo.legacy');
 
 // A renamed library file keeps its old address through a 301 (ICR-45); existing files are served by the web server before this.
 Route::get('/media/{uuid}/{path}', MovedMediaFileController::class)->where(['uuid' => '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', 'path' => '(conversions/)?[a-z0-9\-]+\.[a-z0-9]+'])->middleware('throttle:moved-media')->name('media.moved');
@@ -254,15 +261,15 @@ Route::get('/media/{uuid}/{path}', MovedMediaFileController::class)->where(['uui
 foreach (config()->array('urls.brand_segments') as $mirrorBrandLocale => $mirrorBrandSegment) {
     $isDefaultMirrorLocale = $mirrorBrandLocale === config()->string('store_pages.default_locale');
     Route::get(($isDefaultMirrorLocale ? '/' : '/'.$mirrorBrandLocale.'/').$mirrorBrandSegment.'/{slug}.md', MarkdownMirrorController::class)
-        ->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->defaults('brand', true)->middleware('conditional')->name($isDefaultMirrorLocale ? 'mirror.brand' : 'mirror.brand.'.$mirrorBrandLocale);
+        ->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->defaults('brand', true)->middleware('conditional')->withoutMiddleware('web')->name($isDefaultMirrorLocale ? 'mirror.brand' : 'mirror.brand.'.$mirrorBrandLocale);
 }
 // An author page's mirror sits one level below the root too: the constant section and the public id (ICR-17, AI-01).
 foreach (config()->array('store_pages.pages')['blog.author']['slugs'] as $mirrorAuthorLocale => $mirrorAuthorSegment) {
     $isDefaultMirrorLocale = $mirrorAuthorLocale === config()->string('store_pages.default_locale');
     Route::get(($isDefaultMirrorLocale ? '/' : '/'.$mirrorAuthorLocale.'/').$mirrorAuthorSegment.'/{publicId}.md', MarkdownMirrorController::class)
-        ->where('publicId', '[0-9A-Za-z]{26}')->defaults('slug', '')->middleware('conditional')->name($isDefaultMirrorLocale ? 'mirror.author' : 'mirror.author.'.$mirrorAuthorLocale);
+        ->where('publicId', '[0-9A-Za-z]{26}')->defaults('slug', '')->middleware('conditional')->withoutMiddleware('web')->name($isDefaultMirrorLocale ? 'mirror.author' : 'mirror.author.'.$mirrorAuthorLocale);
 }
-Route::get('/{slug}.md', MarkdownMirrorController::class)->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->middleware('conditional')->name('mirror');
-Route::get('/{locale}/{slug}.md', MarkdownMirrorController::class)->where(['locale' => '[a-z]{2}', 'slug' => '[a-z0-9]+(-[a-z0-9]+)*'])->middleware('conditional')->name('mirror.locale');
+Route::get('/{slug}.md', MarkdownMirrorController::class)->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->middleware('conditional')->withoutMiddleware('web')->name('mirror');
+Route::get('/{locale}/{slug}.md', MarkdownMirrorController::class)->where(['locale' => '[a-z]{2}', 'slug' => '[a-z0-9]+(-[a-z0-9]+)*'])->middleware('conditional')->withoutMiddleware('web')->name('mirror.locale');
 
 Route::fallback(ResolveContentController::class)->name('content');

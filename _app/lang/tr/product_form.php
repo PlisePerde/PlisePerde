@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 return [
     'variant_signature_taken' => 'Bu üründe aynı kumaş (ya da standart üründe varsayılan) varyant zaten var.',
-    'matrix_required' => 'Matris fiyatlı ürün, etkin bir fiyat tablosu atanmadan taslaktan çıkamaz.',
     'rate_too_high' => 'Vergi oranı yüzde 100\'ü geçemez.',
     'recipe_required' => 'Stok takipli ölçüye özel ürün, etkin bir reçetesi olmadan yayımlanamaz. Önce ürünü taslak olarak kaydedip reçetesini etkinleştirin.',
     'mapping_required' => 'Reçetenin seçimden malzeme aldığı bazı seçeneklerin malzeme eşlemesi eksik. Seçenek gruplarında “Malzeme Eşlemesi”ni tamamlayın.',

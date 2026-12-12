@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Filament\Resources\OptionGroups\Schemas;
 
+use App\Enums\OptionCardImageRatio;
 use App\Enums\OptionDisplayMode;
 use App\Enums\OptionSelectionMode;
 use App\Filament\Schemas\EnumOptions;
@@ -38,7 +39,12 @@ final class OptionGroupForm
                     ->dehydrated(static fn (?OptionGroup $record): bool => ! $record instanceof OptionGroup),
                 TextInput::make('sort_order')->label(__('admin.catalog.sort_order'))->integer()->minValue(0)->default(0)->required(),
                 Select::make('selection_mode')->label(__('admin.catalog.selection_mode'))->options(EnumOptions::for(OptionSelectionMode::class))->required()->default('single'),
-                Select::make('display_mode')->label(__('admin.catalog.display_mode'))->options(EnumOptions::for(OptionDisplayMode::class))->required()->default('list'),
+                Select::make('display_mode')->label(__('admin.catalog.display_mode'))->options(EnumOptions::for(OptionDisplayMode::class))->required()->default('list')->live(),
+                Select::make('card_columns')->label(__('wizard_details.card_columns'))->helperText(__('wizard_details.card_columns_hint'))->options(array_combine(OptionGroup::CARD_COLUMN_CHOICES, array_map(strval(...), OptionGroup::CARD_COLUMN_CHOICES)))->required()->default(3)
+                    ->visible(static fn (Get $get): bool => $get('display_mode') === OptionDisplayMode::Card->value),
+                Select::make('card_image_ratio')->label(__('wizard_details.card_image_ratio'))->options(EnumOptions::for(OptionCardImageRatio::class))->required()->default('square')
+                    ->visible(static fn (Get $get): bool => $get('display_mode') === OptionDisplayMode::Card->value),
+                Toggle::make('shares_step_with_previous')->label(__('wizard_details.shares_step'))->helperText(__('wizard_details.shares_step_hint')),
                 Toggle::make('is_feature_only')->label(__('wizard_details.feature_only'))->helperText(__('wizard_details.feature_only_hint'))->live(),
                 Toggle::make('is_quick_filter')->label(__('wizard_details.quick_filter'))->helperText(__('wizard_details.quick_filter_hint'))->visible(static fn (Get $get): bool => (bool) $get('is_feature_only')),
                 Toggle::make('is_asked_before_size')->label(__('wizard_details.asked_before_size'))->helperText(__('wizard_details.asked_before_size_hint')),

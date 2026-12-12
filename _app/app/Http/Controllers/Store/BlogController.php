@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Http\Controllers\Store;
 
+use App\Services\Catalog\Listing\ForeignPageParameter;
 use App\Services\Catalog\Listing\ListingParams;
 use App\Services\Content\PublishedPosts;
 use App\Services\Routing\PagePaginator;
@@ -27,11 +28,16 @@ use Illuminate\Http\Request;
  */
 final readonly class BlogController
 {
-    public function __construct(private PublishedPosts $posts, private StorePages $pages, private SeoMetaResolver $seo, private ListingParams $listingParams, private JsonLdBuilder $jsonLd, private RouteAlternates $routes, private PagedAlternates $pagedAlternates, private GeneralSettings $general, private RouteSeoDefaults $defaults) {}
+    public function __construct(private PublishedPosts $posts, private StorePages $pages, private SeoMetaResolver $seo, private ListingParams $listingParams, private JsonLdBuilder $jsonLd, private RouteAlternates $routes, private PagedAlternates $pagedAlternates, private GeneralSettings $general, private RouteSeoDefaults $defaults, private ForeignPageParameter $foreignPage) {}
 
     public function __invoke(Request $request): View|RedirectResponse
     {
         $locale = app()->getLocale();
+
+        if (($stray = $this->foreignPage->redirect($request, $locale)) instanceof RedirectResponse) {
+            return $stray;
+        }
+
         $base = $this->pages->url('blog');
         $topics = $this->posts->topics($locale);
         $topic = $this->query($request, 'blog.topic_parameter', $locale);

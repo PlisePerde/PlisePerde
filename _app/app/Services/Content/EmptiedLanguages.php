@@ -23,7 +23,7 @@ final readonly class EmptiedLanguages
         $emptied = [];
 
         foreach ($translations as $locale => $row) {
-            if (in_array($locale, $active, true) && is_array($row) && array_key_exists('title', $row) && trim(strip_tags((string) $row['title'])) === '') {
+            if (in_array($locale, $active, true) && is_array($row) && array_key_exists('title', $row) && TextOnly::of($row['title']) === '') {
                 $emptied[] = $locale;
             }
         }

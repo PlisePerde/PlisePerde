@@ -81,9 +81,13 @@ final readonly class BackupDestinations
         }
 
         try {
-            $this->disk($destination)->writeStream($type->value.'/'.$name, $stream);
+            $written = $this->disk($destination)->writeStream($type->value.'/'.$name, $stream);
         } finally {
             fclose($stream);
+        }
+
+        if ($written === false) {
+            throw new BackupException('The archive could not be written to the destination "'.$destination.'".');
         }
     }
 

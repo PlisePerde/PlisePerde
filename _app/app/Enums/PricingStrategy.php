@@ -11,7 +11,6 @@ enum PricingStrategy: string implements HasLabel
 {
     use HasTranslatedLabel;
     case Area = 'area';
-    case Matrix = 'matrix';
     case Fixed = 'fixed';
 
     public static function labelGroup(): string

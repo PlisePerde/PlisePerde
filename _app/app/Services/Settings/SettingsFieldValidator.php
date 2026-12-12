@@ -109,7 +109,13 @@ final readonly class SettingsFieldValidator
     private const string PHONE_SUFFIX = '_e164';
 
     /** @var list<string> addresses that are only ever printed for visitors, so they must be encrypted in transit */
-    private const array HTTPS_ONLY = ['legal.etbis_verification_url'];
+    private const array HTTPS_ONLY = ['legal.etbis_verification_url', 'contact.maps_share_url', 'contact.maps_url'];
+
+    /** Contact lines printed as plain text on pages, documents and the machine-readable mirrors: the longest each may be, and no markup. */
+    private const array PLAIN_TEXT_LENGTHS = [
+        'contact.phone_display' => 40, 'contact.address_neighbourhood' => 120, 'contact.address_street' => 255, 'contact.address_postal_code' => 20,
+        'contact.address_district' => 100, 'contact.address_city' => 100, 'contact.address_country' => 100,
+    ];
 
     public function __construct(private CommercialInfo $commercial, private OrderNumberFormat $orderNumbers, private PriceEntryGuard $priceEntry, private AdminPathValidator $adminPaths, private BankAccountRules $bankAccounts) {}
 
@@ -118,7 +124,7 @@ final readonly class SettingsFieldValidator
      */
     public function hasFormatRule(string $key): bool
     {
-        return $key === self::SECURITY_CONTACT_KEY || in_array($key, self::VERIFICATION_KEYS, true) || isset(self::IDENTIFIER_PATTERNS[$key]) || $key === self::SENDER_ADDRESS_KEY || $key === 'integrations.instagram_profile_url' || isset(self::COORDINATE_LIMITS[$key]) || isset(self::NAME_LENGTHS[$key]) || $key === 'legal.company_title' || $key === self::CRON_KEY || str_ends_with($key, self::PHONE_SUFFIX) || in_array($key, self::HTTPS_ONLY, true);
+        return $key === self::SECURITY_CONTACT_KEY || in_array($key, self::VERIFICATION_KEYS, true) || isset(self::IDENTIFIER_PATTERNS[$key]) || $key === self::SENDER_ADDRESS_KEY || $key === 'integrations.instagram_profile_url' || isset(self::COORDINATE_LIMITS[$key]) || isset(self::NAME_LENGTHS[$key]) || $key === 'legal.company_title' || $key === self::CRON_KEY || str_ends_with($key, self::PHONE_SUFFIX) || in_array($key, self::HTTPS_ONLY, true) || isset(self::PLAIN_TEXT_LENGTHS[$key]);
     }
 
     /**
@@ -150,6 +156,7 @@ final readonly class SettingsFieldValidator
             $key === 'legal.company_title' => (string) __('settings_rules.too_long', ['max' => self::COMPANY_TITLE_MAX_LENGTH]),
             str_ends_with($key, self::PHONE_SUFFIX) => (string) __('settings_rules.e164'),
             in_array($key, self::HTTPS_ONLY, true) => (string) __('settings_rules.https'),
+            isset(self::PLAIN_TEXT_LENGTHS[$key]) => (string) __('settings_rules.plain_text', ['max' => self::PLAIN_TEXT_LENGTHS[$key]]),
             $key === self::CRON_KEY => (string) __('settings_rules.cron'),
             $key === self::BANK_ACCOUNTS_KEY => (string) __('settings_rules.bank_accounts.'.(is_array($value) ? $this->bankAccounts->refusal($value) : 'iban')),
             $key === self::BACKUP_DESTINATIONS_KEY => (string) __('settings_rules.backup_destinations', ['allowed' => implode(', ', BackupDestinations::allowed())]),
@@ -234,6 +241,7 @@ final readonly class SettingsFieldValidator
             $key === 'legal.company_title' => is_string($value) && mb_strlen($value) <= self::COMPANY_TITLE_MAX_LENGTH,
             str_ends_with($name, self::PHONE_SUFFIX) => is_string($value) && preg_match(self::E164_PATTERN, $value) === 1,
             in_array($key, self::HTTPS_ONLY, true) => $this->isHttps($value),
+            isset(self::PLAIN_TEXT_LENGTHS[$key]) => is_string($value) && mb_strlen($value) <= self::PLAIN_TEXT_LENGTHS[$key] && $value === strip_tags($value),
 
             $key === 'legal.tax_number' => is_string($value) && $this->commercial->validTaxNumber($value),
             $key === 'legal.mersis_number' => is_string($value) && $this->commercial->validMersis($value),

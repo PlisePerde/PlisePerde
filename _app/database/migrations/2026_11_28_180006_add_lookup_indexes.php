@@ -50,7 +50,7 @@ return new class extends Migration
         });
 
         // MySQL lets the composite index carry the group foreign key; give the key an index of its own before dropping it.
-        if (DB::getDriverName() === 'mysql') {
+        if (in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
             Schema::table('users', static function (Blueprint $table): void {
                 $table->index('customer_group_id', 'fk_users_customer_group');
             });

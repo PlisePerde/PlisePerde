@@ -8,7 +8,6 @@ use App\Enums\PublicationStatus;
 use App\Models\Product;
 use App\Models\User;
 use App\Services\Audit\AuditLogger;
-use App\Services\Catalog\ProductPublicationRule;
 use App\Services\Catalog\ProductReadiness;
 
 /**
@@ -17,7 +16,7 @@ use App\Services\Catalog\ProductReadiness;
  */
 final readonly class ChangeProductStatus
 {
-    public function __construct(private ProductReadiness $readiness, private ProductPublicationRule $rules, private AuditLogger $audit) {}
+    public function __construct(private ProductReadiness $readiness, private AuditLogger $audit) {}
 
     /**
      * @return list<string>|null the reasons it was refused, empty when changed; null when there was nothing to change
@@ -28,9 +27,7 @@ final readonly class ChangeProductStatus
             return null;
         }
 
-        $reasons = $target === PublicationStatus::Published
-            ? $this->readiness->of($product)
-            : ($this->rules->lacksPriceTable($target, $product->pricing_strategy, $product) ? [(string) __('product_form.matrix_required')] : []);
+        $reasons = $target === PublicationStatus::Published ? $this->readiness->of($product) : [];
 
         if ($reasons !== []) {
             return $reasons;

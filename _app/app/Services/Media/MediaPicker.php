@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace App\Services\Media;
 
 use App\Models\Media;
+use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Model;
 
 /**
  * The library pictures a panel field may choose from (SEO social picture, image-and-text blocks): images that are neither binned
@@ -13,6 +15,22 @@ use App\Models\Media;
 final class MediaPicker
 {
     private const int LIMIT = 50;
+
+    /**
+     * The newest pictures of the library for a gallery grid, found by name or file name; the files of one record are left out (they are
+     * already on it).
+     *
+     * @return Collection<int, Media>
+     */
+    public function images(string $search, ?Model $except = null, int $limit = 60): Collection
+    {
+        $term = '%'.addcslashes($search, '%_\\').'%';
+
+        return Media::query()->pickable()->where('mime_type', 'like', 'image/%')
+            ->when($except?->exists === true, static fn ($query) => $query->where(static fn ($inner) => $inner->where('model_type', '!=', $except?->getMorphClass())->orWhere('model_id', '!=', $except?->getKey())))
+            ->where(static fn ($query) => $query->where('name', 'like', $term)->orWhere('file_name', 'like', $term))
+            ->orderByDesc('id')->limit($limit)->get();
+    }
 
     /**
      * @return array<int, string> media id => label

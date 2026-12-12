@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Filament\Customer\Auth;
 
 use App\Enums\QueueName;
+use App\Filament\Customer\Concerns\RemembersShopHome;
 use App\Livewire\Concerns\StampsForm;
 use App\Mail\AccountExistsMail;
 use App\Models\User;
@@ -48,9 +49,20 @@ use SensitiveParameter;
  */
 final class CustomerRegister extends Register
 {
+    use RemembersShopHome;
     use StampsForm;
 
     public string $turnstileToken = '';
+
+    /**
+     * A member who is already signed in is sent back to the shop in the language of the page they asked for, not to the main language.
+     */
+    #[\Override]
+    public function mount(): void
+    {
+        $this->returnToTheShopInThisLanguage(Filament::auth()->check());
+        parent::mount();
+    }
 
     public function form(Schema $schema): Schema
     {

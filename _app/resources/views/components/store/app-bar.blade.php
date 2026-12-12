@@ -32,7 +32,7 @@
     @endauth
     {{-- A plain link without scripts; with them it opens the search field right under the bar. --}}
     <x-store.link :href="$searchUrl" :prefetch="false" x-ref="opener" x-on:click.prevent="toggle()" x-bind:aria-expanded="searching" aria-expanded="false" aria-controls="app-bar-search" data-shell-search class="tap inline-flex app-bar-control size-11 items-center justify-center active:bg-surface-sunken app-bar-aside" aria-label="{{ __('store.search') }}"><x-store.icon name="magnifying-glass" /></x-store.link>
-    <x-store.link :href="$cartUrl" :prefetch="false" data-shell-cart :data-cart-label="$cartLabel" :data-cart-name="$cartName" :aria-label="$cartCount > 0 ? str_replace(':count', (string) $cartCount, $cartLabel) : $cartName" class="tap relative inline-flex app-bar-control size-11 items-center justify-center active:bg-surface-sunken app-bar-aside">
+    <x-store.link :href="$cartUrl" :prefetch="false" x-on:click="if (document.querySelector('[data-shell-cart-count]') && ! ['cart', 'checkout'].includes(document.body.dataset.pageType)) { $event.preventDefault(); $dispatch('open-mini-cart') }" data-shell-cart :data-cart-label="$cartLabel" :data-cart-name="$cartName" :aria-label="$cartCount > 0 ? str_replace(':count', (string) $cartCount, $cartLabel) : $cartName" class="tap relative inline-flex app-bar-control size-11 items-center justify-center active:bg-surface-sunken app-bar-aside">
         <x-store.icon name="shopping-bag" />
         <span aria-hidden="true" data-cart-badge @if ($cartCount === 0) hidden @endif class="type-data absolute top-1 inset-e-0 bg-action-primary px-1 text-action-primary-fg"><span data-cart-badge-count>{{ $cartCount }}</span></span>
     </x-store.link>

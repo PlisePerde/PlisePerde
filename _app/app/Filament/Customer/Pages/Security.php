@@ -182,7 +182,7 @@ final class Security extends Page implements HasTable
         $current = session()->getId();
 
         return DB::table('sessions')->where('user_id', Auth::id())->orderByDesc('last_activity')->get()->mapWithKeys(static fn (object $row): array => [$row->id => [
-            'device' => UserAgentLabel::of((string) $row->user_agent) ?? (string) __('order_ops.sessions.unknown_device'),
+            'device' => UserAgentLabel::of((string) $row->user_agent) ?? (string) __('customer.security.unknown_device'),
             'ip' => (string) $row->ip_address,
             'last_activity' => app(ShopClock::class)->longDateTime(now()->setTimestamp((int) $row->last_activity)),
             'current' => $row->id === $current,

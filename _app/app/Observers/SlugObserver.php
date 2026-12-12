@@ -25,7 +25,7 @@ final readonly class SlugObserver
 
     private function bump(): void
     {
-        $this->versions->bump(CacheVersions::SLUGS);
-        $this->versions->bump(CacheVersions::SITEMAP);
+        // Pages, mirrors and llms files print these addresses (home page links to categories and products).
+        $this->versions->bumpAfterCommit(CacheVersions::SLUGS, CacheVersions::SITEMAP, CacheVersions::PAGE, CacheVersions::MD, CacheVersions::LLMS);
     }
 }

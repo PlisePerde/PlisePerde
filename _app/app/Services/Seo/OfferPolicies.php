@@ -9,10 +9,15 @@ use App\Models\ProductVariant;
 use App\Models\Zone;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Production\DeliveryDateEstimator;
+use App\Services\Production\WorkingWeekdays;
 use App\Services\Regions\BaseCurrency;
 use App\Services\Regions\ZoneCountryCodes;
 use App\Services\Shipping\ProductShipping;
+use App\Services\Store\ProductLeadTime;
+use App\Settings\GeneralSettings;
+use App\Settings\ProductionSettings;
 use App\Settings\ReturnSettings;
+use Carbon\CarbonImmutable;
 
 /**
  * The shipping and return parts of a product offer (SD-30, SD-31). Only facts the shop has set up are written: an unset
@@ -30,6 +35,9 @@ final readonly class OfferPolicies
         private ReturnSettings $returns,
         private DeliveryDateEstimator $delivery,
         private ZoneCountryCodes $zoneCountries,
+        private WorkingWeekdays $weekdays,
+        private ProductionSettings $production,
+        private GeneralSettings $general,
     ) {}
 
     /**
@@ -55,10 +63,12 @@ final readonly class OfferPolicies
         ];
         $transit = $this->delivery->transitDays($zone->id);
         // Handling is the product's production time in business days, the same value the Merchant feed sends (SD-30, GMC-16).
-        $lead = $product->production_lead_days;
+        $lead = app(ProductLeadTime::class)->of($product);
         $delivery = array_filter([
             '@type' => 'ShippingDeliveryTime',
-            'handlingTime' => $lead === null ? null : ['@type' => 'QuantitativeValue', 'minValue' => $lead, 'maxValue' => $lead, 'unitCode' => 'DAY'],
+            'handlingTime' => $lead === null ? null : ['@type' => 'QuantitativeValue', 'minValue' => $lead['min'], 'maxValue' => $lead['max'], 'unitCode' => 'DAY'],
+            'businessDays' => $lead === null ? null : ['@type' => 'OpeningHoursSpecification', 'dayOfWeek' => array_map(static fn (string $day): string => 'https://schema.org/'.$day, $this->weekdays->names())],
+            'cutOffTime' => $lead === null ? null : $this->cutOffTime(),
             'transitTime' => $transit === null ? null : ['@type' => 'QuantitativeValue', 'minValue' => $transit['min'], 'maxValue' => $transit['max'], 'unitCode' => 'DAY'],
         ], static fn (mixed $value): bool => $value !== null);
 
@@ -67,6 +77,16 @@ final readonly class OfferPolicies
         }
 
         return $details;
+    }
+
+    /**
+     * The hour after which an order counts for the next working day, with the shop's own offset (14:00:00+03:00); null while none is set.
+     */
+    private function cutOffTime(): ?string
+    {
+        $cutoff = $this->production->daily_cutoff_time;
+
+        return $cutoff === null || $cutoff === '' ? null : CarbonImmutable::now($this->general->timezone)->setTimeFromTimeString($cutoff)->format('H:i:sP');
     }
 
     /**

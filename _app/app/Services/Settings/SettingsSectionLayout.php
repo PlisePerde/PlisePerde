@@ -75,7 +75,7 @@ final class SettingsSectionLayout
         ],
         'appearance' => [
             'announcement' => ['announcement_enabled', 'announcement_text', 'announcement_starts_at', 'announcement_ends_at', 'announcement_link'],
-            'product_page' => ['product_share_enabled', 'similar_products_count', 'new_badge_days', 'product_sections_folded', 'recently_viewed_everywhere'],
+            'product_page' => ['product_share_enabled', 'similar_products_count', 'recently_viewed_count', 'low_stock_threshold', 'new_badge_days', 'made_to_measure_badge_text', 'new_badge_text', 'product_sections_folded', 'recently_viewed_everywhere'],
             'shell' => ['menu_products_enabled', 'menu_products_limit', 'announcement_dismissible', 'footer_hours_enabled', 'footer_newsletter_enabled', 'payment_mark_media_ids'],
             'cards' => ['card_swatches_enabled', 'card_second_image_enabled'],
             'listing' => ['products_per_page', 'listing_columns', 'product_card_options', 'show_low_stock_badge', 'best_seller_period_days', 'back_in_stock_visibility'],
@@ -95,7 +95,7 @@ final class SettingsSectionLayout
             'confirmation' => ['measure_confirmation_enabled', 'measure_confirmation_text'],
         ],
         'catalog' => [
-            'catalog' => ['price_history_days', 'dimension_input_decimals', 'wizard_price_debounce_ms', 'three_point_measurement_enabled', 'size_units', 'wizard_preview_enabled', 'listing_sorts'],
+            'catalog' => ['price_history_days', 'dimension_input_decimals', 'wizard_price_debounce_ms', 'size_units', 'wizard_preview_enabled', 'listing_sorts'],
         ],
         'checkout' => [
             'checkout' => ['guest_checkout_enabled', 'order_note_max_length'],

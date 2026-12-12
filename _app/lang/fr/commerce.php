@@ -86,6 +86,8 @@ return [
         'warranty_text' => 'Les produits sont couverts par une garantie.',
         'returns_label' => 'Informations de retour',
         'returns_text' => 'Les conditions de retour sont indiquées clairement avant la commande.',
+        'own_production_label' => 'Notre propre fabrication',
+        'own_production_text' => 'Nous fabriquons les stores nous-mêmes, sans intermédiaire.',
         'made_to_measure_label' => 'Sur mesure',
         'made_to_measure_text' => 'Chaque store est fabriqué à la dimension commandée.',
     ],

@@ -20,9 +20,10 @@ use Illuminate\Database\Eloquent\Model;
  * @property string|null $care_text
  * @property string|null $measuring_text
  * @property string|null $clearance_label
+ * @property string|null $tooltip
  */
 #[ObservedBy(ListingCacheObserver::class)]
-#[Fillable(['option_id', 'locale', 'name', 'description', 'lot_note', 'composition', 'care_text', 'measuring_text', 'clearance_label'])]
+#[Fillable(['option_id', 'locale', 'name', 'description', 'lot_note', 'composition', 'care_text', 'measuring_text', 'clearance_label', 'tooltip'])]
 final class OptionTranslation extends Model
 {
     #[\Override]

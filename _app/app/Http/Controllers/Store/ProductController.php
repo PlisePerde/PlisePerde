@@ -11,6 +11,7 @@ use App\Models\Product;
 use App\Models\Slug;
 use App\Models\Zone;
 use App\Services\Analytics\EcommerceEvents;
+use App\Services\Cache\PageCache\PageCacheStore;
 use App\Services\Catalog\ProductCategories;
 use App\Services\Catalog\ProductDescriptionBlocks;
 use App\Services\Content\BrandPages;
@@ -32,12 +33,16 @@ use App\Services\Store\FabricComparison;
 use App\Services\Store\PreselectedVariant;
 use App\Services\Store\ProductAssurances;
 use App\Services\Store\ProductCertificates;
+use App\Services\Store\ProductDispatchNotice;
+use App\Services\Store\ProductFacts;
+use App\Services\Store\ProductLeadTime;
+use App\Services\Store\ProductLimitationText;
 use App\Services\Store\ProductPageExtras;
 use App\Services\Store\ProductPriceBlock;
 use App\Services\Store\ProductSafetyNotices;
 use App\Services\Store\ProductShippingNote;
 use App\Services\Store\ProductText;
-use App\Services\Warranty\ProductWarranty;
+use App\Services\Store\ProductVideo;
 use App\Settings\AppearanceSettings;
 use App\Settings\ReturnSettings;
 use App\ValueObjects\SeoTarget;
@@ -63,6 +68,7 @@ final readonly class ProductController implements ContentTypePage
         private SeoMetaResolver $seo,
         private ProductPriceBlock $priceBlock,
         private ProductAssurances $assurances,
+        private ProductDispatchNotice $dispatchNotice,
         private ContentVersions $versions,
         private ProductCategories $productCategories,
         private ProductText $text,
@@ -105,6 +111,10 @@ final readonly class ProductController implements ContentTypePage
         $robots = $this->hasWizardQuery($request, $locale) || $photosOnly ? 'noindex, follow' : 'index, follow';
         // A feed link names its variant: the first HTML and its offer then carry that variant's price (merchant-center.md §2).
         $variant = $this->preselected->for($product, $locale, $request);
+        // A product that ships carries the hand-over line, which changes at the cut-off and with the day, so the cached page is kept only that long.
+        $dispatch = $product->type === ProductType::Service ? null : $this->dispatchNotice->forLocale($locale);
+        $request->attributes->set(PageCacheStore::MAX_AGE_ATTRIBUTE, $dispatch === null ? null : $this->dispatchNotice->secondsUntilChange());
+
         $withdrawalDays = $product->type->isWithdrawalExempt() || $product->type === ProductType::Service ? null : ($this->returns->withdrawal_days ?? config()->integer('legal.periods.minimum_withdrawal_days'));
         $seo = $this->seo->resolve(SeoTarget::of($product), $locale, 'product', $name, $this->text->descriptions($product, $locale), $robots);
 
@@ -119,20 +129,24 @@ final readonly class ProductController implements ContentTypePage
             'memberPrice' => app(MemberStartingPrice::class)->for($product),
             'ratingSummary' => $ratingSummary,
             'gallery' => $this->extras->gallery($product, $name, $locale),
+            'video' => app(ProductVideo::class)->for($product),
             'specifications' => $this->extras->specifications($product),
             'fabricTable' => app(FabricComparison::class)->for($product, $locale),
             'shareShown' => app(AppearanceSettings::class)->product_share_enabled,
             'sectionsFolded' => app(AppearanceSettings::class)->product_sections_folded,
             'deliveryLinks' => $this->extras->deliveryLinks($locale),
             'sku' => $this->extras->sku($product),
+            'facts' => app(ProductFacts::class)->for($product, $locale, $variant),
             'colours' => $this->extras->colourSwatches($product, $locale),
             'shippingNote' => app(ProductShippingNote::class)->for($product, $variant, $locale),
             'badges' => $this->extras->badges($product),
             'leadDays' => $product->production_lead_days,
-            'trustItems' => $this->assurances->trustItems($product, $product->type->requiresDimensions(), $withdrawalDays),
+            'leadText' => app(ProductLeadTime::class)->text($product),
+            'dispatch' => $dispatch,
+            'trustItems' => $this->assurances->trustItems($product, $product->type->requiresDimensions()),
             'unitPrice' => $this->assurances->squareMetrePrice($product, $variant),
             'similar' => $this->extras->similar($product, $locale),
-            'guides' => $this->related->guides($locale, is_numeric($product->curation['guide_page_id'] ?? null) ? (int) $product->curation['guide_page_id'] : null),
+            'guides' => $this->related->chosenGuide($locale, is_numeric($product->curation['guide_page_id'] ?? null) ? (int) $product->curation['guide_page_id'] : null),
             'complementary' => $this->extras->complementary($product, $locale),
             'photoFilter' => ['on' => $photosOnly, 'onUrl' => $this->photoFilter->url($url, $locale, true), 'offUrl' => $this->photoFilter->url($url, $locale, false)],
             'productId' => $product->id,
@@ -141,8 +155,8 @@ final readonly class ProductController implements ContentTypePage
             'isMadeToMeasure' => $product->type->requiresDimensions(),
             'safetyWarning' => $product->translated('safety_warning', $locale),
             'safetyNotices' => app(ProductSafetyNotices::class)->for($product, $locale),
-            'warranty' => app(ProductWarranty::class)->for($product->id),
-            'limitations' => $product->translated('limitations', $locale),
+            'warranty' => $this->extras->warrantyTerms($product),
+            'limitations' => app(ProductLimitationText::class)->fill($product->translated('limitations', $locale), $product, $locale),
             'certificates' => app(ProductCertificates::class)->for($product, $locale),
             'descriptionBlocks' => app(ContentBlockData::class)->fill(app(ProductDescriptionBlocks::class)->of($product, $locale), $locale),
             // Goods sold as they are carry the statutory right of withdrawal; its period is stated beside the price (MSF-12).
@@ -150,8 +164,8 @@ final readonly class ProductController implements ContentTypePage
             // Made-to-measure and standard products are bought through the same island (brief-adaptation.md row 3).
             'isPurchasable' => $this->extras->sellsThroughWizard($product),
             'estimatedDelivery' => $product->type->requiresDimensions() ? $this->estimatedDelivery($locale, (int) $product->production_lead_days) : null,
+            'tagline' => $this->text->tagline($product, $locale),
             'shortDescription' => $this->text->short($product, $locale),
-            'defaultSize' => $this->extras->defaultSize($product),
             'name' => $name,
             'description' => $description,
             'descriptionHtml' => is_string($descriptionHtml) && $description !== null ? $descriptionHtml : null,

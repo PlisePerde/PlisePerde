@@ -12,31 +12,10 @@ use App\Services\Production\OptionMaterialCoverage;
 use Illuminate\Support\Facades\DB;
 
 /**
- * A product priced by a table leaves draft only once a table is in force (database check `ck_products_matrix`) and every table it
- * prices from reaches its largest size (FYT-19).
+ * What else keeps a product from leaving draft besides its price data: the production set-up of a stock-tracked product.
  */
 final readonly class ProductPublicationRule
 {
-    public function __construct(private MatrixCoverage $coverage) {}
-
-    public function leavesSizesUnpriced(mixed $status, mixed $strategy, ?Product $product, mixed $maxWidthMm, mixed $maxHeightMm): bool
-    {
-        if ($this->value($status) === PublicationStatus::Draft->value || $this->value($strategy) !== PricingStrategy::Matrix->value || ! $product instanceof Product) {
-            return false;
-        }
-
-        $bound = static fn (mixed $value): ?int => is_numeric($value) ? (int) $value : null;
-
-        return ! $this->coverage->covers($this->coverage->tablesOf($product->id, $product->default_price_matrix_id), $bound($maxWidthMm), $bound($maxHeightMm));
-    }
-
-    public function lacksPriceTable(mixed $status, mixed $strategy, ?Product $product): bool
-    {
-        return $this->value($status) !== PublicationStatus::Draft->value
-            && $this->value($strategy) === PricingStrategy::Matrix->value
-            && $product?->default_price_matrix_id === null;
-    }
-
     /**
      * What still keeps a stock-tracked product from being published: a made-to-measure product needs an active recipe and a
      * material mapping for every choice it takes a material from (URT-01, URT-03); a standard product or sample needs a stock

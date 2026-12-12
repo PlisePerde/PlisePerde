@@ -5,6 +5,7 @@ declare(strict_types=1);
 return [
     'category' => 'Categorie',
     'assurances' => 'Garantie en retour',
+    'dispatch' => 'Overdracht aan de vervoerder',
     'delivery' => 'Levering',
     'square_metre_price' => 'Prijs per vierkante meter',
     'safety' => 'Veiligheidsinformatie',

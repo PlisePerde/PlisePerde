@@ -22,7 +22,7 @@ final readonly class StorefrontErrorPage
     /**
      * Codes that do not come from a broken backend; 500 and 503 always keep the plain page.
      */
-    private const array CODES = [401, 403, 404, 410, 419, 429];
+    private const array CODES = [400, 401, 403, 404, 405, 408, 410, 413, 414, 419, 422, 429];
 
     private const int SERVER_ERROR = 500;
 

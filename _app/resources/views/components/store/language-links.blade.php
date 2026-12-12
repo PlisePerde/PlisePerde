@@ -7,7 +7,7 @@
             @foreach ($links as $link)
                 <li>
                     @if ($link['url'] !== null)
-                        <a href="{{ $link['url'] }}" wire:navigate.hover hreflang="{{ $link['tag'] }}" lang="{{ $link['tag'] }}" @if ($link['current']) aria-current="true" @endif @isset($link['code']) data-language-target="{{ $link['code'] }}" @endisset class="tap locale-row">
+                        <a href="{{ $link['url'] }}" {{ app(\App\Services\Store\LinkNavigation::class)->prefetches($link['url']) ? 'wire:navigate.hover ' : '' }}hreflang="{{ $link['tag'] }}" lang="{{ $link['tag'] }}" @if ($link['current']) aria-current="true" @endif @isset($link['code']) data-language-target="{{ $link['code'] }}" @endisset class="tap locale-row">
                             <x-store.flag :tag="$link['tag']" />
                             <span class="min-w-0 flex-1 wrap-anywhere">{{ $link['name'] }}</span>
                             @if ($link['current'])

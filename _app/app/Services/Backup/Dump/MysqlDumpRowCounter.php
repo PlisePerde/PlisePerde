@@ -15,7 +15,7 @@ final class MysqlDumpRowCounter
 {
     private const string TABLE_PATTERN = '/^CREATE TABLE `((?:[^`]|``)+)` \($/';
 
-    private const string INSERT_PATTERN = '/^INSERT INTO `((?:[^`]|``)+)` VALUES /';
+    private const string INSERT_PATTERN = '/^INSERT INTO `((?:[^`]|``)+)`(?: \(.+?\))? VALUES /';
 
     private const string DEFAULT_DELIMITER_LINE = 'DELIMITER ;';
 

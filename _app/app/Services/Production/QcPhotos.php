@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use InvalidArgumentException;
+use Throwable;
 
 /**
  * Photos the workshop attaches to a quality-control result (URT-19). Every photo is re-encoded (no EXIF reaches the disk),
@@ -27,6 +28,14 @@ final readonly class QcPhotos
      */
     public function add(string $jobPublicId, string $contents, ?int $userId): bool
     {
+        return $this->store($jobPublicId, $contents, $userId) !== null;
+    }
+
+    /**
+     * @return string|null the stored path; null when the same content is already attached
+     */
+    private function store(string $jobPublicId, string $contents, ?int $userId): ?string
+    {
         $job = DB::table('production_jobs')->where('public_id', $jobPublicId)->first(['id', 'public_id']);
 
         if ($job === null) {
@@ -42,7 +51,7 @@ final readonly class QcPhotos
         $hash = hash('sha256', $clean);
 
         if (DB::table('production_qc_photos')->where('production_job_id', $job->id)->where('sha256', $hash)->exists()) {
-            return false;
+            return null;
         }
 
         $path = 'production-qc/'.$job->public_id.'/'.Str::uuid().'.webp';
@@ -50,7 +59,7 @@ final readonly class QcPhotos
 
         DB::table('production_qc_photos')->insert(['production_job_id' => $job->id, 'path' => $path, 'sha256' => $hash, 'size_kb' => (int) ceil(strlen($clean) / 1024), 'uploaded_by_user_id' => $userId, 'created_at' => now()]);
 
-        return true;
+        return $path;
     }
 
     /**
@@ -62,33 +71,30 @@ final readonly class QcPhotos
      * @param  Closure(): T  $step
      * @return T
      *
-     * @throws ProductionJobException
+     * @throws Throwable
      */
     public function together(string $jobPublicId, array $contents, ?int $userId, Closure $step): mixed
     {
+        $written = [];
+
         try {
-            return DB::transaction(function () use ($jobPublicId, $contents, $userId, $step): mixed {
+            return DB::transaction(function () use ($jobPublicId, $contents, $userId, $step, &$written): mixed {
                 foreach ($contents as $photo) {
-                    $this->add($jobPublicId, $photo, $userId);
+                    $path = $this->store($jobPublicId, $photo, $userId);
+
+                    if ($path !== null) {
+                        $written[] = $path;
+                    }
                 }
 
                 return $step();
             });
-        } catch (ProductionJobException $exception) {
-            $this->discardUnrecorded($jobPublicId);
+        } catch (Throwable $exception) {
+            // The rolled-back rows are gone; the files this call wrote (and only those) go with them.
+            Storage::disk('local')->delete($written);
 
             throw $exception;
         }
-    }
-
-    /**
-     * Removes the files a rolled-back step had already written: no row points at them.
-     */
-    private function discardUnrecorded(string $jobPublicId): void
-    {
-        $recorded = DB::table('production_qc_photos as p')->join('production_jobs as j', 'j.id', '=', 'p.production_job_id')->where('j.public_id', $jobPublicId)->pluck('p.path')->all();
-        $disk = Storage::disk('local');
-        $disk->delete(array_values(array_diff($disk->files('production-qc/'.$jobPublicId), $recorded)));
     }
 
     public function count(int $jobId): int

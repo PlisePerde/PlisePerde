@@ -29,6 +29,11 @@ final class MediaUploadAction
 
     private const string TEMP_DIRECTORY = 'media-library/tmp';
 
+    public static function maxFiles(): int
+    {
+        return config()->integer('uploads.media_library_max_files');
+    }
+
     public static function make(): Action
     {
         return Action::make('upload')
@@ -36,7 +41,7 @@ final class MediaUploadAction
             ->icon(Heroicon::OutlinedArrowUpTray)
             ->visible(static fn (): bool => MediaGuard::can('Create'))
             ->schema([
-                PublicImageUpload::apply(FileUpload::make('files')->label(__('media_library.files'))->required()->multiple()->maxFiles(config()->integer('uploads.media_library_max_files'))
+                PublicImageUpload::apply(FileUpload::make('files')->label(__('media_library.files'))->required()->multiple()->maxFiles(self::maxFiles())
                     ->disk(self::DISK)->directory(self::TEMP_DIRECTORY)->visibility('private')->storeFileNamesIn('original_names')),
                 TextInput::make('base_name')->label(__('media_admin.base_name'))->helperText(__('media_admin.base_name_hint'))->maxLength(120),
                 Select::make('folder_id')->label(__('media_library.folder'))->searchable()->options(static fn (): array => app(MediaFolders::class)->options()),

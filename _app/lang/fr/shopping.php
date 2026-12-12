@@ -10,6 +10,7 @@ return [
     'section' => ['featured' => 'Produits à la une', 'related' => 'Produits similaires', 'complementary' => 'Produits complémentaires', 'recently_viewed' => 'Récemment consultés', 'view_all' => 'Tout voir'],
     'unit_price' => [
         'line' => ':price / :unit',
+        'card_label' => 'Prix au mètre carré (m²)',
         'spoken' => ':price par :unit',
         'basis' => 'Le prix est calculé selon la surface des dimensions que vous indiquez.',
         'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'pce'],

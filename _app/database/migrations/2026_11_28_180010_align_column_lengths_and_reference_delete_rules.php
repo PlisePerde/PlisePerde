@@ -60,7 +60,7 @@ return new class extends Migration
 
     private function lengths(int $side): void
     {
-        if (DB::getDriverName() !== 'mysql') {
+        if (! in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
             return;
         }
 

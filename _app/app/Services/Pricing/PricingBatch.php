@@ -6,7 +6,6 @@ namespace App\Services\Pricing;
 
 use App\Models\Option;
 use App\Models\OptionRule;
-use App\Models\PriceMatrix;
 use App\Models\Product;
 use App\Models\ProductDimensionLimit;
 use App\Models\ProductOption;
@@ -32,8 +31,6 @@ final readonly class PricingBatch
      * @param  array<int, array<int, true>>  $assignedOptionIds  product id => option ids assigned to it
      * @param  BaseCollection<int|string, BaseCollection<int, ProductDimensionLimit>>  $dimensionLimits  by product id
      * @param  BaseCollection<int|string, BaseCollection<int, ProductZoneTaxOverride>>  $taxOverrides  by product id
-     * @param  BaseCollection<int, PriceMatrix>  $matrices  active ones, keyed by id
-     * @param  BaseCollection<int|string, BaseCollection<int, stdClass>>  $matrixCells  by matrix id
      * @param  BaseCollection<int|string, stdClass>  $recipeSheets  by product id
      * @param  BaseCollection<int|string, BaseCollection<int, stdClass>>  $recipeLines  by sheet id
      * @param  BaseCollection<int|string, BaseCollection<int, stdClass>>  $recipeConditions  by line id
@@ -52,8 +49,6 @@ final readonly class PricingBatch
         public array $assignedOptionIds,
         public BaseCollection $dimensionLimits,
         public BaseCollection $taxOverrides,
-        public BaseCollection $matrices,
-        public BaseCollection $matrixCells,
         public BaseCollection $recipeSheets,
         public BaseCollection $recipeLines,
         public BaseCollection $recipeConditions,

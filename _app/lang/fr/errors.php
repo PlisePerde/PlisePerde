@@ -23,6 +23,30 @@ return [
         'title' => 'Votre session a expiré',
         'description' => 'Pour votre sécurité, actualisez la page et réessayez.',
     ],
+    '400' => [
+        'title' => 'Requête invalide',
+        'description' => 'Nous n’avons pas compris votre requête. Vérifiez l’adresse et réessayez.',
+    ],
+    '405' => [
+        'title' => 'Action non autorisée',
+        'description' => 'Cette adresse ne peut pas être ouverte ainsi. Vous pouvez continuer depuis la page d’accueil.',
+    ],
+    '408' => [
+        'title' => 'Délai de la requête dépassé',
+        'description' => 'Votre requête n’a pas pu aboutir à temps. Veuillez réessayer.',
+    ],
+    '413' => [
+        'title' => 'Les données envoyées sont trop volumineuses',
+        'description' => 'Ce que vous avez envoyé dépasse la taille autorisée. Réessayez avec un fichier plus petit.',
+    ],
+    '414' => [
+        'title' => 'L’adresse est trop longue',
+        'description' => 'L’adresse que vous avez tenté d’ouvrir est trop longue. Réessayez avec une adresse plus courte.',
+    ],
+    '422' => [
+        'title' => 'La demande n’a pas pu aboutir',
+        'description' => 'Nous n’avons pas pu traiter les informations envoyées. Vérifiez-les et réessayez.',
+    ],
     '429' => [
         'title' => 'Trop de tentatives',
         'description' => 'Veuillez réessayer dans :wait.',

@@ -4,11 +4,9 @@ declare(strict_types=1);
 
 namespace App\Services\Pricing;
 
-use App\Enums\PriceMatrixStatus;
 use App\Enums\VariantStatus;
 use App\Models\Option;
 use App\Models\OptionRule;
-use App\Models\PriceMatrix;
 use App\Models\Product;
 use App\Models\ProductDimensionLimit;
 use App\Models\ProductOption;
@@ -214,23 +212,6 @@ final class PricingReads
         }
 
         return ProductZoneTaxOverride::query()->where('product_id', $productId)->where('zone_id', $zoneId)->first();
-    }
-
-    public function activeMatrix(int $productId, int $matrixId): ?PriceMatrix
-    {
-        $loaded = $this->batch($productId)?->matrices->get($matrixId);
-
-        return $loaded ?? PriceMatrix::query()->whereKey($matrixId)->where('status', PriceMatrixStatus::Active)->first();
-    }
-
-    /**
-     * Every cell of a matrix a running list already read; null otherwise, so one price asks only for the cell it needs.
-     *
-     * @return BaseCollection<int, stdClass>|null
-     */
-    public function loadedMatrixCells(int $matrixId): ?BaseCollection
-    {
-        return $this->batch?->matrices->has($matrixId) === true ? ($this->batch->matrixCells->get($matrixId) ?? new BaseCollection) : null;
     }
 
     public function activeRecipeSheet(int $productId): ?stdClass

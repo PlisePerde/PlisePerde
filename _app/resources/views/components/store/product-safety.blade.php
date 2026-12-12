@@ -1,24 +1,26 @@
-@props(['warning' => null, 'notices' => [], 'id' => 'safety'])
+@props(['warning' => null, 'notices' => [], 'id' => 'safety', 'bare' => false])
 
 @php
-    $legal = app(\App\Settings\LegalSettings::class);
-    $operator = array_filter([$legal->product_safety_operator_name, $legal->product_safety_operator_address, $legal->product_safety_operator_email], static fn (?string $value): bool => $value !== null && trim($value) !== '');
-    $manufacturer = implode(', ', array_filter([trim((string) $legal->product_manufacturer), trim((string) $legal->product_manufacturer_email)], static fn (string $value): bool => $value !== ''));
-    $warning = \App\Services\Content\RichText::clean(is_string($warning) ? $warning : null);
+    $content = app(\App\Services\Store\ProductSafetyContent::class)->for(is_string($warning) ? $warning : null, $notices);
 @endphp
-@if ($operator !== [] || $manufacturer !== '' || $warning !== '' || $notices !== [])
-    <section {{ $attributes->class('container-page flex min-w-0 flex-col gap-title-desc pb-section') }} aria-labelledby="{{ $id }}-heading">
-        <h2 id="{{ $id }}-heading" class="type-section-title">{{ __('eu_obligations.safety_title') }}</h2>
-        @if ($manufacturer !== '')
-            <p class="type-body max-w-prose break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_manufacturer') }}:</span> {{ $manufacturer }}</p>
+@if ($content !== null)
+    {{-- Inside a tab the tab panel prints the heading; on its own the block is a section with one. --}}
+    @if ($bare)
+        <div {{ $attributes->class('flex min-w-0 flex-col gap-title-desc') }} data-product-safety>
+    @else
+        <section {{ $attributes->class('container-page flex min-w-0 flex-col gap-title-desc pb-section') }} aria-labelledby="{{ $id }}-heading">
+            <h2 id="{{ $id }}-heading" class="type-section-title">{{ __('eu_obligations.safety_title') }}</h2>
+    @endif
+        @if ($content['manufacturer'] !== '')
+            <p class="type-body max-w-prose break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_manufacturer') }}:</span> {{ $content['manufacturer'] }}</p>
         @endif
-        @if ($operator !== [])
-            <p class="type-body max-w-prose break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_operator') }}:</span> {{ implode(', ', $operator) }}</p>
+        @if ($content['operator'] !== '')
+            <p class="type-body max-w-prose break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_operator') }}:</span> {{ $content['operator'] }}</p>
         @endif
-        @if ($warning !== '')
-            <div class="type-body max-w-prose min-w-0 break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_warning') }}:</span><div class="rich-text">{{ \App\Services\Content\RichText::render($warning) }}</div></div>
+        @if ($content['warning'] !== '')
+            <div class="type-body max-w-prose min-w-0 break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_warning') }}:</span><div class="rich-text">{{ \App\Services\Content\RichText::render($content['warning']) }}</div></div>
         @endif
-        @foreach ($notices as $notice)
+        @foreach ($content['notices'] as $notice)
             <p class="type-body max-w-prose break-words border-s-2 border-border-emphasis ps-3" data-safety-notice="{{ $notice['key'] }}">
                 {{ $notice['text'] }}
                 @if ($notice['url'] !== null)
@@ -26,5 +28,9 @@
                 @endif
             </p>
         @endforeach
-    </section>
+    @if ($bare)
+        </div>
+    @else
+        </section>
+    @endif
 @endif

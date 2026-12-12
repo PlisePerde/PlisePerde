@@ -11,6 +11,7 @@ use App\Models\Order;
 use App\Services\Identity\EmailKey;
 use App\Services\Messaging\ConsentGate;
 use App\Services\Messaging\MessageKey;
+use App\Services\Outbox\HandledEvents;
 use App\Services\Reviews\ReviewInvitePreference;
 use App\Services\Reviews\ReviewLinks;
 use Illuminate\Support\Facades\Mail;
@@ -25,7 +26,7 @@ final readonly class InstallationCompletedHandler implements OutboxHandler
 {
     public const string TOPIC = 'installation.completed';
 
-    public function __construct(private ReviewLinks $links, private ReviewInvitePreference $preference, private ConsentGate $gate) {}
+    public function __construct(private ReviewLinks $links, private ReviewInvitePreference $preference, private ConsentGate $gate, private HandledEvents $handled) {}
 
     public function handle(string $eventId, array $payload): void
     {
@@ -38,14 +39,14 @@ final readonly class InstallationCompletedHandler implements OutboxHandler
 
         $marker = 'notified:'.$eventId;
 
-        if (! cache()->add($marker, true, now()->addDays(config()->integer('notification_limits.event_marker_days')))) {
+        if (! $this->handled->claim($marker)) {
             return;
         }
 
         try {
             Mail::to($email)->send(MessageKey::tag(new InstallationCompletedMail($appointment, $this->satisfactionLink($appointment, $email)), MessageKey::of('installation_completed', 'appointment', $appointment->public_id, '1', 'mail')));
         } catch (Throwable $exception) {
-            cache()->forget($marker);
+            $this->handled->release($marker);
 
             throw $exception;
         }

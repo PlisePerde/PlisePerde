@@ -51,7 +51,7 @@ return new class extends Migration
         CheckedTable::create('promotion_translations', function (Blueprint $table): void {
             $table->id();
             $table->unsignedBigInteger('promotion_id');
-            $table->string('locale', 10)->collation('utf8mb4_0900_bin');
+            $table->string('locale', 10)->collation(DB::getDriverName() === 'mysql' ? 'utf8mb4_0900_bin' : 'utf8mb4_bin');
             $table->string('title', 150);
             $table->datetimes();
 
@@ -63,7 +63,7 @@ return new class extends Migration
         CheckedTable::create('promotion_amounts', function (Blueprint $table): void {
             $table->id();
             $table->unsignedBigInteger('promotion_id');
-            $table->char('currency_code', 3)->collation('utf8mb4_0900_bin');
+            $table->char('currency_code', 3)->collation(DB::getDriverName() === 'mysql' ? 'utf8mb4_0900_bin' : 'utf8mb4_bin');
             $table->bigInteger('amount_minor')->nullable();
             $table->bigInteger('min_subtotal_minor')->nullable();
             $table->bigInteger('max_subtotal_minor')->nullable();
@@ -126,7 +126,9 @@ return new class extends Migration
             return;
         }
 
-        foreach (self::CHECKS + [self::CARRIERS_CHECK => 'free_shipping_carriers IS NULL OR JSON_STORAGE_SIZE(free_shipping_carriers) <= '.self::CARRIERS_BYTES] as $name => $expression) {
+        $carriersSize = DB::getDriverName() === 'mysql' ? 'JSON_STORAGE_SIZE(free_shipping_carriers)' : 'LENGTH(free_shipping_carriers)';
+
+        foreach (self::CHECKS + [self::CARRIERS_CHECK => 'free_shipping_carriers IS NULL OR '.$carriersSize.' <= '.self::CARRIERS_BYTES] as $name => $expression) {
             DB::statement("ALTER TABLE promotions ADD CONSTRAINT {$name} CHECK ({$expression})");
         }
     }

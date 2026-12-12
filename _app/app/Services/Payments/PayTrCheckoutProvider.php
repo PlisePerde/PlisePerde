@@ -109,7 +109,7 @@ final readonly class PayTrCheckoutProvider implements HostedCheckoutProvider
     /**
      * Status inquiry (dev.paytr.com/durum-sorgu): POST merchant_id, merchant_oid and paytr_token =
      * base64(HMAC-SHA256(merchant_id + merchant_oid + salt, key)). Only a successful payment is a result; any other answer
-     * (not paid, unknown order, refused request) leaves the attempt unresolved.
+     * (not paid, unknown order, refused request) leaves the attempt unresolved; a server error throws, so it is never counted as "not found".
      */
     public function lookup(string $conversationKey): ?CallbackOutcome
     {
@@ -120,6 +120,11 @@ final readonly class PayTrCheckoutProvider implements HostedCheckoutProvider
             'merchant_id' => $merchantId, 'merchant_oid' => $conversationKey, 'paytr_token' => $this->sign($merchantId.$conversationKey),
         ]);
         $total = $response->json('payment_total');
+
+        // A server error is "could not ask", not "no such payment": the reconciler keeps the attempt open and asks again.
+        if ($response->serverError()) {
+            throw ProviderException::lookupUnavailable($this->code(), $response->status());
+        }
 
         if (! $response->successful() || $response->json('status') !== 'success' || ! is_numeric($total)) {
             return null;

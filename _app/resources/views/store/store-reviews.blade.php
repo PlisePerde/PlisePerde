@@ -1,4 +1,4 @@
-<x-store.layout :title="$title" :description="$summary" :canonical="$canonical" :alternates="$alternates" store-page="store.reviews" page-type="store-reviews" :json-ld="$jsonLd">
+<x-store.layout :title="$title" :description="$summary" :seo="$seo" :canonical="$canonical" :alternates="$alternates" store-page="store.reviews" :markdown-url="$markdownUrl" page-type="store-reviews" :json-ld="$jsonLd">
     <x-slot:header>
         <x-store.header :alternates="$alternates" />
     </x-slot:header>

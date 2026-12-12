@@ -148,6 +148,13 @@ return [
             'handler' => NullHandler::class,
         ],
 
+        // The channel of a test run (phpunit.xml): the word "null" in an environment value reads as no value, so it has its own name.
+        'discard' => [
+            'driver' => 'monolog',
+            'handler' => NullHandler::class,
+            'tap' => [ApplyLogMasking::class],
+        ],
+
         'emergency' => [
             'path' => storage_path('logs/laravel.log'),
         ],

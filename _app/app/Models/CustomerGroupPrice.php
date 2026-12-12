@@ -10,20 +10,18 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 
 /**
- * One group price list row: the base price of a product (or one variant) for a customer group, either a strategy price in
- * kuruş or the matrix the group uses (B2B-06).
+ * One group price list row: the base price of a product (or one variant) for a customer group, a strategy price in kuruş (B2B-06).
  *
  * @property int $id
  * @property int $customer_group_id
  * @property int $product_id
  * @property int|null $product_variant_id
- * @property int|null $price_minor
- * @property int|null $price_matrix_id
+ * @property int $price_minor
  * @property string $scope_key
  * @property Carbon|null $valid_from
  * @property Carbon|null $valid_until
  */
-#[Fillable(['customer_group_id', 'product_id', 'product_variant_id', 'price_minor', 'price_matrix_id', 'scope_key', 'valid_from', 'valid_until'])]
+#[Fillable(['customer_group_id', 'product_id', 'product_variant_id', 'price_minor', 'scope_key', 'valid_from', 'valid_until'])]
 final class CustomerGroupPrice extends Model
 {
     protected function casts(): array

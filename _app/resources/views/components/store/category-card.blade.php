@@ -18,7 +18,7 @@
                         {{-- Where a pointer exists the text is folded away and slides up under the name on hover or focus, pushing the name up; touch screens always show it. --}}
                         <span class="grid grid-rows-[1fr] [@media(hover:hover)]:grid-rows-[0fr] [@media(hover:hover)]:group-hover:grid-rows-[1fr] [@media(hover:hover)]:group-focus-within:grid-rows-[1fr] motion-safe:transition-[grid-template-rows] motion-safe:duration-300">
                             <span class="min-h-0 overflow-hidden">
-                                <span class="type-caption line-clamp-3 block pt-title-desc-tight text-text-inverse/85 [@media(hover:hover)]:translate-y-2 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:translate-y-0 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-focus-within:translate-y-0 [@media(hover:hover)]:group-focus-within:opacity-100 motion-safe:transition motion-safe:duration-300">{{ $description }}</span>
+                                <span class="type-caption line-clamp-3 pt-title-desc-tight text-text-inverse/85 [@media(hover:hover)]:translate-y-2 [@media(hover:hover)]:opacity-0 [@media(hover:hover)]:group-hover:translate-y-0 [@media(hover:hover)]:group-hover:opacity-100 [@media(hover:hover)]:group-focus-within:translate-y-0 [@media(hover:hover)]:group-focus-within:opacity-100 motion-safe:transition motion-safe:duration-300">{{ $description }}</span>
                             </span>
                         </span>
                     @endif

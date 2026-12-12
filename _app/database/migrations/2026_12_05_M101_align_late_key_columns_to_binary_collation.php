@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use App\Services\Database\ColumnDefault;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Support\Facades\DB;
 
@@ -34,7 +35,7 @@ return new class extends Migration
 
     private function align(string $collation): void
     {
-        if (DB::getDriverName() !== 'mysql') {
+        if (! in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
             return;
         }
 
@@ -67,9 +68,7 @@ return new class extends Migration
 
         $definition = "MODIFY `{$column}` {$row->type} CHARACTER SET utf8mb4 COLLATE {$collation} ".($row->nullable === 'YES' ? 'NULL' : 'NOT NULL');
 
-        if ($row->fallback !== null) {
-            $definition .= ' DEFAULT '.DB::connection()->getPdo()->quote((string) $row->fallback);
-        }
+        $definition .= ColumnDefault::clause($row->fallback === null ? null : (string) $row->fallback);
 
         return $definition;
     }

@@ -38,7 +38,7 @@ final class ReviewInfolist
             FormLayout::card(__('form_layout.cards.texts'), [
                 TextEntry::make('title')->label(__('panel_columns.review_title'))->placeholder('—')->columnSpanFull(),
                 TextEntry::make('body')->label(__('admin.reviews.body'))->placeholder('—')->columnSpanFull()->columnSpanFull(),
-                ImageEntry::make('photo_ids')->label(__('panel_columns.review_photos'))->columnSpanFull()->square()->imageHeight(160)
+                ImageEntry::make('photo_files')->label(__('panel_columns.review_photos'))->columnSpanFull()->square()->imageHeight(160)
                     ->getStateUsing(static fn (Review $record): array => ReviewPhotoUrls::of($record))
                     ->url(static fn (?string $state): ?string => $state, shouldOpenInNewTab: true)
                     ->placeholder('—')->columnSpanFull(),

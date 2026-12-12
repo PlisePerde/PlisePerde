@@ -5,8 +5,8 @@
    "title": "Plise Perde vs Stor Perde",
    "slug": "plise-perde-vs-stor-perde",
    "summary": "Stor perde ruloya sarılan en klasik sistem. Plise perde ise katlanarak toplanır ve ölçüye özel. Estetik, montaj ve kullanım farklarını karşılaştırın.",
-   "meta_title": "Plise Perde vs Stor Perde: Hangisi İyi? Fiyat, Fark",
-   "meta_description": "Plise perde ve stor perde karşılaştırması: montaj şekli, görünüm, karartma, ömür ve fiyat farkları. Hangi pencerede hangisini seçmelisiniz?",
+   "meta_title": "Plise Perde vs Stor Perde: Hangisi İyi? Fiyat",
+   "meta_description": "Plise Perde vs Stor Perde: montaj şekli, görünüm, karartma, ömür ve fiyat farkları. Hangi pencerede hangisini seçmelisiniz? Karşılaştırmayı inceleyin.",
    "blocks": [
     {
      "type": "table",
@@ -194,8 +194,8 @@
    "title": "Pleated Blind vs Roller Blind",
    "slug": "pleated-blind-vs-roller-blind",
    "summary": "Roller blind is the most classic system wound on a roll. Pleated blind gathers by folding and is custom-size. Compare aesthetic, mounting and usage differences.",
-   "meta_title": "Pleated Blind vs Roller Blind: Which Is Better? Price, Differences",
-   "meta_description": "Pleated blind and roller blind comparison: mounting style, appearance, blackout, lifespan and price differences. Which should you choose for which window?",
+   "meta_title": "Pleated Blind vs Roller Blind: Which Is Better?",
+   "meta_description": "Pleated Blind vs Roller Blind: mounting style, appearance, blackout, lifespan and price differences. Find out which blind to choose for which window.",
    "blocks": [
     {
      "type": "table",
@@ -383,8 +383,8 @@
    "title": "Plissee vs. Rollo",
    "slug": "plissee-vs-rollo",
    "summary": "Rollo ist das klassische System auf Rolle. Plissee sammelt sich faltend und ist maßgefertigt. Ästhetik-, Montage- und Nutzungsunterschiede vergleichen.",
-   "meta_title": "Plissee vs. Rollo: Welcher ist besser? Preis, Unterschiede",
-   "meta_description": "Plissee- und Rollo-Vergleich: Montagestil, Aussehen, Blackout, Lebensdauer und Preisunterschiede. Welches für welches Fenster wählen?",
+   "meta_title": "Plissee vs. Rollo: Welches ist besser?",
+   "meta_description": "Plissee vs. Rollo: Montageart, Optik, Verdunklung, Lebensdauer und Preisunterschiede. Erfahren Sie, welches System für welches Fenster am besten passt.",
    "blocks": [
     {
      "type": "table",
@@ -440,11 +440,11 @@
     {
      "type": "heading",
      "level": 2,
-     "text": "Die Grundstruktur der beiden Plissees"
+     "text": "Die Grundstruktur der beiden Systeme"
     },
     {
      "type": "paragraph",
-     "text": "<p>Der Rollo ist das gängigste Plissee-System, das den Stoff auf eine Rolle oben aufwickelt. Mit seinem einfachen Mechanismus und seiner wirtschaftlichen Struktur ist er das meistverkaufte Plissee in der Türkei. Das Plissee dagegen sammelt sich vertikal, indem sich der Stoff wie eine Ziehharmonika faltet. Es braucht keine Rolle.</p>"
+     "text": "<p>Der Rollo ist das gängigste Rollosystem, das den Stoff auf eine Rolle oben aufwickelt. Mit seinem einfachen Mechanismus und seiner wirtschaftlichen Struktur ist er das meistverkaufte Rollo in der Türkei. Das Plissee dagegen sammelt sich vertikal, indem sich der Stoff wie eine Ziehharmonika faltet. Es braucht keine Rolle.</p>"
     },
     {
      "type": "paragraph",
@@ -554,7 +554,7 @@
       },
       {
        "question": "Öffnet der Rollo das Glas vollständig?",
-       "answer": "<p>Ja, wenn sich der Rollo vollständig auf die Rolle aufwickelt, ist das Glas frei. Die gefaltete Form des Plissees ist jedoch so kompakt, dass der Unterschied in den meisten Fällen kaum spürbar ist; moreover kann das Plissee an jedem Teil des Glases anhalten.</p>"
+       "answer": "<p>Ja, wenn sich der Rollo vollständig auf die Rolle aufwickelt, ist das Glas frei. Die gefaltete Form des Plissees ist jedoch so kompakt, dass der Unterschied in den meisten Fällen kaum spürbar ist; außerdem kann das Plissee an jedem Teil des Glases anhalten.</p>"
       },
       {
        "question": "Ist das Plissee so leicht zu reinigen wie der Rollo?",
@@ -572,8 +572,8 @@
    "title": "Store plissé vs Store enrouleur",
    "slug": "store-plisse-vs-store-enrouleur",
    "summary": "Le store enrouleur est le système classique enroulé sur rouleau. Le store plissé se ramasse en se plissant et est sur mesure. Comparez les différences esthétique, pose et usage.",
-   "meta_title": "Store plissé vs Store enrouleur : Lequel est mieux ? Prix, Différences",
-   "meta_description": "Comparaison store plissé et enrouleur : style de pose, apparence, occultation, durée de vie et différences de prix. Lequel choisir pour quelle fenêtre ?",
+   "meta_title": "Store plissé vs Store enrouleur : lequel choisir ?",
+   "meta_description": "Store plissé vs Store enrouleur : style de pose, apparence, occultation, durée de vie et prix. Découvrez quel store choisir pour quelle fenêtre.",
    "blocks": [
     {
      "type": "table",
@@ -761,8 +761,8 @@
    "title": "Plisségordijn vs. Rolgordijn",
    "slug": "plissegordijn-vs-rolgordijn",
    "summary": "Rolgordijn is het klassieke systeem op rol. Plissé verzamelt vouwend en is maatwerk. Vergelijk esthetiek-, montage- en gebruiksverschillen.",
-   "meta_title": "Plissé vs. Rolgordijn: Welke is beter? Prijs, Verschillen",
-   "meta_description": "Plissé- en rolgordijn-vergelijking: montagestijl, uiterlijk, blackout, levensduur en prijsverschillen. Welke kiezen voor welk raam?",
+   "meta_title": "Plisségordijn vs. Rolgordijn: welke kiezen?",
+   "meta_description": "Plisségordijn vs. Rolgordijn: montagestijl, uiterlijk, verduistering, levensduur en prijsverschillen. Ontdek welk gordijn het best bij welk raam past.",
    "blocks": [
     {
      "type": "table",
@@ -932,7 +932,7 @@
       },
       {
        "question": "Opent het rolgordijn het glas volledig?",
-       "answer": "<p>Ja, wanneer het rolgordijn zich volledig op de rol opwindt, is het glas vrij. De gevouwen vorm van het plissé-gordijn is echter zo compact dat het verschil in de meeste gevallen nauwelijks wordt gevoeld; moreover kan het plissé op elk deel van het glas stoppen.</p>"
+       "answer": "<p>Ja, wanneer het rolgordijn zich volledig op de rol opwindt, is het glas vrij. De gevouwen vorm van het plissé-gordijn is echter zo compact dat het verschil in de meeste gevallen nauwelijks wordt gevoeld; bovendien kan het plissé op elk deel van het glas stoppen.</p>"
       },
       {
        "question": "Is het plissé-gordijn zo eenvoudig te reinigen als het rolgordijn?",

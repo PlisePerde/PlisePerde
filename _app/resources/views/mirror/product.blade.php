@@ -1,5 +1,9 @@
 # {!! $name !!}
 
+@if ($tagline !== null)
+**{!! $tagline !!}**
+
+@endif
 @if ($intro !== null)
 > {!! $intro !!}@if ($vatLabel !== null) ({!! $vatLabel !!})@endif
 
@@ -43,7 +47,7 @@
 @endforeach
 
 @endif
-@if ($assurances !== [] || $delivery !== null)
+@if ($assurances !== [] || $delivery !== null || $policyLinks !== [])
 ## {!! __('mirror_rich.assurances') !!}
 
 @foreach ($assurances as $item)
@@ -52,6 +56,9 @@
 @if ($delivery !== null)
 - {!! __('mirror_rich.delivery') !!}: {!! $delivery !!}
 @endif
+@foreach ($policyLinks as $link)
+- [{!! $link['label'] !!}]({!! $link['url'] !!})
+@endforeach
 
 @endif
 @if ($safety !== [])
@@ -62,6 +69,12 @@
 @endforeach
 
 @endif
+@if ($limitations !== null)
+## {!! __('wizard_details.limitations_title') !!}
+
+{!! $limitations !!}
+
+@endif
 @if ($certificates !== [])
 ## {!! __('mirror_rich.certificates') !!}
 
@@ -69,6 +82,32 @@
 - {!! $name !!}
 @endforeach
 
+@endif
+@if ($reviews !== [])
+## {!! __('store.reviews.title') !!}
+
+@foreach ($reviews as $review)
+### {!! $review['title'] ?? $review['rating'].'/5' !!}
+
+{!! $review['rating'] !!}/5 · {!! $review['author'] !!} · {!! $review['date'] !!}
+
+@if ($review['edited'])
+_{!! __('reviews.edited_for_privacy') !!}_
+
+@endif
+@if ($review['body'] !== null)
+{!! $review['body'] !!}
+
+@endif
+@foreach ($review['photos'] as $photo)
+![{!! $photo['alt'] !!}]({!! $photo['url'] !!})
+
+@endforeach
+@if ($review['reply'] !== null)
+{!! $answerer !!}: {!! $review['reply'] !!}
+
+@endif
+@endforeach
 @endif
 @include('mirror.partials.faq')
 @if ($questions !== [])
@@ -87,5 +126,14 @@ _{!! __('reviews.edited_for_privacy') !!}_
 @endforeach
 @endif
 
+@if ($similar !== [])
+
+## {!! __('store.specs.similar') !!}
+
+@foreach ($similar as $item)
+- [{!! $item['name'] !!}]({!! $item['url'] !!})
+@endforeach
+
+@endif
 @include('mirror.partials.related')
 @include('mirror.partials.contact')

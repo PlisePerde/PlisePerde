@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'section' => 'Liens associés',
-    'hint' => 'Au maximum trois pages associées sont affichées en bas de la page. En mode automatique, le titre, le résumé et le texte de la page déterminent les liens ; en mode manuel, vous les choisissez ; en mode désactivé, aucun lien n\'est affiché.',
+    'hint' => 'Au maximum trois pages associées sont affichées en bas de la page. En mode automatique, le titre, le résumé et le texte de la page déterminent les liens ; en mode manuel, vous les choisissez ; en mode désactivé, aucun lien n’est affiché.',
     'mode' => 'Mode',
     'mode_auto' => 'Automatique',
     'mode_manual' => 'Manuel',

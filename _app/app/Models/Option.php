@@ -44,6 +44,9 @@ final class Option extends Model implements HasMedia, Translatable
 {
     use RecordsAudit;
 
+    /** A value shows one swatch and one measuring drawing; the library picker keeps only the newest one. */
+    public const int SINGLE_PICTURE = 1;
+
     public const string AUDIT_LOG = 'content';
 
     /** @use HasFactory<OptionFactory> */

@@ -14,11 +14,12 @@ use App\Filament\Resources\OptionGroups\OptionSurchargeText;
 use App\Filament\Schemas\ColourSelect;
 use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
+use App\Filament\Schemas\LibraryGallery;
 use App\Filament\Schemas\MinorUnitInput;
-use App\Filament\Schemas\PublicImageUpload;
 use App\Filament\Schemas\RichTextField;
 use App\Filament\Schemas\TranslationTabs;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
+use App\Models\Media;
 use App\Models\Option;
 use App\Models\OptionGroup;
 use App\Models\Product;
@@ -26,6 +27,7 @@ use App\Services\Catalog\CatalogImpact;
 use App\Services\Catalog\Colours\ColourAssignments;
 use App\Services\Catalog\OptionWriter;
 use App\Services\Localization\Locales;
+use App\Services\Media\ReadableFolders;
 use App\Services\Media\SeoFileName;
 use App\Services\Pricing\NegativeSurchargeGuard;
 use App\Services\Pricing\PriceEntry;
@@ -111,14 +113,15 @@ final class OptionsRelationManager extends RelationManager
             ]),
             FormLayout::card(__('form_layout.cards.images'), [
                 SpatieMediaLibraryFileUpload::make('certificate')->label(__('wizard_details.certificate'))->helperText(__('wizard_details.certificate_hint'))->collection(Option::CERTIFICATE_COLLECTION)
+                    ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get, ?Option $record): string => app(ReadableFolders::class)->freeName(Option::class, Option::CERTIFICATE_COLLECTION, app(SeoFileName::class)->make((string) ($get('translations.'.app(Locales::class)->default()->code.'.name') ?: $get('value_key')), 'pdf'), $record?->getFirstMedia(Option::CERTIFICATE_COLLECTION)?->getKey()))
                     ->disk(config()->string('media-library.disk_name'))->acceptedFileTypes(['application/pdf'])->maxSize(app(SecuritySettings::class)->uploadFieldLimitKilobytes())->columnSpanFull(),
-                PublicImageUpload::apply(SpatieMediaLibraryFileUpload::make('swatch')->label(__('option_swatch.image'))->helperText(__('option_swatch.image_hint'))->collection(Option::SWATCH_COLLECTION))->columnSpanFull()
-                                // The stored name says which value the picture shows, never the camera's name (ICR-39).
-                    ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get): string => app(SeoFileName::class)->make((string) ($get('value_key') ?: $get('translations.'.app(Locales::class)->default()->code.'.name')), $file->guessExtension() ?? 'webp')),
-                PublicImageUpload::apply(SpatieMediaLibraryFileUpload::make('scenes')->label(__('wizard_details.scenes'))->helperText(__('wizard_details.scenes_hint'))->collection(Option::SCENE_COLLECTION)->multiple()->reorderable()->maxFiles(config()->integer('uploads.option_scene_max_files')))->columnSpanFull()
-                    ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get): string => app(SeoFileName::class)->make($get('value_key') ?: $get('translations.'.app(Locales::class)->default()->code.'.name').'-'.bin2hex(random_bytes(3)), $file->guessExtension() ?? 'webp')),
-                PublicImageUpload::apply(SpatieMediaLibraryFileUpload::make('measure_drawing')->label(__('wizard_details.measure_drawing'))->helperText(__('wizard_details.measure_drawing_hint'))->collection(Option::MEASURE_DRAWING_COLLECTION))->columnSpanFull()
-                    ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get): string => app(SeoFileName::class)->make('olcu-'.($get('value_key') ?: $get('translations.'.app(Locales::class)->default()->code.'.name')), $file->guessExtension() ?? 'webp')),
+                LibraryGallery::make('swatch')->label(__('option_swatch.image'))->helperText(__('option_swatch.image_hint'))->collection(Option::SWATCH_COLLECTION)->maxFiles(Option::SINGLE_PICTURE)->columnSpanFull()
+                    // The stored name says which value the picture shows, never the camera's name (ICR-39).
+                    ->fileNameUsing(static fn (Media $source, Get $get): string => app(SeoFileName::class)->make((string) ($get('value_key') ?: $get('translations.'.app(Locales::class)->default()->code.'.name')), pathinfo($source->file_name, PATHINFO_EXTENSION) ?: 'webp')),
+                LibraryGallery::make('scenes')->label(__('wizard_details.scenes'))->helperText(__('wizard_details.scenes_hint'))->collection(Option::SCENE_COLLECTION)->maxFiles(config()->integer('uploads.option_scene_max_files'))->columnSpanFull()
+                    ->fileNameUsing(static fn (Media $source, Get $get): string => app(SeoFileName::class)->make(($get('value_key') ?: $get('translations.'.app(Locales::class)->default()->code.'.name')).'-'.bin2hex(random_bytes(3)), pathinfo($source->file_name, PATHINFO_EXTENSION) ?: 'webp')),
+                LibraryGallery::make('measure_drawing')->label(__('wizard_details.measure_drawing'))->helperText(__('wizard_details.measure_drawing_hint'))->collection(Option::MEASURE_DRAWING_COLLECTION)->maxFiles(Option::SINGLE_PICTURE)->columnSpanFull()
+                    ->fileNameUsing(static fn (Media $source, Get $get): string => app(SeoFileName::class)->make('olcu-'.($get('value_key') ?: $get('translations.'.app(Locales::class)->default()->code.'.name')), pathinfo($source->file_name, PATHINFO_EXTENSION) ?: 'webp')),
             ]),
             TranslationTabs::card(static fn (string $prefix): array => [
                 TextInput::make($prefix.'.name')->label(__('admin.catalog.name'))->maxLength(100),
@@ -127,6 +130,7 @@ final class OptionsRelationManager extends RelationManager
                 TextInput::make($prefix.'.composition')->label(__('wizard_details.composition'))->maxLength(500),
                 RichTextField::make($prefix.'.care_text')->label(__('wizard_details.care_text'))->maxLength(1000),
                 RichTextField::make($prefix.'.measuring_text')->label(__('wizard_details.measuring_text'))->helperText(__('wizard_details.measuring_text_hint'))->maxLength(2000),
+                TextInput::make($prefix.'.tooltip')->label(__('wizard_details.tooltip'))->helperText(__('wizard_details.tooltip_hint'))->maxLength(200),
                 TextInput::make($prefix.'.clearance_label')->label(__('wizard_details.clearance_label'))->helperText(__('wizard_details.clearance_label_hint'))->maxLength(200),
             ], requiresMainName: true),
         ]);
@@ -176,9 +180,11 @@ final class OptionsRelationManager extends RelationManager
     private function setActive(string $name, bool $active): BulkAction
     {
         return BulkAction::make($name)->label(__('order_ops.imports.'.$name))->requiresConfirmation()->deselectRecordsAfterCompletion()
+            ->visible(static fn (): bool => (bool) Auth::user()?->can('Update:Option'))
             ->action(static function (Collection $records) use ($active): void {
+                // Authorize every record before the first write, so a refusal never leaves a half-applied change.
+                abort_if($records->contains(static fn (Model $record): bool => ! Auth::user()?->can('update', $record)), 403);
                 $records->each(static function (Model $record) use ($active): void {
-                    abort_unless((bool) Auth::user()?->can('update', $record), 403);
                     assert($record instanceof Option);
                     $record->update(['is_active' => $active]);
                 });

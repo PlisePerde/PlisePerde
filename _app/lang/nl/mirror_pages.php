@@ -44,7 +44,7 @@ return [
     'form_page_text' => 'Het formulier kunt u alleen op de webpagina invullen: :url',
     'other_brands' => 'Andere merken',
     'sitemap_note' => 'Elke link gaat naar de Markdown-spiegel van de pagina als die bestaat, anders naar de webpagina.',
-    'page_count' => "Aantal pagina's",
+    'page_count' => 'Aantal pagina’s',
     'utility_actions' => 'Wat u hier kunt doen',
     'utility_note' => 'Deze pagina is gesloten voor zoekmachines en bevat bezoekergebonden informatie; deze spiegel beschrijft alleen het doel en toont geen persoonsgegevens.',
     'utility_related' => 'Gerelateerde pagina’s',

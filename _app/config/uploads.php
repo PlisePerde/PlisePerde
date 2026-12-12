@@ -40,6 +40,18 @@ return [
     /** Most photos a production quality check or an installation task upload may carry. */
     'work_photo_max_files' => 10,
 
+    /**
+     * The video of a product (ADR-0797): a YouTube link or a file of the shop's own. Only these hosts are read as YouTube addresses;
+     * the player and the cover picture come from the two hosts below, which the storefront Content-Security-Policy lets through.
+     */
+    'product_video' => [
+        'directory' => 'products/videos',
+        'mimes' => ['video/mp4', 'video/webm'],
+        'link_hosts' => ['youtube.com', 'www.youtube.com', 'm.youtube.com', 'youtu.be', 'www.youtube-nocookie.com'],
+        'embed_host' => 'www.youtube-nocookie.com',
+        'cover_host' => 'i.ytimg.com',
+    ],
+
     /** Largest video a page block may carry, in kilobytes; the web server's own upload limit applies as well. */
     'content_video_max_kilobytes' => 102400,
 
@@ -79,6 +91,9 @@ return [
 
     /** The media screen folder the home page slider pictures are uploaded into (spec 091); it is made on the first upload. */
     'slider_library_folder' => 'Slider',
+
+    /** The media folder the certificate documents of option values are stored in, so their address reads /media/certificates/name.pdf. */
+    'certificate_folder' => 'certificates',
 
     /**
      * Pictures that sit in one readable folder on disk instead of a uuid folder (content-media.md, ADR-0731, ADR-0746, ADR-0749):

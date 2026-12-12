@@ -86,6 +86,8 @@ return [
         'warranty_text' => 'Op de producten zit garantie.',
         'returns_label' => 'Retourinformatie',
         'returns_text' => 'De retourvoorwaarden worden vóór de bestelling duidelijk vermeld.',
+        'own_production_label' => 'Eigen productie',
+        'own_production_text' => 'Wij maken de plissés zelf, zonder tussenhandelaar.',
         'made_to_measure_label' => 'Op maat gemaakt',
         'made_to_measure_text' => 'Elk plissé wordt gemaakt in de bestelde maat.',
     ],

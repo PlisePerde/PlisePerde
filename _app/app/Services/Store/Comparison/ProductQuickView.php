@@ -7,6 +7,7 @@ namespace App\Services\Store\Comparison;
 use App\Data\Media\ResponsiveImage;
 use App\Services\Pricing\MemberStartingPrice;
 use App\Services\Pricing\PriceDisplay;
+use App\Services\Store\ProductLeadTime;
 use App\Services\Store\ProductPageExtras;
 use App\Services\Store\ProductText;
 use App\ValueObjects\Money;
@@ -34,6 +35,7 @@ final readonly class ProductQuickView
         $member = $this->memberPrices->for($product);
         $choices = $this->extras->choices($product);
         $leadDays = $product->type->requiresDimensions() ? (int) $product->production_lead_days : 0;
+        $leadText = $leadDays > 0 ? app(ProductLeadTime::class)->text($product) : null;
 
         return [
             'name' => $card['name'],
@@ -46,7 +48,7 @@ final readonly class ProductQuickView
                 is_string($card['size'] ?? null) ? (string) __('seo.default_size', ['size' => $card['size']]) : null,
                 $member instanceof Money ? (string) __('store.cart.dealer_price') : null,
                 $this->prices->cardLabel($product->id),
-                $leadDays > 0 ? trans_choice('product_compare.lead_time', $leadDays, ['count' => $leadDays]) : null,
+                $leadText !== null ? trans_choice('product_compare.lead_time', $leadDays, ['count' => $leadText]) : null,
             ])),
             'summary' => $this->text->short($product, app()->getLocale()),
         ];

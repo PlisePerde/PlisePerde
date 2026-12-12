@@ -1,13 +1,27 @@
-@props(['gallery' => [], 'name'])
+@props(['gallery' => [], 'video' => null, 'name', 'badges' => [], 'topEnd' => null, 'topEndHint' => null])
 
 {{-- The pictures of the product (U-01) that give way to the pictures of a chosen value, e.g. the fabric (U-02). --}}
 <div x-data="{ pictures: [] }" x-on:product-option-pictures.window="pictures = $event.detail.pictures" {{ $attributes }}>
     <div x-show="pictures.length === 0">
-        @if ($gallery !== [])
-            <x-store.gallery :images="$gallery" :product-name="$name" />
+        @if ($gallery !== [] || $video !== null)
+            <x-store.gallery :images="$gallery" :video="$video" :product-name="$name" :badges="$badges" :top-end="$topEnd" :top-end-hint="$topEndHint" />
         @else
             <div class="blueprint-lg relative grid aspect-square place-items-center border border-border" aria-hidden="true">
                 <x-store.corner-marks />
+                @if ($badges !== [])
+                <ul role="list" class="pointer-events-none absolute inset-s-3 top-3 z-(--z-local) flex max-w-3/5 flex-wrap gap-2" data-media-badges>
+                    @foreach ($badges as $variant => $label)
+                        <li><x-store.badge :variant="$variant">{{ $label }}</x-store.badge></li>
+                    @endforeach
+                </ul>
+                @endif
+                @if ($topEnd !== null)
+                    <div class="absolute inset-e-3 top-3 z-(--z-local)" data-media-top-end>
+                        <x-store.tooltip id="media-top-end-tip" :text="$topEndHint" placement="bottom">
+                            <span tabindex="0" class="inline-flex"><x-store.badge variant="made-to-measure">{{ $topEnd }}</x-store.badge></span>
+                        </x-store.tooltip>
+                    </div>
+                @endif
                 <span class="type-data max-w-5/6 wrap-anywhere border border-border bg-surface px-3 py-1.5 text-center">{{ $name }}</span>
             </div>
         @endif

@@ -16,7 +16,7 @@
     </x-store.page-header>
 
     <div class="container-page min-w-0">
-        <x-store.toc target="#post-body" />
+        <x-store.toc target="#post-body" :headings="count($tocHeadings) >= 2 ? $tocHeadings : []" />
     </div>
 
     <article id="post-body" class="container-page section-space min-w-0">
@@ -24,7 +24,7 @@
         @if ($cover !== null)
             <img src="{{ $cover->url }}" srcset="{{ $cover->srcset }}" sizes="(min-width: 48rem) 48rem, 100vw" alt="{{ $cover->alt !== '' ? $cover->alt : $title }}" width="{{ $cover->width }}" height="{{ $cover->height }}" fetchpriority="high" decoding="async" class="aspect-[16/9] w-full object-cover">
         @endif
-            <x-store.content-blocks :blocks="$blocks" />
+            <x-store.content-blocks :blocks="$blocks" anchored />
         </div>
     </article>
 

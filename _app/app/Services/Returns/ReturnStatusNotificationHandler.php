@@ -12,6 +12,7 @@ use App\Services\Messaging\MessageKey;
 use App\Services\Notifications\MemberNews;
 use App\Services\Notifications\OrderSms;
 use App\Services\Notifications\TeamEventAlerts;
+use App\Services\Outbox\HandledEvents;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Mail;
 use Throwable;
@@ -23,7 +24,7 @@ use Throwable;
  */
 final readonly class ReturnStatusNotificationHandler implements OutboxHandler
 {
-    public function __construct(private TeamEventAlerts $teamAlerts, private ReturnHistory $history, private OrderSms $orderSms, private MemberNews $news) {}
+    public function __construct(private TeamEventAlerts $teamAlerts, private ReturnHistory $history, private OrderSms $orderSms, private MemberNews $news, private HandledEvents $handled) {}
 
     public function handle(string $eventId, array $payload): void
     {
@@ -37,7 +38,7 @@ final readonly class ReturnStatusNotificationHandler implements OutboxHandler
 
         $marker = 'notified:return:'.$eventId;
 
-        if (! cache()->add($marker, true, now()->addDays(config()->integer('notification_limits.event_marker_days')))) {
+        if (! $this->handled->claim($marker)) {
             return;
         }
 
@@ -65,7 +66,7 @@ final readonly class ReturnStatusNotificationHandler implements OutboxHandler
             }
         } catch (Throwable $exception) {
             // The relay retries a failed event; without this the retry would find the marker and nobody would be told.
-            cache()->forget($marker);
+            $this->handled->release($marker);
 
             throw $exception;
         }

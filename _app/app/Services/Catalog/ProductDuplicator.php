@@ -32,7 +32,7 @@ final readonly class ProductDuplicator
             $now = now();
             $row = (array) DB::table('products')->where('id', $source->id)->lockForUpdate()->first();
             unset($row['id']);
-            $id = DB::table('products')->insertGetId([...$row, 'public_id' => (string) Str::ulid(), 'status' => PublicationStatus::Draft->value, 'published_at' => null, 'archived_at' => null, 'default_price_matrix_id' => null, 'price_version' => 1, 'created_at' => $now, 'updated_at' => $now]);
+            $id = DB::table('products')->insertGetId([...$row, 'public_id' => (string) Str::ulid(), 'status' => PublicationStatus::Draft->value, 'published_at' => null, 'archived_at' => null, 'price_version' => 1, 'created_at' => $now, 'updated_at' => $now]);
 
             foreach (DB::table('product_translations')->where('product_id', $source->id)->get() as $translation) {
                 $values = (array) $translation;
@@ -46,10 +46,6 @@ final readonly class ProductDuplicator
                 foreach (DB::table($table)->where('product_id', $source->id)->get() as $link) {
                     $values = (array) $link;
                     unset($values['id']);
-
-                    if (array_key_exists('price_matrix_id', $values)) {
-                        $values['price_matrix_id'] = null;
-                    }
 
                     // The unique key of the main category names its product, so the copy gets its own.
                     if (($values['primary_key'] ?? null) !== null) {

@@ -2,7 +2,7 @@
     @if ($failure)
         <x-store.alert variant="danger">{{ $failure }}</x-store.alert>
     @endif
-    @if ($recipient === '')
+    @if (! $codeSent)
         <form wire:submit="requestCode" class="flex min-w-0 flex-col gap-field-gap" novalidate>
             <x-store.error-summary />
             <x-store.honeypot model="website" />

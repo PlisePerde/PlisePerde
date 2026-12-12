@@ -8,6 +8,7 @@ use App\Services\Pricing\PriceCalculatorQuote;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Pricing\WizardPriceLimiter;
 use Illuminate\Contracts\View\View;
+use Livewire\Attributes\Locked;
 use Livewire\Component;
 
 /**
@@ -23,12 +24,16 @@ final class PriceCalculator extends Component
 
     public string $heightCm = '';
 
+    #[Locked]
     public ?int $shownMinor = null;
 
+    #[Locked]
     public ?int $billedWidthMm = null;
 
+    #[Locked]
     public ?int $billedHeightMm = null;
 
+    #[Locked]
     public bool $invalid = false;
 
     public function calculate(PriceCalculatorQuote $calculator, WizardPriceLimiter $limiter): void

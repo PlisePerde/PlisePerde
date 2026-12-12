@@ -1,7 +1,12 @@
-@props(['title', 'description' => null, 'canonical' => null, 'robots' => 'index, follow', 'pageType' => 'page', 'alternates' => [], 'hideTabBar' => false, 'jsComponents' => null, 'seo' => null, 'markdownUrl' => null, 'jsonLd' => null, 'storePage' => null, 'article' => null, 'head' => null])
+@props(['title', 'description' => null, 'canonical' => null, 'robots' => 'index, follow', 'pageType' => 'page', 'alternates' => [], 'hideTabBar' => false, 'jsComponents' => null, 'seo' => null, 'markdownUrl' => null, 'jsonLd' => null, 'storePage' => null, 'article' => null, 'head' => null, 'keywords' => null])
 
 @php
     $general = app(\App\Settings\GeneralSettings::class);
+    // A page defined in code (contact, site map, appointment, dealer application) keeps its search texts in the admin panel like a fixed route.
+    if ($seo === null && in_array($storePage, \App\ValueObjects\SeoTarget::STORE_PAGES, true)) {
+        $seo = app(\App\Services\Seo\SeoMetaResolver::class)->resolve(\App\ValueObjects\SeoTarget::storePage($storePage), app()->getLocale(), $pageType, (string) $title, $description);
+    }
+
     $seoTitle = $seo?->title ?? app(\App\Services\Seo\SeoMetaResolver::class)->plainTitle((string) $title, $pageType, app()->getLocale());
     $description = $seo?->description ?? $description ?? app(\App\Services\Seo\SeoMetaResolver::class)->defaultDescription(app()->getLocale(), (string) $title);
     // The resolver composes the final robots value even for pages without SEO fields, so a non-indexable language is noindex everywhere (SEO-01, SEO-19).
@@ -21,6 +26,8 @@
     }
 
     $canonical = $seo?->canonicalOverride ?? $canonical;
+    // A page without SEO fields of its own still offers the shop-wide share picture, so a shared link is never picture-less (SEO-32).
+    $shareImage = $seo !== null || str_contains((string) $robots, 'noindex') ? $seo?->ogImage : app(\App\Services\Seo\ShareImageResolver::class)->resolve(null, null, app()->getLocale(), $seoTitle);
     $storeHead = app(\App\Services\Seo\StoreHead::class);
     $direction = $storeHead->direction(app()->getLocale());
     // The switcher links the counterparts; a noindex page prints no hreflang set (URL-41).
@@ -35,6 +42,9 @@
     <title>{{ $seoTitle }}</title>
     @if ($description !== null)
         <meta name="description" content="{{ $description }}">
+    @endif
+    @if ($keywords !== null && $keywords !== '')
+        <meta name="keywords" content="{{ $keywords }}">
     @endif
     <meta name="robots" content="{{ $robots }}">
     @if ($canonical !== null)
@@ -55,9 +65,9 @@
     @if (($seo?->ogDescription ?? $description) !== null)
         <meta property="og:description" content="{{ $seo?->ogDescription ?? $description }}">
     @endif
-    @if ($seo?->ogImage !== null)
-        <meta property="og:image" content="{{ $seo->ogImage->url }}">
-        <meta property="og:image:alt" content="{{ $seo->ogImage->alt }}">
+    @if ($shareImage !== null)
+        <meta property="og:image" content="{{ $shareImage->url }}">
+        <meta property="og:image:alt" content="{{ $shareImage->alt }}">
     @endif
     @if ($ogType === 'article' && $article !== null)
         @if ($article['published'] !== null)

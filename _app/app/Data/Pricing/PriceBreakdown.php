@@ -37,7 +37,6 @@ final readonly class PriceBreakdown
         public ?int $billedHeightMm = null,
         public bool $groupPriceListed = false,
         public ?int $enteredUnitMinor = null,
-        public ?int $matrixId = null,
     ) {}
 
     /**
@@ -98,7 +97,6 @@ final readonly class PriceBreakdown
             'billed_height_mm' => $this->billedHeightMm,
             'group_price_listed' => $this->groupPriceListed,
             'entered_unit_minor' => $this->enteredUnitMinor,
-            'matrix_id' => $this->matrixId,
         ];
     }
 }

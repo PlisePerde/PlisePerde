@@ -21,6 +21,8 @@ use Throwable;
  */
 final readonly class LibraryUpload
 {
+    private const string FINGERPRINT = 'content_sha256';
+
     public function __construct(private SeoFileName $names, private ImageUploadPolicy $policy, private AuditLogger $audit) {}
 
     /**
@@ -29,8 +31,6 @@ final readonly class LibraryUpload
      *
      * @throws MediaException when the real type, the pixel count or the name is not acceptable (ICR-36, ICR-39)
      */
-    private const string FINGERPRINT = 'content_sha256';
-
     public function store(UploadedFile|string $file, ?int $userId, ?int $folderId = null, ?string $locale = null, ?string $originalName = null, ?string $baseName = null): Media
     {
         $original = $originalName ?? ($file instanceof UploadedFile ? $file->getClientOriginalName() : basename($file));

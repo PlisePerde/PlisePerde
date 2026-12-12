@@ -25,19 +25,38 @@ final class WizardCatalog
      */
     public function steps(int $productId): array
     {
-        $links = ProductOptionGroup::query()->where('product_id', $productId)->whereIn('option_group_id', OptionGroup::query()->select('id')->where('is_active', true)->where('is_feature_only', false))->orderBy('sort_order')->orderBy('id')->with('group.translations')->get();
-        $options = app(OfferedOptions::class)->of($productId)->groupBy('option_group_id');
+        $links = ProductOptionGroup::query()->where('product_id', $productId)->whereIn('option_group_id', OptionGroup::query()->select('id')->where('is_active', true)->where('is_feature_only', false))->orderBy('sort_order')->orderBy('id')->get();
+        $offered = app(OfferedOptions::class)->of($productId);
+        $options = $offered->groupBy('option_group_id');
+        $groups = $this->groupsOf($links, $offered);
         $steps = [];
 
         foreach ($links as $link) {
-            if (! $link->group instanceof OptionGroup) {
+            $group = $groups->get($link->option_group_id);
+
+            if (! $group instanceof OptionGroup) {
                 continue;
             }
 
-            $steps[] = ['group' => $link->group, 'options' => array_values(($options->get($link->option_group_id) ?? collect())->all())];
+            $steps[] = ['group' => $group, 'options' => array_values(($options->get($link->option_group_id) ?? collect())->all())];
         }
 
         return $steps;
+    }
+
+    /**
+     * The groups of the links with their texts: the offered options already carry theirs, so only a group with no offered option is read.
+     *
+     * @param  Collection<int, ProductOptionGroup>  $links
+     * @param  Collection<int, Option>  $offered
+     * @return \Illuminate\Support\Collection<int, OptionGroup>
+     */
+    private function groupsOf(Collection $links, Collection $offered): \Illuminate\Support\Collection
+    {
+        $groups = $offered->pluck('group')->filter()->keyBy('id');
+        $missing = $links->pluck('option_group_id')->diff($groups->keys());
+
+        return $missing->isEmpty() ? $groups : $groups->union(OptionGroup::query()->with('translations')->whereIn('id', $missing)->get()->keyBy('id'));
     }
 
     /**

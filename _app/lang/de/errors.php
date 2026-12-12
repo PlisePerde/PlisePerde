@@ -23,6 +23,30 @@ return [
         'title' => 'Ihre Sitzung ist abgelaufen',
         'description' => 'Bitte laden Sie die Seite zu Ihrer Sicherheit neu und versuchen Sie es erneut.',
     ],
+    '400' => [
+        'title' => 'Ungültige Anfrage',
+        'description' => 'Wir konnten Ihre Anfrage nicht verstehen. Prüfen Sie die Adresse und versuchen Sie es erneut.',
+    ],
+    '405' => [
+        'title' => 'Diese Aktion ist nicht erlaubt',
+        'description' => 'Diese Adresse kann so nicht geöffnet werden. Sie können auf der Startseite weitermachen.',
+    ],
+    '408' => [
+        'title' => 'Zeitüberschreitung der Anfrage',
+        'description' => 'Ihre Anfrage konnte nicht rechtzeitig abgeschlossen werden. Bitte versuchen Sie es erneut.',
+    ],
+    '413' => [
+        'title' => 'Die gesendeten Daten sind zu groß',
+        'description' => 'Ihre Daten überschreiten die erlaubte Größe. Versuchen Sie es mit einer kleineren Datei erneut.',
+    ],
+    '414' => [
+        'title' => 'Die Adresse ist zu lang',
+        'description' => 'Die Adresse, die Sie öffnen wollten, ist zu lang. Versuchen Sie es mit einer kürzeren Adresse.',
+    ],
+    '422' => [
+        'title' => 'Die Anfrage konnte nicht abgeschlossen werden',
+        'description' => 'Wir konnten Ihre Angaben nicht verarbeiten. Prüfen Sie sie und versuchen Sie es erneut.',
+    ],
     '429' => [
         'title' => 'Zu viele Versuche',
         'description' => 'Bitte versuchen Sie es in :wait erneut.',

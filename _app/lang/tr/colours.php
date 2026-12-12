@@ -32,7 +32,7 @@ return [
         'taken' => 'Seçilen ürünlerden biri başka bir renk serisinde.',
     ],
     'product' => [
-        'colour' => 'Renk',
+        'colour' => 'Kumaş Rengi',
         'material' => 'Malzeme',
         'material_hint' => 'Yalnız gerçek malzeme bilgisini yazın. Boş bırakılırsa hiçbir yerde gösterilmez.',
         'gtin' => 'Barkod (GTIN)',

@@ -21,7 +21,7 @@ return new class extends Migration
             $table->unsignedBigInteger('order_id')->nullable()->after('provider');
             $table->index('order_id', 'ix_recon_findings_order');
 
-            if (DB::getDriverName() === 'mysql') {
+            if (in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
                 $table->foreign('order_id', 'fk_recon_findings_order')->references('id')->on('orders')->restrictOnDelete();
             }
         });
@@ -30,7 +30,7 @@ return new class extends Migration
     public function down(): void
     {
         Schema::table('reconciliation_findings', function (Blueprint $table): void {
-            if (DB::getDriverName() === 'mysql') {
+            if (in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
                 $table->dropForeign('fk_recon_findings_order');
             }
 

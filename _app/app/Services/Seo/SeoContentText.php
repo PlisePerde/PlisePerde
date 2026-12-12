@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Models\Category;
+use App\Models\LegalDocument;
 use App\Models\Media as LibraryMedia;
 use App\Models\Page;
 use App\Models\Post;
@@ -29,6 +30,10 @@ final readonly class SeoContentText
      */
     public function for(Model $model, string $locale): array
     {
+        if ($model instanceof LegalDocument) {
+            return $this->legal($model, $locale);
+        }
+
         $target = SeoTarget::of($model);
         $slug = Slug::query()->where($target->column, $target->value)->where('locale', $locale)->value('slug');
 
@@ -42,6 +47,10 @@ final readonly class SeoContentText
      */
     public function withSlug(Model $model, string $locale, ?string $slug): array
     {
+        if ($model instanceof LegalDocument) {
+            return $this->legal($model, $locale);
+        }
+
         if ($model instanceof Page || $model instanceof Post) {
             $translation = $model->translation($locale);
             $summary = $translation?->getAttribute($model instanceof Page ? 'summary' : 'excerpt');
@@ -58,6 +67,19 @@ final readonly class SeoContentText
 
         // The preview falls back like the page does: the short text first, then the long one (SEO-11).
         return ['title' => (string) $model->translated('name', $locale), 'description' => is_string($short) && trim($short) !== '' ? $short : $description, 'slug' => $slug, 'body' => RichText::plain($description), 'alts' => $model instanceof Product ? $this->alts($model, $locale) : []];
+    }
+
+    /**
+     * A legal text: its name, the description written for it and the address it has in this language.
+     *
+     * @return array{title: string, description: string|null, slug: string|null, body: string, alts: list<string>}
+     */
+    private function legal(LegalDocument $document, string $locale): array
+    {
+        $slug = config('legal.pages.'.$document->code_key.'.'.$locale);
+        $description = (string) __('store.legal.descriptions.'.$document->code_key, [], $locale);
+
+        return ['title' => (string) __('store.legal.documents.'.$document->code_key, [], $locale), 'description' => $description, 'slug' => is_string($slug) ? $slug : null, 'body' => $description, 'alts' => []];
     }
 
     /**

@@ -8,7 +8,7 @@
 @endphp
 
 {{-- The drawer the app bar's hamburger opens (mobile-pwa.md): every category, the content pages of the header menu, the language choice and the contact links. It stays outside the persisted bar so its links and active state follow the page. --}}
-<x-store.drawer name="shell-menu" :title="__('product_page.shell.menu')" side="left">
+<x-store.drawer name="shell-menu" :title="__('product_page.shell.menu')" side="left" :heading="false">
     @if ($menu !== [] || $extra !== [])
         <nav aria-label="{{ __('store.main_menu') }}">
             <ul role="list" class="flex flex-col">
@@ -18,7 +18,7 @@
                         <div @class(['flex min-w-0 items-center', 'pe-12' => ! empty($item['children'])])>
                             <x-store.link :href="$item['url']" :aria-current="($item['active'] ?? false) ? 'page' : null" class="tap type-body flex min-h-11 min-w-0 flex-1 items-center gap-3 break-words text-text-strong active:bg-surface-sunken">
                                 @if ($picture instanceof \App\Data\Media\ResponsiveImage)
-                                    <img src="{{ $picture->thumb }}" alt="" width="40" height="40" loading="lazy" decoding="async" class="size-10 shrink-0 border border-border object-cover">
+                                    <img src="{{ $picture->thumb }}" srcset="{{ $picture->srcset }}" sizes="40px" alt="" width="40" height="40" loading="lazy" decoding="async" class="size-10 shrink-0 border border-border object-cover">
                                 @elseif (is_string($item['image'] ?? null))
                                     <img src="{{ $item['image'] }}" alt="" width="40" height="40" loading="lazy" decoding="async" class="size-10 border border-border object-cover">
                                 @endif

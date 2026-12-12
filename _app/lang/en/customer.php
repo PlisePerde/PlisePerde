@@ -47,6 +47,7 @@ return [
     ],
     'security' => [
         'title' => 'Security',
+        'unknown_device' => 'Unknown device',
         'current_password' => 'Current password',
         'new_password' => 'New password',
         'new_password_confirmation' => 'Confirm new password',

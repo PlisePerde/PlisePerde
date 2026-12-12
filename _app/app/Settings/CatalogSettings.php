@@ -12,8 +12,6 @@ final class CatalogSettings extends Settings
 
     public int $dimension_input_decimals;
 
-    public bool $three_point_measurement_enabled;
-
     /** @var list<string> units offered next to centimetres: "mm", "in" (W-09) */
     public array $size_units;
 

@@ -23,6 +23,30 @@ return [
         'title' => 'Your Session Has Expired',
         'description' => 'For your security, refresh the page and try again.',
     ],
+    '400' => [
+        'title' => 'Invalid Request',
+        'description' => 'We could not understand your request. Check the address and try again.',
+    ],
+    '405' => [
+        'title' => 'This Action Is Not Allowed',
+        'description' => 'This address cannot be opened this way. You can continue from the home page.',
+    ],
+    '408' => [
+        'title' => 'The Request Timed Out',
+        'description' => 'Your request could not be completed in time. Please try again.',
+    ],
+    '413' => [
+        'title' => 'The Data Sent Is Too Large',
+        'description' => 'What you sent is larger than allowed. Try again with a smaller file.',
+    ],
+    '414' => [
+        'title' => 'The Address Is Too Long',
+        'description' => 'The address you tried to open is too long. Try again with a shorter one.',
+    ],
+    '422' => [
+        'title' => 'The Request Could Not Be Completed',
+        'description' => 'We could not process the details you sent. Check them and try again.',
+    ],
     '429' => [
         'title' => 'Too Many Attempts',
         'description' => 'Please try again in :wait.',

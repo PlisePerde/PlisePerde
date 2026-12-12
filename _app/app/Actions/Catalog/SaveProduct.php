@@ -21,7 +21,7 @@ use Illuminate\Support\Facades\DB;
 final readonly class SaveProduct
 {
     /** @var list<string> */
-    public const array TRANSLATED_FIELDS = ['name', 'short_description', 'description', 'safety_warning', 'limitations', 'material'];
+    public const array TRANSLATED_FIELDS = ['name', 'tagline', 'short_description', 'description', 'safety_warning', 'limitations', 'material'];
 
     /** @var array<string, string> */
     public const array FOLDED_FIELDS = ['name' => 'name_folded'];
@@ -29,14 +29,14 @@ final readonly class SaveProduct
     public function __construct(private TranslationWriter $translations, private ProductTags $tags, private PrimaryCategory $primaryCategory, private ColourAssignments $colours) {}
 
     /**
-     * @param  array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: list<string>, colour_ids?: list<int>, colour_series_id?: ?int}  $input
+     * @param  array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: list<string>|array<string, list<string>>, colour_ids?: list<int>, colour_series_id?: ?int}  $input
      */
     public function handle(Product $product, array $input): void
     {
         $this->translations->write($product, $input['translations'], self::TRANSLATED_FIELDS, self::FOLDED_FIELDS, true);
         $this->syncCategories($product, $input['category_ids'], $input['primary_category_id']);
         $this->savePackaging($product, $input['packaging']);
-        $this->tags->sync($product->id, $input['tags']);
+        $this->tags->syncAll($product->id, $input['tags']);
 
         // Callers that do not carry colours (imports, older code) leave them as they are.
         if (array_key_exists('colour_ids', $input)) {

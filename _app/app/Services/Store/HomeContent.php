@@ -16,7 +16,6 @@ use App\Services\Content\HomeSectionBlocks;
 use App\Services\Content\HomeSliderBlock;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\PublishedPosts;
-use App\Services\Pricing\ProductAvailability;
 use App\Services\Reviews\CustomerPhotos;
 use App\Services\Reviews\StoreReviewService;
 use App\Services\Social\InstagramFeed;
@@ -47,7 +46,6 @@ final readonly class HomeContent
         private SoldQuantities $sold,
         private CustomerPhotos $photos,
         private HomeSlides $slides,
-        private ProductAvailability $availability,
         private CategoryDescriptions $descriptions,
     ) {}
 
@@ -163,10 +161,10 @@ final readonly class HomeContent
         $tabs = [];
 
         foreach ($this->descriptions->attach($this->shownCategories($block), $locale) as $category) {
-            $products = Product::query()->where('status', PublicationStatus::Published)
+            $candidates = Product::query()->where('status', PublicationStatus::Published)
                 ->whereHas('categories', static fn (Builder $categories): Builder => $categories->where('public_id', $category['category']))
-                ->newestFirst()->limit($count * 4)->get()->filter(fn (Product $product): bool => $this->availability->isInStock($product))->all();
-            $cards = $this->arrivals->forProducts($products, $locale, $count);
+                ->newestFirst()->limit($count * 4)->get();
+            $cards = $this->arrivals->buyable($candidates, $locale, $count);
 
             $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'cards' => $cards];
         }
@@ -211,7 +209,7 @@ final readonly class HomeContent
                 $products = $query->inCatalogOrder()->limit($count * 4)->get()->all();
             } else {
                 // "Newest" offers only what can be bought now, as the ready home page always did.
-                $products = $query->newestFirst()->limit($count * 4)->get()->filter(fn (Product $product): bool => $this->availability->isInStock($product))->all();
+                return $this->arrivals->buyable($query->newestFirst()->limit($count * 4)->get(), $locale, $count);
             }
         }
 

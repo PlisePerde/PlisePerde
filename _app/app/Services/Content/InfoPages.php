@@ -30,7 +30,7 @@ final readonly class InfoPages
      * The Customer Reviews page as the reviews route draws it: its words in the language shown; null while the page is not seeded, not
      * published or not ready in the language.
      *
-     * @return array{title: string, summary: string|null, blocks: list<array<string, mixed>>, faq: list<array{question: string, answer: string}>}|null
+     * @return array{page: Page, title: string, summary: string|null, blocks: list<array<string, mixed>>, faq: list<array{question: string, answer: string}>}|null
      */
     public function reviewsContent(string $locale): ?array
     {
@@ -43,7 +43,7 @@ final readonly class InfoPages
 
         $blocks = (array) ($translation->content_blocks['blocks'] ?? []);
 
-        return ['title' => $translation->title, 'summary' => $translation->summary, 'blocks' => $this->blocks->fill($blocks, $locale), 'faq' => PageBlocks::faqItems(['blocks' => $blocks])];
+        return ['page' => $page, 'title' => $translation->title, 'summary' => $translation->summary, 'blocks' => $this->blocks->fill($blocks, $locale), 'faq' => PageBlocks::faqItems(['blocks' => $blocks])];
     }
 
     public function keyOf(Page $page): ?InfoPageKey

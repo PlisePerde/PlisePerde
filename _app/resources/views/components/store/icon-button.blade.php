@@ -1,4 +1,4 @@
-@props(['icon' => null, 'label', 'variant' => 'plain', 'href' => null, 'type' => 'button'])
+@props(['icon' => null, 'label', 'variant' => 'plain', 'href' => null, 'type' => 'button', 'tall' => false])
 
 @php
     // outline draws the 3:1 control edge; inverse sits on a dark surface, where a light hover would hide the white mark.
@@ -9,7 +9,7 @@
         // An unmarked press surface laid over a whole block, which is then the control.
         'cover' => 'focus-visible:-outline-offset-2',
     ];
-    $classes = 'tap inline-flex shrink-0 items-center justify-center '.($variant === 'cover' ? 'absolute inset-0 size-full ' : 'size-11 ').($looks[$variant] ?? $looks['plain']);
+    $classes = 'tap inline-flex shrink-0 items-center justify-center '.($variant === 'cover' ? 'absolute inset-0 size-full ' : ($tall ? 'h-16 w-5.5 ' : 'size-11 ')).($looks[$variant] ?? $looks['plain']);
 @endphp
 
 {{-- The one icon-only control (design-system.md §8.4): 44px target, the label is its accessible name. A control that swaps between two marks leaves icon out and puts both in the slot. --}}

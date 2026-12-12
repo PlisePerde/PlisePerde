@@ -6,6 +6,7 @@ namespace App\Livewire\Store;
 
 use App\Services\Favorites\FavoriteService;
 use App\Services\Store\NewArrivals;
+use App\Settings\AppearanceSettings;
 use Illuminate\Contracts\View\View;
 use Livewire\Attributes\Locked;
 use Livewire\Component;
@@ -49,8 +50,13 @@ final class SavedProducts extends Component
      */
     public function show(array $ids): void
     {
-        $this->ids = array_slice(array_values(array_unique(array_filter($ids, static fn (mixed $id): bool => is_string($id) && preg_match(self::PUBLIC_ID, $id) === 1))), 0, FavoriteService::LIMIT);
+        $this->ids = array_slice(array_values(array_unique(array_filter($ids, static fn (mixed $id): bool => is_string($id) && preg_match(self::PUBLIC_ID, $id) === 1))), 0, $this->limit());
         $this->loaded = true;
+    }
+
+    private function limit(): int
+    {
+        return $this->kind === 'recent' ? max(1, app(AppearanceSettings::class)->recently_viewed_count) : FavoriteService::LIMIT;
     }
 
     public function render(): View

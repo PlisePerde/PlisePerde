@@ -67,6 +67,42 @@ trait ShowsWizardSummary
     }
 
     /**
+     * What the shopper still has to fill in before the cart takes the size in the form: the width, the height and every required group
+     * without a value, in page order. Nothing is missing while only finished sizes wait and the form is empty. `target` is the id of the
+     * field, or the code of the group whose heading the page scrolls to.
+     *
+     * @return list<array{label: string, target: string}>
+     */
+    public function missingParts(): array
+    {
+        if ($this->lines !== [] && ! $this->currentMeasureHasInput()) {
+            return [];
+        }
+
+        $parts = [];
+
+        if ($this->madeToMeasure) {
+            $unit = $this->unit()->value;
+
+            if ($this->widthMm === null) {
+                $parts[] = ['label' => (string) __('store.wizard.width', ['unit' => $unit]), 'target' => 'widthInput'];
+            }
+
+            if ($this->heightMm === null) {
+                $parts[] = ['label' => (string) __('store.wizard.height', ['unit' => $unit]), 'target' => 'heightInput'];
+            }
+        }
+
+        foreach ($this->visibleGroups() as $step) {
+            if ($this->isRequiredGroup($step['group']) && $this->chosenName($step) === null) {
+                $parts[] = ['label' => $step['group']->translatedOrDefault('name', app()->getLocale()) ?? $step['group']->code_key, 'target' => $step['group']->code_key];
+            }
+        }
+
+        return $parts;
+    }
+
+    /**
      * @param  array{group: OptionGroup, options: list<Option>}  $step
      */
     public function chosenName(array $step): ?string

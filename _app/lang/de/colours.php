@@ -29,7 +29,7 @@ return [
         'taken' => 'Eines der gewählten Produkte gehört zu einer anderen Farbserie.',
     ],
     'product' => [
-        'colour' => 'Farbe',
+        'colour' => 'Stofffarbe',
         'material' => 'Material',
         'material_hint' => 'Tragen Sie nur das tatsächliche Material ein. Bleibt das Feld leer, wird nichts angezeigt.',
         'gtin' => 'Barcode (GTIN)',

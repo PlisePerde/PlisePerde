@@ -15,6 +15,22 @@
 {!! __('mirror_rich.about_text', ['brand' => $brand]) !!}@if ($serviceArea !== null) {!! $serviceArea !!}@endif
 
 
+@if ($campaign !== null)
+## {!! $campaign['title'] !!}
+
+@if ($campaign['eyebrow'] !== null)
+{!! $campaign['eyebrow'] !!}
+
+@endif
+@if ($campaign['body'] !== null)
+{!! $campaign['body'] !!}
+
+@endif
+@foreach ($campaign['buttons'] as $button)
+- [{!! $button['label'] !!}]({!! $button['url'] !!})
+@endforeach
+
+@endif
 ## {!! __('mirror_rich.how_to_order') !!}
 
 @foreach ($steps as $step)

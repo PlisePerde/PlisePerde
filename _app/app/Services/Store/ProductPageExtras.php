@@ -12,6 +12,7 @@ use App\Enums\VariantStatus;
 use App\Enums\WarrantyComponent;
 use App\Models\Option;
 use App\Models\Product;
+use App\Services\Cache\RequestMemo;
 use App\Services\Catalog\Colours\ProductColours;
 use App\Services\Catalog\DefaultVariant;
 use App\Services\Catalog\OfferedOptions;
@@ -99,11 +100,11 @@ final readonly class ProductPageExtras
         $badges = [];
 
         if ($product->type->isWithdrawalExempt()) {
-            $badges['made-to-measure'] = (string) __('product_page.badge.made_to_measure');
+            $badges['made-to-measure'] = app(ProductBadgeTexts::class)->madeToMeasure();
         }
 
         if ($product->published_at !== null && $product->published_at->greaterThan(now()->subDays(app(AppearanceSettings::class)->new_badge_days))) {
-            $badges['new'] = (string) __('product_page.badge.new');
+            $badges['new'] = app(ProductBadgeTexts::class)->new();
         }
 
         return $badges;
@@ -140,8 +141,10 @@ final readonly class ProductPageExtras
             $rows[(string) __('store.specs.height')] = $this->sizes->centimetreRange($minHeight, $maxHeight, app()->getLocale());
         }
 
-        if ($product->production_lead_days !== null && $product->production_lead_days > 0) {
-            $rows[(string) __('store.specs.lead')] = trans_choice('store.specs.days', $product->production_lead_days, ['count' => $product->production_lead_days]);
+        $lead = app(ProductLeadTime::class);
+
+        if ($lead->text($product) !== null) {
+            $rows[(string) __('store.specs.lead')] = trans_choice('store.specs.days', (int) $product->production_lead_days, ['count' => $lead->text($product)]);
         }
 
         $colours = $this->colours->names($this->colours->offered($product->id), $locale);
@@ -162,7 +165,7 @@ final readonly class ProductPageExtras
             $rows[(string) __('warranty_terms.label')] = $warranty;
         }
 
-        return [...$rows, ...$this->optionRows($product)];
+        return [...$rows, ...$this->optionRows($product), ...app(ProductLimitRows::class)->for($product, $locale)];
     }
 
     /**
@@ -256,24 +259,42 @@ final readonly class ProductPageExtras
      * options it offers (the longest one when several apply); empty when none is recorded. The contract names this page as the
      * place where the period is stated.
      */
-    private function warranty(Product $product): string
+    public function warranty(Product $product): string
     {
-        $months = DB::table('warranty_policies')->where('is_active', true)
-            ->where(static fn (Builder $query) => $query->where('product_id', $product->id)
-                ->orWhere(static fn (Builder $query) => $query->whereNull('product_id')->whereIn('option_id', DB::table('product_options')->select('option_id')->where('product_id', $product->id))))
-            ->selectRaw('component_key, max(warranty_months) as months')->groupBy('component_key')->pluck('months', 'component_key');
-        // A part with no term of its own or of an option takes the term of the product's categories (R-02).
-        $months = $months->union(app(CategoryWarranty::class)->monthsFor($product->id));
         $parts = [];
 
-        foreach (WarrantyComponent::cases() as $component) {
-            if ($months->has($component->value)) {
-                $count = (int) $months->get($component->value);
-                $parts[] = trans_choice('warranty_terms.months', $count, ['part' => __('warranty_terms.components.'.$component->value), 'count' => $count]);
-            }
+        foreach ($this->warrantyTerms($product) as $term) {
+            $parts[] = trans_choice('warranty_terms.months', $term['months'], ['part' => __('warranty_terms.components.'.$term['component']->value), 'count' => $term['months']]);
         }
 
         return implode(' · ', $parts);
+    }
+
+    /**
+     * The same terms as data, in the order of the components: the facts under the pictures, the specifications tab and the structured
+     * data all state these, so the request asks the database once.
+     *
+     * @return list<array{component: WarrantyComponent, months: int}>
+     */
+    public function warrantyTerms(Product $product): array
+    {
+        return app(RequestMemo::class)->remember('product-warranty-terms:'.$product->id, function () use ($product): array {
+            $months = DB::table('warranty_policies')->where('is_active', true)
+                ->where(static fn (Builder $query) => $query->where('product_id', $product->id)
+                    ->orWhere(static fn (Builder $query) => $query->whereNull('product_id')->whereIn('option_id', DB::table('product_options')->select('option_id')->where('product_id', $product->id))))
+                ->selectRaw('component_key, max(warranty_months) as months')->groupBy('component_key')->pluck('months', 'component_key');
+            // A part with no term of its own or of an option takes the term of the product's categories (R-02).
+            $months = $months->union(app(CategoryWarranty::class)->monthsFor($product->id));
+            $terms = [];
+
+            foreach (WarrantyComponent::cases() as $component) {
+                if ($months->has($component->value)) {
+                    $terms[] = ['component' => $component, 'months' => (int) $months->get($component->value)];
+                }
+            }
+
+            return $terms;
+        });
     }
 
     /**

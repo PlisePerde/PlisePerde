@@ -18,4 +18,8 @@ return [
 
     // How many days from today the production plan screen shows.
     'schedule_days' => 14,
+
+    // The hand-over line of the product page: the share of a day's capacity from which the workshop counts as busy, and how long a
+    // cached page may keep the line before the production plan is read again.
+    'dispatch_notice' => ['busy_percent' => 80, 'cache_seconds' => 900],
 ];

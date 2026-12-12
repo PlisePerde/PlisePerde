@@ -33,7 +33,6 @@ return [
         'content_rows' => 'Inhalt',
         'event_rows' => 'Ereignisse',
         'file_rows' => 'Dateien',
-        'grid_rows' => 'Preistabelle',
         'linked' => 'Verknüpfte Datensätze',
         'materials' => 'Materialien',
         'message_rows' => 'Nachrichten',

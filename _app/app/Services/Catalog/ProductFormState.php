@@ -28,7 +28,7 @@ final readonly class ProductFormState
      *
      * @param  array<string, mixed>|Arrayable<string, mixed>  $rawState
      * @param  array<string, mixed>  $checkedTranslations
-     * @return array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: list<string>, colour_ids: list<int>, colour_series_id: ?int}
+     * @return array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: array<string, list<string>>, colour_ids: list<int>, colour_series_id: ?int}
      */
     public function read(array|Arrayable $rawState, array $checkedTranslations = []): array
     {
@@ -52,7 +52,7 @@ final readonly class ProductFormState
             'category_ids' => array_values(array_map(intval(...), (array) data_get($rawState, 'category_ids', []))),
             'primary_category_id' => is_numeric($primary) ? (int) $primary : null,
             'packaging' => $this->packagingInput((array) data_get($rawState, 'packaging', [])),
-            'tags' => array_values(array_map(strval(...), (array) data_get($rawState, 'tags', []))),
+            'tags' => array_map(static fn (mixed $row): array => array_values(array_map(strval(...), (array) (is_array($row) ? ($row['tags'] ?? []) : []))), $translations),
             'colour_ids' => array_values(array_map(intval(...), (array) data_get($rawState, 'colour_ids', []))),
             'colour_series_id' => is_numeric($series) ? (int) $series : null,
         ];
@@ -76,10 +76,9 @@ final readonly class ProductFormState
             'packaging' => $packaging instanceof ProductPackaging
                 ? ['section_width_mm' => $packaging->section_width_mm, 'section_height_mm' => $packaging->section_height_mm, 'base_weight_g' => $packaging->base_weight_g, 'weight_per_m2_g' => $packaging->weight_per_m2_g]
                 : [],
-            'tags' => $this->tags->for($product->id),
             'colour_ids' => $this->colours->idsOfProduct($product),
             'colour_series_id' => $this->colours->seriesOf($product),
-            'translations' => $this->translations->read($product, SaveProduct::TRANSLATED_FIELDS, true),
+            'translations' => $this->withTags($this->translations->read($product, SaveProduct::TRANSLATED_FIELDS, true), $this->tags->byLocale($product->id)),
         ];
     }
 
@@ -102,5 +101,21 @@ final readonly class ProductFormState
             'base_weight_g' => max(0, (int) ($state['base_weight_g'] ?? 0)),
             'weight_per_m2_g' => max(0, (int) ($state['weight_per_m2_g'] ?? 0)),
         ];
+    }
+
+    /**
+     * Puts each language's tags into its tab of the form.
+     *
+     * @param  array<string, array<string, mixed>>  $translations
+     * @param  array<string, list<string>>  $tags
+     * @return array<string, array<string, mixed>>
+     */
+    private function withTags(array $translations, array $tags): array
+    {
+        foreach ($translations as $locale => $row) {
+            $translations[$locale] = [...$row, 'tags' => $tags[$locale] ?? []];
+        }
+
+        return $translations;
     }
 }

@@ -74,15 +74,15 @@
                     @if ($image !== null)
                         <x-store.responsive-image :image="$image" :alt="$image->alt !== '' ? $image->alt : $name" sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw" :loading="$priority ? null : 'lazy'" :fetchpriority="$priority ? 'high' : null" class="{{ $inStock ? 'size-full object-cover' : 'state-muted size-full object-cover' }}" />
                         @if (($extras['secondImage'] ?? null) !== null)
-                            {{-- Only where a pointer can hover; a phone keeps the first picture and never loads this one. --}}
+                            {{-- Shown under a pointer or a touch (the card is hovered or focused). --}}
                             <picture aria-hidden="true">
-                                <source media="(hover: hover) and (min-width: 1024px)" srcset="{{ $extras['secondImage'] }}">
+                                <source srcset="{{ $extras['secondImage'] }}">
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="" width="1" height="1" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover opacity-0 group-hover:opacity-100" data-second-picture>
                             </picture>
                         @endif
                     @endif
                     @if ($badge !== null)
-                        <x-store.badge :variant="$badgeVariant" class="absolute top-2 inset-s-2 max-w-3/4 wrap-anywhere">{{ $badge }}</x-store.badge>
+                        <x-store.badge :variant="$badgeVariant" class="absolute top-3 inset-s-3 max-w-3/5 wrap-anywhere">{{ $badge }}</x-store.badge>
                     @endif
                 </span>
             </x-store.link>
@@ -99,6 +99,13 @@
                         <x-store.compare-toggle :id="$publicId" :name="$name" :url="$url" :icon-only="true" />
                     @endif
                 </div>
+            @endif
+            @if ($rating !== null && $ratingCount > 0)
+                <span class="product-card-rating type-caption" data-card-rating>
+                    <x-store.stars :value="$rating" :single="true" class="h-3" />
+                    <span class="sr-only">{{ __('product_reviews.card.average') }}</span>
+                    <span class="text-text-strong">{{ \App\Services\Reviews\RatingAverage::display($rating, app()->getLocale()) }}</span>
+                </span>
             @endif
             @if ($inStock)
                 {{-- Slides up under a pointer or the keyboard focus. "Add to cart" lands on the product with the width box focused and selected (measure-focus.js); the quick view needs the panel of the compare pages. --}}
@@ -121,14 +128,6 @@
                     </x-store.link>
                 @endif
             </div>
-            @if ($rating !== null && $ratingCount > 0)
-                <span class="type-caption flex flex-wrap items-center gap-1" data-card-rating>
-                    <x-store.icon name="star" size="xs" class="fill-current text-text-strong" />
-                    <span class="sr-only">{{ __('product_reviews.card.average') }}</span>
-                    <span class="text-text-strong">{{ \App\Services\Reviews\RatingAverage::display($rating, app()->getLocale()) }}</span>
-                    <span>({{ trans_choice('store.reviews.count', $ratingCount, ['count' => $ratingCount]) }})</span>
-                </span>
-            @endif
             @if (($extras['colours'] ?? []) !== [])
                 <span class="flex flex-wrap items-center gap-1" data-card-colours>
                     <span class="sr-only">{{ trans_choice('store.card_colours', count($extras['colours']) + $extras['moreColours'], ['count' => count($extras['colours']) + $extras['moreColours']]) }}</span>

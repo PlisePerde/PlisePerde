@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Store;
 
 use App\Services\Catalog\Listing\ListingItem;
+use App\Settings\AppearanceSettings;
 use App\ValueObjects\Money;
 
 /**
@@ -13,12 +14,18 @@ use App\ValueObjects\Money;
  */
 final readonly class ListingCards
 {
+    public function __construct(private AppearanceSettings $appearance, private ProductBadgeTexts $badgeTexts) {}
+
     /**
      * @return array<string, mixed>
      */
     public function card(ListingItem $item, bool $notify): array
     {
         $money = static fn (int $minor): Money => Money::ofMinor($minor, $item->currencyCode, 2);
+
+        $isNew = $item->publishedAt > now()->subDays($this->appearance->new_badge_days)->getTimestamp();
+        // A running sale says more than "new": the card keeps one badge and shows the sale one by itself.
+        $showsNew = $isNew && $item->compareAtMinor === null;
 
         return [
             'productId' => $item->productId,
@@ -35,6 +42,8 @@ final readonly class ListingCards
             'ratingCount' => $item->ratingCount,
             'extras' => $item->extras,
             'inStock' => $item->inStock,
+            'badge' => $showsNew ? $this->badgeTexts->new() : null,
+            'badgeVariant' => 'new',
             'notifyUrl' => $notify && ! $item->inStock ? $item->url.'#notify' : null,
             'compare' => true,
         ];

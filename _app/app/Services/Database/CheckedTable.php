@@ -23,6 +23,11 @@ final class CheckedTable
     public static array $skipped = [];
 
     /**
+     * @var list<int> MySQL 3818 and 3823, MariaDB 1901: the engine cannot hold this CHECK
+     */
+    private const array UNSUPPORTED_CHECK_ERRORS = [3818, 3823, 1901];
+
+    /**
      * @param  Closure(Blueprint): void  $definition
      * @param  array<string, string>  $checks  constraint name => SQL expression
      */
@@ -41,9 +46,9 @@ final class CheckedTable
                 DB::statement("ALTER TABLE {$table} ADD CONSTRAINT {$name} CHECK ({$expression})");
             } catch (QueryException $exception) {
                 // MySQL 3818: a CHECK may not read an auto-increment column. MySQL 3823: a CHECK may not read a column that a
-                // foreign key with a CASCADE / SET NULL action uses. SQLite keeps both rules; on MySQL the owning service
+                // foreign key with a CASCADE / SET NULL action uses. MariaDB 10.6 reports the first of them as 1901. SQLite keeps both rules; on MySQL the owning service
                 // enforces them. The skipped constraint is recorded so nothing is dropped silently (see MysqlSkippedChecksTest).
-                if (! in_array($exception->errorInfo[1] ?? null, [3818, 3823], true)) {
+                if (! in_array($exception->errorInfo[1] ?? null, self::UNSUPPORTED_CHECK_ERRORS, true)) {
                     throw $exception;
                 }
 

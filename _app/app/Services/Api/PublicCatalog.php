@@ -18,6 +18,7 @@ use App\Services\Pricing\StartingPrice;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\Schema\ProductNode;
+use App\Services\Store\ProductLeadTime;
 use App\Services\Store\ProductText;
 use Illuminate\Contracts\Pagination\CursorPaginator;
 
@@ -92,6 +93,7 @@ final readonly class PublicCatalog
             'price' => $this->price($product, null),
             'availability' => $this->availability->isInStock($product) ? 'in_stock' : 'out_of_stock',
             'lead_time_days' => $product->production_lead_days,
+            'lead_time_days_min' => app(ProductLeadTime::class)->of($product)['min'] ?? null,
             'variants' => $variants,
         ];
     }

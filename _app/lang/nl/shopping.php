@@ -10,6 +10,7 @@ return [
     'section' => ['featured' => 'Uitgelichte producten', 'related' => 'Gerelateerde producten', 'complementary' => 'Passende aanvullingen', 'recently_viewed' => 'Onlangs bekeken', 'view_all' => 'Alles bekijken'],
     'unit_price' => [
         'line' => ':price / :unit',
+        'card_label' => 'Prijs per vierkante meter (m²)',
         'spoken' => ':price per :unit',
         'basis' => 'De prijs wordt berekend op basis van de oppervlakte van de maten die u invult.',
         'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'st.'],

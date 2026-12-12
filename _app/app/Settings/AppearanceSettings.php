@@ -74,8 +74,20 @@ final class AppearanceSettings extends Settings
 
     public int $similar_products_count;
 
+    /** How many recently viewed products the visitor's browser remembers and the list shows. */
+    public int $recently_viewed_count;
+
+    /** The product page says "low stock" when this many pieces or fewer can still be made; 0 turns it off. */
+    public int $low_stock_threshold;
+
     /** How long a newly published product carries the "new" badge. */
     public int $new_badge_days;
+
+    /** @phpstan-var array<string, string> the "Made to Measure" badge's words per language; empty keeps the language file's */
+    public array $made_to_measure_badge_text;
+
+    /** @phpstan-var array<string, string> the "New" badge's words per language; empty keeps the language file's */
+    public array $new_badge_text;
 
     public static function group(): string
     {

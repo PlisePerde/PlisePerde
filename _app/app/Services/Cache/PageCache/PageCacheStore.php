@@ -16,6 +16,9 @@ use Symfony\Component\HttpFoundation\Response;
  */
 final readonly class PageCacheStore
 {
+    /** The request attribute a controller sets, in seconds, when its page may live in the cache for a shorter time than the default. */
+    public const string MAX_AGE_ATTRIBUTE = 'page_cache_max_age';
+
     public function __construct(private FailSoftCache $cache) {}
 
     /**
@@ -49,6 +52,9 @@ final readonly class PageCacheStore
         // A page drawn with a timed announcement is not kept past the moment the bar appears or disappears (CJ-03).
         $change = app(AnnouncementBar::class)->secondsUntilChange();
         $ttl = config()->integer('page_cache.ttl_seconds');
+        // A page that carries a line of its own timing (the hand-over day of a product) names how long its copy may live.
+        $maxAge = $request->attributes->get(self::MAX_AGE_ATTRIBUTE);
+        $ttl = is_int($maxAge) ? min($ttl, $maxAge) : $ttl;
 
         $this->cache->put($key, ['body' => $body, 'headers' => $headers], $change === null ? $ttl : min($ttl, $change));
     }

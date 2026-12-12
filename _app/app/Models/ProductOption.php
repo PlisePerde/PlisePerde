@@ -18,12 +18,11 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
  * @property int $option_group_id
  * @property int $option_id
  * @property int|null $price_adjustment_override_minor
- * @property int|null $price_matrix_id
  * @property bool $is_active
  * @property int $sort_order
  */
 #[ObservedBy([PriceVersionObserver::class, ListingCacheObserver::class])]
-#[Fillable(['product_id', 'option_group_id', 'option_id', 'price_adjustment_override_minor', 'price_matrix_id', 'is_active', 'sort_order'])]
+#[Fillable(['product_id', 'option_group_id', 'option_id', 'price_adjustment_override_minor', 'is_active', 'sort_order'])]
 final class ProductOption extends Model
 {
     use RecordsAudit;

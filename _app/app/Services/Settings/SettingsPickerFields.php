@@ -61,7 +61,7 @@ final readonly class SettingsPickerFields
     public function list(string $key, string $label, mixed $current): ?Component
     {
         if ($key === self::SCREENSHOTS) {
-            return $this->screenshots($key, $label);
+            return $this->screenshots($key, $label, $current);
         }
 
         if ($key === 'appearance.payment_mark_media_ids') {
@@ -133,11 +133,12 @@ final readonly class SettingsPickerFields
     /**
      * The pictures the install sheet of the browser shows (PWA-31); whether one is for phones or wide screens is read from its shape.
      */
-    private function screenshots(string $key, string $label): FileUpload
+    private function screenshots(string $key, string $label, mixed $current): FileUpload
     {
         return FileUpload::make($key)->label($label)->multiple()->reorderable()->maxFiles(config()->integer('pwa.max_screenshots'))
             ->disk(config()->string('pwa.disk'))->directory(config()->string('pwa.screenshot_folder'))->visibility('public')
             ->acceptedFileTypes(config()->array('pwa.screenshot_mimes'))
+            ->preventFilePathTampering(true, StoredFilePaths::allow($current))
             ->maxSize(app(SecuritySettings::class)->uploadFieldLimitKilobytes());
     }
 

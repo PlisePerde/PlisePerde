@@ -16,6 +16,7 @@ use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\LlmsHeader;
 use App\Services\Seo\RelatedLinks;
 use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\HomeCampaign;
 use App\Services\Store\ProductText;
 use App\Settings\GeneralSettings;
 use App\ValueObjects\SeoTarget;
@@ -45,6 +46,7 @@ final readonly class HomeMirror
         private ProductMirror $productMirror,
         private ProductText $text,
         private PublishedPosts $posts,
+        private HomeCampaign $campaign,
     ) {}
 
     public function render(string $locale, string $canonical): string
@@ -55,12 +57,34 @@ final readonly class HomeMirror
             'summary' => $this->summary($locale),
             'serviceArea' => $this->header->summary($locale) ?: null,
             'canonical' => $canonical,
+            'campaign' => $this->campaignOf($locale),
             'steps' => array_values((array) trans('mirror_rich.order_steps', [], $locale)),
             'categories' => $this->categories($locale),
             'products' => $this->products($locale),
             'guides' => array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->mirrorUrl($link['slug'], $locale)], $this->related->guides($locale)),
             'posts' => $this->latestPosts($locale),
         ]));
+    }
+
+    /**
+     * The campaign area the home page shows now (eyebrow, title, text and buttons), so the mirror says what the page says.
+     *
+     * @return array{eyebrow: ?string, title: string, body: ?string, buttons: list<array{label: string, url: string}>}|null
+     */
+    private function campaignOf(string $locale): ?array
+    {
+        $card = $this->campaign->for($locale);
+
+        if ($card === null) {
+            return null;
+        }
+
+        return [
+            'eyebrow' => $card['eyebrow'],
+            'title' => $card['title'],
+            'body' => $card['body'] === null ? null : $this->text->plain($card['body']),
+            'buttons' => array_map(fn (array $button): array => ['label' => $button['label'], 'url' => $button['external'] ? $button['url'] : $this->absolute($button['url'])], $card['buttons']),
+        ];
     }
 
     private function summary(string $locale): ?string

@@ -5,8 +5,8 @@
             "title": "Markalar",
             "slug": "markalar",
             "summary": "Sitedeki ürünlerin markaları ve ürün sayfaları.",
-            "meta_title": "Markalar — Plise Perde",
-            "meta_description": "Sitedeki ürünlerin markalarını görün; her markanın sayfasında ürünlerini inceleyebilirsiniz.",
+            "meta_title": "Markalar — Plise Perde Markalarımız ve Ürünleri",
+            "meta_description": "Markalar: sitedeki ürünlerin markalarını görün; her markanın sayfasında ölçüye özel plise perde ürünlerini ve sipariş seçeneklerini inceleyin.",
             "blocks": [
                 {
                     "type": "heading",
@@ -23,8 +23,8 @@
             "title": "Brands",
             "slug": "brands",
             "summary": "The brands of the products on the site, each with its own page.",
-            "meta_title": "Brands — Pleated Blind",
-            "meta_description": "See the brands of the products on the site; each brand page lists its products.",
+            "meta_title": "Brands — Pleated Blind Brands and Products",
+            "meta_description": "Brands: see the brands behind the products on the site; each brand page lists its made-to-measure pleated blind products and ordering options.",
             "blocks": [
                 {
                     "type": "heading",
@@ -41,8 +41,8 @@
             "title": "Marken",
             "slug": "marken",
             "summary": "Die Marken der Produkte im Shop, jeweils mit eigener Seite.",
-            "meta_title": "Marken — Plissee",
-            "meta_description": "Sehen Sie die Marken der Produkte im Shop; jede Markenseite listet ihre Produkte.",
+            "meta_title": "Marken — Plissee-Marken und ihre Produkte",
+            "meta_description": "Marken: Sehen Sie die Marken der Produkte im Shop; jede Markenseite listet ihre Plissees nach Maß und die Bestellmöglichkeiten übersichtlich auf.",
             "blocks": [
                 {
                     "type": "heading",
@@ -59,8 +59,8 @@
             "title": "Marques",
             "slug": "marques",
             "summary": "Les marques des produits de la boutique, chacune avec sa page.",
-            "meta_title": "Marques — Store plissé",
-            "meta_description": "Découvrez les marques des produits de la boutique ; chaque page de marque liste ses produits.",
+            "meta_title": "Marques — Marques de stores plissés et produits",
+            "meta_description": "Marques : découvrez les marques des produits de la boutique ; chaque page de marque présente ses stores plissés sur mesure et les options de commande.",
             "blocks": [
                 {
                     "type": "heading",
@@ -77,8 +77,8 @@
             "title": "Merken",
             "slug": "merken",
             "summary": "De merken van de producten in de winkel, elk met een eigen pagina.",
-            "meta_title": "Merken — Plisségordijn",
-            "meta_description": "Bekijk de merken van de producten in de winkel; elke merkpagina toont de producten.",
+            "meta_title": "Merken — Plisségordijnmerken en hun producten",
+            "meta_description": "Merken: bekijk de merken van de producten in de winkel; elke merkpagina toont de plisségordijnen op maat en de bestelmogelijkheden voor u hier.",
             "blocks": [
                 {
                     "type": "heading",

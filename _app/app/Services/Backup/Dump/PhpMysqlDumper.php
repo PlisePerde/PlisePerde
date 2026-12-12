@@ -131,7 +131,8 @@ final readonly class PhpMysqlDumper implements DatabaseDumper
      */
     private function writeRows($handle, PDO $pdo, string $table): int
     {
-        $rows = $this->query($pdo, 'SELECT * FROM '.$this->quote($table));
+        $columns = implode(',', array_map($this->quote(...), $this->writableColumns($pdo, $table)));
+        $rows = $this->query($pdo, "SELECT {$columns} FROM {$this->quote($table)}");
 
         $batch = [];
         $written = 0;
@@ -141,12 +142,12 @@ final readonly class PhpMysqlDumper implements DatabaseDumper
             $written++;
 
             if (count($batch) === self::ROWS_PER_INSERT) {
-                $this->flush($handle, $table, $batch);
+                $this->flush($handle, $table, $columns, $batch);
                 $batch = [];
             }
         }
 
-        $this->flush($handle, $table, $batch);
+        $this->flush($handle, $table, $columns, $batch);
 
         return $written;
     }
@@ -155,11 +156,24 @@ final readonly class PhpMysqlDumper implements DatabaseDumper
      * @param  resource  $handle
      * @param  list<string>  $batch
      */
-    private function flush($handle, string $table, array $batch): void
+    private function flush($handle, string $table, string $columns, array $batch): void
     {
         if ($batch !== []) {
-            fwrite($handle, "INSERT INTO {$this->quote($table)} VALUES ".implode(',', $batch).";\n");
+            fwrite($handle, "INSERT INTO {$this->quote($table)} ({$columns}) VALUES ".implode(',', $batch).";\n");
         }
+    }
+
+    /**
+     * Columns an INSERT may name: generated (virtual or stored) columns are computed again on restore and cannot be written.
+     *
+     * @return list<string>
+     */
+    private function writableColumns(PDO $pdo, string $table): array
+    {
+        $statement = $pdo->prepare("SELECT COLUMN_NAME FROM information_schema.COLUMNS WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ? AND EXTRA NOT LIKE '%GENERATED%' AND COALESCE(GENERATION_EXPRESSION, '') = '' ORDER BY ORDINAL_POSITION");
+        $statement->execute([$table]);
+
+        return array_values(array_map(strval(...), $statement->fetchAll(PDO::FETCH_COLUMN)));
     }
 
     private function literal(PDO $pdo, mixed $value): string

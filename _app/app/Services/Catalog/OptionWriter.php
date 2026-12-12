@@ -14,7 +14,7 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class OptionWriter
 {
-    private const array TRANSLATED = ['name', 'description', 'lot_note', 'composition', 'care_text', 'measuring_text', 'clearance_label'];
+    private const array TRANSLATED = ['name', 'description', 'lot_note', 'composition', 'care_text', 'measuring_text', 'clearance_label', 'tooltip'];
 
     public function __construct(private TranslationWriter $translations) {}
 

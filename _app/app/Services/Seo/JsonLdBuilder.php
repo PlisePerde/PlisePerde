@@ -108,14 +108,15 @@ final readonly class JsonLdBuilder
     }
 
     /**
-     * One system page: a `WebPage` that is part of the site and of the systems hub, with its questions (spec 078).
+     * One system page: a `WebPage` that is part of the site and of the systems hub, the made-to-measure service it is about
+     * (offered across the country by the shop; no price or visit claim is made here) and its questions (spec 078).
      *
      * @param  list<Crumb>  $breadcrumbs  home, hub, the page
      * @param  list<Question>  $faq
      * @param  array{name: string, url: string}|null  $hub
      * @return array<string, mixed>
      */
-    public function system(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], ?array $hub = null): array
+    public function system(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], ?array $hub = null, ?string $serviceType = null, ?string $country = null): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
 
@@ -123,7 +124,25 @@ final readonly class JsonLdBuilder
             $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
         }
 
-        return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
+        $nodes = [$page];
+
+        if ($serviceType !== null && $country !== null) {
+            $page['about'] = ['@id' => $url.'#service'];
+            $page['mainEntity'] = ['@id' => $url.'#service'];
+            $service = [
+                '@type' => 'Service', '@id' => $url.'#service', 'name' => $title, 'serviceType' => $serviceType, 'url' => $url,
+                'inLanguage' => $this->context->languageTag($locale), 'provider' => ['@id' => $this->context->organizationId()],
+                'areaServed' => ['@type' => 'Country', 'name' => $country], 'mainEntityOfPage' => ['@id' => $url.'#webpage'],
+            ];
+
+            if ($summary !== null && $summary !== '') {
+                $service['description'] = $summary;
+            }
+
+            $nodes = [$page, $service];
+        }
+
+        return $this->document($url, $locale, $breadcrumbs, [...$nodes, ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
@@ -158,13 +177,23 @@ final readonly class JsonLdBuilder
      * @param  list<Question>  $faq
      * @param  list<string>  $compared  the names of the two compared things
      * @param  array{name: string, url: string}|null  $hub
+     * @param  string|null  $published  when the page went live (ISO 8601); the author and publisher are the shop
+     * @param  string|null  $modified  when its text last changed (ISO 8601)
      * @return array<string, mixed>
      */
-    public function comparison(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], array $compared = [], ?array $hub = null): array
+    public function comparison(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], array $compared = [], ?array $hub = null, ?string $published = null, ?string $modified = null): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
         $page['@type'] = ['WebPage', 'Article'];
         $page['headline'] = $title;
+        $page['author'] = ['@id' => $this->context->organizationId()];
+        $page['publisher'] = ['@id' => $this->context->organizationId()];
+
+        foreach (['datePublished' => $published, 'dateModified' => $modified] as $property => $date) {
+            if ($date !== null) {
+                $page[$property] = $date;
+            }
+        }
 
         if ($compared !== []) {
             $page['about'] = array_map(static fn (string $name): array => ['@type' => 'Thing', 'name' => $name], $compared);
@@ -186,7 +215,10 @@ final readonly class JsonLdBuilder
      */
     public function serviceRegionHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $places): array
     {
-        return $this->comparisonHub($title, $summary, $url, $locale, $breadcrumbs, $places);
+        $document = $this->comparisonHub($title, $summary, $url, $locale, $breadcrumbs, $places);
+        $document['@graph'][] = $this->absolute($this->store->toArray($this->urls->absolute('', $locale)));
+
+        return $document;
     }
 
     /**
@@ -218,8 +250,8 @@ final readonly class JsonLdBuilder
 
         $area = ['@type' => $isCountry ? 'Country' : 'AdministrativeArea', '@id' => $url.'#place', 'name' => $place];
 
-        if (! $isCountry && $parent !== null) {
-            $area['containedInPlace'] = ['@type' => 'AdministrativeArea', 'name' => $parent['name']];
+        if (! $isCountry) {
+            $area = $this->placeWithin($area, array_slice($breadcrumbs, 2, -1));
         }
 
         $service = [
@@ -232,7 +264,27 @@ final readonly class JsonLdBuilder
             $service['description'] = $summary;
         }
 
-        return $this->document($url, $locale, $breadcrumbs, [$page, $area, $service, ...$this->faq($url, $locale, $faq)]);
+        return $this->document($url, $locale, $breadcrumbs, [$page, $area, $service, $this->store->toArray($this->urls->absolute('', $locale)), ...$this->faq($url, $locale, $faq)]);
+    }
+
+    /**
+     * A place with the whole chain it lies in (a district in its side, the side in its province, the province in the country), so
+     * a search engine reads every level from one page. The chain is the breadcrumb between the hub and the page, outermost first.
+     *
+     * @param  array<string, mixed>  $area
+     * @param  list<Crumb>  $ancestors  the places above this one, outermost first
+     * @return array<string, mixed>
+     */
+    private function placeWithin(array $area, array $ancestors): array
+    {
+        $within = null;
+
+        foreach ($ancestors as $index => $ancestor) {
+            $place = ['@type' => $index === 0 ? 'Country' : 'AdministrativeArea', 'name' => $ancestor['name'], 'url' => $ancestor['url']];
+            $within = $within === null ? $place : $place + ['containedInPlace' => $within];
+        }
+
+        return $within === null ? $area : $area + ['containedInPlace' => $within];
     }
 
     /**
@@ -344,15 +396,25 @@ final readonly class JsonLdBuilder
      * @param  list<Crumb>  $breadcrumbs  home, hub, the page
      * @param  array{name: string, url: string}|null  $hub
      * @param  list<Question>  $faq
+     * @param  array{name: string, steps: list<string>}|null  $steps  the numbered steps the page shows, for the how-to node
      * @return array<string, mixed>
      */
-    public function mounting(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, ?array $hub, array $faq = []): array
+    public function mounting(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, ?array $hub, array $faq = [], ?array $steps = null): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
         $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
-        $page['about'] = ['@type' => 'Thing', 'name' => $title];
+        $page['about'] = array_filter(['@type' => 'Thing', 'name' => $title, 'description' => $summary], static fn (mixed $value): bool => $value !== null && $value !== '');
+        $nodes = [$page];
 
-        return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
+        if ($steps !== null) {
+            $page['mainEntity'] = ['@id' => $url.'#howto'];
+            $nodes = [$page, [
+                '@type' => 'HowTo', '@id' => $url.'#howto', 'name' => $steps['name'], 'inLanguage' => $this->context->languageTag($locale), 'mainEntityOfPage' => ['@id' => $url.'#webpage'],
+                'step' => array_map(static fn (string $text, int $index): array => ['@type' => 'HowToStep', 'position' => $index + 1, 'text' => $text], $steps['steps'], array_keys($steps['steps'])),
+            ]];
+        }
+
+        return $this->document($url, $locale, $breadcrumbs, [...$nodes, ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
@@ -429,11 +491,23 @@ final readonly class JsonLdBuilder
      *
      * @param  list<Crumb>  $breadcrumbs
      * @param  list<Question>  $faq
+     * @param  array{name: string, url: string}|null  $hub  the page that lists this one
+     * @param  string|null  $modified  when the text last changed (ISO 8601)
      * @return array<string, mixed>
      */
-    public function page(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], bool $contact = false): array
+    public function page(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], bool $contact = false, ?array $hub = null, ?string $modified = null): array
     {
-        $nodes = [$this->webPage($contact ? 'ContactPage' : 'WebPage', $title, $url, $locale, $summary), ...$this->faq($url, $locale, $faq)];
+        $page = $this->webPage($contact ? 'ContactPage' : 'WebPage', $title, $url, $locale, $summary);
+
+        if ($hub !== null) {
+            $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+        }
+
+        if ($modified !== null) {
+            $page['dateModified'] = $modified;
+        }
+
+        $nodes = [$page, ...$this->faq($url, $locale, $faq)];
 
         if ($contact) {
             $nodes[] = $this->store->toArray($url);
@@ -577,7 +651,28 @@ final readonly class JsonLdBuilder
      */
     private function document(string $url, string $locale, array $breadcrumbs, array $nodes): array
     {
-        return ['@context' => 'https://schema.org', '@graph' => [$this->organization->toArray(), $this->website($locale), $this->breadcrumbs($url, $breadcrumbs), ...$nodes]];
+        return ['@context' => 'https://schema.org', '@graph' => $this->absolute([$this->organization->toArray(), $this->website($locale), $this->breadcrumbs($url, $breadcrumbs), ...$nodes])];
+    }
+
+    /**
+     * Every address and identifier of the structured data is a full one (a validator resolves none against the page).
+     *
+     * @param  array<int|string, mixed>  $node
+     * @return array<int|string, mixed>
+     */
+    private function absolute(array $node): array
+    {
+        $origin = rtrim($this->general->site_url, '/');
+
+        foreach ($node as $key => $value) {
+            $node[$key] = match (true) {
+                is_array($value) => $this->absolute($value),
+                in_array($key, ['url', '@id', 'item'], true) && is_string($value) && str_starts_with($value, '/') && ! str_starts_with($value, '//') => $origin.$value,
+                default => $value,
+            };
+        }
+
+        return $node;
     }
 
     /**

@@ -42,7 +42,7 @@ final readonly class CategoryHeaderFacts
     private function leadDays(Category $category): ?string
     {
         $range = $category->products()->where('status', PublicationStatus::Published)->whereNotNull('production_lead_days')
-            ->toBase()->selectRaw('MIN(production_lead_days) as min_days, MAX(production_lead_days) as max_days')->first();
+            ->toBase()->selectRaw('MIN(COALESCE(production_lead_days_min, production_lead_days)) as min_days, MAX(production_lead_days) as max_days')->first();
         $min = $range?->min_days;
         $max = $range?->max_days;
 

@@ -1,1 +1,0 @@
-import{t as e}from"./keyboard-DA26utyQ.js";document.addEventListener(`DOMContentLoaded`,()=>{document.querySelector(`meta[name="viewport"]`)?.setAttribute(`content`,`width=device-width, initial-scale=1, viewport-fit=cover`),e()});

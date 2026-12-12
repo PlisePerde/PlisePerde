@@ -22,7 +22,7 @@ final readonly class BulkPriceTargetLabels
     {
         $locale = $this->locales->default()->code;
         $products = $this->productNames($rows, $locale);
-        $options = $this->optionNames($rows, $locale) + $this->variantNames($rows) + $this->cellSizes($rows);
+        $options = $this->optionNames($rows, $locale) + $this->variantNames($rows);
 
         return array_map(static function (array $row) use ($products, $options): string {
             $kind = (string) __('admin.bulk_price.targets.'.$row['type']);
@@ -86,22 +86,6 @@ final readonly class BulkPriceTargetLabels
 
         foreach ($ids === [] ? [] : DB::table('product_variants')->whereIn('id', $ids)->get(['id', 'sku_key']) as $row) {
             $names['variant:'.$row->id] = (string) $row->sku_key;
-        }
-
-        return $names;
-    }
-
-    /**
-     * @param  list<array{type: string, id: int}>  $rows
-     * @return array<string, string> "matrix_cell:id" => table name and size
-     */
-    private function cellSizes(array $rows): array
-    {
-        $ids = $this->ids($rows, 'matrix_cell');
-        $names = [];
-
-        foreach ($ids === [] ? [] : DB::table('price_matrix_cells as c')->join('price_matrices as m', 'm.id', '=', 'c.price_matrix_id')->whereIn('c.id', $ids)->get(['c.id', 'm.name', 'c.width_max_mm', 'c.height_max_mm']) as $row) {
-            $names['matrix_cell:'.$row->id] = $row->name.' '.$row->width_max_mm.' × '.$row->height_max_mm.' mm';
         }
 
         return $names;

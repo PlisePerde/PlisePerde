@@ -7,6 +7,7 @@ namespace App\Services\Localization;
 use App\Models\Locale;
 use App\Services\Cache\CacheVersions;
 use App\Services\Cache\FailSoftCache;
+use App\Services\Cache\RequestMemo;
 use Illuminate\Support\Collection;
 use LogicException;
 
@@ -24,14 +25,20 @@ final readonly class Locales
      */
     public function active(): Collection
     {
-        /** @var list<array<string, mixed>> $rows plain arrays: the cache must never hold model objects (cache.serializable_classes) */
-        $rows = app(FailSoftCache::class)->remember(
-            'locales:v'.$this->versions->current(CacheVersions::LOCALES).':active',
-            self::TTL_SECONDS,
-            static fn (): array => Locale::query()->where('is_active', true)->orderBy('sort_order')->get()->toArray(),
-        );
+        // Asked dozens of times while one page is built: read and built into models once per request (RequestMemo; a write empties it).
+        $version = $this->versions->current(CacheVersions::LOCALES);
+        $locales = app(RequestMemo::class)->remember('locales:v'.$version.':active', function () use ($version): array {
+            /** @var list<array<string, mixed>> $rows plain arrays: the cache must never hold model objects (cache.serializable_classes) */
+            $rows = app(FailSoftCache::class)->remember(
+                'locales:v'.$version.':active',
+                self::TTL_SECONDS,
+                static fn (): array => Locale::query()->where('is_active', true)->orderBy('sort_order')->get()->toArray(),
+            );
 
-        return Locale::hydrate($rows);
+            return Locale::hydrate($rows)->all();
+        });
+
+        return new Collection($locales);
     }
 
     /**

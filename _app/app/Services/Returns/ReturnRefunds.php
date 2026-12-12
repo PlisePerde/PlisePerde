@@ -71,13 +71,25 @@ final readonly class ReturnRefunds
      *
      * @param  array<int, int>  $amounts  order_item_id => amount to pay back
      */
-    public function refundExchangeExcess(string $returnPublicId, array $amounts, PaymentProvider $provider, ?int $actorId): string
+    public function refundExchangeExcess(string $returnPublicId, array $amounts, PaymentProvider $provider, ?int $actorId, ?string $operationKey = null): string
     {
         $return = DB::table('returns')->where('public_id', $returnPublicId)->firstOrFail();
         $order = Order::query()->findOrFail((int) $return->order_id);
 
         // The return link is written with the refund row itself: a crash between the two can no longer leave a refund without its return.
-        return $this->cardRefunds->refund($order, $provider, array_sum($amounts), 'return', $amounts, $actorId, (int) $return->id);
+        return $this->cardRefunds->refund($order, $provider, array_sum($amounts), 'return', $amounts, $actorId, (int) $return->id, operationKey: $operationKey);
+    }
+
+    /**
+     * The key of the next excess refund of this return: the refunds already tied to it are part of it, so two presses that read
+     * the same state ask for the same key and the second finds the first (the provider is never asked twice), while a refund sent
+     * after another one gets a new key. Read it BEFORE `pendingExchangeExcess`.
+     */
+    public function exchangeExcessKey(string $returnPublicId): string
+    {
+        $returnId = $this->returnId($returnPublicId);
+
+        return 'exchange_excess:'.$returnId.':'.DB::table('refunds')->where('return_id', $returnId)->count();
     }
 
     /**

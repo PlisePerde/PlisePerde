@@ -47,6 +47,7 @@ return [
     ],
     'security' => [
         'title' => 'Beveiliging',
+        'unknown_device' => 'Onbekend apparaat',
         'current_password' => 'Huidig wachtwoord',
         'new_password' => 'Nieuw wachtwoord',
         'new_password_confirmation' => 'Nieuw wachtwoord herhalen',

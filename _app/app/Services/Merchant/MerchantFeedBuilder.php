@@ -30,6 +30,7 @@ use App\Services\Regions\CountryZones;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\SeoMetaResolver;
 use App\Services\Shipping\ProductShipping;
+use App\Services\Store\ProductLeadTime;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
@@ -297,7 +298,7 @@ final readonly class MerchantFeedBuilder
                 'product_type' => $productType,
                 ...$this->customLabels->values(['category' => $categoryName, 'net_minor' => $breakdown->unitNetMinor, 'on_sale' => $shown->onSale, 'product_type' => $product->type->value, 'in_stock' => $inStock]),
                 'shipping' => $this->shipping($product, $variant, $feed, $zone, $shown->netMinor),
-                'min_handling_time' => (string) $product->production_lead_days,
+                'min_handling_time' => (string) (app(ProductLeadTime::class)->of($product)['min'] ?? $product->production_lead_days),
                 'max_handling_time' => (string) $product->production_lead_days,
             ];
         }

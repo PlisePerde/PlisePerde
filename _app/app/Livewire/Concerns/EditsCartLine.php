@@ -12,7 +12,7 @@ use App\Settings\ServiceSettings;
 /**
  * "Edit" on a cart line opens the wizard with that line's configuration (SHB-30); saving replaces the line. The address names the
  * line by its configuration hash, which only finds a line in the visitor's own cart. The component declares `productId`,
- * `serviceKinds`, `editLine` and `editNotice`.
+ * `serviceKinds`, `roomName`, `editLine` and `editNotice`.
  */
 trait EditsCartLine
 {
@@ -35,6 +35,9 @@ trait EditsCartLine
 
             return;
         }
+
+        // The name the line carries is what the field shows; saving the edit keeps it, changes it or takes it off.
+        $this->roomName = (string) $line->room_label;
 
         $attached = $this->attachedServiceKinds($line);
         $this->serviceKinds = array_values(array_unique([...$this->serviceKinds, ...array_keys($attached)]));

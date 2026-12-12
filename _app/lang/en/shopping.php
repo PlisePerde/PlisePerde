@@ -10,6 +10,7 @@ return [
     'section' => ['featured' => 'Featured products', 'related' => 'Related products', 'complementary' => 'Complementary products', 'recently_viewed' => 'Recently viewed', 'view_all' => 'View all'],
     'unit_price' => [
         'line' => ':price / :unit',
+        'card_label' => 'Price per square metre (m²)',
         'spoken' => ':price per :unit',
         'basis' => 'The price is calculated from the area of the size you enter.',
         'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'pc'],

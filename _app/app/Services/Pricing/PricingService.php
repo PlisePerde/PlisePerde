@@ -16,12 +16,10 @@ use App\Enums\PricingStrategy;
 use App\Enums\ProductType;
 use App\Exceptions\Pricing\InvalidConfigurationException;
 use App\Models\Option;
-use App\Models\PriceMatrix;
 use App\Models\Product;
 use App\Models\ProductOption;
 use App\Models\ProductVariant;
 use App\Services\Cart\FabricSamples;
-use App\Services\Catalog\MatrixPriceLookup;
 use App\Services\Customers\GroupDiscountResolver;
 use App\Services\Customers\GroupPriceResolver;
 use LogicException;
@@ -32,7 +30,7 @@ use LogicException;
  */
 final readonly class PricingService
 {
-    public function __construct(private MoneyRounding $rounding, private MatrixPriceLookup $matrices, private GroupDiscountResolver $groupDiscounts, private GroupPriceResolver $groupPrices, private FabricSamples $samples, private BillableSizeResolver $sizes, private PriceEntry $entry, private PricingReads $reads) {}
+    public function __construct(private MoneyRounding $rounding, private GroupDiscountResolver $groupDiscounts, private GroupPriceResolver $groupPrices, private FabricSamples $samples, private BillableSizeResolver $sizes, private PriceEntry $entry, private PricingReads $reads) {}
 
     /**
      * @param  bool|null  $taxIncluded  how the catalogue amounts are read; null follows the setting (a placed order that is priced
@@ -45,8 +43,7 @@ final readonly class PricingService
         $area = $size?->areaMm2;
         // Step 1 for a group member (B2B-06): the group's own price list entry replaces the retail base; services and fabric samples keep their price.
         $groupPrice = $customerGroupId === null || $product->type === ProductType::Service || $product->type === ProductType::FabricSample ? null : $this->groupPrices->for($customerGroupId, $product, $configuration->variant->id);
-        $matrix = $product->pricing_strategy === PricingStrategy::Matrix ? $this->matrixFor($configuration, $groupPrice) : null;
-        $base = $this->baseMinor($configuration, $area, $size, $groupPrice, $matrix);
+        $base = $this->baseMinor($configuration, $area, $groupPrice);
         $lines = $this->optionLines($configuration, $base, $area);
 
         $listUnit = $base + array_sum(array_map(static fn (OptionLine $line): int => $line->amountMinor, $lines));
@@ -94,7 +91,6 @@ final readonly class PricingService
             billedHeightMm: $size?->heightMm,
             groupPriceListed: $groupPrice instanceof GroupPrice,
             enteredUnitMinor: $entered,
-            matrixId: $matrix?->id,
         );
     }
 
@@ -151,13 +147,9 @@ final readonly class PricingService
         $groupPrice = $customerGroupId === null ? null : $this->groupPrices->for($customerGroupId, $product, $variant->id);
 
         try {
-            $size = $this->billableSize($configuration);
-
-            $matrix = $product->pricing_strategy === PricingStrategy::Matrix ? $this->matrixFor($configuration, $groupPrice) : null;
-
-            return $this->baseMinor($configuration, $size?->areaMm2, $size, $groupPrice, $matrix);
+            return $this->baseMinor($configuration, $this->billableSize($configuration)?->areaMm2, $groupPrice);
         } catch (LogicException) {
-            // No matrix cell covers this size: the amount is unknown, and the page prints the percentage alone.
+            // The size cannot be priced: the amount is unknown, and the page prints the percentage alone.
             return null;
         }
     }
@@ -176,41 +168,14 @@ final readonly class PricingService
         return $this->sizes->resolve($configuration->product, $configuration->widthMm, $configuration->heightMm);
     }
 
-    private function baseMinor(ValidConfiguration $configuration, ?int $area, ?BillableSize $size, ?GroupPrice $groupPrice, ?PriceMatrix $matrix): int
+    private function baseMinor(ValidConfiguration $configuration, ?int $area, ?GroupPrice $groupPrice): int
     {
         $variant = $configuration->variant;
 
         return match ($configuration->product->pricing_strategy) {
-            PricingStrategy::Fixed => $configuration->product->type === ProductType::FabricSample ? ($this->samples->feeMinor() ?? $variant->base_price_minor) : ($groupPrice->priceMinor ?? $variant->base_price_minor),
-            PricingStrategy::Area => $this->rounding->ratio(bcmul((string) ($groupPrice->priceMinor ?? $variant->base_price_minor), (string) ($area ?? 0), 0), config()->integer('pricing.square_metre_mm2')),
-            PricingStrategy::Matrix => $this->matrixBase($size, $matrix),
+            PricingStrategy::Fixed => $configuration->product->type === ProductType::FabricSample ? ($this->samples->feeMinor() ?? $variant->base_price_minor) : ($groupPrice instanceof GroupPrice ? $groupPrice->priceMinor : $variant->base_price_minor),
+            PricingStrategy::Area => $this->rounding->ratio(bcmul((string) ($groupPrice instanceof GroupPrice ? $groupPrice->priceMinor : $variant->base_price_minor), (string) ($area ?? 0), 0), config()->integer('pricing.square_metre_mm2')),
         };
-    }
-
-    private function matrixBase(?BillableSize $size, ?PriceMatrix $matrix): int
-    {
-        $amount = $matrix instanceof PriceMatrix && $size instanceof BillableSize
-            ? $this->matrices->amountMinor($matrix, $size->widthMm, $size->heightMm)
-            : null;
-
-        if ($amount === null) {
-            throw new LogicException('No matrix cell covers this size; publish validation should have prevented it (FYT-19).');
-        }
-
-        return $amount;
-    }
-
-    /**
-     * The group's matrix wins for a group member (B2B-06); otherwise a chosen value with its own matrix; otherwise the product's default matrix (Q-45).
-     */
-    private function matrixFor(ValidConfiguration $configuration, ?GroupPrice $groupPrice): ?PriceMatrix
-    {
-        $chosen = $configuration->optionIds();
-        $ownMatrixId = $this->reads->productOptions($configuration->product->id)
-            ->first(static fn (ProductOption $link): bool => $link->price_matrix_id !== null && in_array($link->option_id, $chosen, true))?->price_matrix_id;
-        $matrixId = $groupPrice->matrixId ?? $ownMatrixId ?? $configuration->product->default_price_matrix_id;
-
-        return $matrixId === null ? null : $this->reads->activeMatrix($configuration->product->id, (int) $matrixId);
     }
 
     /**

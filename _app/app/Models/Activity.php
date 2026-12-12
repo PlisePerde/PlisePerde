@@ -6,12 +6,14 @@ namespace App\Models;
 
 use App\Models\Concerns\HasPublicId;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Relations\Relation;
 use LogicException;
 use Spatie\Activitylog\Models\Activity as BaseActivity;
 
 /**
  * Audit entry addressed by public_id in admin URLs (ADM-03). An entry is written once: no application code can change or
  * delete one (SEC-71, GVN-14). Only the retention task removes old ordinary entries, with a query (RetainingCleanActivityLog).
+ * An entry about a model that no longer exists reads as an entry about a deleted record, never as an error.
  *
  * @property string $public_id
  */
@@ -30,7 +32,28 @@ final class Activity extends BaseActivity
     {
         $value = parent::getAttributeFromArray($key);
 
+        if ($key === 'subject_type' && is_string($value) && $value !== '' && ! $this->subjectClassExists($value)) {
+            // The relation then answers "no record", as for a deleted one; recordedSubjectType() still names what was audited.
+            return null;
+        }
+
         return $key === 'causer_type' && $value === self::LEGACY_USER_CAUSER ? User::class : $value;
+    }
+
+    /**
+     * The subject type as it was written to the audit row, also when its model was removed from the application later
+     * (the price table, ADR-0796): the screens still say what kind of record the entry was about.
+     */
+    public function recordedSubjectType(): ?string
+    {
+        $type = $this->getRawOriginal('subject_type');
+
+        return is_string($type) && $type !== '' ? $type : null;
+    }
+
+    private function subjectClassExists(string $type): bool
+    {
+        return class_exists(Relation::getMorphedModel($type) ?? $type);
     }
 
     protected static function booted(): void

@@ -14,8 +14,8 @@
 @if ($items !== [])
     <ul {{ $attributes->class(['card-grid grid sm:grid-cols-2 sm:[&>li:last-child:nth-child(odd)]:col-span-2', 'lg:auto-cols-fr lg:grid-flow-col lg:grid-cols-none lg:[&>li:last-child:nth-child(odd)]:col-span-1' => $layout === 'row' && count($items) <= 4, 'lg:grid-cols-4 lg:[&>li:last-child:nth-child(odd)]:col-span-1' => $layout === 'row' && count($items) > 4]) }} aria-label="{{ __('commerce.trust.label') }}" data-trust-badges>
         @foreach ($items as $item)
-            <li class="card-tile flex min-w-0 items-start gap-action p-card">
-                <x-store.icon :name="$item['icon']" size="lg" class="text-text-strong" />
+            <li class="card-tile flex min-w-0 items-stretch gap-action p-card">
+                <span class="flex shrink-0 items-center justify-center self-stretch" aria-hidden="true"><x-store.icon :name="$item['icon']" size="xl" class="text-text-strong" /></span>
                 <div class="flex min-w-0 flex-col gap-title-desc-tight">
                     <p class="type-card-title break-words">{{ $item['label'] }}</p>
                     @if (($item['text'] ?? null) !== null)

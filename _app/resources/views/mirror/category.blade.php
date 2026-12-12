@@ -9,6 +9,7 @@
 - {!! $fact !!}
 @endforeach
 
+@if ($products !== [])
 ## {!! __('mirror.products') !!}
 
 @foreach ($products as $product)
@@ -19,6 +20,12 @@
 @endif
 @endforeach
 
+@endif
+
+@if ($body !== '')
+{!! $body !!}
+
+@endif
 @include('mirror.partials.faq')
 
 @if ($others !== [])

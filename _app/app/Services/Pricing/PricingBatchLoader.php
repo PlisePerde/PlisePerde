@@ -4,11 +4,9 @@ declare(strict_types=1);
 
 namespace App\Services\Pricing;
 
-use App\Enums\PriceMatrixStatus;
 use App\Enums\VariantStatus;
 use App\Models\Option;
 use App\Models\OptionRule;
-use App\Models\PriceMatrix;
 use App\Models\Product;
 use App\Models\ProductDimensionLimit;
 use App\Models\ProductOption;
@@ -40,7 +38,6 @@ final class PricingBatchLoader
 
         $optionIds = $values->pluck('option_id')->unique()->values()->all();
         $mappings = DB::table('option_material_mappings')->whereIn('option_id', $optionIds)->get();
-        [$matrices, $cells] = $this->matrices($products, $values);
         [$sheets, $lines, $conditions] = $this->recipes($products);
         $materialIds = $mappings->pluck('material_id')->concat($lines->flatten(1)->pluck('material_id'))->concat($variants->pluck('material_id'))->filter()->map(intval(...))->unique()->values();
 
@@ -56,8 +53,6 @@ final class PricingBatchLoader
             assignedOptionIds: $assigned,
             dimensionLimits: ProductDimensionLimit::query()->whereIn('product_id', $productIds)->get()->toBase()->groupBy('product_id'),
             taxOverrides: ProductZoneTaxOverride::query()->whereIn('product_id', $productIds)->get()->toBase()->groupBy('product_id'),
-            matrices: $matrices,
-            matrixCells: $cells,
             recipeSheets: $sheets,
             recipeLines: $lines,
             recipeConditions: $conditions,
@@ -66,25 +61,6 @@ final class PricingBatchLoader
             stockLevels: $materialIds->isEmpty() ? new Collection : DB::table('inventory_levels')->whereIn('material_id', $materialIds->all())->get(['material_id', 'on_hand_qty', 'reserved_qty'])->keyBy('material_id'),
             rollWidths: $rollWidths,
         );
-    }
-
-    /**
-     * @param  \Illuminate\Database\Eloquent\Collection<int, Product>  $products
-     * @param  \Illuminate\Database\Eloquent\Collection<int, ProductOption>  $values
-     * @return array{Collection<int, PriceMatrix>, Collection<int|string, Collection<int, \stdClass>>}
-     */
-    private function matrices($products, $values): array
-    {
-        $ids = $products->pluck('default_price_matrix_id')->concat($values->pluck('price_matrix_id'))->filter()->unique()->values()->all();
-
-        if ($ids === []) {
-            return [new Collection, new Collection];
-        }
-
-        return [
-            PriceMatrix::query()->whereKey($ids)->where('status', PriceMatrixStatus::Active)->get()->keyBy('id')->toBase(),
-            DB::table('price_matrix_cells')->whereIn('price_matrix_id', $ids)->get(['price_matrix_id', 'width_max_mm', 'height_max_mm', 'amount_minor'])->groupBy('price_matrix_id'),
-        ];
     }
 
     /**

@@ -12,6 +12,7 @@ use App\Services\Documents\DeliveryReceipt;
 use App\Services\Documents\DocumentArchive;
 use App\Services\Messaging\MessageKey;
 use App\Services\Orders\OrderLinks;
+use App\Services\Outbox\HandledEvents;
 use App\Services\Routing\CustomerPanelPaths;
 use Illuminate\Support\Facades\Mail;
 use Throwable;
@@ -25,7 +26,7 @@ final readonly class DeliveryReceiptHandler implements OutboxHandler
 {
     public const string TOPIC = 'delivery.receipt';
 
-    public function __construct(private DeliveryReceipt $receipt, private DocumentArchive $archive, private OrderLinks $links, private CustomerPanelPaths $panel) {}
+    public function __construct(private DeliveryReceipt $receipt, private DocumentArchive $archive, private OrderLinks $links, private CustomerPanelPaths $panel, private HandledEvents $handled) {}
 
     public function handle(string $eventId, array $payload): void
     {
@@ -37,7 +38,7 @@ final readonly class DeliveryReceiptHandler implements OutboxHandler
 
         $marker = 'notified:'.$eventId;
 
-        if (! cache()->add($marker, true, now()->addDays((int) config('notification_limits.event_marker_days')))) {
+        if (! $this->handled->claim($marker)) {
             return;
         }
 
@@ -46,7 +47,7 @@ final readonly class DeliveryReceiptHandler implements OutboxHandler
             Mail::to($appointment->contact_email)->send(MessageKey::tag(new DeliveryReceiptMail($appointment, $receipt->bytes, $receipt->fileName, $this->warrantyUrl($appointment)), MessageKey::of('delivery_receipt', 'appointment', $appointment->public_id, '1', 'mail')));
             $this->archive->markSent($receipt);
         } catch (Throwable $exception) {
-            cache()->forget($marker);
+            $this->handled->release($marker);
 
             throw $exception;
         }

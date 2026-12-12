@@ -7,6 +7,7 @@ namespace App\Services\Offers;
 use App\Models\Locale;
 use App\Models\Offer;
 use App\Services\Audit\AuditLogger;
+use App\Services\Cache\CacheVersions;
 use App\Services\Localization\Locales;
 use Illuminate\Support\Facades\DB;
 
@@ -38,8 +39,12 @@ final readonly class OfferWriter
                 'starts_at' => $data['starts_at'] ?? null,
                 'ends_at' => $data['ends_at'] ?? null,
                 'is_active' => (bool) ($data['is_active'] ?? false),
-                'sort_order' => (int) ($data['sort_order'] ?? 0),
             ];
+
+            // An update that does not carry the position (a form without the field, an import) keeps the one the offer has.
+            if (array_key_exists('sort_order', $data) || ! $offer instanceof Offer) {
+                $attributes['sort_order'] = (int) ($data['sort_order'] ?? 0);
+            }
 
             $before = $offer instanceof Offer ? array_intersect_key($offer->getAttributes(), $attributes) : [];
 
@@ -57,6 +62,8 @@ final readonly class OfferWriter
             );
             $this->saveOtherLanguages($offer, (array) ($data['translations'] ?? []));
             $this->promotions->sync($offer, (string) $data['title']);
+            // Offer texts are written with the query builder (no model event) and shown on guest pages.
+            app(CacheVersions::class)->bumpContentAfterCommit();
 
             return $offer;
         });

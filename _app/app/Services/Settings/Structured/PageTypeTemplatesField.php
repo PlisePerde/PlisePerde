@@ -24,7 +24,7 @@ final readonly class PageTypeTemplatesField implements StructuredField
     {
         $templates = $this->locales->active()->map(static fn ($locale): TextInput => TextInput::make('templates.'.$locale->code)->label((string) $locale->name)
             ->rule(static fn (Get $get): \Closure => static function (string $attribute, mixed $value, \Closure $fail) use ($get): void {
-                if (! SeoTemplateRules::acceptsPageTypes([(string) $get('../../page_type') => [(string) $value]])) {
+                if (! SeoTemplateRules::acceptsPageTypes([(string) $get('page_type') => [(string) $value]])) {
                     $fail((string) __('settings_rules.title_template', ['variables' => implode(', ', config()->array('seo.title_variables'))]));
                 }
             }))->all();

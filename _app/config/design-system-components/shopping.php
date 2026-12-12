@@ -44,6 +44,17 @@ return [
         'a11y' => 'Section is labelled by its heading, cards stay links with the favourite button outside them, the scroller is a focusable labelled list that moves sideways by keyboard and snaps, an empty list renders nothing so no empty heading is read.',
         'related' => ['product-card', 'grid', 'section-heading', 'recently-viewed', 'slider'],
     ],
+    'stars' => [
+        'status' => 'stable',
+        'since' => '1.5.0',
+        'category' => 'Commerce',
+        'anatomy' => ['five star drawing', 'filled part'],
+        'use_when' => 'An average rating of a product drawn as five stars, filled in proportion to the value, beside the review count.',
+        'avoid_when' => 'The review summary breakdown (use rating-distribution) or a rating a visitor gives (use a rating field).',
+        'a11y' => 'The drawing is hidden from assistive technology; the rating is written in words next to it.',
+        'related' => ['rating-distribution', 'testimonial'],
+        'no_specimen' => 'The drawing carries no text, so a long text cannot overflow it.',
+    ],
     'unit-price' => [
         'status' => 'stable',
         'since' => '1.5.0',

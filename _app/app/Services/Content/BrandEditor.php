@@ -8,6 +8,9 @@ use App\Exceptions\Content\PageException;
 use App\Models\Brand;
 use App\Models\Page;
 use App\Models\User;
+use App\Services\Cache\CacheVersions;
+use App\Services\Catalog\Listing\ListingCatalog;
+use App\Services\Promotions\PromotionRowKeys;
 use Illuminate\Support\Facades\DB;
 
 /**
@@ -17,7 +20,7 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class BrandEditor
 {
-    public function __construct(private PageEditor $pages) {}
+    public function __construct(private PageEditor $pages, private CacheVersions $versions) {}
 
     /**
      * Saves a brand page and its row in one transaction; a new page is always a brand page, never a second hub.
@@ -63,9 +66,24 @@ final readonly class BrandEditor
         $current = Brand::query()->where('page_id', $page->id)->first();
 
         if ($current instanceof Brand && $current->name !== $name) {
-            DB::table('products')->where('brand', $current->name)->update(['brand' => $name]);
+            $this->rename($current->name, $name);
         }
 
         return Brand::query()->updateOrCreate(['page_id' => $page->id], ['name' => $name, 'sort_order' => max(0, (int) ($data['sort_order'] ?? 0))]);
+    }
+
+    /**
+     * Products and brand targets of promotions are written with the table builder, which no model observer sees, so the caches
+     * that show them (listings, pages, mirrors, sitemap, prices) are refreshed here once the transaction commits.
+     */
+    private function rename(string $from, string $to): void
+    {
+        DB::table('products')->where('brand', $from)->update(['brand' => $to]);
+        DB::table('promotion_targets')->where('target_kind', 'brand')->where('brand', $from)->update([
+            'brand' => $to,
+            'target_key' => PromotionRowKeys::target(['target_kind' => 'brand', 'brand' => $to])['target_key'],
+        ]);
+
+        $this->versions->bumpAfterCommit(ListingCatalog::CACHE_GROUP, CacheVersions::PAGE, CacheVersions::MD, CacheVersions::SITEMAP, CacheVersions::PRICE);
     }
 }

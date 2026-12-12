@@ -173,9 +173,6 @@ final class ResourcePermissions
         'MarginReport' => [
             'admin' => self::VIEW, 'accounting' => self::VIEW,
         ],
-        'PriceMatrix' => [
-            'admin' => self::FULL, 'accounting' => self::VIEW,
-        ],
         'Appointment' => [
             'admin' => self::FULL, 'sales' => self::EDIT, 'workshop' => self::VIEW,
         ],

@@ -14,6 +14,7 @@ use App\Services\Seo\ContentLimits;
 use App\Services\Seo\FocusKeywordAnalyzer;
 use App\Services\Seo\InboundLinks;
 use App\Services\Seo\Panel\SeoFieldAdvice;
+use App\Services\Seo\RouteAlternates;
 use App\Services\Seo\RouteSeoDefaults;
 use App\Services\Seo\SchemaOverrideParser;
 use App\Services\Seo\SeoContentText;
@@ -299,6 +300,10 @@ final class SeoSection
     private static function displayUrl(?string $slug, string $locale, ?string $routeKey): string
     {
         $urls = app(ContentUrl::class);
+
+        if (str_starts_with((string) $routeKey, SeoTarget::STORE_PAGE_PREFIX)) {
+            return app(RouteAlternates::class)->canonical(substr((string) $routeKey, strlen(SeoTarget::STORE_PAGE_PREFIX)), $locale);
+        }
 
         return $routeKey === SeoTarget::ROUTE_HOME || $slug === null ? $urls->absolute('', $locale) : $urls->absolute($slug, $locale);
     }

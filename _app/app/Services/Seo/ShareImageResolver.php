@@ -16,6 +16,7 @@ use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
 use Illuminate\Http\Request;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Storage;
 use Spatie\MediaLibrary\MediaCollections\Models\Media as BaseMedia;
 
@@ -29,7 +30,7 @@ final class ShareImageResolver
 
     private const string COVER = 'cover';
 
-    /** @var array<string, BaseMedia|null> pictures already read in this request (the meta tags and the product JSON-LD ask for the same one) */
+    /** @var array<string, Collection<int, Media>> pictures already read in this request (the meta tags and the product JSON-LD ask for the same one) */
     private array $pictures = [];
 
     private ?Request $picturesOf = null;
@@ -123,15 +124,15 @@ final class ShareImageResolver
             $this->picturesOf = $request;
         }
 
-        $key = $model.':'.$id.':'.$collection.':'.$locale;
+        // The pictures are read once per collection and picked per language: the share image asks for the page's language and the default one.
+        $key = $model.':'.$id.':'.$collection;
 
         if (! array_key_exists($key, $this->pictures)) {
-            $images = Media::query()->where('model_type', new $model()->getMorphClass())->where('model_id', $id)->where('collection_name', $collection)
+            $this->pictures[$key] = Media::query()->where('model_type', new $model()->getMorphClass())->where('model_id', $id)->where('collection_name', $collection)
                 ->where('mime_type', 'like', 'image/%')->orderBy('order_column')->orderBy('id')->get();
-            $this->pictures[$key] = $this->localized->pick($images, $locale);
         }
 
-        return $this->pictures[$key];
+        return $this->localized->pick($this->pictures[$key], $locale);
     }
 
     private function absolute(string $url): string

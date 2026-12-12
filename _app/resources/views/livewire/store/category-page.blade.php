@@ -63,7 +63,7 @@
 
         </div>
 
-        <div class="pb-safe flex shrink-0 flex-wrap gap-action border-t border-border px-card py-2 lg:hidden" data-filter-footer>
+        <div class="flex shrink-0 flex-wrap gap-action border-t border-border px-card pt-2 pb-safe-gap lg:hidden" data-filter-footer>
             @if ($chips !== [])
                 <x-store.button type="button" variant="secondary" wire:click="clearAll">{{ __('listing.clear_all') }}</x-store.button>
             @endif

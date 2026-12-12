@@ -44,7 +44,6 @@ return [
     'catalog' => 'Katalog',
     'corporate' => 'Kurumsal Sayfa',
     'post' => 'Blog Yazısı',
-    'price_matrix' => 'Fiyat Tablosu',
     'privacy_request' => 'KVKK Başvurusu',
     'product_question' => 'Ürün Sorusu',
     'production_job' => 'Üretim İşi',

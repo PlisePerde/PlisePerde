@@ -12,5 +12,5 @@
 
 {{-- The one reading column for editor-authored text (spec 064): prose type, paragraph and heading spacing and the reading width. --}}
 @if (! $slot->isEmpty())
-    <{{ $element }} {{ $attributes->class('rich-text') }} data-prose>{!! $html !!}</{{ $element }}>
+    <{{ $element }} {{ $attributes->class('rich-text') }} data-prose>{{ new \Illuminate\Support\HtmlString($html) }}</{{ $element }}>
 @endif

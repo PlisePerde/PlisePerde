@@ -41,16 +41,20 @@ final readonly class IysInbound
             return $result;
         }
 
+        $failed = false;
+
         foreach ($page->changes as $change) {
             try {
                 $this->apply($change) ? $result['applied']++ : $result['ignored']++;
             } catch (Throwable $exception) {
                 report($exception);
                 $result['ignored']++;
+                $failed = true;
             }
         }
 
-        if ($page->nextCursor !== null) {
+        // A change that failed stays ahead of the cursor, so the next pull takes it again (every change carries its own reference).
+        if ($page->nextCursor !== null && ! $failed) {
             Cache::forever(self::CURSOR_KEY, $page->nextCursor);
         }
 
@@ -60,6 +64,11 @@ final readonly class IysInbound
     private function apply(IysChange $change): bool
     {
         if (DB::table('consents')->where('iys_reference', $change->reference)->exists()) {
+            if ($change->action === 'withdrawn') {
+                // The withdrawal is written but the cancelling after it may not have finished: it is safe to run again (IYS-19).
+                $this->canceller->cancel($change->recipientKey, $change->channel);
+            }
+
             return false;
         }
 

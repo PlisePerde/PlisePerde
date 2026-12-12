@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Promotions;
 
+use App\Services\Cache\CacheVersions;
 use Illuminate\Support\Facades\DB;
 
 /**
@@ -56,6 +57,9 @@ final readonly class PromotionTitles
                 DB::table('promotion_translations')->insertOrIgnore($where + ['title' => $text, 'created_at' => $now, 'updated_at' => $now]);
             }
         }
+
+        // Query-builder writes fire no model event; the promotion name is printed on guest pages.
+        app(CacheVersions::class)->bumpContentAfterCommit();
     }
 
     /**

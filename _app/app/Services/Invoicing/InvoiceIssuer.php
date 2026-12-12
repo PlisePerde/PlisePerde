@@ -178,7 +178,13 @@ final readonly class InvoiceIssuer
         }
 
         if (! $result->issued) {
-            DB::table('invoices')->where('id', $invoice->id)->update(['status' => $result->waiting ? InvoiceStatus::Pending->value : InvoiceStatus::Failed->value, 'last_error' => Str::limit((string) $result->error, 480, ''), 'updated_at' => now()]);
+            $recorded = DB::table('invoices')->where('id', $invoice->id)->whereNotIn('status', [InvoiceStatus::Issued->value, InvoiceStatus::Cancelled->value])
+                ->update(['status' => $result->waiting ? InvoiceStatus::Pending->value : InvoiceStatus::Failed->value, 'last_error' => Str::limit((string) $result->error, 480, ''), 'updated_at' => now()]);
+
+            // Another run issued or cancelled this document while the integrator was called: its result stands, nothing is overwritten or alerted.
+            if ($recorded === 0) {
+                return;
+            }
 
             if (! $result->waiting) {
                 $this->alert->notify((int) $invoice->id, $order->order_number);

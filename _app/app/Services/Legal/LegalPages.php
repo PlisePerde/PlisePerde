@@ -200,6 +200,16 @@ final readonly class LegalPages
         return $cards;
     }
 
+    /**
+     * The group page a document is listed on (its document code), or null for a group page and for a document outside every group.
+     */
+    public function parentOf(string $code): ?string
+    {
+        $group = $this->groupOf($code);
+
+        return $group === null || $code === $this->indexOf($group) ? null : $this->indexOf($group);
+    }
+
     private function indexOf(string $group): string
     {
         return config()->string('legal.groups.'.$group.'.index');

@@ -31,9 +31,11 @@ final class ReviewAccess extends Component
 
     public string $code = '';
 
-    /** The number the code was asked for; empty while the form has not been sent, and also set (but never used) for a pair that matched nothing. */
+    /** Whether the code screen is showing. It is the same for a pair that matched and one that matched nothing: the number itself stays in the session, never in the page state the browser can read. */
     #[Locked]
-    public string $recipient = '';
+    public bool $codeSent = false;
+
+    private const string RECIPIENT_SESSION_KEY = 'review_access.recipient';
 
     public ?string $failure = null;
 
@@ -44,7 +46,7 @@ final class ReviewAccess extends Component
 
         // A filled trap sees the same next screen as a pair that matched nothing; no code is sent.
         if ($this->botTrapped()) {
-            $this->recipient = 'none';
+            $this->rememberRecipient(null);
 
             return;
         }
@@ -70,7 +72,7 @@ final class ReviewAccess extends Component
         SendReviewAccessCode::dispatch($recipient, app()->getLocale(), request()->ip());
 
         // The same screen follows a pair that matched nothing, so the answer does not tell which orders exist.
-        $this->recipient = $recipient ?? 'none';
+        $this->rememberRecipient($recipient);
     }
 
     public function verifyCode(ReviewAccessService $access): void
@@ -78,11 +80,13 @@ final class ReviewAccess extends Component
         $this->validate(['code' => ['required', 'string', 'max:12']]);
         $this->failure = null;
 
-        if ($this->recipient === '' || $this->tooManyAttempts()) {
+        $recipient = session(self::RECIPIENT_SESSION_KEY);
+
+        if (! $this->codeSent || $this->tooManyAttempts()) {
             return;
         }
 
-        $link = $this->recipient === 'none' ? null : $access->verify($this->orderNumber, $this->recipient, $this->code);
+        $link = is_string($recipient) ? $access->verify($this->orderNumber, $recipient, $this->code) : null;
 
         if ($link === null) {
             $this->failure = (string) __('store.review_access.wrong_code');
@@ -95,7 +99,14 @@ final class ReviewAccess extends Component
 
     public function startOver(): void
     {
-        $this->reset('recipient', 'code', 'failure');
+        session()->forget(self::RECIPIENT_SESSION_KEY);
+        $this->reset('codeSent', 'code', 'failure');
+    }
+
+    private function rememberRecipient(?string $recipient): void
+    {
+        $recipient === null ? session()->forget(self::RECIPIENT_SESSION_KEY) : session()->put(self::RECIPIENT_SESSION_KEY, $recipient);
+        $this->codeSent = true;
     }
 
     public function render(): View

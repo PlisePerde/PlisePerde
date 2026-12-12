@@ -28,16 +28,6 @@ final class GroupPriceException extends RuntimeException
         return self::forField('price_minor', 'price_not_positive', 'A group price must be greater than zero; a zero price would sell for free.');
     }
 
-    public static function matrixRequired(): self
-    {
-        return self::forField('price_matrix_id', 'matrix_required', 'The product is priced by a matrix: a group matrix is required.');
-    }
-
-    public static function matrixOfOtherProduct(): self
-    {
-        return self::forField('price_matrix_id', 'matrix_other_product', 'The matrix must be an active matrix of the same product.');
-    }
-
     public static function variantOfOtherProduct(): self
     {
         return self::forField('product_variant_id', 'variant_other_product', 'The variant must belong to the product.');

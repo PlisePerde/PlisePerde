@@ -49,6 +49,19 @@ enum LengthUnit: string
     }
 
     /**
+     * How many decimals the box of this unit takes: a millimetre is whole, an inch has thousandths, a centimetre one decimal at most
+     * (a millimetre is the smallest stored unit) whatever the setting allows.
+     */
+    public function inputDecimals(int $centimetreSetting): int
+    {
+        return match ($this) {
+            self::Centimetre => min($centimetreSetting, 1),
+            self::Millimetre => 0,
+            self::Inch => 3,
+        };
+    }
+
+    /**
      * Millimetres as the text a visitor reads in this unit.
      */
     public function text(int $millimetres, DimensionParser $parser, string $decimalSeparator): string

@@ -4,12 +4,14 @@ declare(strict_types=1);
 
 namespace App\Filament\Customer\Auth;
 
+use App\Filament\Customer\Concerns\RemembersShopHome;
 use App\Filament\Support\ExpiredResetLink;
 use App\Jobs\SendPasswordResetLink;
 use App\Services\Identity\IdentifierDigest;
 use App\Services\Identity\PhoneDefaultCountry;
 use App\Services\Security\RateLimits;
 use Filament\Auth\Pages\PasswordReset\RequestPasswordReset;
+use Filament\Facades\Filament;
 use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
 use Filament\Support\Components\Attributes\Exposed;
@@ -23,6 +25,8 @@ use Illuminate\Support\Facades\RateLimiter;
  */
 final class CustomerRequestPasswordReset extends RequestPasswordReset
 {
+    use RemembersShopHome;
+
     private const int MAX_EMAIL_LENGTH = 254;
 
     /**
@@ -32,6 +36,7 @@ final class CustomerRequestPasswordReset extends RequestPasswordReset
     #[\Override]
     public function mount(): void
     {
+        $this->returnToTheShopInThisLanguage(Filament::auth()->check());
         parent::mount();
 
         $email = session()->get(ExpiredResetLink::EMAIL, request()->query('email'));

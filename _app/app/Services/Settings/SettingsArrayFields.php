@@ -59,6 +59,8 @@ final readonly class SettingsArrayFields
         'seo.title_template' => ArrayFieldKind::LocalizedText,
         'appearance.announcement_text' => ArrayFieldKind::LocalizedLongText,
         'appearance.announcement_link' => ArrayFieldKind::LocalizedText,
+        'appearance.made_to_measure_badge_text' => ArrayFieldKind::LocalizedText,
+        'appearance.new_badge_text' => ArrayFieldKind::LocalizedText,
         'maintenance.message' => ArrayFieldKind::LocalizedLongText,
         'contact.holiday_notice' => ArrayFieldKind::LocalizedLongText,
         'contact.showroom_info' => ArrayFieldKind::LocalizedLongText,

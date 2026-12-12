@@ -6,7 +6,6 @@ namespace App\Observers;
 
 use App\Enums\PublicationStatus;
 use App\Exceptions\Catalog\CatalogRuleException;
-use App\Models\PriceMatrix;
 use App\Models\Product;
 use App\Models\User;
 use App\Services\Audit\AuditLogger;
@@ -25,13 +24,6 @@ final class ProductPublicationObserver
         // KAT-02: carts, order copies and reports read the type of a product that was on sale, so no writer may change it.
         if ($product->exists && $product->isDirty('type') && $product->getOriginal('published_at') !== null) {
             throw CatalogRuleException::typeLockedAfterPublication();
-        }
-
-        // SQLite cannot add the circular foreign key of products and price tables (MIG-04), so the reference is checked here on
-        // both engines: a default price table must exist and belong to this product.
-        if ($product->isDirty('default_price_matrix_id') && $product->default_price_matrix_id !== null
-            && ! PriceMatrix::query()->whereKey($product->default_price_matrix_id)->where('product_id', $product->id)->exists()) {
-            throw CatalogRuleException::unknownPriceTable((int) $product->default_price_matrix_id);
         }
 
         if ($product->status === PublicationStatus::Published) {

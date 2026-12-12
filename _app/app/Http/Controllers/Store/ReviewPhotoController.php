@@ -22,9 +22,9 @@ final readonly class ReviewPhotoController
 
     public function __construct(private ReviewPhotos $photos) {}
 
-    public function __invoke(Request $request, string $publicId): Response
+    public function __invoke(Request $request, string $fileName): Response
     {
-        $photo = $this->photos->find($publicId);
+        $photo = $this->photos->find($fileName);
         abort_if($photo === null, 404);
 
         $approved = $photo['approved'];

@@ -15,7 +15,7 @@ return [
     'wizard' => [
         'step_number' => 'Adım :number',
         'step_of' => 'Adım :current / :total',
-        'change' => 'Değiştir',
+        'change' => 'Düzenle',
         'total' => 'Toplam fiyat: :price',
         'updating' => 'Fiyat güncelleniyor.',
     ],

@@ -83,9 +83,6 @@ return [
     // Bulk price: preview rows per page and lines shown in the detail of a past change.
     'bulk_price' => ['preview_page' => 100, 'history_detail_rows' => 200],
 
-    // Widths shown side by side in the price table grid.
-    'price_table' => ['grid_columns' => 30],
-
     // The sidebar search lists at most this many menu links above the record results.
     'menu' => [
         'search_results' => 8,

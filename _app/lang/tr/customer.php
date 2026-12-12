@@ -47,6 +47,7 @@ return [
     ],
     'security' => [
         'title' => 'Güvenlik',
+        'unknown_device' => 'Tanınmayan Aygıt',
         'current_password' => 'Mevcut Şifre',
         'new_password' => 'Yeni Şifre',
         'new_password_confirmation' => 'Yeni Şifre (Tekrar)',

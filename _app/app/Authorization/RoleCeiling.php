@@ -23,7 +23,7 @@ final class RoleCeiling
     /** Resources and widgets whose screens carry prices or customer data and gate no single field. */
     private const array SHARED_SUBJECTS = [
         'Customer', 'CustomerGroup', 'Segment', 'Invoice', 'BankTransferPayment', 'BankStatementLine', 'DealerApplication', 'ContactMessage',
-        'PrivacyRequest', 'MessageLog', 'SuppressedAddress', 'PriceMatrix', 'Promotion', 'Offer', 'MarginReport',
+        'PrivacyRequest', 'MessageLog', 'SuppressedAddress', 'Promotion', 'Offer', 'MarginReport',
         'SalesReport', 'CampaignReport', 'AbandonedCartReport', 'SalesSummaryWidget', 'SalesTrendChartWidget', 'NewCustomersChartWidget', 'PendingCollectionChartWidget',
         'PendingBankTransfersWidget', 'AbandonedCartRecoveryWidget', 'User', 'Role', 'Activity', 'BackInStockSubscription',
         'NewsletterSubscriber',

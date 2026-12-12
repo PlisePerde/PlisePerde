@@ -9,6 +9,9 @@ use App\Settings\SeoSettings;
 use App\Settings\ShippingSettings;
 
 return [
+    // Environments where stand-in (demo) data is never written. Read by the demo seeders and `demo:company-info`; the Demo seeder folder is not shipped to a server, so the list lives here, where the command can always read it.
+    'demo_guarded_environments' => ['production', 'staging'],
+
     // The PHP command-line binary written into the scheduler cron line; empty uses the binary that runs the command (PHP_BINARY). Set it when the line is made from a web request (php-fpm).
     'php_cli' => env('OPS_PHP_CLI', ''),
 
@@ -40,6 +43,12 @@ return [
 
     'queue_worker' => [
         'queues' => 'critical,default,notifications,media,low',
+        // The second worker drains only these queues, so a long `low` job (sitemap warm-up, SEO audit) never holds back a sign-in code.
+        'priority_queues' => 'critical,notifications',
+        // The worker stops cleanly after the job that passes this many MB (the framework default of 128 would end it at every heavy job);
+        // heavy jobs raise the PHP limit to `memory_limit` themselves (MemoryLimit), so a command line left on 128M still finishes them.
+        'memory_mb' => 384,
+        'memory_limit' => env('OPS_QUEUE_MEMORY_LIMIT', '512M'),
         'max_time_seconds' => 50,
         'tries' => 3,
         // A job is killed after this many seconds; it must stay shorter than queue.connections.database.retry_after (queues.md, worker timeouts).

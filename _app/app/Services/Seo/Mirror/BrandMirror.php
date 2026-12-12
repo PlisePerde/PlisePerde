@@ -33,7 +33,7 @@ final readonly class BrandMirror
             $blocks = (array) ($translation?->content_blocks['blocks'] ?? []);
             $summary = trim((string) preg_replace('/\s+/u', ' ', (string) $translation?->summary));
             $items = $this->products->for($this->brands->productIds($brand), $locale);
-            $body = BlocksMarkdown::render(array_values(array_filter($blocks, static fn (mixed $block): bool => is_array($block) && ($block['type'] ?? null) !== 'faq')));
+            $body = BlocksMarkdown::render(BlocksMarkdown::withoutFaq($blocks));
 
             if ($items !== []) {
                 $body .= "\n\n## ".(string) __('store.brands.products', ['brand' => $brand->name, 'count' => count($items)])."\n\n"

@@ -36,7 +36,7 @@ return [
     'token_submit' => ['max' => 30, 'decay_seconds' => 60],
     'download' => ['max' => 30, 'decay_seconds' => 60],
     'review_photo' => ['max' => 120, 'decay_seconds' => 60],
-    'livewire_upload' => ['max' => 60, 'decay_seconds' => 60],
+    'livewire_upload' => ['max' => 20, 'decay_seconds' => 60],
     // Redirects from the former address of a renamed picture; one page may ask for many.
     'moved_media' => ['max' => 120, 'decay_seconds' => 60],
 ];

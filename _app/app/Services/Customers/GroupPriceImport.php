@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace App\Services\Customers;
 
-use App\Enums\PricingStrategy;
 use App\Exceptions\Customers\GroupPriceException;
 use App\Exceptions\Pricing\SheetTooLargeException;
 use App\Models\CustomerGroup;
@@ -142,10 +141,6 @@ final readonly class GroupPriceImport
 
         if ($variant === null || ! $product instanceof Product) {
             return 'unknown_sku';
-        }
-
-        if ($product->pricing_strategy === PricingStrategy::Matrix) {
-            return 'matrix';
         }
 
         if (in_array($product->type->value, ['service', 'fabric_sample'], true)) {

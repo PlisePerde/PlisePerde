@@ -86,6 +86,8 @@ return [
         'warranty_text' => 'Products are covered by a warranty.',
         'returns_label' => 'Returns Information',
         'returns_text' => 'Return conditions are stated clearly before you order.',
+        'own_production_label' => 'Our Own Production',
+        'own_production_text' => 'We make the blinds ourselves, with no middleman.',
         'made_to_measure_label' => 'Made to Measure',
         'made_to_measure_text' => 'Every blind is made to the size you order.',
     ],

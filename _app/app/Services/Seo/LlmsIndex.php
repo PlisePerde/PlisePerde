@@ -38,7 +38,7 @@ final readonly class LlmsIndex
     public function __construct(private SeoMetaResolver $resolver, private LegalPages $legal, private ContentAlternates $alternates, private ProductText $text) {}
 
     /**
-     * @return array<string, list<array{name: string, slug: string, description: string|null}>> section key => entries; empty sections are left out
+     * @return array<string, list<array{name: string, slug: string, description: string|null, brand?: true}>> section key => entries; empty sections are left out
      */
     public function sections(string $locale): array
     {
@@ -82,7 +82,7 @@ final readonly class LlmsIndex
 
     /**
      * @param  iterable<Category|Page|Post|Product>  $models
-     * @return list<array{name: string, slug: string, description: string|null}>
+     * @return list<array{name: string, slug: string, description: string|null, brand?: true}>
      */
     private function models(iterable $models, string $column, string $locale, string $nameField): array
     {
@@ -100,7 +100,8 @@ final readonly class LlmsIndex
                 continue;
             }
 
-            $entries[] = ['name' => $name, 'slug' => $slug, 'description' => $this->description($model, $locale)];
+            // A brand page lives one level below the root (`/marka/{slug}/`, ADR-0777), so its line must not use the root address.
+            $entries[] = ['name' => $name, 'slug' => $slug, 'description' => $this->description($model, $locale), ...($model instanceof Page && $model->kind === Page::KIND_BRAND ? ['brand' => true] : [])];
         }
 
         return $entries;
@@ -121,7 +122,7 @@ final readonly class LlmsIndex
     }
 
     /**
-     * @return list<array{name: string, slug: string, description: string|null}>
+     * @return list<array{name: string, slug: string, description: string|null, brand?: true}>
      */
     private function legalEntries(string $locale): array
     {

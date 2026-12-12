@@ -75,6 +75,16 @@ final readonly class IndexNow
             return;
         }
 
+        if (is_string($row->route_key) && str_starts_with($row->route_key, SeoTarget::LEGAL_PREFIX)) {
+            $slug = (string) config('legal.pages.'.substr($row->route_key, strlen(SeoTarget::LEGAL_PREFIX)).'.'.$row->locale);
+
+            if ($slug !== '') {
+                $this->queue([$this->urls->absolute($slug, $row->locale)]);
+            }
+
+            return;
+        }
+
         if ($row->route_key !== null) {
             $this->queue([$row->route_key === SeoTarget::ROUTE_HOME ? $this->urls->absolute('', $row->locale) : rtrim($this->general->site_url, '/').app(StorePages::class)->path('blog', $row->locale)]);
 

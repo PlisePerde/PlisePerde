@@ -714,7 +714,7 @@ return [
         'evidence' => [
             'test' => 'tests/Feature/Storefront/DesignSystemV2/Integration/ComponentRenderEvidenceTest.php',
             'specimen' => 'sg-l-fabric-facts',
-            'consumer' => 'resources/views/livewire/store/product-wizard.blade.php',
+            'consumer' => 'resources/views/livewire/store/wizard-groups.blade.php',
             'reviewed' => '2026-12-05',
         ],
     ],
@@ -1274,7 +1274,7 @@ return [
         'evidence' => [
             'test' => 'tests/Feature/Storefront/DesignSystemV2/Integration/ComponentRenderEvidenceTest.php',
             'specimen' => 'sg-l-option-card',
-            'consumer' => 'resources/views/livewire/store/product-wizard.blade.php',
+            'consumer' => 'resources/views/livewire/store/wizard-groups.blade.php',
             'reviewed' => '2026-12-05',
         ],
     ],
@@ -2053,7 +2053,7 @@ return [
         'evidence' => [
             'test' => 'tests/Feature/Storefront/DesignSystemV2/Commerce/CommerceComponentsDesignTest.php',
             'specimen' => 'sg-l-swatch',
-            'consumer' => 'resources/views/livewire/store/product-wizard.blade.php',
+            'consumer' => 'resources/views/livewire/store/wizard-groups.blade.php',
             'reviewed' => '2026-12-05',
         ],
     ],
@@ -2269,6 +2269,14 @@ return [
             'specimen' => 'sg-l-turnstile',
             'consumer' => 'resources/views/livewire/store/appointment-form.blade.php',
             'reviewed' => '2026-12-05',
+        ],
+    ],
+    'stars' => [
+        'stable_since' => '1.5.0',
+        'evidence' => [
+            'test' => 'tests/Feature/Storefront/ShoppingComponentsTest.php',
+            'consumer' => 'resources/views/store/product.blade.php',
+            'reviewed' => '2026-12-11',
         ],
     ],
     'unit-price' => [

@@ -4,9 +4,11 @@ declare(strict_types=1);
 
 namespace App\Services\Seo;
 
+use App\Http\Controllers\Store\PageController;
 use App\Models\Brand;
 use App\Models\Category;
 use App\Models\Page;
+use App\Models\PageTranslation;
 use App\Models\Post;
 use App\Models\Product;
 use App\Models\Slug;
@@ -33,6 +35,7 @@ use App\Services\Seo\Mirror\BrandMirror;
 use App\Services\Seo\Mirror\CategoryMirror;
 use App\Services\Seo\Mirror\HomeMirror;
 use App\Services\Seo\Mirror\MirrorRenderer;
+use App\Services\Seo\Mirror\PageListings;
 use App\Services\Seo\Mirror\ProductMirror;
 use App\Services\Seo\Mirror\StorePageMirror;
 use App\Services\Seo\Mirror\UtilityPages;
@@ -83,6 +86,7 @@ final readonly class MarkdownMirror
         private StorePageMirror $storePages,
         private UtilityPages $utility,
         private Locales $locales,
+        private PageListings $listings,
     ) {}
 
     /**
@@ -133,7 +137,7 @@ final readonly class MarkdownMirror
         $body = $this->cached($type, (int) $model->getKey(), $locale, fn (): string => match (true) {
             $model instanceof Product => $this->products->render($model, $locale, $canonical, $contextual),
             $model instanceof Category => $this->categories->render($model, $locale, $canonical, fn (string $target, bool $mirrored): string => $mirrored ? $this->url($target, $locale) : $this->urls->absolute($target, $locale), $contextual),
-            default => $this->article($model, $locale, $canonical, $contextual),
+            default => $this->article($model, $locale, $canonical, $slug, $contextual),
         }, ($model instanceof Product ? $this->products->questionContext($model->id) : '').json_encode($contextual, JSON_THROW_ON_ERROR));
         $updated = $model->getAttribute('updated_at');
         $modified = $this->freshness->observe($type, (string) $model->getKey(), $locale, $this->fingerprints->of($model, $locale), $updated instanceof CarbonInterface ? $updated : null);
@@ -461,11 +465,11 @@ final readonly class MarkdownMirror
      *
      * @param  list<array{name: string, url: string}>  $contextual
      */
-    private function article(Model $model, string $locale, string $canonical, array $contextual = []): string
+    private function article(Model $model, string $locale, string $canonical, string $slug, array $contextual = []): string
     {
         assert($model instanceof Page || $model instanceof Post);
 
-        return $this->renderer->inLocale($locale, function () use ($model, $locale, $canonical, $contextual): string {
+        return $this->renderer->inLocale($locale, function () use ($model, $locale, $canonical, $slug, $contextual): string {
             $translation = $model->translation($locale);
             $summary = $translation?->getAttribute($model instanceof Page ? 'summary' : 'excerpt');
             $blocks = (array) ($translation?->getAttribute('content_blocks')['blocks'] ?? []);
@@ -480,12 +484,20 @@ final readonly class MarkdownMirror
                 ], static fn (string $value): bool => $value !== '');
             }
 
+            $body = BlocksMarkdown::render(BlocksMarkdown::withoutFaq($blocks));
+
+            // What the page lists below its text (the cards of a hub, the places around a region) comes from the page's own view data.
+            if ($model instanceof Page && $translation instanceof PageTranslation) {
+                $listings = $this->listings->markdown(app(PageController::class)->viewData($model, $translation, $slug, $locale), $locale, fn (string $path): string => $this->addressOfPath($path, $locale));
+                $body = trim($body."\n\n".$listings);
+            }
+
             return $this->renderer->render('article', $locale, [
                 'title' => (string) $translation?->getAttribute('title'),
                 'summary' => is_string($summary) && $summary !== '' ? trim((string) preg_replace('/\s+/u', ' ', $summary)) : null,
                 'canonical' => $canonical,
                 'facts' => $facts,
-                'body' => BlocksMarkdown::render(array_values(array_filter($blocks, static fn (mixed $block): bool => is_array($block) && ($block['type'] ?? null) !== 'faq'))),
+                'body' => $body,
                 'faq' => array_map(static fn (array $item): array => ['question' => $item['question'], 'answer' => RichText::plain($item['answer'])], [...PageBlocks::faqItems(['blocks' => $blocks]), ...$this->resolver->faqOf($this->resolver->row(SeoTarget::of($model), $locale)), ...($model instanceof Page ? $this->faqs->forPage($model->kind, $locale) : [])]),
                 'related' => $this->withoutRepeats([...($model instanceof Post ? array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->url($link['slug'], $locale)], $this->related->categories($locale)) : []), ...$contextual]),
             ]);
@@ -506,6 +518,11 @@ final readonly class MarkdownMirror
         }
 
         $canonical = $this->urls->absolute($slug, $locale);
+        // A group page (Sözleşmelerimiz, Politikalarımız) is its short text and the list of its documents: the first line repeats the title.
+        $group = $this->legal->groupOpenedBy($code);
+        $cards = $group === null ? [] : $this->legal->members($group, $locale);
+        $text = $group === null ? $page['body'] : (string) preg_replace('/^[^\n<]+\n\n/u', '', $page['body']);
+        $list = implode("\n", array_map(fn (array $card): string => '- ['.MarkdownEscape::inline($card['label']).']('.$this->addressOfPath($card['url'], $locale).')'.($card['description'] === '' ? '' : ': '.$card['description']), $cards));
         $body = $this->cached('legal-'.$code, $page['version_no'], $locale, fn (): string => $this->renderer->inLocale($locale, fn (): string => $this->renderer->render('article', $locale, [
             'title' => (string) __('store.legal.documents.'.$code),
             'summary' => null,
@@ -514,10 +531,10 @@ final readonly class MarkdownMirror
                 (string) __('mirror.version') => (string) $page['version_no'],
                 (string) __('mirror.effective_at') => $page['effective_at'] === null ? '' : app(ShopClock::class)->displayDate(Carbon::parse($page['effective_at'], 'UTC')),
             ], static fn (string $value): bool => $value !== ''),
-            'body' => RichText::markdown($page['body'], $this->general->site_url, true),
+            'body' => trim(RichText::markdown($text, $this->general->site_url, true).($list === '' ? '' : "\n\n".$list)),
             'faq' => [],
             'related' => [],
-        ])));
+        ])), $list);
         $modified = $this->freshness->observe('legal', $code, $locale, $this->fingerprints->hash([$page['version_no'], $page['body']]), $page['effective_at'] === null ? null : Carbon::parse($page['effective_at'], 'UTC'));
 
         return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];

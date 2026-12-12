@@ -31,6 +31,7 @@ final readonly class ExchangeExcessRefund
      */
     public function handle(string $returnPublicId, ?int $actorId): string
     {
+        $key = $this->refunds->exchangeExcessKey($returnPublicId);
         $pending = $this->refunds->pendingExchangeExcess($returnPublicId);
 
         if ($pending === 0) {
@@ -43,6 +44,6 @@ final readonly class ExchangeExcessRefund
             throw ReturnRequestException::cardProviderUnavailable();
         }
 
-        return $this->refunds->refundExchangeExcess($returnPublicId, $this->refunds->shareOver($returnPublicId, $pending), $provider, $actorId);
+        return $this->refunds->refundExchangeExcess($returnPublicId, $this->refunds->shareOver($returnPublicId, $pending), $provider, $actorId, $key);
     }
 }

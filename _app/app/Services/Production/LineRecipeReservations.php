@@ -102,8 +102,7 @@ final readonly class LineRecipeReservations
             return;
         }
 
-        DB::table('material_shortages')->where('id', $existing->id)->update([
-            'quantity' => ($existing->status === 'open' ? (int) $existing->quantity : 0) + $missing, 'status' => 'open', 'covered_at' => null, 'updated_at' => now(),
-        ]);
+        // $missing is the whole part the held reservation lacks, recomputed on every run: it replaces the stored amount, it is never added to it.
+        DB::table('material_shortages')->where('id', $existing->id)->update(['quantity' => $missing, 'status' => 'open', 'covered_at' => null, 'updated_at' => now()]);
     }
 }

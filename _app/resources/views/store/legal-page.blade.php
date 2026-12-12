@@ -1,9 +1,9 @@
-<x-store.layout :title="$title" :description="$description" :canonical="$canonical" :alternates="$alternates" :markdown-url="$markdownUrl" :json-ld="$jsonLd" page-type="legal">
+<x-store.layout :title="$title" :description="$description" :canonical="$canonical" :alternates="$alternates" :markdown-url="$markdownUrl" :json-ld="$jsonLd" :seo="$seo" page-type="legal">
     <x-slot:header>
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="legal" :title="$title" :description="__('store.legal.version_line', ['version' => $page['version_no'], 'date' => $page['effective_at'] ? app(\App\Services\Localization\ShopClock::class)->displayDate($page['effective_at']) : '—'])" />
+    <x-store.page-header type="legal" :schema="false" :breadcrumbs="$breadcrumbs" :title="$title" :description="__('store.legal.version_line', ['version' => $page['version_no'], 'date' => $page['effective_at'] ? app(\App\Services\Localization\ShopClock::class)->displayDate($page['effective_at']) : '—'])" />
 
     <article class="container-page section-space min-w-0">
         <div class="flex max-w-(--container-prose) min-w-0 flex-col gap-stack break-words hyphens-auto">

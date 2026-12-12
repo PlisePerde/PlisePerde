@@ -14,6 +14,7 @@ use App\Livewire\Concerns\AnnouncesCartAddition;
 use App\Livewire\Concerns\EditsCartLine;
 use App\Livewire\Concerns\FiltersWizardFabrics;
 use App\Livewire\Concerns\ManagesWizardChoices;
+use App\Livewire\Concerns\ManagesWizardLines;
 use App\Livewire\Concerns\ManagesWizardRequests;
 use App\Livewire\Concerns\ManagesWizardServices;
 use App\Livewire\Concerns\RestoresWizardState;
@@ -47,6 +48,7 @@ use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\Auth;
 use Livewire\Attributes\Computed;
 use Livewire\Attributes\Locked;
+use Livewire\Attributes\Session;
 use Livewire\Component;
 
 /**
@@ -77,6 +79,7 @@ final class ProductWizard extends Component
     use EditsCartLine;
     use FiltersWizardFabrics;
     use ManagesWizardChoices;
+    use ManagesWizardLines;
     use ManagesWizardRequests;
     use ManagesWizardServices;
     use RestoresWizardState;
@@ -135,6 +138,14 @@ final class ProductWizard extends Component
     #[Locked]
     public bool $priceThrottled = false;
 
+    /** The shopper's own name for the window or room this line is for; it travels with the cart line (CartService::nameRoom) and stays in the session of that product, so a refresh does not lose it. */
+    #[Session(key: 'wizard-room-name-{productId}')]
+    public string $roomName = '';
+
+    /** The quantity of the line just added, while the "add another size" panel shows; null otherwise. */
+    #[Locked]
+    public ?int $addedQuantity = null;
+
     public string $notifyEmail = '';
 
     public bool $notifySent = false;
@@ -191,7 +202,7 @@ final class ProductWizard extends Component
      * The steps in page order: size, one per visible option group (SHB-03; groups set to share a step stay together, Q-09), the
      * services when any is offered, and the summary.
      *
-     * @return list<array{type: string, valid: bool, summary: string|null, groupIds: list<int>}>
+     * @return list<array{type: string, valid: bool, summary: string|null, groupIds: list<int>, sizeValid?: bool}>
      */
     public function wizardSteps(): array
     {
@@ -199,7 +210,7 @@ final class ProductWizard extends Component
         $steps = [];
         $beforeSize = [];
         $visible = $this->visibleGroups();
-        [$numbers] = app(WizardSteps::class)->numbers(array_map(static fn (array $step): array => ['id' => $step['group']->id, 'code' => $step['group']->code_key], $visible));
+        [$numbers] = app(WizardSteps::class)->numbers(array_map(static fn (array $step): array => ['id' => $step['group']->id, 'shares_previous' => $step['group']->shares_step_with_previous], $visible));
 
         foreach (collect($visible)->groupBy(static fn (array $step): int => $numbers[$step['group']->id]) as $rows) {
             $chosen = $rows->map(fn (array $step): ?string => $this->chosenName($step))->filter()->implode(', ');
@@ -219,7 +230,16 @@ final class ProductWizard extends Component
         }
 
         if ($this->madeToMeasure) {
-            array_unshift($steps, ['type' => 'size', 'valid' => $this->sizeStepIsValid(), 'summary' => $this->sizeSummary(), 'groupIds' => []]);
+            // The first group step (mounting, profile colour) opens inside the size step as soon as the size is right.
+            $merged = $steps !== [] ? array_shift($steps) : null;
+            $sizeValid = $this->sizeStepIsValid();
+            array_unshift($steps, [
+                'type' => 'size',
+                'valid' => $sizeValid && ($merged['valid'] ?? true),
+                'summary' => implode(', ', array_filter([$this->sizeSummary(), $merged['summary'] ?? null])) ?: null,
+                'groupIds' => $merged['groupIds'] ?? [],
+                'sizeValid' => $sizeValid,
+            ]);
         }
 
         array_unshift($steps, ...$beforeSize);
@@ -228,7 +248,10 @@ final class ProductWizard extends Component
             $steps[] = ['type' => 'services', 'valid' => true, 'summary' => $this->chosenServices === [] ? null : implode(', ', array_column($this->chosenServices, 'name')), 'groupIds' => []];
         }
 
-        $steps[] = ['type' => 'summary', 'valid' => $this->pricing['breakdown'] !== null, 'summary' => null, 'groupIds' => []];
+        // A made-to-measure product has no summary step: its last step carries the add button, the size rows already show the prices.
+        if (! $this->madeToMeasure) {
+            $steps[] = ['type' => 'summary', 'valid' => $this->pricing['breakdown'] !== null, 'summary' => null, 'groupIds' => []];
+        }
 
         return $steps;
     }
@@ -312,7 +335,15 @@ final class ProductWizard extends Component
      */
     private function priceRequest(?array $choices = null): ?PriceRequest
     {
-        if ($this->madeToMeasure && ($this->widthMm === null || $this->heightMm === null)) {
+        return $this->requestFor($this->widthMm, $this->heightMm, $choices ?? $this->choices, $this->quantity);
+    }
+
+    /**
+     * @param  array<string, string>  $choices
+     */
+    private function requestFor(?int $widthMm, ?int $heightMm, array $choices, int $quantity): ?PriceRequest
+    {
+        if ($this->madeToMeasure && ($widthMm === null || $heightMm === null)) {
             return null;
         }
 
@@ -320,7 +351,7 @@ final class ProductWizard extends Component
         $fabricId = null;
 
         foreach ($this->groups as $step) {
-            $valueKey = ($choices ?? $this->choices)[$step['group']->code_key] ?? null;
+            $valueKey = $choices[$step['group']->code_key] ?? null;
 
             foreach ($step['options'] as $option) {
                 if ($option->value_key === $valueKey) {
@@ -330,6 +361,6 @@ final class ProductWizard extends Component
             }
         }
 
-        return new PriceRequest($this->productId, $this->variantId($fabricId), $this->madeToMeasure ? $this->widthMm : null, $this->madeToMeasure ? $this->heightMm : null, $optionIds, $this->quantity);
+        return new PriceRequest($this->productId, $this->variantId($fabricId), $this->madeToMeasure ? $widthMm : null, $this->madeToMeasure ? $heightMm : null, $optionIds, $quantity);
     }
 }

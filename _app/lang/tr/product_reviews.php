@@ -3,6 +3,8 @@
 declare(strict_types=1);
 
 return [
+    /** The word after the product name in the file name of a review photo (ASCII, it is part of the address). */
+    'photo_file_word' => 'musteri-fotografi',
     'card' => [
         'average' => 'Ortalama puan:',
     ],

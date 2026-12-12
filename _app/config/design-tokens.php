@@ -143,6 +143,7 @@ $group('semantic', 'color', 'none', [
     '--color-success' => ['Success colour', 'Success text, borders and icons; passes 5:1 on white.'],
     '--color-danger' => ['Danger colour', 'Error text, borders, icons and the sale badge.'],
     '--color-warning' => ['Warning colour', 'Warning text, borders and icons.'],
+    '--color-rating' => ['Rating star colour', 'The filled stars of a product rating.'],
     '--color-info' => ['Information colour', 'Informational accents.'],
     '--color-border' => ['Hairline border', 'Dividers, cards and table rules.'],
     '--color-border-strong' => ['Control border', 'Form fields and secondary buttons; 3:1 against white (WCAG 1.4.11).'],
@@ -206,7 +207,7 @@ $group('semantic', 'color', 'none', [
 // Text roles (spec 064): size, line height and weight of every role; type-<role> reads them.
 $roles = [
     'display' => 'Home campaign heading', 'page-title' => 'Page heading', 'section-title' => 'Section, dialog and step heading',
-    'card-title' => 'Card and product name', 'item-title' => 'Row name', 'body' => 'Interface text', 'prose' => 'Long reading text',
+    'card-title' => 'Card and product name', 'option-title' => 'Option card name', 'item-title' => 'Row name', 'body' => 'Interface text', 'prose' => 'Long reading text',
     'description' => 'Text under a heading', 'label' => 'Field, legend and button label', 'caption' => 'Hint, meta and help',
     'eyebrow' => 'Uppercase eyebrow', 'data' => 'Measures, codes and figures with units', 'nav-label' => 'Tab bar label',
     'price-lg' => 'Product and order total', 'price' => 'Card and line amount', 'field' => 'Typed text in a field',
@@ -239,6 +240,8 @@ foreach ($spaces as $name => [$label, $responsive]) {
         $entries["--spacing-{$name}"]['responsive'] = $responsive;
     }
 }
+// The one space role that is a share of the width it sits in, not a length.
+$group('semantic', 'dimension', '%', ['--spacing-description-after' => ['Space after a short description', 'Spacing role: mb-description-after, 2.5% of the width of the block.']]);
 $group('semantic', 'dimension', 'rem', [
     '--spacing-control-lg' => ['Large control height', '48px: add to cart and complete payment.'],
     '--spacing-control-visual-sm' => ['Small control look', '32px: chips and tags, with a 44px hit area.'],

@@ -46,12 +46,13 @@ final readonly class MaterialImport
         $sheet = $this->file->read($path, $extension, self::COLUMNS, self::headerLabels());
         $result = ['rows' => [], 'new' => 0, 'changed' => 0, 'same' => 0, 'errors' => $sheet['error'] === null ? [] : [['line' => 1, 'code' => $sheet['error']]]];
         $seen = [];
+        $known = Material::query()->get()->keyBy(static fn (Material $material): string => SkuNormalizer::fold((string) $material->getAttribute('code_key')));
 
         foreach ($sheet['rows'] as $line => $row) {
             $kind = $this->kindOf($row['kind']);
             // Codes are upper case ASCII (SkuNormalizer); a file written in lower case still finds the material it names.
             $code = SkuNormalizer::fold($row['code']);
-            $existing = Material::query()->whereRaw('UPPER(code_key) = ?', [$code])->first();
+            $existing = $known->get($code);
             $waste = preg_match(self::PERCENT, $row['waste_percent'] === '' ? '0' : $row['waste_percent']) === 1 ? MinorUnits::parse($row['waste_percent'] === '' ? '0' : $row['waste_percent']) : null;
             $problem = match (true) {
                 preg_match(SkuNormalizer::PATTERN, $code) !== 1 || strlen($code) > 64 => 'value_key',

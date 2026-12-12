@@ -58,8 +58,6 @@ final readonly class LocaleObserver
 
     private function bump(): void
     {
-        foreach (self::AFFECTED_CACHES as $cache) {
-            $this->versions->bump($cache);
-        }
+        $this->versions->bumpAfterCommit(...self::AFFECTED_CACHES);
     }
 }

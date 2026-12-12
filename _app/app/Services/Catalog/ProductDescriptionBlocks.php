@@ -7,6 +7,8 @@ namespace App\Services\Catalog;
 use App\Contracts\ContentDocumentKeeper;
 use App\Exceptions\Content\PageException;
 use App\Models\Product;
+use App\Services\Cache\CacheVersions;
+use App\Services\Catalog\Listing\ListingCatalog;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\RichBlocks;
 use App\Services\Media\MediaUsage;
@@ -40,6 +42,11 @@ final readonly class ProductDescriptionBlocks
             $row->update(['content_blocks' => $document['blocks'] === [] ? null : $this->documents->keepUnchanged(is_string($previous) ? $previous : null, $document)]);
             $this->usage->sync($product, 'blocks.'.$locale, RichBlocks::mediaIds($document['blocks']));
         }
+
+        // Written with the query builder (no model event): the product page, its mirror and the listings must not keep the old blocks.
+        $versions = app(CacheVersions::class);
+        $versions->bumpContentAfterCommit();
+        $versions->bumpAfterCommit(ListingCatalog::CACHE_GROUP);
 
         $product->unsetRelation('translations');
     }

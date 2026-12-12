@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'section' => 'Gerelateerde links',
-    'hint' => 'Onderaan de pagina worden maximaal drie gerelateerde pagina\'s getoond. In de automatische modus bepalen titel, samenvatting en tekst van de pagina de links; in de handmatige modus kiest u ze zelf; in de uit-modus worden geen links getoond.',
+    'hint' => 'Onderaan de pagina worden maximaal drie gerelateerde pagina’s getoond. In de automatische modus bepalen titel, samenvatting en tekst van de pagina de links; in de handmatige modus kiest u ze zelf; in de uit-modus worden geen links getoond.',
     'mode' => 'Modus',
     'mode_auto' => 'Automatisch',
     'mode_manual' => 'Handmatig',

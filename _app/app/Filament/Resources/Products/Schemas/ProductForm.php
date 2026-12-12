@@ -14,7 +14,7 @@ use App\Filament\Schemas\ColourSelect;
 use App\Filament\Schemas\ContentEditorField;
 use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
-use App\Filament\Schemas\PublicImageUpload;
+use App\Filament\Schemas\LibraryGallery;
 use App\Filament\Schemas\QuantityInput;
 use App\Filament\Schemas\RelatedLinksSection;
 use App\Filament\Schemas\RichTextField;
@@ -24,6 +24,7 @@ use App\Filament\Schemas\TranslationTabs;
 use App\Filament\Support\MissingPrerequisite;
 use App\Models\Category;
 use App\Models\ColourSeries;
+use App\Models\Media;
 use App\Models\Product;
 use App\Models\TaxClass;
 use App\Services\Catalog\ProductCategories;
@@ -31,19 +32,54 @@ use App\Services\Catalog\ProductCurationOptions;
 use App\Services\Catalog\ProductTags;
 use App\Services\Localization\Locales;
 use App\Services\Media\SeoFileName;
+use App\Services\Store\ProductVideo;
 use Closure;
+use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
-use Filament\Forms\Components\SpatieMediaLibraryFileUpload;
 use Filament\Forms\Components\TagsInput;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 
 final class ProductForm
 {
+    /**
+     * The columns that decide a product's price or VAT: only a role with `edit_prices` writes them (roles-permissions.md section 3.1,
+     * the content editor has no price field). The form locks them and the edit page drops them again on the server.
+     */
+    /**
+     * A filled video link must be a YouTube address of the configured hosts (ADR-0797, ADR-0798).
+     *
+     * @return Closure(string, mixed, Closure): void
+     */
+    private static function youtubeRule(): Closure
+    {
+        return static function (string $attribute, mixed $value, Closure $fail): void {
+            if (is_string($value) && $value !== '' && app(ProductVideo::class)->youtubeId($value) === null) {
+                $fail(__('admin.catalog.video_url_invalid'));
+            }
+        };
+    }
+
+    public const array PRICE_COLUMNS = ['pricing_strategy', 'tax_class_id', 'price_vat_display', 'production_lead_days', 'production_lead_days_min', 'is_fixed_price_exception'];
+
+    public static function mayEditPrices(): bool
+    {
+        return (bool) Auth::user()?->can('edit_prices');
+    }
+
+    /**
+     * A new product still needs its price columns (the strategy and tax class are required), so only an existing one is locked.
+     */
+    private static function pricesLocked(?Product $record): bool
+    {
+        return $record instanceof Product && ! self::mayEditPrices();
+    }
+
     private static function pickedProducts(string $name, string $label): Select
     {
         return Select::make($name)->label($label)->multiple()->reorderable()->searchable()->native(false)->maxItems(ProductCurationOptions::MAX_PICKS)
@@ -79,6 +115,7 @@ final class ProductForm
                     ->options(static fn (Get $get): array => self::strategyOptions($get('type')))
                     ->required()
                     ->live()
+                    ->disabled(static fn (?Product $record): bool => self::pricesLocked($record))->dehydrated(static fn (?Product $record): bool => ! self::pricesLocked($record))
                     ->rule(static fn (Get $get, ?Product $record): Closure => static function (string $attribute, mixed $value, Closure $fail) use ($get, $record): void {
                         $type = $record?->published_at !== null ? $record->type->value : $get('type');
                         $strategy = is_string($value) ? PricingStrategy::tryFrom($value) : $value;
@@ -88,34 +125,30 @@ final class ProductForm
                             $fail(__('admin.catalog.strategy_invalid'));
                         }
                     }),
-                Select::make('default_price_matrix_id')
-                    ->label(__('price_table_default.label'))
-                    ->helperText(__('price_table_default.help'))
-                    ->options(static fn (?Product $record): array => $record instanceof Product
-                        ? DB::table('price_matrices')->where('product_id', $record->id)->orderBy('name')->pluck('name', 'id')->all()
-                        : [])
-                    ->visible(static fn (?Product $record): bool => $record instanceof Product)
-                    ->placeholder((string) __('price_table_default.none'))
-                    ->native(false),
                 Select::make('tax_class_id')
                     ->label(__('admin.catalog.tax_class'))
                     ->options(static fn (?Product $record): array => self::taxClassOptions($record))
-                    ->required(),
+                    ->required()
+                    ->disabled(static fn (?Product $record): bool => self::pricesLocked($record))->dehydrated(static fn (?Product $record): bool => ! self::pricesLocked($record)),
                 Select::make('price_vat_display')
                     ->label(__('order_ops.vat_display.label'))
                     ->options(PriceVatDisplay::options())
                     ->placeholder((string) __('order_ops.vat_display.inherit'))
                     ->helperText(__('order_ops.vat_display.product_help'))
-                    ->native(false),
-                TextInput::make('production_lead_days')->label(__('admin.catalog.production_lead_days'))->suffix(__('units.days'))->integer()->minValue(0)->maxValue(config()->integer('panel_limits.products.max_lead_days')),
+                    ->native(false)
+                    ->disabled(static fn (?Product $record): bool => self::pricesLocked($record))->dehydrated(static fn (?Product $record): bool => ! self::pricesLocked($record)),
+                TextInput::make('production_lead_days_min')->label(__('admin.catalog.production_lead_days_min'))->helperText(__('admin.catalog.production_lead_days_min_hint'))->suffix(__('units.days'))->integer()->minValue(0)->lte('production_lead_days')->maxValue(config()->integer('panel_limits.products.max_lead_days'))->disabled(static fn (?Product $record): bool => self::pricesLocked($record))->dehydrated(static fn (?Product $record): bool => ! self::pricesLocked($record)),
+                TextInput::make('production_lead_days')->label(__('admin.catalog.production_lead_days'))->suffix(__('units.days'))->integer()->minValue(0)->maxValue(config()->integer('panel_limits.products.max_lead_days'))->disabled(static fn (?Product $record): bool => self::pricesLocked($record))->dehydrated(static fn (?Product $record): bool => ! self::pricesLocked($record)),
             ]),
             TranslationTabs::card(static fn (string $prefix, string $locale): array => [
                 TextInput::make($prefix.'.name')
                     ->label(__('admin.catalog.name'))
                     ->maxLength(255)
                     ->required($prefix === 'translations.'.app(Locales::class)->default()->code),
+                TextInput::make($prefix.'.tagline')->label(__('admin.catalog.tagline'))->helperText(__('admin.catalog.tagline_hint'))->maxLength(255),
                 RichTextField::make($prefix.'.short_description')->label(__('admin.catalog.short_description'))->maxLength(2000),
                 RichTextField::make($prefix.'.description')->label(__('admin.catalog.description')),
+                TagsInput::make($prefix.'.tags')->label(__('admin.catalog.tags'))->helperText(__('admin.catalog.tags_hint'))->nestedRecursiveRules(['max:'.ProductTags::MAX_LENGTH])->dehydrated(false),
                 TextInput::make($prefix.'.material')->label(__('colours.product.material'))->helperText(__('colours.product.material_hint'))->maxLength(200),
                 ContentEditorField::make($prefix.'.blocks', (string) __('admin.pages.content')),
                 RichTextField::make($prefix.'.safety_warning')->label(__('admin.catalog.safety_warning'))->helperText(__('admin.catalog.safety_warning_hint'))->maxLength(2000),
@@ -140,15 +173,27 @@ final class ProductForm
                 TextInput::make('package_padding_mm')->label(__('admin.shipping.package_padding'))->integer()->minValue(0)->helperText(__('admin.shipping.package_padding_hint')),
             ])->visible(static fn (Get $get): bool => $get('type') === ProductType::MadeToMeasure->value),
             FormLayout::card(__('form_layout.cards.images'), [
-                PublicImageUpload::apply(SpatieMediaLibraryFileUpload::make('gallery')
+                LibraryGallery::make('gallery')
                     ->label(__('admin.catalog.gallery'))
-                    ->collection('gallery')
-                    ->multiple()
-                    ->reorderable())
-                    ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get): string => app(SeoFileName::class)->make(
+                    ->collection(Product::GALLERY_COLLECTION)
+                    ->fileNameUsing(static fn (Media $source, Get $get): string => app(SeoFileName::class)->make(
                         (string) $get('translations.'.app(Locales::class)->default()->code.'.name'),
-                        $file->guessExtension() ?? 'webp',
+                        pathinfo($source->file_name, PATHINFO_EXTENSION) ?: 'webp',
                     ))->columnSpanFull(),
+                TextInput::make('video_url')->label(__('admin.catalog.video_url'))->helperText(__('admin.catalog.video_url_hint'))
+                    ->url()->maxLength(255)->prohibits('video_file')->rule(static fn (): Closure => self::youtubeRule())->columnSpanFull(),
+                FileUpload::make('video_file')->label(__('admin.catalog.video_file'))->helperText(__('admin.catalog.video_file_hint'))
+                    ->disk('public')->directory(config()->string('uploads.product_video.directory'))->visibility('public')
+                    ->acceptedFileTypes(array_map(strval(...), config()->array('uploads.product_video.mimes')))
+                    ->maxSize(config()->integer('uploads.content_video_max_kilobytes'))
+                    ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get): string => app(SeoFileName::class)->make(
+                        (string) $get('translations.'.app(Locales::class)->default()->code.'.name').' video',
+                        $file->guessExtension() ?? 'mp4',
+                    ))->columnSpanFull(),
+                TextInput::make('measure_video_url')->label(__('admin.catalog.measure_video_url'))->helperText(__('admin.catalog.measure_video_url_hint'))
+                    ->url()->maxLength(255)->rule(static fn (): Closure => self::youtubeRule()),
+                TextInput::make('install_video_url')->label(__('admin.catalog.install_video_url'))->helperText(__('admin.catalog.install_video_url_hint'))
+                    ->url()->maxLength(255)->rule(static fn (): Closure => self::youtubeRule()),
             ]),
             SeoSection::faqSection(),
             RelatedLinksSection::make(),
@@ -171,7 +216,8 @@ final class ProductForm
                 Toggle::make('is_fixed_price_exception')
                     ->label(__('admin.catalog.is_fixed_price_exception'))
                     ->visible(static fn (Get $get): bool => $get('type') === ProductType::MadeToMeasure->value && $get('pricing_strategy') === PricingStrategy::Fixed->value)
-                    ->dehydrateStateUsing(static fn (mixed $state): bool => (bool) $state),
+                    ->dehydrateStateUsing(static fn (mixed $state): bool => (bool) $state)
+                    ->disabled(static fn (?Product $record): bool => self::pricesLocked($record))->dehydrated(static fn (?Product $record): bool => ! self::pricesLocked($record)),
             ]),
             FormLayout::aside(__('form_layout.cards.categories'), [
                 MissingPrerequisite::category()->visible(static fn (): bool => ! MissingPrerequisite::hasCategory()),
@@ -197,7 +243,6 @@ final class ProductForm
             ]),
             FormLayout::aside(__('form_layout.cards.product_identity'), [
                 TextInput::make('brand')->label(__('admin.catalog.brand'))->maxLength(100)->datalist(static fn (): array => DB::table('brands')->orderBy('sort_order')->pluck('name')->map(strval(...))->all())->helperText(__('admin.catalog.brand_hint')),
-                TagsInput::make('tags')->label(__('admin.catalog.tags'))->helperText(__('admin.catalog.tags_hint'))->nestedRecursiveRules(['max:'.ProductTags::MAX_LENGTH])->dehydrated(false),
                 TextInput::make('hs_code')->label(__('admin_operations.customs.hs_code'))->helperText(__('admin_operations.customs.hint'))->maxLength(12)->regex('/^[0-9]{4,12}$/'),
                 Select::make('origin_country_code')->label(__('admin_operations.customs.origin'))->options(static fn (): array => DB::table('countries')->orderBy('code')->pluck('code', 'code')->all())->searchable()->exists('countries', 'code'),
             ]),

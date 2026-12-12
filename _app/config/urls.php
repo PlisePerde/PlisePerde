@@ -131,7 +131,7 @@ return [
     | a category or a blog post never can.
     */
     'content_pages' => [
-        'hakkimizda', 'about-us', 'ueber-uns', 'a-propos', 'over-ons', 'sss', 'faq', 'haeufige-fragen', 'questions-frequentes', 'veelgestelde-vragen',
+        'hakkimizda', 'about-us', 'ueber-uns', 'a-propos', 'over-ons', 'sss', 'faq', 'haeufige-fragen', 'questions-frequentes', 'veelgestelde-vragen', 'sikca-sorulan-sorular', 'frequently-asked-questions', 'haeufig-gestellte-fragen', 'foire-aux-questions', 'vaak-gestelde-vragen',
         'olcu-rehberi', 'measuring-guide', 'messanleitung', 'guide-de-mesure', 'meetgids',
         'kumas-numuneleri', 'fabric-samples', 'stoffmuster', 'echantillons-de-tissu', 'stofstalen',
         'hangi-plise-bana-uygun', 'which-blind-suits-me', 'welches-plissee-passt', 'quel-store-choisir', 'welk-gordijn-past',

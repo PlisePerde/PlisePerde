@@ -166,6 +166,7 @@ final class NotFoundHitResource extends Resource
     {
         return BulkAction::make('dismissSelected')->label(__('admin_queue_tables.dismiss_selected'))
             ->requiresConfirmation()->deselectRecordsAfterCompletion()
+            ->visible(static fn (): bool => (bool) Auth::user()?->can('Update:NotFoundHit'))
             ->action(static function (Collection $records): void {
                 $user = Auth::user();
                 $dismissed = 0;

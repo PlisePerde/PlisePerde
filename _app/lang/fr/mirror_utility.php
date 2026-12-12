@@ -19,7 +19,7 @@ return [
     'checkout' => [
         'title' => 'Paiement',
         'lines' => [
-            'La page de paiement est l’étape où le panier devient une commande. Vous pouvez commander en invité, sans compte ; les informations personnelles n’apparaissent que dans la session du visiteur.',
+            'La page de paiement est l’étape où le panier devient une commande. Vous pouvez commander en invité, sans compte ; les informations personnelles n’apparaissent que dans la session du visiteur.',
             'Saisissez vos coordonnées et l’adresse de livraison.',
             'Saisissez les informations de facturation et choisissez le mode de paiement.',
             'Acceptez les mentions légales et validez la commande.',
@@ -60,7 +60,7 @@ return [
     'privacy_request' => [
         'title' => 'Demande relative aux données personnelles',
         'lines' => [
-            'Cette page est le formulaire pour exercer vos droits sur vos données personnelles : accès, rectification ou suppression.',
+            'Cette page est le formulaire pour exercer vos droits sur vos données personnelles : accès, rectification ou suppression.',
             'Choisissez le type de demande et indiquez vos coordonnées.',
             'Votre demande est enregistrée et, une fois votre identité vérifiée, traitée dans le délai légal.',
         ],
@@ -86,7 +86,7 @@ return [
         'lines' => [
             'Cette page vous aide, en quelques questions, à trouver le store plissé adapté à vos besoins.',
             'Choisissez la pièce, votre besoin de lumière et votre souhait d’intimité.',
-            'Des produits adaptés sont proposés ; saisissez une dimension pour voir aussitôt le prix.',
+            'Des produits adaptés sont proposés ; saisissez une dimension pour voir aussitôt le prix.',
         ],
     ],
     'samples' => [
@@ -108,7 +108,7 @@ return [
     'auth_register' => [
         'title' => 'Créer un compte',
         'lines' => [
-            'L’inscription crée un compte client. Le compte n’est pas obligatoire ; vous pouvez aussi commander en invité.',
+            'L’inscription crée un compte client. Le compte n’est pas obligatoire ; vous pouvez aussi commander en invité.',
             'Saisissez votre nom, votre e-mail et un mot de passe.',
             'Avec un compte, vous gérez commandes et adresses au même endroit.',
         ],

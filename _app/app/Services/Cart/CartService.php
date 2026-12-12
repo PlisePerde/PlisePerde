@@ -198,9 +198,6 @@ final readonly class CartService
     }
 
     /**
-     * Takes the installation and measurement lines out of the cart, e.g. when the delivery address is outside their area (HZM-06).
-     */
-    /**
      * The customer's own name for the place of a line ("Living room, left"); it travels with the line to the order.
      */
     public function nameRoom(Cart $cart, CartItem $item, ?string $name, ?User $actor = null, ?string $guestToken = null): void
@@ -212,6 +209,9 @@ final readonly class CartService
         });
     }
 
+    /**
+     * Takes the installation and measurement lines out of the cart, e.g. when the delivery address is outside their area (HZM-06).
+     */
     public function removeServices(Cart $cart, ?User $actor = null, ?string $guestToken = null): void
     {
         $this->assertOwner($cart, $actor, $guestToken);

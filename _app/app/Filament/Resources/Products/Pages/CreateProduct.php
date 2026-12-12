@@ -22,7 +22,7 @@ final class CreateProduct extends CreateRecord
     #[\Override]
     protected ?bool $hasDatabaseTransactions = true;
 
-    /** @var array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: list<string>, colour_ids: list<int>, colour_series_id: ?int}|null */
+    /** @var array{translations: array<string, array<string, mixed>>, category_ids: list<int>, primary_category_id: ?int, packaging: ?array<string, int>, tags: array<string, list<string>>, colour_ids: list<int>, colour_series_id: ?int}|null */
     private ?array $submitted = null;
 
     /** @var array<string, array<int|string, mixed>> */

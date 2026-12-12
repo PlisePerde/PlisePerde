@@ -23,7 +23,7 @@ return new class extends Migration
             $table->dateTime('cannot_fulfil_notified_at')->nullable();
             $column = $table->string('import_charges_payer', 16)->nullable();
 
-            if (DB::getDriverName() !== 'sqlite') {
+            if (in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
                 $column->collation('utf8mb4_0900_bin');
             }
         });

@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Process;
 use Symfony\Component\Process\ExecutableFinder;
 
 /**
- * `mysqldump --single-transaction --set-gtid-purged=OFF` (BCK-06; a GTID server must not write `SET @@GLOBAL.GTID_PURGED` into a dump that is loaded into a scratch database). Credentials go through a temporary 0600 option file, never the command line.
+ * `mysqldump --single-transaction --set-gtid-purged=OFF` (the two MySQL-only options are left out for a MariaDB client) (BCK-06; a GTID server must not write `SET @@GLOBAL.GTID_PURGED` into a dump that is loaded into a scratch database). Credentials go through a temporary 0600 option file, never the command line.
  * The failure message tells the operator how to fix a missing binary without pointing at a file the server does not have. The row counts
  * come from the dump file, the only place that shows what the snapshot of the other connection held.
  */
@@ -32,14 +32,14 @@ final readonly class MysqlDumper implements DatabaseDumper
         $options = new MysqlOptionsFile($this->connection, $this->tempPath);
 
         try {
+            $binary = (string) config('ops_backup.dump.mysqldump_binary');
             $result = Process::timeout((int) config('ops_backup.dump.timeout_seconds'))->run([
-                (string) config('ops_backup.dump.mysqldump_binary'),
+                $binary,
                 '--defaults-extra-file='.$options->path(),
                 '--single-transaction',
-                '--set-gtid-purged=OFF',
+                ...$this->isMariaDbClient($binary) ? [] : ['--set-gtid-purged=OFF', '--no-tablespaces'],
                 '--routines',
                 '--triggers',
-                '--no-tablespaces',
                 '--default-character-set=utf8mb4',
                 '--result-file='.$targetPath,
                 (string) $this->connection['database'],
@@ -53,5 +53,13 @@ final readonly class MysqlDumper implements DatabaseDumper
         }
 
         return (new MysqlDumpRowCounter)->count($targetPath);
+    }
+
+    /**
+     * The MariaDB client does not know `--set-gtid-purged` and `--no-tablespaces`; passing them makes it refuse to run.
+     */
+    private function isMariaDbClient(string $binary): bool
+    {
+        return str_contains(Process::run([$binary, '--version'])->output(), 'MariaDB');
     }
 }

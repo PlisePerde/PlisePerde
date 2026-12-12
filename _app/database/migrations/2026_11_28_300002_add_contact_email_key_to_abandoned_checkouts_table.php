@@ -19,7 +19,7 @@ return new class extends Migration
             $key = $table->string('contact_email_key', 254)->nullable()->virtualAs('lower(trim(contact_email))');
 
             // A key column compares byte by byte (DBC-21); SQLite already does and refuses the MySQL collation name (MIG-07).
-            if (DB::getDriverName() === 'mysql') {
+            if (in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
                 $key->collation('utf8mb4_0900_bin');
             }
             $table->index(['contact_email_key', 'status'], 'ix_abandoned_checkouts_email_key');

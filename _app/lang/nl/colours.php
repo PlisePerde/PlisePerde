@@ -29,7 +29,7 @@ return [
         'taken' => 'Een van de gekozen producten zit in een andere kleurserie.',
     ],
     'product' => [
-        'colour' => 'Kleur',
+        'colour' => 'Stofkleur',
         'material' => 'Materiaal',
         'material_hint' => 'Vul alleen het werkelijke materiaal in. Blijft dit leeg, dan wordt niets getoond.',
         'gtin' => 'Streepjescode (GTIN)',

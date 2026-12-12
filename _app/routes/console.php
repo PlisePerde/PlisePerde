@@ -32,6 +32,17 @@ Schedule::command('queue:work', [
     '--max-time' => config('ops.queue_worker.max_time_seconds'),
     '--tries' => config('ops.queue_worker.tries'),
     '--timeout' => config('ops.queue_worker.timeout_seconds'),
+    '--memory' => config('ops.queue_worker.memory_mb'),
+])->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'))->runInBackground();
+
+// A second, short worker for the messages people wait for (sign-in codes, reset links, payments): the long worker above may sit on a slow `low` job for minutes.
+Schedule::command('queue:work', [
+    '--queue' => config('ops.queue_worker.priority_queues'),
+    '--stop-when-empty',
+    '--max-time' => config('ops.queue_worker.max_time_seconds'),
+    '--tries' => config('ops.queue_worker.tries'),
+    '--timeout' => config('ops.queue_worker.timeout_seconds'),
+    '--memory' => config('ops.queue_worker.memory_mb'),
 ])->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'))->runInBackground();
 
 Schedule::command('ops:heartbeat')->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
@@ -69,7 +80,6 @@ Schedule::command('purchasing:suggest')->everyMinute()->when(static fn (): bool 
 Schedule::command('media:alt-report')->weeklyOn(1, config()->string('ops.schedule.media_alt_report_at'))->timezone($shopTimezone)->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('content:publish-scheduled')->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
 Schedule::command('prices:apply-scheduled')->everyFiveMinutes()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
-Schedule::command('price-tables:activate-due')->everyFiveMinutes()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
 Schedule::command('returns:remind-shipments')->dailyAt(config()->string('ops.schedule.return_reminder_at'))->timezone($shopTimezone)->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('privacy:purge-refund-accounts')->monthlyOn(1, config()->string('ops.schedule.consent_purge_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 // The monthly destruction run; its time comes from retention.purge_schedule (RET-03), asked every minute (PurgeSchedule).
@@ -91,7 +101,7 @@ Schedule::job(new RefreshInstagramFeed)->everyFiveMinutes()->withoutOverlapping(
 Schedule::command('fx:update')->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'))->runInBackground();
 Schedule::command('sms:check-balance')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'))->runInBackground();
 Schedule::command('outbox:prune')->dailyAt(config()->string('ops.schedule.technical_prune_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
-Schedule::command('activitylog:clean', ['--force' => true])->dailyAt(config()->string('ops.schedule.technical_prune_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
+Schedule::command('activitylog:clean --force')->dailyAt(config()->string('ops.schedule.technical_prune_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('messages:prune-recipients')->dailyAt(config()->string('ops.schedule.technical_prune_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('otp:prune')->dailyAt(config()->string('ops.schedule.technical_prune_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('webhooks:prune')->dailyAt(config()->string('ops.schedule.technical_prune_at'))->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));

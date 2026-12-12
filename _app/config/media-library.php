@@ -3,8 +3,10 @@
 declare(strict_types=1);
 
 use App\Models\Category;
+use App\Models\Option;
 use App\Models\Post;
 use App\Models\Product;
+use App\Services\Media\OptionPathGenerator;
 use App\Services\Media\ReadableFolderPathGenerator;
 use App\Services\Media\UuidPathGenerator;
 use Spatie\ImageOptimizer\Optimizers\Avifenc;
@@ -139,6 +141,7 @@ return [
      */
     'custom_path_generators' => [
         Category::class => ReadableFolderPathGenerator::class,
+        Option::class => OptionPathGenerator::class,
         Post::class => ReadableFolderPathGenerator::class,
         Product::class => ReadableFolderPathGenerator::class,
         // or

@@ -13,6 +13,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
 
 /**
  * @property int $id
@@ -67,6 +68,15 @@ final class Material extends Model
     public function getRouteKeyName(): string
     {
         return 'code_key';
+    }
+
+    /**
+     * The address carries the code in lower case (URL-02), so the link the panel builds is already the canonical one and costs no redirect.
+     */
+    #[\Override]
+    public function getRouteKey(): string
+    {
+        return Str::lower((string) $this->code_key);
     }
 
     /**

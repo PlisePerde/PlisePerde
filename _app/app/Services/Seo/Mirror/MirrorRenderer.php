@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo\Mirror;
 
 use App\Services\Seo\BusinessInfo;
+use App\Services\Seo\MarkdownEscape;
 
 /**
  * Renders one Markdown mirror template (`resources/views/mirror/*.blade.php`, AI-06) in the page's language and tidies the blank
@@ -30,7 +31,8 @@ final readonly class MirrorRenderer
             };
             $text = $view->with(['faq' => [], 'withContact' => true, ...$data, 'contact' => $this->business->lines($locale)])->render();
 
-            return trim((string) preg_replace('/\n{3,}/', "\n\n", str_replace("\r\n", "\n", $text)))."\n";
+            // The files hold no HTML: a tag typed into a title or a setting stays literal text.
+            return trim((string) preg_replace('/\n{3,}/', "\n\n", MarkdownEscape::html(str_replace("\r\n", "\n", $text))))."\n";
         });
     }
 

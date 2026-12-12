@@ -10,7 +10,7 @@
             @foreach ($links as $link)
                 <li>
                     @if ($link['url'] !== null)
-                        <a href="{{ $link['url'] }}" wire:navigate.hover hreflang="{{ $link['tag'] }}" lang="{{ $link['tag'] }}" @if ($link['current']) aria-current="true" @endif data-language-target="{{ $link['code'] }}" @class(['tap inline-flex min-h-11 min-w-11 items-center gap-2 hover:text-action-primary', 'font-semibold text-text-strong' => $link['current']])><x-store.flag :tag="$link['tag']" />{{ $link['name'] }}</a>
+                        <a href="{{ $link['url'] }}" {{ app(\App\Services\Store\LinkNavigation::class)->prefetches($link['url']) ? 'wire:navigate.hover ' : '' }}hreflang="{{ $link['tag'] }}" lang="{{ $link['tag'] }}" @if ($link['current']) aria-current="true" @endif data-language-target="{{ $link['code'] }}" @class(['tap inline-flex min-h-11 min-w-11 items-center gap-2 hover:text-action-primary', 'font-semibold text-text-strong' => $link['current']])><x-store.flag :tag="$link['tag']" />{{ $link['name'] }}</a>
                     @else
                         <button type="button" popovertarget="language-notice-{{ $link['code'] }}" lang="{{ $link['tag'] }}" class="tap inline-flex min-h-11 min-w-11 items-center gap-2 hover:text-action-primary" data-language-missing="{{ $link['code'] }}"><x-store.flag :tag="$link['tag']" class="opacity-60" />{{ $link['name'] }}</button>
                     @endif

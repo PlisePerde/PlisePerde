@@ -12,6 +12,7 @@ use App\Models\Slug;
 use App\Services\Content\AuthorPages;
 use App\Services\Content\AuthorProfiles;
 use App\Services\Content\ContentBlockData;
+use App\Services\Content\HeadingAnchors;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\PostCovers;
 use App\Services\Content\PublishedPosts;
@@ -56,7 +57,7 @@ final readonly class PostController implements ContentTypePage
     public function viewData(Post $post, PostTranslation $translation, string $slug, string $locale): array
     {
         $url = $this->urls->absolute($slug, $locale);
-        $trail = $this->jsonLd->trail($locale, $translation->title, $url, [['name' => __('store.blog.title', [], $locale), 'url' => $this->pages->url('blog', [], $locale)]]);
+        $trail = $this->jsonLd->trail($locale, $translation->title, $url, [['name' => __('store.blog.title', [], $locale), 'url' => $this->pages->path('blog', $locale)]]);
         $blocks = (array) ($translation->content_blocks['blocks'] ?? []);
         $author = $post->author;
         $authorUrl = $this->authors->linkFor($author, $locale);
@@ -71,6 +72,7 @@ final readonly class PostController implements ContentTypePage
             'title' => $translation->title,
             'excerpt' => $translation->excerpt,
             'blocks' => $this->blockData->fill($blocks, $locale),
+            'tocHeadings' => HeadingAnchors::of($blocks),
             'faq' => $seo->faq,
             'author' => $author?->name,
             'authorUrl' => $authorUrl,

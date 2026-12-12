@@ -23,6 +23,30 @@ return [
         'title' => 'Uw sessie is verlopen',
         'description' => 'Ververs de pagina voor uw veiligheid en probeer het opnieuw.',
     ],
+    '400' => [
+        'title' => 'Ongeldig verzoek',
+        'description' => 'We konden uw verzoek niet begrijpen. Controleer het adres en probeer het opnieuw.',
+    ],
+    '405' => [
+        'title' => 'Deze actie is niet toegestaan',
+        'description' => 'Dit adres kan niet op deze manier worden geopend. U kunt verdergaan vanaf de startpagina.',
+    ],
+    '408' => [
+        'title' => 'Het verzoek is verlopen',
+        'description' => 'Uw verzoek kon niet op tijd worden voltooid. Probeer het opnieuw.',
+    ],
+    '413' => [
+        'title' => 'De verzonden gegevens zijn te groot',
+        'description' => 'Wat u hebt verzonden, is groter dan toegestaan. Probeer het opnieuw met een kleiner bestand.',
+    ],
+    '414' => [
+        'title' => 'Het adres is te lang',
+        'description' => 'Het adres dat u wilde openen, is te lang. Probeer het opnieuw met een korter adres.',
+    ],
+    '422' => [
+        'title' => 'Het verzoek kon niet worden voltooid',
+        'description' => 'We konden uw gegevens niet verwerken. Controleer ze en probeer het opnieuw.',
+    ],
     '429' => [
         'title' => 'Te veel pogingen',
         'description' => 'Probeer het over :wait opnieuw.',

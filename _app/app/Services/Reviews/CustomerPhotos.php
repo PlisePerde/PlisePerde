@@ -37,13 +37,13 @@ final readonly class CustomerPhotos
         $rows = DB::table('review_photos as p')->join('reviews as r', 'r.id', '=', 'p.review_id')
             ->leftJoin('product_translations as t', static fn ($join) => $join->on('t.product_id', '=', 'r.product_id')->where('t.locale', $locale))
             ->where('r.status', 'approved')->whereNotNull('r.gallery_consent_at')
-            ->orderByDesc('r.gallery_consent_at')->orderBy('p.position')->limit($limit)->get(['p.public_id', 'r.product_id', 't.name']);
+            ->orderByDesc('r.gallery_consent_at')->orderBy('p.position')->limit($limit)->get(['p.file_name', 'r.product_id', 't.name']);
         $slugs = Slug::query()->whereIn('product_id', $rows->pluck('product_id')->unique()->all())->where('locale', $locale)->pluck('slug', 'product_id');
 
         return array_values($rows->map(function (object $row) use ($slugs, $locale): array {
             $slug = $slugs->get($row->product_id);
 
-            return ['src' => route('review.photo', ['publicId' => $row->public_id], false), 'product' => (string) $row->name, 'url' => is_string($slug) ? $this->urls->path($slug, $locale) : null];
+            return ['src' => route('review.photo', ['fileName' => $row->file_name], false), 'product' => (string) $row->name, 'url' => is_string($slug) ? $this->urls->path($slug, $locale) : null];
         })->all());
     }
 }

@@ -36,9 +36,10 @@ final class ServiceRegionPages
     }
 
     /**
-     * The hub: the country page and the provinces our own teams visit, as the places a visitor starts from.
+     * The hub: the country page and the provinces our own teams visit as the places a visitor starts from, then every province and every
+     * district and area under its province, so each region page is one click from the hub.
      *
-     * @return array{roots: list<Link>, visited: list<Link>}
+     * @return array{roots: list<Link>, visited: list<Link>, provinces: list<Link>, districts: list<array{province: string, places: list<Link>}>}
      */
     public function hub(string $locale): array
     {
@@ -46,7 +47,14 @@ final class ServiceRegionPages
         $roots = $regions->filter(static fn (ServiceRegion $region): bool => $region->parent_page_id === null);
         $visited = $regions->filter(fn (ServiceRegion $region): bool => $region->level === ServiceRegion::LEVEL_PROVINCE && $this->coverage->visits($region));
 
-        return ['roots' => $this->links($roots, $locale), 'visited' => $this->links($visited, $locale)];
+        $provinces = $regions->filter(static fn (ServiceRegion $region): bool => $region->level === ServiceRegion::LEVEL_PROVINCE);
+        $below = $regions->filter(static fn (ServiceRegion $region): bool => in_array($region->level, [ServiceRegion::LEVEL_AREA, ServiceRegion::LEVEL_DISTRICT], true))
+            ->groupBy(static fn (ServiceRegion $region): string => (string) $region->province?->name);
+
+        return [
+            'roots' => $this->links($roots, $locale), 'visited' => $this->links($visited, $locale), 'provinces' => $this->links($provinces, $locale),
+            'districts' => array_values($below->map(fn (Collection $places, string $province): array => ['province' => $province, 'places' => $this->links($places, $locale)])->all()),
+        ];
     }
 
     /**

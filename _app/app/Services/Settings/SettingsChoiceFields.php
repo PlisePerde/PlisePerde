@@ -109,6 +109,7 @@ final readonly class SettingsChoiceFields
 
         $upload = FileUpload::make($key)->label($label)->required($required)
             ->saveUploadedFileUsing(static fn (TemporaryUploadedFile $file): string => app(BrandFileStore::class)->store($file))
+            ->preventFilePathTampering(true, StoredFilePaths::allow($current))
             ->disk(config()->string('pwa.disk'))->directory(config()->string('uploads.brand_directory'))->visibility('public')
             ->acceptedFileTypes($key === self::ICON_FILE ? config()->array('uploads.brand_mimes') : array_values(array_diff(config()->array('uploads.brand_mimes'), self::ICON_ONLY_MIMES)))
             ->maxSize(app(SecuritySettings::class)->uploadFieldLimitKilobytes());

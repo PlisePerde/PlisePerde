@@ -19,10 +19,10 @@
         'categories' => [['label' => 'Pleated Blinds', 'url' => '#main'], ['label' => 'Roller Blinds', 'url' => '#main']],
         'products' => [['label' => 'White Pleated Blind', 'url' => '#main']],
         'blog' => [],
-        'legal' => [['label' => 'Privacy Policy', 'url' => '#main']],
+        'policies' => [['label' => 'Privacy Policy', 'url' => '#main']],
     ];
     $markupQuery = [['label' => '<b>bold</b> & ampersand', 'url' => '#main']];
-    $emptySitemap = ['pages' => [], 'categories' => [], 'products' => [], 'blog' => [], 'legal' => []];
+    $emptySitemap = ['pages' => [], 'categories' => [], 'products' => [], 'blog' => [], 'policies' => []];
     $tocHeadings = [['id' => 'sg-toc-article', 'label' => 'Choosing a fabric', 'level' => 2], ['id' => 'sg-toc-article', 'label' => 'Light filtering (level 3)', 'level' => 3]];
     $skipLinks = [['target' => 'main', 'label' => 'Skip to content'], ['target' => 'sg-toc-article', 'label' => 'Skip to the article']];
 @endphp

@@ -185,6 +185,7 @@ return [
             'heightMm' => 'Height in millimetres.',
             'fabric' => 'Fabric colour.',
             'profile' => 'Profile colour.',
+            'framed' => 'Draws the window frame around the blind; on by default.',
         ],
     ],
     'blockquote' => [
@@ -393,6 +394,7 @@ return [
         'props' => [
             'certificates' => 'Certificate documents.',
             'id' => 'Id of the root element; give each instance its own when the component repeats.',
+            'bare' => 'Leaves out the labelled heading link, for a place that already names the section.',
         ],
     ],
     'checkbox' => [
@@ -491,6 +493,7 @@ return [
             'url' => 'Product address.',
             'max' => 'Most products.',
             'iconOnly' => 'A square mark without words, for the tools over a card picture.',
+            'large' => 'With iconOnly, the 44 px outlined button of the product page, the size of the favourite and share buttons.',
         ],
     ],
     'contact-card' => [
@@ -501,6 +504,7 @@ return [
     'content-blocks' => [
         'props' => [
             'blocks' => 'Content blocks.',
+            'anchored' => 'Puts an id on every heading, the same ids the table of contents lists (HeadingAnchors).',
         ],
     ],
     'content-switcher' => [
@@ -669,6 +673,7 @@ return [
             'variant' => 'modal, sheet, drawer-left, drawer-right or sheet-drawer (a bottom sheet on a phone, a drawer on a wide screen).',
             'size' => 'sm, md, lg or xl.',
             'close' => 'Livewire action that closes the dialog; with it the server owns the open state and prints the dialog only while it is open.',
+            'heading' => 'Whether the title is a real heading (true, the default); false prints it as a paragraph where the page already has its own heading.',
         ],
         'slots' => [
             'default' => 'Body.',
@@ -689,6 +694,13 @@ return [
             'required' => 'Marks the field as required.',
             'optional' => 'Writes the optional mark beside the label.',
             'disabled' => 'Takes the control out of use with the disabled tokens.',
+            'hideLabel' => 'Hides the label from view; assistive technology still reads it.',
+            'placeholder' => 'Text shown inside the empty field.',
+            'tip' => 'Hint text shown in a tooltip over the field.',
+            'tipLead' => 'Short bold lead before the tooltip text.',
+            'hideHint' => 'Moves the range hint into the placeholder; it stays in the markup for assistive technology.',
+            'decimals' => 'Decimal places the field accepts; null keeps whole numbers only.',
+            'mark' => 'Short mark drawn beside the unit, such as a dimension letter.',
         ],
     ],
     'discount-rows' => [
@@ -828,6 +840,7 @@ return [
             'hideLabel' => 'Keeps the label for assistive technology.',
             'for' => 'The id of the control when it differs from its name (two controls of one name on a page).',
             'optional' => 'Writes the optional mark beside the label.',
+            'hideHint' => 'Hides the hint from view; assistive technology still reads it.',
         ],
         'slots' => [
             'default' => 'The control.',
@@ -922,6 +935,10 @@ return [
         'props' => [
             'images' => 'Picture rows.',
             'productName' => 'Product name.',
+            'badges' => 'Badges laid over the top left corner of the picture, label by variant.',
+            'video' => 'Product video shown as the last slide.',
+            'topEnd' => 'Badge laid over the top right corner of the picture (the made-to-measure badge).',
+            'topEndHint' => 'Hint that opens on hover and focus over the top right badge.',
         ],
     ],
     'gift-note' => [
@@ -1014,6 +1031,7 @@ return [
             'variant' => 'plain, outline, inverse or cover (an unmarked surface over its block).',
             'href' => 'Address the element links to.',
             'type' => 'Button type.',
+            'tall' => 'Draws the tall, narrow form used at the edge of a slider.',
         ],
         'slots' => [
             'default' => 'Own icons.',
@@ -1165,6 +1183,7 @@ return [
             'storePage' => 'Page record.',
             'article' => 'Article record.',
             'head' => 'Extra head markup.',
+            'keywords' => 'Keywords of the page, written as the keywords meta tag.',
         ],
         'slots' => [
             'default' => 'Page content.',
@@ -1360,6 +1379,8 @@ return [
     ],
     'option-card' => [
         'props' => [
+            'landscape' => 'Shows the picture as a 4:3 landscape instead of a square.',
+            'zoomable' => 'Whether a magnifier button over the picture opens it large (default true; needs an image).',
             'name' => 'Value name.',
             'description' => 'Value description.',
             'image' => 'Picture.',
@@ -1368,6 +1389,7 @@ return [
             'soldOut' => 'Marks no stock.',
             'selected' => 'Chosen state.',
             'disabled' => 'Blocked but focusable.',
+            'reserveImage' => 'Keeps the picture space when the choice has no picture, so a row of cards lines up.',
         ],
     ],
     'option-pill' => [
@@ -1556,6 +1578,7 @@ return [
             'size' => 'md or lg.',
             'suffix' => 'Words after the amount.',
             'startingFrom' => 'Marks a starting price.',
+            'quietLabel' => 'Keeps the "from" words for assistive technology and crawlers but does not draw them.',
         ],
     ],
     'price-range' => [
@@ -1607,18 +1630,24 @@ return [
     'product-limits' => [
         'props' => [
             'text' => 'Limit text.',
+            'bare' => 'Print only the content, without the section and heading, when the block sits inside a product tab that prints its own heading.',
         ],
     ],
     'product-media' => [
         'props' => [
             'gallery' => 'Picture rows.',
             'name' => 'Product name.',
+            'badges' => 'Badges laid over the top left corner of the picture, label by variant.',
+            'video' => 'Product video shown in the gallery.',
+            'topEnd' => 'Badge laid over the top right corner of the picture (the made-to-measure badge).',
+            'topEndHint' => 'Hint that opens on hover and focus over the top right badge.',
         ],
     ],
     'product-safety' => [
         'props' => [
             'warning' => 'Safety warning.',
             'notices' => 'Operator notices.',
+            'bare' => 'Print only the content, without the section and heading, when the block sits inside a product tab that prints its own heading.',
             'id' => 'Id of the root element; give each instance its own when the component repeats.',
         ],
     ],
@@ -1634,6 +1663,7 @@ return [
     'product-warranty' => [
         'props' => [
             'rows' => 'Warranty rows.',
+            'bare' => 'Print only the content, without the section and heading, when the block sits inside a product tab that prints its own heading.',
             'id' => 'Id of the root element; give each instance its own when the component repeats.',
         ],
     ],
@@ -1641,6 +1671,7 @@ return [
         'props' => [
             'days' => 'Working days.',
             'estimatedDate' => 'Estimated date.',
+            'text' => 'Replaces the day count in the sentence, for example a range.',
         ],
     ],
     'progress-bar' => [
@@ -2225,6 +2256,7 @@ return [
             'tabs' => 'Tab id and label pairs.',
             'initial' => 'First open tab.',
             'folded' => 'Draws folding blocks.',
+            'listOnly' => 'Draws only the tab list; the block around it opens the storeTabs scope.',
         ],
         'slots' => [
             'default' => 'Panels.',
@@ -2375,9 +2407,12 @@ return [
             'id' => 'Id of the bubble.',
             'text' => 'Hint text.',
             'placement' => 'Side the bubble opens to.',
+            'lead' => 'Short bold lead before the hint text.',
+            'wide' => 'Makes the bubble as wide as the control it describes (top and bottom only).',
         ],
         'slots' => [
             'default' => 'Trigger element.',
+            'visual' => 'A small picture shown before the hint text.',
         ],
     ],
     'topbar' => [
@@ -2398,11 +2433,18 @@ return [
             'layout' => 'row or grid.',
         ],
     ],
+    'stars' => [
+        'props' => [
+            'value' => 'Average rating from 0 to 5; the filled part follows it.',
+            'single' => 'Draws one star filled to value out of five (a product card) instead of five stars.',
+        ],
+    ],
     'unit-price' => [
         'props' => [
             'amount' => 'Amount per unit in minor units.',
             'unit' => 'm2, m or piece.',
             'showBasis' => 'Explains the basis.',
+            'quiet' => 'Hides the note on how the price is calculated.',
         ],
     ],
     'unserved-country-contact' => [
@@ -2438,9 +2480,11 @@ return [
             'summary' => 'Closed summary.',
             'valid' => 'Step is complete.',
             'last' => 'Last step.',
+            'bare' => 'No heading button; the step stays open from the tablet width and has no Next.',
         ],
         'slots' => [
             'default' => 'Step body.',
+            'nav' => 'Extra action placed where Next stands.',
         ],
     ],
     'image-viewer' => [

@@ -120,16 +120,43 @@ final readonly class SqliteDumper implements DatabaseDumper
      */
     private function writeRows($handle, Connection $source, PDO $pdo, string $table): int
     {
-        $quotedTable = '"'.str_replace('"', '""', $table).'"';
+        $quotedTable = $this->quote($table);
+        $columns = $this->writableColumns($source, $table);
+        $names = implode(',', array_map($this->quote(...), $columns));
         $rows = 0;
 
-        foreach ($source->cursor("SELECT * FROM {$quotedTable}") as $row) {
+        foreach ($source->cursor("SELECT {$names} FROM {$quotedTable}") as $row) {
             $values = array_map(fn (mixed $value): string => $this->literal($pdo, $value), (array) $row);
-            fwrite($handle, "INSERT INTO {$quotedTable} VALUES (".implode(',', $values).");\n");
+            fwrite($handle, "INSERT INTO {$quotedTable} ({$names}) VALUES (".implode(',', $values).");\n");
             $rows++;
         }
 
         return $rows;
+    }
+
+    /**
+     * Columns an INSERT may name: hidden and generated columns (table_xinfo hidden is not 0) are computed again on restore.
+     *
+     * @return list<string>
+     */
+    private function writableColumns(Connection $source, string $table): array
+    {
+        $columns = [];
+
+        foreach ($source->select('PRAGMA table_xinfo('.$this->quote($table).')') as $column) {
+            $info = (array) $column;
+
+            if ((int) $info['hidden'] === 0) {
+                $columns[] = (string) $info['name'];
+            }
+        }
+
+        return $columns;
+    }
+
+    private function quote(string $identifier): string
+    {
+        return '"'.str_replace('"', '""', $identifier).'"';
     }
 
     private function literal(PDO $pdo, mixed $value): string

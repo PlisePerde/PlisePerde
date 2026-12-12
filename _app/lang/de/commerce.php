@@ -86,6 +86,8 @@ return [
         'warranty_text' => 'Für die Produkte gilt eine Garantie.',
         'returns_label' => 'Rückgabeinformationen',
         'returns_text' => 'Die Rückgabebedingungen werden vor der Bestellung klar genannt.',
+        'own_production_label' => 'Eigene Fertigung',
+        'own_production_text' => 'Wir fertigen die Plissees selbst, ohne Zwischenhändler.',
         'made_to_measure_label' => 'Maßanfertigung',
         'made_to_measure_text' => 'Jedes Plissee wird in der bestellten Größe gefertigt.',
     ],

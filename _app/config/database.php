@@ -115,6 +115,9 @@ return [
             'prefix' => '',
             'prefix_indexes' => true,
             'strict' => true,
+            // Stored times are UTC and the checkout locking order assumes REPEATABLE READ, on the live MariaDB as on MySQL (ADR-0795).
+            'timezone' => $mysql['timezone'],
+            'isolation_level' => $mysql['isolation_level'],
             'engine' => null,
             'options' => extension_loaded('pdo_mysql') ? array_filter([
                 Mysql::ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
@@ -154,10 +157,10 @@ return [
     ],
 
     /*
-    | MySQL server version prefix the test suite enforces (contract: 8.4 LTS).
+    | MariaDB server version prefix the test suite enforces (the live engine, ADR-0795).
     | Local machines may override it in .env.testing; CI keeps the default.
     */
-    'required_server_version' => env('DB_REQUIRED_SERVER_VERSION', '8.4'),
+    'required_server_version' => env('DB_REQUIRED_SERVER_VERSION', '10.6'),
 
     /*
     |--------------------------------------------------------------------------

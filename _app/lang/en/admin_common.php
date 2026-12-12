@@ -33,7 +33,6 @@ return [
         'content_rows' => 'Contents',
         'event_rows' => 'Events',
         'file_rows' => 'Files',
-        'grid_rows' => 'Price grid',
         'linked' => 'Related records',
         'materials' => 'Materials',
         'message_rows' => 'Messages',

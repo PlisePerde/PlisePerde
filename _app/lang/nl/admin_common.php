@@ -33,7 +33,6 @@ return [
         'content_rows' => 'Inhoud',
         'event_rows' => 'Gebeurtenissen',
         'file_rows' => 'Bestanden',
-        'grid_rows' => 'Prijstabel',
         'linked' => 'Gekoppelde records',
         'materials' => 'Materialen',
         'message_rows' => 'Berichten',

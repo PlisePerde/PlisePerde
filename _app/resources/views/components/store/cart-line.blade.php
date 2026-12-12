@@ -9,6 +9,45 @@
 @endphp
 
 {{-- One line of a cart, a mini cart or an order summary (spec 064). Each issue is a message or ['message', 'url', 'label']. Slots: quantity, actions, notice. The whole name is written, long words break, and the amount of the line keeps its own place. --}}
+@if ($variant === 'compact')
+    {{-- The mini cart line: picture and name on top, the size and choices on one line, then the quantity and the amount on one row, the remove mark in the top corner. --}}
+    <div {{ $attributes->class('relative flex min-w-0 items-start gap-action border-b border-border pb-title-desc') }} data-cart-line="compact">
+        @if ($picture !== null)
+            <x-store.line-picture :picture="$image" :colour="$colour" :compact="true" />
+        @endif
+        <div class="flex min-w-0 flex-1 flex-col gap-title-desc-tight">
+            <p class="type-item-title min-w-0 pe-11 wrap-anywhere">{{ $name }}</p>
+            @php $summary = implode(' · ', [...$lines, ...array_values((array) $choices)]); @endphp
+            @if ($summary !== '')
+                <p class="type-caption break-words wrap-anywhere" data-line-choices>{{ $summary }}</p>
+            @endif
+            @foreach ($issues as $issue)
+                <div role="alert" tabindex="-1" class="type-caption flex min-w-0 flex-col items-start text-danger" data-line-issue>
+                    <p class="min-w-0 wrap-anywhere">{{ is_array($issue) ? $issue['message'] : $issue }}</p>
+                    @if (is_array($issue) && filled($issue['url'] ?? null))
+                        <x-store.link :href="$issue['url']" :standalone="true" class="underline">{{ $issue['label'] ?? __('store.cart.fix') }}</x-store.link>
+                    @endif
+                </div>
+            @endforeach
+            <div class="flex items-end justify-between gap-x-action">
+                <div class="flex min-w-0 flex-1 flex-col gap-title-desc-tight">
+                    @isset($notice)
+                        <div class="type-caption flex min-w-0 flex-col gap-title-desc-tight">{{ $notice }}</div>
+                    @endisset
+                    @isset($quantity)
+                        <div class="min-w-0">{{ $quantity }}</div>
+                    @endisset
+                </div>
+                @if ($total !== null)
+                    <p class="type-price ms-auto shrink-0" data-cart-line-total>{{ $total }}</p>
+                @endif
+            </div>
+        </div>
+        @isset($actions)
+            <div class="absolute -top-2.5 -inset-e-2.5">{{ $actions }}</div>
+        @endisset
+    </div>
+@else
 <div {{ $attributes->class(['flex min-w-0 flex-wrap items-start gap-action', 'border-b border-border pb-card' => $variant !== 'summary']) }} data-cart-line="{{ $variant }}">
     @if ($picture !== null)
         <x-store.line-picture :picture="$image" :colour="$colour" />
@@ -54,3 +93,4 @@
         @endisset
     </div>
 </div>
+@endif

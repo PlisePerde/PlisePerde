@@ -31,8 +31,11 @@ final readonly class CheckoutLineProblems
         $invalid = $this->issues->forCart($cart, $locale);
         $problems = [];
 
-        foreach (CartItem::query()->where('cart_id', $cart->id)->orderBy('id')->get() as $item) {
-            $product = Product::query()->withTranslationIn($locale)->find($item->product_id);
+        $items = CartItem::query()->where('cart_id', $cart->id)->orderBy('id')->get();
+        $products = Product::query()->withTranslationIn($locale)->whereKey($items->pluck('product_id')->unique()->all())->get()->keyBy('id');
+
+        foreach ($items as $item) {
+            $product = $products->get($item->product_id);
             $name = (string) ($product?->translated('name', $locale) ?? '');
             $issue = $invalid[$item->id] ?? null;
 

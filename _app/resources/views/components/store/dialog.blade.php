@@ -1,4 +1,4 @@
-@props(['name', 'title', 'variant' => 'modal', 'size' => 'md', 'close' => null])
+@props(['name', 'title', 'variant' => 'modal', 'size' => 'md', 'close' => null, 'heading' => true])
 
 @php
     $modalWidths = ['sm' => 'max-w-sm', 'md' => 'max-w-lg', 'lg' => 'max-w-2xl', 'xl' => 'max-w-4xl'];
@@ -21,7 +21,7 @@
     <div x-trap.noscroll.inert="{{ $close === null ? 'open' : 'true' }}" {{ $attributes->class(['fixed z-(--z-sheet) flex flex-col overflow-y-auto overscroll-none border border-(color:--dialog-border) bg-(color:--dialog-bg) shadow-(--dialog-shadow)', $panelClasses]) }}>
         {{-- The heading stays at the top while the content scrolls, so the way out is never scrolled away; on a very low screen it scrolls with the rest. --}}
         <div class="sticky top-0 z-(--z-local) flex shrink-0 items-start justify-between gap-action border-b border-(color:--dialog-border) bg-(color:--dialog-bg) py-title-desc ps-card pe-title-desc short:static">
-            <h2 id="{{ $name }}-title" class="type-section-title min-w-0 self-center break-words">{{ $title }}</h2>
+            <{{ $heading ? 'h2' : 'p' }} id="{{ $name }}-title" class="type-section-title min-w-0 self-center break-words">{{ $title }}</{{ $heading ? 'h2' : 'p' }}>
             @if ($close === null)
                 <x-store.icon-button icon="x-mark" label="{{ __('store.close') }}" x-on:click="hide()" />
             @else

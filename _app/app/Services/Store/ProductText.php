@@ -46,6 +46,14 @@ final readonly class ProductText
         return $this->plain($short) ?? $this->plain($long);
     }
 
+    /**
+     * The line under the product heading: only when the language has text for it.
+     */
+    public function tagline(Product $product, string $locale): ?string
+    {
+        return $this->plain((string) $product->translated('tagline', $locale));
+    }
+
     public function plain(?string $text): ?string
     {
         $plain = trim((string) preg_replace('/\s+/u', ' ', RichText::plain($text)));

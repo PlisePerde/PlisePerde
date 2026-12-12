@@ -43,6 +43,11 @@ final class RefundNotAllowedException extends RuntimeException
         return self::because('amount_out_of_range', 'The refund amount must be between zero and the money still collected.');
     }
 
+    public static function alreadyRequested(): self
+    {
+        return self::because('already_requested', 'This refund was already requested; nothing was sent again.');
+    }
+
     public static function noCapture(): self
     {
         return self::because('no_capture', 'The order has no confirmed capture to refund.');

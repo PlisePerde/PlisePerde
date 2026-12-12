@@ -29,7 +29,7 @@ return [
         'taken' => 'One of the chosen products is in another color series.',
     ],
     'product' => [
-        'colour' => 'Color',
+        'colour' => 'Fabric Color',
         'material' => 'Material',
         'material_hint' => 'Write only the real material. Left empty, nothing is shown anywhere.',
         'gtin' => 'Barcode (GTIN)',

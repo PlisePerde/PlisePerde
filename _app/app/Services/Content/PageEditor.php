@@ -11,6 +11,7 @@ use App\Exceptions\Routing\ReservedSlugException;
 use App\Models\Page;
 use App\Models\User;
 use App\Services\Audit\AuditLogger;
+use App\Services\Cache\CacheVersions;
 use App\Services\Content\Revisions\ContentRevisions;
 use App\Services\Database\JsonDocument;
 use App\Services\Localization\Locales;
@@ -79,6 +80,8 @@ final readonly class PageEditor
             }
 
             $this->removeEmptied($page, (array) ($data['translations'] ?? []));
+            // The texts above are written with the query builder, which fires no model event: the cached pages and mirrors are orphaned here.
+            app(CacheVersions::class)->bumpContentAfterCommit();
             $this->revisions->record($page, $origin, $actor);
 
             return $page;
@@ -135,7 +138,7 @@ final readonly class PageEditor
 
     private function plain(mixed $value): ?string
     {
-        $text = $value === null ? '' : trim(strip_tags((string) $value));
+        $text = TextOnly::of($value);
 
         return $text === '' ? null : $text;
     }
@@ -145,7 +148,7 @@ final readonly class PageEditor
      */
     private function saveTranslation(Page $page, string $locale, array $row): void
     {
-        $title = trim(strip_tags((string) $row['title']));
+        $title = TextOnly::of($row['title']);
         $slug = trim((string) ($row['slug'] ?? ''));
         $ready = (bool) ($row['is_ready'] ?? false);
 

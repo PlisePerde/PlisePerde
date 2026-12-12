@@ -44,6 +44,32 @@ final class BlocksMarkdown
     }
 
     /**
+     * The blocks without their questions (the mirror prints those once, under its own heading): a heading that stands right before
+     * a question block is that section's title and goes with it, so the heading does not appear twice.
+     *
+     * @param  array<int, mixed>  $blocks
+     * @return list<mixed>
+     */
+    public static function withoutFaq(array $blocks): array
+    {
+        $blocks = array_values($blocks);
+        $kept = [];
+
+        foreach ($blocks as $index => $block) {
+            $type = is_array($block) ? ($block['type'] ?? null) : null;
+            $next = $blocks[$index + 1] ?? null;
+
+            if ($type === 'faq' || ($type === 'heading' && is_array($next) && ($next['type'] ?? null) === 'faq')) {
+                continue;
+            }
+
+            $kept[] = $block;
+        }
+
+        return $kept;
+    }
+
+    /**
      * A GitHub-flavoured Markdown table; a pipe inside a cell is escaped so it cannot add a column.
      *
      * @param  array<int|string, mixed>  $header

@@ -20,12 +20,15 @@ use App\Services\Pricing\StartingPrice;
 use App\Services\Regions\BaseCurrency;
 use App\Services\Seo\OfferPolicies;
 use App\Services\Seo\ShareImageResolver;
+use App\Services\Store\ProductFactSources;
 use App\Services\Store\ProductPageExtras;
+use App\Services\Store\ProductParcel;
 use App\Services\Store\ProductText;
-use App\Services\Warranty\ProductWarranty;
+use App\Services\Store\ProductVideo;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
+use Carbon\CarbonImmutable;
 use Illuminate\Support\Carbon;
 use Spatie\MediaLibrary\MediaCollections\Models\Media;
 
@@ -44,16 +47,68 @@ final readonly class ProductNode
         private ProductAvailability $availability,
         private OfferPolicies $policies,
         private ProductPageExtras $extras,
+        private ProductVideo $videos,
         private ProductText $text,
         private MediaForLocale $localized,
         private BaseCurrency $baseCurrency,
-        private ProductWarranty $warranties,
         private ShareImageResolver $shareImages,
         private BrandPages $brandPages,
         private ProductColours $colours,
         private ProductMaterial $materials,
         private DefaultVariant $defaultVariant,
+        private ProductParcel $parcels,
+        private ProductFactSources $sources,
     ) {}
+
+    /**
+     * The how-to videos (how to measure, how to install) as VideoObjects: YouTube cover, player address and the day each was added.
+     *
+     * @return list<array<string, mixed>>
+     */
+    private function helpVideoObjects(Product $product, string $name, string $locale): array
+    {
+        $objects = [];
+
+        foreach ($this->videos->helpVideos($product) as $key => $video) {
+            $title = trans("store.help_videos.{$key}", [], $locale);
+            $objects[] = array_filter([
+                '@type' => 'VideoObject',
+                'name' => "{$name}: {$title}",
+                'description' => "{$name}: {$title}",
+                'thumbnailUrl' => [$video['cover']],
+                'uploadDate' => ($video['added_at'] ?? $product->updated_at)?->toIso8601String(),
+                'embedUrl' => $video['embed'],
+            ], static fn (mixed $value): bool => $value !== null && $value !== '');
+        }
+
+        return $objects;
+    }
+
+    /**
+     * The product video for Google: a YouTube video states its player address, a file its own address; the cover is the YouTube cover
+     * or the first picture, and a video without any cover is left out because Google refuses it.
+     *
+     * @param  list<string>  $images
+     * @return array<string, mixed>|null
+     */
+    private function videoObject(Product $product, string $name, ?string $description, array $images, string $locale): ?array
+    {
+        $video = $this->videos->for($product);
+        $cover = $video['cover'] ?? ($images[0] ?? null);
+
+        if ($video === null || $cover === null) {
+            return null;
+        }
+
+        return array_filter([
+            '@type' => 'VideoObject',
+            'name' => trans('store.product_video.player', ['name' => $name], $locale),
+            'description' => $this->text->plain($description) ?: $name,
+            'thumbnailUrl' => [$cover],
+            'uploadDate' => ($product->video_added_at ?? $product->updated_at)?->toIso8601String(),
+            $video['kind'] === 'youtube' ? 'embedUrl' : 'contentUrl' => $video['kind'] === 'youtube' ? 'https://'.config()->string('uploads.product_video.embed_host').'/embed/'.$video['id'] : $video['url'],
+        ], static fn (mixed $value): bool => $value !== null && $value !== '');
+    }
 
     /**
      * @param  array{count: int, average: string, distribution: array<int, int>}|null  $ratingSummary  approved product reviews only; null means none (SD-15, SD-17)
@@ -73,6 +128,9 @@ final readonly class ProductNode
 
         $described = $variant ?? $this->defaultVariant->of($product->id);
 
+        $parcel = $this->parcels->for($product, $variant);
+        $keywords = implode(', ', $this->sources->of($product->id, $locale)['tags']);
+
         $item = array_filter([
             '@type' => 'Product',
             '@id' => $url.'#product',
@@ -85,12 +143,24 @@ final readonly class ProductNode
             // Written only from data somebody entered; a product without it says nothing (ADR-0753).
             'color' => $this->colours->label($this->colours->forVariant($product, $described), $locale),
             'material' => $this->materials->for($product, $locale, $described),
+            'countryOfOrigin' => $product->origin_country_code === null ? null : ['@type' => 'Country', 'name' => $product->origin_country_code],
+            'weight' => $parcel === null ? null : ['@type' => 'QuantitativeValue', 'value' => $parcel['weight_g'], 'unitCode' => 'GRM'],
+            'keywords' => $keywords,
             'gtin' => $described?->gtin,
             'mpn' => $described?->mpn,
             'width' => $this->sizeRange($product, 'min_width_mm', 'max_width_mm'),
             'height' => $this->sizeRange($product, 'min_height_mm', 'max_height_mm'),
             'mainEntityOfPage' => ['@id' => $url.'#webpage'],
         ], static fn (mixed $value): bool => ! in_array($value, [null, '', []], true));
+
+        $videos = array_values(array_filter([
+            $this->videoObject($product, $name, $description, $images, $locale),
+            ...$this->helpVideoObjects($product, $name, $locale),
+        ]));
+
+        if ($videos !== []) {
+            $item['video'] = count($videos) === 1 ? $videos[0] : $videos;
+        }
 
         $offer = $this->offer($product, $url, $variant);
 
@@ -101,7 +171,7 @@ final readonly class ProductNode
         if ($ratingSummary !== null && $reviews !== []) {
             $item['aggregateRating'] = ['@type' => 'AggregateRating', 'ratingValue' => $ratingSummary['average'], 'reviewCount' => $ratingSummary['count'], 'bestRating' => '5', 'worstRating' => '1'];
             $item['review'] = array_map(fn (array $review): array => array_filter([
-                '@type' => 'Review', 'author' => ['@type' => 'Person', 'name' => $review['author']], 'datePublished' => $review['date'],
+                '@type' => 'Review', 'author' => ['@type' => 'Person', 'name' => $review['author']], 'datePublished' => CarbonImmutable::parse($review['date'], 'UTC')->toIso8601String(),
                 'inLanguage' => isset($review['locale']) ? $this->context->languageTag($review['locale']) : null,
                 'reviewRating' => ['@type' => 'Rating', 'ratingValue' => (string) $review['rating'], 'bestRating' => '5', 'worstRating' => '1'],
                 'name' => $review['title'], 'reviewBody' => $review['body'],
@@ -150,12 +220,21 @@ final readonly class ProductNode
                 ['@type' => 'UnitPriceSpecification', 'priceType' => 'https://schema.org/StrikethroughPrice', 'price' => $this->plainAmount($shown->compareAtMinor, $currency), 'priceCurrency' => $currency, 'valueAddedTaxIncluded' => $withTax],
             ],
             // Made-to-measure and stocked goods are either sellable now or not; the shop has no pre-order or back-order state.
-            'availability' => $this->availability->isInStock($product, $variant) ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
+            'availability' => $this->availabilityUrl($product, $variant),
             'seller' => ['@id' => $this->context->organizationId()],
             'shippingDetails' => $this->policies->shipping($product, $shown->netMinor, $variant),
             'hasMerchantReturnPolicy' => $this->policies->returnPolicy($product),
             'warranty' => $this->warranty($product),
         ], static fn (mixed $value): bool => $value !== null);
+    }
+
+    private function availabilityUrl(Product $product, ?ProductVariant $variant): string
+    {
+        return match (true) {
+            ! $this->availability->isInStock($product, $variant) => 'https://schema.org/OutOfStock',
+            $this->availability->isLowStock($product, $variant) => 'https://schema.org/LimitedAvailability',
+            default => 'https://schema.org/InStock',
+        };
     }
 
     /**
@@ -173,15 +252,19 @@ final readonly class ProductNode
     }
 
     /**
-     * The warranty promise of the offer: the shortest period every component of the product has (LEG-02-0115).
+     * The warranty promises of the offer: one per component of the product with its own term, the same terms the page lists (LEG-02-0115).
      *
-     * @return array<string, mixed>|null
+     * @return list<array<string, mixed>>|null one promise per component, each with its own term
      */
     private function warranty(Product $product): ?array
     {
-        $months = $this->warranties->shortestMonths($product->id);
+        $promises = array_map(fn (array $row): array => [
+            '@type' => 'WarrantyPromise',
+            'name' => (string) __('warranty_terms.components.'.$row['component']->value),
+            'durationOfWarranty' => ['@type' => 'QuantitativeValue', 'value' => $row['months'], 'unitCode' => 'MON'],
+        ], $this->extras->warrantyTerms($product));
 
-        return $months === null ? null : ['@type' => 'WarrantyPromise', 'durationOfWarranty' => ['@type' => 'QuantitativeValue', 'value' => $months, 'unitCode' => 'MON']];
+        return $promises === [] ? null : $promises;
     }
 
     /**

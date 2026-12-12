@@ -48,7 +48,7 @@ final readonly class InvoiceIssuedNotice
 
         try {
             $mail = $this->mail($invoice, $order);
-        } catch (InvoiceException|IntegratorBusyException $exception) {
+        } catch (Throwable $exception) {
             $this->release($invoice);
 
             throw $exception;

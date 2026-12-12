@@ -122,7 +122,7 @@ final class BulkPrice extends Page implements HasTable
     {
         return $schema->components([
             Form::make([EmbeddedSchema::make('form')])->id('form')->livewireSubmitHandler('previewChange'),
-            Callout::make($this->pendingSheetName)->description(__('price_table_import.reading'))->info()->visible(fn (): bool => $this->parseTicket !== '')->extraAttributes(['wire:poll.2s' => 'collectSheet']),
+            Callout::make($this->pendingSheetName)->description(__('price_sheet_reading.reading'))->info()->visible(fn (): bool => $this->parseTicket !== '')->extraAttributes(['wire:poll.2s' => 'collectSheet']),
             Callout::make($this->sheetName)->description(__('admin.bulk_price.sheet_active'))->info()->visible(fn (): bool => $this->sheetChanges !== []),
             Section::make(__('admin.bulk_price.preview'))->visible(fn (): bool => $this->preview !== [])->schema([
                 Callout::make(fn (): string => $this->oncePerPreview('summary', fn (): string => app(BulkPricePreviewRows::class)->summary($this->preview)))->info()

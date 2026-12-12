@@ -86,7 +86,8 @@ final readonly class PlaceReplacementOrder
             $this->bankTransfers->startOnce($order);
         }
 
-        $member = $email === null ? null : User::query()->where('email_key', EmailKey::of($email))->first();
+        // Only a verified address proves the account is the customer's; an unverified one is claimed when it is verified (ClaimGuestOrders, ADR-0018).
+        $member = $email === null ? null : User::query()->where('email_key', EmailKey::of($email))->whereNotNull('email_verified_at')->first();
 
         if ($member instanceof User) {
             DB::table('orders')->where('id', $order->id)->update(['user_id' => $member->id]);

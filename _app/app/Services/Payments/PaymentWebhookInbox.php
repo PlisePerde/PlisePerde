@@ -150,14 +150,33 @@ final readonly class PaymentWebhookInbox
         }
     }
 
+    /**
+     * A handling that threw is tried again after the same waits as a notification that overtook its payment record; after the
+     * last wait the row stays `failed` with no next attempt and joins the operator queue once (contract §8).
+     */
     private function recordFailure(PaymentProvider $provider, WebhookEvent $event, Throwable $error): void
     {
-        DB::table('payment_webhook_events')->where('provider', $provider->code())->where('provider_scope', $provider->scope())
-            ->where('deduplication_key', $event->deduplicationKey)->whereIn('status', [WebhookEventStatus::Received->value, WebhookEventStatus::Failed->value])->update([
-                'status' => 'failed',
-                'attempt_count' => DB::raw('attempt_count + 1'),
-                'last_error' => Str::limit($error::class.': '.$error->getMessage(), self::MAX_ERROR_LENGTH, ''),
-            ]);
+        $row = DB::table('payment_webhook_events')->where('provider', $provider->code())->where('provider_scope', $provider->scope())
+            ->where('deduplication_key', $event->deduplicationKey)->whereIn('status', [WebhookEventStatus::Received->value, WebhookEventStatus::Failed->value])->first(['id', 'attempt_count']);
+
+        if ($row === null) {
+            return;
+        }
+
+        $attempts = (int) $row->attempt_count + 1;
+        $waits = array_values(array_map(intval(...), config()->array('payments.webhook_retry_minutes')));
+        $wait = $waits[$attempts - 1] ?? null;
+
+        DB::table('payment_webhook_events')->where('id', $row->id)->update([
+            'status' => 'failed',
+            'attempt_count' => $attempts,
+            'next_attempt_at' => $wait === null ? null : now()->addMinutes($wait),
+            'last_error' => Str::limit($error::class.': '.$error->getMessage(), self::MAX_ERROR_LENGTH, ''),
+        ]);
+
+        if ($wait === null && $attempts === count($waits) + 1) {
+            $this->findings->report(new PaymentFinding(PaymentFinding::UNMATCHED_NOTIFICATION, 'event:'.$row->id, PaymentFinding::detail('notification_failed', ['provider' => PaymentFinding::providerName($provider->code()), 'reference' => $event->conversationKey]), null, $event->charge->amountMinor));
+        }
     }
 
     private function handle(PaymentProvider $provider, WebhookEvent $event, int $rowId): void

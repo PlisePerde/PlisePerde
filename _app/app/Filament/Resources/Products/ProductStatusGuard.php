@@ -20,7 +20,7 @@ use Illuminate\Support\Facades\Auth;
  */
 final readonly class ProductStatusGuard
 {
-    public function __construct(private ProductPublicationCheck $check, private ProductPublicationRule $matrixRule, private Locales $locales) {}
+    public function __construct(private ProductPublicationCheck $check, private ProductPublicationRule $rule, private Locales $locales) {}
 
     /**
      * @return list<string>
@@ -37,11 +37,6 @@ final readonly class ProductStatusGuard
             return $status === PublicationStatus::Draft ? [] : [(string) __('product_publication.restore_to_draft_only')];
         }
 
-        // The database refuses a matrix product outside draft without a price table (ck_products_matrix), archived ones included.
-        if ($status !== PublicationStatus::Published && $this->matrixRule->lacksPriceTable($status, $get('pricing_strategy'), $record)) {
-            return [(string) __('product_form.matrix_required')];
-        }
-
         if ($status !== PublicationStatus::Published) {
             return [];
         }
@@ -49,13 +44,8 @@ final readonly class ProductStatusGuard
         $failures = $this->check->failures($this->candidate($get, $record));
         $messages = array_map(static fn (PublicationFailure $failure): string => $failure->message(), $failures);
 
-        // FYT-19: every table the product prices from reaches the largest size about to be saved.
-        if ($this->matrixRule->leavesSizesUnpriced($status, $get('pricing_strategy'), $record, $get('max_width_mm'), $get('max_height_mm'))) {
-            $messages[] = (string) __('price_table_import.problems.does_not_cover');
-        }
-
         // URT-01, URT-03, STK-02: a stock-tracked product needs its recipe, material mappings and variant materials.
-        $gap = $this->matrixRule->productionGap($status, $get('type') ?? $record?->type, (bool) $get('has_stock_tracking'), $record);
+        $gap = $this->rule->productionGap($status, $get('type') ?? $record?->type, (bool) $get('has_stock_tracking'), $record);
 
         if ($gap !== null) {
             $messages[] = (string) __('product_form.'.$gap);

@@ -25,8 +25,12 @@ use App\Filament\Pages\ProductionSchedule;
 use App\Filament\Pages\PurchaseSuggestionsPage;
 use App\Filament\Pages\SalesReport;
 use App\Filament\Pages\SearchAnalytics;
+use App\Filament\Pages\Seo\SeoAppointmentPage;
 use App\Filament\Pages\Seo\SeoBlogIndexPage;
+use App\Filament\Pages\Seo\SeoContactPage;
+use App\Filament\Pages\Seo\SeoDealerApplicationPage;
 use App\Filament\Pages\Seo\SeoHomePage;
+use App\Filament\Pages\Seo\SeoSiteMapPage;
 use App\Filament\Pages\SeoReport;
 use App\Filament\Pages\Settings\AiBotSettingsPage;
 use App\Filament\Pages\Settings\AppearanceSettingsPage;
@@ -99,7 +103,6 @@ use App\Filament\Resources\Orders\OrderResource;
 use App\Filament\Resources\Pages\PageResource;
 use App\Filament\Resources\PaymentFindings\PaymentFindingResource;
 use App\Filament\Resources\Posts\PostResource;
-use App\Filament\Resources\PriceMatrices\PriceMatrixResource;
 use App\Filament\Resources\PrivacyRequests\PrivacyRequestResource;
 use App\Filament\Resources\ProductionCapacities\ProductionCapacityResource;
 use App\Filament\Resources\ProductionJobs\ProductionJobResource;
@@ -165,7 +168,6 @@ final class AdminMenuMap
                 BrandResource::class,
                 OptionGroupResource::class,
                 MenuEntry::tabbed('colours', [ColourResource::class => 'colour_list', ColourSeriesResource::class => 'colour_series']),
-                PriceMatrixResource::class,
                 BulkPrice::class,
                 MenuEntry::tabbed('reviews', [ReviewResource::class => 'review_product', StoreReviewResource::class => 'review_store']),
                 ProductQuestionResource::class,
@@ -269,6 +271,10 @@ final class AdminMenuMap
                 RedirectResource::class,
                 SearchAnalytics::class,
                 SearchSynonymResource::class,
+                SeoContactPage::class,
+                SeoSiteMapPage::class,
+                SeoAppointmentPage::class,
+                SeoDealerApplicationPage::class,
             ]),
         ];
     }

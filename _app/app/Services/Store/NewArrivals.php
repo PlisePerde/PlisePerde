@@ -13,6 +13,7 @@ use App\Models\Slug;
 use App\Services\Automations\BackInStockCardLink;
 use App\Services\Cache\FailSoftCache;
 use App\Services\Pricing\PriceDisplay;
+use App\Services\Pricing\PricingReads;
 use App\Services\Pricing\ProductAvailability;
 use App\Services\Pricing\ShownPriceResolver;
 use App\Services\Reviews\RatingAverage;
@@ -20,6 +21,7 @@ use App\Services\Routing\ContentUrl;
 use App\ValueObjects\Money;
 use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\Relation;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 /**
@@ -33,17 +35,31 @@ final readonly class NewArrivals
     /** The home page fills two rows of five cards on a wide screen (spec 070). */
     public const int HOME_COUNT = 10;
 
-    public function __construct(private ContentUrl $urls, private ShownPriceResolver $prices, private PriceDisplay $display, private ProductAvailability $availability, private ProductCardMedia $pictures, private BackInStockCardLink $notifyLinks) {}
+    public function __construct(private ContentUrl $urls, private ShownPriceResolver $prices, private PriceDisplay $display, private ProductAvailability $availability, private ProductCardMedia $pictures, private BackInStockCardLink $notifyLinks, private PricingReads $reads) {}
 
     /**
      * @return list<array{id: int, productId: int, inStock: bool, name: string, url: string, price: Money, compareAt: Money|null, sku: string|null, publicId: string, image: ResponsiveImage|null, notifyUrl: string|null, rating: float|null, ratingCount: int, size: string|null, extras: array{colours: list<string>, moreColours: int, secondImage: string|null}}>
      */
     public function latest(string $locale, int $limit = self::COUNT): array
     {
-        $candidates = Product::query()->where('status', PublicationStatus::Published)->newestFirst()->limit($limit * 4)->get()
-            ->filter(fn (Product $product): bool => $this->availability->isInStock($product));
+        $candidates = Product::query()->where('status', PublicationStatus::Published)->newestFirst()->limit($limit * 4)->get();
 
-        return $this->forProducts($candidates, $locale, $limit);
+        return $this->buyable($candidates, $locale, $limit);
+    }
+
+    /**
+     * Cards of the candidates that can be bought now, in their order, up to a limit. Stock and price of all candidates are worked out
+     * from rows read once for the whole list, not once per product (LST-14).
+     *
+     * @param  EloquentCollection<int, Product>  $candidates
+     * @return list<array{id: int, productId: int, inStock: bool, name: string, url: string, price: Money, compareAt: Money|null, sku: string|null, publicId: string, image: ResponsiveImage|null, notifyUrl: string|null, rating: float|null, ratingCount: int, size: string|null, extras: array{colours: list<string>, moreColours: int, secondImage: string|null}}>
+     */
+    public function buyable(EloquentCollection $candidates, string $locale, int $limit): array
+    {
+        $cards = fn (): array => $this->forProducts($candidates->filter(fn (Product $product): bool => $this->availability->isInStock($product)), $locale, $limit);
+
+        // Reading the rows together costs a fixed handful of queries; a single product is cheaper asked on its own.
+        return $candidates->count() < 2 ? $cards() : $this->reads->during(array_values(array_map(static fn (Product $product): int => $product->id, $candidates->all())), $cards);
     }
 
     /**
@@ -73,13 +89,24 @@ final readonly class NewArrivals
      */
     public function forProducts(iterable $products, string $locale, int $limit): array
     {
-        $cards = [];
-        $zone = $this->display->zone();
         $products = collect($products);
 
         if ($products->isEmpty()) {
             return [];
         }
+
+        // A single product is cheaper asked on its own than through the batch (see buyable()).
+        return $products->count() < 2 ? $this->cards($products, $locale, $limit) : $this->reads->during(array_values($products->map(static fn (Product $product): int => $product->id)->all()), fn (): array => $this->cards($products, $locale, $limit));
+    }
+
+    /**
+     * @param  Collection<int, Product>  $products
+     * @return list<array{id: int, productId: int, inStock: bool, name: string, url: string, price: Money, compareAt: Money|null, sku: string|null, publicId: string, image: ResponsiveImage|null, notifyUrl: string|null, rating: float|null, ratingCount: int, size: string|null, extras: array{colours: list<string>, moreColours: int, secondImage: string|null}}>
+     */
+    private function cards(Collection $products, string $locale, int $limit): array
+    {
+        $cards = [];
+        $zone = $this->display->zone();
 
         // One translations query and one slug query for the whole list, not one per product (strict lazy loading would fail the page).
         new EloquentCollection($products->all())->loadMissing(['translations' => static function (Relation $translations) use ($locale): void {

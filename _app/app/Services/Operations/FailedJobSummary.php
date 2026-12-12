@@ -17,7 +17,7 @@ final class FailedJobSummary
 
     /** Jobs that send something to a customer or change stored figures: doing them twice is noticed. */
     private const array NEEDS_CARE = [
-        'ExportPersonalData', 'ImportPriceTableFile', 'SendEmailVerificationCode', 'SendLoginCode', 'SendPasswordResetLink',
+        'ExportPersonalData', 'SendEmailVerificationCode', 'SendLoginCode', 'SendPasswordResetLink',
         'SendReviewAccessCode', 'SendStaffPasswordResetLink', 'SendTransactionalSms', 'SendWelcomeMail',
     ];
 

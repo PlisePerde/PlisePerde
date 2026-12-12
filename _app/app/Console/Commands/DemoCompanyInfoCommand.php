@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace App\Console\Commands;
 
 use App\Services\Legal\DemoCompanyInfo;
-use Database\Seeders\Demo\DemoSeeder;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
@@ -25,7 +24,7 @@ final class DemoCompanyInfoCommand extends Command
         }
 
         // Clearing stays allowed everywhere: it is how a stand-in value that reached a server is taken out.
-        if ($action === 'fill' && app()->environment(DemoSeeder::GUARDED_ENVIRONMENTS)) {
+        if ($action === 'fill' && app()->environment(config()->array('ops.demo_guarded_environments'))) {
             $this->components->error('Stand-in details are never written on a live or staging shop.');
 
             return self::FAILURE;

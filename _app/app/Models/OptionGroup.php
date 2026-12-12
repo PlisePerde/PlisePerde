@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Models;
 
+use App\Enums\OptionCardImageRatio;
 use App\Enums\OptionDisplayMode;
 use App\Enums\OptionSelectionMode;
 use App\Models\Concerns\HasTranslations;
@@ -27,11 +28,17 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
  * @property bool $is_asked_before_size
  * @property bool $is_feature_only
  * @property bool $is_quick_filter
+ * @property int $card_columns
+ * @property OptionCardImageRatio $card_image_ratio
+ * @property bool $shares_step_with_previous
  */
 #[ObservedBy(ListingCacheObserver::class)]
-#[Fillable(['code_key', 'selection_mode', 'display_mode', 'sort_order', 'is_active', 'is_asked_before_size', 'is_feature_only', 'is_quick_filter'])]
+#[Fillable(['code_key', 'selection_mode', 'display_mode', 'sort_order', 'is_active', 'is_asked_before_size', 'is_feature_only', 'is_quick_filter', 'card_columns', 'card_image_ratio', 'shares_step_with_previous'])]
 final class OptionGroup extends Model implements Translatable
 {
+    /** The numbers of columns the option cards may use side by side in the wizard (the panel offers these, the wizard draws them). */
+    public const array CARD_COLUMN_CHOICES = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+
     /** @use HasFactory<OptionGroupFactory> */
     use HasFactory;
 
@@ -55,6 +62,9 @@ final class OptionGroup extends Model implements Translatable
             'is_asked_before_size' => 'boolean',
             'is_feature_only' => 'boolean',
             'is_quick_filter' => 'boolean',
+            'card_columns' => 'integer',
+            'card_image_ratio' => OptionCardImageRatio::class,
+            'shares_step_with_previous' => 'boolean',
         ];
     }
 

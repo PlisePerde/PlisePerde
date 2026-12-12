@@ -10,6 +10,7 @@ return [
     'section' => ['featured' => 'Empfohlene Produkte', 'related' => 'Ähnliche Produkte', 'complementary' => 'Passende Ergänzungen', 'recently_viewed' => 'Zuletzt angesehen', 'view_all' => 'Alle anzeigen'],
     'unit_price' => [
         'line' => ':price / :unit',
+        'card_label' => 'Preis pro Quadratmeter (m²)',
         'spoken' => ':price pro :unit',
         'basis' => 'Der Preis richtet sich nach der Fläche der von Ihnen eingegebenen Maße.',
         'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'Stk.'],

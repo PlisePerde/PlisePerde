@@ -1,6 +1,10 @@
-@props(['days', 'estimatedDate' => null])
+@props(['days', 'text' => null, 'estimatedDate' => null])
 
-<p {{ $attributes->class('type-body flex min-w-0 items-start gap-2') }} data-production-line>
-    <span aria-hidden="true" class="mt-1.5 size-2 shrink-0 bg-action-primary"></span>
-    <span class="min-w-0 break-words">{{ trans_choice('store.production_line', $days, ['days' => $days]) }}@if ($estimatedDate !== null) · {{ __('store.estimated_delivery', ['date' => $estimatedDate]) }}@endif</span>
+@php
+    $line = trans_choice('store.production_line', $days, ['days' => $text ?? $days]);
+    preg_match('/^([^:]*:\s?)(.*)$/u', $line, $parts);
+    [$label, $value] = $parts === [] ? ['', $line] : [$parts[1], $parts[2]];
+@endphp
+<p {{ $attributes->class('type-data min-w-0 break-words') }} data-production-line>
+    <span class="min-w-0 break-words">{{ $label }}<strong class="block font-semibold md:inline">{{ $value }}</strong>@if ($estimatedDate !== null) · {{ __('store.estimated_delivery', ['date' => $estimatedDate]) }}@endif</span>
 </p>

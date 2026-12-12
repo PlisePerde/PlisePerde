@@ -90,23 +90,25 @@ final readonly class AddressReport
     private function staleLinks(): array
     {
         $rows = [];
+        // The same address is written in many places (every menu, every page); it is judged once, not once per place.
+        $verdicts = [];
         $banners = DB::table('banner_translations')->join('banners', 'banners.id', '=', 'banner_translations.banner_id')
             ->get(['banners.id as banner_key', 'banner_translations.locale', 'banner_translations.title', ...array_map(static fn (string $column): string => 'banner_translations.'.$column, self::BANNER_LINK_COLUMNS)]);
 
         foreach ($banners as $banner) {
             foreach (self::BANNER_LINK_COLUMNS as $column) {
-                $this->check($rows, $banner->{$column}, (string) $banner->locale, __('admin_urls.report.banner').': '.$banner->title, 'banner', (int) $banner->banner_key);
+                $this->check($rows, $verdicts, $banner->{$column}, (string) $banner->locale, __('admin_urls.report.banner').': '.$banner->title, 'banner', (int) $banner->banner_key);
             }
         }
 
         $items = DB::table('menu_items as i')->join('menus as m', 'm.id', '=', 'i.menu_id')->where('i.link_kind', 'url')->get(['m.id as menu_key', 'm.locale', 'i.label', 'i.url']);
 
         foreach ($items as $item) {
-            $this->check($rows, $item->url, (string) $item->locale, __('admin_urls.report.menu').': '.$item->label, 'menu', (int) $item->menu_key);
+            $this->check($rows, $verdicts, $item->url, (string) $item->locale, __('admin_urls.report.menu').': '.$item->label, 'menu', (int) $item->menu_key);
         }
 
         foreach ($this->contents->links() as $found) {
-            $this->check($rows, $found['link'], $found['locale'], (string) __('order_ops.links.holders.'.$found['type'], ['id' => $found['id']]), $found['type'], $found['id']);
+            $this->check($rows, $verdicts, $found['link'], $found['locale'], (string) __('order_ops.links.holders.'.$found['type'], ['id' => $found['id']]), $found['type'], $found['id']);
         }
 
         return $rows;
@@ -114,8 +116,9 @@ final readonly class AddressReport
 
     /**
      * @param  list<array{type: string, locale: string, address: string, holder: string, detail: string, holder_type: string|null, holder_id: int|null}>  $rows
+     * @param  array<string, array{ResolvedRedirect|null, bool}>  $verdicts  where a path leads and whether it opens, by path
      */
-    private function check(array &$rows, mixed $link, string $locale, string $holder, string $holderType, int $holderId): void
+    private function check(array &$rows, array &$verdicts, mixed $link, string $locale, string $holder, string $holderType, int $holderId): void
     {
         $path = is_string($link) ? $this->links->pathOf($link) : null;
 
@@ -123,9 +126,13 @@ final readonly class AddressReport
             return;
         }
 
-        $target = $this->redirects->resolve($path);
+        [$target, $opens] = $verdicts[$path] ??= (function () use ($path): array {
+            $target = $this->redirects->resolve($path);
 
-        if (! $target instanceof ResolvedRedirect && $this->links->opens($path)) {
+            return [$target, ! $target instanceof ResolvedRedirect && $this->links->opens($path)];
+        })();
+
+        if ($opens) {
             return;
         }
 

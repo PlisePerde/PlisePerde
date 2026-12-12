@@ -9,6 +9,7 @@ use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Slug;
 use App\Services\Catalog\CategoryAncestors;
+use App\Services\Catalog\Listing\ForeignPageParameter;
 use App\Services\Catalog\Listing\ListingCategory;
 use App\Services\Catalog\Listing\ListingItem;
 use App\Services\Catalog\Listing\ListingParams;
@@ -53,10 +54,15 @@ final readonly class CategoryListing implements ContentTypePage
         private CategoryHeaderFacts $facts,
         private CategoryAncestors $ancestors,
         private MeasuringGuide $guide,
+        private ForeignPageParameter $foreignPage,
     ) {}
 
     public function show(Slug $slug, string $locale, Request $request): View|RedirectResponse
     {
+        if (($stray = $this->foreignPage->redirect($request, $locale)) instanceof RedirectResponse) {
+            return $stray;
+        }
+
         $id = (int) $slug->category_id;
         $category = $this->categories->find($id);
 

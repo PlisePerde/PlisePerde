@@ -57,7 +57,17 @@ final class SanitizingFileAdder extends FileAdder
         // The temporary copy is ours: the library removes it after storing it.
         $this->preserveOriginal = false;
 
-        $media = parent::toMediaCollection($collectionName, $diskName);
+        try {
+            $media = parent::toMediaCollection($collectionName, $diskName);
+        } catch (\Throwable $exception) {
+            // The library only removes the temporary copy after a successful store.
+            if (is_file($temporary)) {
+                unlink($temporary);
+            }
+
+            throw $exception;
+        }
+
         if ($folder !== null && $media instanceof MediaModel) {
             // Filed in the library folder whoever uploads it (the record's form or the library), so the media screen shows it there.
             $media->forceFill(['folder_id' => app(MediaFolders::class)->root($folder['library_folder'])->id])->save();

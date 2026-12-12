@@ -6,6 +6,7 @@ namespace App\Livewire\Concerns;
 
 use App\Enums\LengthUnit;
 use App\Services\Catalog\DimensionParser;
+use App\Services\Localization\MoneyFormatter;
 use App\Settings\CatalogSettings;
 
 /**
@@ -38,12 +39,23 @@ trait TypesSizesInUnits
         return $unit !== null && in_array($unit, $this->sizeUnits(), true) ? $unit : LengthUnit::Centimetre;
     }
 
+    /** How many decimals the size boxes take in the unit now shown. */
+    public function typedDecimals(): int
+    {
+        return $this->unit()->inputDecimals(app(CatalogSettings::class)->dimension_input_decimals);
+    }
+
+    /** The decimal mark the size boxes use, the one of the page language. */
+    public function typedDecimalMark(): string
+    {
+        return app(MoneyFormatter::class)->decimalSeparator(app()->getLocale());
+    }
+
     public function useSizeUnit(string $unit): void
     {
         $this->sizeUnit = $this->offeredUnit($unit)->value;
         $this->widthInput = $this->widthMm === null ? '' : $this->lengthText($this->widthMm);
         $this->heightInput = $this->heightMm === null ? '' : $this->lengthText($this->heightMm);
-        $this->sizePoints = [];
     }
 
     public function parseLength(string $typed): ?int

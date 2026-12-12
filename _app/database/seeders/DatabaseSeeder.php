@@ -17,7 +17,7 @@ final class DatabaseSeeder extends Seeder
 
         // Sample data is never seeded in production or staging (TDA-02, SED-02); there `db:seed` stops after the reference data instead of failing half-way.
         // The release leaves the Demo folder out (HYG-09), so a server outside production without it keeps the reference data only.
-        if (class_exists(Demo\CatalogDemoSeeder::class) && ! app()->environment(Demo\DemoSeeder::GUARDED_ENVIRONMENTS)) {
+        if (class_exists(Demo\CatalogDemoSeeder::class) && ! app()->environment(config()->array('ops.demo_guarded_environments'))) {
             $this->call(Demo\CatalogDemoSeeder::class);
             $this->call(Demo\VatDemoSeeder::class);
             $this->call(Demo\DemoUserSeeder::class);

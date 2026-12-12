@@ -34,7 +34,7 @@ final readonly class DemoCompanyInfo
      */
     public function fill(): int
     {
-        return $this->write(fn (string $key, string $value): bool => trim((string) $this->read($key)) === '', static fn (string $value): string => $value);
+        return $this->write(fn (string $key, string $value): bool => trim((string) $this->read($key)) === '', static fn (string $value, string $key): string => $value);
     }
 
     /**
@@ -42,12 +42,13 @@ final readonly class DemoCompanyInfo
      */
     public function clear(): int
     {
-        return $this->write(fn (string $key, string $value): bool => $this->read($key) === $value, static fn (string $value): ?string => null);
+        // Contact fields are not nullable (an empty string is "not set"); the legal fields are.
+        return $this->write(fn (string $key, string $value): bool => $this->read($key) === $value, static fn (string $value, string $key): ?string => str_starts_with($key, 'contact.') ? '' : null);
     }
 
     /**
      * @param  callable(string, string): bool  $applies
-     * @param  callable(string): ?string  $next
+     * @param  callable(string, string): ?string  $next
      */
     private function write(callable $applies, callable $next): int
     {
@@ -55,7 +56,7 @@ final readonly class DemoCompanyInfo
 
         foreach ($this->values() as $key => $value) {
             if ($applies($key, $value)) {
-                $this->settings($key)->{$this->property($key)} = $next($value);
+                $this->settings($key)->{$this->property($key)} = $next($value, $key);
                 $changed++;
             }
         }

@@ -10,7 +10,7 @@
     $variant = array_key_exists($variant, $tones) ? $variant : 'neutral';
 @endphp
 
-{{-- A callout panel set beside or inside the content: an icon, a title, a body and optional actions. Unlike the alert it is not a message about the page's state, so it is a landmark-free aside named by its title; it can fold away when it holds optional detail. --}}
+{{-- A callout panel set beside or inside the content: an icon, a title, a body and optional actions. Unlike the alert it is not a message about the page's state, so it is a landmark-free group (not an aside) named by its title; it can fold away when it holds optional detail. --}}
 <div role="group" @if ($id !== null) id="{{ $id }}" @endif {{ $attributes->class(['min-w-0 border text-sm', $tones[$variant]]) }} aria-labelledby="{{ $titleId }}" data-info-panel="{{ $variant }}">
     @if ($collapsible)
         <details @if ($open) open @endif class="group/panel">

@@ -23,11 +23,11 @@ final readonly class ListingCacheObserver
             return;
         }
 
-        $this->versions->bump(ListingCatalog::CACHE_GROUP);
+        $this->versions->bumpAfterCommit(ListingCatalog::CACHE_GROUP);
     }
 
     public function deleted(Model $model): void
     {
-        $this->versions->bump(ListingCatalog::CACHE_GROUP);
+        $this->versions->bumpAfterCommit(ListingCatalog::CACHE_GROUP);
     }
 }

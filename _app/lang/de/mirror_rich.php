@@ -5,6 +5,7 @@ declare(strict_types=1);
 return [
     'category' => 'Kategorie',
     'assurances' => 'Garantie und Rückgabe',
+    'dispatch' => 'Übergabe an den Versanddienst',
     'delivery' => 'Lieferung',
     'square_metre_price' => 'Preis pro Quadratmeter',
     'safety' => 'Sicherheitshinweise',

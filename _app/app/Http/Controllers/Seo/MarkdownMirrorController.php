@@ -6,6 +6,7 @@ namespace App\Http\Controllers\Seo;
 
 use App\Services\Localization\Locales;
 use App\Services\Routing\RedirectResolver;
+use App\Services\Seo\ArchivedSlugLookup;
 use App\Services\Seo\MarkdownMirror;
 use App\ValueObjects\ResolvedRedirect;
 use Illuminate\Http\RedirectResponse;
@@ -18,7 +19,7 @@ use Illuminate\Http\Response;
  */
 final readonly class MarkdownMirrorController
 {
-    public function __invoke(Request $request, MarkdownMirror $mirror, Locales $locales, RedirectResolver $redirects): Response|RedirectResponse
+    public function __invoke(Request $request, MarkdownMirror $mirror, Locales $locales, RedirectResolver $redirects, ArchivedSlugLookup $archived): Response|RedirectResponse
     {
         $slug = (string) $request->route('slug');
         $locale = $request->route('locale');
@@ -42,6 +43,8 @@ final readonly class MarkdownMirrorController
         if ($result === null) {
             // A page that moved keeps its mirror reachable: the old `.md` goes to the new page's `.md` in one 301.
             $moved = $redirects->resolve(($current === $locales->default()->code ? '/' : '/'.$current.'/').$slug.'/');
+            // An archived page or post is gone for good, like its HTML page (410), not a page that never existed.
+            abort_if(! $moved instanceof ResolvedRedirect && $archived->isArchived($slug, $current), 410);
             abort_if(! $moved instanceof ResolvedRedirect, 404);
             abort_if($moved->isGone() || $moved->targetPath === null, 410);
             $moved->record?->recordHit();

@@ -39,7 +39,11 @@ final class CacheVersions
 
     public function current(string $group): int
     {
-        return (int) app(FailSoftCache::class)->get(self::KEY_PREFIX.$group, 1);
+        // Read many times while one page is built (every cache key embeds a version); bump() empties the memo.
+        return app(RequestMemo::class)->remember(
+            self::KEY_PREFIX.$group,
+            static fn (): int => (int) app(FailSoftCache::class)->get(self::KEY_PREFIX.$group, 1),
+        );
     }
 
     /**
@@ -50,9 +54,18 @@ final class CacheVersions
      */
     public function currentMany(array $groups): array
     {
-        $stored = app(FailSoftCache::class)->many(array_map(static fn (string $group): string => self::KEY_PREFIX.$group, $groups));
+        $memo = app(RequestMemo::class);
+        $missing = array_values(array_filter($groups, fn (string $group): bool => ! $memo->has(self::KEY_PREFIX.$group)));
 
-        return array_map(static fn (string $group): int => (int) ($stored[self::KEY_PREFIX.$group] ?? 1), $groups);
+        if ($missing !== []) {
+            $stored = app(FailSoftCache::class)->many(array_map(static fn (string $group): string => self::KEY_PREFIX.$group, $missing));
+
+            foreach ($missing as $group) {
+                $memo->remember(self::KEY_PREFIX.$group, static fn (): int => (int) ($stored[self::KEY_PREFIX.$group] ?? 1));
+            }
+        }
+
+        return array_map($this->current(...), $groups);
     }
 
     public function bump(string $group): int
@@ -63,12 +76,23 @@ final class CacheVersions
         Cache::add($key, 1);
         $next = Cache::increment($key);
 
+        // A store without SQL (array, Redis) sends no write the memo could notice.
+        app(RequestMemo::class)->forget(self::KEY_PREFIX.$group);
+
         if (! is_int($next)) {
             $next = $this->current($group) + 1;
             Cache::forever($key, $next);
         }
 
         return $next;
+    }
+
+    /**
+     * Written text of a guest page that bypasses Eloquent events (query-builder writes): guest pages, mirrors, sitemaps and llms files.
+     */
+    public function bumpContentAfterCommit(): void
+    {
+        $this->bumpAfterCommit(self::PAGE, self::MD, self::SITEMAP, self::LLMS);
     }
 
     /**

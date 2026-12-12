@@ -26,12 +26,6 @@ final readonly class ProductReadiness
         $rules = $this->rules;
         $reasons = array_map(static fn (PublicationFailure $failure): string => $failure->message(), $check->failures($check->stored($product)));
 
-        if ($rules->lacksPriceTable(PublicationStatus::Published, $product->pricing_strategy, $product)) {
-            $reasons[] = (string) __('product_form.matrix_required');
-        } elseif ($rules->leavesSizesUnpriced(PublicationStatus::Published, $product->pricing_strategy, $product, $product->getAttribute('max_width_mm'), $product->getAttribute('max_height_mm'))) {
-            $reasons[] = (string) __('price_table_import.problems.does_not_cover');
-        }
-
         $gap = $rules->productionGap(PublicationStatus::Published, $product->type, (bool) $product->getAttribute('has_stock_tracking'), $product);
 
         if ($gap !== null) {

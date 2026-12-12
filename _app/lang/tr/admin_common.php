@@ -33,7 +33,6 @@ return [
         'content_rows' => 'İçerik',
         'event_rows' => 'Olaylar',
         'file_rows' => 'Dosyalar',
-        'grid_rows' => 'Fiyat Tablosu',
         'linked' => 'Bağlı Kayıtlar',
         'materials' => 'Malzemeler',
         'message_rows' => 'Mesajlar',

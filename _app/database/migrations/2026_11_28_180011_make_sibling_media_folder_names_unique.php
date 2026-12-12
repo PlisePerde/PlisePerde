@@ -20,12 +20,12 @@ return new class extends Migration
             throw new RuntimeException("{$duplicates} folder names repeat under one parent. Rename them in the media library, then migrate again.");
         }
 
-        $expression = DB::getDriverName() === 'mysql' ? '(COALESCE(parent_id, 0)), name' : 'COALESCE(parent_id, 0), name';
+        $expression = in_array(DB::getDriverName(), ['mysql', 'mariadb'], true) ? '(COALESCE(parent_id, 0)), name' : 'COALESCE(parent_id, 0), name';
         DB::statement("CREATE UNIQUE INDEX uq_media_folders_sibling_name ON media_folders ({$expression})");
     }
 
     public function down(): void
     {
-        DB::statement(DB::getDriverName() === 'mysql' ? 'DROP INDEX uq_media_folders_sibling_name ON media_folders' : 'DROP INDEX uq_media_folders_sibling_name');
+        DB::statement(in_array(DB::getDriverName(), ['mysql', 'mariadb'], true) ? 'DROP INDEX uq_media_folders_sibling_name ON media_folders' : 'DROP INDEX uq_media_folders_sibling_name');
     }
 };

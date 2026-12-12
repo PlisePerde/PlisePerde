@@ -3,6 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'warranty_text' => '{1} Garanti süresi :months ay.|[2,*] Garanti süresi en fazla :months ay.',
-    'returns_text' => '{1} Teslimattan sonra :days gün içinde iade edebilirsiniz.|[2,*] Teslimattan sonra :days gün içinde iade edebilirsiniz.',
+    'warranty_years_label' => '{1} :years Yıl Garanti|[2,*] :years Yıl Garanti',
+    'warranty_years_text' => '{1} Ürünün tüm parçaları en az :years yıl garantilidir.|[2,*] Ürünün tüm parçaları en az :years yıl garantilidir.',
+    'warranty_months_label' => ':months Ay Garanti',
+    'warranty_months_text' => 'Ürünün tüm parçaları en az :months ay garantilidir.',
 ];

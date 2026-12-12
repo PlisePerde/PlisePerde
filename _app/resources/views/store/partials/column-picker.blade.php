@@ -1,5 +1,5 @@
-{{-- How many cards stand in a row (ADR-0761): one grid mark that opens the list of choices. Which numbers a screen offers is decided in store/ds2-pages.css, so a phone never offers five. --}}
-<div class="relative" x-data="{ open: false }" x-on:keydown.escape="open = false" x-on:click.outside="open = false" data-column-picker>
+{{-- How many cards stand in a row (ADR-0761): one grid mark that opens the list of choices. Which numbers a screen offers is decided in store/ds2-pages.css, so a phone never offers five: below the tablet width the row is fixed at two cards and the picker is not drawn. --}}
+<div class="relative max-md:hidden" x-data="{ open: false }" x-on:keydown.escape="open = false" x-on:click.outside="open = false" data-column-picker>
     <x-store.icon-button variant="outline" :label="__('listing.columns_label')" aria-haspopup="true" x-bind:aria-expanded="open" x-on:click="open = ! open">
         <svg aria-hidden="true" focusable="false" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="7" height="7"/><rect x="13.5" y="3.5" width="7" height="7"/><rect x="3.5" y="13.5" width="7" height="7"/><rect x="13.5" y="13.5" width="7" height="7"/></svg>
     </x-store.icon-button>

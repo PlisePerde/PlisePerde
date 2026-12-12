@@ -10,6 +10,7 @@ return [
     'section' => ['featured' => 'Öne Çıkan Ürünler', 'related' => 'Benzer Ürünler', 'complementary' => 'Tamamlayıcı Ürünler', 'recently_viewed' => 'Son Görüntülenen Ürünler', 'view_all' => 'Tümünü Gör'],
     'unit_price' => [
         'line' => ':price / :unit',
+        'card_label' => 'Metrekare (m²) Fiyatı',
         'spoken' => ':unit başına :price',
         'basis' => 'Fiyat, girdiğiniz ölçüden hesaplanan alana göre belirlenir.',
         'unit' => ['m2' => 'm²', 'metre' => 'm', 'piece' => 'adet'],

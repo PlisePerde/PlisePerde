@@ -15,7 +15,7 @@ return [
     'wizard' => [
         'step_number' => 'Step :number',
         'step_of' => 'Step :current of :total',
-        'change' => 'Change',
+        'change' => 'Edit',
         'total' => 'Total price: :price',
         'updating' => 'Updating the price.',
     ],

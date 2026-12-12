@@ -82,16 +82,24 @@ final readonly class ReturnManualRefund
      */
     public function recordExchangeExcess(string $returnPublicId, string $iban, string $payeeName, array $proofPaths, ?int $actorId, ?string $bankReference = null, ?string $payeeOverrideReason = null): string
     {
-        $return = DB::table('returns')->where('public_id', $returnPublicId)->firstOrFail();
-        $pending = $this->refunds->pendingExchangeExcess($returnPublicId);
-
-        if ($pending === 0) {
+        if ($this->refunds->pendingExchangeExcess($returnPublicId) === 0) {
             throw ReturnRequestException::noExcessToRefund();
         }
 
         $this->assertProofAndAccount($proofPaths, $iban, $payeeName);
         $this->files->attach($returnPublicId, ReturnFileKind::RefundProof, $proofPaths, $actorId);
-        $refundId = DB::transaction(fn (): string => $this->bank->record(Order::query()->findOrFail((int) $return->order_id), $pending, 'return', $this->ibans->normalize($iban), trim($payeeName), $actorId, (int) $return->id, $this->refunds->shareOver($returnPublicId, $pending), bankReference: $bankReference, payeeOverrideReason: $payeeOverrideReason));
+
+        // The pending amount is read and paid under a lock on the return, so two staff pressing the button together pay it once.
+        $refundId = DB::transaction(function () use ($returnPublicId, $iban, $payeeName, $actorId, $bankReference, $payeeOverrideReason): string {
+            $return = DB::table('returns')->where('public_id', $returnPublicId)->lockForUpdate()->firstOrFail();
+            $pending = $this->refunds->pendingExchangeExcess($returnPublicId);
+
+            if ($pending === 0) {
+                throw ReturnRequestException::noExcessToRefund();
+            }
+
+            return $this->bank->record(Order::query()->findOrFail((int) $return->order_id), $pending, 'return', $this->ibans->normalize($iban), trim($payeeName), $actorId, (int) $return->id, $this->refunds->shareOver($returnPublicId, $pending), bankReference: $bankReference, payeeOverrideReason: $payeeOverrideReason);
+        });
         $this->forgetCustomerAccount($returnPublicId);
 
         return $refundId;

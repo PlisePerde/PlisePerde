@@ -23,6 +23,30 @@ return [
         'title' => 'Oturumunuzun Süresi Doldu',
         'description' => 'Güvenliğiniz için sayfayı yenileyip tekrar deneyin.',
     ],
+    '400' => [
+        'title' => 'Geçersiz İstek',
+        'description' => 'İsteğiniz anlaşılamadı. Adresi kontrol edip tekrar deneyin.',
+    ],
+    '405' => [
+        'title' => 'Bu İşleme İzin Verilmiyor',
+        'description' => 'Bu adres istediğiniz yöntemle açılamaz. Ana sayfadan devam edebilirsiniz.',
+    ],
+    '408' => [
+        'title' => 'İstek Zaman Aşımına Uğradı',
+        'description' => 'İsteğiniz zamanında tamamlanamadı. Lütfen tekrar deneyin.',
+    ],
+    '413' => [
+        'title' => 'Gönderilen Veri Çok Büyük',
+        'description' => 'Gönderdiğiniz veri izin verilen boyutu aşıyor. Daha küçük bir dosyayla tekrar deneyin.',
+    ],
+    '414' => [
+        'title' => 'Adres Çok Uzun',
+        'description' => 'Açmak istediğiniz adres çok uzun. Daha kısa bir adresle tekrar deneyin.',
+    ],
+    '422' => [
+        'title' => 'İşlem Tamamlanamadı',
+        'description' => 'Gönderdiğiniz bilgiler işlenemedi. Bilgileri kontrol edip tekrar deneyin.',
+    ],
     '429' => [
         'title' => 'Çok Fazla Deneme Yapıldı',
         'description' => 'Lütfen :wait sonra tekrar deneyin.',

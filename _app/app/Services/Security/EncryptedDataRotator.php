@@ -21,6 +21,9 @@ final readonly class EncryptedDataRotator
     private const array STRING_COLUMNS = [
         'users' => ['app_authentication_secret', 'app_authentication_recovery_codes'],
         'refunds' => ['payee_iban'],
+        'customer_addresses' => ['national_id'],
+        'order_addresses' => ['national_id'],
+        'returns' => ['refund_account_iban'],
     ];
 
     private const int CHUNK = 200;

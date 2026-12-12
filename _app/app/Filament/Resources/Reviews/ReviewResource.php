@@ -67,7 +67,7 @@ final class ReviewResource extends Resource
                 TextColumn::make('product')->label(__('admin.orders.product'))->state(static fn (Review $record): string => (string) $record->getAttribute('product_title'))->searchable(query: static fn (Builder $query, string $search): Builder => RelatedSearch::apply($query, 'order_item_id', 'order_items', 'product_title_snapshot', $search)),
                 TextColumn::make('rating')->label(__('admin.reviews.rating'))->formatStateUsing(static fn (int $state): string => ReviewInfolist::stars($state)),
                 TextColumn::make('body')->label(__('admin.reviews.body'))->limit(120)->wrap()->placeholder('—')->searchable(),
-                ImageColumn::make('photo_ids')->label(__('panel_columns.review_photos'))->getStateUsing(static fn (Review $record): array => ReviewPhotoUrls::of($record))->square()->stacked()->limit(3)->limitedRemainingText(),
+                ImageColumn::make('photo_files')->label(__('panel_columns.review_photos'))->getStateUsing(static fn (Review $record): array => ReviewPhotoUrls::of($record))->square()->stacked()->limit(3)->limitedRemainingText(),
                 TextColumn::make('locale')->label(__('content_language.language'))->badge()->placeholder('—')->formatStateUsing(static fn (string $state): string => LanguageLabel::of($state, app()->getLocale())),
                 TextColumn::make('author_display_name')->label(__('admin.reviews.author'))->searchable(),
                 TextColumn::make('status')->label(__('admin_common.status'))->badge()->formatStateUsing(static fn (string $state): string => (string) __('customer.reviews.statuses.'.$state)),
@@ -75,7 +75,7 @@ final class ReviewResource extends Resource
             ])
             ->modifyQueryUsing(static fn (Builder $query): Builder => $query->addSelect([
                 'product_title' => RowLookup::value('order_items', 'product_title_snapshot', 'reviews', 'order_item_id'),
-                'photo_ids' => DB::table('review_photos')->selectRaw('group_concat(public_id)')->whereColumn('review_photos.review_id', 'reviews.id'),
+                'photo_files' => DB::table('review_photos')->selectRaw('group_concat(file_name)')->whereColumn('review_photos.review_id', 'reviews.id'),
             ]))
             ->defaultSort(static fn (Builder $query, ListReviews $livewire): Builder => ModerationQueueTabs::order($query, $livewire->activeTab))
             ->filters([

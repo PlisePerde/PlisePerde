@@ -25,6 +25,11 @@ final readonly class ServerCheck
 
     private const string ISOLATION = 'REPEATABLE-READ';
 
+    /** The drivers of the servers the shop runs on: MySQL 8.4, and MariaDB on the cPanel host. */
+    private const array SQL_SERVER_DRIVERS = ['mysql', 'mariadb'];
+
+    private const string MARIADB_VERSION = '10.6';
+
     private const string TURKISH_SAMPLE = 'istanbul ışık';
 
     private const string TURKISH_EXPECTED = 'İSTANBUL IŞIK';
@@ -115,21 +120,32 @@ final readonly class ServerCheck
         try {
             $driver = DB::connection()->getDriverName();
 
-            if ($driver !== 'mysql') {
-                return [['check' => 'database', 'status' => 'warn', 'detail' => $driver.' (production runs MySQL 8.4)']];
+            if (! in_array($driver, self::SQL_SERVER_DRIVERS, true)) {
+                return [['check' => 'database', 'status' => 'warn', 'detail' => $driver.' (production runs MySQL 8.4 or MariaDB 10.6, ADR-0795)']];
             }
 
-            $row = DB::selectOne('SELECT VERSION() AS version, @@global.sql_mode AS sql_mode, @@global.time_zone AS time_zone, @@global.transaction_isolation AS isolation, @@collation_server AS collation, @@global.log_bin AS log_bin, @@global.log_bin_trust_function_creators AS trust_creators');
+            // SHOW VARIABLES answers on both servers; the isolation variable is `transaction_isolation` on MySQL and `tx_isolation` before MariaDB 11.1.
+            $variables = [];
+
+            foreach (DB::select("SHOW GLOBAL VARIABLES WHERE Variable_name IN ('transaction_isolation', 'tx_isolation', 'collation_server', 'log_bin', 'log_bin_trust_function_creators')") as $variable) {
+                $variables[(string) $variable->Variable_name] = (string) $variable->Value;
+            }
+
+            $isOn = static fn (string $name): bool => in_array($variables[$name] ?? '', ['ON', 'on', '1'], true);
+            $isolation = $variables['transaction_isolation'] ?? $variables['tx_isolation'] ?? '';
+            $collation = $variables['collation_server'] ?? '';
+            $expectedCollation = $driver === 'mariadb' ? config()->string('database.connections.mariadb.collation') : self::COLLATION;
             $grants = array_values(array_map(static fn (object $grant): string => (string) (array_first((array) $grant) ?? ''), DB::select('SHOW GRANTS FOR CURRENT_USER')));
-            $version = (string) ($row->version ?? '');
+            $version = (string) DB::selectOne('SELECT VERSION() AS version')->version;
+            $versionOk = $driver === 'mariadb' ? version_compare($version, self::MARIADB_VERSION, '>=') : str_starts_with($version, '8.4');
 
             return [
-                ['check' => 'mysql_version', 'status' => str_starts_with($version, '8.4') ? 'ok' : 'warn', 'detail' => $version],
-                ['check' => 'mysql_isolation', 'status' => ($row->isolation ?? '') === self::ISOLATION ? 'ok' : 'warn', 'detail' => ($row->isolation ?? '').' (expected '.self::ISOLATION.')'],
-                ['check' => 'mysql_collation', 'status' => ($row->collation ?? '') === self::COLLATION ? 'ok' : 'warn', 'detail' => ($row->collation ?? '').' (expected '.self::COLLATION.')'],
+                ['check' => 'mysql_version', 'status' => $versionOk ? 'ok' : 'warn', 'detail' => $version],
+                ['check' => 'mysql_isolation', 'status' => $isolation === self::ISOLATION ? 'ok' : 'warn', 'detail' => $isolation.' (expected '.self::ISOLATION.')'],
+                ['check' => 'mysql_collation', 'status' => $collation === $expectedCollation ? 'ok' : 'warn', 'detail' => $collation.' (expected '.$expectedCollation.')'],
                 ...$this->sessionRows(),
-                ['check' => 'mysql_binlog', 'status' => (int) ($row->log_bin ?? 0) === 1 ? 'ok' : 'warn', 'detail' => 'log_bin='.(int) ($row->log_bin ?? 0)],
-                ...$this->triggerRows($grants, (int) ($row->log_bin ?? 0) === 1, (int) ($row->trust_creators ?? 0) === 1),
+                ['check' => 'mysql_binlog', 'status' => $isOn('log_bin') ? 'ok' : 'warn', 'detail' => 'log_bin='.(int) $isOn('log_bin')],
+                ...$this->triggerRows($grants, $isOn('log_bin'), $isOn('log_bin_trust_function_creators')),
             ];
         } catch (Throwable $exception) {
             return [['check' => 'database', 'status' => 'fail', 'detail' => class_basename($exception)]];

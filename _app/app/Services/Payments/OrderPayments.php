@@ -112,8 +112,8 @@ final readonly class OrderPayments
             return PaymentOutcome::Unknown;
         }
 
-        if (! $charge->isCaptured() || $charge->currencyCode !== $order->currency_code) {
-            $this->mark($attemptId, $operationId, 'failed', 'failed', $charge->failureCode ?? ($charge->isCaptured() ? 'currency_mismatch' : 'declined'));
+        if (! $charge->isCaptured()) {
+            $this->mark($attemptId, $operationId, 'failed', 'failed', $charge->failureCode ?? 'declined');
 
             return PaymentOutcome::Declined;
         }
@@ -145,7 +145,8 @@ final readonly class OrderPayments
             return ['outcome' => PaymentOutcome::Captured, 'mismatch' => null];
         }
 
-        $wrongAmount = $charge->amountMinor !== $locked->total_minor;
+        // Money taken in another currency than the order's is a wrong amount: it is kept on record and returned, never ignored.
+        $wrongAmount = $charge->amountMinor !== $locked->total_minor || $charge->currencyCode !== $locked->currency_code;
         $mismatch = match (true) {
             $locked->status !== OrderStatus::PendingPayment => $this->otherCaptureExists($locked, $operationId) ? CaptureMismatch::AlreadyPaid : CaptureMismatch::OrderClosed,
             $wrongAmount => CaptureMismatch::AmountMismatch,

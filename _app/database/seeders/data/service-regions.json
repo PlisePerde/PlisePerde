@@ -2,8 +2,8 @@
  "hub": {
   "slug": "hizmet-bolgeleri",
   "title": "Hizmet Bölgelerimiz",
-  "meta_title": "Hizmet Bölgeleri",
-  "meta_description": "Plise perde siparişlerimizin ulaştığı il ve ilçeleri inceleyin: ekiplerimizle keşif ve montaj verdiğimiz iller ve kargoyla teslim ettiğimiz bölgeler.",
+  "meta_title": "Hizmet Bölgelerimiz | Plise Perde Teslimat ve Montaj",
+  "meta_description": "Hizmet Bölgelerimiz: plise perde siparişlerimizin ulaştığı iller ve ilçeler; ekiplerimizle keşif ve montaj verdiğimiz yerler, kargoyla teslim bölgeleri.",
   "summary": "Ülkeyi seçerek il ve ilçelere ulaşın; teslim sürelerini, hangi bölgede yerinde keşif ve montaj yapıldığını, hangisine kargoyla teslim edildiğini görün.",
   "blocks": []
  },
@@ -11,7 +11,7 @@
   {
    "slug": "turkiye-plise-perde",
    "title": "Türkiye Plise Perde",
-   "meta_title": "Türkiye Plise Perde | 81 İle Kargo + 5 İlde Ücretsiz Montaj",
+   "meta_title": "Türkiye Plise Perde | 81 İle Kargo, 5 İlde Montaj",
    "meta_description": "Türkiye geneli plise perde: 81 ile montaj ekipmanlarıyla kapıya kargo. İstanbul, Kocaeli, Sakarya, Düzce ve Bolu'da ücretsiz keşif ve montaj desteği.",
    "summary": "Plise perde siparişleriniz 81 ilin tamamına anlaşmalı kargoyla ulaşır; İstanbul, Kocaeli, Sakarya, Düzce ve Bolu'da ise kendi ekiplerimiz ücretsiz keşif ve montaj için kapınıza gelir.",
    "blocks": [
@@ -73,7 +73,7 @@
    "slug": "adana-plise-perde",
    "title": "Adana Plise Perde",
    "meta_title": "Adana Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Adana'da ölçüye özel üretilen plise perde, montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapınıza gelir; cam balkon ve geniş pencerelere uygundur.",
+   "meta_description": "Adana için ölçüye özel üretilen plise perde, montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapınıza gelir; cam balkon ve geniş pencerelere uygundur.",
    "summary": "Adana'nın uzun ve sıcak yazlarında cam balkonlar ve büyük pencereler için güneş kontrolü sağlayan, ölçüye göre üretilen plise perde. Kurulum setiyle kargoyla adresinize gelir.",
    "blocks": [
     {
@@ -87,7 +87,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Plise perde bu koşullara doğal biçimde uyar. Cam balkon profillerine, sürme sistemlere ve klasik pencerelere farklı aparatlarla oturur. Model çeşitliliğini <a href=\"/\">plise perde modelleri</a> sayfamızda karşılaştırabilirsiniz.</p>"
+     "text": "<p>Plise perde bu koşullara doğal biçimde uyar. Cam balkon profillerine, sürme sistemlere ve klasik pencerelere farklı aparatlarla oturur. Model çeşitliliğini <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfamızda karşılaştırabilirsiniz.</p>"
     },
     {
      "type": "list",
@@ -118,7 +118,7 @@
    "slug": "adiyaman-plise-perde",
    "title": "Adıyaman Plise Perde",
    "meta_title": "Adıyaman Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Adıyaman'a ölçüye özel plise perde: montaj aparatları ve resimli kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve numune desteği.",
+   "meta_description": "Adıyaman için ölçüye özel plise perde: montaj aparatları ve resimli kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve numune desteği.",
    "summary": "Adıyaman'da ova ve dağ ikliminin buluştuğu evler için ölçüye özel plise perde. Milimetrik üretim, kargoyla teslim ve kendi kurulumunuz için eksiksiz set.",
    "blocks": [
     {
@@ -163,7 +163,7 @@
    "slug": "afyonkarahisar-plise-perde",
    "title": "Afyonkarahisar Plise Perde",
    "meta_title": "Afyonkarahisar Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Afyonkarahisar'da ölçüye göre üretilen plise perde, montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya gelir; kışın yalıtım, yazın serinlik sağlar.",
+   "meta_description": "Afyonkarahisar için ölçüye göre üretilen plise perde, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya gelir; kışın yalıtım, yazın serinlik sağlar.",
    "summary": "Afyonkarahisar'ın termal bölgelerinden yeni konutlarına, kışın yalıtım yazın serinlik sağlayan plise perde. Numuneyle seçin, kargoyla alın.",
    "blocks": [
     {
@@ -255,7 +255,7 @@
    "slug": "agri-plise-perde",
    "title": "Ağrı Plise Perde",
    "meta_title": "Ağrı Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Ağrı için ölçüye özel plise perde: sert kışa uygun petek dokulu kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Ağrı için ölçüye özel plise perde: sert kışa uygun petek dokulu kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, numune desteği.",
    "summary": "Ağrı Dağı'nın gölgesinde, Türkiye'nin en sert kışlarının yaşandığı illerden birinde ısı kaybını azaltmaya yardımcı kumaşlarla ölçüye özel plise perde.",
    "blocks": [
     {
@@ -296,7 +296,7 @@
    "slug": "aksaray-plise-perde",
    "title": "Aksaray Plise Perde",
    "meta_title": "Aksaray Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Aksaray'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Aksaray için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Aksaray'ın büyüyen konut bölgelerinde geniş pencereler için petek dokulu plise perde. Adresinize kargoyla gelir, kurulumu siz yaparsınız.",
    "blocks": [
     {
@@ -342,7 +342,7 @@
    "slug": "amasya-plise-perde",
    "title": "Amasya Plise Perde",
    "meta_title": "Amasya Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Amasya'ya ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Amasya için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Amasya'da Yeşilırmak vadisindeki tarihi konaklar ve modern konutlar için ölçüye özel plise perde. Doğal tonlar, hassas üretim ve kargoyla teslim.",
    "blocks": [
     {
@@ -388,7 +388,7 @@
    "slug": "ankara-plise-perde",
    "title": "Ankara Plise Perde",
    "meta_title": "Ankara Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Ankara için ölçüye özel plise perde: screen ve blackout kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Ankara için ölçüye özel plise perde: screen ve blackout kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Başkent'in site ve apartman yoğun semtlerinden ofis katlarına, ölçüye özel üretilen plise perde Ankara'da kapınıza kargoyla gelir.",
    "blocks": [
     {
@@ -416,7 +416,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Kumaş kararını evinizin ışığında vermek isterseniz <a href=\"/kumas-numuneleri/\">numune isteyebilir</a>, tüm ürün grubunu <a href=\"/\">plise perde modelleri</a> sayfasında inceleyebilirsiniz.</p>"
+     "text": "<p>Kumaş kararını evinizin ışığında vermek isterseniz <a href=\"/kumas-numuneleri/\">numune isteyebilir</a>, tüm ürün grubunu <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında inceleyebilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -434,7 +434,7 @@
    "slug": "antalya-plise-perde",
    "title": "Antalya Plise Perde",
    "meta_title": "Antalya Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Antalya'ya ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Antalya için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Konyaaltı'ndan Kaş'a uzanan güneşli cephelerde yaz boyu gölgeleme sağlayan plise perde. Antalya'ya anlaşmalı kargoyla teslim ediyoruz.",
    "blocks": [
     {
@@ -475,7 +475,7 @@
    "slug": "ardahan-plise-perde",
    "title": "Ardahan Plise Perde",
    "meta_title": "Ardahan Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Ardahan'da uzun kışlara uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapınıza teslim edilir, kumaş numunesi alınabilir.",
+   "meta_description": "Ardahan için uzun kışlara uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, kumaş numunesi alınabilir.",
    "summary": "Çıldır Gölü'nün buz tuttuğu Ardahan'da uzun kışlara karşı yalıtım sağlayan plise perde. Ölçüye göre üretilir, adresinize kargoyla gelir.",
    "blocks": [
     {
@@ -516,7 +516,7 @@
    "slug": "artvin-plise-perde",
    "title": "Artvin Plise Perde",
    "meta_title": "Artvin Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Artvin'de neme dayanıklı, ince profilli plise perde ölçüye göre üretilir; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Artvin için neme dayanıklı, ince profilli plise perde ölçüye göre üretilir; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
    "summary": "Çoruh vadisinin yamaç evlerinde ve yayla konutlarında neme dayanıklı plise perde; Artvin'e ölçüye göre üretilip kargoyla gönderilir.",
    "blocks": [
     {
@@ -557,7 +557,7 @@
    "slug": "aydin-plise-perde",
    "title": "Aydın Plise Perde",
    "meta_title": "Aydın Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Aydın'da yazlık ve şehir konutları için ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla teslim edilir, kurulum kolaydır.",
+   "meta_description": "Aydın: yazlık ve şehir konutları için ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla teslim edilir, kurulum kolaydır.",
    "summary": "Didim ve Kuşadası'nın yazlık dokusuyla öne çıkan Aydın'da sezonluk evler ve şehir konutları için plise perde. Sıcak Ege iklimine uygun kumaşlar, kargoyla teslim.",
    "blocks": [
     {
@@ -895,7 +895,7 @@
    "slug": "bingol-plise-perde",
    "title": "Bingöl Plise Perde",
    "meta_title": "Bingöl Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Bingöl'de uzun kışlara ve yazın güçlü ışığa uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Bingöl için uzun kışlara ve yazın güçlü ışığa uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
    "summary": "Bingöl'de dağlarla çevrili konutlar için dört mevsime uygun plise perde. Montaj donanımıyla birlikte adresinize kargo edilir.",
    "blocks": [
     {
@@ -936,7 +936,7 @@
    "slug": "bitlis-plise-perde",
    "title": "Bitlis Plise Perde",
    "meta_title": "Bitlis Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Bitlis için ölçüye özel plise perde: kışa uygun petek kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Bitlis için ölçüye özel plise perde: kışa uygun petek kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Bitlis'in karasal ikliminde cam önünde ek katman oluşturan plise perde. Kurulum aparatları ve kılavuzla birlikte kargoyla kapınıza gönderilir.",
    "blocks": [
     {
@@ -959,7 +959,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Bitlis'e sevkiyat anlaşmalı kargoyla yapılır; yerinde montaj ekibimiz yoktur. Pakette montaj aparatları ve resimli kılavuz bulunur, kurulumu kendiniz ya da bir ustayla yapabilirsiniz. Karar aşamasında <a href=\"/\">plise perde modelleri</a> sayfasında karşılaştırma yapabilir, kumaşları <a href=\"/kumas-numuneleri/\">numune</a> isteyerek evinizde değerlendirebilirsiniz.</p>"
+     "text": "<p>Bitlis'e sevkiyat anlaşmalı kargoyla yapılır; yerinde montaj ekibimiz yoktur. Pakette montaj aparatları ve resimli kılavuz bulunur, kurulumu kendiniz ya da bir ustayla yapabilirsiniz. Karar aşamasında <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında karşılaştırma yapabilir, kumaşları <a href=\"/kumas-numuneleri/\">numune</a> isteyerek evinizde değerlendirebilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -977,7 +977,7 @@
    "slug": "bolu-plise-perde",
    "title": "Bolu Plise Perde",
    "meta_title": "Bolu Plise Perde | Ücretsiz Montaj + Kapıya Teslim",
-   "meta_description": "Bolu'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Dağ iklimine uygun ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Bolu için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Dağ iklimine uygun ölçüye özel plise perde, kapıya teslim.",
    "summary": "Abant çevresindeki yayla evlerinden Bolu merkezdeki villalara, dağ iklimine uygun plise perde. Ekiplerimiz ücretsiz keşif yapar, belirli sipariş tutarının üzerinde montajı da ücretsiz tamamlar.",
    "blocks": [
     {
@@ -1018,7 +1018,7 @@
    "slug": "burdur-plise-perde",
    "title": "Burdur Plise Perde",
    "meta_title": "Burdur Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Burdur'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve montaj rehberi desteği.",
+   "meta_description": "Burdur için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve montaj rehberi desteği.",
    "summary": "Burdur Gölü kıyısındaki yazlıklardan Salda Gölü çevresindeki konutlara ölçüye özel plise perde; kurulum setiyle kargoyla adresinize.",
    "blocks": [
     {
@@ -1063,7 +1063,7 @@
    "slug": "bursa-plise-perde",
    "title": "Bursa Plise Perde",
    "meta_title": "Bursa Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Bursa'ya ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Uzaktan ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Bursa için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Uzaktan ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Marmara'nın büyük kenti Bursa'da Nilüfer sitelerinden Mudanya sahil evlerine, Uludağ eteklerindeki konutlara plise perde. Ölçüye özel üretilir, kargoyla adresinize teslim edilir.",
    "blocks": [
     {
@@ -1211,7 +1211,7 @@
    "slug": "cankiri-plise-perde",
    "title": "Çankırı Plise Perde",
    "meta_title": "Çankırı Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Çankırı için ölçüye özel plise perde: soğuk kışlara uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Çankırı için ölçüye özel plise perde: soğuk kışlara uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "Çankırı'nın bahçeli evleri ve merkezdeki apartmanları için ölçüye özel plise perde. Soğuk kışlara uygun kumaşlar kargoyla kapınıza gelir.",
    "blocks": [
     {
@@ -1276,7 +1276,7 @@
    "slug": "corum-plise-perde",
    "title": "Çorum Plise Perde",
    "meta_title": "Çorum Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Çorum'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve model sayfası desteği.",
+   "meta_description": "Çorum için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi, model sayfası ve numune desteği.",
    "summary": "Çorum'da orta ölçekli konut dokusuna uygun ölçüye özel plise perde. Karasal iklimin güneşi ve kışı için kumaş seçenekleriyle kargoyla adrese teslim.",
    "blocks": [
     {
@@ -1304,7 +1304,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Model ve kumaş çeşitliliğini <a href=\"/\">plise perde modelleri</a> sayfasında inceleyebilirsiniz.</p>"
+     "text": "<p>Model ve kumaş çeşitliliğini <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında inceleyebilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -1322,7 +1322,7 @@
    "slug": "denizli-plise-perde",
    "title": "Denizli Plise Perde",
    "meta_title": "Denizli Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Denizli'de ölçüye göre üretilen plise perde, montaj kiti ve kılavuzuyla anlaşmalı kargoyla kapıya gelir; sıcak yazlara uygun kumaş seçenekleri sunar.",
+   "meta_description": "Denizli için ölçüye göre üretilen plise perde, montaj kiti ve kılavuzuyla anlaşmalı kargoyla kapıya gelir; sıcak yazlara uygun kumaş seçenekleri sunar.",
    "summary": "Tekstil kenti Denizli'de Pamukkale çevresinden şehir konutlarına plise perde. Sıcak yazlara uygun kumaşlar, kargoyla teslim.",
    "blocks": [
     {
@@ -1432,7 +1432,7 @@
    "slug": "duzce-plise-perde",
    "title": "Düzce Plise Perde",
    "meta_title": "Düzce Plise Perde | Ücretsiz Montaj + Kapıya Teslim",
-   "meta_description": "Düzce'de ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj ve kapıya teslim.",
+   "meta_description": "Düzce için ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj ve kapıya teslim.",
    "summary": "Düzce ovasının nemli ikliminde modern siteler ve orman kenarındaki evler için plise perde. Ücretsiz keşif, ölçüye özel üretim ve montaj.",
    "blocks": [
     {
@@ -1455,7 +1455,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Düzce'de keşif ve ölçü için kendi ekibimiz adresinize gelir; hizmet ücretsizdir. Sipariş tutarı belirli eşiğin üzerindeyse montaj da ücretsizdir. Perdeniz ölçünüze göre üretilir ve kapınıza teslim edilir. <a href=\"/olcum-randevusu/\">Keşif randevusu</a> oluşturabilir, modelleri <a href=\"/\">plise perde modelleri</a> sayfasında karşılaştırabilirsiniz.</p>"
+     "text": "<p>Düzce'de keşif ve ölçü için kendi ekibimiz adresinize gelir; hizmet ücretsizdir. Sipariş tutarı belirli eşiğin üzerindeyse montaj da ücretsizdir. Perdeniz ölçünüze göre üretilir ve kapınıza teslim edilir. <a href=\"/olcum-randevusu/\">Keşif randevusu</a> oluşturabilir, modelleri <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında karşılaştırabilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -1541,7 +1541,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Elazığ ve ilçelerine ürünlerimiz anlaşmalı kargoyla gönderilir; yerinde montaj ekibimiz yoktur. Kutuda montaj aparatları ve kılavuz bulunur. Doğru model için <a href=\"/\">plise perde modelleri</a> sayfasını inceleyebilir, kumaş kararında <a href=\"/kumas-numuneleri/\">numune</a> hizmetimizden yararlanabilirsiniz.</p>"
+     "text": "<p>Elazığ ve ilçelerine ürünlerimiz anlaşmalı kargoyla gönderilir; yerinde montaj ekibimiz yoktur. Kutuda montaj aparatları ve kılavuz bulunur. Doğru model için <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasını inceleyebilir, kumaş kararında <a href=\"/kumas-numuneleri/\">numune</a> hizmetimizden yararlanabilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -1559,7 +1559,7 @@
    "slug": "erzincan-plise-perde",
    "title": "Erzincan Plise Perde",
    "meta_title": "Erzincan Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Erzincan Ovası'nda güçlü gün ışığını yumuşatan, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Erzincan için ova güneşini yumuşatan, ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "İki dağ sırası arasındaki Erzincan Ovası'nda plise perde. Güçlü gün ışığını yumuşatan kumaşlarla ölçüye özel üretim, adrese kargo teslim.",
    "blocks": [
     {
@@ -1706,7 +1706,7 @@
    "slug": "gaziantep-plise-perde",
    "title": "Gaziantep Plise Perde",
    "meta_title": "Gaziantep Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Gaziantep'te geniş cam ve balkonlar için ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Gaziantep için geniş cam ve balkonlara ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Gaziantep'in site konutlarında geniş vitrinler ve cam balkonlar için güneşi yöneten plise perde. Ölçüye göre üretilir, adresinize kargoyla gelir.",
    "blocks": [
     {
@@ -1771,7 +1771,7 @@
    "slug": "giresun-plise-perde",
    "title": "Giresun Plise Perde",
    "meta_title": "Giresun Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Giresun'da nemli iklime dayanıklı, ölçüye özel plise perde; montaj parçaları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Giresun için nemli iklime dayanıklı, ölçüye özel plise perde; montaj parçaları ve kılavuzla anlaşmalı kargoyla kapıya teslim, numune desteği.",
    "summary": "Fındık bahçelerine bakan yamaç evlerinden sahil sitelerine Giresun'da plise perde. Neme dayanıklı modeller kargoyla kapınıza gelir.",
    "blocks": [
     {
@@ -1836,7 +1836,7 @@
    "slug": "gumushane-plise-perde",
    "title": "Gümüşhane Plise Perde",
    "meta_title": "Gümüşhane Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Gümüşhane'de dağlık iklime uygun, ince profilli ve petek dokulu plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Gümüşhane için dağlık iklime uygun, ince profilli ve petek dokulu plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
    "summary": "Gümüşhane'nin vadi içine kurulu, doğayla iç içe konutları için kompakt ve dayanıklı plise perde. Ölçüye göre üretilir, kargoyla teslim edilir.",
    "blocks": [
     {
@@ -1877,7 +1877,7 @@
    "slug": "hakkari-plise-perde",
    "title": "Hakkari Plise Perde",
    "meta_title": "Hakkari Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Hakkari için ölçüye özel plise perde: dağ iklimine uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Hakkari için ölçüye özel plise perde: dağ iklimine uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Hakkari'nin dağlık coğrafyasındaki konutlar için ölçüye özel plise perde. Kurulum aparatlarıyla birlikte adresinize kargoyla gönderilir.",
    "blocks": [
     {
@@ -1918,7 +1918,7 @@
    "slug": "hatay-plise-perde",
    "title": "Hatay Plise Perde",
    "meta_title": "Hatay Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Hatay için ölçüye özel plise perde: Akdeniz sıcağına uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Hatay için ölçüye özel plise perde: Akdeniz sıcağına uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Antakya'dan İskenderun'a, yeniden inşa edilen konutlardan tarihi dokuya kadar her pencereye ölçüye göre plise perde. Kargoyla teslim.",
    "blocks": [
     {
@@ -1983,7 +1983,7 @@
    "slug": "igdir-plise-perde",
    "title": "Iğdır Plise Perde",
    "meta_title": "Iğdır Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Iğdır'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve model sayfası desteği.",
+   "meta_description": "Iğdır için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi, model sayfası ve numune desteği.",
    "summary": "Iğdır ovasının ılıman mikroklimasında geniş cepheli evlere ve Ağrı Dağı manzaralı konutlara plise perde. Adresinize kargoyla gelir.",
    "blocks": [
     {
@@ -2006,7 +2006,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Iğdır'a teslimatlarımız anlaşmalı kargoyla yapılır. Bölgede yerinde montaj ekibimiz bulunmuyor. Kurulum aparatları, vidalar ve kılavuz kutunuzda hazırdır. Doğru modeli seçmek için <a href=\"/\">modeller sayfamıza</a> bakabilir, ölçü almak için <a href=\"/olcu-rehberi/\">ölçü alma rehberimizi</a> kullanabilirsiniz.</p>"
+     "text": "<p>Iğdır'a teslimatlarımız anlaşmalı kargoyla yapılır. Bölgede yerinde montaj ekibimiz bulunmuyor. Kurulum aparatları, vidalar ve kılavuz kutunuzda hazırdır. Doğru modeli seçmek için <a href=\"/plise-perde-modelleri/\">modeller sayfamıza</a> bakabilir, ölçü almak için <a href=\"/olcu-rehberi/\">ölçü alma rehberimizi</a> kullanabilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -2024,7 +2024,7 @@
    "slug": "isparta-plise-perde",
    "title": "Isparta Plise Perde",
    "meta_title": "Isparta Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Isparta için ölçüye özel plise perde: kiralık daire ve yazlıklara uygun kolay kurulum, aparatlar ve kılavuzla anlaşmalı kargoyla teslim.",
+   "meta_description": "Isparta için ölçüye özel plise perde: kiralık daire ve yazlıklara uygun kolay kurulum, aparatlar ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
    "summary": "Göller bölgesinin öğrenci kenti Isparta'da ev, kiralık daire ve yazlık için ölçüye özel plise perde. Kargoyla teslim, kurulumu kendiniz yaparsınız.",
    "blocks": [
     {
@@ -2069,7 +2069,7 @@
    "slug": "istanbul-plise-perde",
    "title": "İstanbul Plise Perde",
    "meta_title": "İstanbul Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul'un 39 ilçesinde ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "İstanbul için 39 ilçede ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "İstanbul'un 39 ilçesinin tamamına kendi ekiplerimizle gidiyoruz. İki yakada da ücretsiz keşif, milimetrik ölçüm ve belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "blocks": [
     {
@@ -2143,7 +2143,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Kumaşa karar vermeden önce <a href=\"/kumas-numuneleri/\">numune talep edebilir</a>, tüm seçenekleri <a href=\"/\">plise perde modelleri</a> sayfasında inceleyebilirsiniz. Sorularınız için <a href=\"/iletisim/\">iletişim</a> sayfamızdan bize ulaşabilirsiniz.</p>"
+     "text": "<p>Kumaşa karar vermeden önce <a href=\"/kumas-numuneleri/\">numune talep edebilir</a>, tüm seçenekleri <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında inceleyebilirsiniz. Sorularınız için <a href=\"/iletisim/\">iletişim</a> sayfamızdan bize ulaşabilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -2160,8 +2160,8 @@
   {
    "slug": "anadolu-yakasi-plise-perde",
    "title": "Anadolu Yakası Plise Perde",
-   "meta_title": "İstanbul Anadolu Yakası Plise Perde | Ücretsiz Montaj",
-   "meta_description": "İstanbul Anadolu Yakası'nın 14 ilçesinde ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_title": "Anadolu Yakası Plise Perde | Ücretsiz Montaj",
+   "meta_description": "Anadolu Yakası için 14 ilçede ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Üsküdar'dan Şile'ye 14 ilçede ekiplerimiz ücretsiz keşfe gelir. Sahil evlerinden yüksek katlı rezidanslara her pencereye yerinde ölçüyle plise perde.",
    "blocks": [
     {
@@ -2175,7 +2175,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Bu çeşitlilik tek tip çözümü imkânsız kılar. Güney cephesi güneş alan bir Çekmeköy villasının ihtiyacı ile Maltepe'de deniz yansıması alan bir salonun ihtiyacı farklıdır. Doğru <a href=\"/\">plise perde modeli</a> ancak pencere yerinde görüldüğünde netleşir.</p>"
+     "text": "<p>Bu çeşitlilik tek tip çözümü imkânsız kılar. Güney cephesi güneş alan bir Çekmeköy villasının ihtiyacı ile Maltepe'de deniz yansıması alan bir salonun ihtiyacı farklıdır. Doğru <a href=\"/plise-perde-modelleri/\">plise perde modeli</a> ancak pencere yerinde görüldüğünde netleşir.</p>"
     },
     {
      "type": "list",
@@ -2211,7 +2211,7 @@
    "slug": "adalar-plise-perde",
    "title": "Adalar Plise Perde",
    "meta_title": "Adalar Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Adalar'da ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve yerinde ölçü, belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Adalar, İstanbul için ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve yerinde ölçü, belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Büyükada'dan Kınalıada'ya ada yaşamına uygun, neme dayanıklı plise perde çözümleri. Köşk ve yazlık evlerde ücretsiz keşif ve yerinde ölçü.",
    "blocks": [
     {
@@ -2257,7 +2257,7 @@
    "slug": "atasehir-plise-perde",
    "title": "Ataşehir Plise Perde",
    "meta_title": "Ataşehir Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Ataşehir'de ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Rezidans ve site daireleri için ölçüye özel plise perde.",
+   "meta_description": "Ataşehir, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Rezidans ve site daireleri için ölçüye özel plise perde.",
    "summary": "Ataşehir'in rezidans ve site yaşamında, yüksek katlara ve kat boyu cam cephelere uygun plise perde; Barbaros'tan Finans Merkezi çevresine ücretsiz keşif.",
    "blocks": [
     {
@@ -2315,7 +2315,7 @@
    "slug": "beykoz-plise-perde",
    "title": "Beykoz Plise Perde",
    "meta_title": "Beykoz Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Beykoz'da ölçüye özel plise perde: Kanlıca'dan Acarkent'e kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Beykoz, İstanbul için ölçüye özel plise perde: Kanlıca'dan Acarkent'e kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Boğaz'ın yeşil hattı Beykoz'da köşk ve villalarda manzarayı kesmeyen plise perde; Kanlıca'dan Acarkent'e keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -2361,7 +2361,7 @@
    "slug": "cekmekoy-plise-perde",
    "title": "Çekmeköy Plise Perde",
    "meta_title": "Çekmeköy Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Çekmeköy'de ölçüye özel plise perde: Taşdelen'den Ömerli'ye kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Çekmeköy, İstanbul için ölçüye özel plise perde: Taşdelen'den Ömerli'ye kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Taşdelen'den Ömerli'ye ormanla iç içe villa ve site projelerinde geniş cam yüzeyler için ısı yalıtımına katkı sağlayan plise perde.",
    "blocks": [
     {
@@ -2406,7 +2406,7 @@
    "slug": "kadikoy-plise-perde",
    "title": "Kadıköy Plise Perde",
    "meta_title": "Kadıköy Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kadıköy'de ölçüye özel plise perde: Moda'dan Caddebostan'a ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Kadıköy, İstanbul için ölçüye özel plise perde: Moda'dan Caddebostan'a ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Moda'dan Caddebostan'a eski apartmanların yüksek pencerelerine ince profilli plise perde; Kadıköy'de keşif ve yerinde ölçü ücretsiz.",
    "blocks": [
     {
@@ -2451,7 +2451,7 @@
    "slug": "kartal-plise-perde",
    "title": "Kartal Plise Perde",
    "meta_title": "Kartal Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kartal'da ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Adalar manzaralı camlar için ölçüye özel plise perde.",
+   "meta_description": "Kartal, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Adalar manzaralı camlar için ölçüye özel plise perde.",
    "summary": "Kordonboyu'ndan Yakacık'a değişen konut stokunda, Adalar manzaralı camlar için plise perde; Kartal'da ölçüm ve keşif ücretsiz.",
    "blocks": [
     {
@@ -2497,7 +2497,7 @@
    "slug": "maltepe-plise-perde",
    "title": "Maltepe Plise Perde",
    "meta_title": "Maltepe Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Maltepe'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Maltepe, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Maltepe sahil sitelerinden Zümrütevler'e aile konutlarında, denize bakan geniş camlar için sessiz çalışan, dayanıklı plise perde. Keşif ve ölçü ücretsiz.",
    "blocks": [
     {
@@ -2542,7 +2542,7 @@
    "slug": "pendik-plise-perde",
    "title": "Pendik Plise Perde",
    "meta_title": "Pendik Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Pendik'te ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Pendik, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Kurtköy projelerinden Pendik sahiline her doğramaya uyan plise perde. İlçe genelinde keşif ziyareti ve yerinde ölçüm ücretsiz.",
    "blocks": [
     {
@@ -2587,7 +2587,7 @@
    "slug": "sancaktepe-plise-perde",
    "title": "Sancaktepe Plise Perde",
    "meta_title": "Sancaktepe Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sancaktepe'de ölçüye özel plise perde: yeni sitelerde ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Sancaktepe, İstanbul için ölçüye özel plise perde: yeni sitelerde ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Sancaktepe'nin yeni konut ve site dokusunda, standart ve geniş pencereler için ölçüye özel plise perde. Keşif ve ölçü ücretsiz.",
    "blocks": [
     {
@@ -2632,7 +2632,7 @@
    "slug": "sultanbeyli-plise-perde",
    "title": "Sultanbeyli Plise Perde",
    "meta_title": "Sultanbeyli Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sultanbeyli'de ölçüye özel plise perde: Battalgazi'den Hasanpaşa'ya ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Sultanbeyli, İstanbul için ölçüye özel plise perde: Battalgazi'den Hasanpaşa'ya ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Sultanbeyli'de müstakil evden apartmana her yapı tipi için ölçüye özel plise perde; ücretsiz keşif ve yerinde ölçü.",
    "blocks": [
     {
@@ -2677,7 +2677,7 @@
    "slug": "sile-plise-perde",
    "title": "Şile Plise Perde",
    "meta_title": "Şile Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Şile'de ölçüye özel plise perde: Şile'den Ağva'ya ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Şile, İstanbul için ölçüye özel plise perde: Şile'den Ağva'ya ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Şile'den Ağva'ya Karadeniz kıyısındaki yazlık ve müstakil evlerde tuz ve neme dayanıklı plise perde. Keşif ücretsiz, montaj yerinde.",
    "blocks": [
     {
@@ -2735,7 +2735,7 @@
    "slug": "tuzla-plise-perde",
    "title": "Tuzla Plise Perde",
    "meta_title": "Tuzla Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Tuzla'da ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Sahil siteleri ve yazlıklar için ölçüye özel plise perde.",
+   "meta_description": "Tuzla, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Sahil siteleri ve yazlıklar için ölçüye özel plise perde.",
    "summary": "Tuzla'nın sahil sitelerinden İçmeler'e, yazlık dokusunu koruyan ilçede deniz güneşine ve manzaraya uygun plise perde. Keşif ücretsiz, ölçü yerinde.",
    "blocks": [
     {
@@ -2780,7 +2780,7 @@
    "slug": "umraniye-plise-perde",
    "title": "Ümraniye Plise Perde",
    "meta_title": "Ümraniye Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Ümraniye'de ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Apartman daireleri için ölçüye özel plise perde.",
+   "meta_description": "Ümraniye, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Apartman daireleri için ölçüye özel plise perde.",
    "summary": "Ümraniye'nin yoğun apartman dokusu ve yeni projelerinde, Ihlamurkuyu'ndan Çakmak'a her daireye uygun, ölçüye özel plise perde. Keşif ücretsiz.",
    "blocks": [
     {
@@ -2826,7 +2826,7 @@
    "slug": "uskudar-plise-perde",
    "title": "Üsküdar Plise Perde",
    "meta_title": "Üsküdar Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Üsküdar'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Üsküdar, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Kuzguncuk'tan Kandilli'ye tarihi konaklar ve Boğaz cepheli evlerde mimariye saygılı, ince profilli plise perde çözümleri. Keşif ve ölçü ücretsiz.",
    "blocks": [
     {
@@ -2872,7 +2872,7 @@
    "slug": "avrupa-yakasi-plise-perde",
    "title": "Avrupa Yakası Plise Perde",
    "meta_title": "Avrupa Yakası Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "İstanbul Avrupa Yakası'nın 25 ilçesinde plise perde: kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli sipariş tutarının üzerinde ücretsiz montaj.",
+   "meta_description": "Avrupa Yakası için 25 ilçede ölçüye özel plise perde: kendi ekiplerimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Sarıyer'den Silivri'ye 25 ilçede kendi ekiplerimizle ücretsiz keşif ve ölçü; belirli sipariş tutarının üzerinde montaj da ücretsiz.",
    "blocks": [
     {
@@ -2934,7 +2934,7 @@
    "slug": "arnavutkoy-plise-perde",
    "title": "Arnavutköy Plise Perde",
    "meta_title": "Arnavutköy Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Arnavutköy'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Arnavutköy, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Arnavutköy genelinde plise perde keşfi, ölçüsü ve montajı: Hadımköy, Taşoluk ve Deliklikaya çevresindeki yeni sitelere ve müstakil konutlara ölçüye özel çözümler.",
    "blocks": [
     {
@@ -2999,7 +2999,7 @@
    "slug": "avcilar-plise-perde",
    "title": "Avcılar Plise Perde",
    "meta_title": "Avcılar Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Avcılar'da ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Deniz kenarı ve iç kesim konutlar için ölçüye özel plise perde.",
+   "meta_description": "Avcılar, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Deniz kenarı ve iç kesim konutlara ölçüye özel plise perde.",
    "summary": "Avcılar'da Denizköşkler ve Cihangir sahilinden Cerrahpaşa kampüsü çevresine, ücretsiz keşif ve yerinde ölçüyle plise perde; montajı kendi ekibimiz yapar.",
    "blocks": [
     {
@@ -3064,7 +3064,7 @@
    "slug": "bagcilar-plise-perde",
    "title": "Bağcılar Plise Perde",
    "meta_title": "Bağcılar Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Bağcılar'da ölçüye özel plise perde: Güneşli, Kirazlı ve Bağlar'da kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Bağcılar, İstanbul için ölçüye özel plise perde: Güneşli, Kirazlı ve Bağlar'da ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Güneşli, Kirazlı ve Bağlar'ın yoğun apartman dokusunda gizlilik ve ışık kontrolü sağlayan plise perde. Keşif ve yerinde ölçü ücretsizdir.",
    "blocks": [
     {
@@ -3105,7 +3105,7 @@
    "slug": "bahcelievler-plise-perde",
    "title": "Bahçelievler Plise Perde",
    "meta_title": "Bahçelievler Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Bahçelievler'de ölçüye özel plise perde: ekibimiz evinize gelir, keşif ve ölçü ücretsiz; belirli sipariş tutarı üzerinde montaj da ücretsiz.",
+   "meta_description": "Bahçelievler, İstanbul için ölçüye özel plise perde: ekibimiz evinize gelir, keşif ve ölçü ücretsiz; belirli sipariş tutarı üzerinde montaj da ücretsiz.",
    "summary": "Şirinevler, Soğanlı ve Yenibosna hattındaki aile apartmanları için ölçüye özel plise perde; keşif ve yerinde ölçü ücretsiz.",
    "blocks": [
     {
@@ -3146,7 +3146,7 @@
    "slug": "bakirkoy-plise-perde",
    "title": "Bakırköy Plise Perde",
    "meta_title": "Bakırköy Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Bakırköy'de ölçüye özel plise perde: Florya, Yeşilköy ve Ataköy dahil ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Bakırköy, İstanbul için ölçüye özel plise perde: Florya, Yeşilköy ve Ataköy dahil ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Florya, Yeşilköy ve Ataköy sahil semtlerinden köklü apartmanlara Bakırköy'de plise perde. Ücretsiz keşif, neme dayanıklı kumaşlar.",
    "blocks": [
     {
@@ -3187,7 +3187,7 @@
    "slug": "basaksehir-plise-perde",
    "title": "Başakşehir Plise Perde",
    "meta_title": "Başakşehir Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Başakşehir'de ölçüye özel plise perde: Kayaşehir'den Bahçeşehir'e kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Başakşehir, İstanbul için ölçüye özel plise perde: Kayaşehir'den Bahçeşehir'e ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Kayaşehir'den Bahçeşehir'e site yaşamına uygun plise perde; Başakşehir'in planlı bloklarında keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -3252,7 +3252,7 @@
    "slug": "bayrampasa-plise-perde",
    "title": "Bayrampaşa Plise Perde",
    "meta_title": "Bayrampaşa Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Bayrampaşa'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Bayrampaşa, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Bayrampaşa'da Altıntepsi'nin ticaret aksından Yıldırım ve Kartaltepe'nin konut dokusuna plise perde: ücretsiz keşif, kolay silinen kumaşlar ve yerinde montaj.",
    "blocks": [
     {
@@ -3317,7 +3317,7 @@
    "slug": "besiktas-plise-perde",
    "title": "Beşiktaş Plise Perde",
    "meta_title": "Beşiktaş Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Beşiktaş'ta ölçüye özel plise perde: Bebek'ten Levent'e kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Beşiktaş, İstanbul için ölçüye özel plise perde: Bebek'ten Levent'e kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Bebek ve Arnavutköy sahilinden Levent ve Etiler rezidanslarına Boğaz manzarasını koruyan plise perde. Keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -3382,7 +3382,7 @@
    "slug": "beylikduzu-plise-perde",
    "title": "Beylikdüzü Plise Perde",
    "meta_title": "Beylikdüzü Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Beylikdüzü'nde ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Site daireleri için ölçüye özel plise perde.",
+   "meta_description": "Beylikdüzü, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Site daireleri için ölçüye özel plise perde.",
    "summary": "Beylikdüzü'nün düzenli sitelerinde blok standardına uygun plise perde; Marmara Mahallesi'nden Kavaklı'ya keşif ücretsiz.",
    "blocks": [
     {
@@ -3423,7 +3423,7 @@
    "slug": "beyoglu-plise-perde",
    "title": "Beyoğlu Plise Perde",
    "meta_title": "Beyoğlu Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Beyoğlu'nda ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Beyoğlu, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Beyoğlu'nda Galata, Cihangir ve İstiklal çevresindeki yüksek tavanlı tarihi apartmanlara özel ölçü üretim, ücretsiz keşif ve hassas montaj.",
    "blocks": [
     {
@@ -3488,7 +3488,7 @@
    "slug": "buyukcekmece-plise-perde",
    "title": "Büyükçekmece Plise Perde",
    "meta_title": "Büyükçekmece Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Büyükçekmece'de ölçüye özel plise perde: Mimaroba, Sinanoba ve Kumburgaz'da ücretsiz keşif; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Büyükçekmece, İstanbul için ölçüye özel plise perde: Mimaroba, Sinanoba ve Kumburgaz'da ücretsiz keşif; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Mimaroba, Sinanoba ve Kumburgaz'daki villa ve yazlıklara, göl ve deniz cephelerine ücretsiz keşif ve yerinde montajlı plise perde.",
    "blocks": [
     {
@@ -3529,7 +3529,7 @@
    "slug": "catalca-plise-perde",
    "title": "Çatalca Plise Perde",
    "meta_title": "Çatalca Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Çatalca'da ölçüye özel plise perde: köy evleri, çiftlikler ve villalar için kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Çatalca, İstanbul için ölçüye özel plise perde: köy evleri, çiftlikler ve villalarda ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Çatalca'da köy evleri, çiftlik yapıları ve villa projeleri için proje bazlı ölçüye özel plise perde. Keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -3570,7 +3570,7 @@
    "slug": "esenler-plise-perde",
    "title": "Esenler Plise Perde",
    "meta_title": "Esenler Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Esenler'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Esenler, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Esenler'in yoğun bloklarında komşuya bakan pencerelere mahremiyet sağlayan plise perde; Davutpaşa'dan otogar çevresine ücretsiz keşif.",
    "blocks": [
     {
@@ -3635,7 +3635,7 @@
    "slug": "esenyurt-plise-perde",
    "title": "Esenyurt Plise Perde",
    "meta_title": "Esenyurt Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Esenyurt'ta ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Yüksek katlı siteler için ölçüye özel plise perde.",
+   "meta_description": "Esenyurt, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Yüksek katlı siteler için ölçüye özel plise perde.",
    "summary": "Esenyurt'un yüksek katlı sitelerinde geniş vitrinler için ölçüye üretilen plise perde; Haramidere'den İncirtepe'ye keşif randevusu ücretsiz.",
    "blocks": [
     {
@@ -3680,7 +3680,7 @@
    "slug": "eyupsultan-plise-perde",
    "title": "Eyüpsultan Plise Perde",
    "meta_title": "Eyüpsultan Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Eyüpsultan'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Eyüpsultan, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Haliç kıyısından Pierre Loti yamaçlarına uzanan Eyüpsultan'da, tarihi dokudan yeni konut projelerine plise perde. Keşif ve yerinde ölçü ücretsiz.",
    "blocks": [
     {
@@ -3745,7 +3745,7 @@
    "slug": "fatih-plise-perde",
    "title": "Fatih Plise Perde",
    "meta_title": "Fatih Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Fatih'te ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Tarihî yarımadadaki derin kasalı pencerelere ölçüye özel plise perde.",
+   "meta_description": "Fatih, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Tarihî yarımadadaki derin kasalı pencerelere plise perde.",
    "summary": "Balat'tan Edirnekapı'ya tarihî yarımadanın derin kasalı pencerelerine uygun plise perde; Fatih'te ölçüm ve keşif ücretsiz.",
    "blocks": [
     {
@@ -3790,7 +3790,7 @@
    "slug": "gaziosmanpasa-plise-perde",
    "title": "Gaziosmanpaşa Plise Perde",
    "meta_title": "Gaziosmanpaşa Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Gaziosmanpaşa'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Gaziosmanpaşa, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Dönüşen Gaziosmanpaşa'da eski apartmandan yeni bloğa her doğramaya oturan plise perde. İlçede keşif ve ölçüm ücretsiz.",
    "blocks": [
     {
@@ -3873,7 +3873,7 @@
    "slug": "gungoren-plise-perde",
    "title": "Güngören Plise Perde",
    "meta_title": "Güngören Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Güngören'de ölçüye özel plise perde: ekibimiz evinize gelir, keşif ve ölçü ücretsiz; belirli sipariş tutarı üzerinde montaj ücretsiz.",
+   "meta_description": "Güngören, İstanbul için ölçüye özel plise perde: ekibimiz evinize gelir, keşif ve ölçü ücretsiz; belirli sipariş tutarı üzerinde montaj ücretsiz.",
    "summary": "Haznedar'dan Tozkoparan'a uzanan kompakt apartman dokusunda, küçük metrekareli evlerde alan kazandıran plise perde. Keşif ücretsiz.",
    "blocks": [
     {
@@ -3918,7 +3918,7 @@
    "slug": "kucukcekmece-plise-perde",
    "title": "Küçükçekmece Plise Perde",
    "meta_title": "Küçükçekmece Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Küçükçekmece'de ölçüye özel plise perde: Halkalı'dan Sefaköy'e ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Küçükçekmece, İstanbul için ölçüye özel plise perde: Halkalı'dan Sefaköy'e ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Göl kıyısından Sefaköy'e Küçükçekmece'nin iki dokusuna uygun plise perde; Halkalı ve Atakent sitelerinde yerinde ölçü ücretsiz.",
    "blocks": [
     {
@@ -3959,7 +3959,7 @@
    "slug": "kagithane-plise-perde",
    "title": "Kâğıthane Plise Perde",
    "meta_title": "Kâğıthane Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kâğıthane'de ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Kule ve loft pencereleri için ölçüye özel plise perde.",
+   "meta_description": "Kâğıthane, İstanbul için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Kule ve loft pencereleri için ölçüye özel plise perde.",
    "summary": "Cendere vadisinin yeni kulelerinde ve Sanayi çevresindeki loft pencerelerde plise perde; Kâğıthane'de keşif ekibimiz ücretsiz gelir.",
    "blocks": [
     {
@@ -4004,7 +4004,7 @@
    "slug": "sariyer-plise-perde",
    "title": "Sarıyer Plise Perde",
    "meta_title": "Sarıyer Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Sarıyer'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Sarıyer, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Emirgan'dan Tarabya'ya Boğaz köylerindeki yalı, villa ve müstakil evlerde manzarayı kesmeyen plise perde. Sarıyer genelinde ücretsiz keşif ve montaj.",
    "blocks": [
     {
@@ -4049,7 +4049,7 @@
    "slug": "silivri-plise-perde",
    "title": "Silivri Plise Perde",
    "meta_title": "Silivri Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İstanbul Silivri'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Silivri, İstanbul için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Silivri sahil bandının yazlık sitelerinde tuza ve güneşe dayanıklı plise perde. Sezon öncesi keşif randevuları ücretsiz.",
    "blocks": [
     {
@@ -4090,7 +4090,7 @@
    "slug": "sultangazi-plise-perde",
    "title": "Sultangazi Plise Perde",
    "meta_title": "Sultangazi Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sultangazi'de ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Sultangazi, İstanbul için ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Cebeci ve Habibler gibi mahallelerin yamaç apartmanlarına ve yeni sitelerine ölçüye özel plise perde. Sultangazi'de keşif ücretsiz.",
    "blocks": [
     {
@@ -4155,7 +4155,7 @@
    "slug": "sisli-plise-perde",
    "title": "Şişli Plise Perde",
    "meta_title": "Şişli Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Şişli'de ölçüye özel plise perde: Nişantaşı'ndan Mecidiyeköy'e ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Şişli, İstanbul için ölçüye özel plise perde: Nişantaşı'ndan Mecidiyeköy'e ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Nişantaşı dairelerinden Mecidiyeköy rezidanslarına cam cepheli yaşam için plise perde; Şişli'de keşif ve ölçüm ücretsiz.",
    "blocks": [
     {
@@ -4220,7 +4220,7 @@
    "slug": "zeytinburnu-plise-perde",
    "title": "Zeytinburnu Plise Perde",
    "meta_title": "Zeytinburnu Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Zeytinburnu'nda ölçüye özel plise perde: sahil projelerinden iç mahallelere kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Zeytinburnu, İstanbul için ölçüye özel plise perde: sahil projelerinden iç mahallelere ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Kazlıçeşme sahil projelerinden iç mahallelere Zeytinburnu'nun iki yüzüne plise perde. İlçede keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -4285,7 +4285,7 @@
    "slug": "izmir-plise-perde",
    "title": "İzmir Plise Perde",
    "meta_title": "İzmir Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "İzmir'de güneşli iklime uygun, ölçüye özel plise perde; montaj kiti ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir, kıyı evlerine uygundur.",
+   "meta_description": "İzmir için güneşli iklime uygun, ölçüye özel plise perde; montaj kiti ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir, kıyı evlerine uygundur.",
    "summary": "Ege'nin metropolü İzmir'de Kordon'un sahil dairelerinden Çeşme, Urla ve Seferihisar'daki yazlık sitelere plise perde. Güneş kontrolü için ölçüye göre üretilir, kargoyla teslim edilir.",
    "blocks": [
     {
@@ -4350,7 +4350,7 @@
    "slug": "kahramanmaras-plise-perde",
    "title": "Kahramanmaraş Plise Perde",
    "meta_title": "Kahramanmaraş Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kahramanmaraş için ölçüye özel plise perde: sıcak iklime uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Kahramanmaraş için ölçüye özel plise perde: sıcak iklime uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "Yeniden yükselen Kahramanmaraş'ta yeni dairelerin geniş camlarına ölçüye özel plise perde. Montaj aparatlarıyla kargoyla teslim edilir.",
    "blocks": [
     {
@@ -4433,7 +4433,7 @@
    "slug": "karabuk-plise-perde",
    "title": "Karabük Plise Perde",
    "meta_title": "Karabük Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Karabük ve Safranbolu'da ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya gelir, doğramaya zarar vermeden takılabilir.",
+   "meta_description": "Karabük için Safranbolu dahil ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya gelir, doğramaya zarar vermeden takılır.",
    "summary": "Safranbolu konaklarının çok bölmeli pencerelerinden Karabük'ün yeni sitelerine plise perde. Doğramaya zarar vermeyen montaj seçenekleriyle kargoyla gelir.",
    "blocks": [
     {
@@ -4594,7 +4594,7 @@
    "slug": "kars-plise-perde",
    "title": "Kars Plise Perde",
    "meta_title": "Kars Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kars'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve montaj rehberi desteği.",
+   "meta_description": "Kars için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve montaj rehberi, numune desteği.",
    "summary": "Tarihi taş yapıları ve uzun karlı kışıyla Kars'ta kalın duvarlı eski binalara uyan kompakt plise perde. Ölçüye özel üretilir, kargoyla teslim edilir.",
    "blocks": [
     {
@@ -4635,7 +4635,7 @@
    "slug": "kastamonu-plise-perde",
    "title": "Kastamonu Plise Perde",
    "meta_title": "Kastamonu Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kastamonu için ölçüye özel plise perde: tarihi konaklara ve müstakil evlere uygun kumaşlar, aparatlar ve kılavuzla kargoyla kapıya teslim.",
+   "meta_description": "Kastamonu için ölçüye özel plise perde: tarihi konaklara ve müstakil evlere uygun kumaşlar, aparatlar ve kılavuzla kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "İnebolu sahillerinden tarihi konaklara Kastamonu'nun iki iklimine uygun plise perde. Ölçüye özel üretilir, adresinize kargoyla gönderilir.",
    "blocks": [
     {
@@ -4714,7 +4714,7 @@
    "slug": "kayseri-plise-perde",
    "title": "Kayseri Plise Perde",
    "meta_title": "Kayseri Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kayseri'de sert karasal iklime uygun, ölçüye özel plise perde; montaj kiti ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Kayseri için sert karasal iklime uygun, ölçüye özel plise perde; montaj kiti ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Kayseri'nin sanayi ve ticaret temposunda site konutlarına ve ofislere özel üretim plise perde. Sert karasal iklime uygun kumaşlar, kargoyla teslim.",
    "blocks": [
     {
@@ -4779,7 +4779,7 @@
    "slug": "kirikkale-plise-perde",
    "title": "Kırıkkale Plise Perde",
    "meta_title": "Kırıkkale Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kırıkkale'de apartman ve müstakil evlere ölçüye özel plise perde; montaj parçaları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Kırıkkale için apartman ve müstakil evlere ölçüye özel plise perde; montaj parçaları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
    "summary": "Kırıkkale'nin apartman ve site dokusunda standart pencerelere milimetrik plise perde. Kutu hâlinde adresinize gönderilir.",
    "blocks": [
     {
@@ -4909,7 +4909,7 @@
    "slug": "kirsehir-plise-perde",
    "title": "Kırşehir Plise Perde",
    "meta_title": "Kırşehir Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kırşehir'e ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Kırşehir için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Kırşehir'in kompakt şehir dokusunda işyerlerinden site dairelerine plise perde. Ölçüye göre üretilir, adresinize kargoyla teslim edilir.",
    "blocks": [
     {
@@ -5039,7 +5039,7 @@
    "slug": "kocaeli-plise-perde",
    "title": "Kocaeli Plise Perde",
    "meta_title": "Kocaeli Plise Perde | Ücretsiz Montaj + Kapıya Teslim",
-   "meta_description": "Kocaeli'nin 12 ilçesinde ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Ölçüye özel plise perde, kendi ekibimizle.",
+   "meta_description": "Kocaeli için 12 ilçede ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Ölçüye özel plise perde, kendi ekibimizle teslim.",
    "summary": "İzmit Körfezi'nin iki yakasında, Gebze'nin sanayi aksından Kartepe yamaçlarına uzanan 12 ilçenin tamamına ölçüye özel plise perde. Keşif, üretim ve montaj tek elden.",
    "blocks": [
     {
@@ -5102,7 +5102,7 @@
    "slug": "basiskele-plise-perde",
    "title": "Başiskele Plise Perde",
    "meta_title": "Başiskele Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Başiskele'de ölçüye özel plise perde: sahil sitelerinden Yuvacık ve Kullar'a kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Başiskele, Kocaeli için ölçüye özel plise perde: sahil sitelerinden Yuvacık ve Kullar'a ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Başiskele'nin körfez sahilindeki sitelerinden Yuvacık ve Kullar yönündeki yerleşimlere, deniz manzaralı camlar için ölçüye özel plise perde.",
    "blocks": [
     {
@@ -5143,7 +5143,7 @@
    "slug": "cayirova-plise-perde",
    "title": "Çayırova Plise Perde",
    "meta_title": "Çayırova Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Çayırova'da ölçüye özel plise perde: yeni sitelerde kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Çayırova, Kocaeli için ölçüye özel plise perde: yeni sitelerde kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Çayırova'daki yeni konut sitelerinde, genç ailelerin pratik ihtiyaçlarına uygun ölçüye özel plise perde. Keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -5184,7 +5184,7 @@
    "slug": "darica-plise-perde",
    "title": "Darıca Plise Perde",
    "meta_title": "Darıca Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Darıca'da ölçüye özel plise perde: sahil ve Bayramoğlu cephelerinde kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Darıca, Kocaeli için ölçüye özel plise perde: sahil ve Bayramoğlu cephelerinde kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Darıca sahilinde ve Bayramoğlu'nda denize açılan cepheler için nem ve güneşe dayanıklı plise perde; keşif ve ölçü ücretsizdir.",
    "blocks": [
     {
@@ -5225,7 +5225,7 @@
    "slug": "derince-plise-perde",
    "title": "Derince Plise Perde",
    "meta_title": "Derince Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Derince'de ölçüye özel plise perde: Çenedağ yamaçlarından liman çevresine kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Derince, Kocaeli için ölçüye özel plise perde: Çenedağ yamaçlarından liman çevresine ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Derince'nin liman çevresinden Çenedağ yamaçlarına uzanan deniz manzaralı konutlarda geniş camlara uygun, ölçüye özel plise perde.",
    "blocks": [
     {
@@ -5266,7 +5266,7 @@
    "slug": "dilovasi-plise-perde",
    "title": "Dilovası Plise Perde",
    "meta_title": "Dilovası Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kocaeli Dilovası'nda ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Dilovası, Kocaeli için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Dilovası'nda sanayi tesislerine yakın konutlardan Tavşancıl'a uzanan mahallelerde kolay silinen, ölçüye özel plise perde. Yerinde keşif ve montaj.",
    "blocks": [
     {
@@ -5307,7 +5307,7 @@
    "slug": "gebze-plise-perde",
    "title": "Gebze Plise Perde",
    "meta_title": "Gebze Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kocaeli Gebze'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Gebze, Kocaeli için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Gebze'nin OSB'lerle iç içe büyüyen konut mahallelerinden Beylikbağı sitelerine: İstanbul sınırındaki ilçede yerinde ölçümlü plise perde hizmeti.",
    "blocks": [
     {
@@ -5372,7 +5372,7 @@
    "slug": "golcuk-plise-perde",
    "title": "Gölcük Plise Perde",
    "meta_title": "Gölcük Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Gölcük'te ölçüye özel plise perde: Değirmendere'den Yüzbaşılar'a ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Gölcük, Kocaeli için ölçüye özel plise perde: Değirmendere'den Yüzbaşılar'a ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
    "summary": "Değirmendere sahilinden Yüzbaşılar'a denize yakın konutlar için neme dayanıklı, ölçüye özel plise perde. Keşif ve montaj yerinde.",
    "blocks": [
     {
@@ -5413,7 +5413,7 @@
    "slug": "izmit-plise-perde",
    "title": "İzmit Plise Perde",
    "meta_title": "İzmit Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "İzmit'te ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Yeni siteler ve eski yapılar için ölçüye özel plise perde.",
+   "meta_description": "İzmit, Kocaeli için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Yeni siteler ve eski yapılar için ölçüye özel plise perde.",
    "summary": "Körfez kıyısındaki ticaret merkezinden Yahya Kaptan'ın yeni sitelerine İzmit'te ölçüye özel plise perde. Keşif ve ölçüm ücretsiz.",
    "blocks": [
     {
@@ -5454,7 +5454,7 @@
    "slug": "kandira-plise-perde",
    "title": "Kandıra Plise Perde",
    "meta_title": "Kandıra Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kandıra'da ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Yazlık siteler ve köy evleri için ölçüye özel plise perde.",
+   "meta_description": "Kandıra, Kocaeli için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Yazlık siteler ve köy evleri için ölçüye özel plise perde.",
    "summary": "Kandıra'da Kefken, Kerpe ve Cebeci'nin Karadeniz'e açılan yazlık siteleri ile köy evlerinde, tuza ve güneşe dayanıklı ölçüye özel plise perde.",
    "blocks": [
     {
@@ -5495,7 +5495,7 @@
    "slug": "karamursel-plise-perde",
    "title": "Karamürsel Plise Perde",
    "meta_title": "Karamürsel Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Karamürsel'de ölçüye özel plise perde: körfez kıyısındaki evlerde kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Karamürsel, Kocaeli için ölçüye özel plise perde: körfez kıyısındaki evlerde kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Karamürsel'in körfez kıyısındaki sahil mahallelerinde deniz havasına dayanıklı, ölçüye özel plise perde hizmeti. Keşif ücretsizdir.",
    "blocks": [
     {
@@ -5536,7 +5536,7 @@
    "slug": "kartepe-plise-perde",
    "title": "Kartepe Plise Perde",
    "meta_title": "Kartepe Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Kartepe'de ölçüye özel plise perde: Maşukiye'den kayak merkezi yamaçlarına kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Kartepe, Kocaeli için ölçüye özel plise perde: Maşukiye'den kayak merkezi yamaçlarına ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Kartepe'de Maşukiye'den kayak merkezi yamaçlarına dağ evleri ve villalarda, eğimli camlar dahil her pencereye ölçüye özel plise perde.",
    "blocks": [
     {
@@ -5577,7 +5577,7 @@
    "slug": "korfez-plise-perde",
    "title": "Körfez Plise Perde",
    "meta_title": "Körfez Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Körfez'de ölçüye özel plise perde: Tütünçiftlik'ten Hereke'ye kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Körfez, Kocaeli için ölçüye özel plise perde: Tütünçiftlik'ten Hereke'ye kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Körfez ilçesinde sanayi çevresindeki konutlardan Hereke ve Kirazlıyalı sahiline uzanan mahallelerde ölçüye özel plise perde hizmeti.",
    "blocks": [
     {
@@ -5618,7 +5618,7 @@
    "slug": "konya-plise-perde",
    "title": "Konya Plise Perde",
    "meta_title": "Konya Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Konya'da geniş cam ve site konutları için ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Konya için geniş cam ve site konutlarına ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Konya'da geniş site konutları ve müstakil evler için milimetrik üretim plise perde. Bozkır ikliminin güçlü güneşine uygun kumaşlar, kargoyla teslim.",
    "blocks": [
     {
@@ -5664,7 +5664,7 @@
    "slug": "kutahya-plise-perde",
    "title": "Kütahya Plise Perde",
    "meta_title": "Kütahya Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Kütahya için ölçüye özel plise perde: soğuk kışa uygun petek kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Kütahya için ölçüye özel plise perde: soğuk kışa uygun petek kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "İç Ege'nin serin ikliminde Kütahya'da müstakil evler ve apartman daireleri için plise perde. Çini kentinin sade estetiğine uygun, kargoyla teslim.",
    "blocks": [
     {
@@ -5709,7 +5709,7 @@
    "slug": "malatya-plise-perde",
    "title": "Malatya Plise Perde",
    "meta_title": "Malatya Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Malatya'ya ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Malatya için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Kayısı diyarı Malatya'da yeni konutlar ve standart dışı pencereler için ölçüye özel plise perde. Kurulum setiyle kargoyla adresinize.",
    "blocks": [
     {
@@ -5750,7 +5750,7 @@
    "slug": "manisa-plise-perde",
    "title": "Manisa Plise Perde",
    "meta_title": "Manisa Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Manisa'ya ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Manisa için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Spil Dağı eteğindeki Manisa'da site daireleri, bağ evleri ve işyerleri için ölçüye özel plise perde. Kargoyla adresinize teslim edilir.",
    "blocks": [
     {
@@ -5842,7 +5842,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Model ve kumaş alternatiflerini <a href=\"/\">plise perde modelleri</a> sayfamızdan inceleyebilirsiniz.</p>"
+     "text": "<p>Model ve kumaş alternatiflerini <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfamızdan inceleyebilirsiniz.</p>"
     }
    ],
    "level": "province",
@@ -5860,7 +5860,7 @@
    "slug": "mersin-plise-perde",
    "title": "Mersin Plise Perde",
    "meta_title": "Mersin Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Mersin'in yüksek katlı konutları ve cam balkonları için ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Mersin için yüksek katlı konut ve cam balkonlara ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim edilir.",
    "summary": "Mersin'in yüksek katlı sahil konutları ve cam balkonlu dairelerine gündüz-gece plise perde. Numuneyle seçin, kargoyla teslim alın.",
    "blocks": [
     {
@@ -5905,7 +5905,7 @@
    "slug": "mugla-plise-perde",
    "title": "Muğla Plise Perde",
    "meta_title": "Muğla Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Muğla için ölçüye özel plise perde: tuz ve neme dayanıklı seriler, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Muğla için ölçüye özel plise perde: tuz ve neme dayanıklı seriler, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "Bodrum'dan Fethiye'ye Muğla'nın villa ve yazlık dokusunda geniş cephelere plise perde. Neme ve tuza dayanıklı seriler kargoyla gelir.",
    "blocks": [
     {
@@ -6057,7 +6057,7 @@
    "slug": "nigde-plise-perde",
    "title": "Niğde Plise Perde",
    "meta_title": "Niğde Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Niğde'de güçlü güneşe ve soğuk kışlara uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Niğde için güçlü güneşe ve soğuk kışlara uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
    "summary": "Niğde'de apartmanlar ve yeni konutlar için milimetrik üretim plise perde. Yüksek rakımın güneşine ve soğuk kışlarına uygun kumaşlar, kargoyla teslim.",
    "blocks": [
     {
@@ -6085,7 +6085,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Farklı modelleri <a href=\"/\">plise perde modelleri</a> sayfasında karşılaştırırsınız.</p>"
+     "text": "<p>Farklı modelleri <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında karşılaştırırsınız.</p>"
     }
    ],
    "level": "province",
@@ -6103,7 +6103,7 @@
    "slug": "ordu-plise-perde",
    "title": "Ordu Plise Perde",
    "meta_title": "Ordu Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Ordu için ölçüye özel plise perde: neme dayanıklı kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Ordu için ölçüye özel plise perde: neme dayanıklı kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Fındık bahçeleriyle çevrili yamaç konutlarından Boztepe manzaralı sitelere, Ordu'nun nemli iklimine uygun plise perde modelleri kargoyla kapınızda.",
    "blocks": [
     {
@@ -6189,7 +6189,7 @@
    "slug": "rize-plise-perde",
    "title": "Rize Plise Perde",
    "meta_title": "Rize Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Rize'ye ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi desteği; neme uygun kumaş seçenekleri.",
+   "meta_description": "Rize için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi desteği; neme uygun kumaş seçenekleri.",
    "summary": "Rize'nin çay bahçelerine bakan yamaç evlerinde yıl boyu neme dayanıklı plise perde. Ölçüye göre üretilir, adresinize kargoyla ulaşır.",
    "blocks": [
     {
@@ -6230,7 +6230,7 @@
    "slug": "sakarya-plise-perde",
    "title": "Sakarya Plise Perde",
    "meta_title": "Sakarya Plise Perde | Ücretsiz Montaj + Kapıya Teslim",
-   "meta_description": "Sakarya'nın 16 ilçesinde ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Sakarya için 16 ilçede ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Sakarya Nehri ovasından Karadeniz kıyısına uzanan 16 ilçeli kentte; Sapanca villalarından Serdivan sitelerine her konut tipine uygun plise perde çözümleri.",
    "blocks": [
     {
@@ -6275,7 +6275,7 @@
    "slug": "adapazari-plise-perde",
    "title": "Adapazarı Plise Perde",
    "meta_title": "Adapazarı Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Adapazarı'nda ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Ölçüye özel plise perde, kendi ekiplerimizle kapıya teslim.",
+   "meta_description": "Adapazarı, Sakarya için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Ölçüye özel plise perde, kendi ekiplerimizle teslim.",
    "summary": "Adapazarı'nın ticaret canlılığındaki merkezinde apartmandan işyerine her doğrama için milimetrik plise perde. Keşif ve yerinde ölçü ücretsizdir.",
    "blocks": [
     {
@@ -6316,7 +6316,7 @@
    "slug": "akyazi-plise-perde",
    "title": "Akyazı Plise Perde",
    "meta_title": "Akyazı Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sakarya Akyazı'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Akyazı, Sakarya için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Akyazı ovasının geniş cepheli müstakil evlerinde ve merkez apartmanlarında plise perde için ücretsiz keşif. Belirli sipariş tutarının üzerinde montaj da ücretsiz.",
    "blocks": [
     {
@@ -6361,7 +6361,7 @@
    "slug": "arifiye-plise-perde",
    "title": "Arifiye Plise Perde",
    "meta_title": "Arifiye Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sakarya Arifiye'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Arifiye, Sakarya için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Sanayi yatırımlarıyla hızla büyüyen Arifiye'de yeni konut siteleri ve çalışan ailelerin evleri için şık, bakımı kolay plise perde sistemleri.",
    "blocks": [
     {
@@ -6406,7 +6406,7 @@
    "slug": "erenler-plise-perde",
    "title": "Erenler Plise Perde",
    "meta_title": "Erenler Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Erenler'de ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Apart ve genç aile daireleri için ölçüye özel plise perde.",
+   "meta_description": "Erenler, Sakarya için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Apart ve genç aile daireleri için ölçüye özel plise perde.",
    "summary": "Adapazarı'na komşu, hızla gelişen Erenler'de yeni konutlar, apart daireler ve genç aile evleri için bütçe dostu, ölçüye özel plise perde.",
    "blocks": [
     {
@@ -6451,7 +6451,7 @@
    "slug": "ferizli-plise-perde",
    "title": "Ferizli Plise Perde",
    "meta_title": "Ferizli Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Ferizli'de ölçüye özel plise perde: bahçeli evlere ve site dairelerine kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Ferizli, Sakarya için ölçüye özel plise perde: bahçeli evler ve site dairelerinde ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Ferizli'nin ova yerleşiminde bahçeli evlere ve site dairelerine ölçüye özel plise perde. Keşif için kapınıza ücretsiz geliyoruz.",
    "blocks": [
     {
@@ -6496,7 +6496,7 @@
    "slug": "geyve-plise-perde",
    "title": "Geyve Plise Perde",
    "meta_title": "Geyve Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Geyve'de ölçüye özel plise perde: geniş cepheli evler için kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Geyve, Sakarya için ölçüye özel plise perde: geniş cepheli evler için kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Geyve'nin meyve bahçeleriyle çevrili müstakil evlerinde geniş cepheli pencerelere özel üretim plise perde. Ölçüm yerinde ve ücretsizdir.",
    "blocks": [
     {
@@ -6541,7 +6541,7 @@
    "slug": "hendek-plise-perde",
    "title": "Hendek Plise Perde",
    "meta_title": "Hendek Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Hendek'te ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Hendek, Sakarya için ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Organize sanayi bölgesiyle iç içe gelişen konutlar için dayanıklı, bakımı kolay ve ölçüye göre üretilen plise perde; yerinde montaj hizmeti.",
    "blocks": [
     {
@@ -6586,7 +6586,7 @@
    "slug": "karapurcek-plise-perde",
    "title": "Karapürçek Plise Perde",
    "meta_title": "Karapürçek Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Karapürçek'te ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Müstakil evler için ölçüye özel plise perde.",
+   "meta_description": "Karapürçek, Sakarya için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Müstakil evler için ölçüye özel plise perde.",
    "summary": "Sakarya'nın küçük ilçelerinden Karapürçek'te müstakil evlere ve kompakt konutlara, ücretsiz keşif ve yerinde ölçüyle hazırlanan plise perde.",
    "blocks": [
     {
@@ -6631,7 +6631,7 @@
    "slug": "karasu-plise-perde",
    "title": "Karasu Plise Perde",
    "meta_title": "Karasu Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sakarya Karasu'da ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Karasu, Sakarya için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Karadeniz sahili, limanı ve yazlık siteleriyle Karasu'da deniz iklimine dayanıklı kumaşlarla plise perde çözümleri ve ücretsiz keşif.",
    "blocks": [
     {
@@ -6676,7 +6676,7 @@
    "slug": "kaynarca-plise-perde",
    "title": "Kaynarca Plise Perde",
    "meta_title": "Kaynarca Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Kaynarca'da ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Kaynarca, Sakarya için ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Karasu kıyısına yakın ova ilçesi Kaynarca'da yazlık ve daimi konutlar için neme dayanıklı kumaşlarla ölçüye özel plise perde.",
    "blocks": [
     {
@@ -6721,7 +6721,7 @@
    "slug": "kocaali-plise-perde",
    "title": "Kocaali Plise Perde",
    "meta_title": "Kocaali Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sakarya Kocaali'de ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
+   "meta_description": "Kocaali, Sakarya için ücretsiz keşif ve yerinde ölçü; belirli sipariş tutarının üzerinde ücretsiz montaj. Ölçüye özel plise perde, kapıya teslim.",
    "summary": "Kocaali'nin Karadeniz'e açılan yazlık evlerinde neme ve tuzlu havaya dayanıklı plise perde. Sahil bandında keşif ücretsiz.",
    "blocks": [
     {
@@ -6766,7 +6766,7 @@
    "slug": "pamukova-plise-perde",
    "title": "Pamukova Plise Perde",
    "meta_title": "Pamukova Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Pamukova'da ölçüye özel plise perde: bahçeli evlerde kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Pamukova, Sakarya için ölçüye özel plise perde: bahçeli evlerde kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Pamukova'nın ovaya yayılan konutlarında pencere ölçünüzü yerinde alan ekiplerimizle plise perde. Keşif ücretsizdir, belirli tutar üzerinde montaj da.",
    "blocks": [
     {
@@ -6811,7 +6811,7 @@
    "slug": "sapanca-plise-perde",
    "title": "Sapanca Plise Perde",
    "meta_title": "Sapanca Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Sapanca'da ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Göl manzaralı villalar için ölçüye özel plise perde.",
+   "meta_description": "Sapanca, Sakarya için ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj. Göl manzaralı villalar için ölçüye özel plise perde.",
    "summary": "Sapanca Gölü kıyısındaki villalar, taş evler ve tatil konutları için manzarayı kapatmadan ışığı yöneten plise perde. Keşif randevusu ücretsiz.",
    "blocks": [
     {
@@ -6856,7 +6856,7 @@
    "slug": "serdivan-plise-perde",
    "title": "Serdivan Plise Perde",
    "meta_title": "Serdivan Plise Perde | Ücretsiz Montaj + Teslimat",
-   "meta_description": "Serdivan'da ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj.",
+   "meta_description": "Serdivan, Sakarya için ölçüye özel plise perde: kendi ekibimizle ücretsiz keşif ve ölçü; belirli sipariş tutarı üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Modern siteleri ve üniversiteye yakınlığıyla bilinen Serdivan'da, geniş cam cepheler için ölçüye özel plise perde ve yerinde montaj.",
    "blocks": [
     {
@@ -6901,7 +6901,7 @@
    "slug": "sogutlu-plise-perde",
    "title": "Söğütlü Plise Perde",
    "meta_title": "Söğütlü Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Söğütlü'de ölçüye özel plise perde: müstakil konutlarda kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Söğütlü, Sakarya için ölçüye özel plise perde: müstakil konutlarda kendi ekiplerimizle ücretsiz keşif ve ölçü, belirli tutar üzerinde ücretsiz montaj.",
    "summary": "Söğütlü'nün sakin ova mahallelerinde müstakil konutlara uyarlanan plise perde. Keşif ücretsizdir, ölçüyü ekibimiz yerinde alır.",
    "blocks": [
     {
@@ -6946,7 +6946,7 @@
    "slug": "tarakli-plise-perde",
    "title": "Taraklı Plise Perde",
    "meta_title": "Taraklı Plise Perde | Ücretsiz Keşif + Montaj",
-   "meta_description": "Taraklı'da ölçüye özel plise perde: tarihi konaklara saygılı çözümler, kendi ekiplerimizle ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj.",
+   "meta_description": "Taraklı, Sakarya için ölçüye özel plise perde: tarihi konaklara saygılı çözümler, ücretsiz keşif, belirli tutar üzerinde ücretsiz montaj, kapıya teslim.",
    "summary": "Osmanlı konakları ve Cittaslow kimliğiyle öne çıkan Taraklı'da geleneksel mimariye saygılı, ölçüye göre üretilen plise perde uygulamaları.",
    "blocks": [
     {
@@ -6991,7 +6991,7 @@
    "slug": "samsun-plise-perde",
    "title": "Samsun Plise Perde",
    "meta_title": "Samsun Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Samsun'da nemli kıyı iklimine uygun, ölçüye özel plise perde; montaj seti ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Samsun için nemli kıyı iklimine uygun, ölçüye özel plise perde; montaj seti ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Atakum sahili ve İlkadım bloklarında gün ışığını yöneten plise perde; Samsun'a ölçüye göre üretilip kargoyla gönderilir.",
    "blocks": [
     {
@@ -7056,7 +7056,7 @@
    "slug": "siirt-plise-perde",
    "title": "Siirt Plise Perde",
    "meta_title": "Siirt Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Siirt için ölçüye özel plise perde: sıcak yaz günlerine uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Siirt için ölçüye özel plise perde: sıcak yaz günlerine uygun kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "Siirt'in uzun ve sıcak yaz günlerinde evinizi güneşten korumaya yardımcı plise perde. Ölçüye özel üretim, kargoyla teslim, kolay kurulum.",
    "blocks": [
     {
@@ -7101,7 +7101,7 @@
    "slug": "sinop-plise-perde",
    "title": "Sinop Plise Perde",
    "meta_title": "Sinop Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Sinop için ölçüye özel plise perde: neme ve rüzgâra dayanıklı seçenekler, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Sinop için ölçüye özel plise perde: neme ve rüzgâra dayanıklı seçenekler, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "Sinop yarımadasının iki yakasında denize bakan pencereler için rutubete dayanıklı plise perde modelleri. Ölçüye özel üretim, kapınıza kargo.",
    "blocks": [
     {
@@ -7166,7 +7166,7 @@
    "slug": "sivas-plise-perde",
    "title": "Sivas Plise Perde",
    "meta_title": "Sivas Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Sivas için ölçüye özel plise perde: kışa uygun petek kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Sivas için ölçüye özel plise perde: kışa uygun petek kumaşlar, montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Sivas'ın sert karasal ikliminde müstakil evler ve apartmanlar için plise perde. Kış soğuğunda ısı konforuna katkı sağlayan kumaşlarla kargo teslimatı.",
    "blocks": [
     {
@@ -7212,7 +7212,7 @@
    "slug": "sanliurfa-plise-perde",
    "title": "Şanlıurfa Plise Perde",
    "meta_title": "Şanlıurfa Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Şanlıurfa'da sıcak yazlara uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Şanlıurfa için sıcak yazlara uygun, ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Şanlıurfa'nın uzun ve sıcak yazlarında evleri serin tutmaya yardımcı plise perde modelleri. Geniş camlar ve cam balkonlar için kargoyla adrese teslim.",
    "blocks": [
     {
@@ -7277,7 +7277,7 @@
    "slug": "sirnak-plise-perde",
    "title": "Şırnak Plise Perde",
    "meta_title": "Şırnak Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Şırnak'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi desteği; kompakt konutlara uygun.",
+   "meta_description": "Şırnak için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi desteği; kompakt konutlara uygun.",
    "summary": "Şırnak'ın dağlık coğrafyasındaki kompakt konutlarda yer kaplamayan plise perde. Kurulum setiyle adresinize kargoyla gelir.",
    "blocks": [
     {
@@ -7322,7 +7322,7 @@
    "slug": "tekirdag-plise-perde",
    "title": "Tekirdağ Plise Perde",
    "meta_title": "Tekirdağ Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Tekirdağ'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Tekirdağ için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Marmaraereğlisi'nden Şarköy'e Tekirdağ'ın sahil cephelerinde neme ve güneşe dayanıklı plise perde. Kargoyla adresinize teslim edilir.",
    "blocks": [
     {
@@ -7433,7 +7433,7 @@
    "slug": "trabzon-plise-perde",
    "title": "Trabzon Plise Perde",
    "meta_title": "Trabzon Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Trabzon'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
+   "meta_description": "Trabzon için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve kumaş numunesi desteği.",
    "summary": "Trabzon'un denize bakan yamaç konutlarında manzarayı kesmeyen plise perde. Nemli iklime uygun seriler adresinize kargoyla gelir.",
    "blocks": [
     {
@@ -7515,7 +7515,7 @@
    "slug": "usak-plise-perde",
    "title": "Uşak Plise Perde",
    "meta_title": "Uşak Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Uşak'ta apartman ve müstakil evler için ölçüye özel plise perde; montaj aksamı ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir.",
+   "meta_description": "Uşak için apartman ve müstakil evlere ölçüye özel plise perde; montaj aksamı ve kılavuzla anlaşmalı kargoyla kapıya teslim, uzaktan ölçü desteği.",
    "summary": "Uşak'ın kompakt konutlarında cam önünde ek yalıtım sağlayan plise perde; Banaz'dan merkeze her adrese kargoyla teslim.",
    "blocks": [
     {
@@ -7560,7 +7560,7 @@
    "slug": "van-plise-perde",
    "title": "Van Plise Perde",
    "meta_title": "Van Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Van'a ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve montaj rehberi desteği.",
+   "meta_description": "Van için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve montaj rehberi, numune desteği.",
    "summary": "Van Gölü kıyısındaki geniş cepheli konutlara ve yeni sitelere plise perde. Ölçüye göre üretilir, kurulum donanımıyla kargo edilir.",
    "blocks": [
     {
@@ -7601,7 +7601,7 @@
    "slug": "yalova-plise-perde",
    "title": "Yalova Plise Perde",
    "meta_title": "Yalova Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Yalova ve ilçelerine ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir, kurulumu kolaydır.",
+   "meta_description": "Yalova için ilçelerine ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim edilir, kurulumu kolay, numune alınabilir.",
    "summary": "Marmara'nın güney kıyısındaki Yalova'da termalden sahile altı ilçenin tamamına ölçüye özel plise perde. Anlaşmalı kargoyla kapıya teslim edilir.",
    "blocks": [
     {
@@ -7646,7 +7646,7 @@
    "slug": "altinova-plise-perde",
    "title": "Altınova Plise Perde",
    "meta_title": "Altınova Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Yalova Altınova için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Uzaktan ölçü desteği ve numune seçeneği.",
+   "meta_description": "Altınova, Yalova için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Uzaktan ölçü desteği ve numune seçeneği.",
    "summary": "Hersek Burnu'nun sahil hattıyla yeni konut projelerini buluşturan Altınova'da ölçüye özel plise perde, anlaşmalı kargoyla kapıya teslim edilir.",
    "blocks": [
     {
@@ -7711,7 +7711,7 @@
    "slug": "armutlu-plise-perde",
    "title": "Armutlu Plise Perde",
    "meta_title": "Armutlu Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Armutlu'da deniz nemine dayanıklı, ölçüye özel plise perde; montaj aparatları ve kılavuzuyla anlaşmalı kargoyla kapıya teslim edilir, kurulumu siz yaparsınız.",
+   "meta_description": "Armutlu, Yalova için deniz nemine dayanıklı, ölçüye özel plise perde; montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, kurulum kolay.",
    "summary": "Gemlik Körfezi kıyısındaki Armutlu'da devre mülklerden sahil sitelerine uzanan konutlar için deniz nemine dayanıklı, ölçüye özel plise perde. Kargoyla kapıya teslim edilir.",
    "blocks": [
     {
@@ -7756,7 +7756,7 @@
    "slug": "cinarcik-plise-perde",
    "title": "Çınarcık Plise Perde",
    "meta_title": "Çınarcık Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Yalova Çınarcık sahil yazlıklarına ölçüye özel plise perde: aparatlar ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve numune desteği.",
+   "meta_description": "Çınarcık, Yalova için sahil yazlıklarına ölçüye özel plise perde: aparatlar ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi ve numune desteği.",
    "summary": "İstanbul'dan deniz yoluyla da ulaşılan Çınarcık'ın sahil yazlıkları için kompakt, ölçüye özel plise perde. Kargoyla adresinize teslim edilir.",
    "blocks": [
     {
@@ -7801,7 +7801,7 @@
    "slug": "ciftlikkoy-plise-perde",
    "title": "Çiftlikköy Plise Perde",
    "meta_title": "Çiftlikköy Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Yalova Çiftlikköy'e ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve numune desteği.",
+   "meta_description": "Çiftlikköy, Yalova için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim. Ölçü rehberi ve numune desteği.",
    "summary": "Yalova'nın Çiftlikköy ilçesinde dört mevsim yaşanan sitelere yalıtım dostu plise perde. Ölçüye özel üretilir, kargoyla adresinize teslim edilir.",
    "blocks": [
     {
@@ -7846,7 +7846,7 @@
    "slug": "termal-plise-perde",
    "title": "Termal Plise Perde",
    "meta_title": "Termal Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Termal için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, delmeden kurulan modellerle kolay kurulum.",
+   "meta_description": "Termal, Yalova için ölçüye özel plise perde: montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, delmeden kurulan modellerle kolay kurulum.",
    "summary": "Gökçedere ve Üvezpınar'daki kaplıca otelleri ve orman içi konutlar için neme dayanıklı plise perde. Ölçüye özel üretilir, kargoyla teslim edilir.",
    "blocks": [
     {
@@ -7937,7 +7937,7 @@
    "slug": "zonguldak-plise-perde",
    "title": "Zonguldak Plise Perde",
    "meta_title": "Zonguldak Plise Perde | Kargo ile Kapıya Teslim",
-   "meta_description": "Zonguldak için ölçüye özel plise perde: Ereğli, Devrek ve Çaycuma dahil montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim.",
+   "meta_description": "Zonguldak için ölçüye özel plise perde: Ereğli, Devrek ve Çaycuma dahil montaj aparatları ve kılavuzla anlaşmalı kargoyla kapıya teslim, ölçü rehberi.",
    "summary": "Zonguldak'ın limana bakan yamaç evlerinde ve sahil konutlarında nemli ve tuzlu havaya uygun plise perde. Anlaşmalı kargoyla adresinize ulaşır.",
    "blocks": [
     {

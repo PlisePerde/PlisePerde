@@ -49,6 +49,7 @@ use App\Services\Audit\SettingsAuditScope;
 use App\Services\Cart\CurrentCart;
 use App\Services\Content\DraftContentDiscard;
 use App\Services\Database\LazyLoadingPolicy;
+use App\Services\Database\MariaDbCompatibleConnection;
 use App\Services\Development\ServeEnvironment;
 use App\Services\Errors\ErrorReference;
 use App\Services\Identity\BreachedPasswords;
@@ -108,6 +109,7 @@ use Illuminate\Console\Events\CommandStarting;
 use Illuminate\Contracts\Translation\Loader;
 use Illuminate\Contracts\Validation\UncompromisedVerifier;
 use Illuminate\Contracts\View\View as ViewContract;
+use Illuminate\Database\Connection;
 use Illuminate\Database\Eloquent\Relations\Relation;
 use Illuminate\Database\Events\MigrationsEnded;
 use Illuminate\Database\Events\MigrationsStarted;
@@ -199,6 +201,8 @@ final class AppServiceProvider extends ServiceProvider
         $this->app->singleton(MissingTranslations::class);
         $this->app->singleton(OutgoingMailTracker::class);
         $this->app->singleton(StaffTextBlock::class);
+        // MariaDB 10.6 (the live engine, ADR-0795) does not know the MySQL 8 collations the migrations name.
+        Connection::resolverFor('mariadb', static fn ($pdo, string $database, string $prefix, array $config): MariaDbCompatibleConnection => new MariaDbCompatibleConnection($pdo, $database, $prefix, $config));
         $this->app->bind(DiskUsageReader::class, DiskUsage::class);
         $this->app->bind(DnsTxtReader::class, PhpDnsTxtReader::class);
         // The mail manager is deferred by the framework, so it is replaced by extending the binding.

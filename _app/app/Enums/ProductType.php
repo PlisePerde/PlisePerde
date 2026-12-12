@@ -66,7 +66,7 @@ enum ProductType: string implements HasLabel
             return [PricingStrategy::Fixed];
         }
 
-        return $isFixedPriceException ? [PricingStrategy::Area, PricingStrategy::Matrix, PricingStrategy::Fixed] : [PricingStrategy::Area, PricingStrategy::Matrix];
+        return $isFixedPriceException ? [PricingStrategy::Area, PricingStrategy::Fixed] : [PricingStrategy::Area];
     }
 
     public static function labelGroup(): string

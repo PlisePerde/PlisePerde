@@ -5,7 +5,16 @@
     <nav aria-label="{{ __('store.tabs.categories') }}">
         <ul role="list" class="card-grid grid grid-cols-2">
             @foreach ($categories as $category)
-                <li class="card-tile min-w-0"><x-store.link :href="$category['url']" :aria-current="$category['active'] ? 'page' : null" class="tap type-item-title flex h-full min-w-0 items-center px-card-compact py-card-compact hyphens-auto break-words active:bg-surface-sunken">{{ $category['label'] }}</x-store.link></li>
+                <li class="card-tile min-w-0">
+                    <x-store.link :href="$category['url']" :aria-current="$category['active'] ? 'page' : null" class="tap flex h-full min-w-0 flex-col active:bg-surface-sunken">
+                        <span class="blueprint-lg block aspect-square overflow-hidden">
+                            @if (($category['picture'] ?? null) !== null)
+                                <x-store.responsive-image :image="$category['picture']" alt="" sizes="50vw" loading="lazy" class="size-full object-cover" />
+                            @endif
+                        </span>
+                        <span class="type-item-title min-w-0 break-words hyphens-auto px-card-compact py-card-compact">{{ $category['label'] }}</span>
+                    </x-store.link>
+                </li>
             @endforeach
         </ul>
     </nav>

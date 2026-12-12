@@ -224,8 +224,8 @@ final readonly class ReviewService
         $reviews = $query->orderByDesc('id')->limit($limit)->get();
         $photos = [];
 
-        foreach ($reviews->isEmpty() ? [] : DB::table('review_photos')->whereIn('review_id', $reviews->pluck('id'))->orderBy('position')->get(['review_id', 'public_id']) as $photo) {
-            $photos[(int) $photo->review_id][] = (string) $photo->public_id;
+        foreach ($reviews->isEmpty() ? [] : DB::table('review_photos')->whereIn('review_id', $reviews->pluck('id'))->orderBy('position')->get(['review_id', 'file_name']) as $photo) {
+            $photos[(int) $photo->review_id][] = (string) $photo->file_name;
         }
 
         $choices = app(ReviewLineSummary::class)->for(array_values($reviews->pluck('order_item_id')->map(intval(...))->all()), $locale);

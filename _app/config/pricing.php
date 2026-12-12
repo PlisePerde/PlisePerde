@@ -20,14 +20,9 @@ return [
     /** A bulk change that moves any price by more than this many basis points (2500 = 25 %) asks for its own confirmation. */
     'bulk_confirm_change_bp' => 2500,
 
-    /** A price table file is a grid of a few hundred cells; a bigger file is refused before it is read (zip bomb, memory). */
+    /** A price sheet is a few hundred rows; a bigger file is refused before it is read (zip bomb, memory). */
     'import_max_bytes' => 2_000_000,
     'import_max_rows' => 5000,
-
-    // The grid of the downloadable template (steps in mm); the amount cell shows the accepted text format.
-    'template_widths_mm' => [600, 800, 1000, 1200, 1400],
-    'template_heights_mm' => [1000, 1200, 1500, 2000],
-    'template_amount' => '1230,00',
 
     /** 1 square metre in mm² (ADR-0010). */
     'square_metre_mm2' => 1_000_000,

@@ -1,4 +1,4 @@
-@props(['label', 'name', 'hint' => null, 'error' => null, 'required' => false, 'hideLabel' => false, 'optional' => false, 'for' => null])
+@props(['label', 'name', 'hint' => null, 'error' => null, 'required' => false, 'hideLabel' => false, 'optional' => false, 'for' => null, 'hideHint' => false])
 
 <div {{ $attributes->class('flex min-w-0 flex-col gap-label') }}>
     <label for="{{ $for ?? $name }}" @class(['type-label break-words text-text-strong', 'sr-only' => $hideLabel])>
@@ -12,7 +12,7 @@
     </label>
     {{ $slot }}
     @if ($hint !== null)
-        <p id="{{ $name }}-hint" class="type-caption break-words">{{ $hint }}</p>
+        <p id="{{ $name }}-hint" @class(['type-caption break-words', 'sr-only' => $hideHint])>{{ $hint }}</p>
     @endif
     @if ($error !== null)
         <p id="{{ $name }}-error" role="alert" class="type-body break-words text-danger"><span class="sr-only">{{ __('store.error_prefix') }}</span> {{ $error }}</p>

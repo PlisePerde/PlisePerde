@@ -50,7 +50,7 @@
                     </ul>
                 @endif
                 @if ($review['photos'] !== [])
-                    @php($photos = array_map(static fn (int $index, string $photoId): array => ['url' => route('review.photo', $photoId), 'alt' => $review['author'].' · '.($index + 1)], array_keys($review['photos']), array_values($review['photos'])))
+                    @php($photos = array_map(static fn (int $index, string $fileName): array => ['url' => route('review.photo', $fileName), 'alt' => $review['author'].' · '.($index + 1)], array_keys($review['photos']), array_values($review['photos'])))
                     @php($photosLabel = __('product_reviews.photos_of', ['author' => $review['author']]))
                     <x-store.lightbox :images="$photos" :label="$photosLabel" class="max-w-sm" />
                 @endif

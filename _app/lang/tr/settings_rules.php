@@ -46,6 +46,7 @@ return [
     'https' => 'Adres https:// ile başlamalıdır.',
     'brand_colour' => 'Rengi #rrggbb biçiminde yazın. Üzerindeki beyaz yazının okunabilmesi için daha koyu bir ton seçin.',
     'cron' => 'Zamanlama beş bölümlü cron biçiminde olmalıdır (ör. 0 3 1 * *: her ayın 1\'inde 03.00).',
+    'plain_text' => 'En çok :max karakter girilebilir; etiket (< >) kullanılamaz.',
     'too_long' => 'En çok :max karakter girilebilir.',
     'mfa_baseline' => 'Şu roller listeden çıkarılamaz: :roles. Yalnız tanımlı personel rolleri seçilebilir.',
     'invalid' => 'Bu değer bu alan için geçerli değil.',

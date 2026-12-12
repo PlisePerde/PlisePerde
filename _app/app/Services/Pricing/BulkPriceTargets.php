@@ -4,9 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Pricing;
 
-use App\Enums\PricingStrategy;
 use App\Models\Option;
-use App\Models\PriceMatrixCell;
 use App\Models\ProductOption;
 use App\Models\ProductVariant;
 use Illuminate\Support\Facades\DB;
@@ -31,17 +29,11 @@ final readonly class BulkPriceTargets
     {
         $targets = [];
 
-        foreach (DB::table('products')->whereIn('id', $productIds)->orderBy('id')->get(['id', 'pricing_strategy']) as $product) {
+        foreach (DB::table('products')->whereIn('id', $productIds)->orderBy('id')->get(['id']) as $product) {
             $productId = (int) $product->id;
 
-            if ($product->pricing_strategy === PricingStrategy::Matrix->value) {
-                foreach (DB::table('price_matrix_cells as c')->join('price_matrices as m', 'm.id', '=', 'c.price_matrix_id')->where('m.product_id', $productId)->orderBy('c.id')->get(['c.id', 'c.amount_minor']) as $cell) {
-                    $targets[] = ['type' => 'matrix_cell', 'id' => (int) $cell->id, 'product_id' => $productId, 'old' => (int) $cell->amount_minor];
-                }
-            } else {
-                foreach (DB::table('product_variants')->where('product_id', $productId)->orderBy('id')->get(['id', 'base_price_minor']) as $variant) {
-                    $targets[] = ['type' => 'variant', 'id' => (int) $variant->id, 'product_id' => $productId, 'old' => (int) $variant->base_price_minor];
-                }
+            foreach (DB::table('product_variants')->where('product_id', $productId)->orderBy('id')->get(['id', 'base_price_minor']) as $variant) {
+                $targets[] = ['type' => 'variant', 'id' => (int) $variant->id, 'product_id' => $productId, 'old' => (int) $variant->base_price_minor];
             }
 
             if ($includeOverrides) {
@@ -69,7 +61,6 @@ final readonly class BulkPriceTargets
     {
         $row = match ($type) {
             'variant' => DB::table('product_variants')->where('id', $id)->first(['product_id', 'base_price_minor as price']),
-            'matrix_cell' => DB::table('price_matrix_cells as c')->join('price_matrices as m', 'm.id', '=', 'c.price_matrix_id')->where('c.id', $id)->first(['m.product_id', 'c.amount_minor as price']),
             'option_override' => DB::table('product_options')->where('id', $id)->whereNotNull('price_adjustment_override_minor')->first(['product_id', 'price_adjustment_override_minor as price']),
             'option_value' => DB::table('options')->where('id', $id)->whereIn('price_adjustment_kind', self::MONEY_KINDS)->first(['price_adjustment_minor as price']),
             default => null,
@@ -94,7 +85,6 @@ final readonly class BulkPriceTargets
     {
         return (int) match ($type) {
             'variant' => DB::table('product_variants')->where('id', $id)->value('base_price_minor'),
-            'matrix_cell' => DB::table('price_matrix_cells')->where('id', $id)->value('amount_minor'),
             'option_value' => DB::table('options')->where('id', $id)->value('price_adjustment_minor'),
             default => DB::table('product_options')->where('id', $id)->value('price_adjustment_override_minor'),
         };
@@ -104,7 +94,6 @@ final readonly class BulkPriceTargets
     {
         match ($type) {
             'variant' => ProductVariant::query()->findOrFail($id)->update(['base_price_minor' => $minor]),
-            'matrix_cell' => PriceMatrixCell::query()->findOrFail($id)->update(['amount_minor' => $minor]),
             'option_value' => Option::query()->findOrFail($id)->update(['price_adjustment_minor' => $minor]),
             default => ProductOption::query()->findOrFail($id)->update(['price_adjustment_override_minor' => $minor]),
         };

@@ -58,7 +58,11 @@ return [
     'appearance' => [
         'menu_products_enabled' => 'Ana menüde bir kategorinin üzerine gelince (veya odaklanınca) o kategorinin ürünleri, kategori sayfasındaki sırayla altında açılır. Dokunmatik ekranlarda kategori sayfası doğrudan açılır. Elle alt öğe tanımlanmış menü öğeleri kendi listesini gösterir.',
         'menu_products_limit' => 'Adet (1–12). Menüde bir kategorinin altında en çok bu kadar ürün listelenir; kalanı için “Tümünü gör” bağlantısı vardır.',
+        'low_stock_threshold' => 'Adet. Üretilebilecek adet bu sayıya veya altına düşünce ürün sayfasında stok durumu “Sınırlı Stok” yazar. 0 yazarsanız gösterilmez.',
+        'recently_viewed_count' => 'Adet. Ziyaretçinin cihazında tutulan ve “Son Görüntülenenler” listesinde gösterilen en fazla ürün sayısı.',
         'similar_products_count' => 'Adet. Ürün sayfasında benzer ve tamamlayıcı bölümde en çok bu kadar ürün.',
+        'made_to_measure_badge_text' => 'Her dil için ayrı yazılır. Boş bırakılan dilde hazır metin (Ölçüye Özel) görünür. Etiket, cayma hakkından muaf ölçüye özel ürünlerde çıkar.',
+        'new_badge_text' => 'Her dil için ayrı yazılır. Boş bırakılan dilde hazır metin (Yeni) görünür.',
         'new_badge_days' => 'Gün. Yayımlanan ürün bu süre “Yeni” etiketi taşır.',
         'payment_mark_media_ids' => 'Medya kütüphanesinden seçin; seçim sırasıyla alt alanda ve sipariş düğmesinin yanında gösterilir. Yalnız kullanma hakkınız olan logoları ekleyin.',
         'announcement_text' => 'Ücretsiz kargo tutarını elle yazmayın; {free_shipping_threshold} yazın, tutar Kargo ayarındaki eşikten gelir. Ör. “{free_shipping_threshold} ve üzeri siparişlerde ücretsiz kargo”.',
