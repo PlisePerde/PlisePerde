@@ -97,6 +97,12 @@ return [
             'Teslimat bilgilerinizi yazıp talebi gönderin.',
         ],
     ],
+    'version_history' => [
+        'title' => 'Sürüm Geçmişi',
+        'lines' => [
+            'Bu sayfa, sitede yapılan sürüm değişikliklerini listeler.',
+        ],
+    ],
     'auth_login' => [
         'title' => 'Giriş Yap',
         'lines' => [

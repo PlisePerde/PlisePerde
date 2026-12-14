@@ -9,7 +9,6 @@ use App\Models\Media;
 use App\Services\Content\DefaultHomeLayout;
 use App\Services\Content\HomeSliderBlock;
 use App\Services\Content\LinkTarget;
-use App\Services\Media\ResponsiveImages;
 use App\Settings\GeneralSettings;
 use Illuminate\Support\Collection;
 
@@ -25,7 +24,7 @@ final readonly class HomeSlides
 {
     private const int MILLISECONDS = 1000;
 
-    public function __construct(private ResponsiveImages $images, private GeneralSettings $general) {}
+    public function __construct(private GeneralSettings $general) {}
 
     /**
      * @param  array<string, mixed>  $block  a stored slider block
@@ -100,8 +99,8 @@ final readonly class HomeSlides
             }
         }
 
-        $image = $this->images->for($desktop);
-        $narrow = $this->images->for($mobile);
+        $image = $this->original($desktop);
+        $narrow = $this->original($mobile);
 
         return [
             'eyebrow' => isset($slide['eyebrow']) ? (string) $slide['eyebrow'] : null,
@@ -113,5 +112,19 @@ final readonly class HomeSlides
             'alt' => (string) ($slide['image_alt'] ?? ($desktop ?? $mobile)?->localizedText('alt', $locale) ?? ''),
             'video' => null,
         ];
+    }
+
+    /** The slide picture is shown as uploaded, never as a smaller conversion, so a wide screen gets the full quality. */
+    private function original(?Media $media): ?ResponsiveImage
+    {
+        if (! $media instanceof Media) {
+            return null;
+        }
+
+        $width = $media->getCustomProperty('width');
+        $height = $media->getCustomProperty('height');
+        $url = $media->getUrl();
+
+        return new ResponsiveImage($url, $url, '', is_int($width) && $width > 0 ? $width : 1600, is_int($height) && $height > 0 ? $height : 900);
     }
 }

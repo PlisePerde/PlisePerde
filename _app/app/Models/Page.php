@@ -7,6 +7,7 @@ namespace App\Models;
 use App\Enums\PublicationStatus;
 use App\Models\Concerns\HasPanelSlugs;
 use App\Models\Concerns\HasPublicId;
+use App\Models\Concerns\HasStandardMedia;
 use App\Models\Concerns\HasTranslations;
 use App\Observers\PageCacheObserver;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -15,6 +16,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Support\Carbon;
+use Spatie\MediaLibrary\HasMedia;
 
 /**
  * A CMS page (docs/04-database/schema/content.md): kind, status and the per-language texts; the address is in `slugs`.
@@ -28,12 +30,17 @@ use Illuminate\Support\Carbon;
  * @property Carbon|null $published_at
  * @property Carbon|null $publish_at
  * @property int|null $author_user_id
+ * @property int|null $cover_media_id
  */
 #[ObservedBy(PageCacheObserver::class)]
-#[Fillable(['kind', 'template_key', 'legal_document_id', 'status', 'home_key', 'published_at', 'publish_at', 'author_user_id'])]
-final class Page extends Model
+#[Fillable(['kind', 'template_key', 'legal_document_id', 'status', 'home_key', 'published_at', 'publish_at', 'author_user_id', 'cover_media_id'])]
+final class Page extends Model implements HasMedia
 {
     use HasPanelSlugs;
+    use HasStandardMedia;
+
+    /** The card picture of a comparison page; it is kept in a readable folder (`uploads.readable_folders`). */
+    public const string COVER_COLLECTION = 'cover';
 
     /** The one `kind` of the home page, edited on its own screen. */
     public const string KIND_HOME = 'home';
@@ -109,6 +116,12 @@ final class Page extends Model
 
     /** @var list<string> the kinds edited on the Brands screen instead of the Pages screen */
     public const array BRAND_KINDS = [self::KIND_BRAND_HUB, self::KIND_BRAND];
+
+    /** A blog category page; its place among the categories is in `blog_categories`. Served under the category segment, never at the root (ADR-0803). */
+    public const string KIND_BLOG_CATEGORY = 'blog_category';
+
+    /** @var list<string> the kinds edited on the Blog Categories screen instead of the Pages screen */
+    public const array BLOG_CATEGORY_KINDS = [self::KIND_BLOG_CATEGORY];
 
     /** The one corporate hub page that lists the corporate pages (spec 090). */
     public const string KIND_CORPORATE_HUB = 'corporate_hub';
@@ -199,6 +212,14 @@ final class Page extends Model
         return $this->hasOne(Brand::class);
     }
 
+    /**
+     * @return HasOne<BlogCategory, $this>
+     */
+    public function blogCategory(): HasOne
+    {
+        return $this->hasOne(BlogCategory::class);
+    }
+
     /** @use HasTranslations<PageTranslation> */
     use HasTranslations;
 
@@ -208,6 +229,11 @@ final class Page extends Model
     public function author(): BelongsTo
     {
         return $this->belongsTo(User::class, 'author_user_id');
+    }
+
+    public function registerMediaCollections(): void
+    {
+        $this->addMediaCollection(self::COVER_COLLECTION)->singleFile();
     }
 
     protected function casts(): array

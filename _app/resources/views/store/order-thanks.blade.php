@@ -4,7 +4,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="order" :title="$headline['title']" :description="$headline['lead']" :meta="[$order->placed_at?->copy()->timezone(app(\App\Settings\GeneralSettings::class)->timezone)->locale(app()->getLocale())->isoFormat('LL')]" :step="$headline['key'] === 'received' ? 3 : null" data-order-state="{{ $headline['key'] }}" />
+    <x-store.page-header :clamp="false" :title="$headline['title']" :description="$headline['lead']" data-order-state="{{ $headline['key'] }}" />
 
     @php $summaryDocuments = $summary['documents']; @endphp
     @php $declined = $cardPaymentUrl && $cardDeclined; @endphp

@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('store.unsubscribe.title')" :description="__('page_header.descriptions.unsubscribe')" />
+    <x-store.page-header :title="__('store.unsubscribe.title')" :description="__('page_header.descriptions.unsubscribe')" />
 
     <section class="container-page section-space flex min-w-0 flex-col gap-group">
         @if ($done)

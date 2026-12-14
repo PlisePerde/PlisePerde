@@ -14,7 +14,7 @@
     ];
     $tones = [
         'danger' => 'bg-danger text-text-inverse',
-        'primary' => 'bg-action-primary text-text-inverse',
+        'primary' => 'bg-action-primary text-action-primary-fg',
         'neutral' => 'bg-text-strong text-text-inverse',
     ];
     $shape = $dot ? 'size-2.5' : 'min-w-5 px-1 h-5';

@@ -16,7 +16,6 @@ use App\Services\Catalog\Listing\ListingParams;
 use App\Services\Catalog\Listing\ListingSeo;
 use App\Services\Catalog\Listing\ListingService;
 use App\Services\Catalog\Listing\ListingState;
-use App\Services\Content\MeasuringGuide;
 use App\Services\Content\RichText;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\ContentAlternates;
@@ -24,7 +23,7 @@ use App\Services\Seo\JsonLdBuilder;
 use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\PagedAlternates;
 use App\Services\Seo\SeoMetaResolver;
-use App\Services\Store\CategoryHeaderFacts;
+use App\Services\Store\BreadcrumbMenus;
 use App\Services\Store\ContentVersions;
 use App\Services\Store\StoreMenu;
 use App\Settings\GeneralSettings;
@@ -51,9 +50,7 @@ final readonly class CategoryListing implements ContentTypePage
         private GeneralSettings $general,
         private ListingCategory $categories,
         private PagedAlternates $pagedAlternates,
-        private CategoryHeaderFacts $facts,
         private CategoryAncestors $ancestors,
-        private MeasuringGuide $guide,
         private ForeignPageParameter $foreignPage,
     ) {}
 
@@ -92,7 +89,8 @@ final readonly class CategoryListing implements ContentTypePage
         $name = (string) $category->translated('name', $locale);
         $translatedDescription = $category->translated('description', $locale);
         $description = is_string($translatedDescription) && RichText::plain($translatedDescription) !== '' ? RichText::plain($translatedDescription) : null;
-        $trail = $this->jsonLd->trail($locale, $name, $canonicalUrl, $this->ancestors->of($category, $locale));
+        $parents = $this->ancestors->of($category, $locale);
+        $trail = $this->jsonLd->trail($locale, $name, $canonicalUrl, $parents);
         $items = array_map(fn (ListingItem $item): array => ['name' => $item->name, 'url' => rtrim($this->general->site_url, '/').$item->url], $result['items']);
 
         // The hreflang set and the head ask for this category's SEO row once per language: read them together.
@@ -123,9 +121,7 @@ final readonly class CategoryListing implements ContentTypePage
             'description' => $description,
             'canonical' => $this->seo->canonical($canonicalUrl, $state, $locale),
             'seo' => $seo,
-            'breadcrumbs' => $this->jsonLd->crumbs($trail),
-            'headerChips' => $this->facts->chips($category, $result['total'], $locale),
-            'measuringGuideUrl' => $this->guide->url($locale),
+            'breadcrumbs' => $this->withParentMenus($this->jsonLd->crumbs($trail), $parents, $locale, (string) parse_url($canonicalUrl, PHP_URL_PATH)),
             // Both belong to the plain first page of the category.
             'subcategories' => $state->page === 1 && $isPlainView ? app(StoreMenu::class)->childrenOf($id, $locale) : [],
             'lowerText' => $state->page === 1 && $isPlainView ? $category->translated('lower_text', $locale) : null,
@@ -156,5 +152,21 @@ final readonly class CategoryListing implements ContentTypePage
         unset($query[$this->listingParams->name('page', $locale)]);
 
         return new RedirectResponse($request->getSchemeAndHttpHost().$path.($query === [] ? '' : '?'.http_build_query($query)), 301);
+    }
+
+    /**
+     * Each parent category of the trail opens the categories under it, the one the visitor is in marked.
+     *
+     * @param  list<array{label: string, url?: string}>  $crumbs
+     * @param  list<array{id: int, name: string, url: string}>  $parents
+     * @return list<array{label: string, url?: string, menu?: list<array{label: string, url: string, current: bool}>}>
+     */
+    private function withParentMenus(array $crumbs, array $parents, string $locale, string $currentPath): array
+    {
+        foreach ($parents as $position => $parent) {
+            $crumbs = app(BreadcrumbMenus::class)->attach($crumbs, $position + 1, app(StoreMenu::class)->childrenOf($parent['id'], $locale), $currentPath);
+        }
+
+        return $crumbs;
     }
 }

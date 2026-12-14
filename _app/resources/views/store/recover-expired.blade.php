@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('store.recover.expired_title')" />
+    <x-store.page-header :title="__('store.recover.expired_title')" />
 
     <section class="container-page py-10">
         <x-store.state-panel variant="session-expired" :level="2" :message="__('store.recover.expired_text')">

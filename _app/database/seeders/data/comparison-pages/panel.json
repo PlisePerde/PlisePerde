@@ -4,163 +4,191 @@
   "tr": {
    "title": "Plise Perde vs Japon (Panel) Perde",
    "slug": "plise-perde-vs-japon-perde",
-   "summary": "Japon panel perde geniş sürgülü panellerle büyük camları ve kapı aralıklarını kapa. Plise perde her cama ayrı uygulanır. Büyük yüzeylerde karşılaştırma.",
-   "meta_title": "Plise Perde vs Japon (Panel) Perde: Büyük Camlarda",
-   "meta_description": "Plise Perde vs Japon (Panel) Perde: vitrin, sürgülü kapı ve geniş yüzeylerde hangi sistem daha pratik? Farkları inceleyip doğru seçimi yapın.",
+   "summary": "Japon perde ray üzerinde kayan panellerden oluşur, plise perde ise harmonika gibi katlanır. Sekiz ölçütlü tablo, üç soruluk rehber ve dürüst bir karar bölümü.",
+   "meta_title": "Plise Perde vs Japon (Panel) Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Japon (Panel) Perde: Panel perde ray üzerinde kayar, plise katlanır. Sekiz ölçütlü tablo, üç soruluk rehber ve karar bölümü sunar.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Japon perde bir malzeme türü değil, bir ray tertibidir. Paneller yan yana kayar; üst üste bindiklerinde güneş koruması sağlar. Plise ise tek katmanlı örgüyü akordeon gibi katlar. Cam duvar gibi alanlarda panel sistemi rahat eder. Üçgen, trapez ya da eğimli camda plise ölçüye özel üretilir. İki sistem de ışığı malzemeye göre ayarlar, bu yüzden hareket biçimi ile malzeme birlikte seçilmelidir. Sekiz ölçüt tabloda toplandı; üç soru da hangi yöne gideceğinizi söyler. Yön, alanın boyutuna yaslanır. Önce metrekareye, sonra biçime bakın.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile Japon perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Japon Perde"
+      "Japon (Panel) Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
-       "Büyük vitrin",
-       "Her cama ayrı",
-       "Tek rayda paneller"
+       "Hareket",
+       "Kumaş harmonika gibi katlanır",
+       "Paneller raylar üzerinde kayar",
+       "Berabere"
       ],
       [
-       "Kapı kanadı uyumu",
-       "Kanatla hareket",
-       "Panel itilir"
+       "Geniş cam yüzey",
+       "Her açılır kanat için ayrı ölçü",
+       "Üst üste binen paneller yüzeyi örter",
+       "Panel"
       ],
       [
-       "Kısmi açıklık",
-       "Evet",
-       "Kısmen"
+       "Oda bölücü kullanım",
+       "Cam yüzey perdesi olarak kullanılır",
+       "Oda bölücü olarak da kullanılır",
+       "Panel"
       ],
       [
-       "Oda bölücü",
-       "Hayır",
-       "Evet"
+       "Kumaş ve renk",
+       "Tül, güneşlik, yarı karartma, blackout",
+       "Kumaş ve renk kombinasyonu geniştir",
+       "Berabere"
       ],
       [
-       "Şekilli pencere",
-       "Evet",
-       "Hayır"
+       "Kumanda",
+       "Zincirli, ipsiz ya da motorlu",
+       "Manuel, kordonlu, çubuklu ya da motorlu",
+       "Berabere"
       ],
       [
-       "Karartma",
-       "Blackout ile tam",
-       "Blackout kumaşla"
+       "Şekilli cam",
+       "Üçgen, trapez, yuvarlak, eğimli yüzeye uygun",
+       "Raylı düzende şekilli cam için teyit gerekir",
+       "Plise"
       ],
       [
-       "Yer kaplaması",
-       "Sıfır",
-       "Panel toplama payı"
+       "Delmeden montaj",
+       "Kancalı, yapışkanlı ya da klemmfix",
+       "Ray montajı ürüne göre doğrulanmalı",
+       "Plise"
       ],
       [
-       "Estetik",
-       "İnce, teknik",
-       "Geniş düz pano"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, kumaş, kanal sayısı, kumanda",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Japon Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Geniş Yüzeylerde İki Yaklaşım"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Japon (panel) perde, geniş kumaş panellerin yan yana ray üzerinde kaymasıyla çalışır. Büyük vitrinler, sürgülü kapılar ve oda bölücü olarak kullanılır. Plise perde ise her cam yüzeyine ayrı takılır ve dikeyde katlanarak açılır.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Temel ayrım kontrol birimi: Japon panelde tek panel geniş bir alanı örter. Plisede her cam bağımsız yönetilir — bir cam kapalıyken diğeri açık kalabilir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Kullanım Senaryoları"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Fransız balkonu, sürgülü kapı veya 3m+ vitrinlerde Japon panel tek rayda çözüm sunar;. Ancak her açılan kapı kanadında panelin itilmesi gerekir. Plise perde kapı kanadıyla birlikte hareket ettiği için sık kullanılan kapılarda daha pratik.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Estetik ve Detay"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Japon panel düz geniş kumaş yüzeyleriyle modern ve sade durur. Desenli kumaşlarda pano gibi etki yapar. Plise katlı dokusuyla daha teknik ve ince görünür. Cam üzeri montajla pervaz ve duvar temiz kalır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Her cam bağımsız kontrol edilir",
-      "Kapı/pencere kanadıyla birlikte hareket eder",
-      "Sıfır yer kaplar; toplama payı yok",
-      "Şekilli ve dar camlara uyar",
-      "Kısmi konumda durabilir"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Japon Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hangi sistem camınıza yakışır? Üç soru işi kısaltır. Önce örteceğiniz alanın enini ve biçimini düşünün. Sonra evde delik açıp açamayacağınıza karar verin. En sonda açma yöntemini seçin; elle, kordonla ya da çubukla işleyen türler vardır. Her soru bir ihtimali eler, geriye çoğunlukla tek aday kalır. Cevapları yazılı tutmak, alım anında <u>zaman kazandırır</u>. Sıra da önemlidir: biçim, en güçlü eleme ölçütüdür. Soruları pencere önünde yanıtlayın, gözünüzle teyit edin. Telefonda not almak yeter. Bu işlem iki dakika sürer.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "3m+ vitrinlerde tek rayla temiz çözüm",
-      "Oda bölücü olarak da kullanılır",
-      "Düz pano görünümü — desenli kumaşlarda etkili",
-      "Panel değişimiyle kolay yenileme"
+      "<strong>Cam duvar ya da oda bölme mi?</strong> Öyleyse panel sistemine bakın; değilse bir sonraki soruya geçilir.",
+      "<strong>Camınız şekilli mi?</strong> Öyleyse plise sipariş ölçüsüyle gelir; dikdörtgense son soruya bakın.",
+      "<strong>Delik açabilir misiniz?</strong> Matkap yasaksa plisenin kanca, yapışkan ve klemmfix yolları devrededir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Çok geniş vitrin veya oda bölme ihtiyacınız varsa"
+     "text": "Kayan Paneller"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Japon Perde seçin eğer…</strong> Japon panel tek sistemle hem perde hem seperatör görevi görür.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Sık açılan kapı/pencere kanatlarınız varsa"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise kanatla hareket eder; paneli itme derdi olmaz.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Cam başına bağımsız kontrol istiyorsanız"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Bir camı kapatıp diğerini açık bırakmak ancak pliseyle mümkündür.</p>"
+     "text": "<p>Panel perdenin işleyişi basittir: paneller ray boyunca kayar. Üst üste binen paneller güneşten korunma sağlar. Şeffaflık derecesi kumaşa göre farklılık gösterir; yarı saydam olan ışığı süzer, yoğun olan daha çok perdeler. Kumaş ve renk kombinasyonları geniştir. Bu çeşitlilik, odanın rengine uyum sağlamayı kolaylaştırır. Geniş cam alanlarda ve oda bölücü olarak kullanıldığı bilinir. Her panel ayrı hareket ettiği için alanın yalnız bir bölümünü açmak da mümkündür. Panelin kayma yönü yataydır. Tonun odada nasıl durduğunu numunede görün.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Kanal Sayısı ve Kumanda"
     },
     {
      "type": "paragraph",
-     "text": "<p>Büyük vitrin ve oda bölmede Japon panel, kapı kanadı ve bağımsız cam kontrolünde plise öndedir. Ev tipi kullanımda (balkon kapıları, çok kanatlı pencereler) plise genellikle daha pratik çözümdür.</p>"
+     "text": "<p>Ray iki ila beş kanallı olabilir. Kanal sayısını sipariş öncesinde ürün bilgisinden öğrenin. Kullanma yolları da çoktur: manuel, kordonlu, çubuklu ve motorlu kullanım mümkündür. Plise tarafında üç mekanizma vardır: zincirli, ipsiz, motorlu. Motorda kumandanın hangisi olacağı sipariş anında kararlaştırılır. Panel tarafında hangi kumanda düzeneğinin uyduğu sitede yazılı değil; satın almadan teyit edin. Hangi yöntemi seçerseniz seçin, günlük hayatta elinizin rahat ulaştığı yeri düşünün. Çubuk ya da kordon konumu da bu hesaba girer. Yüksek tavanlı odalarda bu ayrıntı daha da önem kazanır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plisede Hareket ve Gizlilik"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plisede ışık yönetimi başka bir mantığa dayanır. Tül aydınlığı yumuşatır, güneşlik şiddetli parlamayı keser, blackout odayı koyulaştırır. Üst-alt çift yönlü kontrolde alt bölüm kapalı kalırken üst bölüm açılır. Dışarıdan bakışlar engellenir, gündüz aydınlığı yine de içeri girer. Panelde perde ray boyunca yana kayar. Toplanan plise camın kenarında dar bir şerit hâlinde kalır. Dar camlarda bu kompaktlık fark yaratır; alan büyüdükçe panelin avantajı belirginleşir. Sokağa bakan bir odada bu ayrım gündelik hayatı değiştirir. Karartma düzeyi seçilen örgüye bağlıdır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Delik açmak şart mı? Plisede değil. Kancalı, vidalı, yapışkanlı ve klemmfix çeşitler bulunur. Klemmfix yaylı ve kablosuzdur; cam kanadına matkapsız oturur. Kancalı model açılır camlarda kolayca takılıp çıkarılır. Vida isteyen model, PVC pencere ile sabit balkon camına gider. Ray montajının yöntemini ürün bilgisinden öğrenin; sitede bu konuda ayrıntı yok. Plisede ölçü iç cam kenarından alınır, her açılır kanat ayrı yazılır. Keşif randevusu, hizmet bölgesindekiler için ücret doğurmaz. Rehber sitededir. Kiracılar için kancalı, klemmfix çeşitler doğramada iz bırakmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Eğimli, üçgen, trapez veya yuvarlak camın biçimine göre kesilir.",
+      "Kanca, yapışkan ya da klemmfix ile matkapsız monte edilir.",
+      "Çift yönlü açılışla perdenin yalnız ilgili parçası oynar.",
+      "Zincir, ipsiz sistem ya da motor arasından seçilir.",
+      "Nemli bir bezle temizliği tamamlanır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Japon Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Raylar üzerinde kayan paneller geniş cam yüzeylerde kullanılır.",
+      "Üst üste binen paneller güneş koruması sağlar.",
+      "Oda bölücü olarak da kullanılabilir.",
+      "Raylar 2 ila 5 kanallı olabilir.",
+      "Manuel, kordonlu, çubuklu ve motorlu kumanda seçenekleri vardır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Japon Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Büyük bir cam duvarı örtecekseniz Japon perde daha doğrudur. Salonu çalışma köşesinden ayırmak gibi bir bölme işi de panelin alanına girer. Kumaş ile renk kombinasyonu arayan biri için panel daha çok alan tanır. Cam düzgün dikdörtgense, matkap da serbestse plisenin avantajları öne çıkmaz. Bu durumda panel <em>makul bir tercihtir</em>. Şekilli cam ya da matkapsız kurulum söz konusuysa plise sağlam seçimdir. Fiyat iki üründe de ebada, dokuya, açma tipine bağlıdır. Güncel bilgi ürün sayfasındadır. Tabloyu bir kez daha okuyun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İlk yanlış, ray seçerken bu sayıyı sormamaktır. Seçenek iki ile beş arasında değişir. İkinci hata, şekilli camı ray yapısına zorlamaktır. Eğimli ya da yuvarlak camda ölçüye özel üretim gerekir. Üçüncü sapma, rengi fotoğrafta seçmektir. Şeffaflık derecesi dokuya göre değişir, ekranda yanıltıcı görünür. Örnek bunların hepsini azaltır. Örnek istemek, satın almaya bağlı değildir. Ölçüyü iç cam kenarından almak da sapmayı önler. Üçünü de sipariş öncesinde fark edebilirsiniz. Ölçüyü kâğıda yazın, rakamı iki kez okuyun. Bu kontrol beş dakika sürer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ray mı, katlanan örgü mü sorusunu yanıtladıysanız ürünlere geçin. Katalog, dokuları ve renkleri tek ekranda sıralar. Numune, rengin odanızdaki hâlini gösterir; satın almayı gerektirmez. Ölçüm randevusu yanlış ölçü riskini düşürür; hizmet bölgesinde keşif için ödeme yapılmaz. Rakip türleri sıralı görmek için <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasını</a> ziyaret edin. Üç adımın sırası önemlidir: önce örgü, sonra ton, en sonda ölçü. Bu sıra, yanlış alımı baştan önler. Geniş alanlarda ölçüyü iki kişi birlikte almak, tekrar sayımı kolaylaştırır. Fotoğraf dokuyu tam yansıtmaz; ışık altında bakmak şarttır.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +199,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Japon perde mi plise mi büyük camlara uygun?",
-       "answer": "<p>Çok geniş tek parça vitrinlerde Japon panel tek rayla ekonomik çözüm sunar. Ancak vitrin birden fazla kanattan oluşuyorsa her kanada ayrı plise daha fonksiyoneldir.</p>"
+       "question": "Japon perde nedir?",
+       "answer": "<p>Japon perde, raylar üzerinde kayan kumaş panellerden oluşan bir sistemdir. Üst üste binen paneller güneş koruması sağlar. Plise perde ise tek katmanlı kumaşın harmonika gibi katlanmasıyla çalışır.</p>"
       },
       {
-       "question": "Japon perde kapıya uygulanır mı?",
-       "answer": "<p>Uygulanır ama kapı her açıldığında panelin elle itilmesi gerekir. Plise perde kapı kanadına takıldığı için açılıp kapanmayı engellemez.</p>"
+       "question": "Japon perde geniş camlar için uygun mudur?",
+       "answer": "<p>Geniş cam yüzeylerde ve oda bölücü olarak kullanıldığı bilinir. Plise perde de geniş camda kullanılır, ancak her açılır kanat için ayrı ölçü alınır.</p>"
       },
       {
-       "question": "Japon panel ne kadar yer kaplar?",
-       "answer": "<p>Paneller toplandığında cam kenarında bir panel genişliği kadar (genellikle 50-80cm) alan işgal eder. Plise tamamen katlanır ve cam üstünde ince profil kalır.</p>"
+       "question": "Japon perdede kaç kanallı ray vardır?",
+       "answer": "<p>Raylar 2 ila 5 kanallı olabilir. Hangi kanal sayısının sizin yüzeyinize uyduğunu sipariş öncesinde ürün bilgisinden doğrulayın.</p>"
       },
       {
-       "question": "İkisi birlikte kullanılır mı?",
-       "answer": "<p>Nadirdir ama mümkündür: geniş vitrinde Japon panel, yan camlarda plise kombinasyonu yapılabilir. Renk uyumu için aynı kumaş ailesi seçilebilir.</p>"
+       "question": "Japon perde nasıl çalışır?",
+       "answer": "<p>Manuel, kordonlu, çubuklu ya da motorlu olarak kullanılabilir. Plisede ise üç kumanda tipi vardır: zincirli, ipsiz ve motorlu; motorlu modelde kumanda biçimi siparişle birlikte seçilir.</p>"
+      },
+      {
+       "question": "Şekilli camlara Japon perde takılır mı?",
+       "answer": "<p>Raylı düzende şekilli cam çözümü için kaynak yok; satıcıya sorun. Plisede iş kolaydır: eğimli, üçgen, trapez ya da yuvarlak cama göre ölçü girilir.</p>"
+      },
+      {
+       "question": "Kiralık evde hangisi daha uygun?",
+       "answer": "<p>Matkap kullanılamıyorsa plisenin kancalı, yapışkanlı veya klemmfix modeli iş görür. Ray düzeninin montaj yöntemi için ürün bilgisine bakın; sitede ayrıntı yer almıyor.</p>"
       }
      ]
     }
@@ -193,163 +229,191 @@
   "en": {
    "title": "Pleated Blind vs Panel Blind",
    "slug": "pleated-blind-vs-panel-blind",
-   "summary": "Panel blind covers large glass and door openings with wide sliding panels. Pleated blind applies separately to each pane. Comparison on large surfaces.",
-   "meta_title": "Pleated Blind vs Panel Blind: Which for Large Glass?",
-   "meta_description": "Pleated Blind vs Panel Blind: which system is more practical on shop windows, sliding doors and wide surfaces? Compare the differences and choose well.",
+   "summary": "A Japanese blind has panels sliding on a track; a pleated blind folds like an accordion. Eight-criteria table, three-question guide, honest verdict.",
+   "meta_title": "Pleated Blind vs Panel Blind: Differences and Choice",
+   "meta_description": "Pleated Blind vs Panel Blind: Panels slide on a track while pleats fold like an accordion. Eight-criteria table, three questions and an honest verdict.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The Japanese panel blind is not a type of material but a track arrangement. The panels slide side by side; when they overlap, they provide sun protection. A pleated blind folds a single-layer weave like an accordion. On areas such as a glass wall, a panel system is at home. On triangular, trapezoidal or angled glass, the pleated blind is made to measure. Both systems adjust light through the material, so the way of moving and the material have to be chosen together. The table collects eight criteria, and three questions tell you which way to go. The direction rests on the size of the area. Look at the square meters first, then at the shape.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparison of the pleated blind and the Japanese blind across eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Panel Blind"
+      "Japanese (Panel) Blind",
+      "Edge"
      ],
      "rows": [
       [
-       "Large storefront",
-       "Separate per glass",
-       "Panels on single rail"
+       "Movement",
+       "The fabric folds like an accordion",
+       "Panels slide on tracks",
+       "Tie"
       ],
       [
-       "Door sash compatibility",
-       "Moves with sash",
-       "Panel is pushed"
+       "Wide glass surface",
+       "A separate measurement for each opening sash",
+       "Overlapping panels cover the surface",
+       "Panel"
       ],
       [
-       "Partial opening",
-       "Yes",
-       "Partly"
+       "Use as a room divider",
+       "Used as a window covering",
+       "Also used as a room divider",
+       "Panel"
       ],
       [
-       "Room divider",
-       "No",
-       "Yes"
+       "Fabric and color",
+       "Sheer, sun-shade, semi-blackout, blackout",
+       "Wide range of fabric and color combinations",
+       "Tie"
       ],
       [
-       "Shaped window",
-       "Yes",
-       "No"
+       "Control",
+       "Chain, cordless or motorized",
+       "Manual, cord, wand or motorized",
+       "Tie"
       ],
       [
-       "Blackout",
-       "Full with blackout",
-       "With blackout fabric"
+       "Shaped glass",
+       "Suits triangular, trapezoidal, round and angled surfaces",
+       "For shaped glass on a track system, confirmation is needed",
+       "Pleated"
       ],
       [
-       "Space usage",
-       "Zero",
-       "Panel gathering allowance"
+       "No-drill installation",
+       "Hook-on, adhesive or klemmfix",
+       "Track mounting must be verified by product",
+       "Pleated"
       ],
       [
-       "Aesthetics",
-       "Thin, technical",
-       "Wide flat panel"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, fabric, number of tracks, control",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Panel Blind comparison table"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Two Approaches on Wide Surfaces"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The panel (Japanese) blind works by wide fabric panels sliding side by side on a rail. It is used for large storefronts, sliding doors and as room dividers. The pleated blind, on the other hand, is mounted separately on each glass surface and opens by folding vertically.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The basic distinction is the control unit: in the panel blind, a single panel covers a wide area. In pleated, each glass is managed independently — one glass can remain open while another is closed.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Usage Scenarios"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>On French balconies, sliding doors or 3m+ storefronts, the panel blind offers a solution on a single rail. However, the panel must be pushed on every opening door sash. Since the pleated blind moves with the door sash, it is more practical on frequently used doors.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Aesthetics and Detail"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The panel blind looks modern and plain with its wide flat fabric surfaces. On patterned fabrics it has a panel-like effect. The pleated looks more technical and refined with its folded texture. With glass mounting, the frame and wall stay clean.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Pleated Blind Pros"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Each glass controlled independently",
-      "Moves with door/window sash",
-      "Takes up zero space; no gathering allowance",
-      "Fits shaped and narrow glass",
-      "Can stop at partial position"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Panel Blind Pros"
+     "text": "Choosing in Three Questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Which system suits your window? Three questions shorten the job. First, think about the width and shape of the area you will cover. Then decide whether you can drill at home. Last, choose the way of opening; there are types operated by hand, by cord or by wand. Each question rules out one possibility, and mostly a single candidate remains. Keeping the answers in writing <u>saves time</u> at the moment of purchase. The order matters too: shape is the strongest filter. Answer the questions in front of the window and confirm with your own eyes. Notes on your phone are enough. This takes two minutes.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Clean solution on single rail for 3m+ storefronts",
-      "Also used as room divider",
-      "Flat panel look — effective on patterned fabrics",
-      "Easy renewal with panel replacement"
+      "<strong>A glass wall or a room divider?</strong> If so, look at a panel system; if not, move on to the next question.",
+      "<strong>Is your glass shaped?</strong> If so, the pleated blind comes made to measure; if it is rectangular, look at the last question.",
+      "<strong>Can you drill?</strong> If a drill is out, the pleated blind’s hook-on, adhesive and klemmfix routes come into play."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have a very wide single glass"
+     "text": "Sliding Panels"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Panel Blind if…</strong> For large single-piece storefronts, panel blind offers an economical solution on single rail.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have frequently used doors"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated is more practical on door sashes since it moves with the sash.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want minimal appearance"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated takes up zero space when folded; only a thin profile remains.</p>"
+     "text": "<p>A panel blind works simply: the panels slide along the track. Overlapping panels give protection from the sun. The degree of transparency differs by fabric; a semi-transparent one filters the light, a dense one shades more. The range of fabric and color combinations is wide. This variety makes it easier to match the color of the room. It is known to be used on wide glass areas and as a room divider. Because each panel moves separately, it is also possible to open only part of the area. The panels slide horizontally. See how the shade looks in the room on a sample.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Number of Tracks and Control"
     },
     {
      "type": "paragraph",
-     "text": "<p>Panel blind is ahead for large storefronts and room division; pleated is ahead for door sash and independent glass control. For homes, pleated is generally more practical.</p>"
+     "text": "<p>The track can have two to five channels. Find out the number of channels from the product information before you order. There are many ways to operate it too: manual, cord, wand and motorized use are possible. The pleated blind has three mechanisms: chain, cordless and motorized. With a motor, the remote is decided at the time of ordering. For the panel blind, which control mechanism fits is not stated on the site; confirm before buying. Whichever method you choose, think about the spot your hand reaches comfortably in daily life. The position of the wand or cord enters the calculation too. In rooms with high ceilings, this detail matters even more.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Movement and Privacy with the Pleated Blind"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Light control in a pleated blind rests on a different logic. Sheer softens the brightness, sun-shade cuts harsh glare, and blackout darkens the room. With top-down bottom-up control, the lower section stays closed while the upper section opens. Glances from outside are blocked, yet daylight still comes in. With a panel blind, the blind slides sideways along the track. A gathered pleated blind stays as a narrow strip at the edge of the glass. On narrow glass this compactness makes a difference; as the area grows, the advantage of the panel blind becomes clearer. In a room facing the street, this distinction changes daily life. The level of darkening depends on the chosen weave.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is drilling a must? Not with a pleated blind. There are hook-on, screw-mounted, adhesive and klemmfix types. Klemmfix is spring-tensioned and cordless; it sits on the window sash without a drill. The hook-on model is easy to mount and remove on opening windows. The model that takes screws goes on PVC windows and fixed balcony glass. Find out the track installation method from the product information; the site gives no details on this. For a pleated blind, measure from the inner glass edge and enter each opening sash separately. The survey appointment costs nothing for those in the service area. The guide is on the site. For renters, the hook-on and klemmfix types leave no marks on the frame.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pros of the Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "It is cut to the shape of angled, triangular, trapezoidal or round glass.",
+      "It is mounted without a drill using hooks, adhesive or klemmfix.",
+      "With two-way opening, only the relevant part of the blind moves.",
+      "You choose between a chain, a cordless system or a motor.",
+      "Cleaning is done with a damp cloth."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pros of the Japanese Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Panels sliding on tracks are used on wide glass surfaces.",
+      "Overlapping panels provide sun protection.",
+      "It can also be used as a room divider.",
+      "Tracks can have 2 to 5 channels.",
+      "Manual, cord, wand and motorized control options are available."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is the Japanese Blind the Better Choice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you will cover a large glass wall, the Japanese blind is the better choice. A dividing job, such as separating a living room from a study corner, also falls into the panel’s field. For someone who wants a combination of fabric and color, the panel leaves more room. If the glass is a plain rectangle and drilling is allowed, the advantages of the pleated blind do not stand out. In that case the panel is <em>a reasonable choice</em>. If shaped glass or installation without a drill is involved, the pleated blind is a solid choice. For both products, the price depends on size, fabric and type of opening. Current information is on the product page. Read the table once more.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Three Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The first mistake is not asking for the number of channels when choosing a track. The options range from two to five. The second mistake is forcing shaped glass into a track structure. On angled or round glass, a made-to-measure product is needed. The third slip is choosing the color from a photo. The degree of transparency varies by fabric and looks misleading on a screen. A sample reduces all of these. Requesting a sample does not depend on a purchase. Measuring from the inner glass edge also prevents deviation. You can catch all three before ordering. Write the measurements on paper and read the numbers twice. This check takes five minutes.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you have answered the question of track or folding weave, move on to the products. The catalog lists fabrics and colors on a single screen. A sample shows how the color looks in your room; it does not require a purchase. The measurement appointment lowers the risk of a wrong measurement; in the service area, no payment is made for the survey. To see the rival types in order, visit the <a href=\"/en/comparisons/\">comparisons page</a>. The order of the three steps matters: weave first, then shade, and size last. This order prevents a wrong purchase from the start. On wide areas, two people measuring together make recounting easier. A photo does not fully show the texture; you have to look at it under light.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +424,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Is panel or pleated more suitable for large glass?",
-       "answer": "<p>On very wide single-piece storefronts, panel blind offers an economical solution on single rail. However, if the storefront consists of multiple sashes, separate pleated on each sash is more functional.</p>"
+       "question": "What is a Japanese panel blind?",
+       "answer": "<p>A Japanese panel blind is a system of fabric panels sliding on tracks. Overlapping panels provide sun protection. A pleated blind works by folding a single-layer fabric like an accordion.</p>"
       },
       {
-       "question": "Can panel blind be applied to doors?",
-       "answer": "<p>It can be applied but the panel must be pushed by hand every time the door opens. Since the pleated blind is mounted on the door sash, it does not obstruct opening and closing.</p>"
+       "question": "Is a Japanese blind suitable for wide windows?",
+       "answer": "<p>It is known to be used on wide glass surfaces and as a room divider. A pleated blind is also used on wide glass, but a separate measurement is taken for each opening sash.</p>"
       },
       {
-       "question": "How much space does the panel blind take?",
-       "answer": "<p>When panels are gathered, they occupy a panel width (usually 50-80cm) at the glass edge. Pleated folds completely and leaves only a thin profile on the glass.</p>"
+       "question": "How many channels does a Japanese blind track have?",
+       "answer": "<p>Tracks can have 2 to 5 channels. Before you order, confirm from the product information which number suits your surface.</p>"
       },
       {
-       "question": "Can they be used together?",
-       "answer": "<p>Rare but possible: panel blind on wide storefront, pleated on side glass combination can be made. Same fabric family can be selected for colour harmony.</p>"
+       "question": "How does a Japanese blind operate?",
+       "answer": "<p>It can be used manually, with a cord, with a wand or motorized. A pleated blind has three control types: chain, cordless and motorized; on the motorized model, the type of remote is chosen with the order.</p>"
+      },
+      {
+       "question": "Can a Japanese blind be fitted to shaped glass?",
+       "answer": "<p>There is no source for a solution for shaped glass on a track system; ask the seller. With a pleated blind, it is easy: the measurement is entered for angled, triangular, trapezoidal or round glass.</p>"
+      },
+      {
+       "question": "Which one suits a rental home better?",
+       "answer": "<p>If you cannot drill, the hook-on, adhesive or klemmfix model of the pleated blind does the job. For the installation method of the track system, see the product information; the site gives no details.</p>"
       }
      ]
     }
@@ -382,163 +454,191 @@
   "de": {
    "title": "Plissee vs. Panel-Plissee",
    "slug": "plissee-vs-panel-plissee",
-   "summary": "Panel-Plissee bedeckt große Glas- und Türöffnungen mit breiten Schiebepanelen. Plissee wird pro Scheibe einzeln montiert. Vergleich auf großen Flächen.",
-   "meta_title": "Plissee vs. Panel-Plissee: welches für große Flächen?",
-   "meta_description": "Plissee vs. Panel-Plissee: welches System ist an Schaufenstern, Schiebetüren und großen Flächen praktischer? Unterschiede im Überblick ansehen.",
+   "summary": "Beim Flächenvorhang gleiten Paneele auf einer Schiene, ein Plissee faltet sich wie eine Ziehharmonika. Tabelle mit acht Kriterien, drei Fragen, ehrliches Fazit.",
+   "meta_title": "Plissee vs. Panel-Plissee: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Panel-Plissee: Paneele gleiten auf einer Schiene, das Plissee faltet sich wie eine Ziehharmonika. Acht Kriterien, drei Fragen, Fazit.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Der Flächenvorhang, in der Türkei „Japonischer Vorhang“ genannt, ist keine Materialart, sondern eine Schienenanordnung. Die Paneele gleiten nebeneinander; liegen sie übereinander, bieten sie Sonnenschutz. Ein Plissee faltet ein einlagiges Gewebe wie eine Ziehharmonika. Auf Flächen wie einer Glaswand fühlt sich ein Paneelsystem wohl. Bei dreieckigem, trapezförmigem oder schrägem Glas wird das Plissee nach Maß gefertigt. Beide Systeme regeln das Licht über das Material, deshalb müssen Bewegungsart und Material gemeinsam gewählt werden. Acht Kriterien stehen in der Tabelle, drei Fragen zeigen Ihnen die Richtung. Die Richtung stützt sich auf die Größe der Fläche. Schauen Sie zuerst auf die Quadratmeter, dann auf die Form.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Vergleich von Plissee und Flächenvorhang in acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Panel-Plissee"
+      "Flächenvorhang (Paneel)",
+      "Vorteil"
      ],
      "rows": [
       [
-       "Großes Schaufenster",
-       "Separat pro Glas",
-       "Panels auf einzelner Schiene"
+       "Bewegung",
+       "Der Stoff faltet sich wie eine Ziehharmonika",
+       "Die Paneele gleiten auf Schienen",
+       "Unentschieden"
       ],
       [
-       "Türflügel-Kompatibilität",
-       "Bewegt sich mit Flügel",
-       "Panel wird geschoben"
+       "Große Glasfläche",
+       "Für jeden Öffnungsflügel ein eigenes Maß",
+       "Übereinanderliegende Paneele decken die Fläche ab",
+       "Flächenvorhang"
       ],
       [
-       "Teilöffnung",
-       "Ja",
-       "Teilweise"
+       "Einsatz als Raumteiler",
+       "Wird als Fensterbehang genutzt",
+       "Wird auch als Raumteiler genutzt",
+       "Flächenvorhang"
       ],
       [
-       "Raumteiler",
-       "Nein",
-       "Ja"
+       "Stoff und Farbe",
+       "Voile, Sonnenschutz, Halbverdunkelung, Blackout",
+       "Große Auswahl an Stoff- und Farbkombinationen",
+       "Unentschieden"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Nein"
+       "Bedienung",
+       "Mit Kette, ohne Schnur oder mit Motor",
+       "Manuell, mit Schnur, mit Stab oder motorisiert",
+       "Unentschieden"
       ],
       [
-       "Abdunklung",
-       "Voll mit Blackout",
-       "Mit Blackout-Stoff"
+       "Formglas",
+       "Passt auf dreieckige, trapezförmige, runde und schräge Flächen",
+       "Bei Formglas in einer Schienenanlage ist eine Bestätigung nötig",
+       "Plissee"
       ],
       [
-       "Platzausnutzung",
-       "Null",
-       "Panel-Sammelzugabe"
+       "Montage ohne Bohren",
+       "Mit Haken, Klebung oder Klemmfix",
+       "Schienenmontage muss je nach Produkt geprüft werden",
+       "Plissee"
       ],
       [
-       "Ästhetik",
-       "Dünn, technisch",
-       "Breites flaches Panel"
+       "Was den Preis bestimmt",
+       "Größe, Stoff, Bedienungsart",
+       "Größe, Stoff, Zahl der Bahnen, Bedienung",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Panel-Plissee Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Zwei Ansätze auf breiten Flächen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Panel-Plissee arbeitet dadurch, dass breite Stoffpanels nebeneinander auf einer Schiene gleiten. Es wird für große Schaufenster, Schiebetüren und als Raumteiler verwendet. Das Plissee dagegen wird separat auf jede Glasfläche montiert und öffnet sich durch vertikales Falten.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die grundlegende Unterscheidung ist die Steuereinheit: Beim Panel-Plissee deckt ein einzelnes Panel eine breite Fläche ab. Beim Plissee wird jedes Glas unabhängig gesteuert — ein Glas kann offen bleiben, während ein anderes geschlossen ist.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Nutzungsszenarien"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Auf französischen Balkonen, Schiebetüren oder 3m+-Schaufenstern bietet das Panel-Plissee eine Lösung auf einer einzelnen Schiene. Bei jedem geöffneten Türflügel muss das Panel jedoch von Hand geschoben werden. Da das Plissee-Plissee sich mit dem Türflügel bewegt, ist es an häufig genutzten Türen praktischer.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ästhetik und Detail"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Panel-Plissee wirkt modern und schlicht mit seinen breiten flachen Stoffflächen. Bei gemusterten Stoffen hat es eine panelartige Wirkung. Das Plissee wirkt mit seiner gefalteten Textur technischer und feiner. Mit Glas-Montage bleiben Rahmen und Wand sauber.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Jedes Glas wird unabhängig gesteuert",
-      "Bewegt sich mit Tür-/Fensterflügel",
-      "Nimmt null Platz ein; keine Sammelzugabe",
-      "Passt an Form- und schmale Gläser",
-      "Kann an Teilposition anhalten"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Panel-Plissee Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Welches System passt zu Ihrem Fenster? Drei Fragen verkürzen die Suche. Denken Sie zuerst an Breite und Form der Fläche, die Sie abdecken. Entscheiden Sie dann, ob Sie zu Hause bohren können. Wählen Sie zuletzt die Art des Öffnens; es gibt Varianten mit Handbedienung, Schnur oder Stab. Jede Frage schließt eine Möglichkeit aus, meist bleibt ein einziger Kandidat übrig. Die Antworten schriftlich festzuhalten, <u>spart Zeit</u> beim Kauf. Auch die Reihenfolge zählt: Die Form ist das stärkste Auswahlkriterium. Beantworten Sie die Fragen vor dem Fenster und prüfen Sie mit eigenen Augen. Eine Notiz im Handy genügt. Das dauert zwei Minuten.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Saubere Lösung auf einzelner Schiene für 3m+-Schaufenster",
-      "Wird auch als Raumteiler verwendet",
-      "Flaches Panel-Look — wirksam bei gemusterten Stoffen",
-      "Einfache Erneuerung durch Panel-Austausch"
+      "<strong>Glaswand oder Raumteiler?</strong> Dann sehen Sie sich ein Paneelsystem an; wenn nicht, gehen Sie zur nächsten Frage.",
+      "<strong>Ist Ihr Glas eine Sonderform?</strong> Dann kommt das Plissee nach Maß; bei einem Rechteck schauen Sie auf die letzte Frage.",
+      "<strong>Dürfen Sie bohren?</strong> Ist der Bohrer tabu, kommen die Wege des Plissees mit Haken, Klebung und Klemmfix ins Spiel."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie ein sehr breites einteiliges Glas haben"
+     "text": "Gleitende Paneele"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Panel-Plissee wählen Sie, wenn…</strong> Für große einteilige Schaufenster bietet das Panel-Plissee eine wirtschaftliche Lösung auf einer Schiene.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie häufig genutzte Türen haben"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Das Plissee ist an Türflügeln praktischer, da es sich mit dem Flügel bewegt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie ein minimales Erscheinungsbild wünschen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Das Plissee nimmt beim Falten null Platz ein; nur ein dünnes Profil bleibt.</p>"
+     "text": "<p>Ein Flächenvorhang funktioniert einfach: Die Paneele gleiten an der Schiene entlang. Übereinanderliegende Paneele schützen vor der Sonne. Der Grad der Durchsichtigkeit unterscheidet sich je nach Stoff; ein halbtransparenter filtert das Licht, ein dichter schattiert stärker. Die Auswahl an Stoff- und Farbkombinationen ist groß. Diese Vielfalt erleichtert es, die Farbe des Raums aufzugreifen. Bekannt ist der Einsatz an großen Glasflächen und als Raumteiler. Da sich jedes Paneel einzeln bewegt, lässt sich auch nur ein Teil der Fläche öffnen. Die Paneele gleiten waagerecht. Sehen Sie am Muster, wie der Farbton im Raum wirkt.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Bahnenzahl und Bedienung"
     },
     {
      "type": "paragraph",
-     "text": "<p>Panel-Plissee führt bei großen Schaufenstern und Raumteilung; Plissee führt bei Türflügel und unabhängiger Glassteuerung. Für Häuser ist das Plissee im Allgemeinen praktischer.</p>"
+     "text": "<p>Die Schiene kann zwei bis fünf Bahnen haben. Erfahren Sie die Bahnenzahl vor der Bestellung aus den Produktangaben. Auch die Bedienung ist vielfältig: manuell, mit Schnur, mit Stab und motorisiert ist möglich. Beim Plissee gibt es drei Mechanismen: mit Kette, ohne Schnur, mit Motor. Beim Motor wird die Fernbedienung bei der Bestellung festgelegt. Welche Bedienvorrichtung zum Flächenvorhang passt, steht auf der Seite nicht; bestätigen Sie das vor dem Kauf. Für welche Art Sie sich auch entscheiden, denken Sie an die Stelle, die Ihre Hand im Alltag bequem erreicht. Auch die Lage von Stab oder Schnur gehört zur Rechnung. In Räumen mit hoher Decke gewinnt dieses Detail noch an Gewicht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bewegung und Privatsphäre beim Plissee"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Lichtsteuerung beim Plissee folgt einer anderen Logik. Voile mildert die Helligkeit, Sonnenschutz hält grelle Blendung ab, Blackout verdunkelt den Raum. Bei der Bedienung von oben und unten bleibt der untere Teil geschlossen, während sich der obere öffnet. Blicke von außen werden abgehalten, das Tageslicht kommt trotzdem herein. Beim Flächenvorhang gleitet der Vorhang an der Schiene zur Seite. Ein zusammengeschobenes Plissee bleibt als schmaler Streifen am Rand des Glases. Bei schmalem Glas macht diese Kompaktheit einen Unterschied; je größer die Fläche wird, desto klarer zeigt sich der Vorteil des Flächenvorhangs. In einem Raum zur Straße verändert diese Unterscheidung den Alltag. Der Grad der Abdunklung hängt vom gewählten Gewebe ab.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Muss gebohrt werden? Beim Plissee nicht. Es gibt Varianten mit Haken, zum Schrauben, zum Kleben und als Klemmfix. Klemmfix hat Federspannung und ist kabellos; es sitzt ohne Bohrer am Fensterflügel. Das Modell mit Haken lässt sich an Fenstern zum Öffnen leicht anbringen und abnehmen. Das Modell, das Schrauben verlangt, gehört an PVC-Fenster und fest stehende Balkonverglasungen. Die Montageart der Schienenanlage erfahren Sie aus den Produktangaben; die Seite nennt dazu keine Einzelheiten. Beim Plissee messen Sie am inneren Glasrand und tragen jeden Öffnungsflügel einzeln ein. Der Aufmaß-Termin kostet im Servicegebiet nichts. Die Anleitung finden Sie auf der Seite. Für Mieter hinterlassen die Varianten mit Haken und Klemmfix keine Spuren am Rahmen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Es wird auf die Form von schrägem, dreieckigem, trapezförmigem oder rundem Glas zugeschnitten.",
+      "Es wird mit Haken, Klebung oder Klemmfix ohne Bohrer montiert.",
+      "Bei der Öffnung in zwei Richtungen bewegt sich nur der betreffende Teil des Plissees.",
+      "Sie wählen zwischen Kette, System ohne Schnur und Motor.",
+      "Die Reinigung gelingt mit einem feuchten Tuch."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Flächenvorhangs"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Auf Schienen gleitende Paneele kommen an großen Glasflächen zum Einsatz.",
+      "Übereinanderliegende Paneele bieten Sonnenschutz.",
+      "Er lässt sich auch als Raumteiler nutzen.",
+      "Die Schienen können 2 bis 5 Bahnen haben.",
+      "Es gibt manuelle Bedienung, Bedienung mit Schnur, mit Stab und motorisiert."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist der Flächenvorhang die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wollen Sie eine große Glaswand abdecken, ist der Flächenvorhang die bessere Wahl. Auch eine Trennaufgabe, etwa das Wohnzimmer vom Arbeitsplatz abzugrenzen, fällt in das Feld des Paneels. Wer eine Kombination aus Stoff und Farbe sucht, hat beim Paneel mehr Spielraum. Ist das Glas ein glattes Rechteck und das Bohren erlaubt, treten die Vorteile des Plissees nicht hervor. Dann ist das Paneel <em>eine vernünftige Wahl</em>. Geht es um Formglas oder um Montage ohne Bohrer, ist das Plissee eine solide Wahl. Der Preis hängt bei beiden Produkten von Größe, Stoff und Öffnungsart ab. Aktuelle Angaben stehen auf der Produktseite. Lesen Sie die Tabelle noch einmal.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der erste Fehler ist, bei der Schiene nicht nach der Bahnenzahl zu fragen. Die Auswahl reicht von zwei bis fünf. Der zweite Fehler ist, Formglas in eine Schienenanlage zu zwängen. Bei schrägem oder rundem Glas ist ein Produkt nach Maß nötig. Der dritte Ausrutscher ist, die Farbe anhand eines Fotos zu wählen. Der Grad der Durchsichtigkeit hängt vom Gewebe ab und täuscht am Bildschirm. Ein Muster verringert all das. Die Musteranfrage ist nicht an einen Kauf gebunden. Auch das Messen am inneren Glasrand verhindert Abweichungen. Alle drei Fehler können Sie vor der Bestellung bemerken. Schreiben Sie die Maße auf Papier und lesen Sie die Zahlen zweimal. Diese Kontrolle dauert fünf Minuten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Haben Sie die Frage „Schiene oder gefaltetes Gewebe“ beantwortet, gehen Sie zu den Produkten über. Der Katalog reiht Stoffe und Farben auf einem Bildschirm. Das Muster zeigt, wie die Farbe in Ihrem Raum wirkt; ein Kauf ist dafür nicht nötig. Der Aufmaß-Termin senkt das Risiko eines falschen Maßes; im Servicegebiet fällt für die Aufnahme keine Zahlung an. Um die übrigen Arten der Reihe nach zu sehen, besuchen Sie die <a href=\"/de/vergleiche/\">Vergleichsseite</a>. Die Reihenfolge der drei Schritte zählt: zuerst das Gewebe, dann der Farbton, zuletzt das Maß. Diese Reihenfolge verhindert einen Fehlkauf von vornherein. Bei großen Flächen erleichtert es das Nachzählen, wenn zwei Personen gemeinsam messen. Ein Foto zeigt das Gewebe nicht vollständig; man muss es im Licht ansehen.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Vereinbaren Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +649,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Ist Panel- oder Plissee für große Gläser geeigneter?",
-       "answer": "<p>Bei sehr breiten einteiligen Schaufenstern bietet das Panel-Plissee eine wirtschaftliche Lösung auf einer Schiene. Wenn das Schaufenster jedoch aus mehreren Flügeln besteht, ist separates Plissee an jedem Flügel funktionaler.</p>"
+       "question": "Was ist ein Flächenvorhang?",
+       "answer": "<p>Der Flächenvorhang, in der Türkei „Japonischer Vorhang“ genannt, ist ein System aus Stoffpaneelen, die auf Schienen gleiten. Übereinanderliegende Paneele bieten Sonnenschutz. Ein Plissee dagegen funktioniert, indem ein einlagiger Stoff wie eine Ziehharmonika gefaltet wird.</p>"
       },
       {
-       "question": "Kann Panel-Plissee an Türen angebracht werden?",
-       "answer": "<p>Es kann angebracht werden, aber das Panel muss bei jedem Öffnen der Tür von Hand geschoben werden. Da das Plissee-Plissee am Türflügel montiert ist, behindert es das Öffnen und Schließen nicht.</p>"
+       "question": "Eignet sich ein Flächenvorhang für große Fenster?",
+       "answer": "<p>Bekannt ist der Einsatz an großen Glasflächen und als Raumteiler. Auch ein Plissee wird an großem Glas eingesetzt, doch für jeden Öffnungsflügel wird ein eigenes Maß genommen.</p>"
       },
       {
-       "question": "Wie viel Platz nimmt das Panel-Plissee ein?",
-       "answer": "<p>Wenn Panels gesammelt werden, nehmen sie eine Panelbreite (meist 50-80cm) am Glasrand ein. Das Plissee faltet sich vollständig und hinterlässt nur ein dünnes Profil auf dem Glas.</p>"
+       "question": "Wie viele Bahnen hat die Schiene eines Flächenvorhangs?",
+       "answer": "<p>Die Schienen können 2 bis 5 Bahnen haben. Bestätigen Sie vor der Bestellung anhand der Produktangaben, welche Zahl zu Ihrer Fläche passt.</p>"
       },
       {
-       "question": "Können sie zusammen verwendet werden?",
-       "answer": "<p>Selten aber möglich: Panel-Plissee am breiten Schaufenster, Plissee an Seitengläsern kann kombiniert werden. Dieselbe Stofffamilie kann für Farbharmonie gewählt werden.</p>"
+       "question": "Wie wird ein Flächenvorhang bedient?",
+       "answer": "<p>Er lässt sich manuell, mit Schnur, mit Stab oder motorisiert bedienen. Beim Plissee gibt es drei Bedienarten: mit Kette, ohne Schnur und mit Motor; beim motorisierten Modell wird die Art der Fernbedienung mit der Bestellung gewählt.</p>"
+      },
+      {
+       "question": "Lässt sich ein Flächenvorhang an Formglas anbringen?",
+       "answer": "<p>Für eine Lösung bei Formglas in einer Schienenanlage gibt es keine Quelle; fragen Sie den Verkäufer. Beim Plissee ist es einfach: Das Maß wird für schräges, dreieckiges, trapezförmiges oder rundes Glas eingetragen.</p>"
+      },
+      {
+       "question": "Was passt besser in eine Mietwohnung?",
+       "answer": "<p>Darf nicht gebohrt werden, leistet das Plissee mit Haken, Klebung oder Klemmfix gute Dienste. Zur Montageart der Schienenanlage lesen Sie die Produktangaben; die Seite nennt keine Einzelheiten.</p>"
       }
      ]
     }
@@ -571,163 +679,191 @@
   "fr": {
    "title": "Store plissé vs Store plissé panneau",
    "slug": "store-plisse-vs-store-plisse-panneau",
-   "summary": "Le store panneau couvre grandes ouvertures vitrées et portes avec de larges panneaux coulissants. Le store plissé s'applique séparément à chaque carreau. Comparaison sur grandes surfaces.",
-   "meta_title": "Store plissé vs Store plissé panneau",
-   "meta_description": "Store plissé vs Store plissé panneau : quel système est le plus pratique sur vitrines, portes coulissantes et grandes surfaces ? Comparez les différences.",
+   "summary": "Le store japonais a des panneaux sur rail, le plissé se plie comme un accordéon. Tableau de huit critères, guide en trois questions et verdict honnête.",
+   "meta_title": "Store plissé vs Store plissé panneau: choix",
+   "meta_description": "Store plissé vs Store plissé panneau: panneaux sur rail contre accordéon, le store japonais face au plissé. Huit critères et verdict honnête.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le store japonais n’est pas un type de matière, mais un agencement de rails. Les panneaux coulissent côte à côte ; superposés, ils protègent du soleil. Le store plissé plie une trame à une seule couche comme un accordéon. Sur une surface comme un mur de verre, un système à panneaux est à l’aise. Sur une vitre triangulaire, trapézoïdale ou inclinée, le plissé est fabriqué sur mesure. Les deux systèmes dosent la lumière par la matière, c’est pourquoi le mode de déplacement et la matière se choisissent ensemble. Huit critères sont réunis dans le tableau, et trois questions indiquent la direction. La direction s’appuie sur la taille de la surface. Regardez d’abord les mètres carrés, puis la forme.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du store japonais sur huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store plissé panneau"
+      "Panneau japonais",
+      "Avantage"
      ],
      "rows": [
       [
-       "Grande vitrine",
-       "Séparé par vitre",
-       "Panneaux sur rail unique"
+       "Mouvement",
+       "Le tissu se plie comme un accordéon",
+       "Les panneaux coulissent sur des rails",
+       "Égalité"
       ],
       [
-       "Compatibilité vantail de porte",
-       "Bouge avec le vantail",
-       "Panneau est poussé"
+       "Grande surface vitrée",
+       "Une mesure distincte pour chaque battant ouvrant",
+       "Les panneaux superposés couvrent la surface",
+       "Panneau"
       ],
       [
-       "Ouverture partielle",
-       "Oui",
-       "Partiellement"
+       "Usage comme séparateur de pièce",
+       "Sert de store de fenêtre",
+       "Sert aussi de séparateur de pièce",
+       "Panneau"
       ],
       [
-       "Séparateur de pièce",
-       "Non",
-       "Oui"
+       "Tissu et couleur",
+       "Voilage, pare-soleil, mi-occultant, occultant",
+       "Large éventail de combinaisons de tissus et de teintes",
+       "Égalité"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Non"
+       "Commande",
+       "À chaînette, sans cordon ou motorisée",
+       "Manuelle, à cordon, à tige ou motorisée",
+       "Égalité"
       ],
       [
-       "Occultation",
-       "Complet avec occultant",
-       "Avec tissu occultant"
+       "Vitre de forme spéciale",
+       "Convient aux surfaces triangulaires, trapézoïdales, rondes et inclinées",
+       "Pour une vitre de forme spéciale sur rails, confirmation nécessaire",
+       "Plissé"
       ],
       [
-       "Utilisation de l'espace",
-       "Zéro",
-       "Allowance de pliage panneau"
+       "Pose sans perçage",
+       "À crochets, adhésive ou klemmfix",
+       "La pose des rails est à vérifier selon le produit",
+       "Plissé"
       ],
       [
-       "Esthétique",
-       "Fin, technique",
-       "Panneau plat large"
+       "Ce qui fixe le prix",
+       "Dimensions, tissu, type de commande",
+       "Dimensions, tissu, nombre de voies, commande",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store plissé panneau"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Deux approches sur grandes surfaces"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé panneau fonctionne par de larges panneaux de tissu glissant côte à côte sur un rail. Il est utilisé pour grandes vitrines, portes coulissantes et comme séparateurs de pièces. Le store plissé, en revanche, est monté séparément sur chaque surface de vitre et s'ouvre en pliant verticalement.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>La distinction fondamentale est l'unité de contrôle : dans le store plissé panneau, un seul panneau couvre une large zone. Dans le plissé, chaque vitre est gérée indépendamment — une vitre peut rester ouverte pendant qu'une autre est fermée.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Scénarios d'utilisation"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sur balcons français, portes coulissantes ou vitrines de 3m+, le store plissé panneau offre une solution sur un seul rail. Cependant, le panneau doit être poussé à chaque ouverture de porte. Comme le store plissé bouge avec le vantail de la porte, il est plus pratique sur les portes fréquemment utilisées.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Esthétique et détail"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé panneau a l'air moderne et plat avec ses larges surfaces de tissu plates. Sur les tissus à motifs il a un effet de panneau. Le plissé a l'air plus technique et raffiné avec sa texture pliée. Avec le montage sur vitre, le cadre et le mur restent propres.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Chaque vitre contrôlée indépendamment",
-      "Bouge avec le vantail de porte/fenêtre",
-      "N'occupe aucun espace ; pas d'allowance de pliage",
-      "S'adapte aux vitrages à forme et étroits",
-      "Peut s'arrêter à une position partielle"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store plissé panneau"
+     "text": "Choisir en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Quel système va à votre fenêtre ? Trois questions raccourcissent la démarche. Pensez d’abord à la largeur et à la forme de la surface à couvrir. Décidez ensuite si vous pouvez percer chez vous. Choisissez enfin le mode d’ouverture ; il existe des types manuels, à cordon ou à tige. Chaque question écarte une possibilité, et il ne reste le plus souvent qu’un seul candidat. Garder les réponses par écrit <u>fait gagner du temps</u> au moment de l’achat. L’ordre compte aussi : la forme est le critère de tri le plus fort. Répondez aux questions devant la fenêtre et vérifiez de vos yeux. Une note sur le téléphone suffit. Cela prend deux minutes.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Solution propre sur rail unique pour vitrines 3m+",
-      "Aussi utilisé comme séparateur de pièce",
-      "Look panneau plat — efficace sur tissus à motifs",
-      "Renouvellement facile avec remplacement de panneau"
+      "<strong>Un mur de verre ou une séparation de pièce ?</strong> Si oui, regardez un système à panneaux ; sinon, passez à la question suivante.",
+      "<strong>Votre vitre est-elle de forme spéciale ?</strong> Si oui, le plissé est livré sur mesure ; si elle est rectangulaire, regardez la dernière question.",
+      "<strong>Pouvez-vous percer ?</strong> Si la perceuse est interdite, les voies du plissé à crochets, adhésive et klemmfix entrent en jeu."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez une vitrine très large d'un seul tenant"
+     "text": "Panneaux coulissants"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé panneau : à choisir si…</strong> Pour grandes vitrines d'un seul tenant, le store plissé panneau offre une solution économique sur rail unique.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez des portes fréquemment utilisées"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé est plus pratique sur vantails de porte car il bouge avec le vantail.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez une apparence minimaliste"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé n'occupe aucun espace une fois plié ; seul un profil fin reste.</p>"
+     "text": "<p>Le fonctionnement du store à panneaux est simple : les panneaux coulissent le long du rail. Superposés, ils protègent du soleil. Le degré de transparence diffère selon le tissu ; un tissu semi-transparent filtre la lumière, un tissu dense ombrage davantage. Les combinaisons de tissus et de teintes sont nombreuses. Cette variété facilite l’accord avec la couleur de la pièce. On sait qu’il s’utilise sur les grandes surfaces vitrées et comme séparateur de pièce. Chaque panneau se déplaçant séparément, il est aussi possible de n’ouvrir qu’une partie de la surface. Les panneaux coulissent à l’horizontale. Voyez sur un échantillon comment la teinte se tient dans la pièce.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Nombre de voies et commande"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé panneau est en avance pour grandes vitrines et division d'espace ; le plissé est en avance pour vantail de porte et contrôle indépendant des vitrages. Pour les maisons, le plissé est généralement plus pratique.</p>"
+     "text": "<p>Le rail peut avoir de deux à cinq voies. Renseignez-vous sur le nombre de voies dans les informations du produit avant de commander. Les modes de manœuvre sont aussi nombreux : manuel, à cordon, à tige et motorisé sont possibles. Côté plissé, il existe trois mécanismes : à chaînette, sans cordon, motorisé. Avec un moteur, la télécommande se décide au moment de la commande. Pour le store à panneaux, le dispositif de commande qui convient n’est pas indiqué sur le site ; confirmez-le avant l’achat. Quelle que soit la méthode choisie, pensez à l’endroit que votre main atteint facilement au quotidien. La position de la tige ou du cordon entre aussi dans le calcul. Dans les pièces à haut plafond, ce détail pèse encore plus.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mouvement et intimité avec le plissé"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le dosage de la lumière repose, avec le plissé, sur une autre logique. Le voilage adoucit la clarté, le pare-soleil coupe l’éblouissement vif, l’occultant assombrit la pièce. Avec la commande haut-bas, la partie basse reste fermée pendant que la partie haute s’ouvre. Les regards extérieurs sont bloqués, la clarté du jour entre malgré tout. Avec le store à panneaux, le store glisse sur le côté le long du rail. Un plissé rassemblé reste en bande étroite au bord de la vitre. Sur une vitre étroite, cette compacité fait la différence ; à mesure que la surface grandit, l’avantage du store à panneaux devient net. Dans une pièce donnant sur la rue, cette distinction change le quotidien. Le niveau d’occultation dépend de la trame choisie.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Faut-il percer ? Pas avec le plissé. Il existe des versions à crochets, à visser, adhésive et klemmfix. Le klemmfix est à ressort et sans fil ; il se pose sans perceuse sur le battant. Le modèle à crochets se pose et se retire facilement sur les fenêtres ouvrantes. Le modèle qui demande des vis va sur les fenêtres en PVC et les vitres fixes de balcon. La méthode de pose des rails se lit dans les informations du produit ; le site ne donne aucun détail à ce sujet. Pour le plissé, la mesure se prend au bord intérieur de la vitre et chaque battant ouvrant s’inscrit à part. La visite de relevé ne coûte rien dans la zone de service. Le guide se trouve sur le site. Pour les locataires, les versions à crochets et klemmfix ne laissent pas de traces sur le cadre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et limites"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Atouts du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Il se découpe selon la forme d’une vitre inclinée, triangulaire, trapézoïdale ou ronde.",
+      "Il se monte sans perceuse avec des crochets, de l’adhésif ou du klemmfix.",
+      "Avec l’ouverture dans les deux sens, seule la partie concernée du store bouge.",
+      "On choisit entre une chaînette, un système sans cordon ou un moteur.",
+      "Le nettoyage se fait avec un chiffon humide."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Atouts du store japonais"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Les panneaux coulissant sur des rails s’emploient sur les grandes surfaces vitrées.",
+      "Les panneaux superposés protègent du soleil.",
+      "Il peut aussi servir de séparateur de pièce.",
+      "Les rails peuvent avoir de 2 à 5 voies.",
+      "Il existe des commandes manuelle, à cordon, à tige et motorisée."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le store japonais est-il plus adapté ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vous devez couvrir un grand mur de verre, le store japonais est plus adapté. Un travail de séparation, comme isoler le salon d’un coin bureau, relève aussi du domaine du panneau. Pour qui cherche une combinaison de tissu et de teinte, le panneau laisse plus de latitude. Si la vitre est un rectangle régulier et que le perçage est permis, les avantages du plissé ne ressortent pas. Le panneau est alors <em>un choix raisonnable</em>. S’il s’agit d’une vitre de forme spéciale ou d’une pose sans perceuse, le plissé est un choix solide. Pour les deux produits, le prix dépend des dimensions, du tissu et du type d’ouverture. L’information à jour figure sur la fiche produit. Relisez le tableau une fois de plus.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La première erreur est de ne pas demander le nombre de voies en choisissant le rail. Le choix va de deux à cinq. La deuxième erreur est de forcer une vitre de forme spéciale dans une structure à rails. Sur une vitre inclinée ou ronde, il faut une fabrication sur mesure. Le troisième écart est de choisir la couleur sur une photo. Le degré de transparence varie selon le tissu et paraît trompeur à l’écran. Un échantillon réduit tout cela. Demander un échantillon ne dépend pas d’un achat. Mesurer au bord intérieur de la vitre évite aussi l’écart. Vous pouvez repérer les trois avant la commande. Écrivez les mesures sur papier et relisez les chiffres deux fois. Ce contrôle prend cinq minutes.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vous avez répondu à la question « rail ou trame pliée », passez aux produits. Le catalogue range tissus et teintes sur un seul écran. L’échantillon montre l’aspect de la couleur dans votre pièce ; il n’oblige pas à acheter. La visite de relevé réduit le risque d’une mauvaise mesure ; dans la zone de service, aucun paiement n’est demandé pour le relevé. Pour voir les autres types à la suite, rendez-vous sur la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. L’ordre des trois étapes compte : d’abord la trame, ensuite la teinte, enfin la mesure. Cet ordre évite d’emblée un mauvais achat. Sur de grandes surfaces, mesurer à deux facilite le recomptage. Une photo ne rend pas toute la matière ; il faut la regarder à la lumière.</p><ol><li>Parcourez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez une <a href=\"/fr/rendez-vous-mesure/\">visite de relevé</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +874,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Le panneau ou le plissé est-il plus adapté aux grandes vitrages ?",
-       "answer": "<p>Sur vitrines très larges d'un seul tenant, le store plissé panneau offre une solution économique sur rail unique. Cependant, si la vitrine se compose de plusieurs vantaux, le plissé séparé sur chaque vantail est plus fonctionnel.</p>"
+       "question": "Qu’est-ce qu’un store japonais ?",
+       "answer": "<p>Le store japonais est un système de panneaux de tissu qui coulissent sur des rails. Les panneaux superposés protègent du soleil. Le store plissé fonctionne, lui, en pliant un tissu à une seule couche comme un accordéon.</p>"
       },
       {
-       "question": "Le store plissé panneau peut-il être appliqué aux portes ?",
-       "answer": "<p>Il peut être appliqué mais le panneau doit être poussé à la main à chaque ouverture de porte. Comme le store plissé est monté sur le vantail de la porte, il n'obstrue pas l'ouverture et la fermeture.</p>"
+       "question": "Le store japonais convient-il aux grandes fenêtres ?",
+       "answer": "<p>On sait qu’il s’utilise sur les grandes surfaces vitrées et comme séparateur de pièce. Le plissé s’emploie aussi sur de grandes vitres, mais une mesure distincte est prise pour chaque battant ouvrant.</p>"
       },
       {
-       "question": "Combien d'espace le store plissé panneau prend-il ?",
-       "answer": "<p>Lorsque les panneaux sont pliés, ils occupent une largeur de panneau (généralement 50-80cm) au bord de la vitre. Le plissé se plie complètement et ne laisse qu'un profil fin sur la vitre.</p>"
+       "question": "Combien de voies a le rail d’un store japonais ?",
+       "answer": "<p>Les rails peuvent avoir de 2 à 5 voies. Avant de commander, confirmez dans les informations du produit quel nombre convient à votre surface.</p>"
       },
       {
-       "question": "Peuvent-ils être utilisés ensemble ?",
-       "answer": "<p>Rare mais possible : store plissé panneau sur grande vitrine, plissé sur vitrages latéraux peut être combiné. La même famille de tissus peut être choisie pour l'harmonie des couleurs.</p>"
+       "question": "Comment fonctionne un store japonais ?",
+       "answer": "<p>Il peut s’utiliser en manuel, à cordon, à tige ou motorisé. Le plissé a trois types de commande : à chaînette, sans cordon et motorisé ; sur le modèle motorisé, le type de télécommande se choisit avec la commande.</p>"
+      },
+      {
+       "question": "Peut-on poser un store japonais sur une vitre de forme spéciale ?",
+       "answer": "<p>Il n’existe pas de source pour une solution sur vitre de forme spéciale avec rails ; interrogez le vendeur. Avec le plissé, c’est simple : la mesure est saisie pour une vitre inclinée, triangulaire, trapézoïdale ou ronde.</p>"
+      },
+      {
+       "question": "Lequel convient le mieux à un logement en location ?",
+       "answer": "<p>Si l’on ne peut pas percer, le plissé à crochets, adhésif ou klemmfix fait l’affaire. Pour la méthode de pose du système à rails, consultez les informations du produit ; le site ne donne aucun détail.</p>"
       }
      ]
     }
@@ -760,163 +904,191 @@
   "nl": {
    "title": "Plisségordijn vs. Paneel-plissé",
    "slug": "plissegordijn-vs-paneel-plisse",
-   "summary": "Paneel-plissé bedekt grote glas- en deuropeningen met brede schuifpanelen. Plissé wordt per ruit afzonderlijk gemonteerd. Vergelijking op grote oppervlakken.",
-   "meta_title": "Plisségordijn vs. Paneel-plissé: welke voor groot glas?",
-   "meta_description": "Plisségordijn vs. Paneel-plissé: welk systeem is praktischer op etalages, schuifdeuren en grote oppervlakken? Bekijk de verschillen en kies goed.",
+   "summary": "Bij een paneelgordijn schuiven panelen over een rail, een plisségordijn vouwt als een harmonica. Tabel met acht criteria, gids met drie vragen, eerlijk oordeel.",
+   "meta_title": "Plisségordijn vs. Paneel-plissé: verschillen en keuze",
+   "meta_description": "Plisségordijn vs. Paneel-plissé: panelen die over een rail schuiven of vouwen als een harmonica. Acht criteria, drie vragen, eerlijk oordeel.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Het paneelgordijn, in Turkije \"Japans gordijn\" genoemd, is geen materiaalsoort maar een railopstelling. De panelen schuiven naast elkaar; over elkaar liggend bieden ze zonwering. Een plisségordijn vouwt een enkellaags weefsel als een harmonica. Op vlakken als een glazen wand voelt een paneelsysteem zich thuis. Bij driehoekig, trapeziumvormig of schuin glas wordt het plisségordijn op maat gemaakt. Beide systemen regelen het licht via het materiaal, daarom moeten de manier van bewegen en het materiaal samen worden gekozen. Acht criteria staan in de tabel, drie vragen wijzen u de richting. De richting steunt op de grootte van het vlak. Kijk eerst naar de vierkante meters, dan naar de vorm.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Vergelijking van plisségordijn en paneelgordijn op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Paneel-plissé"
+      "Paneelgordijn",
+      "Voordeel"
      ],
      "rows": [
       [
-       "Groot etalage",
-       "Apart per glas",
-       "Panelen op enkele rail"
+       "Beweging",
+       "De stof vouwt als een harmonica",
+       "De panelen schuiven over rails",
+       "Gelijkspel"
       ],
       [
-       "Deurvleugel-compatibiliteit",
-       "Beweegt mee met vleugel",
-       "Paneel wordt geschoven"
+       "Groot glasoppervlak",
+       "Een aparte maat voor elke openslaande vleugel",
+       "Over elkaar liggende panelen bedekken het vlak",
+       "Paneel"
       ],
       [
-       "Gedeeltelijke opening",
-       "Ja",
-       "Gedeeltelijk"
+       "Gebruik als kamerverdeler",
+       "Wordt gebruikt als raambekleding",
+       "Wordt ook gebruikt als kamerverdeler",
+       "Paneel"
       ],
       [
-       "Kamerscherm",
-       "Nee",
-       "Ja"
+       "Stof en kleur",
+       "Vitrage, zonwerend, halfverduisterend, verduisterend",
+       "Grote keuze aan stof- en kleurcombinaties",
+       "Gelijkspel"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Nee"
+       "Bediening",
+       "Met ketting, zonder koord of motorisch",
+       "Handmatig, met koord, met stang of motorisch",
+       "Gelijkspel"
       ],
       [
-       "Blackout",
-       "Volledig met blackout",
-       "Met blackout-stof"
+       "Glas met een bijzondere vorm",
+       "Geschikt voor driehoekige, trapeziumvormige, ronde en schuine vlakken",
+       "Bij glas met een bijzondere vorm op rails is bevestiging nodig",
+       "Plissé"
       ],
       [
-       "Ruimtegebruik",
-       "Nul",
-       "Paneel-verzamelingsspeling"
+       "Monteren zonder boren",
+       "Met haken, klevend of klemmfix",
+       "Railmontage moet per product worden gecontroleerd",
+       "Plissé"
       ],
       [
-       "Esthetiek",
-       "Dun, technisch",
-       "Breed plat paneel"
+       "Wat de prijs bepaalt",
+       "Maat, stof, bedieningstype",
+       "Maat, stof, aantal banen, bediening",
+       "Gelijkspel"
       ]
-     ],
-     "caption": "Plissé vs Paneel-plissé vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Twee benaderingen op brede oppervlakken"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het paneel-plissé werkt door brede stofpanelen die naast elkaar op een rail glijden. Het wordt gebruikt voor grote etalages, schuifdeuren en als kamerschermen. Het plissé-gordijn daarentegen wordt apart op elk glasvlak gemonteerd en opent door verticaal te vouwen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het fundamentele onderscheid is de controle-eenheid: bij het paneel-plissé dekt één paneel een breed gebied. Bij plissé wordt elk glas onafhankelijk beheerd — één glas kan open blijven terwijl een ander gesloten is.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Gebruiksscenario's"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Op Franse balkons, schuifdeuren of 3m+-etalages biedt het paneel-plissé een oplossing op een enkele rail. Echter moet het paneel bij elke geopende deurvleugel met de hand worden geschoven. Aangezien het plissé-gordijn met de deurvleugel beweegt, is het praktischer op vaak gebruikte deuren.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Esthetiek en detail"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het paneel-plissé ziet er modern en plat uit met zijn brede platte stofvlakken. Op gemotiveerde stoffen heeft het een paneel-achtig effect. Het plissé ziet er technischer en verfijnder uit met zijn gevouwen textuur. Met glas-montage blijven kader en wand schoon.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Elk glas onafhankelijk beheerd",
-      "Beweegt mee met deur-/raamvleugel",
-      "Nemt nul ruimte in; geen verzamelingsspeling",
-      "Past op vorm- en smal glas",
-      "Kan stoppen op gedeeltelijke positie"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Paneel-plissé voordelen"
+     "text": "Kiezen in drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Welk systeem past bij uw raam? Drie vragen maken het korter. Denk eerst aan de breedte en de vorm van het vlak dat u bedekt. Bepaal daarna of u thuis kunt boren. Kies ten slotte de manier van openen; er zijn types met de hand, met een koord of met een stang. Elke vraag sluit een mogelijkheid uit, meestal blijft er één kandidaat over. De antwoorden schriftelijk bewaren <u>scheelt tijd</u> op het moment van aankoop. Ook de volgorde telt: de vorm is het sterkste selectiecriterium. Beantwoord de vragen voor het raam en controleer met eigen ogen. Een notitie op de telefoon volstaat. Dit duurt twee minuten.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Schone oplossing op enkele rail voor 3m+-etalages",
-      "Wordt ook gebruikt als kamerscherm",
-      "Vlak paneel-look — effectief op gemotiveerde stoffen",
-      "Eenvoudige vernieuwing met paneelvervanging"
+      "<strong>Een glazen wand of een kamerverdeler?</strong> Dan kijkt u naar een paneelsysteem; zo niet, ga dan naar de volgende vraag.",
+      "<strong>Heeft uw glas een bijzondere vorm?</strong> Dan komt het plisségordijn op maat; is het rechthoekig, kijk dan naar de laatste vraag.",
+      "<strong>Mag u boren?</strong> Is de boor taboe, dan komen de wegen van het plisségordijn met haken, klevend en klemmfix in beeld."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u een zeer breed eenstuks glas heeft"
+     "text": "Schuivende panelen"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Paneel-plissé als…</strong> Voor grote eenstuks etalages biedt paneel-plissé een economische oplossing op enkele rail.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u vaak gebruikte deuren heeft"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé is praktischer op deurvleugels aangezien het met de vleugel beweegt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u een minimale uitstraling wilt"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé neemt nul ruimte in wanneer gevouwen; alleen een dun profiel blijft.</p>"
+     "text": "<p>Een paneelgordijn werkt eenvoudig: de panelen schuiven langs de rail. Over elkaar liggende panelen bieden bescherming tegen de zon. De mate van transparantie verschilt per stof; een halfdoorzichtige stof filtert het licht, een dichte geeft meer schaduw. De keuze aan stof- en kleurcombinaties is groot. Die verscheidenheid maakt het makkelijker de kleur van de kamer te volgen. Het wordt naar verluidt gebruikt op grote glasvlakken en als kamerverdeler. Omdat elk paneel apart beweegt, is het ook mogelijk slechts een deel van het vlak te openen. De panelen schuiven horizontaal. Bekijk op een staal hoe de tint in de kamer staat.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Aantal banen en bediening"
     },
     {
      "type": "paragraph",
-     "text": "<p>Paneel-plissé leidt bij grote etalages en kamerverdeling; plissé leidt bij deurvleugel en onafhankelijke glascontrole. Voor huizen is plissé over het algemeen praktischer.</p>"
+     "text": "<p>De rail kan twee tot vijf banen hebben. Vraag het aantal banen vóór de bestelling na in de productinformatie. Ook de bediening is veelzijdig: handmatig, met koord, met stang en motorisch is mogelijk. Bij het plisségordijn zijn er drie mechanismen: met ketting, zonder koord, met motor. Bij een motor wordt de afstandsbediening bij de bestelling bepaald. Welke bedieningsvoorziening bij het paneelgordijn past, staat niet op de site; bevestig dat vóór de aankoop. Welke methode u ook kiest, denk aan de plek die uw hand in het dagelijks leven gemakkelijk bereikt. Ook de plaats van de stang of het koord telt mee. In kamers met een hoog plafond weegt dit detail nog zwaarder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Beweging en privacy bij het plisségordijn"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De lichtregeling bij het plisségordijn berust op een andere logica. Vitrage verzacht de helderheid, zonwerende stof houdt fel licht tegen, verduisterend maakt de kamer donker. Bij bediening van boven en van onder blijft het onderste deel dicht terwijl het bovenste opent. Blikken van buiten worden geblokkeerd, het daglicht komt toch binnen. Bij het paneelgordijn schuift het gordijn langs de rail opzij. Een opgeschoven plisségordijn blijft als smalle strook aan de rand van het glas. Bij smal glas maakt die compactheid verschil; naarmate het vlak groter wordt, komt het voordeel van het paneelgordijn duidelijker uit. In een kamer aan de straat verandert dit onderscheid het dagelijks leven. De mate van verduistering hangt af van het gekozen weefsel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en maten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Moet er geboord worden? Bij het plisségordijn niet. Er zijn types met haken, om te schroeven, klevend en klemmfix. Klemmfix is veerspannend en snoerloos; het zit zonder boor aan de raamvleugel. Het model met haken is bij te openen ramen makkelijk te plaatsen en te verwijderen. Het model dat schroeven vraagt, hoort bij pvc-ramen en vaste balkonbeglazing. De montagemethode van de rail leest u in de productinformatie; de site geeft hierover geen details. Bij het plisségordijn meet u aan de binnenrand van het glas en voert u elke openslaande vleugel apart in. De opmeetafspraak kost in het servicegebied niets. De gids staat op de site. Voor huurders laten de types met haken en klemmfix geen sporen na op het kozijn.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van plisségordijnen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het wordt op maat gesneden naar de vorm van schuin, driehoekig, trapeziumvormig of rond glas.",
+      "Het wordt zonder boor gemonteerd met haken, kleefmiddel of klemmfix.",
+      "Bij het openen in twee richtingen beweegt alleen het betreffende deel van het gordijn.",
+      "U kiest tussen een ketting, een systeem zonder koord of een motor.",
+      "Schoonmaken lukt met een vochtige doek."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van het paneelgordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Panelen die over rails schuiven, worden gebruikt op grote glasvlakken.",
+      "Over elkaar liggende panelen bieden zonwering.",
+      "Het kan ook als kamerverdeler worden gebruikt.",
+      "Rails kunnen 2 tot 5 banen hebben.",
+      "Er zijn handmatige bediening, bediening met koord, met stang en motorische bediening."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is het paneelgordijn de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wilt u een grote glazen wand bedekken, dan is het paneelgordijn de betere keuze. Ook een scheidingstaak, zoals de woonkamer afscheiden van een werkhoek, valt onder het terrein van het paneel. Wie een combinatie van stof en kleur zoekt, krijgt bij het paneel meer ruimte. Is het glas een gewone rechthoek en mag er geboord worden, dan vallen de voordelen van het plisségordijn minder op. Het paneel is dan <em>een redelijke keuze</em>. Gaat het om glas met een bijzondere vorm of montage zonder boor, dan is het plisségordijn een solide keuze. De prijs hangt bij beide producten af van maat, stof en openingstype. Actuele informatie staat op de productpagina. Lees de tabel nog eens.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De eerste fout is bij de railkeuze niet naar het aantal banen vragen. De keuze loopt van twee tot vijf. De tweede fout is glas met een bijzondere vorm in een railconstructie dwingen. Bij schuin of rond glas is een product op maat nodig. De derde misser is de kleur kiezen op een foto. De mate van transparantie verschilt per stof en misleidt op een scherm. Een staal vermindert dit alles. Een staal aanvragen hangt niet af van een aankoop. Ook meten aan de binnenrand van het glas voorkomt afwijking. Alle drie kunt u vóór de bestelling opmerken. Schrijf de maten op papier en lees de getallen twee keer. Deze controle duurt vijf minuten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hebt u de vraag \"rail of gevouwen weefsel\" beantwoord, ga dan naar de producten. De catalogus zet stoffen en kleuren op één scherm. Het staal laat zien hoe de kleur in uw kamer staat; een aankoop is niet nodig. De opmeetafspraak verkleint het risico op een verkeerde maat; in het servicegebied wordt voor het opmeten niet betaald. Wilt u de andere soorten op een rij zien, ga dan naar de <a href=\"/nl/vergelijkingen/\">vergelijkingspagina</a>. De volgorde van de drie stappen telt: eerst het weefsel, dan de tint, als laatste de maat. Die volgorde voorkomt van meet af aan een verkeerde aankoop. Bij grote vlakken maakt meten met twee personen het natellen makkelijker. Een foto toont het weefsel niet volledig; u moet het in het licht bekijken.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Plan een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1099,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Is paneel- of plissé geschikter voor groot glas?",
-       "answer": "<p>Op zeer brede eenstuks etalages biedt paneel-plissé een economische oplossing op enkele rail. Echter, als het etalage uit meerdere vleugels bestaat, is apart plissé op elke vleugel functioneler.</p>"
+       "question": "Wat is een paneelgordijn?",
+       "answer": "<p>Het paneelgordijn, in Turkije \"Japans gordijn\" genoemd, is een systeem van stoffen panelen die over rails schuiven. Over elkaar liggende panelen bieden zonwering. Een plisségordijn werkt daarentegen door een enkellaagse stof als een harmonica te vouwen.</p>"
       },
       {
-       "question": "Kan paneel-plissé op deuren worden aangebracht?",
-       "answer": "<p>Het kan worden aangebracht maar het paneel moet bij elke deuropening met de hand worden geschoven. Aangezien het plissé-gordijn op de deurvleugel is gemonteerd, hindert het het openen en sluiten niet.</p>"
+       "question": "Is een paneelgordijn geschikt voor grote ramen?",
+       "answer": "<p>Het wordt naar verluidt gebruikt op grote glasvlakken en als kamerverdeler. Ook een plisségordijn wordt op groot glas gebruikt, maar voor elke openslaande vleugel wordt een aparte maat genomen.</p>"
       },
       {
-       "question": "Hoeveel ruimte neemt het paneel-plissé in?",
-       "answer": "<p>Wanneer panelen worden verzameld, nemen ze een paneelbreedte (meestal 50-80cm) in aan de glasrand. Plissé vouwt volledig en laat alleen een dun profiel op het glas achter.</p>"
+       "question": "Hoeveel banen heeft de rail van een paneelgordijn?",
+       "answer": "<p>Rails kunnen 2 tot 5 banen hebben. Bevestig vóór de bestelling aan de hand van de productinformatie welk aantal bij uw vlak past.</p>"
       },
       {
-       "question": "Kunnen ze samen worden gebruikt?",
-       "answer": "<p>Zeldzaam maar mogelijk: paneel-plissé op breed etalage, plissé op zijglas kan worden gecombineerd. Dezelfde stoffamilie kan worden gekozen voor kleurharmonie.</p>"
+       "question": "Hoe wordt een paneelgordijn bediend?",
+       "answer": "<p>Het kan handmatig, met koord, met stang of motorisch worden gebruikt. Het plisségordijn heeft drie bedieningstypes: met ketting, zonder koord en motorisch; bij het motorische model kiest u het type afstandsbediening bij de bestelling.</p>"
+      },
+      {
+       "question": "Kan een paneelgordijn op glas met een bijzondere vorm?",
+       "answer": "<p>Er is geen bron voor een oplossing bij glas met een bijzondere vorm op rails; vraag het de verkoper. Bij het plisségordijn is het eenvoudig: de maat wordt ingevoerd voor schuin, driehoekig, trapeziumvormig of rond glas.</p>"
+      },
+      {
+       "question": "Welke past beter bij een huurwoning?",
+       "answer": "<p>Mag u niet boren, dan voldoet het plisségordijn met haken, klevend of klemmfix. Voor de montagemethode van het railsysteem leest u de productinformatie; de site geeft geen details.</p>"
       }
      ]
     }

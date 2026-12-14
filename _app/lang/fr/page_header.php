@@ -3,15 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'steps_label' => 'Étapes de la commande',
-    'steps' => ['cart' => 'Panier', 'checkout' => 'Paiement', 'confirmation' => 'Confirmation'],
     'measure_guide' => 'Comment prendre les mesures ?',
     'results_for' => 'Résultats pour « :query »',
-    'edit_search' => 'Modifier la recherche',
-    'chip_products' => ':count produit|:count produits',
-    'chip_production' => 'Fabrication en :days jours ouvrés',
-    'chip_sample_free' => 'Échantillon gratuit',
-    'chip_sample_shipping' => 'Échantillon : frais de port seulement',
     'descriptions' => [
         'cart' => 'Relisez une dernière fois vos stores, leurs dimensions et leurs prix, puis passez au paiement quand vous êtes prêt.',
         'checkout' => 'Saisissez vos informations de livraison et de facturation et choisissez le paiement ; votre store est ensuite fabriqué sur mesure.',

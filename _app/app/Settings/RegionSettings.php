@@ -19,6 +19,14 @@ final class RegionSettings extends Settings
 
     public bool $region_estimation_enabled;
 
+    /**
+     * The country whose zone (and so currency) a language starts with before the visitor picks a region: the language of the page chooses the
+     * first guess, the visitor's own choice and the delivery address still win (ADR-0806).
+     *
+     * @phpstan-var array<string, string>
+     */
+    public array $locale_countries;
+
     public string $fx_provider;
 
     public ?string $fx_rate_type = null;

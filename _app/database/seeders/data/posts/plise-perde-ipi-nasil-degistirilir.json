@@ -1,0 +1,1394 @@
+{
+ "locales": {
+  "tr": {
+   "title": "Plise Perde İpi Nasıl Değiştirilir?",
+   "excerpt": "Perdeyi sökün, ip yolunu fotoğraflayın, çıkan ipin kalınlığındaki yenisini aynı yoldan geçirip iki yanı eşit gerginlikte sabitleyin.",
+   "meta_title": "Plise Perde İpi Nasıl Değiştirilir? Adım Adım",
+   "meta_description": "Plise Perde İpi Nasıl Değiştirilir? İp yolunu belgeleyin, aynı kalınlıkta ipi geçirin, gerginliği eşitleyin. Adımlar, hatalar ve servis ölçütleri.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde ipini değiştirmek için perdeyi sökün, düz zemine yatırın ve ip yolunu fotoğraflayın. Yerine takacağınız ip, sökülenle eşdeğer incelikte olsun; aynı yoldan geçirip iki yanı eşit gerilimle bağlayın. İp çoğu zaman ani değil, aşınmayla kopar. Kumaş ile profil sağlamsa perdenin bütününü atmak gerekmez. Kopuk ipli perdeyi açıp kapatmayın; yük sağlam ipe biner, dokuyu zorlar. Önce <u>kopma nedenini</u> bulun; giderilmezse yenisi de kısa sürede yıpranır. Yanlış sabitleme perdenin eğri durmasına yol açar; hedef, iki yanda aynı çekiştir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Önce Belirtiye Bakın: İp Koptu mu, Çıktı mı, Gevşedi mi?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kopmuş mu, yerinden mi çıkmış? Ayrım, yapılacak işi belirler. <em>Belirti netleşmeden</em> ipi kesmek geri dönüşü olmayan tek hamledir. Kopuk ip iki kısımdır; değişim şarttır. Yerinden çıkmış ip sağlamdır, yalnızca tutucudan sıyrılmıştır; yeniden sabitlemek yeter. Gevşemede ip yerindedir, çekiş ayarı bozulmuştur. Eğri duruş ise çoğunlukla iki yanın eşit gerilmemesinden doğar. Kilidin iç yapısı ve ayarı için <a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">ip ve kilit mekanizması</a> yazısına göz atın. Perdeyi yavaşça indirip kaldırırken iki kenarı izleyin. Bir yanın geç inmesi, orada ipin yorulduğunu gösteren <strong>erken uyarıdır</strong>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Belirtiye göre ilk karar",
+     "columns": [
+      "Belirti",
+      "Olası neden",
+      "Ne yapılmalı"
+     ],
+     "rows": [
+      [
+       "İp iki kısım, ucu sarkıyor",
+       "Kapak, kılavuz deliği veya halka kenarında aşınma",
+       "İpi değiştirin; sürtünen noktayı da kontrol edin"
+      ],
+      [
+       "İp sağlam ama yerinden çıkmış",
+       "Düğüm ya da tutucu gevşemiş",
+       "Ucu yeniden sabitleyin; değişim gerekmez"
+      ],
+      [
+       "Perde bir yana eğik toplanıyor",
+       "Gerginlik eşit değil ya da bir ip yıpranmış",
+       "Gerginliği eşitleyin; lifler kırıksa ipi değiştirin"
+      ],
+      [
+       "Kumaş delikleri yırtık",
+       "İp dokuyu kesmiş ya da dokuma yıpranmış",
+       "Yalnız ip yetmez; dokuma ya da yeni perde gerekir"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hangi Plise Perdede İpi Evde Değiştirebilirsiniz?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sistem türü, evde yapılacak işin sınırını çizer. Tek katlı ve ipli perdede güzergâh tektir; belgelenir, yeniden kurulur. Çok katlı ya da gece-gündüz modelde birden çok güzergâh vardır; tek deliği yanlış seçmek perdeyi kilitler. <a href=\"/motorlu-plise-perde/\">Motorlu sistemlerde</a> çalışma ipi kalkar, ama <em>iç iplere</em> dokunmaz. Çekme ipi onarımını kullanıcıya önermeyen üreticiler de var; ayar bilgisi çoğunlukla ürüne özgüdür. Ağırlık ile erişim güçlüğü <a href=\"/egimli-plise-perde/\">eğimli montajlarda</a> ve tavan sistemlerinde hata payını büyütür. Perdenizle gelen talimatta bu uyarıyı arayın; varsa işlemi servise bırakın.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Sisteme göre evde değişim",
+     "columns": [
+      "Sistem",
+      "Evde değişim",
+      "Gerekçe"
+     ],
+     "rows": [
+      [
+       "Tek katlı, ipli",
+       "Genellikle mümkün",
+       "Tek güzergâh var; fotoğrafla belgelenir"
+      ],
+      [
+       "Çok katlı, gece-gündüz",
+       "Servis önerilir",
+       "Birden çok güzergâh var; yanlış geçiş kilitler"
+      ],
+      [
+       "Motorlu",
+       "Servis önerilir",
+       "İç iplere erişim ve ayar markaya göre değişir"
+      ],
+      [
+       "Eğimli ya da tavan",
+       "Servis önerilir",
+       "Ağırlık ve erişim zorluğu hata payını artırır"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Gerekli Malzemeler ve Doğru İp Seçimi"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Uygun plise ipi: çıkan ipin kalınlığında ve yapısında olmalı.",
+      "Makas: ipi temiz ve düz kesmek için.",
+      "İnce kılavuz tel ya da iğne: ipi deliklerden taşımak için.",
+      "Tornavida: kapak ve tutucu vidalarını açmak için.",
+      "Bant: ip ucunu sertleştirip deliğe girişi kolaylaştırır.",
+      "Telefon: ip yolunu sökmeden önce kaydetmek için."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Seçimin ana ölçütü çaptır. Satıcı ile usta kaynaklarında plise ile petek iplerinde yaklaşık 0,8–1 mm aralığı yaygın bulunur. Tek değer mutlak değildir; çıkan ipi ölçüt alın. Fazla kalın ip kanalda ve deliklerde sürter, ince ip tutucuda kayabilir. Kopuk ipin sağlam kalan ucunu ya da karşı yandakini ölçün. Satıcıya eski ipten bir uç göstermek, yanlış kalınlığı baştan eler. Kalınlık farkı, ipin kilitte, kanalda nasıl davranacağını belirler. <strong>Ölçmeden sipariş vermeyin.</strong> Uygun ip ile küçük elemanlar için <a href=\"/plise-perde-yedek-parca/\">yedek ip ve parçalar</a> kategorisine bakabilirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plise Perde İpi Değiştirme: Adım Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Önce perdeyi sökün; montaj tipine göre değişen adımlar için <a href=\"/plise-perde-nasil-cikarilir/\">perdeyi pencereden çıkarmak</a> yazısına bakın. Sökülen perdeyi düz, temiz bir zemine serip kıvrımları açın. Eski ipi kesmeden önce yolunu telefonla çekin. Kapağa nereden girdiği, hangi deliklerden hangi sırayla geçtiği, tutucuda nasıl bağlandığı görünsün. Çizim de iş görür. Koptuğu yeri ayrıca işaretleyin; aşınma çoğu zaman orada başlamıştır. Makas, tornavida, bant, kılavuz tel ve yeni ipi elinizin altında toplayın. Belgeniz hazırsa her adım geri izlenebilir; geri kurarken tahmin yürütmezsiniz.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Perdeyi düz yüzeye serin.</strong> Geniş, temiz bir zemin seçin; kıvrımlar rahat açılsın.",
+      "<strong>İp yolunu belgeleyin.</strong> Fotoğraflayın ya da çizin. Sağlam ip, simetrik referanstır.",
+      "Kopuk ipi kapaklardan ve tutucudan çözün; bu parçayı atmayın, uzunluk ölçütü olur.",
+      "Kılavuz, kapak ya da halka aşınmışsa önce onu değiştirin; yoksa taze ip de kopar.",
+      "Yenisini fazlalıkla kesin. Ucunu bantla sertleştirin.",
+      "İpi kılavuz telle her delikten geçirin; fotoğraftaki sırayı bozmayın.",
+      "İki ucu eşit gerginlikte sabitleyin. Fazlalığı henüz kesmeyin.",
+      "Perdeyi takıp birkaç kez açıp kapatın, farkı giderin, sonra uçları kısaltın."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "İp Uzunluğunu Nasıl Belirlersiniz?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yayımlanan ölçü formülleri birbirini tutmuyor. Bir satıcı kendi düzeneği için hesap veriyor. Bir marka mağazası ise genel formülün her sistemde geçmediğini açıkça yazıyor. Sabit formül vermek bu yüzden doğru olmaz. Güvenli yol basittir: çıkan ipi ya da sağlam olanı ölçün, üstüne bol payı ekleyin. Uçları ancak perde takılıp gerginlik dengelenince kısaltın. İp kopmuşsa iki kısmı yan yana uzatıp toplam boyunu alın. Kısa kesilen ipi uzatmak olmaz; fazlalığı kısaltmak ise kolaydır. Bol pay, gerginliği ayarlarken size hareket alanı verir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tek İpi mi, İki İpi mi Değiştirmelisiniz?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kaynaklar burada ayrışıyor. Bir yedek parça satıcısı, işleme giren bütün ipleri değiştirmeyi öneriyor. Bir yerli üretici ise bunu zorunlu görmüyor. Makul olan ortası: kopan ipi mutlaka değiştirin, öteki yıpranmışsa ikisini birlikte yenileyin. Eski ile taze ip esneme ile sürtünmede farklı davranabilir; iki yan aynı çekişi tutturamaz. Çekiş farkı perdenin eğri durmasına yol açar. Lifleri kırık, tüylü ya da incelmiş ip kopmanın habercisidir. Elinizle hafifçe ovun; pürüz hissediyorsanız değiştirin. Bunu baştan yapmak, perdeyi ikinci kez sökmekten kurtarır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Hatalar"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Güzergâhı kaydetmeden söküme girişmek; geri dönüş zorlaşır.",
+      "Farklı kalınlıkta ip kullanmak; sürtünme ya da kayma başlar.",
+      "Kopan ipin ucuna ip eklemek ya da düğümlemek; düğüm delikten geçmez, çözüm geçicidir.",
+      "İki kenarı farklı gerginlikte sabitlemek; perde yamuk toplanır.",
+      "İp ucunu ısıyla sertleştirirken dokuya ve plastik profile yaklaşmak; ısıyla sertleştirme yalnız ürün talimatı belirtiyorsa uygulanır.",
+      "Aşınmış kılavuz ya da kapağı <strong>denetlemeden</strong> ip takmak."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İp Neden Hep Aynı Yerden Koparıyor?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Taze ip bir hafta sonra aynı noktada koparsa sorun ipte değildir. Sürtünme en çok kapak kenarında, kılavuz deliğinde, kıvrım deliğinde ve halka ya da makarada yoğunlaşır. Bu bölgelerde pürüz, çapak ya da çatlak varsa her ip aşınır. Aşırı gerginlik, yükü tek yerde toplayarak süreci hızlandırır. Kılavuz çentiği aşınmışsa döndürmek ya da değiştirmek gerekebilir; modelinizin talimatına bakın. Sökerken işaretlediğiniz yerde neye sürtündüğüne bakın. Bu iki nokta, kalıcı çözümü gösterir. Parmağınızla kenarları yoklayın, pürüz hissederseniz ilgili elemanı yenileyin.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Kapak kenarı: keskin ya da çatlak kenar ipi keser.",
+      "Kılavuz deliği: aşınmış delik ipi tek noktada yıpratır.",
+      "Halka ve makara: kırık ya da sıkışmış eleman sürtünmeyi artırır.",
+      "Aşırı gerginlik: ip sürekli yük altında kalır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İp Değişimi Yeterli mi? Onar mı, Yenile mi?"
+    },
+    {
+     "type": "table",
+     "caption": "Duruma göre karar",
+     "columns": [
+      "Durum",
+      "Öneri"
+     ],
+     "rows": [
+      [
+       "Yalnız ip koptu, kumaş ve profil sağlam",
+       "İp değişimi yeterli"
+      ],
+      [
+       "Kılavuz, kapak ya da halka aşınmış veya kırık",
+       "Önce o elemanı değiştirin, sonra ip takın"
+      ],
+      [
+       "Kumaş delikleri yırtık ya da yıpranmış",
+       "Yalnız ip yetmez; dokuma ya da perde yenilenmeli"
+      ],
+      [
+       "Kumaş solmuş ya da kıvrımı bozulmuş",
+       "İp değişimi bozukluğu gidermez; yeni perde düşünün"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tablodaki karar basit, teşhis ise her zaman net olmaz. Yırtık deliklerden geçen ip aynı yerde yine zarar görür; yalnız ip yetmez. Kumaşta solma ya da kıvrım bozukluğu varsa ipi değiştirmek manzarayı düzeltmez, yalnız çalışmayı onarır. Sonucu yukarıdaki tabloya göre değerlendirin. Ray ve öteki arızalar için <a href=\"/plise-perde-tamiri-nasil-yapilir/\">ray ve kumaş onarımı</a> yazısına başvurun. Garanti kapsamı ayrı bir konudur; ipe dokunmadan önce satıcıyla görüşün. Bu görüşme, işlemin kapsamı etkileyip etkilemeyeceğini netleştirir. Böyle durumlarda <u>yeni perde</u> daha mantıklı olabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çocuk Güvenliği ve Değişimden Sonra Kontrol"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>AB Komisyonu'nun 2011/477/EU kararı plise ile petek perdeleri açıkça kapsar. Metin, çocuklar için boğulma riski nedeniyle tehlikeli ilmek oluşmasını yasaklar. Değişimden sonra sarkan uçları kesin, döngü bırakmayın. Kordonları çocukların erişiminden, yatak ve beşikleri perdeden uzak tutun. İpleri birbirine bağlamayın; bükülüp ilmek oluşmasına izin vermeyin. Motor, çalışma ipini ortadan kaldırabilir; iç ipler ise riski <em>sürdürür</em>. Metin, kullanıcıya verilecek uyarılar için de çerçeve çizer. Değişimden sonra perdeyi tam açıp kapatın; uçların nereye sarktığını izleyin. Ayrıntılı kurallar için <a href=\"/cocuk-guvenligi/\">kordon güvenliği kuralları</a> sayfasına göz atın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ne Zaman Servis Çağırmalısınız?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Perde motorlu, çok katlı ya da gece-gündüz düzenektedir.",
+      "Perde tavana ya da eğimli cama monte edilmiştir.",
+      "Pencereye güvenle ulaşamıyorsunuz.",
+      "Delikler yırtılmış ya da dokuma yıpranmıştır.",
+      "Eski ip, güzergâh belgelenmeden sökülmüştür.",
+      "Garanti süresi içindesiniz; kapsam için önce satıcıyla görüşün.",
+      "İşlemin herhangi bir adımında emin değilsiniz."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perde ipi koparsa perde kullanılır mı?",
+     "answer": "Kullanılmaması doğru olur. Kopan yanın yükü sağlam ipe ve kumaş deliklerine biner; zorlanan perde yırtılabilir ya da eğilebilir. Perdeyi indirmeden önce ip yolunu fotoğraflayın, sonra değişime geçin. Acil durumda perdeyi hareket ettirmeden olduğu konumda bırakmak hasarı sınırlar."
+    },
+    {
+     "question": "Plise perde ipini kendim değiştirebilir miyim?",
+     "answer": "Tek katlı, ipli sistemlerde mümkündür; sabır ve düzenli çalışma ister. Çok katlı, motorlu, tavan ve eğimli sistemlerde servis daha güvenlidir. Başlamadan önce perdeyi sökmeyi, ip yolunu belgelemeyi ve yedek ipi hazırlamayı planlayın. Emin değilseniz üretici talimatına başvurun."
+    },
+    {
+     "question": "Kopan plise perde ipi bağlanır mı?",
+     "answer": "Bağlamak önerilmez. Düğüm kumaş deliğinden geçmez, sürtünmeyi artırır ve gerginliği bozar. İp eklemek de kalıcı olmaz; yük bağlantı noktasında toplanır ve ip yine kopar. Kalıcı çözüm, aynı yoldan geçirilen bütün bir ipin takılmasıdır."
+    },
+    {
+     "question": "Plise perde ipi kalınlığı ne olmalı?",
+     "answer": "Çıkan ipin kalınlığıyla eşleşmeli. Satıcı ve usta kaynaklarında plise ile petek iplerinde yaklaşık 0,8–1 mm aralığı yaygın görünür, fakat standart yoktur. Çok kalın ip deliklerde sürter, çok ince ip tutucuda kayabilir. Emin değilseniz ipi satıcıya gösterin."
+    },
+    {
+     "question": "İp değiştirdikten sonra perde neden eğri duruyor?",
+     "answer": "Sebep genellikle iki yanın eşit gerilmemesi ya da ip yolunda atlanan bir delik olur. Perdeyi tekrar serin, fotoğrafla karşılaştırarak yolu kontrol edin. Sonra iki ucu aynı gerginlikte sabitleyip birkaç kez açıp kapatın. Uçları ancak denge oturunca kısaltın."
+    },
+    {
+     "question": "Plise perde ipi neden hep aynı yerden kopuyor?",
+     "answer": "Aynı noktadaki aşınma, genellikle kapak kenarı, kılavuz deliği ya da halkadaki pürüzden gelir. Aşırı gerginlik de yükü tek noktaya toplar. Yeni ip takmadan önce bu elemanları parmağınızla yoklayın; çapaklı, çatlak ya da kırık olanı değiştirin, yoksa sonuç değişmez."
+    }
+   ]
+  },
+  "en": {
+   "title": "How to Replace a Pleated Blind Cord",
+   "excerpt": "Take the blind down, photograph the cord path, pass a new cord of the same thickness along the same path and fix both sides with equal tension.",
+   "meta_title": "How to Replace a Pleated Blind Cord: Step by Step",
+   "meta_description": "How to Replace a Pleated Blind Cord: document the cord path, fit a cord of the same thickness and balance the tension. Steps, mistakes and service cases.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>To replace a pleated blind cord, take the blind down, lay it flat and photograph the cord path. The new cord should match the old one in thickness; pass it along the same path and tie both sides with equal tension. A cord usually breaks from wear. If fabric and rails are sound, the whole blind need not go. Do not operate a blind with a broken cord; the load falls on the sound cord and strains the weave. First find <u>the cause of the break</u>, or the new cord wears out soon too. Wrong fixing makes the blind hang crooked; the goal is equal pull on both sides.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Check the Symptom First: Broken, Slipped Out or Slack?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Broken or slipped out? The difference decides the job. Cutting the cord <em>before the symptom is clear</em> cannot be undone. A broken cord is in two parts; replacement is a must. A cord that has slipped out is sound, only pulled from the holder; fixing it again is enough. In a slack blind the cord is in place and the pull setting is off. A crooked hang mostly comes from uneven tension. For the lock's inner structure and adjustment, see the <a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">cord and lock mechanism</a> article. Raise and lower the blind slowly while watching both edges. One side lowering late is <strong>an early warning</strong> that the cord is tiring there.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "First decision by symptom",
+     "columns": [
+      "Symptom",
+      "Likely cause",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Cord in two parts, end dangling",
+       "Wear at the cap, guide hole or ring edge",
+       "Replace the cord; also check the rubbing point"
+      ],
+      [
+       "Cord sound but out of place",
+       "Knot or holder has loosened",
+       "Fix the end again; no replacement needed"
+      ],
+      [
+       "Blind gathers to one side at a slant",
+       "Tension is uneven or one cord is worn",
+       "Equalize the tension; replace the cord if the fibers are broken"
+      ],
+      [
+       "Cord holes in the fabric are torn",
+       "The cord has cut the weave or the weave is worn",
+       "The cord alone is not enough; the weave or a new blind is needed"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "In Which Pleated Blind Can You Replace the Cord at Home?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The system type sets the limit of what can be done at home. On a single-layer corded blind the cord path is single; it is documented and rebuilt. A multi-layer or day-night model has more than one path; choosing a single wrong hole locks the blind. On <a href=\"/en/motorised-pleated-blind/\">motorized systems</a> the operating cord is gone, but the <em>inner cords</em> are not touched. Some manufacturers do not recommend pull-cord repair to the user; adjustment know-how is mostly product-specific. Weight and difficult access enlarge the margin of error on <a href=\"/en/sloped-pleated-blind/\">sloped installations</a> and ceiling systems. Look for this warning in your blind's instructions; if present, leave the job to service.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Replacement at home by system",
+     "columns": [
+      "System",
+      "Replacement at home",
+      "Reason"
+     ],
+     "rows": [
+      [
+       "Single-layer, corded",
+       "Usually possible",
+       "One cord path; it is documented with a photo"
+      ],
+      [
+       "Multi-layer, day-night",
+       "Service recommended",
+       "Several cord paths; a wrong pass locks the blind"
+      ],
+      [
+       "Motorized",
+       "Service recommended",
+       "Access to the inner cords and adjustment vary by brand"
+      ],
+      [
+       "Sloped or ceiling",
+       "Service recommended",
+       "Weight and difficult access increase the margin of error"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Materials You Need and Choosing the Right Cord"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Suitable pleated blind cord: the same thickness and structure as the removed cord.",
+      "Scissors: to cut the cord clean and straight.",
+      "Thin guide wire or needle: to carry the cord through the holes.",
+      "Screwdriver: to open the cap and holder screws.",
+      "Tape: stiffens the cord end so it enters the hole easily.",
+      "Phone: to record the cord path before disassembly."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The main criterion is diameter. In seller and technician sources, about 0.8–1 mm is common for pleated and honeycomb cords. No single value is absolute; take the removed cord as the reference. A cord that is too thick rubs in the channel and holes, and a thin one may slip in the holder. Measure the sound end of the broken cord, or the one on the opposite side. Showing the seller a piece of the old cord rules out a wrong thickness. Thickness decides how the cord behaves in the lock and channel. <strong>Do not order without measuring.</strong> For a suitable cord and small parts, see <a href=\"/en/pleated-blind-spare-parts/\">spare cords and parts</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Replacing a Pleated Blind Cord: Step by Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>First take the blind down; for the steps that vary by installation type, see the article on <a href=\"/en/how-to-remove-a-pleated-blind/\">taking the blind off the window</a>. Lay the removed blind on a flat, clean surface and open the folds. Photograph the old cord's path before cutting it. Show where it enters the cap, through which holes in which order, and how it is tied at the holder. A drawing works too. Mark where it broke as well; wear has often started there. Gather the scissors, screwdriver, tape, guide wire and new cord within reach. With your record ready, every step can be traced back; you do not guess when rebuilding.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Lay the blind on a flat surface.</strong> Pick a wide, clean floor so the folds open freely.",
+      "<strong>Document the cord path.</strong> Photograph or draw it. The sound cord is the symmetrical reference.",
+      "Untie the broken cord from the caps and the holder; do not throw this piece away, as it sets the length.",
+      "If the guide, cap or ring is worn, replace it first; otherwise the fresh cord breaks too.",
+      "Cut the new one with extra length. Stiffen the end with tape.",
+      "Pass the cord through every hole with the guide wire; keep the order in the photo.",
+      "Fix both ends with equal tension. Do not cut the excess yet.",
+      "Hang the blind, open and close it a few times, correct any difference, then shorten the ends."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "How Do You Determine the Cord Length?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Published length formulas do not agree. One seller gives a calculation for its own setup. A brand store states plainly that the general formula does not hold for every system. Giving a fixed formula would therefore be wrong. The safe way is simple: measure the removed cord or the sound one and add a generous allowance. Shorten the ends only once the blind is hung and the tension is balanced. If the cord is broken, lay the two parts side by side and take the total length. A cord cut short cannot be extended, while excess is easy to shorten. A generous allowance gives you room to move while adjusting the tension.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Replace One Cord or Both?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sources differ here. One spare-parts seller recommends replacing all the cords involved in the job. A domestic manufacturer does not see this as mandatory. The reasonable middle: always replace the cord that broke, and if the other is worn, renew both together. Old and fresh cord can behave differently in stretch and friction; the two sides cannot reach the same pull. A difference in pull makes the blind hang crooked. A cord with broken, fuzzy or thinned fibers is a sign of coming breakage. Rub it lightly with your fingers; if you feel roughness, replace it. Doing this at the start saves a second removal.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Common Mistakes"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Taking the blind apart without recording the cord path; going back gets harder.",
+      "Using a cord of a different thickness; rubbing or slipping begins.",
+      "Adding cord to the end of a broken one or knotting it; the knot will not pass through the hole, and the fix is temporary.",
+      "Fixing the two sides with different tension; the blind gathers crooked.",
+      "Bringing the cord end close to the weave or plastic rail when hardening it with heat; heat hardening is used only if the product instructions state it.",
+      "Fitting a cord without <strong>checking</strong> a worn guide or cap."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Why Does the Cord Keep Breaking in the Same Place?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If a fresh cord breaks at the same point a week later, the cord is not the problem. Friction is heaviest at the cap edge, guide hole, pleat hole, and ring or pulley. If these have roughness, burrs or cracks, every cord wears out. Excessive tension speeds this up by gathering the load in one spot. If the guide notch is worn, it may need to be turned or replaced; check your model's instructions. Look at what the cord rubbed against at the spot you marked. These two points show the lasting fix. Feel the edges with your finger; if you find roughness, renew the part.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Cap edge: a sharp or cracked edge cuts the cord.",
+      "Guide hole: a worn hole wears the cord at one point.",
+      "Ring and pulley: a broken or jammed part increases friction.",
+      "Excessive tension: the cord stays under constant load."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Is Cord Replacement Enough? Repair or Replace?"
+    },
+    {
+     "type": "table",
+     "caption": "Decision by situation",
+     "columns": [
+      "Situation",
+      "Recommendation"
+     ],
+     "rows": [
+      [
+       "Only the cord broke; fabric and rails are sound",
+       "Cord replacement is enough"
+      ],
+      [
+       "Guide, cap or ring is worn or broken",
+       "Replace that part first, then fit the cord"
+      ],
+      [
+       "Cord holes in the fabric are torn or worn",
+       "The cord alone is not enough; renew the weave or the blind"
+      ],
+      [
+       "Fabric is faded or the pleats are deformed",
+       "Replacing the cord does not fix the flaw; consider a new blind"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The decision in the table is simple, but diagnosis is not always clear. A cord passing through torn holes is damaged again in the same place; the cord alone is not enough. If the fabric is faded or the pleats are deformed, changing the cord does not fix the look, only repairs the operation. Use the table above to judge. For rail and other faults, see the article on <a href=\"/en/how-to-repair-a-pleated-blind/\">rail and fabric repair</a>. Warranty coverage is a separate matter; talk to the seller before you touch the cord. That talk shows whether the work could affect coverage. In such cases <u>a new blind</u> may make more sense.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Child Safety and the Check After Replacement"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The European Commission's decision 2011/477/EU expressly covers pleated and honeycomb blinds. The text bans the formation of dangerous loops because of the strangulation risk to children. After replacement, cut off dangling ends and leave no loop. Keep cords out of children's reach and cots and beds away from the blind. Do not tie the cords together; do not let them twist into a loop. A motor can remove the operating cord, but the inner cords <em>keep</em> the risk. The text also sets a frame for the warnings given to the user. After replacement, fully open and close the blind and watch where the ends hang. For detailed rules, see the page on <a href=\"/en/child-safety/\">cord safety rules</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Should You Call a Service?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "The blind is motorized, multi-layer or day-night.",
+      "The blind is mounted on the ceiling or a sloped window.",
+      "You cannot reach the window safely.",
+      "The holes are torn or the weave is worn.",
+      "The old cord was removed without documenting the path.",
+      "You are within the warranty period; talk to the seller first about coverage.",
+      "You are unsure at any step of the job."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Can I use a pleated blind if the cord breaks?",
+     "answer": "It is better not to. The load of the broken side falls on the sound cord and the holes in the fabric; a strained blind may tear or bend. Photograph the cord path before lowering the blind, then move to replacement. In an emergency, leaving the blind where it is, without moving it, limits the damage."
+    },
+    {
+     "question": "Can I replace the pleated blind cord myself?",
+     "answer": "On single-layer corded systems it is possible; it takes patience and orderly work. On multi-layer, motorized, ceiling and sloped systems, service is safer. Before starting, plan to take the blind down, document the cord path and have the spare cord ready. If unsure, consult the manufacturer's instructions."
+    },
+    {
+     "question": "Can a broken pleated blind cord be tied?",
+     "answer": "Tying is not recommended. A knot will not pass through the hole in the fabric, increases friction and upsets the tension. Adding cord is not lasting either; the load gathers at the join and the cord breaks again. The lasting fix is fitting a whole cord passed along the same path."
+    },
+    {
+     "question": "What thickness should the pleated blind cord be?",
+     "answer": "It should match the thickness of the removed cord. In seller and technician sources, a range of about 0.8–1 mm looks common for pleated and honeycomb cords, but there is no standard. A very thick cord rubs in the holes, and a very thin one may slip in the holder. If unsure, show the cord to the seller."
+    },
+    {
+     "question": "Why does the blind hang crooked after I replaced the cord?",
+     "answer": "The cause is usually that the two sides are not tensioned equally or that a hole was skipped on the cord path. Lay the blind out again and check the path against the photo. Then fix both ends with the same tension and open and close the blind a few times. Shorten the ends only when the balance has settled."
+    },
+    {
+     "question": "Why does the pleated blind cord keep breaking in the same place?",
+     "answer": "Wear at the same point usually comes from roughness at the cap edge, guide hole or ring. Excessive tension also gathers the load at one point. Before fitting a new cord, feel these parts with your finger; replace any that are burred, cracked or broken, or nothing changes."
+    }
+   ]
+  },
+  "de": {
+   "title": "Wie wechselt man die Plissee-Kordel?",
+   "excerpt": "Plissee abnehmen, Schnurverlauf fotografieren, eine gleich dicke neue Schnur auf demselben Weg einziehen und beide Seiten gleich stark spannen.",
+   "meta_title": "Wie wechselt man die Plissee-Kordel? Anleitung",
+   "meta_description": "Wie wechselt man die Plissee-Kordel? Schnurverlauf dokumentieren, gleich dicke Schnur einziehen, Spannung angleichen. Dazu Fehler und Servicekriterien.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Zum Wechseln der Plissee-Schnur nehmen Sie das Plissee ab, legen es flach hin und fotografieren den Schnurverlauf. Die neue Schnur muss genauso dick sein wie die alte; ziehen Sie sie auf demselben Weg ein und binden Sie beide Seiten mit gleicher Spannung fest. Eine Schnur reißt meist durch Verschleiß, nicht plötzlich. Sind Stoff und Schiene intakt, muss das Plissee nicht ersetzt werden. Bewegen Sie ein Plissee mit gerissener Schnur nicht; die Last liegt auf der heilen Schnur und belastet das Gewebe. Suchen Sie zuerst <u>die Ursache des Risses</u>; bleibt sie bestehen, verschleißt auch die neue Schnur schnell. Falsche Befestigung führt zu einem schiefen Plissee; Ziel ist gleicher Zug auf beiden Seiten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Erst das Symptom prüfen: gerissen, herausgerutscht oder locker?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gerissen oder aus der Halterung gerutscht? Die Antwort bestimmt die Arbeit. Schneiden Sie die Schnur nicht durch, <em>bevor das Symptom klar ist</em>; es ist der einzige Schritt, den man nicht zurücknehmen kann. Eine gerissene Schnur besteht aus zwei Teilen und muss ersetzt werden. Eine herausgerutschte ist heil, nur aus dem Halter gelöst; neu befestigen genügt. Bei einer lockeren Schnur sitzt sie richtig, aber der Zug ist verstellt. Ein schiefes Plissee entsteht meist durch ungleiche Spannung. Zum Innenleben der Klemme lesen Sie den Beitrag <a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">Schnur und Klemmmechanismus</a>. Beobachten Sie beim langsamen Auf und Ab beide Kanten. Senkt sich eine Seite später, ist das die <strong>frühe Warnung</strong>, dass die Schnur dort ermüdet.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Erste Entscheidung je nach Symptom",
+     "columns": [
+      "Symptom",
+      "Mögliche Ursache",
+      "Was tun"
+     ],
+     "rows": [
+      [
+       "Schnur in zwei Teilen, Ende hängt herab",
+       "Verschleiß an Abdeckung, Führungsloch oder Ringkante",
+       "Schnur wechseln; auch die Reibstelle prüfen"
+      ],
+      [
+       "Schnur heil, aber herausgerutscht",
+       "Knoten oder Halter gelöst",
+       "Ende neu befestigen; Wechsel nicht nötig"
+      ],
+      [
+       "Plissee faltet sich schief zusammen",
+       "Spannung ungleich oder eine Schnur verschlissen",
+       "Spannung angleichen; bei gebrochenen Fasern Schnur wechseln"
+      ],
+      [
+       "Löcher im Stoff eingerissen",
+       "Schnur hat das Gewebe durchgeschnitten oder es ist verschlissen",
+       "Die Schnur allein reicht nicht; Gewebe oder neues Plissee nötig"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bei welchem Plissee können Sie die Schnur zu Hause wechseln?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das System setzt die Grenze für die Arbeit zu Hause. Beim einlagigen Plissee mit Schnur gibt es einen Schnurverlauf; er wird dokumentiert und neu aufgebaut. Bei mehrlagigen Modellen oder Duo-Modellen gibt es mehrere Wege; ein falsches Loch blockiert das Plissee. Bei <a href=\"/de/motorisiertes-plissee/\">motorisierten Systemen</a> entfällt die Bedienschnur, die <em>innenliegenden Schnüre</em> bleiben. Manche Hersteller raten Kunden von der Reparatur der Zugschnur ab; die Einstellwerte sind meist produktspezifisch. Gewicht und schwieriger Zugang erhöhen bei <a href=\"/de/schraegplissee/\">Schrägfenstern</a> und Deckenmontage die Fehlerquote. Suchen Sie diesen Hinweis in der Anleitung; steht er dort, überlassen Sie die Arbeit dem Service.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Wechsel zu Hause je nach System",
+     "columns": [
+      "System",
+      "Wechsel zu Hause",
+      "Begründung"
+     ],
+     "rows": [
+      [
+       "Einlagig, mit Schnur",
+       "Meist möglich",
+       "Ein Schnurverlauf; mit Foto dokumentierbar"
+      ],
+      [
+       "Mehrlagig, Duo",
+       "Service empfohlen",
+       "Mehrere Schnurverläufe; falsches Einfädeln blockiert"
+      ],
+      [
+       "Motorisiert",
+       "Service empfohlen",
+       "Zugang zu den Innenschnüren und Einstellung je nach Marke verschieden"
+      ],
+      [
+       "Schräg oder Decke",
+       "Service empfohlen",
+       "Gewicht und schwieriger Zugang erhöhen die Fehlerquote"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Material und die richtige Schnur"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Passende Plisseeschnur: gleiche Dicke und Beschaffenheit wie die alte.",
+      "Schere: für einen sauberen, geraden Schnitt.",
+      "Dünner Einfädeldraht oder Nadel: zum Führen der Schnur durch die Löcher.",
+      "Schraubendreher: für die Schrauben von Abdeckung und Halter.",
+      "Klebeband: macht das Schnurende steif und erleichtert das Einfädeln.",
+      "Handy: zum Festhalten des Schnurverlaufs vor dem Ausbau."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das wichtigste Kriterium ist der Durchmesser. In Quellen von Händlern und Handwerkern sind bei Plissee- und Wabenschnüren etwa 0,8–1 mm üblich. Ein Einzelwert gilt nicht absolut; nehmen Sie die alte Schnur als Maß. Eine zu dicke Schnur reibt im Kanal und in den Löchern, eine zu dünne kann im Halter rutschen. Messen Sie das heil gebliebene Ende der gerissenen Schnur oder die Schnur der Gegenseite. Zeigen Sie dem Händler ein Stück der alten Schnur, vermeiden Sie die falsche Dicke gleich zu Anfang. Der Unterschied bestimmt, wie sich die Schnur in Klemme und Kanal verhält. <strong>Bestellen Sie nicht ohne Messen.</strong> Passende Schnur und Kleinteile finden Sie unter <a href=\"/de/plissee-ersatzteile/\">Ersatzschnur und Teile</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plissee-Schnur wechseln: Schritt für Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Nehmen Sie zuerst das Plissee ab; die vom Montagetyp abhängigen Schritte stehen im Beitrag <a href=\"/de/wie-man-ein-plissee-ausbaut/\">Plissee vom Fenster nehmen</a>. Legen Sie das abgenommene Plissee flach auf einen sauberen Boden und öffnen Sie die Falten. Fotografieren Sie den alten Schnurverlauf, bevor Sie ihn durchtrennen. Man muss sehen, wo er in die Abdeckung eintritt, durch welche Löcher er in welcher Reihenfolge läuft und wie er am Halter gebunden ist. Auch eine Skizze hilft. Markieren Sie die Rissstelle; dort begann der Verschleiß meist. Legen Sie Schere, Schraubendreher, Klebeband, Einfädeldraht und neue Schnur bereit. Mit fertiger Dokumentation lässt sich jeder Schritt nachvollziehen; beim Aufbau müssen Sie nicht raten.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Plissee flach ausbreiten.</strong> Wählen Sie einen breiten, sauberen Boden, damit sich die Falten frei öffnen.",
+      "<strong>Schnurverlauf dokumentieren.</strong> Fotografieren oder zeichnen Sie ihn. Die heile Schnur dient als symmetrische Referenz.",
+      "Lösen Sie die gerissene Schnur aus Abdeckungen und Halter; werfen Sie sie nicht weg, sie ist das Längenmaß.",
+      "Sind Führung, Abdeckung oder Ring verschlissen, ersetzen Sie zuerst diese; sonst reißt auch die frische Schnur.",
+      "Schneiden Sie die neue Schnur mit Zugabe zu. Machen Sie das Ende mit Klebeband steif.",
+      "Fädeln Sie die Schnur mit dem Draht durch jedes Loch; halten Sie die Reihenfolge des Fotos ein.",
+      "Befestigen Sie beide Enden mit gleicher Spannung. Schneiden Sie den Überstand noch nicht ab.",
+      "Montieren Sie das Plissee, öffnen und schließen Sie es mehrmals, gleichen Sie Unterschiede aus und kürzen Sie dann die Enden."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Wie bestimmt man die Schnurlänge?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die veröffentlichten Formeln für das Maß widersprechen sich. Ein Händler rechnet für seine eigene Konstruktion. Ein Markengeschäft schreibt dagegen offen, dass die allgemeine Formel nicht für jedes System gilt. Eine feste Formel anzugeben wäre deshalb nicht richtig. Der sichere Weg ist einfach: Messen Sie die ausgebaute oder die heile Schnur und schlagen Sie reichlich Zugabe auf. Kürzen Sie die Enden erst, wenn das Plissee hängt und die Spannung ausgeglichen ist. Ist die Schnur gerissen, legen Sie beide Teile nebeneinander und nehmen die Gesamtlänge. Eine zu kurz geschnittene Schnur lässt sich nicht verlängern, ein Überstand ist leicht gekürzt. Die Zugabe gibt Ihnen beim Einstellen der Spannung Spielraum.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Eine oder beide Schnüre wechseln?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hier gehen die Quellen auseinander. Ein Ersatzteilhändler empfiehlt, alle beteiligten Schnüre zu wechseln. Ein inländischer Hersteller hält das nicht für zwingend. Vernünftig ist die Mitte: Tauschen Sie die gerissene Schnur immer, ist die andere verschlissen, erneuern Sie beide gemeinsam. Alte und frische Schnur können sich bei Dehnung und Reibung unterschiedlich verhalten; beide Seiten erreichen dann keinen gleichen Zug. Ein Zugunterschied lässt das Plissee schief hängen. Eine Schnur mit gebrochenen Fasern, Flusen oder dünnen Stellen kündigt den Riss an. Reiben Sie leicht mit der Hand darüber; spüren Sie Rauheit, wechseln Sie. Das erspart, das Plissee ein zweites Mal auszubauen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fehler"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Mit dem Ausbau beginnen, ohne den Verlauf festzuhalten; der Rückweg wird schwierig.",
+      "Eine Schnur anderer Dicke verwenden; es kommt zu Reibung oder Rutschen.",
+      "An das gerissene Ende eine Schnur anknoten oder anfügen; der Knoten passt nicht durch das Loch, die Lösung ist nur vorübergehend.",
+      "Beide Seiten mit unterschiedlicher Spannung befestigen; das Plissee faltet sich schief zusammen.",
+      "Das Schnurende mit Hitze verfestigen und dabei Gewebe und Kunststoffschiene zu nah kommen; Hitze nur anwenden, wenn die Produktanleitung sie vorsieht.",
+      "Eine Schnur einziehen, ohne verschlissene Führung oder Abdeckung zu <strong>prüfen</strong>."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Warum reißt die Schnur immer an derselben Stelle?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Reißt die frische Schnur nach einer Woche an derselben Stelle, liegt das Problem nicht an der Schnur. Reibung sammelt sich meist an der Abdeckungskante, im Führungsloch, im Faltenloch und an Ring oder Rolle. Gibt es dort Rauheit, Grat oder Risse, verschleißt jede Schnur. Zu hohe Spannung beschleunigt das, weil die Last an einer Stelle konzentriert wird. Ist die Führungskerbe verschlissen, muss sie gedreht oder ersetzt werden; lesen Sie dazu die Anleitung Ihres Modells. Sehen Sie nach, woran die Schnur an der markierten Stelle gerieben hat. Beide Punkte zeigen die dauerhafte Lösung. Fahren Sie mit dem Finger über die Kanten und erneuern Sie das betroffene Teil, wenn Sie Rauheit spüren.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Abdeckungskante: Eine scharfe oder rissige Kante schneidet die Schnur durch.",
+      "Führungsloch: Ein ausgeschlagenes Loch nutzt die Schnur an einer Stelle ab.",
+      "Ring und Rolle: Ein gebrochenes oder klemmendes Teil erhöht die Reibung.",
+      "Zu hohe Spannung: Die Schnur steht ständig unter Last."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Genügt der Schnurwechsel? Reparieren oder ersetzen?"
+    },
+    {
+     "type": "table",
+     "caption": "Entscheidung je nach Zustand",
+     "columns": [
+      "Zustand",
+      "Empfehlung"
+     ],
+     "rows": [
+      [
+       "Nur die Schnur gerissen, Stoff und Schiene heil",
+       "Schnurwechsel genügt"
+      ],
+      [
+       "Führung, Abdeckung oder Ring verschlissen oder gebrochen",
+       "Erst dieses Teil ersetzen, dann die Schnur einziehen"
+      ],
+      [
+       "Löcher im Stoff eingerissen oder verschlissen",
+       "Die Schnur allein reicht nicht; Gewebe oder Plissee erneuern"
+      ],
+      [
+       "Stoff verblasst oder Falten verformt",
+       "Der Schnurwechsel behebt den Mangel nicht; denken Sie an ein neues Plissee"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Entscheidung der Tabelle ist einfach, die Diagnose nicht immer eindeutig. Die Schnur durch eingerissene Löcher wird an derselben Stelle wieder beschädigt; die Schnur allein reicht nicht. Bei verblasstem Stoff oder verformten Falten verbessert ein Schnurwechsel nur die Funktion, nicht das Aussehen. Bewerten Sie das Ergebnis anhand der obigen Tabelle. Für Schiene und andere Defekte lesen Sie <a href=\"/de/wie-repariert-man-ein-plissee/\">Schiene und Stoff reparieren</a>. Die Garantie ist ein eigenes Thema; sprechen Sie mit dem Händler, bevor Sie die Schnur anfassen. So klärt sich, ob der Eingriff die Garantie beeinflusst. In solchen Fällen kann ein <u>neues Plissee</u> sinnvoller sein.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kindersicherheit und Kontrolle nach dem Wechsel"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Beschluss 2011/477/EU der EU-Kommission erfasst Plissees und Wabenplissees ausdrücklich. Der Text verbietet gefährliche Schlaufen wegen der Strangulationsgefahr für Kinder. Kürzen Sie nach dem Wechsel herabhängende Enden und lassen Sie keine Schlaufen. Halten Sie Schnüre außer Reichweite von Kindern, Betten und Wiegen vom Plissee fern. Binden Sie die Schnüre nicht zusammen; lassen Sie nicht zu, dass sie sich zu Schlaufen verdrehen. Ein Motor kann die Bedienschnur ersetzen, die innenliegenden Schnüre <em>bleiben</em> ein Risiko. Der Text legt auch einen Rahmen für Warnhinweise an Nutzer fest. Öffnen und schließen Sie das Plissee nach dem Wechsel ganz und beobachten Sie, wohin die Enden hängen. Ausführliche Regeln stehen unter <a href=\"/de/kindersicherheit/\">Regeln zur Schnursicherheit</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann sollten Sie den Service rufen?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Das Plissee ist motorisiert, mehrlagig oder ein Duo-Modell.",
+      "Das Plissee sitzt an der Decke oder einem schrägen Fenster.",
+      "Sie erreichen das Fenster nicht sicher.",
+      "Die Löcher sind eingerissen oder das Gewebe ist verschlissen.",
+      "Die alte Schnur wurde ohne Dokumentation des Verlaufs entfernt.",
+      "Die Garantiezeit läuft noch; klären Sie den Umfang zuerst mit dem Händler.",
+      "Sie sind bei irgendeinem Schritt unsicher."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kann ich ein Plissee mit gerissener Schnur weiter benutzen?",
+     "answer": "Besser nicht. Die Last der gerissenen Seite geht auf die heile Schnur und die Löcher im Stoff; das beanspruchte Plissee kann einreißen oder sich verziehen. Fotografieren Sie den Schnurverlauf, bevor Sie das Plissee herunternehmen, und wechseln Sie dann die Schnur. Im Notfall begrenzt es den Schaden, das Plissee unbewegt in seiner Position zu lassen."
+    },
+    {
+     "question": "Kann ich die Plissee-Schnur selbst wechseln?",
+     "answer": "Bei einlagigen Systemen mit Schnur ist das möglich; es verlangt Geduld und ordentliches Arbeiten. Bei mehrlagigen, motorisierten, Decken- und Schrägsystemen ist der Service sicherer. Planen Sie vorab, das Plissee auszubauen, den Verlauf zu dokumentieren und Ersatzschnur bereitzulegen. Sind Sie unsicher, halten Sie sich an die Herstelleranleitung."
+    },
+    {
+     "question": "Kann man eine gerissene Plissee-Schnur verknoten?",
+     "answer": "Das wird nicht empfohlen. Ein Knoten passt nicht durch das Loch im Stoff, erhöht die Reibung und stört die Spannung. Auch Anknüpfen hält nicht; die Last sammelt sich an der Verbindung, und die Schnur reißt wieder. Dauerhaft hilft nur eine ganze Schnur, die auf demselben Weg eingezogen wird."
+    },
+    {
+     "question": "Wie dick sollte die Plissee-Schnur sein?",
+     "answer": "Sie muss zur alten Schnur passen. In Quellen von Händlern und Handwerkern erscheinen für Plissee- und Wabenschnüre etwa 0,8–1 mm als üblich, einen Standard gibt es aber nicht. Eine sehr dicke Schnur reibt in den Löchern, eine sehr dünne kann im Halter rutschen. Sind Sie unsicher, zeigen Sie dem Händler die Schnur."
+    },
+    {
+     "question": "Warum hängt das Plissee nach dem Schnurwechsel schief?",
+     "answer": "Meist ist die Spannung beider Seiten ungleich oder ein Loch im Schnurverlauf wurde übersprungen. Legen Sie das Plissee wieder aus und prüfen Sie den Verlauf anhand des Fotos. Befestigen Sie dann beide Enden mit gleicher Spannung und öffnen und schließen Sie das Plissee mehrmals. Kürzen Sie die Enden erst, wenn der Ausgleich stimmt."
+    },
+    {
+     "question": "Warum reißt die Plissee-Schnur immer an derselben Stelle?",
+     "answer": "Verschleiß an einer Stelle kommt meist von Rauheit an Abdeckungskante, Führungsloch oder Ring. Zu hohe Spannung konzentriert die Last ebenfalls auf einen Punkt. Prüfen Sie diese Teile vor einer neuen Schnur mit dem Finger; ersetzen Sie, was Grate, Risse oder Brüche zeigt, sonst bleibt das Ergebnis dasselbe."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Comment remplacer le cordon d'un store plissé ?",
+   "excerpt": "Déposez le store, photographiez le cheminement du cordon, passez un cordon de même épaisseur par le même chemin et fixez les deux côtés à tension égale.",
+   "meta_title": "Comment remplacer le cordon d'un store plissé ? Étapes",
+   "meta_description": "Comment remplacer le cordon d'un store plissé ? Documentez le cheminement, posez un cordon de même épaisseur et égalisez la tension des deux côtés.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Pour remplacer le cordon d'un store plissé, déposez le store, posez-le à plat et photographiez le cheminement du cordon. Le nouveau cordon aura la même épaisseur que l'ancien ; passez-le par le même chemin et fixez les deux côtés à tension égale. Le cordon cède le plus souvent par usure, non brusquement. Tissu et rail sains : inutile de jeter le store. Ne manœuvrez pas un store au cordon rompu : la charge passe sur le cordon intact et le tissu. Cherchez d'abord <u>la cause de la rupture</u> ; si on l'ignore, le nouveau cordon s'use vite aussi. Une fixation fautive incline le store : visez une traction égale des deux côtés.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Observez d'abord le symptôme : cordon rompu, sorti ou lâche ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Rompu ou sorti de son logement ? La distinction détermine le travail. <em>Avant d'avoir identifié le symptôme</em>, couper le cordon est le seul geste irréversible. Un cordon rompu est en deux morceaux : il faut le remplacer. Un cordon sorti est intact, dégagé de l'arrêt : on le refixe. Un cordon lâche reste en place ; c'est le réglage de traction qui est faussé. Une inclinaison vient surtout d'une tension inégale. Pour la structure interne du verrou et son réglage, voyez <a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">le cordon et le mécanisme de blocage</a>. Abaissez et relevez lentement le store en observant les bords. Un côté qui descend tard est <strong>un signe précoce</strong> de fatigue du cordon.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Première décision selon le symptôme",
+     "columns": [
+      "Symptôme",
+      "Cause probable",
+      "Que faire"
+     ],
+     "rows": [
+      [
+       "Cordon en deux morceaux, bout qui pend",
+       "Usure au bord du capuchon, du trou de guidage ou de l'anneau",
+       "Remplacez le cordon ; vérifiez aussi le point de frottement"
+      ],
+      [
+       "Cordon intact mais sorti",
+       "Nœud ou arrêt desserré",
+       "Refixez le bout ; pas de remplacement nécessaire"
+      ],
+      [
+       "Le store se replie de travers",
+       "Tension inégale ou un cordon usé",
+       "Égalisez la tension ; remplacez le cordon si les fibres sont cassées"
+      ],
+      [
+       "Trous du tissu déchirés",
+       "Le cordon a coupé le tissu ou le tissu est usé",
+       "Le cordon seul ne suffit pas ; tissu ou nouveau store nécessaire"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sur quel store plissé peut-on changer le cordon soi-même ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le type de système fixe la limite du travail à domicile. Sur un store à un pli, le cheminement est unique : on le documente puis on le reconstitue. Sur un modèle à plusieurs plis ou jour et nuit, il existe plusieurs cheminements ; se tromper de trou bloque le store. <a href=\"/fr/store-plisse-motorise/\">Les systèmes motorisés</a> suppriment le cordon de manœuvre, mais pas les <em>cordons internes</em>. Certains fabricants déconseillent à l'utilisateur de réparer le cordon ; le réglage est souvent propre au produit. Sur <a href=\"/fr/store-plisse-incline/\">les poses inclinées</a> et au plafond, poids et accès accroissent le risque d'erreur. Cherchez cet avertissement dans la notice ; s'il y figure, confiez le travail au service après-vente.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Remplacement à domicile selon le système",
+     "columns": [
+      "Système",
+      "Remplacement à domicile",
+      "Raison"
+     ],
+     "rows": [
+      [
+       "Un pli, à cordon",
+       "Généralement possible",
+       "Un seul cheminement ; documenté par photo"
+      ],
+      [
+       "Plusieurs plis, jour et nuit",
+       "Service recommandé",
+       "Plusieurs cheminements ; un mauvais passage bloque"
+      ],
+      [
+       "Motorisé",
+       "Service recommandé",
+       "L'accès aux cordons internes et le réglage varient selon la marque"
+      ],
+      [
+       "Incliné ou de plafond",
+       "Service recommandé",
+       "Poids et difficulté d'accès augmentent le risque d'erreur"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Matériel nécessaire et choix du bon cordon"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Un cordon plissé adapté : même épaisseur et même structure que l'ancien.",
+      "Des ciseaux : pour couper le cordon net et droit.",
+      "Un fil guide fin ou une aiguille : pour faire passer le cordon dans les trous.",
+      "Un tournevis : pour ouvrir les capuchons et les vis d'arrêt.",
+      "Du ruban adhésif : il raidit le bout du cordon et facilite son entrée dans le trou.",
+      "Le téléphone : pour enregistrer le cheminement avant la dépose."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le critère principal est le diamètre. Dans les sources de vendeurs et d'artisans, une plage d'environ 0,8 à 1 mm est courante pour les cordons plissés et alvéolés. Aucune valeur n'est absolue ; prenez l'ancien cordon pour référence. Un cordon trop épais frotte dans le canal et les trous, un cordon trop fin peut glisser dans l'arrêt. Mesurez le bout intact du cordon rompu ou celui du côté opposé. Montrer un morceau de l'ancien cordon au vendeur écarte d'emblée une mauvaise épaisseur. La différence d'épaisseur décide du comportement du cordon dans le verrou et le canal. <strong>Ne commandez pas sans mesurer.</strong> Pour le cordon et les petites pièces, voyez la catégorie <a href=\"/fr/pieces-detachees-pour-stores-plisses/\">cordons et pièces de rechange</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Remplacer le cordon d'un store plissé : pas à pas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Déposez d'abord le store ; les étapes, qui varient selon le type de pose, sont dans <a href=\"/fr/comment-retirer-un-store-plisse/\">retirer le store de la fenêtre</a>. Étalez le store sur un sol plat et propre et dépliez les plis. Avant de couper l'ancien cordon, filmez son chemin avec le téléphone. On doit y voir son entrée dans le capuchon, les trous et l'ordre de passage, l'attache à l'arrêt. Un dessin convient aussi. Repérez l'endroit de la rupture : l'usure y commence souvent. Rassemblez à portée de main ciseaux, tournevis, ruban, fil guide et nouveau cordon. Avec ce dossier, chaque étape se refait à l'envers, sans supposition.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Étalez le store à plat.</strong> Choisissez un sol large et propre ; les plis doivent s'ouvrir facilement.",
+      "<strong>Documentez le cheminement.</strong> Photographiez-le ou dessinez-le. Le cordon intact sert de référence symétrique.",
+      "Détachez le cordon rompu des capuchons et de l'arrêt ; ne jetez pas cette pièce, elle donne la longueur.",
+      "Si le guide, le capuchon ou l'anneau est usé, remplacez-le d'abord ; sinon le cordon neuf se rompt aussi.",
+      "Coupez le neuf avec une marge. Raidissez le bout avec du ruban.",
+      "Passez le cordon dans chaque trou avec le fil guide, sans changer l'ordre de la photo.",
+      "Fixez les deux bouts à tension égale. Ne coupez pas encore l'excédent.",
+      "Reposez le store, manœuvrez-le plusieurs fois, corrigez l'écart, puis raccourcissez les bouts."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Comment déterminer la longueur du cordon ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les formules publiées de longueur ne concordent pas. Un vendeur donne un calcul pour son propre dispositif. Une boutique de marque écrit que la formule générale ne vaut pas pour tous les systèmes. Une formule fixe serait donc inexacte. La voie sûre est simple : mesurez l'ancien cordon ou le cordon intact et ajoutez une bonne marge. Ne raccourcissez les bouts qu'une fois le store posé et la tension équilibrée. Si le cordon est rompu, alignez les deux morceaux et prenez la longueur totale. Un cordon coupé trop court ne se rallonge pas, alors que l'excédent se raccourcit aisément. Une marge généreuse laisse de la latitude pour régler la tension.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Faut-il changer un cordon ou les deux ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les sources divergent ici. Un vendeur de pièces conseille de remplacer tous les cordons du dispositif. Un fabricant local n'y voit pas une obligation. La voie raisonnable est médiane : remplacez absolument le cordon rompu, et si l'autre est usé, changez les deux ensemble. Un ancien cordon et un neuf s'étirent et frottent différemment, et les deux côtés n'ont pas la même traction. Cette différence incline le store. Un cordon aux fibres cassées, pelucheux ou aminci annonce la rupture. Frottez-le doucement ; si vous sentez une aspérité, remplacez-le. Le faire dès le départ évite de déposer le store une seconde fois.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Erreurs fréquentes"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Commencer la dépose sans noter le cheminement ; le retour devient difficile.",
+      "Utiliser un cordon d'une autre épaisseur ; frottement ou glissement.",
+      "Rallonger ou nouer le cordon rompu ; le nœud ne passe pas le trou, la solution reste provisoire.",
+      "Fixer les deux côtés à des tensions différentes ; le store se replie de travers.",
+      "Durcir le bout du cordon à la chaleur près du tissu ou du profil plastique ; on ne le fait que si la notice l'indique.",
+      "Poser un cordon sans <strong>contrôler</strong> le guide ou le capuchon usé."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pourquoi le cordon casse-t-il toujours au même endroit ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un cordon neuf qui casse une semaine plus tard au même point n'est pas en cause. Le frottement se concentre surtout au bord du capuchon, au trou de guidage, au trou de pli, à l'anneau ou à la poulie. Une aspérité, une bavure ou une fissure use chaque cordon. Une tension excessive concentre la charge et accélère l'usure. Une encoche de guide usée peut exiger de tourner ou remplacer la pièce ; voyez la notice. Regardez à l'endroit marqué lors de la dépose ce contre quoi le cordon frottait. Ces deux points désignent la solution durable. Tâtez les bords du doigt ; une aspérité impose de remplacer la pièce.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Bord du capuchon : un bord vif ou fissuré coupe le cordon.",
+      "Trou de guidage : un trou usé abîme le cordon en un seul point.",
+      "Anneau et poulie : une pièce cassée ou bloquée augmente le frottement.",
+      "Tension excessive : le cordon reste sous charge en permanence."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Le remplacement du cordon suffit-il ? Réparer ou renouveler ?"
+    },
+    {
+     "type": "table",
+     "caption": "Décision selon le cas",
+     "columns": [
+      "Cas",
+      "Conseil"
+     ],
+     "rows": [
+      [
+       "Seul le cordon est rompu ; tissu et rail sains",
+       "Le remplacement du cordon suffit"
+      ],
+      [
+       "Guide, capuchon ou anneau usé ou cassé",
+       "Remplacez d'abord cette pièce, puis posez le cordon"
+      ],
+      [
+       "Trous du tissu déchirés ou usés",
+       "Le cordon seul ne suffit pas ; il faut renouveler le tissu ou le store"
+      ],
+      [
+       "Tissu décoloré ou pli déformé",
+       "Le cordon ne corrige pas ce défaut ; envisagez un nouveau store"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le tableau est simple, mais le diagnostic ne l'est pas toujours. Un cordon qui traverse des trous déchirés s'abîme au même endroit ; le cordon seul ne suffit pas. Si le tissu a décoloré ou si le pli est déformé, changer le cordon n'améliore pas l'aspect, il répare seulement le fonctionnement. Jugez le résultat d'après le tableau ci-dessus. Pour le rail et les autres pannes, voyez <a href=\"/fr/comment-reparer-un-store-plisse/\">la réparation du rail et du tissu</a>. La garantie est un autre sujet ; parlez-en au vendeur avant de toucher au cordon. Cet échange précise si l'intervention change la couverture. Dans ces cas, <u>un nouveau store</u> peut être plus judicieux.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sécurité des enfants et contrôle après remplacement"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La décision 2011/477/UE de la Commission européenne couvre expressément les stores plissés et alvéolés. Le texte interdit la formation de boucles dangereuses, en raison du risque d'étranglement pour les enfants. Coupez les bouts qui pendent et ne laissez aucune boucle. Gardez les cordons hors de portée des enfants, lits et berceaux loin du store. Ne nouez pas les cordons entre eux ; évitez qu'ils se vrillent en boucle. Un moteur peut supprimer le cordon de manœuvre ; les cordons internes <em>maintiennent</em> le risque. Le texte encadre aussi les avertissements destinés à l'utilisateur. Ouvrez et fermez entièrement le store ; observez où pendent les bouts. Pour les règles détaillées, voyez <a href=\"/fr/securite-des-enfants/\">les règles de sécurité des cordons</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand appeler le service après-vente ?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Le store est motorisé, à plusieurs plis ou jour et nuit.",
+      "Le store est fixé au plafond ou sur une vitre inclinée.",
+      "Vous ne pouvez pas atteindre la fenêtre en sécurité.",
+      "Les trous sont déchirés ou le tissu est usé.",
+      "L'ancien cordon a été retiré sans documenter le cheminement.",
+      "Vous êtes sous garantie : parlez-en d'abord au vendeur pour la couverture.",
+      "Vous avez un doute à n'importe quelle étape."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Peut-on utiliser un store plissé dont le cordon est rompu ?",
+     "answer": "Mieux vaut s'en abstenir. La charge du côté rompu passe sur le cordon intact et sur les trous du tissu ; le store sollicité peut se déchirer ou s'incliner. Photographiez le cheminement avant de descendre le store, puis procédez au remplacement. En cas d'urgence, laisser le store immobile où il se trouve limite les dégâts."
+    },
+    {
+     "question": "Puis-je remplacer moi-même le cordon d'un store plissé ?",
+     "answer": "C'est possible sur les systèmes à un pli et à cordon ; cela demande de la patience et de la méthode. Sur les systèmes à plusieurs plis, motorisés, de plafond et inclinés, le service après-vente est plus sûr. Avant de commencer, prévoyez de déposer le store, de documenter le cheminement et de préparer le cordon de rechange. En cas de doute, suivez la notice du fabricant."
+    },
+    {
+     "question": "Peut-on nouer un cordon de store plissé rompu ?",
+     "answer": "Ce n'est pas recommandé. Le nœud ne passe pas dans le trou du tissu, augmente le frottement et fausse la tension. Rallonger le cordon n'est pas durable non plus : la charge se concentre sur le point de liaison et le cordon casse de nouveau. La solution durable est de poser un cordon entier, passé par le même chemin."
+    },
+    {
+     "question": "Quelle épaisseur de cordon pour un store plissé ?",
+     "answer": "Elle doit correspondre à celle de l'ancien cordon. Les sources de vendeurs et d'artisans donnent couramment une plage d'environ 0,8 à 1 mm pour les cordons plissés et alvéolés, mais il n'existe pas de norme. Un cordon trop épais frotte dans les trous, un cordon trop fin peut glisser dans l'arrêt. En cas de doute, montrez le cordon au vendeur."
+    },
+    {
+     "question": "Pourquoi le store est-il de travers après le remplacement du cordon ?",
+     "answer": "La cause est le plus souvent une tension inégale des deux côtés, ou un trou sauté dans le cheminement. Étalez de nouveau le store et vérifiez le chemin en le comparant à la photo. Fixez ensuite les deux bouts à tension égale et manœuvrez le store plusieurs fois. Ne raccourcissez les bouts qu'une fois l'équilibre trouvé."
+    },
+    {
+     "question": "Pourquoi le cordon du store plissé casse-t-il toujours au même endroit ?",
+     "answer": "L'usure au même point vient généralement d'une aspérité au bord du capuchon, au trou de guidage ou à l'anneau. Une tension excessive concentre aussi la charge en un seul point. Avant de poser un nouveau cordon, tâtez ces pièces du doigt ; remplacez celle qui est ébréchée, fissurée ou cassée, sinon le résultat ne change pas."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Hoe vervang je het koord van een plisségordijn?",
+   "excerpt": "Haal het gordijn weg, fotografeer het koordverloop, voer een koord van dezelfde dikte langs dezelfde route en zet beide kanten met gelijke spanning vast.",
+   "meta_title": "Hoe vervang je het koord van een plisségordijn? Stappen",
+   "meta_description": "Hoe vervang je het koord van een plisségordijn? Leg het koordverloop vast, voer een even dik koord in en span beide kanten gelijk. Met fouten.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Haal het gordijn weg, leg het plat neer en fotografeer het koordverloop. Het nieuwe koord moet even dun zijn als het oude; voer het langs dezelfde route en bind beide kanten met gelijke spanning vast. Een koord breekt meestal niet plotseling maar door slijtage. Zijn stof en profiel in orde, dan hoeft u niet het hele gordijn weg te gooien. Open en sluit een gordijn met gebroken koord niet: de last komt op het intacte koord en belast het weefsel. Zoek eerst <u>de oorzaak van de breuk</u>; anders slijt ook het nieuwe koord snel. Verkeerd vastzetten geeft een scheef gordijn; het doel is gelijke trek aan beide kanten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kijk eerst naar het verschijnsel: gebroken, losgeschoten of slap?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is het koord gebroken of losgeschoten? Het verschil bepaalt de klus. <em>Zolang het verschijnsel niet vaststaat</em>, is doorsnijden de enige stap die niet terug kan. Een gebroken koord bestaat uit twee delen; vervangen is nodig. Een losgeschoten koord is heel en alleen uit de houder geschoten; opnieuw vastzetten volstaat. Bij slap hangen zit het koord goed, maar is de trek verstoord. Een scheve stand komt meestal doordat beide kanten niet even strak staan. Over de binnenkant van de blokkering leest u in <a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">koord en vergrendeling</a>. Kijk bij langzaam zakken en optrekken naar beide randen. Zakt één kant later, dan is dat een <strong>vroege waarschuwing</strong> dat het koord daar vermoeid raakt.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Eerste keuze per verschijnsel",
+     "columns": [
+      "Verschijnsel",
+      "Mogelijke oorzaak",
+      "Wat u doet"
+     ],
+     "rows": [
+      [
+       "Koord in twee delen, uiteinde hangt los",
+       "Slijtage aan de kap, geleideopening of ringrand",
+       "Vervang het koord en controleer ook de wrijvingsplek"
+      ],
+      [
+       "Koord heel maar losgeschoten",
+       "Knoop of houder is losgeraakt",
+       "Zet het uiteinde opnieuw vast; vervangen is niet nodig"
+      ],
+      [
+       "Gordijn vouwt scheef op",
+       "Spanning ongelijk of één koord versleten",
+       "Maak de spanning gelijk; zijn de vezels gebroken, vervang het koord"
+      ],
+      [
+       "Gaten in de stof gescheurd",
+       "Koord sneed door het weefsel of het weefsel is versleten",
+       "Alleen een koord volstaat niet; weefsel of nieuw gordijn nodig"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bij welk plisségordijn vervangt u het koord thuis?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het type systeem bepaalt hoever u thuis komt. Bij een enkellaags gordijn met koord is er één route; die legt u vast en bouwt u opnieuw op. Een meerlaags of dag-en-nachtmodel heeft meer routes; één verkeerde opening kan het gordijn blokkeren. <a href=\"/nl/gemotoriseerd-plissegordijn/\">Bij gemotoriseerde systemen</a> vervalt het bedieningskoord, maar de <em>binnenkoorden</em> blijven. Sommige fabrikanten raden herstel van het bedieningskoord door gebruikers af; de afstelling is vaak productspecifiek. Gewicht en bereikbaarheid vergroten de foutkans bij <a href=\"/nl/schuinplissegordijn/\">schuine montage</a> en plafondsystemen. Zoek die waarschuwing in de instructie bij uw gordijn; staat ze er, laat de klus dan aan de service.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Vervanging thuis per systeem",
+     "columns": [
+      "Systeem",
+      "Thuis vervangen",
+      "Reden"
+     ],
+     "rows": [
+      [
+       "Enkellaags, met koord",
+       "Meestal mogelijk",
+       "Eén route; vastleggen met foto"
+      ],
+      [
+       "Meerlaags, dag-en-nacht",
+       "Service aanbevolen",
+       "Meerdere routes; een verkeerde doorvoer blokkeert"
+      ],
+      [
+       "Gemotoriseerd",
+       "Service aanbevolen",
+       "Toegang tot binnenkoorden en afstelling verschilt per merk"
+      ],
+      [
+       "Schuin of plafond",
+       "Service aanbevolen",
+       "Gewicht en bereikbaarheid vergroten de foutkans"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Benodigdheden en de juiste koordkeuze"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Geschikt plissékoord: even dik en van dezelfde opbouw als het oude.",
+      "Schaar: om het koord schoon en recht af te knippen.",
+      "Dunne geleidedraad of naald: om het koord door de openingen te voeren.",
+      "Schroevendraaier: voor de schroeven van kap en houder.",
+      "Tape: maakt het koorduiteinde stijf, zodat het makkelijker door de opening gaat.",
+      "Telefoon: om het koordverloop vast te leggen vóór het losmaken."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De doorsnede is de belangrijkste maat. In bronnen van verkopers en vakmensen komt bij plissé- en honingraatkoord vaak een dikte van ongeveer 0,8–1 mm voor. Eén waarde is niet absoluut; neem het oude koord als maat. Een te dik koord schuurt in het kanaal en de openingen, een te dun koord kan in de houder slippen. Meet het intacte uiteinde van het gebroken koord of het koord aan de overkant. Het oude koord aan de verkoper laten zien sluit een verkeerde dikte vooraf uit. Het verschil in dikte bepaalt hoe het koord zich in slot en kanaal gedraagt. <strong>Bestel niet zonder te meten.</strong> Voor geschikt koord en kleine onderdelen kijkt u bij <a href=\"/nl/onderdelen-voor-plisse-gordijnen/\">reservekoord en onderdelen</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plisségordijn koord vervangen: stap voor stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Haal eerst het gordijn weg; de stappen verschillen per montagetype, zie <a href=\"/nl/hoe-verwijder-je-een-plissegordijn/\">het gordijn van het raam halen</a>. Leg het losse gordijn op een vlakke, schone ondergrond en open de plooien. Fotografeer het oude koord vóór u het doorknipt. Laat zien waar het de kap in gaat, door welke openingen het in welke volgorde loopt en hoe het in de houder is vastgemaakt. Een tekening werkt ook. Markeer ook waar het brak; daar begon de slijtage vaak. Leg schaar, schroevendraaier, tape, geleidedraad en nieuw koord binnen handbereik. Met een klaar overzicht kunt u elke stap terugvolgen en hoeft u bij het opbouwen niet te raden.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Leg het gordijn plat neer.</strong> Kies een brede, schone ondergrond zodat de plooien goed openen.",
+      "<strong>Leg het koordverloop vast.</strong> Fotografeer of teken het. Het intacte koord is de symmetrische referentie.",
+      "Maak het gebroken koord los van kappen en houder; gooi dit stuk niet weg, het geeft de lengte aan.",
+      "Is een geleider, kap of ring versleten, vervang die dan eerst; anders breekt ook het nieuwe koord.",
+      "Knip het nieuwe koord ruim af. Maak het uiteinde stijf met tape.",
+      "Voer het koord met de geleidedraad door elke opening; houd de volgorde van de foto aan.",
+      "Zet beide uiteinden met gelijke spanning vast. Knip het overschot nog niet af.",
+      "Hang het gordijn op, open en sluit het enkele keren, corrigeer het verschil en kort dan de uiteinden in."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Hoe bepaalt u de koordlengte?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gepubliceerde formules komen niet overeen. Eén verkoper rekent voor zijn eigen constructie. Een winkel van een merk schrijft uitdrukkelijk dat de algemene formule niet bij elk systeem past. Een vaste formule geven zou dus onjuist zijn. De veilige weg is simpel: meet het oude of het intacte koord en tel er ruim wat bij. Kort de uiteinden pas in als het gordijn hangt en de spanning in balans is. Is het koord gebroken, leg dan beide delen naast elkaar en neem de totale lengte. Een te kort afgeknipt koord rekt u niet op; overschot inkorten is makkelijk. Die ruime marge geeft u speelruimte bij het afstellen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vervangt u één koord of twee?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hier lopen de bronnen uiteen. Een verkoper van reserveonderdelen raadt aan alle koorden in de constructie te vervangen. Een binnenlandse fabrikant ziet dat niet als verplicht. Redelijk is de middenweg: vervang het gebroken koord altijd en doe beide als het andere versleten is. Oud en nieuw koord kunnen anders rekken en wrijven; dan krijgen beide kanten niet dezelfde trek. Een verschil in trek geeft een scheef gordijn. Gebroken, pluizig of dun geworden vezels kondigen een breuk aan. Wrijf er licht met uw vingers over; voelt u oneffenheid, vervang het dan. Dat nu doen bespaart u het gordijn een tweede keer weghalen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgemaakte fouten"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Beginnen met losmaken zonder het koordverloop vast te leggen; terugkeren wordt moeilijk.",
+      "Koord van een andere dikte gebruiken; wrijving of slippen is het gevolg.",
+      "Aan het gebroken koord een stuk vastmaken of knopen; de knoop gaat niet door de opening en de oplossing is tijdelijk.",
+      "De twee kanten met ongelijke spanning vastzetten; het gordijn vouwt scheef op.",
+      "Het koorduiteinde met hitte stijf maken en daarbij dicht bij stof en plastic profiel komen; hitte gebruikt u alleen als de productinstructie het noemt.",
+      "Een versleten geleider of kap <strong>niet controleren</strong> voordat u koord aanbrengt."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waarom breekt het koord steeds op dezelfde plek?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Breekt een nieuw koord na een week op dezelfde plek, dan ligt het niet aan het koord. Wrijving zit vooral bij de kaprand, de geleideopening, de plooiopening en de ring of katrol. Is daar een braam, bult of scheur, dan slijt elk koord. Te veel spanning versnelt dat door de last op één plek te leggen. Is de geleidegroef versleten, dan kan draaien of vervangen nodig zijn; kijk in de instructie van uw model. Kijk waar u de breuk markeerde en waaraan het koord wreef. Die twee punten wijzen naar de blijvende oplossing. Voel de randen met uw vinger; voelt u oneffenheid, vervang dan het onderdeel.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Kaprand: een scherpe of gebarsten rand snijdt het koord.",
+      "Geleideopening: een versleten opening slijt het koord op één punt.",
+      "Ring en katrol: een kapot of vastzittend onderdeel vergroot de wrijving.",
+      "Te veel spanning: het koord staat voortdurend onder belasting."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Is een nieuw koord genoeg? Repareren of vervangen?"
+    },
+    {
+     "type": "table",
+     "caption": "Keuze per situatie",
+     "columns": [
+      "Situatie",
+      "Advies"
+     ],
+     "rows": [
+      [
+       "Alleen het koord brak, stof en profiel zijn heel",
+       "Een nieuw koord volstaat"
+      ],
+      [
+       "Geleider, kap of ring is versleten of gebroken",
+       "Vervang eerst dat onderdeel, daarna het koord"
+      ],
+      [
+       "Gaten in de stof gescheurd of versleten",
+       "Alleen koord volstaat niet; weefsel of gordijn vervangen"
+      ],
+      [
+       "Stof verkleurd of plooi vervormd",
+       "Nieuw koord lost dat niet op; overweeg een nieuw gordijn"
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De keuze in de tabel is simpel, de diagnose is dat niet altijd. Een koord dat door gescheurde gaten loopt, raakt op dezelfde plek weer beschadigd; een koord alleen helpt niet. Zit er verkleuring of een plooifout in de stof, dan herstelt een nieuw koord alleen de werking, niet het uiterlijk. Beoordeel het resultaat aan de tabel hierboven. Voor profiel en andere storingen leest u <a href=\"/nl/hoe-repareer-je-een-plissegordijn/\">herstel van profiel en stof</a>. Garantie is een apart onderwerp; overleg met de verkoper voordat u het koord aanraakt. Daaruit blijkt of de ingreep de dekking beïnvloedt. In zulke gevallen kan een <u>nieuw gordijn</u> verstandiger zijn.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kindveiligheid en controle na het vervangen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het besluit 2011/477/EU van de Europese Commissie omvat uitdrukkelijk plisségordijnen en honingraatgordijnen. De tekst verbiedt gevaarlijke lussen vanwege het verstikkingsrisico voor kinderen. Knip na het vervangen hangende uiteinden af en laat geen lus achter. Houd koorden buiten bereik van kinderen en zet bedden en wiegen ver van het gordijn. Knoop koorden niet aan elkaar; laat ze niet draaien en een lus vormen. Een motor kan het bedieningskoord wegnemen; binnenkoorden <em>houden</em> het risico. De tekst bepaalt ook de waarschuwingen voor de gebruiker. Open en sluit het gordijn na het vervangen helemaal en kijk waar de uiteinden hangen. Uitgebreide regels staan op <a href=\"/nl/kindveiligheid/\">de pagina over koordveiligheid</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer roept u de service in?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het gordijn is gemotoriseerd, meerlaags of een dag-en-nachtconstructie.",
+      "Het gordijn is aan het plafond of op schuin glas gemonteerd.",
+      "U kunt het raam niet veilig bereiken.",
+      "Gaten zijn gescheurd of het weefsel is versleten.",
+      "Het oude koord is losgemaakt zonder dat de route is vastgelegd.",
+      "U zit binnen de garantietermijn; overleg eerst met de verkoper over de dekking.",
+      "U bent bij een stap van de klus niet zeker."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Mag ik een plisségordijn gebruiken als het koord breekt?",
+     "answer": "Beter van niet. De last van de gebroken kant komt op het intacte koord en op de gaten in de stof; het gordijn kan scheuren of scheef trekken. Fotografeer het koordverloop voordat u het gordijn weghaalt en ga daarna aan de slag. Moet het echt, laat het gordijn dan staan zoals het hangt; dat beperkt de schade."
+    },
+    {
+     "question": "Kan ik het koord van een plisségordijn zelf vervangen?",
+     "answer": "Bij enkellaagse systemen met koord is dat mogelijk; het vraagt geduld en een vaste volgorde. Bij meerlaagse, gemotoriseerde, plafond- en schuine systemen is een servicebezoek veiliger. Plan vooraf het weghalen van het gordijn, het vastleggen van het koordverloop en het klaarleggen van reservekoord. Twijfelt u, raadpleeg dan de instructie van de fabrikant."
+    },
+    {
+     "question": "Kan ik een gebroken koord van een plisségordijn vastknopen?",
+     "answer": "Dat is af te raden. Een knoop gaat niet door de opening in de stof, vergroot de wrijving en verstoort de spanning. Een koord verlengen is ook niet blijvend; de last komt op de verbinding en het koord breekt weer. De blijvende oplossing is een heel koord langs dezelfde route."
+    },
+    {
+     "question": "Hoe dik moet het koord van een plisségordijn zijn?",
+     "answer": "Even dik als het oude koord. In bronnen van verkopers en vakmensen komt bij plissé- en honingraatkoord vaak een dikte van ongeveer 0,8–1 mm voor, maar er is geen norm. Een te dik koord schuurt in de openingen, een te dun koord kan in de houder slippen. Weet u het niet zeker, laat het koord dan aan de verkoper zien."
+    },
+    {
+     "question": "Waarom hangt het gordijn scheef na het vervangen van het koord?",
+     "answer": "Meestal is de spanning aan beide kanten ongelijk of is er onderweg een opening overgeslagen. Leg het gordijn opnieuw neer en vergelijk de route met de foto. Zet daarna beide uiteinden met gelijke spanning vast en open en sluit het enkele keren. Kort de uiteinden pas in als het evenwicht klopt."
+    },
+    {
+     "question": "Waarom breekt het koord steeds op dezelfde plek?",
+     "answer": "Slijtage op één punt komt meestal van een oneffenheid aan de kaprand, de geleideopening of de ring. Te veel spanning legt de last ook op één plek. Voel deze onderdelen voordat u een nieuw koord plaatst; vervang wat scherp, gebarsten of gebroken is, anders verandert het resultaat niet."
+    }
+   ]
+  }
+ }
+}

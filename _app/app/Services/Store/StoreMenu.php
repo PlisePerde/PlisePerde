@@ -12,6 +12,7 @@ use App\Services\Cache\RequestMemo;
 use App\Services\Media\ResponsiveImages;
 use App\Services\Routing\ContentUrl;
 use App\Services\Routing\CurrentPath;
+use Illuminate\Database\Eloquent\Collection;
 
 /**
  * Published root categories with their localized name and address; the header menu and the home page read the same list.
@@ -72,6 +73,33 @@ final readonly class StoreMenu
     private function build(string $locale, string $current, ?int $parentId = null): array
     {
         $categories = Category::query()->withTranslationIn($locale)->with('media')->where('parent_id', $parentId)->where('status', PublicationStatus::Published)->orderBy('sort_order')->limit(self::MAX)->get();
+
+        return $this->present($categories, $locale, $current);
+    }
+
+    /**
+     * The published categories with these public ids, at any depth, keyed by public id: what a block that points at a category needs.
+     *
+     * @param  list<string>  $publicIds
+     * @return array<string, array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     */
+    public function byPublicIds(array $publicIds, string $locale): array
+    {
+        if ($publicIds === []) {
+            return [];
+        }
+
+        $categories = Category::query()->withTranslationIn($locale)->with('media')->whereIn('public_id', $publicIds)->where('status', PublicationStatus::Published)->get();
+
+        return array_column($this->present($categories, $locale, ''), null, 'category');
+    }
+
+    /**
+     * @param  Collection<int, Category>  $categories
+     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     */
+    private function present(Collection $categories, string $locale, string $current): array
+    {
         $slugs = Slug::query()->whereIn('category_id', $categories->modelKeys())->where('locale', $locale)->pluck('slug', 'category_id');
         $items = [];
 

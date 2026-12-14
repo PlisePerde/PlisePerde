@@ -21,7 +21,7 @@ final readonly class SocialProfiles
     private const string WHATSAPP = 'whatsapp';
 
     /** @var array<string, string> network key => the name the network writes itself; another key is shown as it is stored; every key listed here has a glyph in `components/store/social-icon.blade.php` */
-    private const array NAMES = ['instagram' => 'Instagram', 'facebook' => 'Facebook', 'youtube' => 'YouTube', 'tiktok' => 'TikTok', 'linkedin' => 'LinkedIn', 'pinterest' => 'Pinterest', 'x' => 'X', 'whatsapp' => 'WhatsApp'];
+    private const array NAMES = ['facebook' => 'Facebook', 'instagram' => 'Instagram', 'x' => 'X', 'pinterest' => 'Pinterest', 'linkedin' => 'LinkedIn', 'youtube' => 'YouTube', 'whatsapp' => 'WhatsApp', 'tiktok' => 'TikTok'];
 
     /**
      * @return array<string, string> network key => the name it writes itself

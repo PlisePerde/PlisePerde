@@ -2,542 +2,622 @@
  "kind": "system",
  "locales": {
   "tr": {
-   "title": "Yatay Plise Perde",
+   "title": "Yatay Plise Perde Sistemi",
    "slug": "yatay-plise-perde",
-   "summary": "En yaygın plise perde sistemi. Kumaş dikey yönde katlanarak açılır; standart pencerelerden geniş camlara kadar tüm düz yüzeylere uygulanır.",
-   "meta_title": "Yatay Plise Perde | Ölçüye Özel Üretim",
-   "meta_description": "Yatay Plise Perde: tüm düz pencerelere uygun, çift yönlü kontrollü, karartma seçenekli ve delmeden monte edilen sistem. Ölçüye özel üretim, hızlı teslimat.",
+   "summary": "Katların yatay çizgiler hâlinde dizildiği bu yapı, camı yukarıdan ya da aşağıdan açar. Çalışma biçimini, uygun alanları ve sınırlarını anlatır.",
+   "meta_title": "Yatay Plise Perde Sistemi | Alttan ve Üstten Açılış",
+   "meta_description": "Yatay Plise Perde Sistemi: kumaşı dikey katlayan, pencereyi alttan ya da üstten açan yapı. Çalışma biçimi, uygun pencereler ve sınırları bu sayfada.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Yatay Plise Perde Sistemi, katları yatay çizgiler hâlinde dizip camı yukarıdan ya da aşağıdan açan sistemdir. Örtü, üstteki ray ile alttaki uç arasında durur. Açıldığında katlar üstte ya da altta dar bir yığın bırakır. Hareket tek eksenlidir: yukarı, aşağı. Yana kayma yoktur. Bu yalınlık, dikdörtgen çerçevelerin çoğunda aynı düzeni kullanmayı sağlar. <strong>Standart pencere için ilk bakılan çözüm</strong> çoğunlukla budur. Dikey, tavan ve eğimli sistemler aynı dokuyu başka konumlara uyarlar. Yatay yapı ise ailenin temel örneğidir.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Öne Çıkan Özellikler"
+     "text": "Alt ve Üst Ucun Görevi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üstteki profil perdeyi sabitler, alttaki ise serbest ucu taşır. Alt ucu yukarı ittiğinizde katlar üst üste biner; aşağı çektiğinizde bez açılır. Kat sayısı, perdenin kapalıyken kapladığı yüksekliği belirler. Bazı modellerde araya üçüncü bir profil girer. Böylece perde hem alttan hem üstten açılır. Üst bölüm <em>gün ışığını alırken</em> alt bölüm göz hizasındaki görüşü keser. Kordonsuz modelde alt uca doğrudan dokunulur. Kordonlu ve motorlu seçenekler de bulunabilir. Hangisinin sunulduğu ürüne göre değişir; yüksekteki ya da ulaşması zor camlarda motor çoğu zaman rahatlık getirir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yatay Yapının Güçlü Yanları"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Tüm Düz Yüzeylere Uyum: Standart pencere, sabit cam ve kapı camlarında milimetrik ölçüye özel üretim.",
-      "Çift Yönlü Açılım: Top-down / bottom-up seçeneği ile perdeyi hem alttan hem üstten konumlandırın.",
-      "Delmeden Montaj Opsiyonu: Klipsli aparatlarla doğramaya zarar vermeden 5 dakikada kurulum.",
-      "Karartma Uyumu: Blackout ve honeycomb kumaşlarla tam karanlık ve ısı yalıtımı sağlanır."
+      "Çift yönlü açılış: üçüncü parça eklendiğinde üst ve alt bölüm bağımsız konumlanır.",
+      "Kordonsuz kullanım: alt uca dokunarak ayar yapılır, sarkan ip kalmaz.",
+      "Kademeli duruş: bırakıldığı noktada kalır, bu yüzden ışık dilediğiniz kadar alınır.",
+      "Dar yığın: açık perde yan duvara taşmaz, bir uçta toplanır.",
+      "Işık sınıfı seçimi: tül, yarı karartma ve tam karartma aynı düzende üretilir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Yatay Plise Perde Sistemi Nedir?"
+     "text": "Hangi Camlarda Verim Alınır?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Yatay plise perde, kumaşın dikey yönde (aşağıdan yukarıya veya yukarıdan aşağıya) akordeon gibi katlanarak toplandığı en yaygın plise perde sistemidir. Standart kanatlı pencerelerden sabit camlara kadar hemen her düz pencere yüzeyine uyum sağlar ve ölçüye göre milimetrik hassasiyetle üretilir.</p>"
+     "text": "<p>Çerçeveli, dikdörtgen her cam bu düzene uyar. Yüksekliğin değişmesi katların alt ya da üst uçta düzenli durmasını bozmaz. Oda işlevi, tercih edilecek ışık sınıfını da yönlendirir. <u>Salonda tül</u>, <u>yatak odasında tam karartma</u> sık görülen eşleşmedir. Tablo yaygın yerleşimleri toplar. Her satırda akılda tutulacak bir ayrıntı yer alır. Açılan kanatlı camlarda perdenin kanatla çakışıp çakışmayacağına bakılır; bu konu kasalı sisteme aittir. Camınıza en yakın satırı bulup adayları daraltın; ardından o alanın ayrıntısına geçin. Böylece gereksiz seçeneklerle zaman kaybetmezsiniz.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Alan / pencere",
+      "Bu sistemin yaptığı",
+      "Dikkat edilecek nokta"
+     ],
+     "rows": [
+      [
+       "Salon",
+       "Üst bölümü açık bırakıp alt bölümü örter",
+       "Açıkken yığın bir uçta görünür"
+      ],
+      [
+       "Yatak odası",
+       "Koyu dokuyla uyku ortamını kurar",
+       "Tam karartmada bile yanlardan ışık sızabilir"
+      ],
+      [
+       "Mutfak",
+       "Tülle dışarıdan bakışı keser, gün ışığını korur",
+       "Alt ucun inebileceği son nokta eşikle sınırlıdır"
+      ],
+      [
+       "Sabit cam",
+       "Açılan kanat olmadığı için istenen yükseklikte durur",
+       "Kanatlı camda açılan kanat perdeyle çakışabilir"
+      ]
+     ],
+     "caption": "Yatay sistemin sık kullanıldığı alanlar"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Nasıl Çalışır?"
+     "level": 2,
+     "text": "Yatay Yapının Yetmediği Durumlar"
     },
     {
      "type": "paragraph",
-     "text": "<p>Sistemde kumaş, üst ve alt ray profilleri arasında gerilmiş kordelalar üzerinde hareket eder. Alt profil aşağı çekildiğinde kumaş düzleşir; yukarı itildiğinde plise katları kompakt biçimde üstte toplanır. İpli, kordonlu veya tamamen kordsuz (gövdeden itme-çekme) versiyonları mevcuttur.</p>"
+     "text": "<p>Açıklığın eni boyunu belirgin biçimde aşıyorsa yana toplanan sistem daha doğal çalışır. Geniş bir bezi yukarı çekmek, yığını da gereksiz yere büyütür. Sürme kapı ve balkon çıkışı bu gruptadır; <a href='/dikey-plise-perde/'>dikey plise sistemi</a> burada geçişi serbest bırakır. Camın başın üstünde yattığı kış bahçesi ve verandada <a href='/tavan-plise-perde/'>tavan sistemi</a> bezi yan tellerle tutar. Çatı penceresi gibi eğik camlar için <a href='/egimli-plise-perde/'>eğimli sistem</a> hazırlanır. Kanatla birlikte hareket etmesi gereken perde <a href='/kasali-plise-perde/'>kasalı sisteme</a> aittir. Bütün çözümleri yan yana görmek isterseniz <a href='/plise-perde-sistemleri/'>sistemler sayfasına</a> geçin. Orada her çözümün cam biçimine göre yeri karşılaştırılır.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantajları"
+     "level": 2,
+     "text": "Bu Yapı Size Uyar mı?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Çift yönlü kontrol:</strong> \"Top-down / Bottom-up\" özelliğiyle perdeyi hem alttan hem üstten konumlandırabilirsiniz; gizlilik ve gün ışığı aynı anda yönetilir.",
-      "<strong>Minimal görünüm:</strong> Toplandığında yalnızca birkaç santimetrelik bir profil görünür.",
-      "<strong>Geniş kumaş seçeneği:</strong> Şeffaf, yarı geçirgen, karartma (blackout) ve honeycomb (ısı yalıtımlı) kumaşlarla çalışır.",
-      "<strong>Delmeden montaj:</strong> PVC ve alüminyum doğramalarda klipsli sistemle delme yapmadan takılabilir."
+      "Camınız dikdörtgen bir çerçeveye mi sahip? Evetse yatay yapı doğal seçimdir.",
+      "Perdeyi gerektiğinde üstten de açmak ister misiniz? Evetse çift yönlü modele bakın.",
+      "Önünüzde yana geçiş isteyen geniş bir kapı ya da sürme cam var mı? Varsa dikey sistem daha rahat çalışır.",
+      "Cam yatay ya da eğik biçimde mi uzanıyor? Öyleyse tavan veya eğimli sistem gerekir."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İdeal Kullanım Alanları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Salon ve oturma odası pencereleri",
-      "Yatak odası (karartma kumaşla)",
-      "Ofis ve çalışma alanları",
-      "Mutfak ve banyo pencereleri",
-      "Kapı üstü sabit camlar"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montaj Bilgisi"
     },
     {
      "type": "paragraph",
-     "text": "<p>Duvara, tavana veya pencere kanadına monte edilebilir. PVC doğramalarda klipsli aparatla delme gerektirmez. Ölçü alma videolarımızla kendiniz de takabilir veya montaj ekibimizden destek alabilirsiniz.</p>"
+     "text": "<p><strong>Doku seçimi</strong>, yatay yapının görünümünü en çok etkileyen karardır. Tül gün ışığını süzer. Yarı geçirgen doku odayı loş tutar. Koyu seçenek uyku düzenini korur; yine de uçlardan ışık sızabilir. Kat sıklığı ve yüzey yapısı, açık perdenin camın üstünde bıraktığı izi belirler. Renk bu etkiyi güçlendirir ya da yumuşatır. Örneği elinizde görmek için <a href='/kumas-numuneleri/'>kumaş numunelerini</a> inceleyin. Ölçü konusunda takıldığınız noktalarda ise <a href='/olcu-rehberi/'>ölçü rehberi</a> yol gösterir. Gün boyu ışık değiştiği için numuneyi <em>sabah ve akşam</em> karşılaştırın. Aynı bez her saatte aynı görünmez.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Yatay plise perde hangi pencerelere uyar?",
+     "answer": "Dikdörtgen çerçeveli düz camlara uyar: kanatlı pencereler, sabit camlar ve kapı camları. Çok geniş açıklıklarda dikey sistem, yatay ya da eğik camlarda tavan ve eğimli sistemler daha uygundur."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "question": "Perdeyi hem alttan hem üstten açmak mümkün mü?",
+     "answer": "Üçüncü profilli modelde mümkündür. Üst ve alt bölüm birbirinden bağımsız konumlanır; üst kısım gün ışığı alırken alt kısım görüşü keser."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Yatay plise perde hangi pencerelere uyar?",
-       "answer": "<p>Düz ve dikdörtgen formdaki tüm pencerelere uygundur: kanatlı PVC pencereler, sabit camlar, alüminyum ve ahşap doğramalar. Eğimli veya form pencereler için özel sistemlerimizi inceleyin.</p>"
-      },
-      {
-       "question": "Ölçüyü nasıl almalıyım?",
-       "answer": "<p>Cam çıtasının içinden genişlik ve yüksekliği milimetre hassasiyetinde ölçmeniz yeterli. Ölçü rehberimizdeki adımları izlerseniz hata riski ortadan kalkar; yine de ölçü güvencemiz kapsamında destek sunuyoruz.</p>"
-      },
-      {
-       "question": "Karartma (blackout) yapar mı?",
-       "answer": "<p>Evet. Blackout plise kumaşlarımız %95-99 oranında ışığı keser. Yan boşlukları minimuma indirmek için yan kılavuz telli veya kasalı sistem öneriyoruz.</p>"
-      },
-      {
-       "question": "Temizliği nasıl yapılır?",
-       "answer": "<p>Plise kumaşlar antistatiktir; toz tutmaz. Nemli bezle silinebilir, bazı kumaşlar düşük sıcaklıkta yıkanabilir. Detaylı bakım kılavuzu ürünle birlikte gönderilir.</p>"
-      }
-     ]
+     "question": "Kordonsuz yatay plise nasıl çalışır?",
+     "answer": "Alt uca doğrudan dokunulur; yukarı itmek ya da aşağı çekmek yeterlidir. Sarkan ip kalmaz. Kordonlu ve motorlu seçenekler ürüne göre ayrıca sunulabilir."
+    },
+    {
+     "question": "Yatay plise ile dikey plise arasındaki fark nedir?",
+     "answer": "Yatay sistemde bez yukarı ve aşağı hareket eder, dikey sistemde yana toplanır. Standart pencerede yatay, geniş cam yüzeylerde ve kapılarda dikey yapı öne çıkar."
     }
    ]
   },
   "en": {
-   "title": "Horizontal Pleated Blind",
+   "title": "Horizontal Pleated Blind System",
    "slug": "horizontal-pleated-blind",
-   "summary": "The most common pleated blind system. The fabric folds vertically as it opens; applies to all flat surfaces from standard windows to wide glass.",
-   "meta_title": "Horizontal Pleated Blind | Custom-Size Production",
-   "meta_description": "Horizontal Pleated Blind: suits all flat windows, with dual-direction control, blackout options and drill-free mounting. Made to measure, fast delivery.",
+   "summary": "This system stacks the pleats in horizontal lines and opens the glass from the top or the bottom. Here is how it works, where it fits and where it falls short.",
+   "meta_title": "Horizontal Pleated Blind System | Opens Up or Down",
+   "meta_description": "Horizontal Pleated Blind System: the fabric folds and opens the window from the bottom or top. How it works, which windows suit it and its limits.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The Horizontal Pleated Blind System stacks the pleats in horizontal lines and opens the glass from the top or the bottom. The fabric sits between the headrail above and the bottom rail below. When the blind is open, the pleats leave a narrow stack at the top or the bottom. The movement runs on one axis only: up and down, with no sideways travel. That simplicity lets the same layout work on most rectangular frames. <strong>For a standard window, this is usually the first solution to consider.</strong> The vertical, ceiling and sloped systems adapt the same fabric to other positions. The horizontal system is the basic model of the family.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Key Features"
+     "text": "What the Top and Bottom Rails Do"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The top profile holds the blind in place, and the bottom one carries the free end. Push the bottom rail up and the pleats stack on top of each other; pull it down and the fabric opens. The number of pleats sets the height the blind takes up when closed. Some models add a third profile in the middle, so the blind opens from both the bottom and the top. The upper section <em>lets in daylight</em> while the lower section blocks the view at eye level. On the cordless model, you simply touch the bottom rail. Corded and motorized options may also be available. Which ones are offered depends on the product; on high or hard-to-reach windows, a motor often makes things easier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Strengths of the Horizontal Design"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Fits All Flat Surfaces: Custom-size production to millimetric measurement on standard windows, fixed glass and door glass.",
-      "Dual-Direction Opening: Position the blind from both bottom and top with the top-down / bottom-up option.",
-      "Drill-Free Mounting Option: Installation in 5 minutes without damaging the frame with clip fittings.",
-      "Blackout Compatibility: Full darkness and heat insulation provided with blackout and honeycomb fabrics."
+      "Two-way opening: with a third profile, the upper and lower sections are positioned independently.",
+      "Cordless use: you adjust the blind by touching the bottom rail, so no cord hangs loose.",
+      "Stays where you leave it: the blind holds its position, so you let in exactly as much light as you want.",
+      "Compact stack: the open blind does not spill onto the side wall and gathers at one end.",
+      "Choice of light level: sheer, light filtering and blackout fabrics are made in the same layout."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "What Is the Horizontal Pleated Blind System?"
+     "text": "Which Windows Does It Suit Best?"
     },
     {
      "type": "paragraph",
-     "text": "<p>The horizontal pleated blind is the most common pleated blind system where the fabric folds like an accordion vertically (from bottom to top or top to bottom) as it opens. It fits almost every flat window surface, from standard sash windows to fixed glass, and is produced with millimetric precision according to measurement.</p>"
+     "text": "<p>Any framed, rectangular window fits this layout. A change in height does not keep the pleats from stacking neatly at the top or the bottom. The purpose of the room also guides the light level you choose. <u>Sheer in the living room</u> and <u>blackout in the bedroom</u> are common pairings. The table below collects typical placements. Each row carries one detail worth keeping in mind. On windows with opening sashes, check whether the blind would collide with the sash; that question belongs to the cased system. Find the row closest to your window to narrow down the candidates, then move on to the details for that space. That way you do not waste time on options you will not use.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Space / window",
+      "What this system does",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "Living room",
+       "Leaves the upper section open and covers the lower section",
+       "When open, the stack is visible at one end"
+      ],
+      [
+       "Bedroom",
+       "Creates a sleep-friendly room with a dark fabric",
+       "Even with full blackout, light can leak in at the sides"
+      ],
+      [
+       "Kitchen",
+       "Blocks the view from outside with a sheer fabric and keeps the daylight",
+       "The lowest point the bottom rail can reach is limited by the sill"
+      ],
+      [
+       "Fixed glass",
+       "Stops at the height you want because no sash opens",
+       "On windows with sashes, the opening sash can collide with the blind"
+      ]
+     ],
+     "caption": "Spaces where the horizontal system is commonly used"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "How Does It Work?"
+     "level": 2,
+     "text": "Where the Horizontal Design Falls Short"
     },
     {
      "type": "paragraph",
-     "text": "<p>In the system, the fabric moves on cords stretched between the top and bottom rail profiles. When the bottom profile is pulled down, the fabric flattens; when pushed up, the pleat folds gather compactly at the top. Corded, stringed or completely cordless (push-pull from the body) versions are available.</p>"
+     "text": "<p>If the opening is clearly wider than it is tall, a system that gathers to the side works more naturally. Pulling a wide piece of fabric upward also makes the stack larger than it needs to be. Sliding doors and balcony exits belong to this group; the <a href='/en/vertical-pleated-blind/'>vertical pleated blind system</a> leaves the passage free here. In conservatories and verandas, where the glass lies overhead, the <a href='/en/ceiling-pleated-blind/'>ceiling system</a> holds the fabric with side wires. For slanted glass such as a roof window, a <a href='/en/sloped-pleated-blind/'>sloped system</a> is made. A blind that must move together with the sash belongs to the <a href='/en/cased-pleated-blind/'>cased system</a>. If you would like to see all the solutions side by side, go to the <a href='/en/systems/'>systems page</a>. There, each solution is compared by glass shape.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Advantages"
+     "level": 2,
+     "text": "Is This Design Right for You?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Dual-direction control:</strong> With the \"Top-down / Bottom-up\" feature, you can position the blind from both bottom and top; privacy and daylight are managed simultaneously.",
-      "<strong>Minimal appearance:</strong> When gathered, only a few centimetres of profile is visible.",
-      "<strong>Wide fabric options:</strong> Works with sheer, semi-transparent, blackout and honeycomb (heat-insulated) fabrics.",
-      "<strong>Drill-free mounting:</strong> Can be installed without drilling on PVC and aluminium frames with the clip system."
+      "Does your window have a rectangular frame? If yes, the horizontal design is the natural choice.",
+      "Would you like to open the blind from the top as well? If yes, look at the two-way model.",
+      "Is there a wide door or sliding glass in front of you that needs side passage? If so, the vertical system works more comfortably.",
+      "Does the glass lie flat or at a slant? If so, you need a ceiling or sloped system."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideal Use Areas"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Living room and sitting room windows",
-      "Bedrooms (with blackout fabric)",
-      "Offices and workspaces",
-      "Kitchen and bathroom windows",
-      "Fixed glazing above doors"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Installation Information"
     },
     {
      "type": "paragraph",
-     "text": "<p>Can be mounted on the wall, ceiling or window sash. On PVC frames the clip fitting requires no drilling. You can install it yourself with our measurement videos or get support from our installation team.</p>"
+     "text": "<p><strong>The choice of fabric</strong> is the decision that shapes the look of a horizontal blind the most. A sheer fabric filters daylight. A semi-transparent fabric keeps the room dim. A dark option protects your sleep, though light may still leak in at the ends. Pleat density and surface texture determine the mark the open blind leaves above the glass. Color strengthens or softens that effect. To see a sample in your own hands, look at the <a href='/en/fabric-samples/'>fabric samples</a>. If you get stuck on a measurement, the <a href='/en/measuring-guide/'>measuring guide</a> will help. Because the light changes through the day, compare the sample <em>in the morning and in the evening</em>. The same fabric does not look the same at every hour.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Which windows does a horizontal pleated blind suit?",
+     "answer": "It suits flat glass in rectangular frames: sash windows, fixed glass and door glass. On very wide openings, the vertical system is a better fit; on flat or slanted glass, the ceiling and sloped systems are."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Frequently Asked Questions"
+     "question": "Can the blind be opened from both the bottom and the top?",
+     "answer": "Yes, on the model with a third profile. The upper and lower sections are positioned independently; the upper part lets in daylight while the lower part blocks the view."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Which windows does the horizontal pleated blind fit?",
-       "answer": "<p>It is suitable for all flat and rectangular windows: sash PVC windows, fixed glass, aluminium and wooden frames. Review our special systems for sloped or shaped windows.</p>"
-      },
-      {
-       "question": "How should I take the measurement?",
-       "answer": "<p>It is enough to measure the width and height with millimetric precision from inside the glazing bead. If you follow the steps in our measurement guide, the risk of error is eliminated; we still provide support under our measurement guarantee.</p>"
-      },
-      {
-       "question": "Does it provide blackout?",
-       "answer": "<p>Yes. Our blackout pleated fabrics cut 95-99% of light. For minimum side gaps, we recommend the system with side guide cords or casing.</p>"
-      },
-      {
-       "question": "How is it cleaned?",
-       "answer": "<p>Pleated fabrics are anti-static; they do not collect dust. They can be wiped with a damp cloth, some fabrics can be washed at low temperature. A detailed care guide is sent with the product.</p>"
-      }
-     ]
+     "question": "How does a cordless horizontal pleated blind work?",
+     "answer": "You touch the bottom rail directly; pushing it up or pulling it down is enough. No cord hangs loose. Corded and motorized options may be offered separately, depending on the product."
+    },
+    {
+     "question": "What is the difference between a horizontal and a vertical pleated blind?",
+     "answer": "In the horizontal system the fabric moves up and down, while in the vertical system it gathers to the side. The horizontal design stands out on standard windows; the vertical design stands out on wide glass surfaces and doors."
     }
    ]
   },
   "de": {
-   "title": "Horizontales Plissee",
+   "title": "Horizontales Plissee-System",
    "slug": "horizontales-plissee",
-   "summary": "Das gängigste Plissee-System. Der Stoff faltet sich beim Öffnen vertikal; anwendbar auf alle ebenen Flächen von Standardfenstern bis zu breiten Verglasungen.",
-   "meta_title": "Horizontales Plissee | Maßanfertigung",
-   "meta_description": "Horizontales Plissee: für alle ebenen Fenster, mit Zwei-Wege-Steuerung, Blackout-Optionen und bohrfreier Montage. Maßanfertigung, schnelle Lieferung.",
+   "summary": "Dieses System legt die Falten in waagerechten Linien übereinander und öffnet die Scheibe von oben oder von unten. Die Seite erklärt Funktionsweise, geeignete Bereiche und Grenzen.",
+   "meta_title": "Horizontales Plissee-System | Öffnen von unten und oben",
+   "meta_description": "Horizontales Plissee-System: Der Stoff faltet sich senkrecht und öffnet das Fenster von unten oder von oben. Funktionsweise, geeignete Fenster und Grenzen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Das Horizontale Plissee-System legt die Falten in waagerechten Linien übereinander und öffnet die Scheibe von oben oder von unten. Der Behang sitzt zwischen der oberen Schiene und dem unteren Ende. Geöffnet bleibt oben oder unten ein schmales Paket aus Falten. Die Bewegung hat nur eine Achse: nach oben und nach unten, ohne seitliches Gleiten. Diese Schlichtheit erlaubt es, bei den meisten rechteckigen Rahmen denselben Aufbau zu verwenden. <strong>Die erste Lösung für ein Standardfenster</strong> ist meist diese. Vertikale, Decken- und Schrägsysteme übertragen dasselbe Gewebe auf andere Lagen. Der horizontale Aufbau ist dagegen das Grundmodell der Familie.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Hauptmerkmale"
+     "text": "Aufgabe von unterem und oberem Ende"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das obere Profil hält das Plissee, das untere trägt das freie Ende. Schieben Sie das untere Ende nach oben, legen sich die Falten übereinander; ziehen Sie es nach unten, öffnet sich der Stoff. Die Zahl der Falten bestimmt, wie hoch das Plissee geschlossen aufträgt. Bei manchen Modellen sitzt dazwischen ein drittes Profil. So lässt sich das Plissee sowohl von unten als auch von oben öffnen. Der obere Teil <em>lässt das Tageslicht herein</em>, während der untere die Sicht auf Augenhöhe nimmt. Beim schnurlosen Modell fassen Sie das untere Ende direkt an. Auch Varianten mit Schnur und mit Motor können angeboten werden. Was angeboten wird, hängt vom Produkt ab; bei hohen oder schwer erreichbaren Scheiben bringt ein Motor meist Komfort.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Die Stärken des horizontalen Aufbaus"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Passform für alle ebenen Flächen: Maßanfertigung mit Millimeterpräzision für Standardfenster, Festverglasungen und Glastüren.",
-      "Doppelseitige Öffnung: Positionieren Sie das Plissee mit der Top-down-/Bottom-up-Option von unten und oben.",
-      "Montage ohne Bohren: Installation in 5 Minuten ohne Beschädigung des Rahmens mit Clip-Beschlägen.",
-      "Blackout-Kompatibilität: Volle Abdunklung und Wärmedämmung mit Blackout- und Wabenstoffen."
+      "Zweiseitige Öffnung: Mit einem dritten Teil lassen sich oberer und unterer Bereich unabhängig positionieren.",
+      "Schnurlose Bedienung: Durch Anfassen des unteren Endes wird eingestellt, es bleibt keine Schnur hängen.",
+      "Stufenlose Position: Das Plissee bleibt, wo Sie es loslassen, so lässt sich das Licht nach Wunsch hereinlassen.",
+      "Schmales Paket: Das geöffnete Plissee ragt nicht zur Seite, es sammelt sich an einem Ende.",
+      "Wahl der Lichtklasse: Lichtdurchlässig, halbverdunkelnd und vollständig verdunkelnd werden im selben Aufbau gefertigt."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Was ist das horizontale Plissee-System?"
+     "text": "Bei welchen Scheiben bringt es etwas?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das horizontale Plissee ist das gängigste Plissee-System, bei dem sich der Stoff beim Öffnen vertikal (von unten nach oben oder umgekehrt) wie eine Ziehharmonika faltet. Es passt zu fast jeder ebenen Fensterfläche, von Standard-Fenstern mit Flügel bis zu Festverglasungen, und wird mit Millimeterpräzision nach Maß gefertigt.</p>"
+     "text": "<p>Jede rechteckige Scheibe mit Rahmen passt zu diesem Aufbau. Eine andere Höhe stört nicht, die Falten liegen am oberen oder unteren Ende weiterhin gleichmäßig. Auch der Zweck des Raums lenkt die Wahl der Lichtklasse. <u>Lichtdurchlässig im Wohnzimmer</u> und <u>vollständig verdunkelnd im Schlafzimmer</u> sind häufige Kombinationen. Die Tabelle fasst gängige Einsatzbereiche zusammen. In jeder Zeile steht ein Detail, das Sie im Kopf behalten sollten. Bei Fenstern mit Öffnungsflügel wird geprüft, ob das Plissee mit dem Flügel kollidiert; dieses Thema gehört zum Kassettensystem. Finden Sie die Zeile, die Ihrer Scheibe am nächsten kommt, und grenzen Sie die Kandidaten ein; gehen Sie danach zu den Einzelheiten dieses Bereichs. So verlieren Sie keine Zeit mit unnötigen Optionen.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bereich / Fenster",
+      "Was dieses System leistet",
+      "Worauf zu achten ist"
+     ],
+     "rows": [
+      [
+       "Wohnzimmer",
+       "Lässt den oberen Teil offen und bedeckt den unteren",
+       "Geöffnet ist das Paket an einem Ende sichtbar"
+      ],
+      [
+       "Schlafzimmer",
+       "Schafft mit dunklem Gewebe eine Schlafumgebung",
+       "Auch bei vollständiger Verdunklung kann an den Seiten Licht eindringen"
+      ],
+      [
+       "Küche",
+       "Nimmt mit lichtdurchlässigem Stoff die Sicht von außen und bewahrt das Tageslicht",
+       "Der tiefste Punkt des unteren Endes wird durch die Fensterbank begrenzt"
+      ],
+      [
+       "Festverglasung",
+       "Steht in der gewünschten Höhe, da es keinen Öffnungsflügel gibt",
+       "Bei Flügelfenstern kann der Öffnungsflügel mit dem Plissee kollidieren"
+      ]
+     ],
+     "caption": "Häufige Einsatzbereiche des horizontalen Systems"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Wie funktioniert es?"
+     "level": 2,
+     "text": "Wo der horizontale Aufbau nicht ausreicht"
     },
     {
      "type": "paragraph",
-     "text": "<p>Im System bewegt sich der Stoff auf Schnüren, die zwischen dem oberen und unteren Schienenprofil gespannt sind. Wird das untere Profil nach unten gezogen, glättet sich der Stoff; wird es nach oben geschoben, sammeln sich die Plissee-Falten kompakt oben. Es sind Schnur-, Kordel- oder vollständig schnurlose Versionen (Drücken-Ziehen am Griff) erhältlich.</p>"
+     "text": "<p>Ist die Öffnung deutlich breiter als hoch, arbeitet ein System, das sich zur Seite sammelt, natürlicher. Eine breite Stoffbahn nach oben zu ziehen, vergrößert das Paket unnötig. Schiebetüren und Balkonausgänge gehören in diese Gruppe; das <a href='/de/vertikales-plissee/'>vertikale Plissee-System</a> lässt hier den Durchgang frei. Für Wintergarten und Veranda, wo die Scheibe über dem Kopf liegt, hält das <a href='/de/deckenplissee/'>Deckensystem</a> den Stoff mit seitlichen Schnüren. Für geneigte Scheiben wie Dachfenster wird das <a href='/de/schraegplissee/'>Schrägsystem</a> gefertigt. Ein Plissee, das sich mit dem Flügel bewegen soll, gehört zum <a href='/de/kassettenplissee/'>Kassettensystem</a>. Wenn Sie alle Lösungen nebeneinander sehen möchten, wechseln Sie zur <a href='/de/plissees-systeme/'>Seite der Systeme</a>. Dort wird jede Lösung nach der Glasform eingeordnet.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Vorteile"
+     "level": 2,
+     "text": "Passt dieser Aufbau zu Ihnen?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Zweiseitige Steuerung:</strong> Mit der \"Top-down / Bottom-up\"-Funktion können Sie das Plissee sowohl von unten als auch von oben positionieren; Privatsphäre und Tageslicht werden gleichzeitig gesteuert.",
-      "<strong>Minimales Erscheinungsbild:</strong> Bei geschlossener Stellung ist nur ein paar Zentimeter hohes Profil sichtbar.",
-      "<strong>Breite Stoffauswahl:</strong> Funktioniert mit-transparenten, halbtransparenten, Blackout- und Wabenstoffen (wärmedämmend).",
-      "<strong>Montage ohne Bohren:</strong> Kann an PVC- und Aluminiumrahmen mit dem Clipsystem ohne Bohren angebracht werden."
+      "Hat Ihre Scheibe einen rechteckigen Rahmen? Wenn ja, ist der horizontale Aufbau die natürliche Wahl.",
+      "Möchten Sie das Plissee bei Bedarf auch von oben öffnen? Dann sehen Sie sich das zweiseitig öffnende Modell an.",
+      "Haben Sie eine breite Tür oder Schiebescheibe vor sich, die seitlichen Durchgang braucht? Dann arbeitet das vertikale System bequemer.",
+      "Liegt die Scheibe waagerecht oder geneigt? Dann brauchen Sie das Decken- oder das Schrägsystem."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale Einsatzbereiche"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Wohnzimmer- und Sitzfenster",
-      "Schlafzimmer (mit Blackout-Stoff)",
-      "Büros und Arbeitsbereiche",
-      "Küchen- und Badfenster",
-      "Feste Verglasungen über Türen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montageinformationen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kann an Wand, Decke oder Fensterflügel montiert werden. Bei PVC-Rahmen ist mit dem Clip-Beschlag keine Bohrung nötig. Sie können es mit unseren Messvideos selbst montieren oder Unterstützung durch unser Montageteam erhalten.</p>"
+     "text": "<p><strong>Die Wahl des Gewebes</strong> beeinflusst das Aussehen des horizontalen Aufbaus am stärksten. Lichtdurchlässiger Stoff filtert das Tageslicht. Halbdurchlässiges Gewebe hält den Raum gedämpft. Dunkle Optionen schützen den Schlafrhythmus; an den Enden kann trotzdem Licht eindringen. Faltendichte und Oberflächenstruktur bestimmen, welche Spur das geöffnete Plissee auf der Scheibe hinterlässt. Die Farbe verstärkt oder mildert diese Wirkung. Um ein Muster in die Hand zu nehmen, sehen Sie sich die <a href='/de/stoffmuster/'>Stoffmuster</a> an. Wenn Sie beim Aufmaß nicht weiterkommen, hilft die <a href='/de/messanleitung/'>Messanleitung</a>. Da sich das Licht im Tagesverlauf ändert, vergleichen Sie das Muster <em>morgens und abends</em>. Derselbe Stoff sieht nicht zu jeder Stunde gleich aus.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Welche Fenster passen zum horizontalen Plissee?",
+     "answer": "Es passt zu ebenen Scheiben mit rechteckigem Rahmen: Flügelfenstern, Festverglasungen und Türscheiben. Bei sehr breiten Öffnungen ist das vertikale System, bei waagerechten oder geneigten Scheiben sind das Decken- und das Schrägsystem besser geeignet."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Häufig gestellte Fragen"
+     "question": "Lässt sich das Plissee sowohl von unten als auch von oben öffnen?",
+     "answer": "Beim Modell mit drittem Profil ist das möglich. Oberer und unterer Teil lassen sich unabhängig voneinander positionieren; der obere Teil lässt das Tageslicht herein, der untere nimmt die Sicht."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Für welche Fenster eignet sich das horizontale Plissee?",
-       "answer": "<p>Es passt zu allen ebenen, rechteckigen Fenstern: PVC-Fenster mit Flügel, Festverglasungen, Aluminium- und Holzrahmen. Für schräge oder Sonderform-Fenster sehen Sie sich unsere Spezialsysteme an.</p>"
-      },
-      {
-       "question": "Wie soll ich das Maß nehmen?",
-       "answer": "<p>Sie müssen Breite und Höhe mit Millimeterpräzision von innen am Glasrand messen. Wenn Sie die Schritte in unserem Messleitfaden befolgen, ist das Fehlerrisiko ausgeschlossen; dennoch bieten wir Unterstützung im Rahmen unserer Maßgarantie.</p>"
-      },
-      {
-       "question": "Bietet es Abdunklung (Blackout)?",
-       "answer": "<p>Ja. Unsere Blackout-Plissee-Stoffe schneiden 95-99% des Lichts ab. Für minimale Seitenlücken empfehlen wir das System mit seitlichen Führungsseilen oder mit Kassette.</p>"
-      },
-      {
-       "question": "Wie wird es gereinigt?",
-       "answer": "<p>Plissee-Stoffe sind antistatisch; sie ziehen keinen Staub an. Sie können mit einem feuchten Tuch abgewischt werden, manche Stoffe sind bei niedriger Temperatur waschbar. Eine detaillierte Pflegeanleitung wird mit dem Produkt geliefert.</p>"
-      }
-     ]
+     "question": "Wie funktioniert das schnurlose horizontale Plissee?",
+     "answer": "Das untere Ende wird direkt angefasst; es genügt, es nach oben zu schieben oder nach unten zu ziehen. Es bleibt keine Schnur hängen. Varianten mit Schnur und mit Motor können je nach Produkt zusätzlich angeboten werden."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen horizontalem und vertikalem Plissee?",
+     "answer": "Beim horizontalen System bewegt sich der Stoff nach oben und unten, beim vertikalen sammelt er sich zur Seite. Bei Standardfenstern steht der horizontale Aufbau im Vordergrund, bei großen Glasflächen und Türen der vertikale."
     }
    ]
   },
   "nl": {
-   "title": "Horizontaal Plisségordijn",
+   "title": "Horizontaal plisségordijnsysteem",
    "slug": "horizontaal-plissegordijn",
-   "summary": "Het meest voorkomende plissé-systeem. De stof vouwt verticaal bij het openen; toepasbaar op alle vlakke oppervlakken van standaardramen tot brede beglazing.",
-   "meta_title": "Horizontaal Plisségordijn | Maatwerk",
-   "meta_description": "Horizontaal Plisségordijn: voor alle vlakke ramen, met tweerichtingsbediening, verduisterende opties en boorvrije montage. Maatwerk, snelle levering.",
+   "summary": "Bij dit systeem liggen de vouwen in horizontale lijnen en opent het raam van boven of van onderen. De pagina legt de werking, de geschikte ramen en de grenzen uit.",
+   "meta_title": "Horizontaal plisségordijnsysteem | Boven- en onderaf",
+   "meta_description": "Horizontaal plisségordijnsysteem: de stof vouwt verticaal en opent het raam van onderen of van boven. Werking, geschikte ramen en grenzen op deze pagina.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Het horizontale plisségordijnsysteem legt de vouwen in horizontale lijnen en opent het glas van boven of van onderen. Het doek loopt tussen de rail bovenaan en het eindprofiel onderaan. Open laat het een smal pakket vouwen boven of onder achter. De beweging is enkelvoudig: omhoog, omlaag, nooit zijwaarts. Door die eenvoud past dezelfde opbouw in de meeste rechthoekige kozijnen. <strong>Voor een standaardraam is dit meestal de eerste oplossing</strong> om naar te kijken. Het verticale, het plafond- en het schuine systeem passen dezelfde stof aan andere posities aan. Het horizontale systeem is het basismodel van de hele familie.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Belangrijkste kenmerken"
+     "text": "Wat het boven- en het onderprofiel doen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het profiel bovenaan zet het gordijn vast, het profiel onderaan draagt het vrije uiteinde. Schuift u het onderprofiel omhoog, dan komen de vouwen op elkaar te liggen. Trekt u het omlaag, dan vouwt het doek open. Het aantal vouwen bepaalt hoe hoog het gordijn gesloten is. Bij sommige modellen zit er een derde profiel tussen. Het gordijn opent dan zowel van onderen als van boven. Het bovenste deel <em>laat daglicht binnen</em>, terwijl het onderste deel het zicht op ooghoogte afschermt. Bij het koordloze model raakt u het onderprofiel rechtstreeks aan. Er zijn ook modellen met koord en met motor. Welke variant wordt aangeboden, verschilt per product; bij hoge of moeilijk bereikbare ramen is een motor vaak prettig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "De sterke punten van het horizontale systeem"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Passend voor alle vlakke oppervlakken: Maatwerk met millimeterprecisie voor standaardramen, vaste beglazing en glazeduren.",
-      "Dubbele openingsrichting: Positioneer het gordijn van onder en boven met de top-down-/bottom-up-optie.",
-      "Montage zonder boren: Installatie in 5 minuten zonder het kozijn te beschadigen met clipbeslagen.",
-      "Blackout-compatibiliteit: Volledige verduistering en warmte-isolatie met blackout- en honingraatstoffen."
+      "Bediening in twee richtingen: met een derde onderdeel staan het boven- en het onderdeel los van elkaar.",
+      "Koordloos gebruik: u stelt het gordijn in door het onderprofiel aan te raken, zonder hangend koord.",
+      "Traploze stand: het gordijn blijft staan waar u het loslaat, dus u bepaalt zelf hoeveel licht binnenkomt.",
+      "Smal pakket: een geopend gordijn steekt niet over de zijmuur uit en ligt aan één kant bijeen.",
+      "Keuze in lichtklasse: lichtdoorlatend, halfverduisterend en volledig verduisterend worden in dezelfde opbouw gemaakt."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wat is het horizontale plisségordijn-systeem?"
+     "text": "Bij welke ramen werkt het goed?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het horizontale plisségordijn is het meest voorkomende plissé-systeem waarbij de stof bij het openen verticaal (van onder naar boven of omgekeerd) als een accordaccordion vouwt. Het past op bijna elk vlak raamoppervlak, van standaard ramen met vleugels tot vaste beglazing, en wordt met millimeterprecisie op maat gemaakt.</p>"
+     "text": "<p>Elk rechthoekig raam met een kozijn past bij deze opbouw. Een andere hoogte verstoort de nette stapeling bovenaan of onderaan niet. De functie van de kamer stuurt ook de keuze van de lichtklasse. <u>Een lichtdoorlatende stof in de woonkamer</u> en <u>volledige verduistering in de slaapkamer</u> komen vaak voor. De tabel zet de gangbare plaatsen op een rij. In elke rij staat een detail om te onthouden. Bij ramen met een draaiende vleugel let u erop of het gordijn de vleugel kan hinderen; dat onderwerp hoort bij het framesysteem. Zoek de rij die het best bij uw raam past en beperk zo de kandidaten. Ga daarna naar de uitleg over dat gebied. Zo verliest u geen tijd aan onnodige opties.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ruimte / raam",
+      "Wat dit systeem doet",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Woonkamer",
+       "Laat het bovendeel open en dekt het onderdeel af",
+       "Open ligt het pakket zichtbaar aan één kant"
+      ],
+      [
+       "Slaapkamer",
+       "Zorgt met donkere stof voor een slaapklimaat",
+       "Ook bij volledige verduistering kan er langs de zijkanten licht binnenvallen"
+      ],
+      [
+       "Keuken",
+       "Houdt met een lichtdoorlatende stof inkijk tegen en behoudt het daglicht",
+       "Het laagste punt van het onderprofiel wordt begrensd door de vensterbank"
+      ],
+      [
+       "Vast glas",
+       "Blijft op de gewenste hoogte staan, omdat er geen vleugel openklapt",
+       "Bij ramen met vleugel kan de openende vleugel het gordijn raken"
+      ]
+     ],
+     "caption": "Ruimtes waar het horizontale systeem veel wordt gebruikt"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Hoe werkt het?"
+     "level": 2,
+     "text": "Wanneer het horizontale systeem tekortschiet"
     },
     {
      "type": "paragraph",
-     "text": "<p>In het systeem beweegt de stof op koorden die tussen het bovenste en onderste railprofiel gespannen zijn. Wanneer het onderste profiel omlaag wordt getrokken, vlakt de stof zich uit; wanneer het omhoog wordt geschoven, verzamelen de plissé-vouwen zich compact bovenaan. Koord-, touw- of volledig koordloze versies (duwen-trekken aan de greep) zijn beschikbaar.</p>"
+     "text": "<p>Is de opening duidelijk breder dan hoog, dan werkt een systeem dat zijwaarts opbergt natuurlijker. Een breed doek omhoogtrekken maakt het pakket onnodig groot. Schuifdeuren en balkondeuren horen in deze groep; het <a href='/nl/verticaal-plissegordijn/'>verticale plisségordijn</a> laat de doorgang hier vrij. In een serre of veranda, waar het glas boven uw hoofd ligt, houdt het <a href='/nl/plafondplissegordijn/'>plafondsysteem</a> het doek met zijdraden op zijn plaats. Voor schuine ramen, zoals een dakraam, wordt een <a href='/nl/schuinplissegordijn/'>schuin systeem</a> gemaakt. Een gordijn dat met de vleugel mee moet bewegen, hoort bij het <a href='/nl/kasplissegordijn/'>framesysteem</a>. Wilt u alle oplossingen naast elkaar zien, ga dan naar de <a href='/nl/plisse-systemen/'>pagina met systemen</a>. Daar wordt elke oplossing vergeleken op glasvorm.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Voordelen"
+     "level": 2,
+     "text": "Past deze opbouw bij u?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Tweezijdige bediening:</strong> Met de \"Top-down / Bottom-up\"-functie kunt u het gordijn zowel van onder als van boven positioneren; privacy en daglicht worden tegelijkertijd beheerd.",
-      "<strong>Minimale uitstraling:</strong> Bij ingestelde stand is slechts een paar centimeter hoog profiel zichtbaar.",
-      "<strong>Brede stofkeuze:</strong> Werkt met doorschijnende, halfdoorschijnende, blackout- en honingraatstoffen (warmte-isolerend).",
-      "<strong>Montage zonder boren:</strong> Kan op PVC- en aluminiumkozijnen met het clipsysteem worden aangebracht zonder te boren."
+      "Heeft uw raam een rechthoekig kozijn? Dan is het horizontale systeem de vanzelfsprekende keuze.",
+      "Wilt u het gordijn zo nodig ook van boven openen? Kijk dan naar het model met twee openingsrichtingen.",
+      "Staat u voor een brede deur of schuifpui waar u zijwaarts doorheen wilt? Dan werkt het verticale systeem gemakkelijker.",
+      "Ligt het glas horizontaal of schuin? Dan hebt u een plafond- of schuin systeem nodig."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale gebruiksgebieden"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Woonkamer- en zitkamerraam",
-      "Slaapkamers (met verduisterende stof)",
-      "Kantoren en werkplekken",
-      "Keuken- en badkamerraam",
-      "Vaste beglazing boven deuren"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montage-informatie"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kan aan wand, plafond of raamvleugel worden gemonteerd. Bij PVC-kozijnen is met de clipbevestiging geen boorwerk nodig. U kunt het zelf installeren met onze meetvideo's of met ondersteuning van ons montageteam.</p>"
+     "text": "<p><strong>De stofkeuze</strong> bepaalt het meest hoe het horizontale systeem eruitziet. Een lichtdoorlatende stof filtert het daglicht. Een halfdoorlatende stof houdt de kamer schemerig. Een donkere optie beschermt uw slaapritme; langs de randen kan er toch licht doorkomen. De vouwdichtheid en de structuur van het oppervlak bepalen welk beeld het geopende gordijn voor het glas achterlaat. De kleur versterkt of verzacht dat effect. Wilt u een voorbeeld in handen hebben, bekijk dan de <a href='/nl/stofstalen/'>stofstalen</a>. Loopt u vast bij het opmeten, dan helpt de <a href='/nl/meetgids/'>meetgids</a> u verder. Het licht wisselt de hele dag, dus vergelijk de stalen <em>ochtends en avonds</em>. Dezelfde stof ziet er niet op elk uur hetzelfde uit.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Bij welke ramen past een horizontaal plisségordijn?",
+     "answer": "Het past bij vlakke ramen met een rechthoekig kozijn: ramen met vleugel, vast glas en deurglas. Bij zeer brede openingen is het verticale systeem geschikter, bij horizontaal of schuin glas het plafond- of schuine systeem."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Veelgestelde vragen"
+     "question": "Kan ik het gordijn zowel van onderen als van boven openen?",
+     "answer": "Met het model met derde profiel kan dat. Het boven- en het onderdeel staan los van elkaar: het bovendeel laat daglicht binnen, terwijl het onderdeel het zicht afschermt."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Voor welke ramen is het horizontale plissé geschikt?",
-       "answer": "<p>Het past op alle vlakke, rechthoekige ramen: PVC-ramen met vleugels, vaste beglazing, aluminium- en houten kozijnen. Bekijk onze systemen voor schuine of speciale vormramen.</p>"
-      },
-      {
-       "question": "Hoe moet ik de maat nemen?",
-       "answer": "<p>U hoeft breedte en hoogte met millimeterprecisie van binnenuit aan de glaslat te meten. Als u de stappen in onze meetgids volgt, is het foutrisico uitgesloten; toch bieden we ondersteuning onder onze maatgarantie.</p>"
-      },
-      {
-       "question": "Biedt het verduistering (blackout)?",
-       "answer": "<p>Ja. Onze blackout-plissé-stoffen snijden 95-99% van het licht. Voor minimale zijkanten bevelen we het systeem met zijdelingse geleidedraden of met behuizing aan.</p>"
-      },
-      {
-       "question": "Hoe wordt het schoongemaakt?",
-       "answer": "<p>Plissé-stoffen zijn antistatisch; ze trekken geen stof aan. Ze kunnen met een vochtige doek worden afgewist, sommige stoffen zijn wasbaar op lage temperatuur. Een gedetailleerde verzorgingsgids wordt met het product meegestuurd.</p>"
-      }
-     ]
+     "question": "Hoe werkt een koordloos horizontaal plisségordijn?",
+     "answer": "U raakt het onderprofiel rechtstreeks aan; omhoogduwen of omlaagtrekken is genoeg. Er blijft geen hangend koord over. Modellen met koord en met motor kunnen per product apart worden aangeboden."
+    },
+    {
+     "question": "Wat is het verschil tussen een horizontaal en een verticaal plisségordijn?",
+     "answer": "Bij het horizontale systeem beweegt het doek omhoog en omlaag, bij het verticale systeem wordt het zijwaarts opgeborgen. Voor een standaardraam valt de keuze vaak op horizontaal, voor brede glaspartijen en deuren op verticaal."
     }
    ]
   },
   "fr": {
-   "title": "Store plissé horizontal",
+   "title": "Système de store plissé horizontal",
    "slug": "store-plisse-horizontal",
-   "summary": "Le système de store plissé le plus courant. Le tissu se plisse verticalement à l'ouverture ; s'applique à toutes les surfaces planes des fenêtres standard aux grands vitrages.",
-   "meta_title": "Store plissé horizontal | Fabrication sur mesure",
-   "meta_description": "Store plissé horizontal : pour toutes les fenêtres, commande bidirectionnelle, options occultantes et pose sans perçage. Sur mesure, livraison rapide.",
+   "summary": "Les plis s'empilent en lignes horizontales et le store dégage la vitre par le haut ou par le bas. Cette page décrit son fonctionnement, les fenêtres qui lui conviennent et ses limites.",
+   "meta_title": "Système de store plissé horizontal | Ouverture bas-haut",
+   "meta_description": "Système de store plissé horizontal : le tissu se replie en hauteur et dégage la fenêtre par le bas ou le haut. Fonctionnement, fenêtres adaptées, limites.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le système de store plissé horizontal range ses plis en lignes horizontales et dégage la vitre par le haut ou par le bas. Le tissu se tend entre le rail supérieur et la barre inférieure. À l'ouverture, les plis forment une pile étroite en haut ou en bas. Le mouvement n'a qu'un seul axe : vers le haut, vers le bas, sans aucun déplacement latéral. Cette simplicité permet d'appliquer le même montage à la plupart des cadres rectangulaires. <strong>Pour une fenêtre standard, c'est souvent la première solution à examiner.</strong> Les systèmes vertical, de plafond et incliné adaptent le même tissu à d'autres positions. Le système horizontal reste le modèle de base de la famille.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Caractéristiques principales"
+     "text": "Le rôle des barres haute et basse"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le profilé supérieur fixe le store, tandis que la barre inférieure porte l'extrémité libre. Quand vous poussez la barre vers le haut, les plis se superposent ; quand vous la tirez vers le bas, le tissu se déploie. Le nombre de plis détermine la hauteur occupée par le store fermé. Sur certains modèles, un troisième profilé s'intercale au milieu. Le store s'ouvre alors aussi bien par le bas que par le haut. La partie haute <em>laisse entrer la lumière du jour</em>, tandis que la partie basse coupe les vues à hauteur des yeux. Sur le modèle sans cordon, on saisit directement la barre inférieure. Des options à cordon et motorisées peuvent aussi exister. Leur disponibilité dépend du produit ; sur une vitre haute ou difficile d'accès, le moteur apporte souvent un vrai confort.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Les atouts de la structure horizontale"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "S'adapte à toutes les surfaces planes: Fabrication sur mesure au millimètre pour fenêtres standard, vitrages fixes et portes vitrées.",
-      "Ouverture double face: Positionnez le store par le bas et par le haut avec l'option top-down / bottom-up.",
-      "Pose sans perçage: Installation en 5 minutes sans endommager le cadre avec des fixations à clips.",
-      "Compatibilité blackout: Obscurité totale et isolation thermique avec les tissus blackout et nid d'abeille."
+      "Ouverture double face : avec un troisième profilé, les parties haute et basse se positionnent indépendamment.",
+      "Utilisation sans cordon : on règle le store en touchant la barre inférieure, sans aucun cordon qui pend.",
+      "Arrêt à n'importe quelle hauteur : le store reste là où on le lâche, la lumière entre donc autant que vous le souhaitez.",
+      "Pile compacte : le store ouvert ne déborde pas sur le mur latéral et se rassemble à une extrémité.",
+      "Choix de l'opacité : voile, tamisant et occultant sont fabriqués selon le même montage."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Qu'est-ce que le système de store plissé horizontal ?"
+     "text": "Sur quelles vitres convient-il ?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé horizontal est le système de store plissé le plus courant où le tissu se plisse verticalement (de bas en haut ou inversement) comme un accordéon à l'ouverture. Il s'adapte à presque toutes les surfaces vitrées planes, des fenêtres standard à vantaux aux vitrages fixes, et est fabriqué sur mesure avec une précision millimétrique.</p>"
+     "text": "<p>Toute vitre rectangulaire à cadre se prête à ce montage. Une hauteur variable ne gêne pas l'alignement des plis, ni en haut ni en bas. La fonction de la pièce oriente aussi le choix de l'opacité. <u>Un voile au salon</u> et <u>un occultant dans la chambre</u> forment des associations courantes. Le tableau rassemble les emplacements fréquents, avec pour chaque ligne un détail à garder en tête. Sur les fenêtres à battants, il faut vérifier que le store ne gêne pas l'ouvrant ; ce point relève du système en caisson. Repérez la ligne la plus proche de votre vitre pour réduire le choix, puis passez au détail de cet usage. Vous évitez ainsi de perdre du temps avec des options inutiles.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Pièce / fenêtre",
+      "Ce que fait ce système",
+      "Point d'attention"
+     ],
+     "rows": [
+      [
+       "Salon",
+       "Laisse la partie haute ouverte et couvre la partie basse",
+       "Ouverte, la pile reste visible à une extrémité"
+      ],
+      [
+       "Chambre",
+       "Crée une ambiance propice au sommeil avec un tissu foncé",
+       "Même en occultant total, un peu de lumière peut passer sur les côtés"
+      ],
+      [
+       "Cuisine",
+       "Coupe les vues extérieures avec un voile et garde la lumière du jour",
+       "La course basse du store est limitée par le rebord"
+      ],
+      [
+       "Vitrage fixe",
+       "Sans battant, le store s'arrête à la hauteur voulue",
+       "Sur une vitre à battant, l'ouvrant peut gêner le store"
+      ]
+     ],
+     "caption": "Emplacements où le système horizontal est le plus utilisé"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Comment ça marche ?"
+     "level": 2,
+     "text": "Quand la structure horizontale ne suffit pas"
     },
     {
      "type": "paragraph",
-     "text": "<p>Dans le système, le tissu se déplace sur des cordons tendus entre le profil de rail supérieur et inférieur. Lorsque le profil inférieur est tiré vers le bas, le tissu se déplie ; lorsqu'il est poussé vers le haut, les plis se rassemblent de façon compacte en haut. Des versions à cordon, à ficelle ou entièrement sans cordon (pousser-tirer sur le corps) sont disponibles.</p>"
+     "text": "<p>Si la largeur de l'ouverture dépasse nettement la hauteur, un système qui se rassemble sur le côté fonctionne plus naturellement. Relever un tissu très large gonfle inutilement la pile. Les portes coulissantes et les sorties de balcon entrent dans ce cas ; le <a href='/fr/store-plisse-vertical/'>store plissé vertical</a> y laisse le passage libre. Dans une véranda ou un jardin d'hiver, où la vitre est au-dessus de la tête, le <a href='/fr/store-plisse-de-plafond/'>système de plafond</a> maintient le tissu avec des fils latéraux. Pour les vitres inclinées, comme une fenêtre de toit, on prévoit le <a href='/fr/store-plisse-incline/'>système incliné</a>. Un store qui doit suivre le mouvement de l'ouvrant relève du <a href='/fr/store-plisse-en-caisson/'>système en caisson</a>. Pour voir toutes les solutions côte à côte, rendez-vous sur la <a href='/fr/plisses-systemes/'>page des systèmes</a>. Chaque solution y est comparée selon la forme de la vitre.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantages"
+     "level": 2,
+     "text": "Cette structure est-elle faite pour vous ?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Contrôle double face :</strong> Avec la fonction \"Top-down / Bottom-up\", vous pouvez positionner le store par le bas et par le haut ; intimité et lumière du jour sont gérées simultanément.",
-      "<strong>Apparence minimale :</strong> En position repliée, seul un profil de quelques centimètres est visible.",
-      "<strong>Large choix de tissus :</strong> Fonctionne avec des tissus voile, semi-transparents, blackout et nid d'abeille (isolants thermiques).",
-      "<strong>Pose sans perçage :</strong> Peut être installé sur les cadres PVC et aluminium avec le système à clips sans percer."
+      "Votre vitre a-t-elle un cadre rectangulaire ? Si oui, la structure horizontale est le choix naturel.",
+      "Souhaitez-vous aussi pouvoir ouvrir le store par le haut ? Si oui, regardez le modèle à ouverture double face.",
+      "Avez-vous devant vous une grande porte ou une baie coulissante qui demande un passage latéral ? Dans ce cas, le système vertical est plus à l'aise.",
+      "La vitre est-elle horizontale ou inclinée ? Alors il vous faut un système de plafond ou incliné."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Domaines d'utilisation idéaux"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Fenêtres de salon et de séjour",
-      "Chambres (avec tissu occultant)",
-      "Bureaux et espaces de travail",
-      "Fenêtres de cuisine et de salle de bain",
-      "Vitrages fixes au-dessus des portes"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Informations de pose"
     },
     {
      "type": "paragraph",
-     "text": "<p>Peut être fixé au mur, au plafond ou au battant. Sur les ouvrants PVC, le clip ne nécessite aucun perçage. Vous pouvez l'installer vous-même avec nos vidéos de mesure ou obtenir l'aide de notre équipe de pose.</p>"
+     "text": "<p><strong>Le choix du tissu</strong> est la décision qui influence le plus l'aspect de la structure horizontale. Le voile filtre la lumière du jour. Un tissu semi-transparent garde la pièce tamisée. Un tissu foncé protège le sommeil ; un peu de lumière peut toutefois passer aux extrémités. La densité des plis et la texture déterminent la trace que le store ouvert laisse sur la vitre. La couleur renforce ou adoucit cet effet. Pour voir un échantillon en main, consultez les <a href='/fr/echantillons-de-tissu/'>échantillons de tissu</a>. Si vous hésitez sur une dimension, le <a href='/fr/guide-de-mesure/'>guide de mesure</a> vous accompagne. Comme la lumière change au fil de la journée, comparez l'échantillon <em>le matin et le soir</em>. Un même tissu ne paraît pas identique à toute heure.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "À quelles fenêtres convient le store plissé horizontal ?",
+     "answer": "Il convient aux vitres planes à cadre rectangulaire : fenêtres à battants, vitrages fixes et portes vitrées. Pour les très larges ouvertures, le système vertical est plus adapté ; pour les vitres horizontales ou inclinées, les systèmes de plafond et incliné."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Questions fréquentes"
+     "question": "Peut-on ouvrir le store à la fois par le bas et par le haut ?",
+     "answer": "Oui, avec le modèle à troisième profilé. Les parties haute et basse se positionnent indépendamment : la partie haute laisse entrer la lumière du jour, la partie basse coupe les vues."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "À quelles fenêtres le store plissé horizontal convient-il ?",
-       "answer": "<p>Il convient à toutes les fenêtres planes et rectangulaires : fenêtres PVC à vantaux, vitrages fixes, cadres aluminium et bois. Consultez nos systèmes spéciaux pour fenêtres inclinées ou de forme.</p>"
-      },
-      {
-       "question": "Comment dois-je prendre la mesure ?",
-       "answer": "<p>Il suffit de mesurer la largeur et la hauteur au millimètre de l'intérieur au bord du vitrage. Si vous suivez les étapes de notre guide de mesure, le risque d'erreur est éliminé ; nous offrons néanmoins un support dans le cadre de notre garantie de mesure.</p>"
-      },
-      {
-       "question": "Fait-il de l'obscurité (blackout) ?",
-       "answer": "<p>Oui. Nos tissus plissés blackout coupent 95-99% de la lumière. Pour des interstices latéraux minimaux, nous recommandons le système avec guide-fils latéraux ou avec caisson.</p>"
-      },
-      {
-       "question": "Comment se fait le nettoyage ?",
-       "answer": "<p>Les tissus plissés sont antistatiques ; ils n'attirent pas la poussière. Ils peuvent être essuyés avec un chiffon humide, certains tissus sont lavables à basse température. Un guide d'entretien détaillé est envoyé avec le produit.</p>"
-      }
-     ]
+     "question": "Comment fonctionne le store plissé horizontal sans cordon ?",
+     "answer": "On saisit directement la barre inférieure : il suffit de la pousser vers le haut ou de la tirer vers le bas. Aucun cordon ne pend. Des options à cordon et motorisées peuvent être proposées selon le produit."
+    },
+    {
+     "question": "Quelle différence entre le store plissé horizontal et le vertical ?",
+     "answer": "Sur le système horizontal, le tissu monte et descend ; sur le vertical, il se rassemble sur le côté. L'horizontal s'impose sur une fenêtre standard, le vertical sur les grandes surfaces vitrées et les portes."
     }
    ]
   }

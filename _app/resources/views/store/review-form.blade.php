@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('store.review_form.title_page')" :description="__('page_header.descriptions.review_form')" />
+    <x-store.page-header :title="__('store.review_form.title_page')" :description="__('page_header.descriptions.review_form')" />
 
     <section class="container-page section-space flex min-w-0 flex-col gap-group">
         <livewire:store.review-form :order-id="$orderId" :expires="$expires" />

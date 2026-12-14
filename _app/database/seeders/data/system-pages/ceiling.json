@@ -2,542 +2,622 @@
  "kind": "system",
  "locales": {
   "tr": {
-   "title": "Tavan Plise Perde",
+   "title": "Tavan Plise Perde Sistemi",
    "slug": "tavan-plise-perde",
-   "summary": "Kış bahçeleri, çatı pencereleri ve skylight camları için yatay/eğimli montaja özel gerilimli sistem.",
-   "meta_title": "Tavan Plise Perde | Kış Bahçesi ve Çatı Camı",
-   "meta_description": "Tavan Plise Perde: kış bahçesi, skylight ve çatı pencereleri için gerilimli, sarkmaz ve motor seçenekli özel üretim sistemler. Ölçünüze göre hazırlanır.",
+   "summary": "Başın üstündeki yatay camlarda perdeyi yan tellerle cama yakın tutan sistemdir. Çalışma biçimini, uygun alanları ve eğimli sistemle sınırını anlatır.",
+   "meta_title": "Tavan Plise Perde Sistemi | Yatay Cam Tavanlar",
+   "meta_description": "Tavan Plise Perde Sistemi: kış bahçesi, veranda ve ışıklık gibi yatay cam tavanlarda bezi yan tellerle yüzeye yakın tutan sistem. Alanlar ve sınırlar.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Tavan Plise Perde Sistemi, yatay cam tavanlarda bezi yan tellerle yüzeye yakın tutan sistemdir. Cam yataya çok yakın duruyorsa doğru seçim budur. Dik camda perde kendi ağırlığıyla aşağı iner. Başın üstündeki camda ise aynı ağırlık bezi yüzeyden uzaklaştırıp sarkıtır. Yan kılavuzlar bu eğilimi önler. <strong>Kış bahçesi, veranda ve ışıklık</strong> gibi tepeden ışık alan mekânlar bu çözüme başvurur. Güneş buralarda yukarıdan gelir; parlama ve ısınma yan cepheye göre daha çok hissedilir. Işığı ayarlamak bu yüzden günlük bir iş hâline gelir.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Öne Çıkan Özellikler"
+     "text": "Yan Teller Perdeyi Nasıl Tutar?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Örtünün iki ucundan geçen teller ya da kılavuzlar cam boyunca uzanır. Perde bu hatlar üzerinde kayar. Hatlar camın çevresindeki sabit noktalara bağlanır. Teller gergin olduğu için bez sarkmaz, durduğu noktada kalır. Çubukla ya da kumandayla itildiğinde perde yer değiştirir, bırakıldığında yeni konumunu korur. <u>Yan kılavuz</u>, perdenin sallanmasını da sınırlar. Zamanla teller gevşerse bez sarkmaya başlayabilir; gerginliği arada bir denetlemek şarttır. Motorlu seçenek, elin yetişmediği yüksek camlarda kumanda kolaylığı sağlar. Hareket yolu boyunca gerginlik korunduğu için bez dalgalanmadan ilerler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Cam Tavanlarda Sağladıkları"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Güneş Kontrolü: Üstten gelen güneşi keserek kış bahçesini yaşanır alana dönüştürür.",
-      "Gerilimli Tel Sistemi: Çift yönlü gergin teller kumaşı her açıda düz tutar, sarkma olmaz.",
-      "Isı Yalıtımı: Honeycomb kumaşla yazın serin, kışın sıcak tutan cam bariyeri.",
-      "Motorlu Seçenek: Yüksek ve ulaşılmaz camlar için kumandalı/otomasyonlu kontrol."
+      "Sarkmayan yüzey: yan teller perdeyi cama yakın tutar.",
+      "Güneş kontrolü: tepeden gelen ışık süzülür, parlama azalır.",
+      "Kademeli konum: perde yolun ortasında bırakıldığında olduğu yerde durur.",
+      "Motor seçeneği: ulaşılması zor camlar kumandayla yönetilir.",
+      "Işık sınıfı seçimi: tül, yarı karartma ya da tam karartma aynı düzenle çalışır."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Tavan Plise Perde Sistemi Nedir?"
+     "text": "Hangi Camlar İçin Uygundur?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Tavan plise perde, yatay veya eğimli cam yüzeylerde kullanılmak üzere geliştirilmiş, çift yönlü gerilim telli özel bir plise sistemidir. Yerçekimine karşı çalışabildiği için kış bahçesi tavanları, çatı pencereleri (rooflight/skylight) ve eğimli üst camlarda sarkma yapmadan yıllarca formunu korur.</p>"
+     "text": "<p>Güneşin tepeden vurduğu her cam tavan bu çözümün hedefidir. Yazın üst katta ya da kış bahçesinde sıcaklık hızla yükselir. Yukarıdan giren ışık oturma alanını yazın kullanışsız kılabilir. Parlama ekranlara ve parlak yüzeylere yansır. Cam tavanın altında okumak ya da çalışmak bu yüzden zorlaşır. Perde aydınlığı tümüyle kesmeden bu iki sorunu hafifletir. Tablo düzenin işe yaradığı başlıca alanları sıralar. Her satırda cam tipine özgü bir ayrıntı bulunur. Dik duran yan yüzler ise genellikle başka bir çözümün konusudur; ilgili sayfada anlatılır.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Alan / pencere",
+      "Bu sistemin yaptığı",
+      "Dikkat edilecek nokta"
+     ],
+     "rows": [
+      [
+       "Kış bahçesi tavanı",
+       "Tepeden gelen güneşi süzer, parlamayı azaltır",
+       "Dik duran yan yüzler için yatay ya da dikey sistem gerekir"
+      ],
+      [
+       "Işıklık boşluğu",
+       "Aydınlatma boşluğunda gün ışığını yumuşatır",
+       "Cam dikdörtgen değilse biçime uygun sisteme bakılır"
+      ],
+      [
+       "Veranda camı",
+       "Açık alana yakın kısımda gölge oluşturur",
+       "Tam karartma seçilse bile uçlardan ışık sızabilir"
+      ],
+      [
+       "Atrium tavanı",
+       "Yüksekteki camın ışığını kontrol eder",
+       "El yetişmiyorsa motorlu kumanda düşünülür"
+      ]
+     ],
+     "caption": "Tavan sisteminin sık kullanıldığı alanlar"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Nasıl Çalışır?"
+     "level": 2,
+     "text": "Tavan Sisteminin Yetmediği Durumlar"
     },
     {
      "type": "paragraph",
-     "text": "<p>Sistemde kumaş, iki yandan geçen gerilim telleri sayesinde her açıda gergin tutulur. Perde istenen konumda durur; ne kendi ağırlığıyla kapanır ne de gevşeyip sarkar. Manuel (çubukla veya taşıyıcı profilden) ve motorlu versiyonları mevcuttur.</p>"
+     "text": "<p>Dik duran bir cam için tel düzeni gereksiz karmaşıktır. Bu yüzden her cama aynı çözüm uygulanmaz; gereksiz donanım görüntüyü de kullanımı da ağırlaştırır. Orada <a href='/yatay-plise-perde/'>yatay</a> yapı yeterlidir; geçiş gerektiren balkon kapısında <a href='/dikey-plise-perde/'>dikey</a> yapı yolu açık bırakır. Çatı penceresi ya da mansard camı gibi belirgin eğimle duran cam için <a href='/egimli-plise-perde/'>eğimli sistem</a> seçilir. İkisinin yan tel mantığı ortaktır; fark camın konumundan gelir. Üç kenarlı bir alınlık <a href='/ucgen-plise-perde/'>üçgen yapıya</a> aittir. Bu ayrım, her camın kendi biçimine göre ele alınmasını sağlar. Dokuz seçeneği karşılaştırmak için <a href='/plise-perde-sistemleri/'>sistemler sayfasına</a> geçebilirsiniz.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantajları"
+     "level": 2,
+     "text": "Tavan Sistemi Size Uyar mı?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Sarkmaz yapı:</strong> Gerilimli tel sistemi, kumaşı yatay ve eğimli her pozisyonda düz tutar.",
-      "<strong>Isı kontrolü:</strong> Kış bahçesinde yaz aşırı ısınmasını %70’e kadar azaltır; kışın ısı kaybını keser.",
-      "<strong>Motorlu opsiyon:</strong> Uzaktan kumanda veya akıllı ev entegrasyonu ile ulaşılması zor tavanları yönetin.",
-      "<strong>Özel formlar:</strong> Eğimli, üçgen ve trapez tavan camlarına özel üretim yapılır."
+      "Camınız yatay ya da yataya çok yakın biçimde mi uzanıyor? Evetse tavan düzeni doğru adrestir.",
+      "Güneş perdeye tepeden mi vuruyor? Öyleyse ısı ve parlama kontrolü burada kolaylaşır.",
+      "Cama elinizle uzanmak zor mu? Zorsa motorlu seçeneği düşünün.",
+      "Cam belirgin biçimde eğik, çatı penceresi gibi mi duruyor? Öyleyse eğimli sistem gerekir."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İdeal Kullanım Alanları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Kış bahçesi tavanları",
-      "Çatı pencereleri (skylight, rooflight)",
-      "Eğimli üst cam yüzeyler",
-      "Veranda ve teras üstü camlar",
-      "Teras kapama sistemleri"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montaj Bilgisi"
     },
     {
      "type": "paragraph",
-     "text": "<p>Tavan veya eğimli yüzeye özel aparatlarla monte edilir. Keşif aşamasında eğim açısı ve cam formu ölçülür; üretim bu ölçülere göre yapılır. Motorlu versiyonda elektrik hattı yakınlığı kontrol edilir.</p>"
+     "text": "<p>Cam tavanda doku seçimi, gündüz odanın nasıl göründüğünü belirler. Tül ışığı dağıtır, oturma alanını aydınlık tutar. Yarı geçirgen doku parlamayı azaltır; kitap okunan köşelerde gözü yormaz. Koyu renkler iç mekânı loş gösterir, açık tonlar aydınlığı korur. Karar yönüne ve odanın kullanımına göre verilir. Tam karartma geceyi etkili kılar; uçlardan yine de ışık sızabilir. Renk ile desen kararında <a href='/kumas-numuneleri/'>kumaş numuneleri</a> sayfası yardımcı olur. Ölçü konusundaki sorularınız için <a href='/olcu-rehberi/'>ölçü rehberi</a> yeterlidir. <em>Numuneyi öğle ışığında</em> görmek gerçek sonucu verir.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Tavan plise perde sarkma yapar mı?",
+     "answer": "Yan teller ya da kılavuzlar bezi cama yakın tutar; perde bırakıldığı yerde durur. Teller zamanla gevşerse sarkma başlayabilir, bu yüzden gerginliğin arada bir denetlenmesi gerekir."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "question": "Hangi camlarda tavan sistemi tercih edilir?",
+     "answer": "Kış bahçesi tavanında, ışıklıkta, veranda üstünde ve atrium boşluğunda tercih edilir. Ortak özellik, camın yatay ya da yataya çok yakın durması ve güneşin tepeden gelmesidir."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Tavan plise perde sarkma yapar mı?",
-       "answer": "<p>Hayır. Gerilim teli sistemi sayesinde kumaş her pozisyonda gergin kalır; yatay montajda bile yıllar içinde form kaybı yaşanmaz.</p>"
-      },
-      {
-       "question": "Ulaşamadığım yüksek camı nasıl açıp kapatacağım?",
-       "answer": "<p>Manuel sistemlerde uzatma çubuğuyla kontrol edilir; motorlu versiyonda ise uzaktan kumanda veya duvar şalteri kullanılır.</p>"
-      },
-      {
-       "question": "Kış bahçesi çok mu ısınıyor? Plise çözer mi?",
-       "answer": "<p>Evet. Tavan camlarından gelen direkt güneş ısı yükünün en büyük kaynağıdır. Reflektif/honeycomb plise kumaşları bu ısının büyük bölümünü keserek iç ortamı belirgin şekilde serinletir.</p>"
-      },
-      {
-       "question": "Eğimli çatı penceresine olur mu?",
-       "answer": "<p>Evet, tavan sistemimiz 0-90 derece arası eğimlerde çalışır. Eğim açısına göre doğru gerilim yapılandırması yapılır.</p>"
-      }
-     ]
+     "question": "Yüksekteki cama nasıl ulaşılır?",
+     "answer": "Çubukla ya da motorlu seçenekle ulaşılır. Motorlu yapıda perde kumandayla ayarlanır. Elin yetişmediği yüksek camlarda bu seçenek günlük kullanımı kolaylaştırır."
+    },
+    {
+     "question": "Tavan sistemi ile eğimli sistem arasındaki fark nedir?",
+     "answer": "İkisi de yan tellerle çalışır. Tavan sistemi yatay ya da yataya çok yakın cam tavanlar içindir. Eğimli sistem, çatı penceresi ve mansard gibi belirgin eğimle duran camlarda kullanılır."
     }
    ]
   },
   "en": {
-   "title": "Ceiling Pleated Blind",
+   "title": "Ceiling Pleated Blind System",
    "slug": "ceiling-pleated-blind",
-   "summary": "Tensioned system special for horizontal/sloped mounting for winter gardens, roof windows and skylight glass.",
-   "meta_title": "Ceiling Pleated Blind | Winter Garden and Roof Glass",
-   "meta_description": "Ceiling Pleated Blind: tensioned, sag-free and optionally motorised custom solutions for conservatories, skylights and roof windows, made to measure.",
+   "summary": "On overhead horizontal glass, this system keeps the blind close to the glass with side wires. Here is how it works, where it fits and where the sloped system takes over.",
+   "meta_title": "Ceiling Pleated Blind System | Horizontal Glass Roofs",
+   "meta_description": "Ceiling Pleated Blind System: holds the fabric close to horizontal glass roofs such as conservatories and verandas with side wires. Uses and limits.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The Ceiling Pleated Blind System holds the fabric close to the surface with side wires on horizontal glass roofs. If the glass lies almost flat, this is the right choice. On upright glass, a blind drops under its own weight. On overhead glass, the same weight pulls the fabric away from the surface and lets it sag. Side guides prevent this tendency. <strong>Conservatories, verandas and skylights</strong> are the kinds of spaces that take light from above and turn to this solution. The sun comes from overhead there, and glare and heat are felt more than on a side wall. Adjusting the light therefore becomes a daily task.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Key Features"
+     "text": "How the Side Wires Hold the Blind"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wires or guides run along both ends of the blind, across the length of the glass. The blind slides along these lines. The lines are fixed to anchor points around the glass. Because the wires are taut, the fabric does not sag and stays where you leave it. When you push it with a pole or a remote, the blind changes position and keeps its new position once released. The <u>side guide</u> also limits how much the blind sways. If the wires loosen over time, the fabric can start to sag, so you need to check the tension now and then. A motorized option makes operation easy on high glass that you cannot reach by hand. Because tension is maintained along the whole path, the fabric moves without rippling.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What They Offer on Glass Roofs"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Sun Control: Cuts sunlight coming from above, turning the winter garden into a liveable space.",
-      "Tensioned Cord System: Dual-direction tension cords keep the fabric flat at every angle, no sagging.",
-      "Heat Insulation: Glass barrier that keeps cool in summer and warm in winter with honeycomb fabric.",
-      "Motorised Option: Remote-controlled/automated control for high and unreachable glass."
+      "A surface that does not sag: the side wires keep the blind close to the glass.",
+      "Sun control: light from overhead is filtered, and glare is reduced.",
+      "Gradual positioning: when you leave the blind in the middle of its path, it stays where it is.",
+      "Motor option: hard-to-reach glass is operated by remote.",
+      "Choice of light level: sheer, light filtering or blackout fabrics work in the same layout."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "What Is the Ceiling Pleated Blind System?"
+     "text": "Which Glass Is It Suited To?"
     },
     {
      "type": "paragraph",
-     "text": "<p>The ceiling pleated blind is a special pleated system with dual-direction tension cords developed for use on horizontal or sloped glass surfaces. Since it can work against gravity, it preserves its shape for years without sagging on winter garden ceilings, roof windows (rooflight/skylight) and sloped upper glass.</p>"
+     "text": "<p>Any glass roof that the sun strikes from above is a target for this solution. In summer, the temperature climbs quickly on an upper floor or in a conservatory. Light coming in from above can make a seating area unusable in summer. Glare is reflected on screens and shiny surfaces. That makes reading or working under a glass roof harder. The blind eases both problems without cutting off the daylight entirely. The table lists the main places where this layout works. Each row has a detail specific to the type of glass. Upright side surfaces are usually the subject of a different solution, which is explained on the relevant page.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Space / window",
+      "What this system does",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "Conservatory roof",
+       "Filters the sun from above and reduces glare",
+       "Upright side surfaces need a horizontal or vertical system"
+      ],
+      [
+       "Skylight shaft",
+       "Softens the daylight in the lighting well",
+       "If the glass is not rectangular, look at the system that fits its shape"
+      ],
+      [
+       "Veranda glass",
+       "Creates shade in the area close to the open space",
+       "Even with full blackout, light can leak in at the ends"
+      ],
+      [
+       "Atrium roof",
+       "Controls the light from the high glass",
+       "If you cannot reach it by hand, consider a motorized remote"
+      ]
+     ],
+     "caption": "Spaces where the ceiling system is commonly used"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "How Does It Work?"
+     "level": 2,
+     "text": "Where the Ceiling System Falls Short"
     },
     {
      "type": "paragraph",
-     "text": "<p>In the system, the fabric is kept taut at every angle thanks to tension cords passing from both sides. The blind stays in the desired position; it neither closes by its own weight nor loosens and sags. Manual (with rod or carrier profile) and motorised versions are available.</p>"
+     "text": "<p>For upright glass, a wire layout is needlessly complicated. That is why the same solution is not applied to every window; unnecessary hardware makes both the look and the use heavier. There, the <a href='/en/horizontal-pleated-blind/'>horizontal</a> design is enough, and on a balcony door that needs passage, the <a href='/en/vertical-pleated-blind/'>vertical</a> design leaves the way open. For glass that sits at a clear angle, such as a roof window or a mansard window, choose the <a href='/en/sloped-pleated-blind/'>sloped system</a>. The two share the same side-wire logic; the difference comes from the position of the glass. A three-sided gable belongs to the <a href='/en/triangular-pleated-blind/'>triangular design</a>. This distinction means each piece of glass is handled according to its own shape. To compare the nine options, you can go to the <a href='/en/systems/'>systems page</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Advantages"
+     "level": 2,
+     "text": "Is the Ceiling System Right for You?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Sag-free structure:</strong> The tensioned cord system keeps the fabric flat in every horizontal and sloped position.",
-      "<strong>Heat control:</strong> Reduces summer overheating in winter gardens by up to 70%; cuts winter heat loss.",
-      "<strong>Motorised option:</strong> Manage hard-to-reach ceilings with remote control or smart home integration.",
-      "<strong>Custom forms:</strong> Custom production is made for sloped, triangular and trapezoid ceiling glass."
+      "Does your glass lie horizontal or almost horizontal? If yes, the ceiling layout is the right address.",
+      "Does the sun strike the blind from above? If so, heat and glare control becomes easier here.",
+      "Is the glass hard to reach by hand? If so, consider the motorized option.",
+      "Does the glass sit at a clear slant, like a roof window? If so, you need the sloped system."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideal Use Areas"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Conservatory ceilings",
-      "Roof windows (skylights, rooflights)",
-      "Sloped upper glass surfaces",
-      "Veranda and terrace overhead glazing",
-      "Terrace covering systems"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Installation Information"
     },
     {
      "type": "paragraph",
-     "text": "<p>Mounted with special fittings for ceiling or sloped surfaces. The slope angle and glass shape are measured at the survey stage; production is made to these measurements. For the motorised version, proximity to a power line is checked.</p>"
+     "text": "<p>On a glass roof, the choice of fabric determines how the room looks during the day. A sheer fabric spreads the light and keeps the seating area bright. A semi-transparent fabric reduces glare and does not tire the eyes in reading corners. Dark colors make the interior look dim, while light tones keep it bright. The decision depends on the orientation and the use of the room. Full blackout works well at night, though light can still leak in at the ends. For color and pattern, the <a href='/en/fabric-samples/'>fabric samples</a> page helps. For questions about measuring, the <a href='/en/measuring-guide/'>measuring guide</a> is enough. Seeing the sample <em>in midday light</em> gives the real result.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Does a ceiling pleated blind sag?",
+     "answer": "Side wires or guides keep the fabric close to the glass, and the blind stays where you leave it. If the wires loosen over time, sagging can begin, so the tension should be checked now and then."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Frequently Asked Questions"
+     "question": "Which glass is the ceiling system preferred for?",
+     "answer": "It is preferred on conservatory roofs, skylights, above verandas and in atrium openings. What they share is that the glass is horizontal or almost horizontal and the sun comes from above."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Does a ceiling pleated blind sag?",
-       "answer": "<p>No. Thanks to the tension cord system, the fabric stays taut in every position; even in horizontal mounting, there is no shape loss over the years.</p>"
-      },
-      {
-       "question": "How will I open and close glass I cannot reach?",
-       "answer": "<p>In manual systems it is controlled with an extension rod; in the motorised version, a remote control or wall switch is used.</p>"
-      },
-      {
-       "question": "Is the winter garden too hot? Does pleated solve it?",
-       "answer": "<p>Yes. Direct sunlight from roof glass is the biggest source of heat load. Reflective/honeycomb pleated fabrics cut a large part of this heat, noticeably cooling the indoor environment.</p>"
-      },
-      {
-       "question": "Does it work on sloped roof windows?",
-       "answer": "<p>Yes, our ceiling system works at slopes between 0-90 degrees. The correct tension configuration is made according to the slope angle.</p>"
-      }
-     ]
+     "question": "How do I reach high glass?",
+     "answer": "With a pole or the motorized option. On the motorized model, the blind is adjusted by remote. On high glass you cannot reach by hand, this option makes daily use easier."
+    },
+    {
+     "question": "What is the difference between the ceiling and the sloped system?",
+     "answer": "Both work with side wires. The ceiling system is for glass roofs that are horizontal or almost horizontal. The sloped system is used on glass that sits at a clear angle, such as roof windows and mansard windows."
     }
    ]
   },
   "de": {
-   "title": "Deckenplissee",
+   "title": "Deckenplissee-System",
    "slug": "deckenplissee",
-   "summary": "Gespannntes System speziell für horizontale/schräge Montage für Wintergärten, Dachfenster und Oberlichter.",
-   "meta_title": "Deckenplissee | Wintergarten und Dachverglasung",
-   "meta_description": "Deckenplissee: gespannte, durchhangfreie und optional motorisierte Maßanfertigungen für Wintergärten, Oberlichter und Dachfenster, passend zu Ihren Maßen.",
+   "summary": "Bei waagerechten Scheiben über dem Kopf hält dieses System das Plissee mit seitlichen Spannschnüren nah an der Scheibe. Die Seite erklärt Funktion, Einsatzbereiche und die Grenze zum Schrägsystem.",
+   "meta_title": "Deckenplissee-System | Waagerechte Glasdächer",
+   "meta_description": "Deckenplissee-System: Für Wintergarten, Veranda und Oberlicht. Seitliche Spannschnüre halten den Stoff nah an der Scheibe. Einsatzbereiche und Grenzen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Das Deckenplissee-System hält den Stoff an waagerechten Glasdächern mit seitlichen Spannschnüren nah an der Fläche. Steht die Scheibe fast waagerecht, ist es die richtige Wahl. An einer senkrechten Scheibe senkt sich das Plissee durch sein eigenes Gewicht nach unten. An einer Scheibe über dem Kopf zieht dasselbe Gewicht den Stoff von der Fläche weg und lässt ihn durchhängen. Seitliche Führungen verhindern das. <strong>Wintergarten, Veranda und Oberlicht</strong> und andere Räume, die ihr Licht von oben erhalten, greifen zu dieser Lösung. Die Sonne kommt hier von oben; Blendung und Aufheizung spürt man stärker als an einer Seitenfassade. Das Lichtregeln wird dadurch zur täglichen Aufgabe.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Hauptmerkmale"
+     "text": "Wie halten die seitlichen Schnüre das Plissee?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An beiden Enden des Behangs verlaufen Schnüre oder Führungen über die ganze Scheibe. Das Plissee gleitet auf diesen Linien. Die Linien sind an festen Punkten rund um die Scheibe befestigt. Weil die Schnüre gespannt sind, hängt der Stoff nicht durch und bleibt dort, wo er stehen bleibt. Wird er mit einer Stange oder per Fernbedienung bewegt, wechselt das Plissee seine Position und behält die neue, sobald Sie loslassen. Die <u>seitliche Führung</u> begrenzt auch das Schwingen des Plissees. Lockern sich die Schnüre mit der Zeit, kann der Stoff durchhängen; die Spannung sollten Sie hin und wieder prüfen. Die motorisierte Option erleichtert bei hohen Scheiben, die man nicht erreicht, die Bedienung. Da die Spannung über den gesamten Weg erhalten bleibt, läuft der Stoff ohne Wellen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was es an Glasdächern leistet"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Sonnenkontrolle: Schneidet das von oben einfallende Sonnenlicht und verwandelt den Wintergarten in einen bewohnbaren Raum.",
-      "Spannseilsystem: Doppelseitige Spannseile halten den Stoff in jedem Winkel glatt, kein Durchhängen.",
-      "Wärmedämmung: Glasbarriere, die mit Wabenstoff im Sommer kühl und im Winter warm hält.",
-      "Motorisierte Option: Fernbedienung/Automatisierung für hohe und unerreichbare Verglasungen."
+      "Durchhängfreie Fläche: Seitliche Schnüre halten das Plissee nah an der Scheibe.",
+      "Sonnenschutz: Das Licht von oben wird gefiltert, die Blendung nimmt ab.",
+      "Stufenlose Position: Bleibt das Plissee in der Mitte des Weges stehen, hält es dort.",
+      "Motoroption: Schwer erreichbare Scheiben werden per Fernbedienung bedient.",
+      "Lichtklassen: lichtdurchlässig, halbverdunkelnd oder vollständig verdunkelnd funktionieren im selben Aufbau."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Was ist das Decken-Plissee-System?"
+     "text": "Für welche Scheiben ist es geeignet?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das Decken-Plissee ist ein spezielles Plissee-System mit doppelseitigen Spannseilen, das für horizontale oder geneigte Glasflächen entwickelt wurde. Da es gegen die Schwerkraft arbeiten kann, behält es auf Wintergartendecken, Dachfenstern (Rooflight/Skylight) und geneigten Oberverglasungen jahrelang seine Form ohne durchzuhängen.</p>"
+     "text": "<p>Jedes Glasdach, auf das die Sonne von oben trifft, ist ein Fall für diese Lösung. Im Sommer steigt die Temperatur im Obergeschoss oder im Wintergarten schnell. Das von oben einfallende Licht kann den Sitzbereich im Sommer unbrauchbar machen. Die Blendung spiegelt sich in Bildschirmen und glänzenden Flächen. Unter dem Glasdach zu lesen oder zu arbeiten wird dadurch schwierig. Das Plissee mildert beide Probleme, ohne die Helligkeit ganz zu nehmen. Die Tabelle nennt die wichtigsten Einsatzbereiche des Systems. Jede Zeile enthält ein Detail, das zum Glastyp gehört. Senkrechte Seitenflächen sind meist ein Fall für eine andere Lösung; sie wird auf der jeweiligen Seite erklärt.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bereich / Fenster",
+      "Was dieses System leistet",
+      "Worauf zu achten ist"
+     ],
+     "rows": [
+      [
+       "Wintergartendach",
+       "Filtert die Sonne von oben und mindert die Blendung",
+       "Für senkrechte Seitenflächen braucht es ein horizontales oder vertikales System"
+      ],
+      [
+       "Lichtschacht",
+       "Macht das Tageslicht im Lichtschacht weicher",
+       "Ist die Scheibe nicht rechteckig, wird ein System passend zur Form gewählt"
+      ],
+      [
+       "Verandaglas",
+       "Spendet Schatten im Bereich nahe dem Freien",
+       "Auch bei vollständiger Verdunklung kann an den Rändern Licht eindringen"
+      ],
+      [
+       "Atriumdach",
+       "Steuert das Licht der hohen Verglasung",
+       "Ist die Scheibe außer Reichweite, kommt eine motorisierte Bedienung in Betracht"
+      ]
+     ],
+     "caption": "Häufige Einsatzbereiche des Deckensystems"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Wie funktioniert es?"
+     "level": 2,
+     "text": "Wo das Deckensystem nicht ausreicht"
     },
     {
      "type": "paragraph",
-     "text": "<p>Im System wird der Stoff dank der von beiden Seiten verlaufenden Spannseile in jedem Winkel gespannt gehalten. Das Plissee bleibt in der gewünschten Position; es schließt weder durch sein eigenes Gewicht noch lockert es sich und hängt durch. Manuelle (mit Stab oder Trägerprofil) und motorisierte Versionen sind erhältlich.</p>"
+     "text": "<p>Für eine senkrecht stehende Scheibe ist die Schnuranordnung unnötig kompliziert. Deshalb wird nicht jede Scheibe mit derselben Lösung versehen; überflüssige Technik erschwert Optik und Bedienung. Dort genügt der <a href='/de/horizontales-plissee/'>horizontale</a> Aufbau; an einer Balkontür, die einen Durchgang braucht, lässt der <a href='/de/vertikales-plissee/'>vertikale</a> den Weg frei. Für Scheiben mit deutlicher Neigung wie Dachfenster oder Mansarde wählen Sie das <a href='/de/schraegplissee/'>Schrägsystem</a>. Die Logik der seitlichen Schnüre ist beiden gemeinsam; der Unterschied ergibt sich aus der Lage der Scheibe. Ein dreikantiges Giebelfenster gehört zum <a href='/de/dreiecksplissee/'>Dreiecksaufbau</a>. Diese Unterscheidung stellt sicher, dass jede Scheibe nach ihrer eigenen Form behandelt wird. Um alle neun Möglichkeiten zu vergleichen, wechseln Sie zur <a href='/de/plissees-systeme/'>Seite der Systeme</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Vorteile"
+     "level": 2,
+     "text": "Passt das Deckensystem zu Ihnen?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Durchhangfreier Aufbau:</strong> Das Spannseilsystem hält den Stoff in jeder horizontalen und geneigten Position glatt.",
-      "<strong>Wärmeregulierung:</strong> Reduziert die sommerliche Überhitzung im Wintergarten um bis zu 70%; unterbricht den Wärmeverlust im Winter.",
-      "<strong>Motorisierte Option:</strong> Steuern Sie schwer erreichbare Decken per Fernbedienung oder Smart-Home-Integration.",
-      "<strong>Sonderformen:</strong> Maßanfertigung für geneigte, dreieckige und trapezförmige Deckengläser."
+      "Liegt Ihre Scheibe waagerecht oder nahezu waagerecht? Wenn ja, ist das Deckensystem die richtige Adresse.",
+      "Trifft die Sonne von oben auf das Plissee? Dann fällt die Kontrolle von Wärme und Blendung hier leichter.",
+      "Ist die Scheibe mit der Hand schwer zu erreichen? Dann denken Sie an die motorisierte Option.",
+      "Steht die Scheibe deutlich geneigt, wie ein Dachfenster? Dann brauchen Sie das Schrägsystem."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale Einsatzbereiche"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Wintergartendächer",
-      "Dachfenster (Oberlichter)",
-      "Geneigte obere Glasflächen",
-      "Veranda- und Terrassendachverglasungen",
-      "Terrassenüberdachungssysteme"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montageinformationen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Wird mit Spezialbeschlägen für Decken- oder geneigte Flächen montiert. Neigungswinkel und Glasform werden in der Aufmaßphase erfasst; die Fertigung erfolgt nach diesen Maßen. Bei der motorisierten Version wird die Nähe eines Stromanschlusses geprüft.</p>"
+     "text": "<p>Am Glasdach bestimmt die Stoffwahl, wie der Raum tagsüber wirkt. Ein lichtdurchlässiger Stoff streut das Licht und hält den Sitzbereich hell. Ein halbdurchlässiger Stoff mindert die Blendung und strengt in Leseecken die Augen nicht an. Dunkle Farben lassen den Innenraum gedämpft wirken, helle Töne bewahren die Helligkeit. Die Entscheidung richtet sich nach der Himmelsrichtung und der Nutzung des Raums. Vollständige Verdunklung macht die Nacht wirksam; an den Rändern kann trotzdem Licht eindringen. Bei Farbe und Muster hilft die Seite der <a href='/de/stoffmuster/'>Stoffmuster</a>. Für Fragen zum Aufmaß genügt die <a href='/de/messanleitung/'>Messanleitung</a>. <em>Das Muster im Mittagslicht</em> zu sehen, zeigt das wahre Ergebnis.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Hängt das Deckenplissee durch?",
+     "answer": "Seitliche Schnüre oder Führungen halten den Stoff nah an der Scheibe; das Plissee bleibt, wo Sie es loslassen. Lockern sich die Schnüre mit der Zeit, kann es durchhängen; deshalb sollte die Spannung hin und wieder geprüft werden."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Häufig gestellte Fragen"
+     "question": "Für welche Scheiben wird das Deckensystem bevorzugt?",
+     "answer": "Es wird auf dem Dach von Wintergärten, an Oberlichtern, über Veranden und an Atriumöffnungen bevorzugt. Gemeinsam ist, dass die Scheibe waagerecht oder nahezu waagerecht liegt und die Sonne von oben kommt."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Hängt ein Decken-Plissee durch?",
-       "answer": "<p>Nein. Dank des Spannseilsystems bleibt der Stoff in jeder Position gespannt; selbst bei horizontaler Montage entsteht über Jahre keine Formveränderung.</p>"
-      },
-      {
-       "question": "Wie öffne und schließe ich eine unerreichbare Verglasung?",
-       "answer": "<p>Bei manuellen Systemen wird es mit einem Verlängerungsstab gesteuert; in der motorisierten Version werden Fernbedienung oder Wandschalter verwendet.</p>"
-      },
-      {
-       "question": "Ist der Wintergarten zu heiß? Löst Plissee das Problem?",
-       "answer": "<p>Ja. Direktes Sonnenlicht durch Dachverglasung ist die größte Wärmequelle. Reflektierende/Waben-Plissee-Stoffe schneiden einen großen Teil dieser Wärme ab und kühlen den Innenraum spürbar.</p>"
-      },
-      {
-       "question": "Funktioniert es an geneigten Dachfenstern?",
-       "answer": "<p>Ja, unser Deckensystem funktioniert bei Neigungen zwischen 0-90 Grad. Je nach Neigungswinkel wird die richtige Spannkonfiguration gewählt.</p>"
-      }
-     ]
+     "question": "Wie erreicht man eine hohe Scheibe?",
+     "answer": "Mit einer Stange oder mit der motorisierten Option. Beim Motor wird das Plissee per Fernbedienung eingestellt. Bei hohen Scheiben, die man nicht erreicht, erleichtert diese Option die tägliche Nutzung."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen Decken- und Schrägsystem?",
+     "answer": "Beide arbeiten mit seitlichen Spannschnüren. Das Deckensystem ist für waagerechte oder nahezu waagerechte Glasdächer gedacht. Das Schrägsystem wird bei deutlich geneigten Scheiben wie Dachfenstern und Mansarden eingesetzt."
     }
    ]
   },
   "nl": {
-   "title": "Plafondplisségordijn",
+   "title": "Plafondplisségordijnsysteem",
    "slug": "plafondplissegordijn",
-   "summary": "Gespannen systeem speciaal voor horizontale/schuine montage voor serres, dakramen en dakvensters.",
-   "meta_title": "Plafondplisségordijn | Serre en Dakbeglazing",
-   "meta_description": "Plafondplisségordijn: gespannen, doorzakvrije en optioneel gemotoriseerde maatwerkoplossingen voor serres, lichtkoepels en dakramen in uw huis.",
+   "summary": "Bij glas boven uw hoofd houdt dit systeem het gordijn met zijdraden dicht bij het glas. De pagina legt de werking, de geschikte plekken en de grens met het schuine systeem uit.",
+   "meta_title": "Plafondplisségordijnsysteem | Horizontale glasdaken",
+   "meta_description": "Plafondplisségordijnsysteem: voor serres, veranda's en lichtkoepels met horizontaal glas. Zijdraden houden de stof dicht bij het glas. Plekken en grenzen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Het plafondplisségordijnsysteem houdt de stof bij horizontale glasdaken met zijdraden dicht bij het oppervlak. Ligt het glas bijna waterpas, dan is dit de juiste keuze. Bij staand glas zakt het gordijn door zijn eigen gewicht naar beneden. Bij glas boven uw hoofd trekt datzelfde gewicht de stof van het oppervlak weg en laat haar hangen. Zijgeleiders voorkomen dat. <strong>Serres, veranda's en lichtkoepels</strong>, waar het licht van boven binnenkomt, kiezen voor deze oplossing. De zon komt daar van bovenaf; verblinding en opwarming voelt u sterker dan bij een zijgevel. Het licht regelen wordt daardoor een dagelijkse bezigheid.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Belangrijkste kenmerken"
+     "text": "Hoe zijdraden het gordijn vasthouden"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Draden of geleiders lopen aan beide zijden van het doek langs het glas. Het gordijn schuift over die lijnen. De lijnen zijn vastgemaakt aan vaste punten rond het glas. Doordat de draden strak staan, hangt de stof niet door en blijft ze staan waar u haar loslaat. Met een stang of afstandsbediening verplaatst u het gordijn; losgelaten behoudt het zijn nieuwe stand. <u>De zijgeleider</u> beperkt ook het schommelen van het gordijn. Als de draden na verloop van tijd losser komen te zitten, kan de stof gaan doorhangen; af en toe de spanning controleren is noodzakelijk. De motorversie maakt de bediening gemakkelijk bij hoge ramen waar u niet bij kunt. Omdat de spanning over de hele baan blijft, loopt de stof zonder rimpels.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat ze bieden bij glasdaken"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Zoncontrole: Snijdt het van boven invallende zonlicht en maakt de wintertuin bewoonbaar.",
-      "Spanningsdraad-systeem: Tweerichtings-spanningsdraden houden de stof in elke hoek glad, geen doorzakking.",
-      "Warmte-isolatie: Glasbarrière die met honingraatstof in de zomer koel en in de winter warm houdt.",
-      "Gemotoriseerde optie: Afstandsbediening/automatisering voor hoge en onbereikbare beglazing."
+      "Oppervlak zonder doorhangen: zijdraden houden het gordijn dicht bij het glas.",
+      "Zonwering: het licht van boven wordt gefilterd en de verblinding neemt af.",
+      "Traploze stand: laat u het gordijn midden op de baan los, dan blijft het daar staan.",
+      "Motoroptie: ramen die moeilijk te bereiken zijn, bedient u met een afstandsbediening.",
+      "Keuze in lichtklasse: lichtdoorlatend, halfverduisterend of volledig verduisterend werkt in dezelfde opbouw."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wat is het plafond-plissé-systeem?"
+     "text": "Voor welk glas is het geschikt?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het plafond-plissé is een speciaal plissé-systeem met tweerichtings-spanningsdraden, ontwikkeld voor horizontale of schuine glasoppervlakken. Omdat het tegen de zwaartekracht kan werken, behoudt het op wintertuinplafonds, dakramen (rooflight/skylight) en schuine bovenverglasungen jahrelang zijn vorm zonder door te zakken.</p>"
+     "text": "<p>Elk glasdak waar de zon van boven op schijnt, is het doel van deze oplossing. In de zomer loopt de temperatuur op een bovenverdieping of in een serre snel op. Licht dat van boven binnenkomt, kan de zithoek in de zomer onbruikbaar maken. De verblinding weerkaatst op schermen en glanzende oppervlakken. Lezen of werken onder een glasdak wordt daardoor lastig. Het gordijn verzacht beide problemen zonder het licht volledig te weren. De tabel noemt de belangrijkste plekken waar deze opbouw nuttig is. In elke rij staat een detail dat bij het glastype hoort. Staande zijvlakken vragen meestal om een andere oplossing; die staat op de bijbehorende pagina.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ruimte / raam",
+      "Wat dit systeem doet",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Serredak",
+       "Filtert de zon van boven en vermindert de verblinding",
+       "Voor staande zijvlakken is een horizontaal of verticaal systeem nodig"
+      ],
+      [
+       "Lichtkoepel",
+       "Maakt het daglicht in de lichtschacht zachter",
+       "Is het glas niet rechthoekig, kijk dan naar het systeem dat bij de vorm past"
+      ],
+      [
+       "Verandaglas",
+       "Geeft schaduw in het deel dicht bij de open ruimte",
+       "Ook bij volledige verduistering kan er langs de randen licht doorkomen"
+      ],
+      [
+       "Atriumdak",
+       "Regelt het licht van het hooggelegen glas",
+       "Als u er niet bij kunt, overweeg dan een bediening met motor"
+      ]
+     ],
+     "caption": "Ruimtes waar het plafondsysteem veel wordt gebruikt"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Hoe werkt het?"
+     "level": 2,
+     "text": "Wanneer het plafondsysteem tekortschiet"
     },
     {
      "type": "paragraph",
-     "text": "<p>In het systeem wordt de stof dankzij de van beide zijden verlopende spanningsdraden in elke hoek gespannen gehouden. Het gordijn blijft op de gewenste positie; het sluit noch door zijn eigen gewicht noch maakt het los en zakt door. Handmatige (met stang of dragerprofiel) en gemotoriseerde versies zijn beschikbaar.</p>"
+     "text": "<p>Voor staand glas is de draadopbouw nodeloos ingewikkeld. Daarom past niet op elk raam dezelfde oplossing; overbodig beslag maakt het beeld en het gebruik zwaarder. Daar volstaat het <a href='/nl/horizontaal-plissegordijn/'>horizontale</a> systeem; bij een balkondeur waar u doorheen moet, houdt het <a href='/nl/verticaal-plissegordijn/'>verticale</a> systeem de weg vrij. Voor glas met een duidelijke helling, zoals een dakraam of mansardeglas, kiest u het <a href='/nl/schuinplissegordijn/'>schuine systeem</a>. De zijdraden werken bij beide op dezelfde manier; het verschil zit in de stand van het glas. Een driehoekige gevelpartij hoort bij het <a href='/nl/driehoekplissegordijn/'>driehoekige systeem</a>. Door dit onderscheid wordt elk raam naar zijn eigen vorm behandeld. Wilt u alle negen opties vergelijken, ga dan naar de <a href='/nl/plisse-systemen/'>pagina met systemen</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Voordelen"
+     "level": 2,
+     "text": "Past het plafondsysteem bij u?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Doorzak-vrije constructie:</strong> Het spanningsdraad-systeem houdt de stof in elke horizontale en schuine positie glad.",
-      "<strong>Warmteregeling:</strong> Vermindert de zomerse oververhitting in de wintertuin met tot 70%; stopt het warmteverlies in de winter.",
-      "<strong>Gemotoriseerde optie:</strong> Beheer moeilijk bereikbare plafonds met afstandsbediening of smart-home-integratie.",
-      "<strong>Speciale vormen:</strong> Maatwerk voor schuine, driehoekige en trapeziumvormige plafondbeglazing."
+      "Ligt uw glas horizontaal of bijna horizontaal? Dan is de plafondopbouw het juiste adres.",
+      "Schijnt de zon van boven op het gordijn? Dan is de controle over warmte en verblinding hier eenvoudiger.",
+      "Is het moeilijk om het glas met uw hand te bereiken? Overweeg dan de motoroptie.",
+      "Staat het glas duidelijk schuin, zoals een dakraam? Dan hebt u het schuine systeem nodig."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale gebruiksgebieden"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Wintertuindaken",
-      "Dakramen (daklichten)",
-      "Hellende bovenste glasvlakken",
-      "Veranda- en terrasoverkappingen",
-      "Terrasoverkappingssystemen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montage-informatie"
     },
     {
      "type": "paragraph",
-     "text": "<p>Wordt gemonteerd met speciale bevestigingen voor plafond- of hellende vlakken. De hellingshoek en glasvorm worden in de inmeetfase gemeten; de productie gebeurt op basis van deze maten. Bij de gemotoriseerde versie wordt de nabijheid van een stroomaansluiting gecontroleerd.</p>"
+     "text": "<p>Onder een glasdak bepaalt de stofkeuze hoe de ruimte overdag eruitziet. Een lichtdoorlatende stof verspreidt het licht en houdt de zithoek helder. Een halfdoorlatende stof vermindert de verblinding en vermoeit het oog niet in een leeshoek. Donkere kleuren laten de ruimte schemerig lijken, lichte tinten behouden de helderheid. De keuze hangt af van de ligging en het gebruik van de ruimte. Volledige verduistering werkt 's nachts goed; langs de randen kan er toch licht doorkomen. Bij de keuze van kleur en motief helpt de pagina met <a href='/nl/stofstalen/'>stofstalen</a>. Voor vragen over het opmeten volstaat de <a href='/nl/meetgids/'>meetgids</a>. <em>Bekijk het staal in het middaglicht</em>; dan ziet u het echte resultaat.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Gaat een plafondplisségordijn doorhangen?",
+     "answer": "Zijdraden of geleiders houden de stof dicht bij het glas; het gordijn blijft staan waar u het loslaat. Komen de draden na verloop van tijd losser te zitten, dan kan het doorhangen beginnen. Controleer de spanning daarom af en toe."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Veelgestelde vragen"
+     "question": "Bij welk glas kiest u het plafondsysteem?",
+     "answer": "Het wordt gekozen bij serredaken, lichtkoepels, verandadaken en atriumopeningen. Wat ze gemeen hebben, is dat het glas horizontaal of bijna horizontaal ligt en de zon van boven komt."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Zakt een plafond-plissé door?",
-       "answer": "<p>Nee. Dankzij het spanningsdraad-systeem blijft de stof in elke positie gespannen; zelfs bij horizontale montage ontstaat er over jaren geen vormverlies.</p>"
-      },
-      {
-       "question": "Hoe open en sluit ik een onbereikbare beglazing?",
-       "answer": "<p>Bij handmatige systemen wordt het met een verlengstang bediend; in de gemotoriseerde versie worden afstandsbediening of wandschakelaar gebruikt.</p>"
-      },
-      {
-       "question": "Is de wintertuin te heet? Lost plissé het probleem op?",
-       "answer": "<p>Ja. Direct zonlicht door dakbeglazing is de grootste warmtebron. Reflecterende/honingraat-plissé-stoffen snijden een groot deel van deze warmte af en koelen de binnenruimte merkbaar.</p>"
-      },
-      {
-       "question": "Werkt het op schuine dakramen?",
-       "answer": "<p>Ja, ons plafondsysteem werkt bij hellingen tussen 0-90 graden. Afhankelijk van de hellingshoek wordt de juiste spanningconfiguratie gekozen.</p>"
-      }
-     ]
+     "question": "Hoe bereik ik hoog gelegen glas?",
+     "answer": "Met een stang of met de motoroptie. Bij een motor stelt u het gordijn in met een afstandsbediening. Bij hoge ramen waar u niet bij kunt, maakt dat het dagelijks gebruik gemakkelijker."
+    },
+    {
+     "question": "Wat is het verschil tussen het plafond- en het schuine systeem?",
+     "answer": "Beide werken met zijdraden. Het plafondsysteem is bedoeld voor glasdaken die horizontaal of bijna horizontaal liggen. Het schuine systeem gebruikt u bij glas met een duidelijke helling, zoals dakramen en mansardes."
     }
    ]
   },
   "fr": {
-   "title": "Store plissé de plafond",
+   "title": "Système de store plissé de plafond",
    "slug": "store-plisse-de-plafond",
-   "summary": "Système tendu spécial pour pose horizontale/inclinée pour vérandas, fenêtres de toit et verrières.",
-   "meta_title": "Store plissé de plafond | Véranda et vitrage de toit",
-   "meta_description": "Store plissé de plafond : solutions sur mesure tendues, sans affaissement et motorisables pour vérandas, verrières et fenêtres de toit de votre maison.",
+   "summary": "Sur les vitres horizontales situées au-dessus de la tête, des fils latéraux maintiennent le store près du verre. Cette page décrit son fonctionnement, ses usages et sa limite avec le système incliné.",
+   "meta_title": "Système de store plissé de plafond | Verrières",
+   "meta_description": "Système de store plissé de plafond : sur les verrières de véranda ou de jardin d'hiver, des fils latéraux tiennent le tissu près du verre. Usages, limites.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le système de store plissé de plafond maintient le tissu près de la surface grâce à des fils latéraux, sous les verrières horizontales. Si la vitre est quasi horizontale, c'est le bon choix. Sur une vitre verticale, le store descend sous son propre poids. Sous une vitre située au-dessus de la tête, ce même poids écarte le tissu de la surface et le fait pendre. Les guides latéraux empêchent cette tendance. <strong>Jardin d'hiver, véranda et puits de lumière</strong> : les espaces éclairés par le haut ont recours à cette solution. Le soleil y arrive d'en haut, et l'éblouissement comme la chaleur se font sentir plus que sur une façade. Régler la lumière devient donc une tâche quotidienne.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Caractéristiques principales"
+     "text": "Comment les fils latéraux tiennent le store"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Des fils ou des guides passent aux deux extrémités du tissu et courent le long de la vitre. Le store glisse sur ces lignes. Elles sont fixées à des points fixes autour du vitrage. Les fils étant tendus, le tissu ne pend pas et reste là où il s'arrête. Poussé avec une perche ou une télécommande, le store change de place, puis garde sa nouvelle position une fois lâché. <u>Le guide latéral</u> limite aussi le balancement du store. Si les fils se détendent avec le temps, le tissu peut commencer à pendre ; il faut donc vérifier la tension de temps à autre. L'option motorisée apporte du confort sur les vitres hautes, hors de portée de la main. La tension étant maintenue sur tout le parcours, le tissu avance sans onduler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ce qu'il apporte aux verrières"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Contrôle du soleil: Coupe la lumière du soleil venant d'en haut, transformant la véranda en espace habitable.",
-      "Système de câbles de tension: Câbles de tension bidirectionnels maintiennent le tissu plat à chaque angle, sans affaissement.",
-      "Isolation thermique: Barrière vitrée qui garde au frais en été et au chaud en hiver avec tissu nid d'abeille.",
-      "Option motorisée: Contrôle télécommandé/automatisé pour vitrages hauts et inaccessibles."
+      "Surface sans affaissement : les fils latéraux gardent le store près du verre.",
+      "Contrôle du soleil : la lumière venue d'en haut est filtrée et l'éblouissement diminue.",
+      "Position progressive : laissé au milieu du parcours, le store reste où il est.",
+      "Option motorisée : les vitres difficiles d'accès se commandent à la télécommande.",
+      "Choix de l'opacité : voile, tamisant ou occultant fonctionnent avec le même montage."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Qu'est-ce que le système de store plissé de plafond ?"
+     "text": "Pour quelles vitres convient-il ?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé de plafond est un système de store plissé spécial avec des câbles de tension bidirectionnels, développé pour les surfaces vitrées horizontales ou inclinées. Comme il peut travailler contre la gravité, il conserve sa forme pendant des années sans s'affaisser sur les plafonds de véranda, les fenêtres de toit (rooflight/skylight) et les vitrages supérieurs inclinés.</p>"
+     "text": "<p>Toute verrière frappée par le soleil d'en haut est une cible pour cette solution. En été, à l'étage ou dans un jardin d'hiver, la température monte vite. La lumière qui entre par le haut peut rendre le coin salon inutilisable l'été. L'éblouissement se reflète sur les écrans et les surfaces brillantes. Lire ou travailler sous une verrière devient alors difficile. Le store atténue ces deux problèmes sans couper toute la lumière. Le tableau liste les principaux emplacements où le système est utile, avec dans chaque ligne un détail propre au type de vitre. Les faces latérales verticales relèvent en général d'une autre solution, décrite sur la page correspondante.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Pièce / fenêtre",
+      "Ce que fait ce système",
+      "Point d'attention"
+     ],
+     "rows": [
+      [
+       "Toit de jardin d'hiver",
+       "Filtre le soleil venu d'en haut et réduit l'éblouissement",
+       "Pour les faces latérales verticales, il faut un système horizontal ou vertical"
+      ],
+      [
+       "Puits de lumière",
+       "Adoucit la lumière du jour dans l'espace d'éclairage",
+       "Si la vitre n'est pas rectangulaire, on regarde le système adapté à sa forme"
+      ],
+      [
+       "Vitrage de véranda",
+       "Crée de l'ombre près de l'espace ouvert",
+       "Même en occultant total, un peu de lumière peut passer par les extrémités"
+      ],
+      [
+       "Verrière d'atrium",
+       "Maîtrise la lumière d'une vitre située en hauteur",
+       "Si la main n'y accède pas, on envisage la commande motorisée"
+      ]
+     ],
+     "caption": "Emplacements où le système de plafond est le plus utilisé"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Comment ça marche ?"
+     "level": 2,
+     "text": "Quand le système de plafond ne suffit pas"
     },
     {
      "type": "paragraph",
-     "text": "<p>Dans le système, le tissu est maintenu tendu à chaque angle grâce aux câbles de tension passant des deux côtés. Le store reste à la position souhaitée ; il ne se ferme ni par son propre poids ni ne se relâche et ne s'affaisse. Des versions manuelles (avec tige ou profil porteur) et motorisées sont disponibles.</p>"
+     "text": "<p>Pour une vitre verticale, le montage à fils est inutilement compliqué. On n'applique donc pas la même solution à toutes les vitres : un équipement superflu alourdit l'aspect comme l'usage. Dans ce cas, la structure <a href='/fr/store-plisse-horizontal/'>horizontale</a> suffit ; pour une porte de balcon qui demande un passage, la structure <a href='/fr/store-plisse-vertical/'>verticale</a> laisse le chemin libre. Pour une vitre franchement inclinée, comme une fenêtre de toit ou une lucarne de mansarde, on choisit le <a href='/fr/store-plisse-incline/'>système incliné</a>. La logique des fils latéraux est commune aux deux ; la différence vient de la position de la vitre. Un fronton à trois côtés relève de la <a href='/fr/store-plisse-triangulaire/'>structure triangulaire</a>. Cette distinction permet de traiter chaque vitre selon sa forme. Pour comparer les neuf options, passez à la <a href='/fr/plisses-systemes/'>page des systèmes</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantages"
+     "level": 2,
+     "text": "Ce système est-il fait pour vous ?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Structure sans affaissement :</strong> Le système de câbles de tension maintient le tissu plat dans chaque position horizontale et inclinée.",
-      "<strong>Contrôle thermique :</strong> Réduit la surchauffe estivale en véranda jusqu'à 70% ; coupe les pertes de chaleur en hiver.",
-      "<strong>Option motorisée :</strong> Gérez les plafonds difficiles d'accès avec télécommande ou intégration maison connectée.",
-      "<strong>Formes spéciales :</strong> Fabrication sur mesure pour vitrages de plafond inclinés, triangulaires et trapézoïdaux."
+      "Votre vitre est-elle horizontale ou presque ? Si oui, le système de plafond est la bonne adresse.",
+      "Le soleil frappe-t-il le store d'en haut ? Alors le contrôle de la chaleur et de l'éblouissement y devient plus facile.",
+      "Atteindre la vitre à la main est-il difficile ? Dans ce cas, envisagez l'option motorisée.",
+      "La vitre est-elle nettement inclinée, comme une fenêtre de toit ? Il vous faut alors le système incliné."
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Domaines d'utilisation idéaux"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Toits de vérandas",
-      "Fenêtres de toit (skylights, rooflights)",
-      "Surfaces vitrées supérieures en pente",
-      "Vitrages de toit de véranda et terrasse",
-      "Systèmes de couverture de terrasse"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Informations de pose"
     },
     {
      "type": "paragraph",
-     "text": "<p>Fixé avec des pièces spéciales pour surfaces de plafond ou inclinées. L'angle d'inclinaison et la forme du vitrage sont mesurés lors de la visite technique ; la fabrication suit ces mesures. Pour la version motorisée, la proximité d'une alimentation électrique est vérifiée.</p>"
+     "text": "<p>Sous une verrière, le choix du tissu détermine l'aspect de la pièce en journée. Le voile diffuse la lumière et garde le coin salon clair. Un tissu semi-transparent réduit l'éblouissement et ne fatigue pas l'œil dans les coins de lecture. Les teintes foncées font paraître l'intérieur tamisé, les tons clairs conservent la clarté. La décision dépend de l'orientation et de l'usage de la pièce. L'occultant total rend la nuit efficace ; un peu de lumière peut tout de même passer aux extrémités. Pour la couleur et le motif, la page des <a href='/fr/echantillons-de-tissu/'>échantillons de tissu</a> vous aide. Pour vos questions de dimensions, le <a href='/fr/guide-de-mesure/'>guide de mesure</a> suffit. Voir <em>l'échantillon à la lumière de midi</em> donne le vrai résultat.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Le store plissé de plafond s'affaisse-t-il ?",
+     "answer": "Les fils ou guides latéraux maintiennent le tissu près du verre, et le store reste là où on le laisse. Si les fils se détendent avec le temps, un affaissement peut apparaître ; il faut donc vérifier la tension de temps à autre."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Questions fréquentes"
+     "question": "Sur quelles vitres préfère-t-on le système de plafond ?",
+     "answer": "On le préfère sur les toits de jardin d'hiver, les puits de lumière, les vérandas et les atriums. Point commun : la vitre est horizontale ou presque, et le soleil arrive d'en haut."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Un store plissé de plafond s'affaisse-t-il ?",
-       "answer": "<p>Non. Grâce au système de câbles de tension, le tissu reste tendu dans chaque position ; même en pose horizontale, aucune déformation ne se produit au fil des ans.</p>"
-      },
-      {
-       "question": "Comment ouvrir et fermer un vitrage inaccessible ?",
-       "answer": "<p>Dans les systèmes manuels, il se contrôle avec une tige rallonge ; dans la version motorisée, on utilise une télécommande ou un interrupteur mural.</p>"
-      },
-      {
-       "question": "La véranda est-elle trop chaude ? Le plissé résout-il le problème ?",
-       "answer": "<p>Oui. La lumière directe du soleil par le vitrage de toit est la plus grande source de chaleur. Les tissus plissés réfléchissants/nid d'abeille coupent une grande partie de cette chaleur, refroidissant nettement l'intérieur.</p>"
-      },
-      {
-       "question": "Fonctionne-t-il sur les fenêtres de toit inclinées ?",
-       "answer": "<p>Oui, notre système de plafond fonctionne pour des inclinaisons entre 0-90 degrés. La configuration de tension correcte est faite selon l'angle d'inclinaison.</p>"
-      }
-     ]
+     "question": "Comment atteindre une vitre en hauteur ?",
+     "answer": "Avec une perche ou l'option motorisée. Sur le modèle motorisé, le store se règle à la télécommande. Sur les vitres hautes, hors de portée de la main, cette option facilite l'usage quotidien."
+    },
+    {
+     "question": "Quelle différence entre le système de plafond et le système incliné ?",
+     "answer": "Tous deux fonctionnent avec des fils latéraux. Le système de plafond est prévu pour les verrières horizontales ou presque ; le système incliné, pour les vitres nettement inclinées comme les fenêtres de toit et les mansardes."
     }
    ]
   }

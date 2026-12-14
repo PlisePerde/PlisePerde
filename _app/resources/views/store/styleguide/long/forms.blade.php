@@ -169,6 +169,9 @@
 <div class="sg-long" data-specimen="long" data-specimen-of="newsletter-signup" id="sg-l-newsletter-signup" lang="{{ $german }}">
     <x-store.newsletter-signup :preview="true" id-prefix="sg-l-news" :title="$long['title']" :text="$long['text']" :error="$long['error']" :consent-error="$long['error']" privacy-href="#main" />
 </div>
+<div class="sg-long on-inverse bg-surface-inverse" data-specimen="long" data-specimen-of="newsletter-band" id="sg-l-newsletter-band" lang="{{ $german }}">
+    <x-store.newsletter-band :failure="$long['error']" :email-error="$long['error']" />
+</div>
 <div class="sg-long" data-specimen="long" data-specimen-of="job-application-form" id="sg-l-job-application-form" lang="{{ $german }}">
     <x-store.job-application-form :roles="$sgFormsRoles" :preview="true" id-prefix="sg-l-job" :title="$long['title']" :field-errors="$sgFormsFieldErrors2" selected-role="a" />
 </div>

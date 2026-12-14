@@ -15,6 +15,7 @@ use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
 use App\Filament\Schemas\PublicationScheduleFields;
 use App\Filament\Schemas\RelatedLinksSection;
+use App\Filament\Schemas\RichBlockFields;
 use App\Filament\Schemas\SeoSection;
 use App\Filament\Support\DiscardDraftAction;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
@@ -63,6 +64,10 @@ final class ComparisonResource extends Resource
             RelatedLinksSection::make(),
             SeoSection::make()->columnSpanFull(),
         ], [
+            FormLayout::aside(__('admin.comparisons.cover_card'), [
+                RichBlockFields::mediaSelect('cover_media_id')->label(__('admin.comparisons.cover'))->helperText(__('admin.comparisons.cover_hint'))
+                    ->visible(static fn (?Page $record): bool => $record?->kind !== Page::KIND_COMPARISON_HUB),
+            ]),
             FormLayout::aside(__('form_layout.cards.status'), [
                 Select::make('status')->label(__('admin_common.status'))->required()->default('draft')->live()->options(EnumOptions::for(PublicationStatus::class))
                     // The hub is the parent of every comparison page, so it is never archived.
@@ -124,6 +129,6 @@ final class ComparisonResource extends Resource
      */
     public static function stateOf(Page $page): array
     {
-        return PageResource::stateOf($page);
+        return PageResource::stateOf($page) + ['cover_media_id' => $page->cover_media_id];
     }
 }

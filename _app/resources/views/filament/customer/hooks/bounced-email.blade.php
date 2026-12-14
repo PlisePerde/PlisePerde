@@ -1,5 +1,5 @@
 @if (app(\App\Services\Messaging\BouncedAddress::class)->isBounced(auth()->user()?->email))
-    <x-filament::callout color="warning" icon="heroicon-o-envelope">
+    <x-filament::callout color="warning" icon="heroicon-m-envelope">
         <x-slot name="heading">{{ __('notice_mail.bounced.title') }}</x-slot>
         <x-slot name="description">{{ __('notice_mail.bounced.body') }}</x-slot>
         <x-slot name="footer">

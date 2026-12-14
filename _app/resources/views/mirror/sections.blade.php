@@ -5,6 +5,9 @@
 
 @endif
 - {!! __('mirror.url') !!}: {!! $canonical !!}
+@if (($trail ?? '') !== '')
+- {!! __('store.breadcrumb') !!}: {!! $trail !!}
+@endif
 @foreach ($facts as $label => $value)
 - {!! $label !!}: {!! $value !!}
 @endforeach

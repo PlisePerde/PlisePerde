@@ -14,5 +14,7 @@ return [
         'address' => 'Adres',
         'coordinates' => 'Coördinaten',
         'hours' => 'Openingstijden',
+        'owner' => 'Eigenaar en fabrikant',
+        'developer' => 'Ontwikkelaar',
     ],
 ];

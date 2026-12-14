@@ -16,6 +16,15 @@ final class HeadingAnchors
     private const string FALLBACK = 'section';
 
     /**
+     * The anchor of a heading in the language of the page: a Turkish page gets a Turkish address, an English page an English one,
+     * so a link to a section reads the same as the heading it opens.
+     */
+    public static function slug(string $label): string
+    {
+        return Str::slug($label, '-', app()->getLocale()) ?: self::FALLBACK;
+    }
+
+    /**
      * @param  array<int|string, mixed>  $blocks
      * @return list<array{id: string, label: string, level: int}>
      */
@@ -30,7 +39,7 @@ final class HeadingAnchors
             }
 
             $label = trim((string) ($block['text'] ?? ''));
-            $base = Str::slug($label) ?: self::FALLBACK;
+            $base = self::slug($label);
             $id = $base;
 
             for ($count = 2; in_array($id, $taken, true); $count++) {

@@ -1,0 +1,1109 @@
+{
+ "locales": {
+  "tr": {
+   "title": "Plise Perde Nasıl Çıkarılır?",
+   "excerpt": "Plise perde toplanır, bir elle tutulur ve klips, kanca ya da taşıyıcıdan çözülür. Vida sökmek, ip kesmek gerekmez.",
+   "meta_title": "Plise Perde Nasıl Çıkarılır? Montaj Tipine Göre",
+   "meta_description": "Plise Perde Nasıl Çıkarılır? Vidalı, yapışkanlı ve kancalı sistemlerde perdeyi zarar vermeden sökme adımları, sık hatalar ve geri takma ipuçları.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde önce tamamen toplanır, bir elle tutulur, sonra klips, kanca ya da taşıyıcıdan çözülür. Vida sökmek, ip kesmek ya da profili eğmek gerekmez. Kilit nokta şudur: <strong>perde ile braket ayrı işlerdir</strong>. Yıkamada yalnız perde iner, braketler yerinde durur. Silikon işlerinde bunlar da çıkarılır. O iş ikinci adımdır, tipe bağlı ilerler. Acele edilirse en çok profil zarar görür. Hangi tipin takılı olduğu bilinmiyorsa tornavidaya uzanılmaz. Tipin ipucu üst ucun yanındadır: bant izi, yuva vidası ya da çıta.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Perdeyi en yukarı toplayın; ip gergin durur.",
+      "İpin yönünü ve çıkış noktalarını telefonla fotoğraflayın.",
+      "Alt ucu bir eliyle tutun, öbür eliyle üst bağlantıyı çözün.",
+      "Perdeyi düz tutun; ipi çekiştirmeyin, düğümlemeyin, kesmeyin."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plise Perde Ne Zaman Çıkarılır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dört durum perdeyi pencereden alır: yıkama, cam ve çerçeve silme, taşınma, onarım. Hafif toz ya da küçük leke için indirmek şart değildir; yerinde silmek çoğunlukla yeter. Sık yıkamak plise kumaşın dolgunluğunu azaltır. Gerçekten yıkanacaksa <a href=\"/plise-perde-temizligi-nasil-yapilir/\">perdeyi yıkama adımları</a> ayrı bir rehberde bulunur. Onarım için inen perdede ip ve mekanizma yakından incelenir. Karar kuralı: aynı gün takılacak perde düz yüzeyde bekler, uzun bekleyişte kutuya girer. Taşınmada başka bir soru öne çıkar: yeni evdeki pencere bu perdeye uyuyor mu?</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Perde mi Taşıyıcı mı Çıkacak?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bu durumlarda çıkarılacak tek şey perdedir. Perde sonradan aynı yuvalara oturacağı için sabit parçalara hiç dokunulmaz. Yıkama günü bu işe gerek kalmadan biter. Braketin kendisi silikon işi ya da ev değişikliğinde çıkarılır. Vidalı tipte bu, vidaları sökmek demektir; yerleri önceden kalemle işaretlenir. Bantlı tipte ise bant kaldırılır ve yenisine ihtiyaç duyulur. Çünkü sökülen plaka <strong>yeniden yapıştırılamaz</strong>. Sıra hep aynıdır: önce perde çıkar, braketi çıkarmak sonraya kalır. İki işi karıştırmak gereksiz delik ya da kopan yuva demektir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Önce Montaj Tipini Anlayın"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yöntemi kumaş değil bağlantı belirler. Aynı evde bir açıklık vidayla, öbürü bantla tutturulmuş olabilir. Ayırt etmek için üst ucun yanına bakılır: <strong>vida başı</strong>, bant izi ya da çıta görünür. Kararsız kalan, sitedeki <a href=\"/vidali-plise-perde/\">vidalı tip</a> ile <a href=\"/yapiskanli-plise-perde/\">yapışkanlı tip</a> sayfalarını karşılaştırabilir. Tablodaki yöntemler yaygın uygulamalardır; üretici belgesi başka bir adım gösteriyorsa o izlenir. Yanlış tanı en çok bantlı tipte pahalıya patlar, çünkü söküldüğünde yeniden tutmaz. Tahminle ilerlenmez. Elde yazılı talimat yoksa model ve marka bilgisiyle satıcıdan talimat istenebilir.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Montaj tipine göre perdenin çıkarılması",
+     "columns": [
+      "Montaj tipi",
+      "Nasıl anlaşılır",
+      "Perde nasıl alınır",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Vidalı taşıyıcı",
+       "Doğramaya ya da duvara vidalı braketler",
+       "Perde braketten ayrılır, vidalara dokunulmaz",
+       "Vidalar yalnızca braket de alınacaksa sökülür"
+      ],
+      [
+       "Yapışkanlı taşıyıcı",
+       "Cam ya da çerçevede bantlı plaka",
+       "Önce perde alınır, plaka sonra kaldırılır",
+       "Plaka yeniden yapıştırılmaz; ahşapta hasar riski vardır"
+      ],
+      [
+       "Cam balkon (kancalı)",
+       "Cam balkon perdesinde çıta düzeni",
+       "Satıcı tarifine göre perde kapatılır, çıtanın uzun çıkıntısı tornavidayla yukarı itilir",
+       "Üretici tarifi farklıysa o geçerlidir"
+      ],
+      [
+       "Klipsli üst profil",
+       "Profil taşıyıcıya klikle oturur",
+       "Düz uçlu aletle dil kaldırılır, dıştaki klipsten başlanıp ortada bitirilir",
+       "Klips tipi üreticiye göre değişir"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Başlamadan Önce Hazırlık"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sağlam bir merdiven seçilir; mümkünse biri onu tutar. Açık pencereden eğilinmez. Zemin ıslaksa ya da merdiven oynuyorsa iş ertelenir. Perde için düz yüzey ve temiz bir havlu ayrılır. Sarkan ip ile küçük elemanlar çocukların ulaşamayacağı yere konur; <a href=\"/cocuk-guvenligi/\">çocuklar için ip güvenliği</a> ayrıca okunabilir. Telefon fotoğrafı unutulmamalı: ipin yönü, <em>geri takarken hakemlik eder</em>. Kaç ip olduğu sayılıp not edilir. Merdivendeki eşya azaltılır, çünkü iş boyunca iki el de meşguldür. Düz uçlu alet hazır durunca iş başlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Adım Adım: Tipe Göre Çıkarma"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vidalı Braketten Çözme"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vida yalnızca sabit parçayı doğramaya bağlar; perde bu parçaya geçmiştir. Üst uç tek elle desteklenir, diğer eliyle dil hafifçe kaldırılır. Çoğu üründe dilin altına <u>düz uçlu</u> bir tornavida girer. Dıştaki yuvadan başlanıp ortadakinde bitirilir. Uç fazla sokulmaz, plastik çatlayabilir. Bir uçtan zorlanırsa profil eğilir; kuvvet dıştan içe dağıtılır. Bunlar da çıkarılacaksa yuvaları kalemle işaretlenir, sonra gevşetilir. Dilin biçimi markaya özgüdür, belirsiz durumda kılavuza bakılır. Dil çözülünce perde kayar; alt ucu tutan el o anda devreye girer. Perde iki ucundan desteklenerek indirilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Yapışkanlı Perdeyi Camdan Alma"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Perdeyi toplayın, üst ucu tutucudan kurtarıp havlulu yüzeye bırakın.",
+      "Camdaki plakanın bir köşesini ince, sert olmayan bir araçla hafifçe kaldırın.",
+      "Bandı alttan yukarı doğru soyun.",
+      "Kalıntıyı bir sonraki bölümdeki gibi ısıtıp silin."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Cam Balkon Perdesini İndirme"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bir satıcının tarifinde cam balkon perdesi önce kapatılır. Ardından çıtanın uzun çıkıntısı tornavidayla yukarı itilir, perde aşağı doğru çıkar. Çıta biçimi değişebilir. Tarif genel bir yol çizer, kesin adım ürün kılavuzundadır. İtme hareketi yavaş ve kontrollü yapılır. Kapalı perde katlı kaldığı için ip gergin durur. Cama yaslanılmaz, baskı çerçeve tarafına verilir. Çıkan elemanlar havluda dizilir; düzen bozulmaz. Perde inince çıtanın yeri akılda tutulur. Hangi tarifin geçerli olduğunu, <a href=\"/kancali-plise-perde/\">kancalı cam balkon sistemi</a> sayfasındaki tanıtım metni netleştirir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yapışkan Taşıyıcı ve Cam İzi"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bantlı sistemde asıl korku camda kalacak izdir. Çerçeve delinmediği için delik oluşmaz, kalıntı ise kalabilir. Isı kalıntıyı yumuşatır. Saç kurutma makinesi düşük kademede çalıştırılır; cam eşit ısınsın diye makine sürekli gezdirilir. Yumuşayan kalıntı nazikçe silinir, <u>kazıma yapılmaz</u>. Kaynaklara göre bu tutucular çoğunlukla plastik doğramaya uygundur, <strong>ahşapta sökme hasar verebilir</strong>. Cam üstü şeritli sistemde perde ayrıldıktan sonra şerit ince ip ya da telle çekilir. Sert çekiş cama zarar verebilir; sabırla ısıtmak bu riski azaltır. Yüzey tamamen temizse iş biter.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İp ve Kumaş: Çıkarırken Nelere Dikkat?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İp, çıkarmanın en hassas halkasıdır. Perdenin içinden uzanır, üst uç oynayınca gerilir. Bu nedenle çekilmez; <em>gevşek ve düz</em> bırakılır. İpin yolunu fotoğraflamak ya da şemasını çizmek, montajı kolaylaştırır. Sayısı sökmeden önce bilinirse eksik ya da fazla ip hemen fark edilir. Düğümler çözülmez, <strong>ip kesilmez</strong>. Taşırken ip düğümsüz sarılır, sıkı bağlanmaz. Perdeyi tutan elin ipi sıkıştırmamasına dikkat edilir. Kıvrımları ezmek perdenin dolgunluğunu bozar. Kopmuş ya da sarkık bir ip varsa dokunmadan durulur. O noktada <a href=\"/plise-perde-ipi-nasil-degistirilir/\">ipi yenilemek</a> ayrı bir işlemdir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çıkardıktan Sonra Perdeyi Nasıl Tutarsınız?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Alınan perde toplu, düz kalır. Sıkı bağ ya da lastik kumaşta iz ve kırışıklık bırakır. İpler düğümsüz, serbest kalır. Bekleyen perde bir kutuda, ağır eşyalardan uzakta saklanır; üstüne eşya konmaz, katlar ezilmez. Kutu nemli yerde durmaz. Kutunun üstüne açıklık adı yazılırsa yanlış eşleşme önlenir. Taşınmada ölçü belirleyicidir: perde camın ölçüsüne özel hazırlandığı için yalnızca ölçüsü uyan açıklıkta kullanılır. Ölçü tutmazsa yeni üretim şarttır. Gidilen evde bunlar için başka sabitleme malzemesi lazım olabilir. Yıkanan perde, tamamen kurumadan asılmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Perdeyi Geri Takarken"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Takma, çıkarmanın tersidir. Üst profilin arka kenarı önce yuvaya oturtulur, sonra ön kenar bastırılır ve klik sesi beklenir. Ses gelmezse zorlanmaz, bir kez daha denenir. Perde yerine oturunca iki yandaki boşluk karşılaştırılır. Açıp kapatırken ip eşit geriliyor mu, bakılır. Ayrıntılar <a href=\"/plise-perde-montaji-nasil-yapilir/\">takma işleminin tamamı</a> yazısında bulunur. Ön ve arka kenarın karışması perdeyi eğri oturtur. Perde tam oturmadan ipler çekilmez. Sık takıp çıkarmak tutucuyu genişletir. Genişleyen yuva perdeyi tutamayabilir. Cam balkon tipinde takma sırası üretici anlatımına uyar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plise Perde Çıkarırken Yapılan Hatalar"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Perdeyi açık ve dağınık hâlde indirmek.",
+      "Tornavidayı levye gibi kullanıp yuvayı eğmek.",
+      "İpi kesmek ya da düğümlemek.",
+      "Cama baskı uygulamak.",
+      "Braketi sık sık sökmek.",
+      "Perdeyi bantla ya da lastikle sarmak.",
+      "Bandı ısıtmadan sert çekmek."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ne Zaman Destek Almalısınız?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tutucu kırıldıysa, yuvasından çıkmıyorsa ya da tip anlaşılmıyorsa ısrar edilmez, işlem durdurulur. Kırık bir eleman için <a href=\"/plise-perde-yedek-parca/\">braket ve klips yedekleri</a> sitede görülebilir. Motorlu perdede elektrik bağlantısı bulunduğundan buradaki adımlar uygulanmaz. Şüphede en güvenli yol, kılavuza ve satıcıya başvurmaktır. Eğilen profil ya da kırılan dil, perdeyi çoğunlukla kullanılmaz hâle getirir. Zorlayarak çıkarılan perde, yerinde güvenle durmayabilir. Kırık yapıyla yeniden asmak düşme riskini artırır. Yedek istenecekse görsel, model, tip bilgisi hazır tutulur. Kırık kısım yakın planda net görünmelidir.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perdeyi çıkarıp yeniden takabilir miyim?",
+     "answer": "Evet. Vidalı, kancalı ve klipsli tiplerde perde taşıyıcıdan ayrılır, aynı pencereye geri takılır. Yapışkan taşıyıcı bir kez kaldırıldı mı yeniden yapıştırılamaz, yenisi gerekir. Sık takıp çıkarmak tutucuyu zamanla gevşetir. Perde pencerenin ölçüsüne göre üretildiğinden başka bir açıklıkta kullanılması uygun olmaz."
+    },
+    {
+     "question": "Vidalı perdeyi çıkarmak için vidaları sökmek gerekir mi?",
+     "answer": "Gerekmez. Vidalar yalnızca taşıyıcıyı doğramaya ya da duvara sabitler. Perde bu taşıyıcıdan klips ya da dil üzerinden ayrılır. Taşıyıcının kendisi de çıkarılacaksa, yerleri önceden kalemle işaretlenir ve vidalar ancak o zaman sökülür. Böylece aynı noktaya geri dönmek kolaylaşır."
+    },
+    {
+     "question": "Yapışkanlı plise perde nasıl sökülür, camda iz kalır mı?",
+     "answer": "Önce perde taşıyıcıdan ayrılır. Sonra plakanın köşesi kaldırılır ve bant alttan yukarı soyulur. Çerçevede delik kalmaz, camda ise yapışkan kalıntısı oluşabilir. Kalıntı hafif ısıyla yumuşatılıp silinir. Cama zarar verecek kazıma yapılmaz. Ahşap yüzeylerde hasar riski daha yüksektir."
+    },
+    {
+     "question": "Plise perdeyi açıkken mi kapalıyken mi çıkarmalıyım?",
+     "answer": "Tamamen toplanmış hâlde çıkarılması önerilir. Katlı kumaş daha az yer tutar, ipler gergin kalır ve perde bir elle desteklenebilir. Açık hâlde sökmek kumaşın sarkmasına ve ipler üzerinde gereksiz çekişe neden olabilir. Bu yüzden önce perde yukarı toplanır."
+    },
+    {
+     "question": "Plise perdeyi çıkarmadan temizleyebilir miyim?",
+     "answer": "Hafif toz ve küçük lekeler için çoğunlukla evet. Yerinde kuru bakım ve nemli silme yeterli olabilir. Yıkama gerektiren kirlerde perdenin indirilmesi gerekir. Bu karar kumaşın cinsine ve üretici talimatına göre verilir. Aşırı sık temizlik plise kumaşın dolgunluğunu azaltabilir."
+    },
+    {
+     "question": "Taşınırken plise perdeyi yeni eve takabilir miyim?",
+     "answer": "Perde camın ölçüsüne özel üretildiği için yalnızca ölçüsü uyan bir pencerede kullanılabilir. Ölçüler farklıysa yeni perde gerekir. Yapışkan ya da vidalı taşıyıcı için yeni bant ve vida gerekebilir. Eski taşıyıcıların durumu yeni pencerede yerinde kontrol edilmelidir."
+    }
+   ]
+  },
+  "en": {
+   "title": "How to Remove a Pleated Blind",
+   "excerpt": "The blind is gathered, held with one hand and released from the clip, hook or bracket. There is no need to undo screws or cut the cord.",
+   "meta_title": "How to Remove a Pleated Blind: By Installation Type",
+   "meta_description": "How to Remove a Pleated Blind: steps for taking down screwed, adhesive and hook systems without damage, plus common mistakes and tips for refitting.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind is first fully gathered and held with one hand, then released from the clip, hook or bracket. There is no need to undo screws, cut the cord or bend the top rail. The key point: <strong>the blind and the bracket are separate jobs</strong>. For washing, only the blind comes down and the brackets stay. For silicone work, they come off too. That second step depends on the type. Rushing damages the profile most. If you do not know which type is fitted, do not reach for a screwdriver. The type shows beside the top end: tape marks, a seat screw or a bead.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Gather the blind fully at the top; the cord stays taut.",
+      "Photograph the direction of the cord and its exit points with your phone.",
+      "Hold the bottom end with one hand and release the top attachment with the other.",
+      "Keep the blind flat; do not tug, knot or cut the cord."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is a Pleated Blind Taken Down?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Four situations take the blind off the window: washing, wiping glass and frame, moving house and repair. For light dust or a small stain, wiping in place is usually enough. Frequent washing reduces the fullness of the fabric. For real washing, <a href=\"/en/how-to-clean-a-pleated-blind/\">the steps for washing the blind</a> are in a separate guide. For repair, the cord and mechanism are examined on the blind that comes down. Rule of thumb: a blind refitted the same day waits on a flat surface; for longer it goes into a box. When moving, another question comes first: does the new window suit this blind?</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Blind or Bracket: What Comes Off?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In these cases the only thing removed is the blind. Because it will return to the same seats, the fixed parts are not touched at all. On washing day the job ends without needing them. The bracket itself comes off for silicone work or a change of home. On a screwed type this means removing the screws; mark their positions in pencil beforehand. On an adhesive type the tape is lifted and a new one is needed. A removed plate <strong>cannot be stuck on again</strong>. The order is always the same: the blind comes off first, the bracket later. Mixing the two jobs means needless holes or a broken seat.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "First, Identify the Installation Type"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The fixing, not the fabric, decides the method. In one home, one opening may be screwed and another taped. To tell them apart, look beside the top end: a <strong>screw head</strong>, tape marks or a bead shows. If unsure, compare the pages of the <a href=\"/en/screwed-pleated-blind/\">screwed type</a> and the <a href=\"/en/adhesive-pleated-blind/\">adhesive type</a> on the site. The methods in the table are common practice; if the manufacturer's document shows another step, follow that. A wrong diagnosis costs most on the taped type, because once removed it does not hold again. Do not proceed on a guess. If you have no written instructions, ask the seller for them with the model and brand.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Removing the blind by installation type",
+     "columns": [
+      "Installation type",
+      "How to tell",
+      "How the blind comes off",
+      "Note"
+     ],
+     "rows": [
+      [
+       "Screwed bracket",
+       "Brackets screwed into the frame or wall",
+       "The blind separates from the bracket; the screws are not touched",
+       "Screws are removed only if the bracket is taken off too"
+      ],
+      [
+       "Adhesive bracket",
+       "Taped plate on the glass or frame",
+       "The blind comes off first, then the plate is lifted",
+       "The plate cannot be stuck on again; wood may be damaged"
+      ],
+      [
+       "Glazed balcony (hook)",
+       "Strip arrangement on a glazed balcony blind",
+       "Per the seller's instructions, the blind is closed and the long lug of the strip is pushed up with a screwdriver",
+       "The manufacturer's instructions apply if they differ"
+      ],
+      [
+       "Clip-on top rail",
+       "The rail clicks onto the bracket",
+       "A tab is lifted with a flat-blade tool, starting at the outer clip and ending in the middle",
+       "The clip type varies by manufacturer"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Preparation Before You Start"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Choose a sturdy ladder, and have someone hold it if possible. Do not lean out of an open window. If the floor is wet or the ladder wobbles, postpone the job. Set aside a flat surface and a clean towel for the blind. Put hanging cords and small parts out of children's reach; <a href=\"/en/child-safety/\">cord safety for children</a> is worth reading separately. Do not forget the phone photo: the direction of the cord <em>is the referee when you refit</em>. Count the cords and note the number. Clear the ladder of objects, because both hands are busy throughout. Start once the flat-blade tool is ready.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Step by Step: Removal by Type"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Releasing from a Screwed Bracket"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The screws only fasten the fixed part; the blind is seated on it. Support the top end with one hand; lift the tab slightly with the other. On most products a <u>flat-blade</u> screwdriver goes under the tab. Start outside, finish in the middle. Do not push the tip in far, or the plastic may crack. Forcing one end bends the top rail; spread the force from the outside in. If the brackets are coming off too, mark their seats in pencil, then loosen them. The tab shape is brand-specific; check the guide. Once the tab is free, the blind slides, so the other hand takes the bottom end. Lower the blind supported at both ends.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Taking an Adhesive Blind Off the Glass"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Gather the blind, free the top end from the holder and lay it on a towel.",
+      "Lift one corner of the plate on the glass slightly with a thin, non-rigid tool.",
+      "Peel the tape from the bottom upward.",
+      "Heat the residue and wipe it off, as described in the next section."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Lowering a Glazed Balcony Blind"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In one seller's instructions, the glazed balcony blind is closed first. Then the long lug of the strip is pushed up with a screwdriver and the blind comes out downward. The strip shape can vary. The instructions give a general path; the exact step is in the product manual. Push slowly and under control. A closed blind stays folded, so the cord stays taut. Do not lean on the glass; press toward the frame. Lay the removed parts out on the towel in order. Remember where the strip sat. The introductory text on the page for the <a href=\"/en/hook-pleated-blind/\">hook system for glazed balconies</a> clarifies which instructions apply.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Adhesive Bracket and Marks on the Glass"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On a taped system the real worry is the mark left on the glass. The frame is not drilled, so no holes appear, but residue may remain. Heat softens the residue. Use a hair dryer on low and keep it moving so the glass heats evenly. Wipe the softened residue gently; <u>do not scrape</u>. According to sources, these holders mostly suit plastic frames, and <strong>removal can damage wood</strong>. On a system with a strip on the glass, once the blind is off, the strip is pulled with a thin cord or wire. A hard pull can damage the glass; heating patiently reduces that risk. A clean surface ends the job.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Cord and Fabric: What to Watch While Removing"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The cord is the most delicate link in removal. It runs through the blind and tightens when the top end moves. So do not pull it; leave it <em>slack and flat</em>. Photographing the cord path or drawing a diagram makes refitting easier. Knowing the count beforehand shows at once if a cord is missing or extra. Do not untie knots, and <strong>do not cut the cord</strong>. When moving, wind the cord loosely, not tied tight. Make sure the hand holding the blind does not pinch the cord. Crushing the pleats ruins the fullness. Leave a broken or hanging cord alone. <a href=\"/en/how-to-replace-a-pleated-blind-cord/\">Replacing the cord</a> is a separate job.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How to Store the Blind After Removal"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A removed blind stays gathered and flat. A tight tie or rubber band leaves marks and creases. The cords stay free, without knots. A waiting blind is stored in a box, away from heavy objects; nothing goes on top and the folds are not crushed. Keep the box out of damp places. Writing the opening's name on the box prevents mix-ups. When moving, the measurement decides: the blind is made to the glass size, so it suits only a matching opening. If the size does not match, a new one must be made. The new home may need other fixing material. A washed blind is not hung until completely dry.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Refitting the Blind"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fitting is the reverse of removal. Seat the back edge of the top rail first, then press the front edge until it clicks. If there is no click, do not force it; try once more. Once seated, compare the gaps on both sides. Check that the cord tightens evenly when opening and closing. The details are in the article on <a href=\"/en/how-to-install-a-pleated-blind/\">the complete fitting procedure</a>. Swapping the edges seats the blind crooked. Do not pull the cords before the blind is fully seated. Frequent fitting widens the holder. A widened seat may fail to hold the blind. On glazed balcony types, follow the manufacturer's order.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mistakes When Removing a Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Lowering the blind open and loose.",
+      "Using the screwdriver as a lever and bending the seat.",
+      "Cutting or knotting the cord.",
+      "Pressing on the glass.",
+      "Removing the bracket again and again.",
+      "Wrapping the blind with tape or a rubber band.",
+      "Pulling the tape hard without heating it."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Should You Get Help?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If the holder is broken, will not come out of its seat or the type is unclear, stop; do not insist. For a broken part, <a href=\"/en/pleated-blind-spare-parts/\">spare brackets and clips</a> are on the site. A motorized blind has an electrical connection, so these steps do not apply. When in doubt, turn to the manual and the seller. A bent rail or broken tab usually makes the blind unusable. A blind forced off may not hang securely. Rehanging a broken structure increases the risk of falling. If you will ask for a spare, keep an image, the model and the type ready. The broken part must be clear in a close-up.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Can I take a pleated blind down and put it back up?",
+     "answer": "Yes. On screwed, hook and clip-on types the blind separates from the bracket and goes back on the same window. Once an adhesive bracket is lifted, it cannot be stuck on again; a new one is needed. Frequent fitting and removal loosens the holder over time. Because the blind is made to the window size, using it in another opening is not suitable."
+    },
+    {
+     "question": "Do I need to remove the screws to take down a screwed blind?",
+     "answer": "No. The screws only fix the bracket to the frame or wall. The blind separates from this bracket by a clip or tab. If the bracket itself is coming off too, mark the positions in pencil first, and only then remove the screws. That makes it easier to return to the same spot."
+    },
+    {
+     "question": "How is an adhesive pleated blind removed, and will it leave marks on the glass?",
+     "answer": "First the blind is separated from the bracket. Then the corner of the plate is lifted and the tape peeled from the bottom upward. No hole is left in the frame, but adhesive residue can remain on the glass. The residue is softened with light heat and wiped off. Do not scrape, as that can damage the glass. The risk of damage is higher on wooden surfaces."
+    },
+    {
+     "question": "Should I remove a pleated blind open or closed?",
+     "answer": "It is recommended to remove it fully gathered. The folded fabric takes less space, the cords stay taut and the blind can be supported with one hand. Removing it open can let the fabric sag and put unnecessary pull on the cords. So the blind is gathered upward first."
+    },
+    {
+     "question": "Can I clean a pleated blind without removing it?",
+     "answer": "For light dust and small stains, mostly yes. Dry care and damp wiping in place may be enough. For dirt that needs washing, the blind has to come down. This decision depends on the fabric type and the manufacturer's instructions. Excessive cleaning can reduce the fullness of the pleated fabric."
+    },
+    {
+     "question": "Can I fit my pleated blind in the new home when moving?",
+     "answer": "Because the blind is made to the glass size, it can be used only on a window of the same size. If the sizes differ, a new blind is needed. An adhesive or screwed bracket may need new tape and screws. The condition of the old brackets should be checked on site in the new window."
+    }
+   ]
+  },
+  "de": {
+   "title": "Wie baut man ein Plissee aus?",
+   "excerpt": "Das Plissee wird zusammengeschoben, mit einer Hand gehalten und vom Clip, Haken oder Halter gelöst. Schrauben lösen oder Schnüre durchtrennen ist nicht nötig.",
+   "meta_title": "Wie baut man ein Plissee aus? Je nach Montagetyp",
+   "meta_description": "Wie baut man ein Plissee aus? Schritte für Systeme mit Schrauben, Klebeband und Haken ohne Schäden am Plissee sowie häufige Fehler und Tipps zum Einbau.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Zuerst wird das Plissee ganz zusammengeschoben, mit einer Hand gehalten und dann vom Clip, Haken oder Halter gelöst. Schrauben lösen, Schnüre durchtrennen oder die Schiene verbiegen ist nicht nötig. Entscheidend ist: <strong>Plissee und Halter sind zwei getrennte Vorgänge</strong>. Zum Waschen kommt nur das Plissee ab, die Halter bleiben. Bei Silikonarbeiten werden auch sie entfernt. Das ist der zweite Schritt und hängt vom Typ ab. Wer hastig vorgeht, beschädigt meist die Schiene. Ist der Typ unbekannt, greifen Sie nicht zum Schraubendreher. Hinweise finden sich neben dem oberen Ende: Klebespur, Aufnahmeschraube oder Leiste.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Schieben Sie das Plissee ganz nach oben; die Schnur bleibt gespannt.",
+      "Fotografieren Sie den Schnurverlauf und die Austrittspunkte mit dem Handy.",
+      "Halten Sie das untere Ende mit einer Hand, lösen Sie mit der anderen die obere Befestigung.",
+      "Halten Sie das Plissee gerade; ziehen Sie nicht an der Schnur, verknoten oder durchtrennen Sie sie nicht."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann wird ein Plissee abgenommen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vier Anlässe bringen das Plissee vom Fenster: Waschen, Reinigen von Glas und Rahmen, Umzug, Reparatur. Bei leichtem Staub oder kleinen Flecken muss es nicht abgenommen werden; Abwischen vor Ort genügt meist. Häufiges Waschen mindert die Fülle des Plisseestoffs. Muss es wirklich gewaschen werden, beschreibt eine eigene Anleitung <a href=\"/de/wie-reinigt-man-ein-plissee/\">die Schritte zum Waschen</a>. Bei einer Reparatur werden Schnur und Mechanismus aus der Nähe geprüft. Als Faustregel gilt: Wird das Plissee am selben Tag wieder montiert, liegt es flach; bei längerer Wartezeit kommt es in den Karton. Beim Umzug stellt sich eine andere Frage: Passt das neue Fenster zu diesem Plissee?</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wird das Plissee oder der Halter entfernt?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In diesen Fällen wird nur das Plissee entfernt. Da es später in dieselben Aufnahmen kommt, bleiben die festen Teile unberührt. Am Waschtag ist die Arbeit ohne sie erledigt. Der Halter selbst wird bei Silikonarbeiten oder einem Wohnungswechsel entfernt. Bei Schraubmontage heißt das, die Schrauben zu lösen; markieren Sie ihre Positionen vorher mit Bleistift. Beim Typ mit Klebeband wird das Band abgezogen, und Sie brauchen neues, denn die abgelöste Platte <strong>lässt sich nicht erneut ankleben</strong>. Die Reihenfolge ist immer gleich: erst das Plissee ab, der Halter folgt später. Vermischen Sie beides, entstehen unnötige Löcher oder ausgerissene Aufnahmen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Zuerst den Montagetyp erkennen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Befestigung bestimmt die Methode, nicht der Stoff. Im selben Haus kann ein Fenster geschraubt und ein anderes geklebt sein. Zum Unterscheiden sehen Sie neben das obere Ende: Dort erscheinen <strong>Schraubenköpfe</strong>, Klebespuren oder eine Leiste. Wer unsicher ist, vergleicht auf der Website die Seiten <a href=\"/de/plissee-mit-schrauben/\">Plissee mit Schrauben</a> und <a href=\"/de/plissee-mit-klebeband/\">Plissee mit Klebeband</a>. Die Methoden in der Tabelle sind übliche Praxis; zeigt die Herstellerunterlage einen anderen Schritt, gilt dieser. Eine falsche Diagnose wird beim Typ mit Klebeband teuer, denn abgelöst hält er nicht mehr. Raten Sie nicht. Fehlt eine schriftliche Anleitung, fragen Sie den Händler mit Modell und Marke danach.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Ausbau je nach Montagetyp",
+     "columns": [
+      "Montagetyp",
+      "So erkennen Sie ihn",
+      "So nehmen Sie das Plissee ab",
+      "Beachten"
+     ],
+     "rows": [
+      [
+       "Halter mit Schrauben",
+       "Am Rahmen oder an der Wand verschraubte Halter",
+       "Das Plissee wird vom Halter getrennt, die Schrauben bleiben",
+       "Schrauben werden nur gelöst, wenn auch der Halter abgenommen wird"
+      ],
+      [
+       "Halter mit Klebeband",
+       "Klebeplatte am Glas oder Rahmen",
+       "Erst das Plissee abnehmen, dann die Platte lösen",
+       "Die Platte wird nicht neu geklebt; bei Holz besteht Beschädigungsgefahr"
+      ],
+      [
+       "Glasbalkon (mit Haken)",
+       "Leistensystem am Glasbalkon-Plissee",
+       "Nach Händleranleitung das Plissee schließen und den langen Vorsprung der Leiste mit dem Schraubendreher nach oben schieben",
+       "Weicht die Herstellerangabe ab, gilt sie"
+      ],
+      [
+       "Oberschiene mit Clips",
+       "Die Schiene rastet im Halter ein",
+       "Die Zunge mit einem flachen Werkzeug anheben, außen beginnen und in der Mitte enden",
+       "Der Clip-Typ unterscheidet sich je nach Hersteller"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vorbereitung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wählen Sie eine stabile Leiter, wenn möglich hält jemand sie fest. Lehnen Sie sich nicht aus dem offenen Fenster. Ist der Boden nass oder wackelt die Leiter, verschieben Sie die Arbeit. Legen Sie für das Plissee eine ebene Fläche und ein sauberes Handtuch bereit. Herabhängende Schnüre und Kleinteile gehören außer Reichweite von Kindern; lesen Sie dazu <a href=\"/de/kindersicherheit/\">Schnursicherheit bei Kindern</a>. Das Handyfoto nicht vergessen: Der Schnurverlauf <em>entscheidet beim Wiedereinbau</em>. Zählen Sie die Schnüre und notieren Sie die Zahl. Räumen Sie die Leiter frei, denn beide Hände sind beschäftigt. Liegt ein flaches Werkzeug bereit, beginnt die Arbeit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Schritt für Schritt: Ausbau je nach Typ"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vom Halter mit Schrauben lösen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Schrauben halten nur das feste Teil am Rahmen; das Plissee sitzt darauf. Stützen Sie das obere Ende mit einer Hand, heben Sie mit der anderen die Zunge leicht an. Meist greift ein <u>flacher</u> Schraubendreher darunter. Beginnen Sie außen und enden Sie in der Mitte. Setzen Sie die Spitze nicht zu tief an, sonst bricht der Kunststoff. Wird nur an einem Ende gehebelt, verbiegt die Schiene. Sollen die Halter auch ab, markieren Sie ihre Positionen mit Bleistift und lösen sie dann. Die Zungenform ist markenspezifisch, im Zweifel gilt die Anleitung. Löst sich die Zunge, rutscht das Plissee; jetzt greift die Hand am unteren Ende zu. Senken Sie es gestützt ab.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plissee mit Klebeband vom Glas nehmen"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Schieben Sie das Plissee zusammen, lösen Sie das obere Ende vom Halter und legen Sie es auf die Handtuchfläche.",
+      "Heben Sie eine Ecke der Platte am Glas mit einem dünnen, weichen Werkzeug leicht an.",
+      "Ziehen Sie das Band von unten nach oben ab.",
+      "Entfernen Sie Rückstände wie im nächsten Abschnitt: erwärmen und abwischen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Glasbalkon-Plissee abnehmen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In der Anleitung eines Händlers wird das Glasbalkon-Plissee zuerst geschlossen. Dann schiebt man den langen Vorsprung der Leiste mit dem Schraubendreher nach oben, und das Plissee löst sich nach unten. Die Form der Leiste kann abweichen. Die Anleitung beschreibt nur den allgemeinen Weg, der genaue Schritt steht im Produkthandbuch. Die Hebelbewegung erfolgt langsam und kontrolliert. Da das geschlossene Plissee gefaltet bleibt, steht die Schnur unter Spannung. Lehnen Sie sich nicht ans Glas, der Druck geht zum Rahmen. Legen Sie die Teile geordnet auf das Handtuch. Merken Sie sich die Lage der Leiste. Welche Anleitung gilt, klärt die Produktbeschreibung auf der Seite <a href=\"/de/plissee-mit-haken/\">Glasbalkon-Plissee mit Haken</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Klebehalter und Spuren am Glas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei Klebemontage befürchtet man vor allem Spuren am Glas. Am Rahmen entstehen keine Löcher, Rückstände können aber bleiben. Wärme weicht sie auf. Ein Föhn läuft auf niedriger Stufe und wird ständig bewegt, damit sich das Glas gleichmäßig erwärmt. Weiche Rückstände werden vorsichtig abgewischt, <u>nicht abgekratzt</u>. Quellen zufolge eignen sich diese Halter meist für Kunststoffrahmen, <strong>bei Holz kann das Ablösen Schäden verursachen</strong>. Bei Systemen mit Streifen auf dem Glas wird der Streifen nach dem Abnehmen mit dünnem Faden oder Draht gelöst. Ruckartiges Ziehen kann das Glas beschädigen; geduldiges Erwärmen senkt das Risiko. Ist die Fläche sauber, ist die Arbeit getan.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Schnur und Stoff: Was ist beim Ausbau zu beachten?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Schnur ist beim Ausbau das empfindlichste Glied. Sie läuft durch das Plissee und spannt sich, wenn sich das obere Ende bewegt. Deshalb wird nicht gezogen; lassen Sie sie <em>locker und gerade</em>. Ein Foto oder eine Skizze des Schnurverlaufs erleichtert die Montage. Kennen Sie die Zahl der Schnüre vorher, fällt eine fehlende oder überzählige sofort auf. Knoten werden nicht gelöst, <strong>die Schnur wird nicht durchtrennt</strong>. Beim Transport wird die Schnur ohne Knoten aufgewickelt, nicht fest gebunden. Achten Sie darauf, dass die haltende Hand die Schnur nicht einklemmt. Gequetschte Falten mindern die Fülle des Plissees. Ist eine Schnur gerissen oder hängt sie durch, lassen Sie sie. Das <a href=\"/de/wie-wechselt-man-die-plissee-kordel/\">Erneuern der Schnur</a> ist ein eigener Vorgang.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wie bewahren Sie das Plissee nach dem Ausbau auf?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das abgenommene Plissee bleibt zusammengeschoben und flach. Feste Bänder oder Gummis hinterlassen Abdrücke und Knicke im Stoff. Die Schnüre bleiben ohne Knoten frei. Bewahren Sie es in einem Karton fern von schweren Gegenständen auf; nichts darauf stellen, keine Falten quetschen. Der Karton steht nicht an einem feuchten Ort. Beschriften Sie ihn mit dem Namen der Öffnung, dann gibt es keine Verwechslung. Beim Umzug entscheidet das Maß: Das Plissee wird auf die Scheibe zugeschnitten gefertigt und passt nur in eine Öffnung mit demselben Maß. Passt das Maß nicht, ist eine Neufertigung nötig. Am neuen Wohnort braucht man dafür womöglich anderes Befestigungsmaterial. Ein gewaschenes Plissee wird erst ganz trocken aufgehängt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Beim Wiedereinbau"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Einbau ist die Umkehr des Ausbaus. Zuerst wird die Hinterkante der Oberschiene in die Aufnahme gesetzt, dann die Vorderkante angedrückt, bis es klickt. Bleibt das Geräusch aus, drücken Sie nicht gewaltsam, sondern versuchen es noch einmal. Sitzt das Plissee, vergleichen Sie den Abstand links und rechts. Beim Öffnen und Schließen prüfen Sie, ob die Schnur gleichmäßig spannt. Alle Einzelheiten stehen im Beitrag <a href=\"/de/wie-man-ein-plissee-montiert/\">Plissee montieren</a>. Werden Vorder- und Hinterkante vertauscht, sitzt das Plissee schief. Ziehen Sie die Schnüre erst, wenn es richtig sitzt. Häufiges Ein- und Ausbauen weitet den Halter, und eine ausgeweitete Aufnahme hält das Plissee womöglich nicht. Beim Glasbalkon-Typ folgt der Einbau der Herstelleranleitung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fehler beim Ausbau eines Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Das Plissee offen und unordentlich abnehmen.",
+      "Den Schraubendreher als Hebel benutzen und die Aufnahme verbiegen.",
+      "Die Schnur durchtrennen oder verknoten.",
+      "Druck auf das Glas ausüben.",
+      "Den Halter unnötig oft demontieren.",
+      "Das Plissee mit Band oder Gummi umwickeln.",
+      "Das Band ohne Erwärmen kräftig abziehen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann sollten Sie Hilfe holen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ist der Halter gebrochen, lässt er sich nicht lösen oder bleibt der Typ unklar, hören Sie auf und drängen nicht. Für ein gebrochenes Teil finden Sie <a href=\"/de/plissee-ersatzteile/\">Ersatz für Halter und Clips</a> auf der Website. Bei motorisierten Plissees gibt es einen Stromanschluss, deshalb gelten diese Schritte hier nicht. Im Zweifel sind Handbuch und Händler der sicherste Weg. Eine verbogene Schiene oder eine gebrochene Zunge macht das Plissee meist unbrauchbar. Ein mit Gewalt ausgebautes Plissee hält am Fenster womöglich nicht sicher. Wer mit gebrochener Struktur wieder aufhängt, erhöht die Absturzgefahr. Für Ersatz halten Sie Foto, Modell und Typ bereit. Die Bruchstelle muss in der Nahaufnahme klar sichtbar sein.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kann ich das Plissee abnehmen und wieder anbringen?",
+     "answer": "Ja. Bei Typen mit Schrauben, Haken und Clips wird das Plissee vom Halter getrennt und am selben Fenster wieder eingesetzt. Ein Klebehalter lässt sich nach dem Ablösen nicht erneut kleben, Sie brauchen einen neuen. Häufiges Ein- und Ausbauen lockert den Halter mit der Zeit. Da das Plissee nach Fenstermaß gefertigt ist, passt es nicht in eine andere Öffnung."
+    },
+    {
+     "question": "Muss ich die Schrauben lösen, um ein geschraubtes Plissee abzunehmen?",
+     "answer": "Nein. Die Schrauben befestigen nur den Halter am Rahmen oder an der Wand. Das Plissee wird über Clip oder Zunge vom Halter getrennt. Soll auch der Halter ab, markieren Sie die Positionen vorher mit Bleistift, erst dann werden die Schrauben gelöst. So finden Sie die Stelle beim Wiedereinbau leichter."
+    },
+    {
+     "question": "Wie löst man ein Plissee mit Klebeband, und bleiben Spuren am Glas?",
+     "answer": "Zuerst wird das Plissee vom Halter getrennt. Dann hebt man die Ecke der Platte an und zieht das Band von unten nach oben ab. Am Rahmen bleibt kein Loch, am Glas können Klebereste bleiben. Sie werden mit leichter Wärme aufgeweicht und abgewischt. Nicht kratzen, das kann das Glas beschädigen. Bei Holz ist das Schadensrisiko höher."
+    },
+    {
+     "question": "Soll ich das Plissee geöffnet oder geschlossen abnehmen?",
+     "answer": "Empfohlen wird, es ganz zusammengeschoben abzunehmen. Der gefaltete Stoff braucht weniger Platz, die Schnüre bleiben gespannt, und eine Hand kann das Plissee stützen. Geöffnet hängt der Stoff durch und zieht unnötig an den Schnüren. Deshalb wird es zuerst nach oben zusammengeschoben."
+    },
+    {
+     "question": "Kann ich das Plissee reinigen, ohne es abzunehmen?",
+     "answer": "Bei leichtem Staub und kleinen Flecken meist ja. Trockenpflege und feuchtes Abwischen vor Ort können genügen. Bei Schmutz, der Waschen erfordert, muss das Plissee ab. Das richtet sich nach Stoffart und Herstellerangaben. Zu häufiges Reinigen kann die Fülle des Stoffs mindern."
+    },
+    {
+     "question": "Kann ich das Plissee beim Umzug in der neuen Wohnung anbringen?",
+     "answer": "Das Plissee wird nach dem Fenstermaß gefertigt und passt nur in ein Fenster mit demselben Maß. Weichen die Maße ab, ist ein neues Plissee nötig. Für Halter mit Klebeband oder Schrauben brauchen Sie womöglich neues Band und neue Schrauben. Den Zustand der alten Halter prüfen Sie am neuen Fenster vor Ort."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Comment retirer un store plissé ?",
+   "excerpt": "On replie le store, on le tient d'une main et on le libère du clip, du crochet ou du support. Aucune vis à retirer, aucun cordon à couper.",
+   "meta_title": "Comment retirer un store plissé ? Selon le type de pose",
+   "meta_description": "Comment retirer un store plissé ? Vissé, adhésif ou à crochets : étapes pour déposer le store sans l'abîmer, erreurs courantes et conseils de repose.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>On replie d'abord entièrement le store, on le tient d'une main, puis on le libère du clip, du crochet ou du support. Il ne faut ni dévisser, ni couper le cordon, ni tordre le rail. Le point clé : <strong>le store et le support sont deux opérations distinctes</strong>. Pour un lavage, seul le store descend ; les supports restent en place. Pour des travaux de silicone, on les retire aussi : c'est la seconde étape, selon le type. Si l'on se précipite, c'est le rail qui souffre. Si le type posé est inconnu, on ne prend pas le tournevis. L'indice se trouve près de l'extrémité haute : trace d'adhésif, vis du logement ou parclose.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Repliez le store tout en haut ; le cordon reste tendu.",
+      "Photographiez avec le téléphone le sens du cordon et ses points de sortie.",
+      "Tenez l'extrémité basse d'une main et libérez de l'autre la fixation haute.",
+      "Gardez le store à plat ; ne tirez pas sur le cordon, ne le nouez pas, ne le coupez pas."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand retire-t-on un store plissé ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Quatre situations justifient la dépose : lavage, nettoyage de la vitre et du cadre, déménagement, réparation. Pour un peu de poussière ou une petite tache, inutile de descendre le store ; l'essuyer sur place suffit souvent. Laver trop souvent réduit le gonflant du tissu plissé. S'il faut vraiment le laver, <a href=\"/fr/comment-nettoyer-un-store-plisse/\">les étapes du lavage</a> sont décrites dans un guide à part. Pour une réparation, on examine de près le cordon et le mécanisme. Règle de décision : un store reposé le jour même attend à plat ; sinon, il va dans son carton. En cas de déménagement, une autre question prime : la nouvelle fenêtre convient-elle à ce store ?</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Faut-il retirer le store ou le support ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans ces cas, seul le store se retire. Il reprendra place dans les mêmes logements : on ne touche donc pas aux pièces fixes. Le jour du lavage, cette opération n'est pas nécessaire. Le support lui-même se retire pour des travaux de silicone ou un changement de logement. Pour le type vissé, cela signifie dévisser ; on marque d'abord les emplacements au crayon. Pour le type adhésif, on décolle l'adhésif et il en faut un neuf, car une plaque retirée <strong>ne se recolle pas</strong>. L'ordre ne varie pas : le store d'abord, le support ensuite. Confondre les deux opérations donne des trous inutiles ou un logement arraché.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Identifiez d'abord le type de pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le mode de fixation décide de la méthode, pas le tissu. Dans une même maison, une ouverture peut être vissée, une autre collée. Pour les distinguer, regardez près de l'extrémité haute : <strong>une tête de vis</strong>, une trace d'adhésif ou une parclose. Dans le doute, comparez les pages <a href=\"/fr/store-plisse-visse/\">type vissé</a> et <a href=\"/fr/store-plisse-adhesif/\">type adhésif</a>. Les méthodes du tableau sont des pratiques courantes ; si le fabricant indique une autre étape, suivez-la. Un mauvais diagnostic coûte le plus cher sur le type adhésif, qui ne tient plus une fois retiré. On ne procède pas au jugé. Sans notice écrite, demandez-la au vendeur avec la marque et le modèle.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Dépose du store selon le type de pose",
+     "columns": [
+      "Type de pose",
+      "Comment le reconnaître",
+      "Comment retirer le store",
+      "Point d'attention"
+     ],
+     "rows": [
+      [
+       "Support vissé",
+       "Supports vissés au châssis ou au mur",
+       "Le store se sépare du support ; on ne touche pas aux vis",
+       "Les vis ne se retirent que si le support part aussi"
+      ],
+      [
+       "Support adhésif",
+       "Plaque collée sur la vitre ou le cadre",
+       "On retire d'abord le store, puis on décolle la plaque",
+       "La plaque ne se recolle pas ; risque d'abîmer le bois"
+      ],
+      [
+       "Balcon vitré (à crochets)",
+       "Système de parcloses sur un store de balcon vitré",
+       "On ferme le store selon la méthode du vendeur, puis on pousse vers le haut la longue saillie de la parclose avec un tournevis",
+       "Si la méthode du fabricant diffère, c'est elle qui compte"
+      ],
+      [
+       "Rail supérieur à clips",
+       "Le profil s'enclenche sur le support",
+       "On soulève la languette avec un outil à bout plat, en partant du clip extérieur pour finir au milieu",
+       "Le type de clip varie selon le fabricant"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Préparation avant de commencer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Choisissez une échelle solide, et si possible faites-la tenir. Ne vous penchez pas par une fenêtre ouverte. Si le sol est mouillé ou l'échelle instable, reportez le travail. Prévoyez une surface plane et une serviette propre pour le store. Rangez le cordon pendant et les petites pièces hors de portée des enfants ; lisez aussi <a href=\"/fr/securite-des-enfants/\">la sécurité des cordons pour les enfants</a>. N'oubliez pas la photo : le sens du cordon <em>fera foi à la repose</em>. Comptez les cordons et notez-en le nombre. Videz l'échelle de tout objet, car les deux mains seront occupées. Quand l'outil à bout plat est à portée, le travail peut commencer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pas à pas : la dépose selon le type"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Libérer le store d'un support vissé"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La vis relie seulement la pièce fixe au châssis ; le store s'y est enclenché. Soutenez l'extrémité haute d'une main, soulevez doucement la languette de l'autre. Sur la plupart des produits, un tournevis <u>à bout plat</u> se glisse sous la languette. On part du logement extérieur pour finir au milieu. N'enfoncez pas trop la pointe : le plastique peut se fissurer. Forcer d'un seul côté tord le rail ; répartissez l'effort de l'extérieur vers l'intérieur. Pour retirer aussi les supports, marquez leurs logements au crayon, puis desserrez. La languette varie selon la marque ; consultez la notice. Une fois libérée, le store glisse : la main basse intervient. Descendez-le en le soutenant aux deux extrémités.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Retirer un store adhésif de la vitre"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Repliez le store, dégagez l'extrémité haute du support et posez-la sur la surface recouverte d'une serviette.",
+      "Soulevez légèrement un coin de la plaque collée sur la vitre avec un outil fin et non rigide.",
+      "Décollez l'adhésif de bas en haut.",
+      "Chauffez et essuyez le résidu comme dans la section suivante."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Descendre un store de balcon vitré"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Selon la méthode d'un vendeur, le store de balcon vitré se ferme d'abord. Puis on pousse vers le haut la longue saillie de la parclose avec un tournevis ; le store sort vers le bas. La forme de la parclose peut varier. Cette méthode reste générale ; l'étape exacte figure dans la notice. Poussez lentement, avec contrôle. Fermé, le store reste plié et le cordon tendu. Ne vous appuyez pas sur la vitre ; poussez côté cadre. Rangez les pièces dans l'ordre sur la serviette. Une fois le store descendu, retenez la place de la parclose. La présentation du <a href=\"/fr/store-plisse-a-crochets/\">système à crochets pour balcon vitré</a> précise quelle méthode s'applique.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Support adhésif et traces sur la vitre"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avec le système adhésif, la crainte principale est la trace sur la vitre. Le cadre n'est pas percé : pas de trou, mais un résidu peut rester. La chaleur ramollit ce résidu. Réglez le sèche-cheveux à faible puissance et déplacez-le sans cesse pour chauffer la vitre uniformément. Essuyez doucement le résidu ramolli, <u>sans gratter</u>. Selon les sources, ces supports conviennent surtout aux cadres en plastique ; <strong>sur le bois, la dépose peut abîmer</strong>. Avec une bande sur la vitre, on la tire avec un fil fin une fois le store séparé. Une traction brusque peut abîmer la vitre ; chauffer patiemment réduit ce risque. Quand la surface est propre, le travail est terminé.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Cordon et tissu : points d'attention à la dépose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le cordon est le maillon le plus sensible. Il traverse le store et se tend dès que l'extrémité haute bouge. On ne le tire donc pas : on le laisse <em>lâche et droit</em>. Photographier ou dessiner son chemin facilite la repose. Compter les cordons avant la dépose révèle un cordon en trop ou manquant. On ne dénoue pas les nœuds et <strong>on ne coupe pas le cordon</strong>. Au transport, on enroule le cordon sans nœud ni serrage. Ne pincez pas le cordon avec la main qui tient le store. Écraser les plis abîme le gonflant. Un cordon rompu ou pendant ne se touche pas. <a href=\"/fr/comment-remplacer-le-cordon-d-un-store-plisse/\">Remplacer le cordon</a> est alors une opération à part.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment conserver le store après la dépose ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store retiré reste replié et à plat. Un lien serré ou un élastique marque le tissu et le froisse. Les cordons restent libres, sans nœud. Un store en attente se range dans un carton, loin des objets lourds ; rien dessus, plis non écrasés. Le carton craint l'humidité. Le nom de l'ouverture sur le carton évite les erreurs. En cas de déménagement, la mesure est déterminante : le store est fabriqué pour la vitre et ne sert que sur une ouverture de même taille. Si la mesure diffère, il faut une nouvelle fabrication. Le nouveau logement peut exiger d'autres fixations. Un store lavé ne s'accroche pas avant d'être complètement sec.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Reposer le store"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La repose est l'inverse de la dépose. On place d'abord le bord arrière du rail supérieur dans le logement, puis on appuie sur le bord avant jusqu'au clic. Sans clic, on ne force pas : on réessaie. Store en place, comparez l'espace de chaque côté. En le manœuvrant, vérifiez que le cordon se tend également. Le détail figure dans <a href=\"/fr/comment-poser-un-store-plisse/\">pose complète du store</a>. Confondre bord avant et bord arrière incline le store. Ne tirez pas les cordons avant la mise en place. Poser et retirer souvent élargit le support. Un logement élargi peut ne plus le retenir. Sur un balcon vitré, l'ordre de repose suit la description du fabricant.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Erreurs fréquentes à la dépose d'un store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Descendre le store ouvert et en désordre.",
+      "Utiliser le tournevis comme un levier et déformer le logement.",
+      "Couper ou nouer le cordon.",
+      "Appuyer sur la vitre.",
+      "Retirer souvent le support.",
+      "Envelopper le store de ruban adhésif ou d'un élastique.",
+      "Tirer fort sur l'adhésif sans le chauffer."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand demander de l'aide ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si le support est cassé, ne sort pas de son logement ou si le type reste incertain, on arrête. Pour une pièce cassée, <a href=\"/fr/pieces-detachees-pour-stores-plisses/\">les consoles et clips de rechange</a> figurent sur le site. Un store motorisé comporte une liaison électrique : les étapes ci-dessus ne s'y appliquent pas. Dans le doute, consultez la notice et le vendeur. Un rail tordu ou une languette cassée rend souvent le store inutilisable. Un store retiré de force peut mal tenir. Raccrocher une structure cassée augmente le risque de chute. Pour une pièce de rechange, préparez une photo, le modèle et le type. La partie cassée doit être nette en gros plan.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Puis-je retirer un store plissé et le reposer ?",
+     "answer": "Oui. Pour les types vissé, à crochets et à clips, le store se sépare du support et se remet sur la même fenêtre. Un support adhésif, une fois décollé, ne se recolle pas : il en faut un neuf. Poser et retirer souvent finit par desserrer la fixation. Le store étant fabriqué à la mesure de la fenêtre, il ne convient pas sur une autre ouverture."
+    },
+    {
+     "question": "Faut-il dévisser pour retirer un store vissé ?",
+     "answer": "Non. Les vis fixent seulement le support au châssis ou au mur. Le store se sépare de ce support par le clip ou la languette. Si le support doit partir aussi, on marque d'abord ses emplacements au crayon et l'on ne dévisse qu'alors. Revenir au même point devient ainsi plus facile."
+    },
+    {
+     "question": "Comment retirer un store plissé adhésif sans laisser de trace sur la vitre ?",
+     "answer": "On sépare d'abord le store du support. Puis on soulève un coin de la plaque et l'on décolle l'adhésif de bas en haut. Le cadre ne garde pas de trou, mais la vitre peut garder un résidu collant. On l'adoucit à chaleur légère et on l'essuie. On ne gratte pas, au risque d'abîmer la vitre. Le risque de dégât est plus élevé sur le bois."
+    },
+    {
+     "question": "Faut-il retirer le store plissé ouvert ou fermé ?",
+     "answer": "On le retire de préférence entièrement replié. Plié, le tissu occupe moins de place, les cordons restent tendus et une main suffit à le soutenir. Ouvert, il pend et tire inutilement sur les cordons. On commence donc par le remonter."
+    },
+    {
+     "question": "Puis-je nettoyer un store plissé sans le retirer ?",
+     "answer": "Pour la poussière légère et les petites taches, le plus souvent oui. Un entretien à sec et un essuyage humide sur place peuvent suffire. Pour les saletés qui exigent un lavage, il faut descendre le store. Cela dépend du tissu et de la notice du fabricant. Un nettoyage trop fréquent peut réduire le gonflant du tissu plissé."
+    },
+    {
+     "question": "Puis-je poser mon store plissé dans mon nouveau logement ?",
+     "answer": "Le store étant fabriqué à la mesure de la vitre, il ne s'utilise que sur une fenêtre de même taille. Si les mesures diffèrent, un nouveau store est nécessaire. Un support adhésif ou vissé peut demander de nouvelles vis et un nouvel adhésif. L'état des anciens supports se contrôle sur place, sur la nouvelle fenêtre."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Hoe verwijder je een plisségordijn?",
+   "excerpt": "Een plisségordijn schuift u omhoog, houdt u met één hand vast en maakt u los van klem, haak of houder. Schroeven losdraaien of koorden doorsnijden hoeft niet.",
+   "meta_title": "Hoe verwijder je een plisségordijn? Per montagetype",
+   "meta_description": "Hoe verwijder je een plisségordijn? Stappen voor systemen met schroeven, tape en haken zonder schade, plus veelgemaakte fouten en tips voor terughangen.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn schuift u eerst helemaal omhoog, houdt u met één hand vast en maakt u dan los van klem, haak of houder. Schroeven losdraaien, koorden doorknippen of het profiel buigen is niet nodig. Het draait hierom: <strong>gordijn en houder zijn aparte klussen</strong>. Voor het wassen gaat alleen het gordijn eraf en blijven de houders zitten. Bij siliconenwerk gaan ook die eraf. Dat is stap twee en hangt van het type af. Bij haast raakt het profiel het eerst beschadigd. Weet u niet welk type er hangt, pak dan geen schroevendraaier. Het type verraadt zich naast het uiteinde: een tapespoor, een schroef in de houder of een lat.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Schuif het gordijn helemaal omhoog; het koord blijft gespannen.",
+      "Fotografeer met uw telefoon de koordrichting en de uitgangspunten.",
+      "Houd met één hand het onderuiteinde vast en maak met de andere de bovenbevestiging los.",
+      "Houd het gordijn recht; trek niet aan het koord, leg er geen knopen in en snijd het niet door."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer haalt u een plisségordijn weg?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vier situaties halen het gordijn van het raam: wassen, glas en kozijn afnemen, verhuizen en reparatie. Voor wat stof of een kleine vlek hoeft het niet naar beneden; ter plekke afnemen volstaat meestal. Vaak wassen maakt de plooi minder vol. Moet het toch in de was, dan staan <a href=\"/nl/hoe-reinig-je-een-plissegordijn/\">de wasstappen</a> in een aparte gids. Bij een reparatie bekijkt u koord en mechanisme van dichtbij. Hangt het gordijn dezelfde dag terug, dan ligt het op een vlak oppervlak; bij langer wachten gaat het in de doos. Bij verhuizing telt een andere vraag: past het raam in het nieuwe huis bij dit gordijn?</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Gaat het gordijn eraf of de houder?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In deze gevallen haalt u alleen het gordijn weg. Het hangt later op dezelfde plek terug, dus de vaste delen blijven onaangeraakt. Op wasdag is de klus klaar zonder die stap. De houder zelf gaat eraf bij siliconenwerk of bij een verhuizing. Bij schroeven betekent dat de schroeven eruit; de plekken markeert u vooraf met potlood. Bij tape komt de tape los en hebt u een nieuwe nodig. Een losgemaakte plaat <strong>kleeft niet opnieuw</strong>. De volgorde is altijd gelijk: eerst het gordijn, de houder later. Beide door elkaar halen kost overbodige gaten of een afgebroken gleuf.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bepaal eerst het montagetype"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De bevestiging bepaalt de methode, niet de stof. In één huis kan de ene opening met schroeven hangen en de andere met tape. Kijk naast het bovenuiteinde: u ziet een <strong>schroefkop</strong>, een tapespoor of een lat. Twijfelt u, vergelijk dan op de site de pagina's <a href=\"/nl/plissegordijn-met-schroeven/\">met schroeven</a> en <a href=\"/nl/plissegordijn-met-tape/\">met tape</a>. De methoden in de tabel zijn gangbaar; wijst het document van de fabrikant een andere stap aan, volg die dan. Een verkeerde diagnose kost het meest bij tape, want eenmaal losgemaakt plakt die niet meer. Ga niet op een gok af. Hebt u geen instructie, vraag die dan op bij de verkoper met model en merk.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Gordijn verwijderen per montagetype",
+     "columns": [
+      "Montagetype",
+      "Herkenning",
+      "Zo haalt u het gordijn eraf",
+      "Let op"
+     ],
+     "rows": [
+      [
+       "Houder met schroeven",
+       "Houders met schroeven in kozijn of muur",
+       "Het gordijn komt van de houder; de schroeven blijven",
+       "Schroeven eruit alleen als ook de houder weggaat"
+      ],
+      [
+       "Houder met tape",
+       "Plaat met tape op glas of kozijn",
+       "Eerst het gordijn eraf, de plaat daarna",
+       "De plaat plakt niet opnieuw; op hout kan schade ontstaan"
+      ],
+      [
+       "Glazen balkon (haken)",
+       "Latsysteem bij een balkongordijn",
+       "Volgens de beschrijving van de verkoper sluit u het gordijn en duwt u het lange uitsteeksel van de lat met een schroevendraaier omhoog",
+       "Wijkt de beschrijving van de fabrikant af, dan geldt die"
+      ],
+      [
+       "Bovenprofiel met klemmen",
+       "Profiel klikt op de houder",
+       "Lipje optillen met een platte schroevendraaier, bij de buitenste klem beginnen en in het midden eindigen",
+       "Het kliktype verschilt per fabrikant"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voorbereiding"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kies een stevige ladder, bij voorkeur met iemand die haar vasthoudt. Leun niet uit een open raam. Is de vloer nat of staat de ladder wiebelig, stel de klus dan uit. Leg een vlak oppervlak en een schone handdoek klaar voor het gordijn. Hangende koorden en kleine onderdelen legt u buiten bereik van kinderen; lees ook over <a href=\"/nl/kindveiligheid/\">koordveiligheid voor kinderen</a>. Vergeet de foto niet: de koordrichting <em>beslist bij het terughangen</em>. Tel het aantal koorden en noteer het. Haal spullen van de ladder, want u hebt twee handen nodig. Ligt de platte schroevendraaier klaar, dan begint u.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Stap voor stap: verwijderen per type"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Losmaken van een houder met schroeven"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De schroeven verbinden alleen het vaste deel met het kozijn; het gordijn zit erop geschoven. Ondersteun het uiteinde met één hand en til met de andere het lipje licht op. Meestal past een <u>platte</u> schroevendraaier onder het lipje. Begin bij de buitenste gleuf en eindig in het midden. Duw niet te ver, want plastic kan scheuren. Forceert u aan één kant, dan buigt het profiel. Moeten de houders ook weg, markeer dan eerst de gaten en draai ze dan los. Het lipje verschilt per merk; kijk bij twijfel in de handleiding. Komt het los, dan schuift het gordijn weg en grijpt de hand onderaan in. Laat het gordijn aan twee kanten ondersteund zakken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Een gordijn met tape van het glas halen"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Schuif het gordijn omhoog, haal het bovenuiteinde uit de houder en leg het op een handdoek.",
+      "Til een hoek van de plaat op het glas voorzichtig op met een dun, niet hard gereedschap.",
+      "Trek de tape van onder naar boven los.",
+      "Verwarm en veeg het residu weg, zoals in het volgende deel."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Een gordijn van een glazen balkon halen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de beschrijving van één verkoper sluit u het balkongordijn eerst. Dan duwt u het lange uitsteeksel van de lat met een schroevendraaier omhoog en komt het gordijn naar beneden. De vorm van de lat kan verschillen. De beschrijving geeft een algemene route; de exacte stap staat in de productgids. Duw langzaam en beheerst. Het gesloten gordijn blijft opgevouwen, dus het koord blijft strak. Leun niet tegen het glas; geef druk naar de kant van het kozijn. Leg de onderdelen op de handdoek in volgorde. Onthoud waar de lat zat. Welke beschrijving geldt, maakt de introductietekst op de pagina <a href=\"/nl/plissegordijn-met-haken/\">balkonsysteem met haken</a> duidelijk.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tapehouder en sporen op het glas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij tape vreest u vooral het spoor op het glas. Het kozijn is niet geboord, dus er zijn geen gaten, maar residu kan blijven. Warmte maakt het zacht. Zet de föhn op een lage stand en blijf bewegen, zodat het glas gelijkmatig opwarmt. Veeg het zachte residu voorzichtig weg en <u>schraap niet</u>. Volgens bronnen passen deze houders meestal bij kunststof kozijnen; <strong>op hout kan verwijderen schade geven</strong>. Bij een strip op het glas trekt u die na het afnemen van het gordijn los met een dun koord of draad. Hard trekken kan het glas beschadigen; geduldig verwarmen verkleint dat risico. Is het oppervlak schoon, dan bent u klaar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Koord en stof: waar let u op?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het koord is de gevoeligste schakel. Het loopt door het gordijn en spant zodra het bovenuiteinde beweegt. Trek er dus niet aan; laat het <em>slap en recht</em> hangen. Een foto of schets van het koordverloop maakt het terughangen makkelijker. Kent u vooraf het aantal koorden, dan merkt u meteen of er een ontbreekt. Knopen maakt u niet los en <strong>het koord snijdt u niet door</strong>. Bij vervoer windt u het koord zonder knoop, niet strak. Let erop dat uw hand het koord niet klemt. Plooien platdrukken haalt de volheid uit het gordijn. Is een koord gebroken of slap, raak het dan niet aan. <a href=\"/nl/hoe-vervang-je-de-plisse-koord/\">Het koord vervangen</a> is een aparte klus.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe bewaart u het gordijn na het verwijderen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het afgenomen gordijn blijft opgevouwen en recht. Een strakke band of elastiek laat sporen en kreukels achter. De koorden blijven los, zonder knopen. Bewaar het gordijn in een doos, ver van zware spullen; zet er niets op. De doos staat niet op een vochtige plek. Schrijf de naam van de opening op de doos. Bij verhuizing telt de maat: het gordijn is op maat van het glas gemaakt en past alleen in een opening met dezelfde maat. Klopt de maat niet, dan is nieuwe productie nodig. Het nieuwe huis kan ander bevestigingsmateriaal vragen. Een gewassen gordijn hangt u pas op als het helemaal droog is.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Het gordijn terughangen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ophangen is het omgekeerde van verwijderen. Zet eerst de achterrand van het bovenprofiel in de gleuf, druk dan de voorrand aan en wacht op de klik. Komt die niet, forceer dan niet maar probeer opnieuw. Zit het gordijn goed, vergelijk dan de ruimte aan beide kanten. Controleer bij het openen of het koord gelijk spant. Alle details staan in <a href=\"/nl/hoe-monteer-je-een-plissegordijn/\">de volledige montage</a>. Verwisselt u de randen, dan hangt het gordijn scheef. Trek pas aan de koorden als het gordijn goed zit. Vaak aan- en afhalen maakt de houder wijder, en dan houdt hij het gordijn mogelijk niet vast. Bij het glazen-balkontype volgt u de volgorde van de fabrikant.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fouten bij het verwijderen van een plisségordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het gordijn open en slordig naar beneden halen.",
+      "De schroevendraaier als koevoet gebruiken en de gleuf verbuigen.",
+      "Het koord doorsnijden of er knopen in leggen.",
+      "Druk op het glas uitoefenen.",
+      "De houder vaak losmaken.",
+      "Het gordijn met tape of elastiek omwikkelen.",
+      "Tape hard lostrekken zonder te verwarmen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer vraagt u om hulp?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is de houder gebroken, komt hij niet los of is het type onduidelijk, forceer dan niet en stop. Voor een kapot onderdeel ziet u op de site <a href=\"/nl/onderdelen-voor-plisse-gordijnen/\">reserveonderdelen voor houders en klemmen</a>. Een gemotoriseerd gordijn heeft een elektrische aansluiting, dus de stappen hier gelden niet. Bij twijfel raadpleegt u de handleiding of de verkoper. Een verbogen profiel of afgebroken lipje maakt het gordijn meestal onbruikbaar. Een met kracht verwijderd gordijn hangt mogelijk niet meer veilig. Een kapotte constructie weer ophangen vergroot het valrisico. Houd voor een reserveonderdeel foto, model en type klaar. Het gebroken deel moet scherp in beeld zijn.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kan ik een plisségordijn weghalen en opnieuw ophangen?",
+     "answer": "Ja. Bij typen met schroeven, haken en klemmen komt het gordijn van de houder los en hangt het weer in hetzelfde raam. Een tapehouder die eenmaal is losgemaakt, plakt niet opnieuw; er is een nieuwe nodig. Vaak ophangen en afhalen maakt de houder na verloop van tijd los. Omdat het gordijn op maat van het raam is gemaakt, past het niet in een andere opening."
+    },
+    {
+     "question": "Moet ik schroeven losdraaien om een gordijn met schroeven te verwijderen?",
+     "answer": "Nee. De schroeven bevestigen alleen de houder aan het kozijn of de muur. Het gordijn komt via een klem of lipje van die houder los. Gaat ook de houder weg, markeer dan eerst de plekken met potlood en draai pas dan de schroeven los. Zo vindt u dezelfde plek makkelijker terug."
+    },
+    {
+     "question": "Hoe haal ik een plisségordijn met tape weg, en blijft er een spoor op het glas?",
+     "answer": "Eerst haalt u het gordijn van de houder. Dan tilt u de hoek van de plaat op en trekt u de tape van onder naar boven los. In het kozijn blijven geen gaten, op het glas kan wel plakresidu achterblijven. Dat maakt u zacht met lichte warmte en veegt u weg. Schrapen dat het glas kan beschadigen, doet u niet. Op hout is het risico op schade groter."
+    },
+    {
+     "question": "Haal ik een plisségordijn open of dicht weg?",
+     "answer": "Haal het gordijn volledig opgevouwen weg. Het opgevouwen doek neemt minder ruimte in, de koorden blijven gespannen en één hand kan het gordijn ondersteunen. Open wegnemen laat de stof hangen en trekt onnodig aan de koorden. Schuif het gordijn daarom eerst omhoog."
+    },
+    {
+     "question": "Kan ik een plisségordijn schoonmaken zonder het weg te halen?",
+     "answer": "Voor licht stof en kleine vlekken meestal wel. Ter plekke droog onderhoud en nat afnemen kunnen volstaan. Bij vuil dat een wasbeurt vraagt, moet het gordijn eraf. Die keuze hangt af van de stof en de instructie van de fabrikant. Te vaak schoonmaken kan de plooi minder vol maken."
+    },
+    {
+     "question": "Kan ik mijn plisségordijn bij een verhuizing in het nieuwe huis ophangen?",
+     "answer": "Het gordijn is op maat van het glas gemaakt en past alleen in een raam met dezelfde maat. Verschillen de maten, dan is een nieuw gordijn nodig. Voor houders met tape of schroeven kunnen nieuwe tape en schroeven nodig zijn. Controleer de staat van de oude houders ter plekke bij het nieuwe raam."
+    }
+   ]
+  }
+ }
+}

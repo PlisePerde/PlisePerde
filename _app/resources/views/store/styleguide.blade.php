@@ -215,7 +215,7 @@
         </section>
         </x-store.tab-panel>
         <x-store.tab-panel id="content" class="specimen-groups">
-        <x-store.page-header type="category" :level="3" title="Category title" description="A long description of the category that explains the products, materials and measures in detail so that the clamped text and the read more button can be reviewed." :breadcrumbs="[['label' => 'Home', 'url' => '/'], ['label' => 'Category']]" meta="24 products" />
+        <x-store.page-header :level="3" title="Category title" description="A long description of the category that explains the products, materials and measures in detail so that the clamped text and the read more button can be reviewed." :breadcrumbs="[['label' => 'Home', 'url' => '/'], ['label' => 'Category']]" />
         <x-store.discount-rows :rows="[['title' => 'Campaign', 'amount' => 'TRY100.00'], ['title' => 'Free shipping', 'amount' => null]]" />
         <x-store.unserved-country-contact :channels="[['url' => '#main', 'label' => 'info@example.test']]" />
         <x-store.edited-notice />
@@ -276,7 +276,7 @@
         </x-store.tab-panel>
 </x-store.tabs>
     </main>
-    <x-store.footer :columns="[['title' => 'Shop', 'links' => [['label' => 'All', 'url' => '#main']]]]" :legal-links="[['label' => 'Privacy', 'url' => '#main']]" />
+    <x-store.footer :columns="[['title' => 'Shop', 'links' => [['label' => 'All', 'url' => '#main']]]]" />
     <x-store.tab-bar :items="$tabs" />
     <x-store.install-prompt />
     <x-store.update-prompt />

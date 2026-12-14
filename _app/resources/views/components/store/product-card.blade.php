@@ -121,7 +121,7 @@
         </div>
         <div @class(['product-card-body flex min-w-0 flex-1 flex-col gap-title-desc p-card-compact'])>
             <div class="product-card-row flex min-w-0 items-center justify-between gap-3">
-                <x-store.link :href="$url" class="product-card-name type-card-title min-w-0 break-words hyphens-auto hover:underline" title="{{ $name }}">@if ($splitsName){{ $nameHead }}<br>{{ $nameTail }}@else{{ $name }}@endif</x-store.link>
+                <x-store.link :href="$url" class="product-card-name type-card-title min-w-0 break-words hyphens-auto" title="{{ $name }}">@if ($splitsName){{ $nameHead }}<br>{{ $nameTail }}@else{{ $name }}@endif</x-store.link>
                 @if ($price !== null)
                     <x-store.link :href="$url" class="product-card-price">
                         <x-store.price :amount="$price" :compare-at="$compareAt" :starting-from="$fromPrice && $size === null" />

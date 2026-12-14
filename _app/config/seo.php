@@ -66,7 +66,7 @@ return [
     /*
     | Fixed storefront pages that are indexable (page-map "İ"): they get a canonical, hreflang and a place in the `pages` sitemap.
     */
-    'indexable_store_pages' => ['blog', 'appointment.request', 'dealer.application', 'site-map'],
+    'indexable_store_pages' => ['blog', 'appointment.request', 'site-map'],
 
     // The read-only catalogue API (spec 060): items per cursor page and how long an answer may be cached.
     'public_api' => [
@@ -80,7 +80,7 @@ return [
     // Fixed storefront pages that have a Markdown mirror (store_pages.php keys; ai-llm.md AI-01): the indexable ones, the contact page
     // and the site map page. `list_limit` is the most entries one mirror lists (blog posts).
     'mirror' => [
-        'store_pages' => ['blog', 'contact', 'appointment.request', 'dealer.application', 'site-map'],
+        'store_pages' => ['blog', 'contact', 'appointment.request', 'site-map'],
         'list_limit' => 500,
 
         // Fixed storefront pages (store_pages.php keys) that deliberately have no `.md` of their own, each with the reason. A new page
@@ -109,6 +109,7 @@ return [
             'cookie_preferences' => ['page' => 'cookie.preferences', 'noindex' => true],
             'finder' => ['page' => 'finder', 'noindex' => false],
             'samples' => ['page' => 'samples', 'noindex' => false],
+            'version_history' => ['page' => 'version.history', 'noindex' => true],
             'auth_login' => ['panel' => 'auth.login', 'noindex' => true],
             'auth_register' => ['panel' => 'auth.register', 'noindex' => true],
             'auth_password_reset_request' => ['panel' => 'auth.password-reset.request', 'noindex' => true],

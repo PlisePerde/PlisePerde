@@ -17,21 +17,21 @@
         <link rel="stylesheet" href="{{ $themeStylesheet }}">
     @endif
 </head>
-<body class="blueprint flex min-h-screen min-h-dvh flex-col text-text-strong">
+<body class="flex min-h-screen min-h-dvh flex-col bg-surface text-text-strong">
     <header class="border-b border-border bg-surface">
         <div class="container-page flex items-center justify-between gap-4 py-4">
             <p class="type-card-title">{{ $page['brand'] }}</p>
             <p class="type-eyebrow">{{ __('maintenance.status_value') }}</p>
         </div>
     </header>
-    <main id="main" class="container-page flex flex-1 items-center py-12 md:py-20">
+    <main id="main" class="min-w-0 flex-1">
+    <x-store.page-header :title="__('errors.503.title')" :description="$page['message'] ?? __('errors.503.description')" :breadcrumbs="[]" :schema="false" />
+    <div class="container-page py-12 md:py-20">
         <div class="relative w-full border border-border bg-surface">
             <x-store.corner-marks />
             <div class="grid md:grid-cols-3">
                 <section class="flex flex-col items-start gap-5 p-8 md:col-span-2 md:p-12">
                     <p class="type-eyebrow">{{ __('maintenance.number') }} / {{ __('maintenance.label') }}</p>
-                    <h1 class="type-page-title break-words">{{ __('errors.503.title') }}</h1>
-                    <p class="max-w-xl text-text-body">{{ $page['message'] ?? __('errors.503.description') }}</p>
                     <p class="max-w-xl type-body text-text-muted">{{ __('maintenance.orders_safe') }}</p>
                 </section>
                 <dl class="border-t border-border md:border-t-0 md:border-s">
@@ -64,6 +64,7 @@
                 </section>
             @endif
         </div>
+    </div>
     </main>
     <footer class="border-t border-border bg-surface">
         <div class="container-page flex flex-wrap items-center justify-between gap-3 py-4 type-caption">

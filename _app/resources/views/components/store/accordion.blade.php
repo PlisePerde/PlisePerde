@@ -16,7 +16,7 @@
     @foreach ($normalised as $item)
         <div id="{{ $item['id'] }}" class="border-b border-border" data-accordion-item @if ($item['open']) data-initial-open @endif>
             <{{ $headingTag }}>
-                <button type="button" x-on:click="click" id="{{ $item['id'] }}-trigger" class="tap type-item-title flex w-full items-center justify-between gap-stack py-3 text-start hover:bg-surface-muted aria-disabled:cursor-not-allowed aria-disabled:text-text-muted" aria-expanded="true" aria-controls="{{ $item['id'] }}-panel" @if ($item['disabled']) aria-disabled="true" @endif data-accordion-trigger>
+                <button type="button" x-on:click="click" id="{{ $item['id'] }}-trigger" class="tap type-item-title flex w-full items-center justify-between gap-stack px-card-compact py-3 text-start hover:bg-surface-muted aria-disabled:cursor-not-allowed aria-disabled:text-text-muted" aria-expanded="true" aria-controls="{{ $item['id'] }}-panel" @if ($item['disabled']) aria-disabled="true" @endif data-accordion-trigger>
                     <span class="min-w-0 break-words">{{ $item['title'] }}</span>
                     <x-store.icon name="chevron-down" size="sm" class="accordion-icon" />
                 </button>
@@ -24,7 +24,7 @@
             <div id="{{ $item['id'] }}-panel" role="region" aria-labelledby="{{ $item['id'] }}-trigger" class="accordion-panel" data-accordion-panel>
                 {{-- The side padding keeps the focus ring of a control in the panel clear of the clipped edge. --}}
                 <div class="-mx-1 min-h-0 overflow-hidden px-1">
-                    <div class="type-body break-words pb-card">{{ $item['body'] }}</div>
+                    <div class="type-body break-words px-card-compact pb-card">{{ $item['body'] }}</div>
                 </div>
             </div>
         </div>

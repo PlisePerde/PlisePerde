@@ -5,7 +5,7 @@
 // changes the worker's bytes, so the browser installs it and the old build assets are dropped (PWA-39).
 const CACHE = 'static-__BUILD_ID__';
 const IMAGE_CACHE = 'images-v1';
-const OFFLINE_CACHE = 'offline-v2';
+const OFFLINE_CACHE = 'offline-v3';
 const BUILD_PREFIX = '/build/';
 // Their file names change with their content, so the first copy stays right.
 const ASSET_PREFIXES = [BUILD_PREFIX, '/storage/pwa/icons/', '/storage/branding/'];
@@ -17,11 +17,9 @@ const OFFLINE_PATH = '__OFFLINE_PATH__';
 self.addEventListener('install', (event) => {
     event.waitUntil(
         (async () => {
-            const cache = await caches.open(OFFLINE_CACHE);
-
             // The worker always has the root scope, so the default page is stored here; the page of another language is stored the
             // first time that language is opened online (see the navigate handler), because only then is its prefix known.
-            await cache.addAll([OFFLINE_PATH]).catch(() => undefined);
+            await storeOffline(OFFLINE_PATH);
         })(),
     );
 });
@@ -101,7 +99,40 @@ const rememberOffline = async (offlineUrl) => {
     const cache = await caches.open(OFFLINE_CACHE);
 
     if (!(await cache.match(offlineUrl))) {
-        await cache.add(offlineUrl).catch(() => undefined);
+        await storeOffline(offlineUrl);
+    }
+};
+
+// The offline page is useless without its stylesheet and scripts, so they are stored with it under the current build.
+const isCacheableAsset = (url) =>
+    url.origin === self.location.origin &&
+    (ASSET_PREFIXES.some((prefix) => url.pathname.startsWith(prefix)) || (url.pathname === '/theme.css' && url.searchParams.has('v')));
+
+const storeOffline = async (offlineUrl) => {
+    try {
+        const response = await fetch(offlineUrl);
+
+        if (!response.ok) {
+            return;
+        }
+
+        const html = await response.clone().text();
+        const assets = new Set();
+
+        for (const [, href] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+            const url = new URL(href.replaceAll('&amp;', '&'), self.location.origin);
+
+            if (isCacheableAsset(url)) {
+                assets.add(url.href);
+            }
+        }
+
+        const staticCache = await caches.open(CACHE);
+
+        await Promise.all([...assets].map((asset) => staticCache.add(asset).catch(() => undefined)));
+        await (await caches.open(OFFLINE_CACHE)).put(offlineUrl, response);
+    } catch {
+        // No network now: the page is stored the next time the worker or the language is opened online.
     }
 };
 

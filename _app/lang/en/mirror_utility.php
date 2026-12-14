@@ -97,6 +97,12 @@ return [
             'Enter your delivery details and send the request.',
         ],
     ],
+    'version_history' => [
+        'title' => 'Version History',
+        'lines' => [
+            'This page lists the version changes made to the site.',
+        ],
+    ],
     'auth_login' => [
         'title' => 'Sign In',
         'lines' => [

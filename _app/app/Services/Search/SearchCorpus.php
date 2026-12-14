@@ -224,13 +224,14 @@ final class SearchCorpus
     {
         $rows = DB::table('post_translations as t')->join('posts as p', 'p.id', '=', 't.post_id')
             ->where('p.status', PublicationStatus::Published->value)->whereNotNull('p.published_at')
-            ->where('t.locale', $locale)->where('t.is_ready', true)->orderBy('t.id')->get(['p.id', 't.title', 't.excerpt as summary', 't.category_label', 't.content_blocks']);
+            ->where('t.locale', $locale)->where('t.is_ready', true)->orderBy('t.id')
+            ->selectRaw('p.id, t.title, t.excerpt as summary, t.content_blocks, (select pt.title from blog_category_post bcp join blog_categories bc on bc.id = bcp.blog_category_id join page_translations pt on pt.page_id = bc.page_id and pt.locale = ? where bcp.post_id = p.id and bcp.is_primary = 1 limit 1) as category_label', [$locale])->get();
 
         return $this->articles($rows->all(), 'post_id', $locale);
     }
 
     /**
-     * @param  array<array-key, \stdClass>  $rows  id, title, summary, content_blocks and for a post category_label
+     * @param  array<array-key, \stdClass>  $rows  id, title, summary, content_blocks and for a post the title of its primary category as category_label
      * @param  literal-string  $column
      * @return list<Document>
      */

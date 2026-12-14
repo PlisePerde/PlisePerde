@@ -136,10 +136,39 @@ final readonly class PwaIcons
 
         imagecopyresampled($canvas, $original, $offset, $offset, 0, 0, $artwork, $artwork, imagesx($original), imagesy($original));
 
+        if (! $maskable) {
+            $this->roundCorners($canvas, $size);
+        }
+
         ob_start();
         imagepng($canvas);
 
         return (string) ob_get_clean();
+    }
+
+    /**
+     * Makes the four corners of an install icon soft: pixels outside the quarter circles turn transparent. A maskable icon is
+     * left square because the system cuts its own shape.
+     *
+     * @param  int<1, max>  $size
+     */
+    private function roundCorners(GdImage $canvas, int $size): void
+    {
+        $radius = (int) round($size * config()->integer('pwa.corner_radius_percent') / 100);
+        $clear = (int) imagecolorallocatealpha($canvas, 0, 0, 0, 127);
+        imagealphablending($canvas, false);
+
+        for ($x = 0; $x < $radius; $x++) {
+            for ($y = 0; $y < $radius; $y++) {
+                if (($radius - $x - 0.5) ** 2 + ($radius - $y - 0.5) ** 2 <= $radius ** 2) {
+                    continue;
+                }
+
+                foreach ([[$x, $y], [$size - 1 - $x, $y], [$x, $size - 1 - $y], [$size - 1 - $x, $size - 1 - $y]] as [$px, $py]) {
+                    imagesetpixel($canvas, $px, $py, $clear);
+                }
+            }
+        }
     }
 
     /**

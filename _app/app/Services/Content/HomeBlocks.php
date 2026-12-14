@@ -17,7 +17,7 @@ final class HomeBlocks
 
     public const int MAX_BYTES = 524288;
 
-    public const array TYPES = [HomeSliderBlock::TYPE, 'campaign', 'categories', 'products', 'blog', 'instagram', 'text', 'image_text', 'faq', 'contact', 'steps', 'features', 'ticker', 'store_reviews', 'customer_photos', 'tiles', 'cta', 'newsletter'];
+    public const array TYPES = [HomeSliderBlock::TYPE, 'campaign', 'categories', 'products', 'blog', 'instagram', 'text', 'image_text', 'faq', 'contact', 'steps', 'features', 'ticker', 'store_reviews', 'customer_photos', 'tiles', 'cta', HomeFabricFinder::TYPE];
 
     public const string SOURCE_NEWEST = 'newest';
 
@@ -42,6 +42,10 @@ final class HomeBlocks
 
     private const int MAX_TITLE = 120;
 
+    private const int MAX_INTRO = 300;
+
+    private const int MAX_LABEL = 60;
+
     private const int MAX_PUBLIC_ID = 26;
 
     /**
@@ -52,6 +56,7 @@ final class HomeBlocks
     {
         $clean = [];
         $hasSlider = false;
+        $hasFinder = false;
 
         foreach ($blocks as $block) {
             if (! is_array($block)) {
@@ -64,7 +69,6 @@ final class HomeBlocks
                 // A page carries one slider; a second one would compete for the heading and the first picture.
                 HomeSliderBlock::TYPE => $hasSlider ? null : HomeSliderBlock::normalise($data),
                 'campaign', 'instagram', 'contact' => ['type' => $type] + self::titled($data),
-                'newsletter' => ['type' => 'newsletter'],
                 'categories' => self::categories($data),
                 'products' => self::products($data),
                 'blog' => ['type' => 'blog', 'count' => self::count($data['count'] ?? null, self::DEFAULT_BLOG_ITEMS)] + self::titled($data),
@@ -78,12 +82,15 @@ final class HomeBlocks
                 'customer_photos' => HomeSectionBlocks::customerPhotos($data),
                 'cta' => HomeSectionBlocks::callToAction($data),
                 'tiles' => HomeSectionBlocks::tiles($data),
+                // One finder is enough; a second would offer the same choice twice.
+                HomeFabricFinder::TYPE => $hasFinder ? null : HomeFabricFinder::normalise($data),
                 default => null,
             };
 
             if ($normalised !== null) {
                 $clean[] = $normalised;
                 $hasSlider = $hasSlider || $type === HomeSliderBlock::TYPE;
+                $hasFinder = $hasFinder || $type === HomeFabricFinder::TYPE;
             }
         }
 
@@ -108,14 +115,21 @@ final class HomeBlocks
     }
 
     /**
-     * The category cards block; the categories listed in `hidden_category_ids` are left out of its cards only.
+     * The category cards block; the categories listed in `hidden_category_ids` are left out of its cards only. `intro` is the
+     * sentence beside the heading, `link_page_id` the page the height line beside the row leads to, with `link_label` on it.
      *
      * @param  array<string, mixed>  $data
      * @return array<string, mixed>
      */
     private static function categories(array $data): array
     {
-        return ['type' => 'categories'] + self::titled($data) + self::hiddenCategories($data);
+        $intro = self::plain($data['intro'] ?? null, self::MAX_INTRO);
+        $page = self::publicId($data['link_page_id'] ?? null);
+        $label = self::plain($data['link_label'] ?? null, self::MAX_LABEL);
+
+        return ['type' => 'categories'] + self::titled($data) + self::hiddenCategories($data)
+            + ($intro === '' ? [] : ['intro' => $intro])
+            + ($page === '' ? [] : ['link_page_id' => $page] + ($label === '' ? [] : ['link_label' => $label]));
     }
 
     /**
@@ -184,7 +198,7 @@ final class HomeBlocks
         return is_numeric($value) ? max(1, min(self::MAX_ITEMS, (int) $value)) : $default;
     }
 
-    private static function publicId(mixed $value): string
+    public static function publicId(mixed $value): string
     {
         $id = is_string($value) ? trim($value) : '';
 

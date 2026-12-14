@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Documents;
 
 use App\Services\Appearance\BrandColour;
+use App\Services\Settings\RasterLogo;
 use App\Services\Store\OpeningHoursText;
 use App\Settings\ContactSettings;
 use App\Settings\GeneralSettings;
@@ -41,7 +42,7 @@ final readonly class DocumentIdentity
 
     private function logo(): ?string
     {
-        $path = $this->general->logo;
+        $path = app(RasterLogo::class)->path();
         $disk = Storage::disk(self::LOGO_DISK);
 
         if ($path === null || $path === '' || ! $disk->exists($path)) {

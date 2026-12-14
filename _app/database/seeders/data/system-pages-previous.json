@@ -1,0 +1,172 @@
+{
+    "systems-hub": {
+        "tr": [
+            "75378b726142ee6be0a497c0ba8c69d762927b73"
+        ],
+        "en": [
+            "aa01b85f9af9e8b935b88780c6443097fea7a56b"
+        ],
+        "de": [
+            "acbb359d4f9f0db462ce1da32d4d56de9769b780"
+        ],
+        "nl": [
+            "11bda352236a7792d240d079434e867d4e38093f"
+        ],
+        "fr": [
+            "833ee3e603e0ac6c48f6081735d53443e99b2ee4"
+        ]
+    },
+    "horizontal": {
+        "tr": [
+            "78f25e578c261fd714323d1f161091d8d09da6ba"
+        ],
+        "en": [
+            "d7eed603587bb7e657f12b4884008bac05359366"
+        ],
+        "de": [
+            "785ff30d028b332a69a159207643672935b659ff"
+        ],
+        "nl": [
+            "c401e3803b8fbb1fb02c2214270fbac805d6b02e"
+        ],
+        "fr": [
+            "344891c73bbdd1266aec6cbe79bafc2bb2c23763"
+        ]
+    },
+    "vertical": {
+        "tr": [
+            "85de976344441b82223ac6d1cbbdcb492096dbe1"
+        ],
+        "en": [
+            "b59594cab891bf8889bf7a735c0f9b517c6007d5"
+        ],
+        "de": [
+            "2cd645f566573a8b9d1b237fece5016112b23665"
+        ],
+        "nl": [
+            "f79efe3e99477cca1249abcae7a4d349b670fd7c"
+        ],
+        "fr": [
+            "fef377bb24ea9e497a841991e23d0b5cdc334a4d"
+        ]
+    },
+    "ceiling": {
+        "tr": [
+            "9c553279d6bcf799d9e9a67f2de7fa46cf867b73"
+        ],
+        "en": [
+            "4b2c2fce416f4d1d52f6119f7e33cac5eee69ada"
+        ],
+        "de": [
+            "4622f52132ba3f9b9aef07343ebe31a786cef968"
+        ],
+        "nl": [
+            "8545f0bf3b2775b0b2b376d5cb23b9086408f663"
+        ],
+        "fr": [
+            "affed83f3f70e0eec705a7483820779ca3a121d9"
+        ]
+    },
+    "cased": {
+        "tr": [
+            "6dd3b0c8aebb4177659f5e0c9863f1be1b53a040"
+        ],
+        "en": [
+            "25baafaade45aac3658e5e36543211027ef29643"
+        ],
+        "de": [
+            "aa0a9ac70d2e2e59aa018cc2865455266c7f9923"
+        ],
+        "nl": [
+            "ded1fb0c64cb66665c2684e253ad32d3ebd422d9"
+        ],
+        "fr": [
+            "075db7e0db797f430269834e20fa01415a2b3e32"
+        ]
+    },
+    "triangular": {
+        "tr": [
+            "01145fe28ed7cfc74f3ee0c4144c7b7d9797823d"
+        ],
+        "en": [
+            "216a59952b5c5124aebb306a4a055952e2ccb537"
+        ],
+        "de": [
+            "21d0c6e7b9f193e3c2a7f2ba15fa2a67537116ea"
+        ],
+        "nl": [
+            "706d07daeaccd11fdc9c63752a6676e395275bcb"
+        ],
+        "fr": [
+            "f15e3b5e712a0ddfe69115d539263e4d49aae27f"
+        ]
+    },
+    "sloped": {
+        "tr": [
+            "6f0089ce415de09278f06aaa2f08435c49df8864"
+        ],
+        "en": [
+            "f412dd3a178cec14482ec860699d9be75490724f"
+        ],
+        "de": [
+            "a28ff8719c618d0d00b695060f44478abef63553"
+        ],
+        "nl": [
+            "214dfccef82ded7a17c07f0c247404c60a7f4c92"
+        ],
+        "fr": [
+            "8d9f09237df8a6b5236480ce48573377ede76185"
+        ]
+    },
+    "round": {
+        "tr": [
+            "6522e794fdb5397e619e70716ef801fdbe3def7c"
+        ],
+        "en": [
+            "1ec80126344b0e0d0711c727d550d5e94a7decc0"
+        ],
+        "de": [
+            "43cd97b7c18ca7dd1f19d284448030db0ce81d63"
+        ],
+        "nl": [
+            "7fd57fa900c1a830f5e718941129d9639f2434f0"
+        ],
+        "fr": [
+            "effb1ee47ac01df63fee099917ab496343b33778"
+        ]
+    },
+    "oval": {
+        "tr": [
+            "afa065b54f8e1654ce0f3cfb01cc551bbc42cd06"
+        ],
+        "en": [
+            "a4362a30a2ada063fb55b6955fcb31ec50ff0a7b"
+        ],
+        "de": [
+            "158f7414a7275c962885c5519920e5ac2fe3cb3c"
+        ],
+        "nl": [
+            "bb8d2bdcf40beb1446605d06b5a22fd2a8a76558"
+        ],
+        "fr": [
+            "04c052a08035f189f1ee43652fdd42942665147f"
+        ]
+    },
+    "between-glass": {
+        "tr": [
+            "92a80303e31296d867ffb521363e4b850af9a817"
+        ],
+        "en": [
+            "c739cdca3aa6c51919f4e2c74fd9338e49aa5cdc"
+        ],
+        "de": [
+            "36d0c43d7603ea2cfcf3cb8368df4b45dbcf5c13"
+        ],
+        "nl": [
+            "a32b977540a9531c6a00a2dd60ca0f8fc27e7434"
+        ],
+        "fr": [
+            "596c494097a4052eaedca215feab917e061f7850"
+        ]
+    }
+}

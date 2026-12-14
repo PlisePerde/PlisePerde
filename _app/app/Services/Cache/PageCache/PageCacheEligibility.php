@@ -28,6 +28,11 @@ final readonly class PageCacheEligibility
             return false;
         }
 
+        // A page reached by a form's redirect shows that form's answer (a flashed message or errors), which no stored copy holds.
+        if ($this->carriesFormAnswer($request)) {
+            return false;
+        }
+
         $name = $request->route()?->getName();
 
         if (! is_string($name) || ! Str::is(array_map(strval(...), config()->array('page_cache.routes')), $name)) {
@@ -43,8 +48,13 @@ final readonly class PageCacheEligibility
             return false;
         }
 
+        return ! $this->carriesFormAnswer($request);
+    }
+
+    private function carriesFormAnswer(Request $request): bool
+    {
         $session = $request->hasSession() ? $request->session() : null;
 
-        return $session === null || (! $session->has('errors') && $session->get('_flash.old', []) === []);
+        return $session !== null && ($session->has('errors') || $session->get('_flash.old', []) !== []);
     }
 }

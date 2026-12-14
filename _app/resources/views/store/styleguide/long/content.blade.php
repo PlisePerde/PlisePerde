@@ -37,7 +37,7 @@
     <x-store.section-heading :level="3" number="1234567" :eyebrow="$long['label']" :title="$long['word']" :description="$long['text']" link="#main" :link-label="$long['title']" />
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="page-header" id="sg-l-page-header" lang="{{ $german }}">
-    <x-store.page-header type="category" :level="3" :title="$long['title']" :description="$long['text'].' '.$long['code']" :breadcrumbs="$sgContentBreadcrumbs" :meta="$amount" :chips="[$long['label']]" :schema="false" />
+    <x-store.page-header :level="3" :title="$long['title']" :description="$long['text'].' '.$long['code']" :breadcrumbs="$sgContentBreadcrumbs" :schema="false" />
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="breadcrumb" id="sg-l-breadcrumb" lang="{{ $german }}">
     <x-store.breadcrumb :items="$sgContentItems" />

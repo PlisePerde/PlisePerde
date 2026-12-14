@@ -1,0 +1,1099 @@
+{
+ "locales": {
+  "tr": {
+   "title": "Plise Perde Montajı Nasıl Yapılır?",
+   "excerpt": "Plise perde montajı altı adımda biter: folyoyu açma, işaretleme, sabitleme, üst profil, ip gerdirme, deneme. Sabitleme yolu doğramaya göre seçilir.",
+   "meta_title": "Plise Perde Montajı Nasıl Yapılır? Adım Adım",
+   "meta_description": "Plise Perde Montajı Nasıl Yapılır? İşaretleme, sabitleme, ip gerdirme ve deneme adımları; doğramaya uygun tip seçimi ve ip güvenliği notlarıyla.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde montajı altı adımda biter: folyoyu açma, işaretleme, sabitleme, üst profili takma, ip gerdirme, deneme. Yöntem doğramaya göre seçilir: vidalı, yapışkanlı, kancalı, portraylı, braketli ya da motorlu. Standart bir açıklıkta işi tek kişi bitirebilir. Üst profili tutacak ikinci bir el yine de rahatlık sağlar. Tip baştan belirlenir, çünkü destek yerleri ve bağlanma biçimi ona bağlıdır. Destekler oturduktan sonra tipten dönmek, işaretlemeyi sıfırdan yapmak demektir. Bu yüzden karar, matkap ya da bant ele alınmadan önce verilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Başlamadan Önce Neye Bakılır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde, <em>ölçü alınan yere</em> takılır. Başka yere kaydırılırsa genişlik ve boy tutmaz; kumaş kenarda aralık açar ya da çerçeveye sürter. Ölçüyü kendiniz alacaksanız <a href=\"/plise-perde-olcusu-nasil-alinir/\">ölçü noktasını belirleme</a> bu noktayı baştan çözer. O gün kutudaki parçalar sayılır: ayaklar, aparatlar, bağlantı elemanları eksiksiz olmalı. Sayımı kutu açılır açılmaz yapmak, yedek istemek için zaman kazandırır. Pencere önü boşaltılır; zemine serilen bir bez düşen vidaları ve tozu yakalar. Folyoya bıçak değmez, bant elle sökülür. Kesilen ip perdeyi işlemez hâle getirir.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Yüzey:</strong> toz, yağ ve silikon izi tutunmayı bozar; zemin önce temizlenir.",
+      "<strong>Cam çıtası:</strong> çıtanın bulunup bulunmadığı, tip seçimini belirleyen ilk sorudur.",
+      "<strong>Araçlar:</strong> mezura, kalem, su terazisi; matkap ya da tornavida; bant yüzeyi için temizlik bezi.",
+      "<strong>Yardımcı el:</strong> üst profili tutacak ikinci bir kişi, oturtmayı kolaylaştırır.",
+      "<strong>Talimat:</strong> vida çapı, bekleme süresi ve sıcaklık sınırı ürünle gelen kâğıttan okunur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Doğramaya Hangi Yöntem Uyar?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Karar iki soruya iner: delik açılabilir mi, perde sonradan sökülecek mi? Vidalı tip delik ister, karşılığında en sağlam bağı sunar. Delik açmayan tipler kiracılar için öne çıkar. Cam balkonda kancalı sistemde perde kanatla birlikte döner, söküm de kolaydır. Evde birden fazla pencere varsa her biri ayrı değerlendirilir; salon kanadına uyan yol, banyo camına uymayabilir. Bir tipin sayfasında doğramaya dair bir koşul yazıyorsa, o koşul sipariş öncesinde kendi pencerenizde denetlenir. Her tipin ayrıntısı <a href=\"/plise-perde-montaji/\">altı tipin</a> sayfalarındadır.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Montaj tiplerinin karşılaştırması",
+     "columns": [
+      "Tip",
+      "Matkap",
+      "Öne çıktığı durum"
+     ],
+     "rows": [
+      [
+       "Vidalı",
+       "Gerekir",
+       "Kalıcı bağlantı, geniş ya da ağır açıklık"
+      ],
+      [
+       "Yapışkanlı",
+       "Gerekmez",
+       "Kiracı, delik istemeyen yüzey"
+      ],
+      [
+       "Kancalı",
+       "Gerekmez",
+       "Cam balkon, kolay sökülen kurulum"
+      ],
+      [
+       "Portraylı",
+       "Tip sayfasına bakın",
+       "Ayrıntı tip sayfasında"
+      ],
+      [
+       "Braketli",
+       "Tip sayfasına bakın",
+       "Doğramasız alan: duvar ya da tavan"
+      ],
+      [
+       "Motorlu",
+       "Tip sayfasına bakın",
+       "Ray vidalı ya da braketli takılır, elektrik ayrıca planlanır"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kurulum Sırası"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Açma:</strong> folyoyu elle açın, perdeyi iplerine dokunmadan kenara koyun.",
+      "<strong>İşaretleme:</strong> ayakların yerini kalemle belirleyin, yatay ve dikey hizayı su terazisiyle doğrulayın.",
+      "<strong>Sabitleme:</strong> vidalıda pilot delik açıp vidalayın; yapışkanlıda yüzeyi silin, kurutun, ayağı bastırın.",
+      "<strong>Üst profil:</strong> perdeyi ayaklara oturtun; ikinci kişi tutarsa aparatlar kolay geçer.",
+      "<strong>İp gerdirme:</strong> alt profili ayaklara geçirin, iki yandaki ipi aynı miktarda çekin.",
+      "<strong>Deneme:</strong> perdeyi art arda açıp kapatın; elinizi kaldırdığınız yerde durmalı."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üçüncü adımda en sık görülen hata <em>gözle hizalamadır</em>. Birkaç milimetrelik sapma, perde inince belirgin bir eğriliğe dönüşür; terazi bu nedenle vazgeçilmezdir. Kalem izleri sonradan silinir, yanlış açılan matkap izi silinmez. <a href=\"/vidali-plise-perde/\">Vidalı kurulumda</a> pilot uç, vida çapından ince alınır. Kesin uç ölçüsü ürüne göre değişir, talimatta yazar. Genişlik arttıkça üreticiler ikinci bir vida ya da ek braket ister. Plastik çerçevede fazla tork dişi sıyırabilir. Sıkma, baş yüzeye temas ettiği anda durur. Duvara sabitlenecekse o noktada boru ya da kablo bulunmadığından emin olunur.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bantlı kurulumda sonuç yüzeyin hazırlığına bağlıdır. Zemin temiz, kuru ve yağsız olmalı. Çözücüyle silinmişse havalanmaya bırakılır, hemen yapıştırılmaz. Bastırma süresi, bekleme süresi ve en düşük sıcaklık üreticiye göre farklıdır; kutudaki kâğıt esas alınır. Soğuk camda tutunma zayıflar, bu yüzden oda ya da cam soğuksa iş ertelenir. Bastırmadan önce ayağı kuru deneme ile hizalamak kaymayı önler. İlk saatlerde perdeyi hareket ettirmek bandın tutunmasını bozabilir. <u>Kılavuzdaki bekleme</u> bitmeden ip çekilmez; süre dolmadan çekilen ip kumaşın ağırlığını bandın üstüne bindirir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montajdan Sonra Düzeltmeler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Takılı perde ilk denemede kusursuz durmayabilir. Düzeltme iki şeye bakar: ayakların hizası ve iplerin gerginliği. İp çok sıkıysa hareket zorlaşır, çok gevşekse perde olduğu yerde tutunmaz. Doğru gerginliği perdenin <em>bırakıldığı yerde durması</em> gösterir. Müdahale iki yanda aynı miktarda yapılır; yalnız bir taraf çekilirse eğrilik yer değiştirir, kaybolmaz. Eğrilik bir ayaktan geliyorsa ip ayarı sonuç vermez; ayak yeniden hizalanır. Dolaşık ip perdeyi yamuk tutar, önce ipler düzeltilir. İşe yaramazsa ip aşınmış ya da kopmuş olabilir. O durumda <a href=\"/plise-perde-ipi-nasil-degistirilir/\">ip yenileme adımları</a> izlenir.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Montaj sonrası belirtiler ve çözümleri",
+     "columns": [
+      "Belirti",
+      "Olası neden",
+      "Ne yapılır"
+     ],
+     "rows": [
+      [
+       "Perde yamuk duruyor",
+       "Ayaklar farklı hizada ya da ipler dolaşık",
+       "Teraziyle ayakları, gözle ipleri kontrol edin; iki yanı eşit düzeltin"
+      ],
+      [
+       "Elden çıkınca yerinde durmuyor",
+       "İpler gevşek",
+       "İki yandaki ipi aynı miktarda gerdirin"
+      ],
+      [
+       "Açılırken zorlanıyor",
+       "İpler fazla sıkı",
+       "İpleri bir miktar gevşetin, sonra yeniden deneyin"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Çocuk ve İp Güvenliği"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kordsuz ve gerilim ipli düzenlerde sarkan çalıştırma ipi bulunmaz. Çocuklu evde bu seçenekler en düşük riski taşır; RoSPA, yeni perde alanlara kordsuz modeli düşünmelerini söyler. Çalıştırma ipli perdede kural farklıdır; kullanımdan önce ipin nerede durduğuna bakılır. <a href=\"/cocuk-guvenligi/\">Çocuklu evde ip kuralları</a> sitede ayrı bir sayfada anlatılır. Plise perdeler, iç mekân perdeleri için geçerli EN 13120 standardının kapsamındadır. Standart, ip ve zincir için boğulma koruması şartı koyar. Aşağıdaki maddeler İngiltere hükümetinin rehberine dayanır. Önlem yalnız kurulumda değil, perde işlediği sürece geçerlidir.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sarkan ip varsa tutucu (cleat) zeminden <u>en az 1,5 metre</u> yükseğe takılır.",
+      "Tutucu, çocuğun erişemeyeceği bitişik bir yüzeye yerleştirilir.",
+      "Kullanımdan sonra ip \"8\" şeklinde tutucuya sarılır.",
+      "İpi ya da zinciri kesmek riski gidermez, perdeye zarar verebilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ne Zaman Uzman Montajı Mantıklı?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Eğimli, tavan ve üçgen pencereler: her biri kendi sistem sayfasındaki koşullarla kurulur.",
+      "Motorlu sistemler: güç kaynağı ve kumanda eşleşmesi ayrı bir iş sayılır.",
+      "Ulaşılması zor, yüksek yüzeyler: ikinci kişi ve sağlam bir merdiven gerekir.",
+      "Çok geniş ya da ağır açıklıklar: ek sabitleme noktası ister."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Hatalar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hata fark edilince çözüm çoğu kez perdeyi yerinden almaktır. Zorlayarak sökmek çerçeveye zarar verir; sert sökülen ayak yuvasını da beraberinde söker. Doğru sırayı <a href=\"/plise-perde-nasil-cikarilir/\">perdeyi sökme sırası</a> yazısı anlatır. Konum yanlışsa perde yeniden takılır. İpler dolaşıksa ya da eşit gergin değilse iki dakikalık bir düzeltme yeter. Hatanın hangi gruba girdiği, yamukluğun nereden başladığına bakılarak anlaşılır: terazi ayakları sınar, el ipleri sınar. Kayan bir ayak ipi gevşetmeden perdeyi eğer; gevşek ip ise ayağı oynatmadan aynı sonucu doğurur.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Ayakları gözle hizalamak; teraziyi kullanmamak.",
+      "Tozlu, yağlı ya da nemli yüzeye bant uygulamak.",
+      "İpleri gereğinden fazla germek.",
+      "Dolaşık ipi fark etmeden perdeyi takmak.",
+      "Ölçü alınan noktayı kaydırarak başka yere takmak.",
+      "Folyoyu bıçakla açarken ipi kesmek."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perde tek başıma takılır mı?",
+     "answer": "Evet, standart bir pencerede ya da cam balkon kanadında tek kişi yeterlidir. Üst profil ayaklara geçirilirken ikinci bir kişinin tutması işi rahatlatır. Eğimli, tavan, üçgen ve motorlu sistemlerde ilgili sistem sayfasındaki koşullar okunmalıdır. Kurulumdan önce ürünle gelen talimatın tamamına göz atmak da hataları azaltır."
+    },
+    {
+     "question": "Delmeden plise perde takılır mı?",
+     "answer": "Takılır. Yapışkanlı, kancalı ve portraylı tipler delik açmadan kurulur. Hangisinin uyduğunu çoğunlukla doğramanın yapısı belirler: cam çıtası bulunup bulunmadığı, yüzeyin temiz ve kuru olup olmadığı ve perdenin sonradan sökülüp sökülmeyeceği. Seçim yapmadan önce ilgili tipin kendi sayfasındaki koşullar kontrol edilmelidir."
+    },
+    {
+     "question": "Yapışkanlı plise perde düşer mi?",
+     "answer": "Yüzey temiz, kuru ve yağsız ise, üreticinin bekleme süresine uyulmuşsa düşmesi beklenmez. Tutunmayı en çok toz, silikon izi, nem ve soğuk zayıflatır. Süre ve sıcaklık değerleri ürüne göre değişir; kutudaki talimat esas alınır. Yapışma tamamlanmadan ipi çekmek bandı oynatabilir."
+    },
+    {
+     "question": "Plise perde takarken hangi araçlar gerekir?",
+     "answer": "Temel takım mezura, kalem ve su terazisidir. Vidalı kurulumda matkap ya da tornavida, ayrıca vida çapından ince bir uç eklenir. Yapışkanlı kurulumda yüzeyi silmek için temizlik bezi kullanılır. Vida ve aparatlar genellikle paketle gelir; boyutlar talimatta yazılıdır, o yüzden dışarıdan farklı vida aranmaz."
+    },
+    {
+     "question": "Plise perde yamuk duruyorsa ne yapılır?",
+     "answer": "Önce ayakların aynı hizada olduğu teraziyle denetlenir, sonra iplerin dolaşıp dolaşmadığına bakılır. İki taraftaki ip aynı miktarda gerdirilir ya da gevşetilir. Ayak kaymışsa perde yerinden alınıp ayak yeniden hizalanır. Kumaşın bırakılan konumda durması doğru gerginliğin işaretidir."
+    }
+   ]
+  },
+  "en": {
+   "title": "How to Install a Pleated Blind",
+   "excerpt": "A pleated blind goes up in six steps: open the foil, mark, fix, fit the top rail, tension the cord, test. The fixing method is chosen by the frame.",
+   "meta_title": "How to Install a Pleated Blind: Step by Step",
+   "meta_description": "How to Install a Pleated Blind: marking, fixing, cord tensioning and testing steps, with notes on choosing the type for your frame and on cord safety.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Installing a pleated blind takes six steps: opening the foil, marking, fixing, fitting the top rail, tensioning the cord and testing. The method depends on the frame: screwed, adhesive, hook, portray, bracket or motorized. One person can finish a standard opening. A second pair of hands to hold the top rail still helps. Decide the type first, because the support points and the fastening depend on it. Changing type after the supports are in means marking again from scratch. So decide before you pick up the drill or the tape.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Check Before You Start"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The blind goes <em>where it was measured</em>. Moved elsewhere, it no longer fits the width and height; the fabric leaves a gap at the edge or rubs the frame. If you are measuring yourself, <a href=\"/en/how-to-measure-for-a-pleated-blind/\">finding the measuring point</a> settles this up front. Count the parts in the box that day: feet, fittings and fasteners must all be there. Count them as soon as the box is open, so you can ask for a spare. Clear the window area; a cloth on the floor catches fallen screws and dust. Never open the foil with a knife; peel the tape off by hand. A cut cord makes the blind unusable.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Surface:</strong> dust, grease and silicone traces weaken adhesion, so clean the surface first.",
+      "<strong>Glazing bead:</strong> whether a bead is present is the first question that decides the type.",
+      "<strong>Tools:</strong> tape measure, pencil, spirit level; a drill or screwdriver; a cleaning cloth for adhesive surfaces.",
+      "<strong>Helper:</strong> a second person holding the top rail makes seating easier.",
+      "<strong>Instructions:</strong> screw diameter, curing time and temperature limit come from the paper in the box."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Method Fits Your Frame?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The decision comes down to two questions: can you drill, and will the blind be taken down later? Screwed types need holes but give the strongest hold. Types that need no drilling suit tenants. On a glazed balcony, the hook system lets the blind turn with the sash and comes off easily. If the home has several windows, judge each one separately; the way that suits a living room sash may not suit a bathroom window. If a type's page states a condition about the frame, check that condition on your own window before ordering. The details of each type are on the pages of the <a href=\"/en/installation/\">six types</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Comparison of installation types",
+     "columns": [
+      "Type",
+      "Drill",
+      "Stands out when"
+     ],
+     "rows": [
+      [
+       "Screwed",
+       "Required",
+       "Permanent fixing, wide or heavy opening"
+      ],
+      [
+       "Adhesive",
+       "Not required",
+       "Tenants, surfaces that must stay undrilled"
+      ],
+      [
+       "Hook",
+       "Not required",
+       "Glazed balcony, installation that comes off easily"
+      ],
+      [
+       "Portray",
+       "See the type page",
+       "Details are on the type page"
+      ],
+      [
+       "Bracket",
+       "See the type page",
+       "Areas without a frame: wall or ceiling"
+      ],
+      [
+       "Motorized",
+       "See the type page",
+       "Top rail is screwed or bracket-mounted; electrics are planned separately"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation Sequence"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Opening:</strong> open the foil by hand and set the blind aside without touching the cords.",
+      "<strong>Marking:</strong> mark the foot positions with a pencil and check level and plumb with a spirit level.",
+      "<strong>Fixing:</strong> for screwed, drill pilot holes and drive the screws; for adhesive, wipe the surface, let it dry and press the foot on.",
+      "<strong>Top rail:</strong> seat the blind on the feet; the fittings snap on easily if a second person holds it.",
+      "<strong>Cord tensioning:</strong> fit the bottom rail onto the feet and pull the cord on both sides by the same amount.",
+      "<strong>Test:</strong> open and close the blind repeatedly; it should stay where you let go."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The most common error in step three is <em>aligning by eye</em>. A few millimeters of deviation become a clear slant once the blind is down, so the level is indispensable. Pencil marks wipe off; a wrongly drilled hole does not. For <a href=\"/en/screwed-pleated-blind/\">screwed installation</a>, the pilot bit is thinner than the screw. The exact size is in the instructions. As width grows, manufacturers ask for a second screw or an extra bracket. In a plastic frame, too much torque can strip the thread. Stop tightening when the head touches the surface. If you fix into a wall, make sure no pipe or cable runs there.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>For adhesive installation, the result depends on surface preparation. The surface must be clean, dry and grease-free. If wiped with a solvent, let it air out; do not stick right away. Pressing time, curing time and minimum temperature differ by manufacturer; the paper in the box is the reference. Adhesion weakens on cold glass, so postpone the job if it is cold. A dry run to align the foot before pressing prevents slipping. Moving the blind in the first hours can break the tape's grip. Do not pull the cord until <u>the curing time in the guide</u> is over; pulling early puts the fabric's weight on the tape.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Corrections After Installation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The installed blind may not hang perfectly at first. Correction looks at two things: foot alignment and cord tension. A cord that is too tight makes movement hard; one that is too loose cannot hold the blind. The right tension shows when the blind <em>stays where you leave it</em>. Adjust both sides by the same amount; pulling only one side moves the slant but does not remove it. If the slant comes from one foot, cord adjustment does not help; realign the foot. A tangled cord holds the blind crooked, so fix the cords first. If that fails, the cord may be worn or broken. Then follow <a href=\"/en/how-to-replace-a-pleated-blind-cord/\">the steps for replacing the cord</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Symptoms after installation and fixes",
+     "columns": [
+      "Symptom",
+      "Likely cause",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Blind hangs crooked",
+       "Feet at different heights or cords tangled",
+       "Check the feet with a level and the cords by eye; correct both sides equally"
+      ],
+      [
+       "Does not stay in place when released",
+       "Cords are loose",
+       "Tension the cord on both sides by the same amount"
+      ],
+      [
+       "Hard to open",
+       "Cords are too tight",
+       "Loosen the cords a little, then try again"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Child and Cord Safety"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cordless and tension-cord systems have no hanging operating cord. In a home with children, these options carry the lowest risk; RoSPA tells people buying new blinds to consider a cordless model. The rule differs for blinds with an operating cord; check where the cord rests before use. The site explains <a href=\"/en/child-safety/\">cord rules for homes with children</a> on a separate page. Pleated blinds fall within the scope of EN 13120, the standard for indoor blinds. The standard requires strangulation protection for cords and chains. The points below are based on the UK government's guidance. The precaution applies not only at installation but for as long as the blind is in use.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "If a cord hangs, the cleat is fixed <u>at least 1.5 meters</u> above the floor.",
+      "The cleat goes on an adjacent surface the child cannot reach.",
+      "After use, the cord is wound onto the cleat in a “figure 8”.",
+      "Cutting the cord or chain does not remove the risk and can damage the blind."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Does Professional Installation Make Sense?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sloped, ceiling and triangular windows: each is installed under the conditions on its own system page.",
+      "Motorized systems: connecting the power supply and pairing the remote counts as a separate job.",
+      "Hard-to-reach, high surfaces: a second person and a sturdy ladder are needed.",
+      "Very wide or heavy openings: they need extra fixing points."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>When a mistake is noticed, the fix is often to take the blind down. Forcing it off damages the frame, and a foot pulled off hard takes its seat with it. The correct order is in the article on <a href=\"/en/how-to-remove-a-pleated-blind/\">removing the blind</a>. If the position is wrong, install again. If the cords are tangled or unevenly tensioned, a two-minute correction is enough. To tell which group the mistake falls into, see where the slant starts: the level tests the feet, the hand tests the cords. A slipped foot tilts the blind without loosening the cord; a loose cord does the same without moving the foot.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Aligning the feet by eye and skipping the spirit level.",
+      "Applying tape to a dusty, greasy or damp surface.",
+      "Tensioning the cords more than needed.",
+      "Fitting the blind without noticing a tangled cord.",
+      "Moving the measured point and installing elsewhere.",
+      "Cutting the cord while opening the foil with a knife."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Can I install a pleated blind by myself?",
+     "answer": "Yes, one person is enough on a standard window or glazed balcony sash. A second person holding the top rail while it is fitted onto the feet makes the job easier. For sloped, ceiling, triangular and motorized systems, read the conditions on the relevant system page. Skimming all the instructions in the box before installation also reduces mistakes."
+    },
+    {
+     "question": "Can a pleated blind be installed without drilling?",
+     "answer": "Yes. Adhesive, hook and portray types go in without drilling. The structure of the frame mostly decides which one fits: whether there is a glazing bead, whether the surface is clean and dry, and whether the blind will be taken down later. Before choosing, check the conditions on the page of the relevant type."
+    },
+    {
+     "question": "Will an adhesive pleated blind fall off?",
+     "answer": "It is not expected to fall if the surface is clean, dry and grease-free and the manufacturer's curing time is respected. Dust, silicone traces, moisture and cold weaken the hold most. Time and temperature values vary by product; the instructions in the box are the reference. Pulling the cord before the adhesion is complete can shift the tape."
+    },
+    {
+     "question": "What tools do I need to install a pleated blind?",
+     "answer": "The basic kit is a tape measure, a pencil and a spirit level. For screwed installation, add a drill or screwdriver and a bit thinner than the screw diameter. For adhesive installation, a cleaning cloth wipes the surface. Screws and fittings usually come in the package; sizes are in the instructions, so do not look for different screws elsewhere."
+    },
+    {
+     "question": "What should I do if the pleated blind hangs crooked?",
+     "answer": "First check with a level that the feet are at the same height, then check whether the cords are tangled. Tension or loosen the cords on both sides by the same amount. If a foot has slipped, take the blind off and realign the foot. A fabric that stays where it is left shows the right tension."
+    }
+   ]
+  },
+  "de": {
+   "title": "Wie montiert man ein Plissee?",
+   "excerpt": "Die Montage umfasst sechs Schritte: Folie öffnen, anzeichnen, befestigen, Oberschiene einsetzen, Schnur spannen, testen. Die Befestigung richtet sich nach dem Rahmen.",
+   "meta_title": "Wie montiert man ein Plissee? Schritt für Schritt",
+   "meta_description": "Wie montiert man ein Plissee? Anzeichnen, Befestigen, Schnur spannen und Probelauf, dazu die Wahl des passenden Typs und Hinweise zur Schnursicherheit.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Die Montage eines Plissees besteht aus sechs Schritten: Folie öffnen, anzeichnen, befestigen, Oberschiene einsetzen, Schnur spannen, testen. Die Methode hängt vom Fensterrahmen ab: mit Schrauben, Klebeband, Haken, Portrait, Winkeln oder Motor. Bei einer Standardöffnung genügt eine Person. Eine zweite Hand für die Oberschiene erleichtert die Arbeit trotzdem. Der Typ steht von Anfang an fest, denn Halterpositionen und Befestigung hängen von ihm ab. Wer nach dem Setzen der Halter den Typ wechselt, zeichnet alles neu an. Entscheiden Sie also, bevor Sie Bohrer oder Klebeband in die Hand nehmen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Worauf Sie vor dem Start achten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Das Plissee wird an der Stelle montiert, <em>an der gemessen wurde</em>. Wird es verschoben, stimmen Breite und Höhe nicht mehr; der Stoff lässt am Rand einen Spalt oder streift am Rahmen. Messen Sie selbst, klärt <a href=\"/de/wie-misst-man-ein-plissee/\">die Wahl der Messstelle</a> diesen Punkt vorab. Zählen Sie am Tag der Montage die Teile im Karton: Halter, Zubehör und Befestigungsmaterial müssen vollständig sein. Wer sofort nach dem Öffnen zählt, spart beim Nachfordern Zeit. Räumen Sie die Fensterbank frei; ein Tuch auf dem Boden fängt Schrauben und Staub auf. Die Folie wird nicht aufgeschnitten, das Klebeband löst man von Hand. Eine durchtrennte Schnur macht das Plissee unbrauchbar.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Untergrund:</strong> Staub, Fett und Silikonreste stören die Haftung; reinigen Sie die Fläche zuerst.",
+      "<strong>Glasleiste:</strong> Ob eine Leiste vorhanden ist, entscheidet als Erstes über den Typ.",
+      "<strong>Werkzeug:</strong> Maßband, Stift, Wasserwaage; Bohrer oder Schraubendreher; Reinigungstuch für Klebeflächen.",
+      "<strong>Zweite Person:</strong> Sie hält die Oberschiene und erleichtert das Einsetzen.",
+      "<strong>Anleitung:</strong> Schraubendurchmesser, Wartezeit und Temperaturgrenze stehen im beiliegenden Blatt."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welche Methode passt zu Ihrem Rahmen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Entscheidung hängt an zwei Fragen: Darf gebohrt werden, und wird das Plissee später wieder abgenommen? Der Typ mit Schrauben braucht Bohrlöcher und bietet dafür die festeste Verbindung. Typen ohne Bohren eignen sich für Mieter. Beim Glasbalkon dreht sich das Plissee mit Haken zusammen mit dem Flügel, der Ausbau ist einfach. Gibt es mehrere Fenster, wird jedes einzeln beurteilt; was am Wohnzimmerflügel passt, passt nicht unbedingt am Badezimmerfenster. Nennt die Seite eines Typs eine Bedingung für den Rahmen, prüfen Sie diese vor der Bestellung an Ihrem Fenster. Die Einzelheiten stehen auf den Seiten der <a href=\"/de/plissees-montage/\">sechs Typen</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Montagetypen im Vergleich",
+     "columns": [
+      "Typ",
+      "Bohrer",
+      "Wann er sich anbietet"
+     ],
+     "rows": [
+      [
+       "Mit Schrauben",
+       "Nötig",
+       "Feste Verbindung, breite oder schwere Öffnung"
+      ],
+      [
+       "Mit Klebeband",
+       "Nicht nötig",
+       "Mieter, Flächen ohne Bohrlöcher"
+      ],
+      [
+       "Mit Haken",
+       "Nicht nötig",
+       "Glasbalkon, leicht lösbare Montage"
+      ],
+      [
+       "Mit Portrait",
+       "Siehe Typseite",
+       "Einzelheiten auf der Typseite"
+      ],
+      [
+       "Mit Winkeln",
+       "Siehe Typseite",
+       "Flächen ohne Rahmen: Wand oder Decke"
+      ],
+      [
+       "Motorisiert",
+       "Siehe Typseite",
+       "Schiene mit Schrauben oder Winkeln befestigt, Strom wird separat geplant"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Reihenfolge der Montage"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Öffnen:</strong> Öffnen Sie die Folie von Hand und legen Sie das Plissee beiseite, ohne die Schnüre zu berühren.",
+      "<strong>Anzeichnen:</strong> Markieren Sie die Halterpositionen mit Bleistift und prüfen Sie waagerecht und senkrecht mit der Wasserwaage.",
+      "<strong>Befestigen:</strong> Bohren Sie bei Schrauben vor und schrauben Sie fest; bei Klebeband Fläche abwischen, trocknen lassen, Halter andrücken.",
+      "<strong>Oberschiene:</strong> Setzen Sie das Plissee in die Halter; mit einer zweiten Person gelingt das Einrasten leichter.",
+      "<strong>Schnur spannen:</strong> Schieben Sie die Unterschiene auf die Halter und ziehen Sie beide Schnüre um denselben Betrag an.",
+      "<strong>Probelauf:</strong> Öffnen und schließen Sie das Plissee mehrmals; es muss stehen bleiben, wo Sie es loslassen."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der häufigste Fehler im dritten Schritt ist das <em>Ausrichten nach Augenmaß</em>. Eine Abweichung von wenigen Millimetern wird beim Herunterfahren zu einer sichtbaren Schieflage; die Wasserwaage ist unverzichtbar. Bleistiftstriche lassen sich entfernen, ein falsches Bohrloch nicht. Bei der <a href=\"/de/plissee-mit-schrauben/\">Montage mit Schrauben</a> ist der Vorbohrer dünner als der Schraubendurchmesser. Der genaue Wert hängt vom Produkt ab und steht in der Anleitung. Mit wachsender Breite verlangen Hersteller eine zweite Schraube oder einen zusätzlichen Halter. Bei Kunststoffrahmen kann zu viel Drehmoment das Gewinde ausreißen. Hören Sie auf, sobald der Kopf an der Fläche anliegt. Bei Wandmontage vergewissern Sie sich, dass an der Stelle keine Rohre oder Kabel liegen.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei der Klebemontage hängt das Ergebnis von der Vorbereitung der Fläche ab. Der Untergrund muss sauber, trocken und fettfrei sein. Nach dem Reinigen mit Lösungsmittel lassen Sie ihn ablüften und kleben nicht sofort. Andruckzeit, Wartezeit und Mindesttemperatur unterscheiden sich je nach Hersteller; maßgeblich ist das Blatt im Karton. Auf kaltem Glas haftet das Band schlechter, verschieben Sie die Arbeit also, wenn Raum oder Scheibe kalt sind. Ein Probeanlegen des trockenen Halters vor dem Andrücken verhindert Verrutschen. Bewegen Sie das Plissee in den ersten Stunden nicht, sonst löst sich das Band. Ziehen Sie die Schnur nicht, bevor die <u>Wartezeit der Anleitung</u> abgelaufen ist; sonst trägt das Band das Gewicht des Stoffs.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Korrekturen nach der Montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein montiertes Plissee sitzt nicht immer beim ersten Versuch perfekt. Korrigiert werden zwei Dinge: die Ausrichtung der Halter und die Spannung der Schnüre. Ist die Schnur zu stramm, läuft das Plissee schwer; ist sie zu locker, bleibt es nicht stehen. Die richtige Spannung erkennen Sie daran, dass das Plissee <em>an der losgelassenen Stelle stehen bleibt</em>. Korrigieren Sie beide Seiten um denselben Betrag; zieht man nur eine Seite, wandert die Schieflage, statt zu verschwinden. Kommt sie von einem Halter, hilft die Schnur nicht, der Halter wird neu ausgerichtet. Verhedderte Schnüre halten das Plissee schief, ordnen Sie sie zuerst. Hilft das nicht, ist die Schnur womöglich verschlissen. Folgen Sie dann den <a href=\"/de/wie-wechselt-man-die-plissee-kordel/\">Schritten zum Wechseln der Schnur</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Beobachtungen nach der Montage und ihre Lösung",
+     "columns": [
+      "Beobachtung",
+      "Mögliche Ursache",
+      "Was tun"
+     ],
+     "rows": [
+      [
+       "Das Plissee hängt schief",
+       "Halter unterschiedlich hoch oder Schnüre verheddert",
+       "Halter mit der Wasserwaage, Schnüre mit dem Auge prüfen; beide Seiten gleich korrigieren"
+      ],
+      [
+       "Bleibt nach dem Loslassen nicht stehen",
+       "Schnüre zu locker",
+       "Beide Schnüre um denselben Betrag spannen"
+      ],
+      [
+       "Lässt sich schwer öffnen",
+       "Schnüre zu straff",
+       "Schnüre etwas lockern, dann erneut testen"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kindersicherheit und Schnüre"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei schnurlosen Systemen und solchen mit Spannschnur hängt keine Bedienschnur herab. In Haushalten mit Kindern bergen diese Varianten das geringste Risiko; RoSPA rät Käufern neuer Behänge zu schnurlosen Modellen. Bei Plissees mit Bedienschnur gilt eine andere Regel: Prüfen Sie vor der Nutzung, wo die Schnur endet. Die <a href=\"/de/kindersicherheit/\">Schnurregeln für Haushalte mit Kindern</a> stehen auf einer eigenen Seite. Plissees fallen unter die Norm EN 13120 für Innenraumbehänge. Die Norm fordert Schutz vor Strangulation durch Schnüre und Ketten. Die folgenden Punkte beruhen auf dem Leitfaden der britischen Regierung. Die Vorsorge gilt nicht nur bei der Montage, sondern solange das Plissee in Gebrauch ist.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hängt eine Schnur herab, wird der Halter (Cleat) <u>mindestens 1,5 Meter</u> über dem Boden angebracht.",
+      "Der Halter sitzt an einer angrenzenden Fläche, die ein Kind nicht erreicht.",
+      "Nach der Benutzung wird die Schnur in einer „8“ um den Halter gewickelt.",
+      "Die Schnur oder Kette zu kürzen beseitigt das Risiko nicht und kann das Plissee beschädigen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist eine Montage durch Fachleute sinnvoll?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Schräge, Decken- und Dreiecksfenster: Jedes wird nach den Bedingungen der eigenen Systemseite montiert.",
+      "Motorisierte Systeme: Netzteil und Fernbedienung zu koppeln ist eine eigene Aufgabe.",
+      "Schwer erreichbare, hohe Flächen: Sie brauchen eine zweite Person und eine stabile Leiter.",
+      "Sehr breite oder schwere Öffnungen: Sie benötigen zusätzliche Befestigungspunkte."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wird ein Fehler bemerkt, hilft oft nur, das Plissee abzunehmen. Gewaltsames Lösen beschädigt den Rahmen; ein grob ausgebauter Halter reißt seine Aufnahme mit. Die richtige Reihenfolge beschreibt der Beitrag <a href=\"/de/wie-man-ein-plissee-ausbaut/\">Plissee ausbauen</a>. Stimmt die Position nicht, wird das Plissee neu montiert. Sind die Schnüre verheddert oder ungleich gespannt, genügt eine Korrektur von zwei Minuten. Zu welcher Gruppe der Fehler gehört, zeigt der Ursprung der Schieflage: Die Wasserwaage prüft die Halter, die Hand prüft die Schnüre. Ein verrutschter Halter kippt das Plissee, ohne dass die Schnur lockert; eine lockere Schnur bewirkt dasselbe, ohne dass der Halter wandert.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Halter nach Augenmaß ausrichten statt mit der Wasserwaage.",
+      "Klebeband auf staubigen, fettigen oder feuchten Untergrund setzen.",
+      "Die Schnüre zu stark spannen.",
+      "Das Plissee mit verhedderter Schnur montieren, ohne es zu bemerken.",
+      "Die Messstelle verschieben und das Plissee an anderer Stelle anbringen.",
+      "Beim Öffnen der Folie mit dem Messer die Schnur durchtrennen."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kann ich ein Plissee allein montieren?",
+     "answer": "Ja, an einem Standardfenster oder einem Glasbalkonflügel genügt eine Person. Beim Einsetzen der Oberschiene in die Halter hilft eine zweite Person. Bei schrägen, Decken-, Dreiecks- und motorisierten Systemen lesen Sie die Bedingungen der jeweiligen Systemseite. Auch ein Blick in die gesamte beiliegende Anleitung vor der Montage verringert Fehler."
+    },
+    {
+     "question": "Kann ich ein Plissee ohne Bohren montieren?",
+     "answer": "Ja. Typen mit Klebeband, Haken und Portrait werden ohne Bohrlöcher montiert. Welcher passt, bestimmt meist der Aufbau des Rahmens: ob eine Glasleiste vorhanden ist, ob die Fläche sauber und trocken ist und ob das Plissee später wieder abgenommen wird. Prüfen Sie vor der Wahl die Bedingungen auf der Seite des Typs."
+    },
+    {
+     "question": "Fällt ein Plissee mit Klebeband herunter?",
+     "answer": "Bei sauberem, trockenem und fettfreiem Untergrund und eingehaltener Wartezeit ist das nicht zu erwarten. Staub, Silikonreste, Feuchtigkeit und Kälte schwächen die Haftung am meisten. Zeit- und Temperaturwerte hängen vom Produkt ab; maßgeblich ist die Anleitung im Karton. Wer die Schnur vor dem Abbinden zieht, kann das Band verschieben."
+    },
+    {
+     "question": "Welches Werkzeug brauche ich für die Montage?",
+     "answer": "Zur Grundausstattung gehören Maßband, Stift und Wasserwaage. Für die Schraubmontage kommen Bohrer oder Schraubendreher und ein Vorbohrer hinzu, der dünner als der Schraubendurchmesser ist. Bei der Klebemontage wischen Sie die Fläche mit einem Reinigungstuch ab. Schrauben und Zubehör liegen meist bei; die Maße stehen in der Anleitung, suchen Sie also keine anderen Schrauben."
+    },
+    {
+     "question": "Was tun, wenn das Plissee schief hängt?",
+     "answer": "Prüfen Sie zuerst mit der Wasserwaage, ob die Halter auf gleicher Höhe sitzen, dann, ob die Schnüre verheddert sind. Spannen oder lockern Sie beide Schnüre um denselben Betrag. Ist ein Halter verrutscht, nehmen Sie das Plissee ab und richten ihn neu aus. Bleibt der Stoff an der losgelassenen Stelle stehen, ist die Spannung richtig."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Comment poser un store plissé ?",
+   "excerpt": "La pose du store plissé tient en six étapes : film, repérage, fixation, rail supérieur, tension des cordons, essai. La fixation se choisit selon le châssis.",
+   "meta_title": "Comment poser un store plissé ? Étape par étape",
+   "meta_description": "Comment poser un store plissé ? Repérage, fixation, tension des cordons et essai : étapes, choix du type selon le châssis et sécurité des cordons.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>La pose d'un store plissé se fait en six étapes : ouvrir le film, repérer, fixer, mettre en place le rail supérieur, tendre les cordons, essayer. La méthode dépend du châssis : vissé, adhésif, à crochets, portrait, à consoles ou motorisé. Sur une ouverture standard, une personne suffit. Une seconde main pour tenir le rail supérieur reste pourtant utile. Le type se choisit d'abord, car l'emplacement des supports et le mode de fixation en dépendent. Changer de type une fois les supports posés oblige à refaire le repérage. La décision se prend donc avant de saisir la perceuse ou le ruban adhésif.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Que vérifier avant de commencer ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store se pose <em>à l'endroit mesuré</em>. Décalé ailleurs, il ne respecte plus la largeur ni la hauteur : le tissu laisse un jour sur le côté ou frotte sur le cadre. Si vous mesurez vous-même, <a href=\"/fr/comment-mesurer-pour-un-store-plisse/\">le repérage du point de mesure</a> règle ce point d'emblée. Le jour même, comptez les pièces du carton : pieds, adaptateurs et fixations doivent être au complet. Compter dès l'ouverture fait gagner du temps pour réclamer une pièce. Dégagez l'appui de fenêtre ; un chiffon au sol retient les vis tombées et la poussière. Aucune lame ne touche le film : on retire l'adhésif à la main. Un cordon coupé rend le store inutilisable.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Surface :</strong> poussière, graisse et traces de silicone nuisent à l'adhérence ; nettoyez d'abord le support.",
+      "<strong>Parclose :</strong> la présence d'une parclose est la première question qui décide du type.",
+      "<strong>Outils :</strong> mètre, crayon, niveau à bulle ; perceuse ou tournevis ; chiffon de nettoyage pour la version adhésive.",
+      "<strong>Aide :</strong> une seconde personne tient le rail supérieur et facilite la mise en place.",
+      "<strong>Notice :</strong> diamètre des vis, temps d'attente et température limite se lisent sur la notice fournie."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quelle méthode convient au châssis ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le choix tient en deux questions : peut-on percer, et le store sera-t-il retiré plus tard ? Le type vissé exige des trous, mais offre la fixation la plus solide. Les types sans perçage conviennent aux locataires. Sur un balcon vitré, avec le système à crochets, le store tourne avec l'ouvrant et se retire facilement. Si la maison compte plusieurs fenêtres, évaluez-les une à une : la solution du salon peut ne pas convenir à la salle de bain. Si la page d'un type pose une condition sur le châssis, vérifiez-la sur votre fenêtre avant de commander. Le détail de chaque type figure sur les pages <a href=\"/fr/plisses-montage/\">des six types</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Comparaison des types de pose",
+     "columns": [
+      "Type",
+      "Perceuse",
+      "Cas où il se distingue"
+     ],
+     "rows": [
+      [
+       "Vissé",
+       "Nécessaire",
+       "Fixation durable, ouverture large ou lourde"
+      ],
+      [
+       "Adhésif",
+       "Inutile",
+       "Locataire, surface à ne pas percer"
+      ],
+      [
+       "À crochets",
+       "Inutile",
+       "Balcon vitré, pose facile à retirer"
+      ],
+      [
+       "Portrait",
+       "Voir la page du type",
+       "Détail sur la page du type"
+      ],
+      [
+       "À consoles",
+       "Voir la page du type",
+       "Zone sans châssis : mur ou plafond"
+      ],
+      [
+       "Motorisé",
+       "Voir la page du type",
+       "Rail vissé ou fixé sur consoles ; l'alimentation électrique se prévoit à part"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ordre de la pose"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Ouverture :</strong> ouvrez le film à la main, posez le store sur le côté sans toucher aux cordons.",
+      "<strong>Repérage :</strong> marquez l'emplacement des pieds au crayon, vérifiez l'horizontale et la verticale au niveau à bulle.",
+      "<strong>Fixation :</strong> en version vissée, percez un avant-trou puis vissez ; en version adhésive, essuyez la surface, laissez sécher, appuyez le pied.",
+      "<strong>Rail supérieur :</strong> posez le store sur les pieds ; avec une seconde personne qui le tient, les adaptateurs s'engagent plus facilement.",
+      "<strong>Tension des cordons :</strong> engagez le rail inférieur sur les pieds, tirez les cordons des deux côtés de la même longueur.",
+      "<strong>Essai :</strong> ouvrez et fermez le store plusieurs fois ; il doit rester là où vous le lâchez."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>À la troisième étape, l'erreur la plus fréquente est <em>l'alignement à l'œil</em>. Quelques millimètres d'écart deviennent une inclinaison visible store baissé ; le niveau est indispensable. Les traces de crayon s'effacent, un trou mal percé ne s'efface pas. <a href=\"/fr/store-plisse-visse/\">Pour la pose vissée</a>, le foret de l'avant-trou est plus fin que la vis. Le diamètre exact varie selon le produit et figure dans la notice. Plus l'ouverture est large, plus les fabricants demandent une vis ou une console de plus. Sur un cadre en plastique, un couple excessif peut arracher le filetage. Arrêtez de serrer dès que la tête touche la surface. Avant de fixer au mur, vérifiez qu'aucun tuyau ni câble ne passe là.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En version adhésive, le résultat dépend de la préparation de la surface. Elle doit être propre, sèche et sans graisse. Essuyée au solvant, elle doit s'aérer avant le collage. Le temps d'appui, le temps d'attente et la température minimale varient selon le fabricant ; la notice du carton fait foi. L'adhérence faiblit sur une vitre froide : si la pièce ou la vitre est froide, reportez le travail. Un essai à sec aligne le pied et évite qu'il ne glisse. Bouger le store les premières heures peut nuire à l'adhérence. <u>L'attente indiquée</u> doit être écoulée avant de tirer le cordon, sinon le poids du tissu pèse sur l'adhésif.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Corrections après la pose"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store posé peut ne pas tenir parfaitement dès le premier essai. La correction porte sur deux points : l'alignement des pieds et la tension des cordons. Trop tendu, le cordon durcit le mouvement ; trop lâche, il ne retient pas le store. La bonne tension se voit quand le store <em>reste là où on le laisse</em>. On corrige les deux côtés de la même longueur ; tirer un seul côté déplace l'inclinaison sans la supprimer. Si elle vient d'un pied, régler les cordons ne sert à rien : réalignez le pied. Un cordon emmêlé tient le store de travers : démêlez-le d'abord. Le cordon peut aussi être usé ou rompu. Suivez alors <a href=\"/fr/comment-remplacer-le-cordon-d-un-store-plisse/\">les étapes de remplacement du cordon</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Symptômes après la pose et solutions",
+     "columns": [
+      "Symptôme",
+      "Cause probable",
+      "Que faire"
+     ],
+     "rows": [
+      [
+       "Le store est de travers",
+       "Pieds à des hauteurs différentes ou cordons emmêlés",
+       "Contrôlez les pieds au niveau et les cordons à l'œil ; corrigez les deux côtés à l'identique"
+      ],
+      [
+       "Il ne reste pas en place quand on le lâche",
+       "Cordons lâches",
+       "Tendez les cordons des deux côtés de la même longueur"
+      ],
+      [
+       "Il s'ouvre avec difficulté",
+       "Cordons trop tendus",
+       "Détendez un peu les cordons, puis réessayez"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sécurité des enfants et des cordons"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les systèmes sans cordon et à cordon tendu n'ont pas de cordon de manœuvre pendant. Dans une maison avec enfants, ces options présentent le risque le plus faible ; la RoSPA conseille aux nouveaux acheteurs d'envisager le modèle sans cordon. Avec un cordon de manœuvre, la règle diffère : vérifiez où il se trouve avant l'usage. <a href=\"/fr/securite-des-enfants/\">Les règles de cordon en présence d'enfants</a> sont détaillées sur une page distincte. Les stores plissés relèvent de la norme EN 13120 pour stores d'intérieur. Elle impose une protection contre l'étranglement pour cordons et chaînettes. Les points suivants reprennent le guide du gouvernement britannique. La précaution vaut pour la pose et tant que le store fonctionne.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Si un cordon pend, le taquet (cleat) se fixe à <u>au moins 1,5 mètre</u> du sol.",
+      "Le taquet se place sur une surface voisine, hors de portée de l'enfant.",
+      "Après usage, le cordon s'enroule en « 8 » sur le taquet.",
+      "Couper le cordon ou la chaînette n'élimine pas le risque et peut abîmer le store."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand faire appel à un professionnel ?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fenêtres inclinées, de plafond et triangulaires : chacune se pose selon les conditions de la page de son système.",
+      "Systèmes motorisés : l'alimentation et l'appairage de la télécommande forment un travail à part.",
+      "Surfaces hautes et difficiles d'accès : il faut une seconde personne et une échelle solide.",
+      "Ouvertures très larges ou lourdes : elles demandent un point de fixation supplémentaire."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Face à une erreur, il faut souvent déposer le store. Le démonter de force abîme le cadre, et un pied arraché emporte son logement. <a href=\"/fr/comment-retirer-un-store-plisse/\">L'ordre de dépose du store</a> est expliqué dans un autre article. Position fausse : on repose le store. Cordons emmêlés ou inégaux : deux minutes suffisent. Pour classer l'erreur, voyez d'où part l'inclinaison : le niveau teste les pieds, la main les cordons. Un pied qui glisse incline le store sans relâcher le cordon ; un cordon lâche donne le même résultat sans bouger le pied.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Aligner les pieds à l'œil au lieu d'utiliser le niveau.",
+      "Appliquer l'adhésif sur une surface poussiéreuse, grasse ou humide.",
+      "Tendre les cordons plus que nécessaire.",
+      "Poser le store sans remarquer un cordon emmêlé.",
+      "Décaler le point mesuré et poser le store ailleurs.",
+      "Couper le cordon en ouvrant le film avec une lame."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Peut-on poser un store plissé seul ?",
+     "answer": "Oui, sur une fenêtre standard ou un ouvrant de balcon vitré, une personne suffit. Une seconde personne qui tient le rail supérieur pendant la mise en place sur les pieds facilite le travail. Pour les systèmes inclinés, de plafond, triangulaires et motorisés, lisez les conditions de la page du système. Parcourir toute la notice fournie avant la pose réduit aussi les erreurs."
+    },
+    {
+     "question": "Peut-on poser un store plissé sans percer ?",
+     "answer": "Oui. Les types adhésif, à crochets et portrait se posent sans perçage. Le choix dépend surtout du châssis : présence d'une parclose, surface propre et sèche, et store qui sera retiré plus tard ou non. Avant de choisir, vérifiez les conditions de la page du type concerné."
+    },
+    {
+     "question": "Un store plissé adhésif peut-il tomber ?",
+     "answer": "Si la surface est propre, sèche et sans graisse et si le temps d'attente du fabricant a été respecté, il ne devrait pas tomber. La poussière, les traces de silicone, l'humidité et le froid nuisent le plus à l'adhérence. Les durées et températures varient selon le produit ; la notice du carton fait foi. Tirer le cordon avant la fin de la prise peut déplacer l'adhésif."
+    },
+    {
+     "question": "Quels outils faut-il pour poser un store plissé ?",
+     "answer": "Le kit de base se compose d'un mètre, d'un crayon et d'un niveau à bulle. Pour la pose vissée, ajoutez une perceuse ou un tournevis et un foret plus fin que la vis. En version adhésive, un chiffon sert à essuyer la surface. Vis et adaptateurs sont généralement fournis ; les dimensions figurent dans la notice, il est donc inutile de chercher d'autres vis."
+    },
+    {
+     "question": "Que faire si le store plissé est de travers ?",
+     "answer": "Contrôlez d'abord au niveau que les pieds sont à la même hauteur, puis voyez si les cordons sont emmêlés. Tendez ou détendez les deux cordons de la même longueur. Si un pied a glissé, déposez le store et réalignez le pied. Un store qui reste là où on le lâche indique la bonne tension."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Hoe monteer je een plisségordijn?",
+   "excerpt": "Een plisségordijn monteert u in zes stappen: folie openen, markeren, bevestigen, bovenprofiel, koord spannen, proef. De bevestiging kiest u per raam.",
+   "meta_title": "Hoe monteer je een plisségordijn? Stap voor stap",
+   "meta_description": "Hoe monteer je een plisségordijn? Markeren, bevestigen, koord spannen en proefdraaien; met typekeuze per raam en veiligheidsregels voor koorden.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn monteert u in zes stappen: folie openen, markeren, bevestigen, bovenprofiel plaatsen, koord spannen, uitproberen. De methode hangt af van het raam: schroeven, tape, haken, portrait-type, beugels of motor. Bij een standaardopening kan één persoon de klus klaren. Een tweede paar handen voor het bovenprofiel maakt het wel makkelijker. Het type staat vooraf vast, want houders en bevestiging hangen ervan af. Wisselt u van type nadat de houders zitten, dan begint het markeren opnieuw. Beslis dus voordat u boor of tape pakt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar let u op voordat u begint?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het gordijn hangt op <em>de plek waar is gemeten</em>. Schuift u het op, dan kloppen breedte en hoogte niet meer: de stof laat een spleet of schuurt langs het kozijn. Meet u zelf, dan lost <a href=\"/nl/hoe-meet-je-voor-een-plissegordijn/\">het bepalen van het meetpunt</a> dit vooraf op. Tel de onderdelen uit de doos op de dag zelf: houders, bevestigingsdelen en schroeven moeten compleet zijn. Telt u direct na het openen, dan hebt u tijd om reserve te vragen. Maak de ruimte voor het raam vrij; een doek vangt schroeven en stof. Er gaat geen mes aan de folie. Een doorgesneden koord maakt het gordijn onbruikbaar.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "<strong>Ondergrond:</strong> stof, vet en siliconenresten verstoren de hechting; reinig eerst de ondergrond.",
+      "<strong>Glaslat:</strong> of er een lat zit, is de eerste vraag bij de typekeuze.",
+      "<strong>Gereedschap:</strong> rolmaat, potlood, waterpas; boor of schroevendraaier; een schoonmaakdoek voor het tapevlak.",
+      "<strong>Hulp:</strong> een tweede persoon die het bovenprofiel vasthoudt, maakt het plaatsen makkelijker.",
+      "<strong>Instructie:</strong> schroefdiameter, wachttijd en temperatuurgrens leest u in de bijgeleverde handleiding."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke methode past bij het raam?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De keuze komt neer op twee vragen: mag er een gat in en moet het gordijn later weer weg? Schroeven vragen om boren, maar geven de stevigste verbinding. Typen zonder boren vallen op bij huurders. Op een glazen balkon draait het gordijn met haken mee met de vleugel en is het makkelijk te demonteren. Zijn er meerdere ramen, dan beoordeelt u elk apart; wat bij de woonkamer past, past mogelijk niet bij het badkamerraam. Staat er op een typepagina een voorwaarde voor het raam, controleer die dan vóór de bestelling. Alle details staan op de pagina's van <a href=\"/nl/plisse-montage/\">de zes typen</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Vergelijking van montagetypen",
+     "columns": [
+      "Type",
+      "Boor",
+      "Sterk bij"
+     ],
+     "rows": [
+      [
+       "Met schroeven",
+       "Nodig",
+       "Vaste verbinding, brede of zware opening"
+      ],
+      [
+       "Met tape",
+       "Niet nodig",
+       "Huurder, ondergrond waar niet geboord mag worden"
+      ],
+      [
+       "Met haken",
+       "Niet nodig",
+       "Glazen balkon, makkelijk te demonteren montage"
+      ],
+      [
+       "Portrait-type",
+       "Zie de typepagina",
+       "Details op de typepagina"
+      ],
+      [
+       "Met beugels",
+       "Zie de typepagina",
+       "Zonder kozijn: muur of plafond"
+      ],
+      [
+       "Gemotoriseerd",
+       "Zie de typepagina",
+       "Profiel met schroeven of beugels; elektra apart plannen"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montagevolgorde"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Openen:</strong> haal de folie met de hand weg en leg het gordijn opzij zonder de koorden aan te raken.",
+      "<strong>Markeren:</strong> teken de plaats van de houders af en controleer de horizontale en verticale lijn met een waterpas.",
+      "<strong>Bevestigen:</strong> boor bij schroeven voor en schroef vast; veeg bij tape de ondergrond schoon, laat hem drogen en druk de houder aan.",
+      "<strong>Bovenprofiel:</strong> zet het gordijn op de houders; als een tweede persoon vasthoudt, klikken de delen makkelijker.",
+      "<strong>Koord spannen:</strong> schuif het onderprofiel op de houders en trek het koord aan beide kanten evenveel aan.",
+      "<strong>Uitproberen:</strong> open en sluit het gordijn herhaaldelijk; waar u uw hand loslaat, moet het blijven staan."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De meest voorkomende fout bij de derde stap is <em>op het oog uitlijnen</em>. Enkele millimeters afwijking worden zichtbaar scheef zodra het gordijn zakt; de waterpas is daarom onmisbaar. Potloodstrepen verdwijnen weer, een verkeerd geboord gat niet. Bij <a href=\"/nl/plissegordijn-met-schroeven/\">montage met schroeven</a> neemt u de voorboor dunner dan de schroef. De exacte boormaat verschilt per product en staat in de instructie. Bij grotere breedtes vragen fabrikanten een tweede schroef of extra beugel. In een kunststof kozijn kan te veel kracht de draad doorhalen. Stop met aandraaien zodra de kop het oppervlak raakt. Gaat het om een muur, controleer dan of er geen buis of kabel zit.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij tape hangt het resultaat af van de voorbereiding. De ondergrond moet schoon, droog en vetvrij zijn. Is hij met een oplosmiddel schoongeveegd, laat hem dan eerst luchten en plak niet meteen. Aandruktijd, wachttijd en minimumtemperatuur verschillen per fabrikant; het papier in de doos geldt. Op koud glas hecht tape slechter, stel de klus dus uit als de kamer of het glas koud is. Pas de houder eerst droog aan; dat voorkomt verschuiven. Beweegt u het gordijn de eerste uren, dan kan dat de hechting verstoren. <u>Vóór het einde van de wachttijd</u> trekt u niet aan het koord; anders komt het gewicht van de stof op de tape.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bijstellen na de montage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het gordijn staat bij de eerste proef misschien niet perfect. Bijstellen draait om twee dingen: de stand van de houders en de spanning van de koorden. Is het koord te strak, dan loopt het zwaar; is het te los, dan blijft het gordijn niet staan. De juiste spanning ziet u aan een gordijn dat <em>blijft staan waar u het loslaat</em>. Pas beide kanten evenveel aan; trekt u aan één kant, dan verschuift de scheefstand slechts. Komt ze van een houder, dan helpt koordafstelling niet; lijn de houder opnieuw uit. Een verward koord houdt het gordijn scheef, ontwar het eerst. Helpt dat niet, dan is het koord misschien versleten. Volg dan <a href=\"/nl/hoe-vervang-je-de-plisse-koord/\">het koord vervangen</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Klachten na montage en oplossingen",
+     "columns": [
+      "Klacht",
+      "Mogelijke oorzaak",
+      "Wat u doet"
+     ],
+     "rows": [
+      [
+       "Gordijn hangt scheef",
+       "Houders ongelijk of koorden verward",
+       "Controleer de houders met waterpas en de koorden op het oog; stel beide kanten gelijk bij"
+      ],
+      [
+       "Blijft niet staan na loslaten",
+       "Koorden zijn te los",
+       "Span het koord aan beide kanten evenveel"
+      ],
+      [
+       "Loopt zwaar bij het openen",
+       "Koorden zijn te strak",
+       "Geef de koorden wat speling en probeer opnieuw"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kindveiligheid en koorden"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Koordloze systemen en systemen met spankoord hebben geen hangend bedieningskoord. In een huis met kinderen geven deze opties het laagste risico; RoSPA adviseert nieuwe kopers een koordloos model te overwegen. Bij een gordijn met bedieningskoord is de regel anders; kijk vóór gebruik waar het koord blijft. <a href=\"/nl/kindveiligheid/\">Koordregels voor huizen met kinderen</a> staan op een aparte pagina van de site. Plisségordijnen vallen onder de norm EN 13120 voor binnenzonwering. De norm stelt een eis aan verstikkingsbeveiliging bij koord en ketting. De onderstaande punten zijn gebaseerd op de gids van de Britse overheid. De maatregel geldt niet alleen bij de montage, maar zolang het gordijn in gebruik is.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hangt er een koord, dan komt de koordhouder (cleat) <u>minstens 1,5 meter</u> boven de vloer.",
+      "De houder komt op een aangrenzend vlak dat een kind niet kan bereiken.",
+      "Wind het koord na gebruik in een \"8\" om de houder.",
+      "Het koord of de ketting doorsnijden neemt het risico niet weg en kan het gordijn beschadigen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is montage door een vakman verstandig?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Schuine, plafond- en driehoekige ramen: elk wordt gemonteerd volgens de voorwaarden op de eigen systeempagina.",
+      "Gemotoriseerde systemen: voeding en koppeling van de bediening zijn een apart karwei.",
+      "Moeilijk bereikbare, hoge ramen: u hebt een tweede persoon en een stevige ladder nodig.",
+      "Zeer brede of zware openingen: ze vragen extra bevestigingspunten."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ziet u een fout, dan is de oplossing vaak het gordijn weer weghalen. Met kracht losmaken beschadigt het kozijn; een hard losgetrokken houder neemt zijn gleuf mee. De juiste volgorde staat in <a href=\"/nl/hoe-verwijder-je-een-plissegordijn/\">de stappen om het gordijn te verwijderen</a>. Zit de positie verkeerd, dan hangt u het gordijn opnieuw. Zijn de koorden verward of ongelijk gespannen, dan is het in twee minuten gecorrigeerd. In welke groep de fout valt, ziet u aan waar de scheefstand begint: de waterpas test de houders, de hand de koorden. Een verschoven houder trekt het gordijn scheef zonder dat het koord losser wordt; een los koord geeft hetzelfde zonder dat de houder beweegt.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "De houders op het oog uitlijnen en geen waterpas gebruiken.",
+      "Tape plakken op een stoffig, vettig of vochtig oppervlak.",
+      "De koorden te strak spannen.",
+      "Het gordijn ophangen zonder een verward koord te merken.",
+      "Het gemeten punt verschuiven en het gordijn elders ophangen.",
+      "Het koord doorsnijden bij het openen van de folie met een mes."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kan ik een plisségordijn alleen ophangen?",
+     "answer": "Ja, bij een standaardraam of een glazen-balkonvleugel volstaat één persoon. Het is wel makkelijker als een tweede persoon het bovenprofiel vasthoudt terwijl het op de houders klikt. Bij schuine, plafond-, driehoekige en gemotoriseerde systemen leest u de voorwaarden op de betreffende systeempagina. Ook de hele bijgeleverde instructie doorlezen vóór de montage voorkomt fouten."
+    },
+    {
+     "question": "Kan ik een plisségordijn ophangen zonder te boren?",
+     "answer": "Ja. Typen met tape, haken en portrait-uitvoering monteert u zonder gaten. Welk type past, hangt meestal af van het raam: zit er een glaslat, is de ondergrond schoon en droog en moet het gordijn later weg? Controleer vóór de keuze de voorwaarden op de pagina van het betreffende type."
+    },
+    {
+     "question": "Valt een plisségordijn met tape er vanzelf af?",
+     "answer": "Is de ondergrond schoon, droog en vetvrij en houdt u de wachttijd van de fabrikant aan, dan valt hij niet te verwachten. Stof, siliconenresten, vocht en kou verzwakken de hechting het sterkst. Tijd en temperatuur verschillen per product; de instructie in de doos is leidend. Aan het koord trekken vóór de hechting klaar is, kan de tape verschuiven."
+    },
+    {
+     "question": "Welk gereedschap heb ik nodig voor het ophangen?",
+     "answer": "De basis is rolmaat, potlood en waterpas. Bij schroeven komen daar boor of schroevendraaier en een voorboor dunner dan de schroef bij. Bij tape gebruikt u een schoonmaakdoek voor de ondergrond. Schroeven en bevestigingsdelen zitten meestal in het pakket; de maten staan in de instructie, dus zoek niet naar andere schroeven."
+    },
+    {
+     "question": "Wat doe ik als het plisségordijn scheef hangt?",
+     "answer": "Controleer eerst met een waterpas of de houders op dezelfde hoogte zitten en kijk dan of de koorden zijn verward. Span of ontspan het koord aan beide kanten evenveel. Is een houder verschoven, haal het gordijn dan weg en lijn de houder opnieuw uit. Blijft het gordijn staan waar u het loslaat, dan is de spanning goed."
+    }
+   ]
+  }
+ }
+}

@@ -41,6 +41,7 @@ return [
         'Başvurunuz incelenir ve en kısa sürede size dönüş yapılır.',
     ],
     'form_page' => 'Form Sayfası',
+    'dealer_form_on_page' => 'Başvuru formu bu sayfanın sonunda yer alır; yalnız web sayfasında doldurulur.',
     'form_page_text' => 'Form yalnız web sayfasında doldurulur: :url',
     'other_brands' => 'Diğer Markalar',
     'sitemap_note' => 'Bağlantılar, sayfanın Markdown aynası varsa ona, yoksa web sayfasına gider.',

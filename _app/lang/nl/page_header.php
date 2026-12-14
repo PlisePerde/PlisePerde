@@ -3,15 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'steps_label' => 'Bestelstappen',
-    'steps' => ['cart' => 'Winkelwagen', 'checkout' => 'Afrekenen', 'confirmation' => 'Bevestiging'],
     'measure_guide' => 'Hoe meet ik op?',
     'results_for' => 'Resultaten voor “:query”',
-    'edit_search' => 'Zoekopdracht aanpassen',
-    'chip_products' => ':count product|:count producten',
-    'chip_production' => ':days werkdagen productie',
-    'chip_sample_free' => 'Gratis staal',
-    'chip_sample_shipping' => 'Staal: alleen verzendkosten',
     'descriptions' => [
         'cart' => 'Bekijk uw plissés, de maten en de prijzen nog een keer en ga daarna naar de betaling.',
         'checkout' => 'Vul uw bezorg- en factuurgegevens in en kies hoe u betaalt; uw plissé wordt daarna op maat gemaakt.',

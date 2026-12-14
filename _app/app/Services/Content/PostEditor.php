@@ -33,7 +33,7 @@ final readonly class PostEditor
     public function __construct(private SlugRegistry $slugs, private Locales $locales, private AuditLogger $audit, private TranslationReview $review, private MediaUsage $usage, private AuthorProfiles $authors, private ContentRevisions $revisions, private ContentDocumentKeeper $documents, private ReviewedStamp $stamp = new ReviewedStamp) {}
 
     /**
-     * @param  array<string, mixed>  $data  status, publish_at (drafts only), published_at, author_user_id, is_cornerstone, significant_change and translations[locale] = title, excerpt, slug, is_ready, blocks
+     * @param  array<string, mixed>  $data  status, publish_at (drafts only), published_at, author_user_id, is_cornerstone, significant_change, category_ids, primary_category_id and translations[locale] = title, excerpt, slug, is_ready, blocks
      *
      * @throws PageException
      */
@@ -83,6 +83,11 @@ final readonly class PostEditor
             }
 
             $this->removeEmptied($post, (array) ($data['translations'] ?? []));
+
+            // A save that does not name the categories (restoring an older version, an import) keeps the stored ones.
+            if (array_key_exists('category_ids', $data) || array_key_exists('primary_category_id', $data)) {
+                app(BlogCategoryAssignments::class)->sync($post, array_values((array) ($data['category_ids'] ?? [])), $data['primary_category_id'] ?? null);
+            }
 
             // Only the editor's mark advances the date shown as "updated" and sent as `dateModified` (SD-51); a spelling fix does not.
             if (($data['significant_change'] ?? false) && ! $isNew && $post->published_at !== null) {
@@ -180,11 +185,6 @@ final readonly class PostEditor
             'title' => $title, 'excerpt' => $this->plain($row['excerpt'] ?? null),
             'content_blocks' => $encoded, 'content_version' => PageBlocks::VERSION, 'reading_minutes' => $this->readingMinutes($document), 'is_ready' => $ready, 'updated_at' => now(),
         ];
-
-        // A save that does not name the topic (restoring an older version) keeps the stored one.
-        if (array_key_exists('category_label', $row)) {
-            $values['category_label'] = $this->plain($row['category_label']);
-        }
 
         // A save that does not name the box (restoring an older version) keeps the stored review state.
         $reviewed = (bool) ($row['reviewed'] ?? ($previous !== null && $previous->reviewed_at !== null));

@@ -4,9 +4,13 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="content" :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs">
-        <x-store.contact-actions />
-    </x-store.page-header>
+    <x-store.page-header :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
+
+    @if ($cover ?? null)
+        <figure class="container-page section-space-bottom" data-comparison-cover>
+            <x-store.responsive-image :image="$cover['image']" :alt="$cover['alt']" sizes="(min-width: 1024px) 960px, 100vw" loading="eager" class="h-auto w-full border border-border object-cover" />
+        </figure>
+    @endif
 
     @if ($region !== null)
         <section class="container-page section-space-bottom" aria-labelledby="region-status-title" data-region-status="{{ $region['mode'] }}">
@@ -39,44 +43,71 @@
         </section>
     @endif
 
-    <article class="container-page section-space min-w-0">
-        <div class="flex min-w-0 flex-col gap-stack">
-        @if ($byline)
-            <p class="type-caption" data-byline>
-                @if ($byline['author'])@if ($byline['authorUrl'])<x-store.link class="underline" rel="author" :href="$byline['authorUrl']">{{ __('store.blog.by', ['author' => $byline['author']]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $byline['author']]) }}@endif · @endif
-                @if ($byline['published'])<time datetime="{{ $byline['published']->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($byline['published']) }}</time>@endif
-                @if ($byline['updated']) · {{ __('store.blog.updated') }} <time datetime="{{ $byline['updated']->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($byline['updated']) }}</time>@endif
-            </p>
-        @endif
-            <x-store.content-blocks :blocks="$blocks" />
-        </div>
-    </article>
-
-    @if ($systems !== [])
-        <section class="container-page section-space-bottom" aria-labelledby="systems-heading" data-system-cards>
-            <div class="flex min-w-0 flex-col gap-group">
-                <x-store.title-block :title="__('store.systems.heading')" :level="2" id="systems-heading" />
-                <x-store.card-group :columns="3">
-                    @foreach ($systems as $system)
-                        <x-store.service-card :title="$system['title']" :summary="$system['summary']" :href="$system['path']" :link-label="__('store.systems.open')" />
-                    @endforeach
-                </x-store.card-group>
-            </div>
-        </section>
-    @endif
-
     @if ($comparisons !== [])
-        <section class="container-page section-space-bottom" aria-labelledby="comparisons-heading" data-comparison-cards>
-            <div class="flex min-w-0 flex-col gap-group">
-                <x-store.title-block :title="__('store.comparisons.heading')" :level="2" id="comparisons-heading" />
-                <x-store.card-group :columns="3">
-                    @foreach ($comparisons as $comparison)
-                        <x-store.service-card :title="$comparison['title']" :summary="$comparison['summary']" :href="$comparison['path']" :link-label="__('store.comparisons.open')" />
-                    @endforeach
-                </x-store.card-group>
+        @include('store.partials.comparison-hub')
+    @elseif ($isComparison)
+        @include('store.partials.comparison-item')
+    @else
+        @if ($introBlocks !== [])
+            <section class="container-page section-space-bottom min-w-0" data-comparison-intro>
+                <x-store.content-blocks :blocks="$introBlocks" />
+            </section>
+        @endif
+
+        @if ($systems !== [])
+            <section class="container-page section-space-bottom" aria-labelledby="systems-heading" data-system-cards>
+                <div class="flex min-w-0 flex-col gap-group">
+                    <x-store.title-block :title="__('store.systems.heading')" :level="2" id="systems-heading" />
+                    <x-store.card-group :columns="3">
+                        @foreach ($systems as $system)
+                            <x-store.service-card :title="$system['title']" :summary="$system['summary']" :href="$system['path']" :link-label="__('store.systems.open')" />
+                        @endforeach
+                    </x-store.card-group>
+                </div>
+            </section>
+        @endif
+
+        @foreach ($usageCatalogue as $group)
+            <section class="container-page section-space-bottom" aria-labelledby="usage-{{ $group['key'] }}-heading" data-usage-group="{{ $group['key'] }}">
+                <div class="flex min-w-0 flex-col gap-group">
+                    <x-store.title-block :title="$group['name']" :level="2" id="usage-{{ $group['key'] }}-heading" />
+                    <p>{{ $group['introduction'] }}</p>
+                    <x-store.card-group :columns="3">
+                        @foreach ($group['links'] as $link)
+                            <x-store.service-card :title="$link['name']" :summary="$link['summary']" :href="$link['path']" :link-label="__('store.usage_areas.open')" />
+                        @endforeach
+                    </x-store.card-group>
+                </div>
+            </section>
+        @endforeach
+
+        @if ($comparisons !== [])
+            <section class="container-page section-space-bottom" aria-labelledby="comparisons-heading" data-comparison-cards>
+                <div class="flex min-w-0 flex-col gap-group">
+                    <x-store.title-block :title="__('store.comparisons.heading')" :level="2" id="comparisons-heading" />
+                    <x-store.card-group :columns="3">
+                        @foreach ($comparisons as $comparison)
+                            <x-store.solution-card :title="$comparison['title']" :summary="$comparison['summary']" :href="$comparison['path']" :link-label="__('store.comparisons.open')" :image="$comparison['image']" :alt="$comparison['alt']" />
+                        @endforeach
+                    </x-store.card-group>
+                </div>
+            </section>
+        @endif
+
+        <article class="container-page section-space-bottom min-w-0">
+            <div class="flex min-w-0 flex-col gap-stack">
+                <x-store.content-blocks :blocks="$blocks" />
+            @if ($byline)
+                <p class="type-caption" data-byline>
+                    @if ($byline['author'])@if ($byline['authorUrl'])<x-store.link class="underline" rel="author" :href="$byline['authorUrl']">{{ __('store.blog.by', ['author' => $byline['author']]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $byline['author']]) }}@endif · @endif
+                    @if ($byline['published'])<time datetime="{{ $byline['published']->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($byline['published']) }}</time>@endif
+                    @if ($byline['updated'])@if ($byline['author'] || $byline['published']) · @endif{{ __('store.blog.updated') }} <time datetime="{{ $byline['updated']->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($byline['updated']) }}</time>@endif
+                </p>
+            @endif
             </div>
-        </section>
+        </article>
     @endif
+
 
     @if ($regionHub !== null)
         <section class="container-page section-space-bottom" aria-labelledby="region-start-heading" data-region-hub>
@@ -210,10 +241,14 @@
         </section>
     @endif
 
-    @if ($corporate !== null && $corporate['dealer'] !== null)
-        <div class="container-page section-space-bottom" data-dealer-cta>
-            <x-store.cta-band :title="__('store.corporate.dealer.title')" :text="__('store.corporate.dealer.text')" :primary="$corporate['dealer']" variant="muted" />
-        </div>
+    @if ($corporate !== null && $corporate['dealer'])
+        <section class="container-page section-space-bottom flex min-w-0 flex-col gap-group" aria-labelledby="dealer-form-heading" data-dealer-form>
+            <div class="flex min-w-0 flex-col gap-title-desc">
+                <h2 id="dealer-form-heading" class="type-section-title">{{ __('store.corporate.dealer.title') }}</h2>
+                <p class="type-description max-w-(--container-prose)">{{ __('store.corporate.dealer.text') }}</p>
+            </div>
+            <livewire:store.dealer-application-form />
+        </section>
     @endif
 
     @if ($offeringCards !== [])
@@ -229,19 +264,6 @@
         </section>
     @endif
 
-    @foreach ($usageCatalogue as $group)
-        <section class="container-page section-space-bottom" aria-labelledby="usage-{{ $group['key'] }}-heading" data-usage-group="{{ $group['key'] }}">
-            <div class="flex min-w-0 flex-col gap-group">
-                <x-store.title-block :title="$group['name']" :level="2" id="usage-{{ $group['key'] }}-heading" />
-                <p>{{ $group['introduction'] }}</p>
-                <x-store.card-group :columns="3">
-                    @foreach ($group['links'] as $link)
-                        <x-store.service-card :title="$link['name']" :summary="$link['summary']" :href="$link['path']" :link-label="__('store.usage_areas.open')" />
-                    @endforeach
-                </x-store.card-group>
-            </div>
-        </section>
-    @endforeach
 
     @if ($offering !== null)
         @if ($offering['others'] !== [])
@@ -409,7 +431,9 @@
 
     @include('store.partials.related-links', ['type' => 'page', 'id' => $relatedSourceId])
 
-    <x-store.faq :items="$faq" />
+    @if ($comparisons === [] && ! $isComparison)
+        <x-store.faq :items="$faq" />
+    @endif
 
     <x-slot:footer>
         <x-store.footer />

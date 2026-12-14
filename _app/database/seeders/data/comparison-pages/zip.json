@@ -4,163 +4,194 @@
   "tr": {
    "title": "Plise Perde vs Zip Perde",
    "slug": "plise-perde-vs-zip-perde",
-   "summary": "Zip perde yan kanallı rüzgar dayanımlı bir dış cephe/veranda sistemi. Plise perde iç mekân çözümü. Kullanım alanları farklı.",
-   "meta_title": "Plise Perde vs Zip Perde: İç ve Dış Mekân",
-   "meta_description": "Plise Perde vs Zip Perde: kullanım yeri, rüzgâr dayanımı, ısı kontrolü ve fiyat. Balkon mu oda mı? Karşılaştırmayı inceleyip doğru seçimi yapın.",
+   "summary": "Zip perde pencerenin dışında güneşi ve rüzgârı karşılar, plise perde ise odanın içinde ışığı yönetir. Sekiz ölçütlü tablo, üç soruluk rehber ve dürüst bir karar bölümü.",
+   "meta_title": "Plise Perde vs Zip Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Zip Perde: Zip pencerenin dışında güneşi ve rüzgârı karşılar, plise içeride ışığı yönetir. Sekiz ölçütlü tablo ve üç soruluk rehber.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Zip perde pencerenin dışına, plise perde ise camın iç yüzüne takılır. İki ürün bu yüzden aynı işi görmez. İkisi de perdedir, görevleri ayrıdır. Zip, cephe önünde çalışan bir koruyucudur: örtü iki yandaki raylarda gerilerek tutulur. Plise odanın içinde aydınlığı ve bakışları yönetir. Terası ya da balkonu gölgelemek istiyorsanız zip konuşulur. Odadan bakıldığında gün ışığını süzmek, gizliliği korumak ya da şekilli camı örtmek istiyorsanız plise öne çıkar. Rakipler birbirinin yerini tutmaz. Sekiz ölçütlük tablo aşağıdadır; hemen ardından gelen liste seçimi hızlandırır.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile zip perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Zip Perde"
+      "Zip Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
-       "Kullanım yeri",
-       "İç mekân",
-       "Dış cephe/balkon"
+       "Uygulama yeri",
+       "İç mekân, camın iç yüzü",
+       "Dış cephe, pencerenin dışı",
+       "Berabere"
       ],
       [
-       "Rüzgâr dayanımı",
-       "—",
-       "Yan kanallı, yüksek"
+       "Rüzgâr ve yağmur",
+       "Dışarıya göre tasarlanmadı",
+       "Rüzgâr ile yağmura uygun kumaş seçenekleri var",
+       "Zip"
       ],
       [
-       "Isı kesme noktası",
-       "Camın içi",
-       "Camın dışı (en verimli)"
+       "Yaz güneşi",
+       "Isıyı cam yüzeyinde karşılar",
+       "İstenmeyen ısıyı içeri girmeden durdurur",
+       "Zip"
+      ],
+      [
+       "Kış ısı kaybı",
+       "Honeycomb kumaş yalıtıma yardımcı olabilir",
+       "Rüzgârı azaltarak ısı kaybına katkı verir",
+       "Berabere"
+      ],
+      [
+       "Şekilli cam",
+       "Üçgen, trapez, yuvarlak, eğimli yüzeye uygun",
+       "Kanallı yapı düz açıklık ister",
+       "Plise"
       ],
       [
        "Montaj",
-       "Delmeden/kendin-yap",
-       "Profesyonel"
+       "Kancalı, vidalı, yapışkanlı ya da klemmfix",
+       "Alüminyum kasa ve motor cepheye sabitlenir",
+       "Plise"
       ],
       [
-       "Mahremiyet (içeriden)",
-       "Evet",
-       "Kısmen"
+       "Kumanda",
+       "Zincirli, ipsiz ya da motorlu",
+       "Motorlu sistem",
+       "Plise"
       ],
       [
-       "Karartma",
-       "Blackout ile tam",
-       "Screen karartmaz"
-      ],
-      [
-       "Fiyat",
-       "Ekonomik-orta",
-       "Yüksek (motor+kasa)"
-      ],
-      [
-       "Motorlu seçenek",
-       "Evet",
-       "Standart"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, kumaş, motor",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Zip Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İç Mekân ve Dış Mekân Ayrımı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Zip perde (zip screen), kumaşın yan kanallara kilitlenerek çalıştığı, rüzgâr dayanımı yüksek bir dış perde sistemi. Balkon, veranda, teras ve dış cephe camlarını kapamakta kullanılır. Motorlu versiyonları yaygın.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde ise camın iç yüzüne takılan iç mekân güneşliği. İki ürün farklı cephelerde çalışır: biri dışarıdan, diğeri içeriden ışığı yöne.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Neden İkisi de Gerekebilir?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Zip perde güneşi camın dışında keserek ısı yükünü en verimli şekilde önler;. Ancak içeriden kontrol, mahremiyet ve dekorasyon sağlamaz. Plise perde içeriden anlık kontrol, tam mahremiyet ve karartma verir. Güney cepheli evlerde dış zip + iç plise kombinasyonu en yüksek konforu sağlar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Maliyet ve Kurulum"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Zip perde profesyonel montaj, yan kanal profilleri ve genellikle motor gerektirir. Iç perdelerin en yüksek maliyetlisi. Plise perde kullanıcı tarafından bile delmeden takılabilir. Maliyeti belirgin şekilde düşük.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "İçeriden anlık kontrol ve tam mahremiyet",
-      "Delmeden, kullanıcı montajı yapılabilir",
-      "Çok daha düşük maliyet",
-      "Blackout ile tam karanlık",
-      "Şekilli pencereler dahil her cama uyar"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Zip Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Önce perdenin nereye gireceğine karar verin. Üç soru bu kararı birkaç dakikada netleştirir. Soruların hiçbiri teknik bilgi istemez. Pencereye kısa bir bakış kâfidir. Üç yanıtınız çıktığında seçenekler zaten daralmış olur. Sırayla yanıtlayın; ilk cevap çoğu zaman işi bitirir. Dış yüz ile oda içi aynı malzemeyi, aynı ebat düzenini şart koşmaz. Yanıtlarınızı kâğıda yazın, hazırda elinizin altında dursun. Evde birden fazla kişi karar veriyorsa listeyi paylaşın, tartışma kısalır. Tablodaki ölçütler yön gösterir, yerleşim ise kararı bitirir. Her soru <u>bir öncekinin devamıdır</u>, sırayı değiştirmeyin.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Güneşi camın dışında keser — en verimli ısı kontrolü",
-      "Rüzgâr dayanımı (yan kanal kilit sistemi)",
-      "Balkon/veranda/teras kapama işlevi",
-      "Motorlu otomasyon standardı"
+      "<strong>Perde pencerenin dışında mı duracak?</strong> Evetse zip perde gündeme gelir; hayırsa plise yeterlidir.",
+      "<strong>Odanın içinde aydınlığı mı yöneteceksiniz?</strong> Öyleyse plise seçin; zip bu işe göre yapılmadı.",
+      "<strong>Cam şekilli mi?</strong> Şekil düzensizse ya da matkap kullanamıyorsanız yanıt plisedir; kancalı ve klemmfix modeller delmeden takılır."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Balkon/veranda kapama veya dış cephe güneş koruması istiyorsanız"
+     "text": "Dışta ve İçte: İki Ayrı Görev"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Zip Perde seçin eğer…</strong> Zip perde dış mekân koşullarına göre tasarlanmıştır; iç perde bu işlevi veremez.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "İç mekân güneşlik + mahremiyet arıyorsanız"
+     "text": "<p>Zip, ana parçaları alüminyum kasa, motor ve teknik tekstil kumaş olan bir dış güneşliktir. Örtünün iki kenarı yandaki kanallarda gerilir; ad fermuar mantığından gelir. Bu yuvalar örtüyü yanlardan sabit tutar. Rüzgâr ile yağmuru kaldırabilen seçenekler vardır. Bir üretici belirli dayanım rakamları duyuruyor, ancak bunlar bağımsız bir testle sınanmış değil. Bu sayfa o rakamları yazmaz. Teras önünde, balkon dışında ya da cam alanda korunma arayan biri için zip gerçek bir çözümdür. Plise bu görevi üstlenmez. Dış yüze kurulan bir sistem olduğu için seçimi hava koşulları belirler.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise çok daha ekonomik ve kolay kurulumla iç kontrol sağlar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Bütçe ve kolay montaj önemliyse"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Kasa, kanal ve motor gerektirmeyen plise hızlı takılır.</p>"
+     "text": "<p>Plise aynı camın iç yüzünde çalışır. Akordeon düzeniyle katlanan tek katlı örtü, geri çekildiğinde dar bir alana yığılır. Üst-alt çift yönlü kontrolde yukarıdan da aşağıdan da açılır. Alt bölüm kapalı kalırken üst bölüm gün ışığı alır. Tül aydınlığı yumuşatır, güneşlik parlaklığı keser, blackout ışığı büyük ölçüde engeller. Honeycomb dokunun petek hücreleri, ısı ve ses yalıtımı desteği sunabilir. Zincirli, ipsiz ya da motorlu kumanda tercih edilebilir. Bu özelliklerin tamamı odanın içindeki konforu hedefler. Dışarıdaki sıcağı cama varmadan kesmek ise başka bir ürünün işidir.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Isı Meselesi"
     },
     {
      "type": "paragraph",
-     "text": "<p>Zip perde dış mekân, plise iç mekân ürünüdür — doğrudan rakip değildir. İç perde ihtiyacında plise ekonomik ve pratik; dış cephe/balkon kapama gerekiyorsa zip teknik olarak tek doğru seçimdir.</p>"
+     "text": "<p>Sıcaklığa dışarıdan müdahale eden ürün zip perdedir. Yaz aylarında istenmeyen ısı içeri girmeden durdurulur. Kış aylarında rüzgârın etkisini azaltır, böylece ısı kaybının sınırlanmasına katkı sağlar. Plise ise ısıyla cam yüzeyinde karşılaşır. O ana dek cam ısınmış olur. Honeycomb doku yalıtıma yardımcı olabilir, fakat gelen yükü sıfırlamaz. Öğleden sonra güneş alan bir batı yönünde zip daha etkili görünür. Asıl fark, perdenin camın hangi yanında olduğudur. Bu yargı genel mantığa dayanır; iki ürünü yan yana ölçen bağımsız bir karşılaştırma bulunmuyor.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kasa ile iki yan kanal, zip düzeninin parçalarıdır. Bu parçalar yapıya sabitlenir; ölçü ve uygulama ayrıntıları ürünü satan firmadan alınır. Plisede tablo farklıdır. Açılır camda kancalı çeşit işe yarar, söküp yeniden takmak da kolaydır. Vidalı model PVC doğramaya ve açılmayan cam balkon yüzeyine gider. Yapışkanlı çeşit de vardır. Kablosuz yay gergili klemmfix sistemleri kanada delmeden kurulur. Ölçüyü iç ölçüden alırsınız; her açılır kanat için ayrı en ile boy girilir. Kiralık evde delik gerektirmeyen seçenek önem kazanır. Ölçüyü sipariş sırasında kendiniz girersiniz; sitedeki rehber yol gösterir. Hizmet bölgelerinde keşif randevusu ücretsizdir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bakım ve Temizlik"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plisenin bakımı silmeye dayanır. Hafif nemlenmiş sünger, perde toplu olsa da inik olsa da işi görür. Sert temizlik maddeleri dokuya zarar verebilir, bu yüzden hafif davranın. Zip dış havada durur; toz ve yağmura açıktır. Temizlik adımlarını bu sayfa ayrıntılandırmıyor, çünkü yöntem kumaşa ve üreticiye göre değişir. Satın aldığınız firmadan yazılı bakım talimatı talep edin. Odanın içinde perdeyi gündelik bir silmeyle taze tutmak mümkündür. Satıcı bu bilgiyi paylaşmazsa satın almayı ertelemek akıllıca olur. Bakım sıklığı konusunda iki modeli kıyaslayan bir veri yok.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Camın iç yüzünde çalışır; hava koşullarına karşı korunur.",
+      "Alttan da üstten de açıldığı için perdenin yalnız gereken kısmı çekilir.",
+      "Düzensiz biçimli camlara, yani üçgen, trapez, daire ve eğime, ölçüyle üretim yapılır.",
+      "Klemmfix, kanca ve yapışkan seçenekleri cam kanadına delik açmadan oturur.",
+      "Bir silmeyle toparlanır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Zip Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Yaz aylarında istenmeyen ısıyı içeri girmeden durdurur.",
+      "Kış aylarında rüzgârın etkisini azaltarak ısı kaybına katkı verir.",
+      "Rüzgâr ile yağmura dayanım gösteren kumaş seçenekleri vardır.",
+      "Gergin kumaşı iki yandaki kanallarda tutar, dış cephede düzenli durur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Zip Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bazı yerlerde zip tek makul yoldur. Terasınız, geniş bir cam alanınız ya da korumasız bir balkonunuz varsa sıcağı odaya ulaşmadan engellemek isteyebilirsiniz. Plise bu koşulda devreye girmez. Isı yükü yüksek, dış tarafa montaj yapılabilen bir yerde zip fark yaratır. Motorlu çalışması da bazı kullanıcılar için rahatlıktır. Dışa kurulacak bir ürün aramıyorsanız bu bölümü atlayabilirsiniz. Aranan şey dış yüz perdesiyse <em>zip doğru seçimdir</em>; plise başka bir ihtiyaca cevap verir. Fiyat tarafında ebat ile malzeme türü iki ürünü de aynı biçimde etkiler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Seçim aşamasında üç yanlış tekrar eder. İlki, zip perdeyi oda içi perdesi sanmaktır; o, dışta kullanılan bir yapıdır. İkincisi, plise perdeyi dışarıya takmayı düşünmektir. Plise iç yüze göre tasarlanmıştır. Üçüncüsü, tek bir üreticinin rüzgâr ve ısı iddiasını bağımsız test saymaktır. Rakamları broşürden değil, yetkili bir ölçüm raporuyla teyit edin. Plisede ise ölçü hatası sık yapılır: iç ölçüyü her kanat için ayrı alın. Numune rengi odanızın içinde görmenizi sağlar, üstelik sipariş vermeyi gerektirmez. Üç hatanın ortak noktası, belgesiz hareket etmektir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İç hacim için plise düşünüyorsanız sıra görmeye gelir. Katalogda aydınlık çeşitleri ve renkler yan yana durur. Renk numunede, odanızdaki ışıkla birlikte değerlendirilir. Ölçüm görüşmesi sapmayı küçültür; hizmet alanı içindeki adreslerde keşif parasızdır. Başka bir yöntemi de tartmak isterseniz <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasına</a> göz atın. Dış mekân için zip arıyorsanız plisenin bu işi görmediğini bilerek ilerleyin. Üç adım birbirini tamamlar. Doku katalogda, ton numunede, ebat randevuda netleşir. Her aşama bir sonrakinin sapmasını azaltır. Numune talebi için satın alma şartı aranmaz. Ölçü rehberi sitede yer alır.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +202,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Zip perde içeriye takılır mı?",
-       "answer": "<p>Teknik olarak takılabilir ama amacı dış cephedir; yan kanal profilleri iç mekânda hantal durur. İç mekânda plise veya stor doğru seçimdir.</p>"
+       "question": "Zip perde ile plise perde arasındaki temel fark nedir?",
+       "answer": "<p>Zip perde pencerenin dışına takılan bir dış cephe güneşliğidir; kumaşı yandaki kanallarda gerilir. Plise perde camın iç yüzünde çalışan, harmonika gibi katlanan tek katmanlı bir kumaştır ve ölçüye özel üretilir.</p>"
       },
       {
-       "question": "Plise perde balkonda kullanılır mı?",
-       "answer": "<p>Hayır. Plise iç mekân ürünüdür; rüzgâr ve yağmurda zarar görür. Balkon kapamada zip perde veya cam balkon sistemleri uygundur.</p>"
+       "question": "Zip perde rüzgâra ve yağmura dayanıklı mıdır?",
+       "answer": "<p>Rüzgâr ile yağmura dayanım gösteren kumaş seçenekleri vardır. Bir üreticinin duyurduğu dayanım değerleri bağımsız bir testle doğrulanmış değildir; kesin sınır için ürünün test belgesini isteyin.</p>"
       },
       {
-       "question": "Hangi sistem daha iyi ısı keser?",
-       "answer": "<p>Zip perde güneşi camın dışında kestiği için teknik olarak en verimli ısı kontrolüdür. Plise camın içinde kalır; petekli kumaşları yine de iyi performans verir.</p>"
+       "question": "Plise perdeyi balkon dışına takabilir miyim?",
+       "answer": "<p>Hayır. Plise perde iç mekân ürünüdür ve camın iç yüzüne takılır. Dışarıda güneşi ve rüzgârı karşılamak için zip gibi bir dış cephe güneşliği gerekir.</p>"
       },
       {
-       "question": "Fiyat farkı neden bu kadar?",
-       "answer": "<p>Zip sistemde alüminyum kasa, yan kanal profilleri, rüzgâr dayanımlı kumaş ve genellikle motor gerekir; plise sadece cam üzeri profil ve kumaşla çalışır.</p>"
+       "question": "Zip perde ısı yalıtımına yardımcı olur mu?",
+       "answer": "<p>Evet. Yaz aylarında istenmeyen ısının içeri girmesini engeller, kış aylarında rüzgârın etkisini azaltarak ısı kaybına katkı sağlar. Plisede honeycomb kumaş yalıtıma yardımcı olabilir.</p>"
+      },
+      {
+       "question": "Şekilli cama zip perde takılır mı?",
+       "answer": "<p>Kanallı yapı düz bir açıklık ister; üçgen, trapez ya da yuvarlak yüzeylerde uygun değildir. Bu camlar için plise perde ölçüye özel üretilir ve şekle uyar.</p>"
+      },
+      {
+       "question": "Kiralık evde hangisi daha uygun?",
+       "answer": "<p>Matkap kullanılamıyorsa klemmfix, kanca ve yapışkan çeşitleri plisede devreye girer. Zip perde cepheye sabitlenen bir sistemdir; kiracı için ev sahibinin izni gerekir.</p>"
       }
      ]
     }
@@ -193,163 +232,194 @@
   "en": {
    "title": "Pleated Blind vs Zip Blind",
    "slug": "pleated-blind-vs-zip-blind",
-   "summary": "Zip blind is a wind-resistant exterior/veranda system with side channels. Pleated blind is an interior solution. Usage areas differ.",
-   "meta_title": "Pleated Blind vs Zip Blind: Indoor and Outdoor",
-   "meta_description": "Pleated Blind vs Zip Blind: where to use it, wind resistance, heat control and price. Balcony or room? Compare them and make the right choice.",
+   "summary": "A zip blind meets sun and wind outside the window, while a pleated blind manages light inside the room. Eight criteria, three questions, an honest verdict.",
+   "meta_title": "Pleated Blind vs Zip Blind: Differences and Choice",
+   "meta_description": "Pleated Blind vs Zip Blind: One meets sun and wind outside the window, the other manages light inside. Eight-criteria table and three questions.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>A zip blind goes on the outside of the window, a pleated blind on the inside of the glass. So the two do not do the same job. Both are window coverings, but their tasks differ. Zip is a protector that works in front of the facade: the fabric is held taut in side tracks. Pleated manages light and views inside the room. If you want to shade a terrace or balcony, zip is the one to discuss. If you want to filter daylight from inside, keep privacy or cover shaped glass, pleated comes forward. The two are not substitutes for each other. The eight-criteria table is below; the list right after it speeds up the choice.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Pleated blind and zip blind compared on eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Zip Blind"
+      "Zip Blind",
+      "Edge"
      ],
      "rows": [
       [
-       "Area of use",
-       "Interior",
-       "Exterior facade/balcony"
+       "Where it goes",
+       "Indoors, on the inside of the glass",
+       "Outdoors, on the outside of the window",
+       "Tie"
       ],
       [
-       "Wind resistance",
-       "—",
-       "Side-channeled, high"
+       "Wind and rain",
+       "Not designed for outdoor use",
+       "Fabric options for wind and rain are available",
+       "Zip"
       ],
       [
-       "Heat cutting point",
-       "Inside glass",
-       "Outside glass (most efficient)"
+       "Summer sun",
+       "Meets the heat at the glass surface",
+       "Stops unwanted heat before it enters",
+       "Zip"
       ],
       [
-       "Mounting",
-       "Drill-free/DIY",
-       "Professional"
+       "Winter heat loss",
+       "Honeycomb fabric can help with insulation",
+       "Reduces wind and so helps limit heat loss",
+       "Tie"
       ],
       [
-       "Privacy (from inside)",
-       "Yes",
-       "Partly"
+       "Shaped glass",
+       "Suits triangles, trapezoids, circles and slanted surfaces",
+       "Track design needs a straight opening",
+       "Pleated"
       ],
       [
-       "Blackout",
-       "Full with blackout",
-       "Screen doesn't blackout"
+       "Installation",
+       "Hook-on, screw-mounted, adhesive or klemmfix",
+       "Aluminum housing and motor are fixed to the facade",
+       "Pleated"
       ],
       [
-       "Price",
-       "Economy-mid",
-       "High (motor+case)"
+       "Control",
+       "Chain, cordless or motorized",
+       "Motorized system",
+       "Pleated"
       ],
       [
-       "Motorised option",
-       "Yes",
-       "Standard"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, fabric, motor",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Zip Blind comparison table"
+     ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Interior and Exterior Division"
+     "text": "Choosing in Three Questions"
     },
     {
      "type": "paragraph",
-     "text": "<p>The zip blind (zip screen) is an exterior blind system with high wind resistance where the fabric works by locking into side channels. It is used to cover balconies, verandas, terraces and exterior facade glass. Motorised versions are common.</p>"
+     "text": "<p>First decide where the blind will go. Three questions settle this in a few minutes. None of them needs technical knowledge. A short look at the window is enough. Once you have three answers, the options have already narrowed. Answer in order; the first answer often settles it. The outside face and the room interior do not call for the same material or the same size layout. Write your answers on paper and keep them at hand. If several people in the household are deciding, share the list and the discussion gets shorter. The criteria in the table point the way, and the layout finishes the decision. Each question <u>builds on the one before</u>, so do not change the order.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>The pleated blind, on the other hand, is an interior sunshade mounted on the inner face of the glass. The two products work on different facades: one directs light from outside, the other from inside.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Why Might Both Be Needed?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The zip blind prevents heat load most efficiently by cutting the sun outside the glass. However, it does not provide interior control, privacy and decoration. The pleated blind provides instant interior control, full privacy and blackout. In south-facing homes, the exterior zip + interior pleated combination provides the highest comfort.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Cost and Installation"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The zip blind requires professional mounting, side channel profiles and usually a motor. The most expensive of interior blinds. The pleated blind can be installed even by the user without drilling. Its cost is significantly lower.</p>"
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Will the blind sit outside the window?</strong> If so, a zip blind comes into play; if not, a pleated blind is enough.",
+      "<strong>Will you manage light inside the room?</strong> Then choose pleated; zip is not made for this job.",
+      "<strong>Is the glass shaped?</strong> If the shape is irregular or you cannot drill, the answer is pleated; hook-on and klemmfix models go up without drilling."
+     ]
     },
     {
      "type": "heading",
      "level": 2,
+     "text": "Outside and Inside: Two Different Jobs"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A zip blind is an exterior sunshade whose main parts are an aluminum housing, a motor and technical textile fabric. The two edges of the cover are held taut in side channels; the name comes from the zipper principle. These channels keep the cover steady at the sides. Options that can withstand wind and rain exist. One manufacturer announces specific resistance figures, but they have not been verified by an independent test. This page does not repeat those figures. For someone who wants protection in front of a terrace, outside a balcony or over a glazed area, zip is a real solution. Pleated does not take on this job. Because it is a system fitted to the outer face, weather conditions drive the choice.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind works on the inside of that same glass. The single-layer cover folds in an accordion pattern and gathers into a narrow space when drawn back. With top-down bottom-up control it opens from above as well as from below. The lower section stays closed while the upper section lets in daylight. Sheer fabric softens the light, a sunscreen cuts glare, and blackout blocks most of it. The honeycomb weave, with its cells, can offer help with heat and sound insulation. You can choose chain, cordless or motorized control. All of these features aim at comfort inside the room. Cutting outdoor heat before it reaches the glass is the job of a different product.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "The Heat Question"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The product that deals with heat from the outside is the zip blind. In summer, unwanted heat is stopped before it comes in. In winter it reduces the effect of wind, which helps limit heat loss. A pleated blind meets heat at the glass surface. By then the glass has already warmed up. Honeycomb fabric can help with insulation, but it does not reduce the incoming load to zero. On a west-facing window that gets afternoon sun, zip looks more effective. The real difference is which side of the glass the blind sits on. This judgment rests on general reasoning; there is no independent comparison that measures the two products side by side.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A housing and two side channels are the parts of a zip setup. They are fixed to the structure; measuring and installation details come from the company that sells the product. With pleated blinds the picture is different. On a tilt-and-turn window the hook-on type works, and it is easy to take down and put back. The screw-mounted model suits PVC frames and fixed glazed balcony surfaces. An adhesive type exists too. Cordless spring-tension klemmfix systems go in without drilling into the sash. You measure from the inside; each opening sash gets its own width and height. In a rented home, an option that needs no holes matters. You enter the measurements yourself when ordering; the guide on the site will help. In our service areas the survey appointment is free.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Care and Cleaning"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Caring for a pleated blind comes down to wiping. A lightly dampened sponge does the job, whether the blind is gathered or lowered. Harsh cleaners can damage the fabric, so go gently. A zip blind sits in the open air and is exposed to dust and rain. This page does not detail cleaning steps, because the method varies with the fabric and the manufacturer. Ask the company you buy from for written care instructions. Indoors, it is possible to keep the blind fresh with an everyday wipe. If the seller will not share this information, it is wise to put off the purchase. There is no data comparing how often the two models need care.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
      "text": "Pleated Blind Pros"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Instant interior control and full privacy",
-      "Drill-free, can be user-installed",
-      "Much lower cost",
-      "Full darkness with blackout",
-      "Fits every glass including shaped windows"
+      "Works on the inside of the glass, so it is protected from the weather.",
+      "Opens from the bottom and the top, so only the part you need is drawn back.",
+      "Made to measure for irregular glass: triangles, trapezoids, circles and slopes.",
+      "Klemmfix, hook-on and adhesive options sit on the sash without drilling.",
+      "Tidied up with a wipe."
      ]
     },
     {
      "type": "heading",
-     "level": 2,
+     "level": 3,
      "text": "Zip Blind Pros"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Cuts sun outside glass — most efficient heat control",
-      "Wind resistance (side channel lock system)",
-      "Balcony/veranda/terrace covering function",
-      "Motorised automation standard"
+      "Stops unwanted heat in summer before it enters.",
+      "Reduces the effect of wind in winter, which helps limit heat loss.",
+      "Fabric options that resist wind and rain are available.",
+      "Holds the taut fabric in side channels and stays neat on the facade."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you need exterior coverage"
+     "text": "When Is a Zip Blind the Better Choice?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Zip Blind if…</strong> For balcony/veranda/terrace covering and exterior sun control, zip is the solution.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you need interior control"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> For interior privacy, blackout and shaped windows, pleated is the answer.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have strong sun exposure"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> South-facing homes benefit most from zip outside + pleated inside combination.</p>"
+     "text": "<p>In some places zip is the only sensible route. With a terrace, a wide glazed area or an unprotected balcony, you may want to block heat before it reaches the room. A pleated blind does not step in here. Where the heat load is high and the outside can be fitted, zip makes a difference. Its motorized operation is a comfort for some users too. If you are not looking for something to fit outdoors, you can skip this section. When what you want is an exterior blind, <em>zip is the right choice</em>; pleated answers a different need. On price, size and material type affect both products in the same way.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Three Common Mistakes"
     },
     {
      "type": "paragraph",
-     "text": "<p>Zip blind is for exterior, pleated is for interior — they are not direct rivals. For interior blind needs, pleated; for balcony/exterior coverage, zip.</p>"
+     "text": "<p>Three wrong turns repeat at the choosing stage. The first is taking a zip blind for an indoor blind; it is a structure used outside. The second is thinking of mounting a pleated blind outdoors. Pleated is designed for the inside face. The third is treating one manufacturer’s wind and heat claim as an independent test. Confirm the figures with an official measurement report, not a brochure. With pleated, measuring errors are common: take the inside measurement separately for each sash. A sample lets you see the color inside your room, and it does not require an order. What the three mistakes share is acting without documents.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you are considering pleated for the interior, it is time to see it. In the catalog, the light options and colors sit side by side. Color is judged on the sample, in your room’s own light. A measurement visit reduces the margin of error; for addresses inside our service area the survey costs nothing. If you want to weigh another option, take a look at the <a href=\"/en/comparisons/\">comparisons page</a>. If you are after zip for the outdoors, go ahead knowing that pleated does not do this job. The three steps complement each other. Texture is settled in the catalog, shade on the sample, size at the appointment. Each stage reduces the error of the next. No purchase is required to request a sample. The measuring guide is on the site.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +430,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Can zip blind be installed indoors?",
-       "answer": "<p>Technically it can be installed but its purpose is exterior facade; side channel profiles look bulky indoors. For interior, pleated or roller blind is the right choice.</p>"
+       "question": "What is the main difference between a zip blind and a pleated blind?",
+       "answer": "<p>A zip blind is an exterior sunshade fitted outside the window; its fabric is held taut in side channels. A pleated blind is a single-layer fabric that works on the inside of the glass, folds like an accordion and is made to measure.</p>"
       },
       {
-       "question": "Can pleated be used on balconies?",
-       "answer": "<p>No. Pleated is an interior product; it gets damaged in wind and rain. For balcony covering, zip blind or glass balcony systems are suitable.</p>"
+       "question": "Is a zip blind resistant to wind and rain?",
+       "answer": "<p>Fabric options that resist wind and rain are available. The resistance values announced by one manufacturer have not been verified by an independent test; for a firm limit, ask for the product’s test certificate.</p>"
       },
       {
-       "question": "Which system cuts heat better?",
-       "answer": "<p>Since zip blind cuts the sun outside the glass, it is technically the most efficient heat control. Pleated stays inside the glass; its cellular fabrics still perform well.</p>"
+       "question": "Can I fit a pleated blind outside a balcony?",
+       "answer": "<p>No. A pleated blind is an indoor product and goes on the inside of the glass. To meet sun and wind outdoors, you need an exterior sunshade such as a zip blind.</p>"
       },
       {
-       "question": "Why is the price difference so much?",
-       "answer": "<p>The zip system requires aluminium casing, side channel profiles, wind-resistant fabric and usually a motor; pleated works with just glass profile and fabric.</p>"
+       "question": "Does a zip blind help with heat insulation?",
+       "answer": "<p>Yes. In summer it keeps unwanted heat from entering, and in winter it reduces the effect of wind, which helps limit heat loss. With a pleated blind, honeycomb fabric can help with insulation.</p>"
+      },
+      {
+       "question": "Can a zip blind be fitted to shaped glass?",
+       "answer": "<p>The track design needs a straight opening; it does not suit triangular, trapezoidal or round surfaces. For these windows a pleated blind is made to measure and follows the shape.</p>"
+      },
+      {
+       "question": "Which is better for a rented home?",
+       "answer": "<p>If you cannot drill, the klemmfix, hook-on and adhesive types of pleated blind come into play. A zip blind is fixed to the facade, so a tenant would need the landlord’s permission.</p>"
       }
      ]
     }
@@ -382,163 +460,194 @@
   "de": {
    "title": "Plissee vs. Zip-Plissee",
    "slug": "plissee-vs-zip-plissee",
-   "summary": "Zip-Plissee ist ein windfestes Außen-/Veranda-System mit Seitenschienen. Plissee ist eine Innenraum-Lösung. Einsatzbereiche unterscheiden sich.",
-   "meta_title": "Plissee vs. Zip-Plissee: innen und außen",
-   "meta_description": "Plissee vs. Zip-Plissee: Einsatzort, Windfestigkeit, Wärmeregulierung und Preis. Balkon oder Raum? Vergleichen Sie beide und wählen Sie richtig.",
+   "summary": "Die Zip-Markise fängt Sonne und Wind vor dem Fenster ab, das Plissee steuert das Licht im Raum. Tabelle mit acht Kriterien, Drei-Fragen-Leitfaden, ehrliches Fazit.",
+   "meta_title": "Plissee vs. Zip-Plissee: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Zip-Plissee: Die Zip-Markise fängt Sonne und Wind vor dem Fenster ab, das Plissee steuert Licht im Raum. Acht Kriterien, drei Fragen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Die Zip-Markise wird außen am Fenster angebracht, das Plissee auf der Innenseite der Scheibe. Beide erfüllen deshalb nicht dieselbe Aufgabe. Beides sind Fensterdekorationen, doch ihre Aufgaben sind getrennt. Zip ist ein Schutz, der vor der Fassade arbeitet: Das Tuch wird in seitlichen Schienen gespannt. Das Plissee steuert drinnen Licht und Einblick. Wer eine Terrasse oder einen Balkon beschatten möchte, kommt auf Zip. Wer vom Raum aus Tageslicht filtern, die Privatsphäre wahren oder eine Formscheibe verdecken will, greift zum Plissee. Die beiden ersetzen einander nicht. Unten steht die Tabelle mit acht Kriterien; die Liste direkt danach beschleunigt die Wahl.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plissee und Zip-Markise im Vergleich nach acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Zip-Plissee"
+      "Zip-Markise",
+      "Vorteil"
      ],
      "rows": [
       [
-       "Einsatzbereich",
-       "Innenraum",
-       "Außenfassade/Balkon"
+       "Anbringung",
+       "Innen, auf der Innenseite der Scheibe",
+       "Außen, vor dem Fenster",
+       "Unentschieden"
       ],
       [
-       "Windfestigkeit",
-       "—",
-       "Seitenkanal, hoch"
+       "Wind und Regen",
+       "Nicht für den Außenbereich ausgelegt",
+       "Stoffe für Wind und Regen verfügbar",
+       "Zip"
       ],
       [
-       "Wärmeabschnittspunkt",
-       "Innenseite Glas",
-       "Außenseite Glas (effizienteste)"
+       "Sommersonne",
+       "Fängt die Hitze erst an der Scheibe ab",
+       "Hält unerwünschte Hitze draußen",
+       "Zip"
+      ],
+      [
+       "Wärmeverlust im Winter",
+       "Wabenstoff kann die Dämmung unterstützen",
+       "Mindert den Wind und hilft so gegen Wärmeverlust",
+       "Unentschieden"
+      ],
+      [
+       "Formscheiben",
+       "Passend für Dreieck, Trapez, Rund und Schrägen",
+       "Die Schienenführung braucht eine gerade Öffnung",
+       "Plissee"
       ],
       [
        "Montage",
-       "Bohren-frei/DIY",
-       "Professionell"
+       "Mit Haken, verschraubt, selbstklebend oder Klemmfix",
+       "Aluminiumkasten und Motor werden an der Fassade befestigt",
+       "Plissee"
       ],
       [
-       "Privatsphäre (von innen)",
-       "Ja",
-       "Teilweise"
+       "Bedienung",
+       "Mit Kette, schnurlos oder motorisiert",
+       "Motorisches System",
+       "Plissee"
       ],
       [
-       "Abdunklung",
-       "Voll mit Blackout",
-       "Screen dunkelt nicht ab"
-      ],
-      [
-       "Preis",
-       "Economy-mittel",
-       "Hoch (Motor+Kassette)"
-      ],
-      [
-       "Motorisierte Option",
-       "Ja",
-       "Standard"
+       "Preisfaktoren",
+       "Maße, Stoff, Bedienungsart",
+       "Maße, Stoff, Motor",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Zip-Plissee Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Innen- und Außen-Trennung"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Zip-Plissee ist ein Außenplissee-System mit hoher Windfestigkeit, bei dem der Stoff durch Einrasten in Seitenkanäle funktioniert. Es wird zum Abdecken von Balkonen, Veranden, Terrassen und Außenfassadenglas verwendet. Motorisierte Versionen sind üblich.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee dagegen ist ein Innere-Sonnenschutz, der auf die Innenseite des Glases montiert wird. Die beiden Produkte arbeiten an unterschiedlichen Fassaden: Eines leitet das Licht von außen, das andere von innen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Warum könnten beide benötigt werden?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Zip-Plissee verhindert die Wärmelast am effizientesten, indem es die Sonne außerhalb des Glases abschneidet. Es bietet jedoch keine Innensteuerung, Privatsphäre und Dekoration. Das Plissee bietet sofortige Innensteuerung, volle Privatsphäre und Abdunklung. In südausgerichteten Häusern bietet die Kombination aus außen Zip + innen Plissee den höchsten Komfort.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Kosten und Installation"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Zip-Plissee erfordert professionelle Montage, Seitenkanalprofile und in der Regel einen Motor. Das teuerste der Innere-Plissees. Das Plissee kann sogar vom Benutzer ohne Bohren installiert werden. Seine Kosten sind deutlich niedriger.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Sofortige Innensteuerung und volle Privatsphäre",
-      "Bohren-frei, kann vom Benutzer installiert werden",
-      "Viel niedrigere Kosten",
-      "Volle Dunkelheit mit Blackout",
-      "Passt an jedes Glas einschließlich Formfenster"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Zip-Plissee Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Entscheiden Sie zuerst, wohin der Behang kommt. Drei Fragen klären das in wenigen Minuten. Keine davon verlangt Fachwissen. Ein kurzer Blick auf das Fenster genügt. Mit drei Antworten ist die Auswahl schon kleiner. Beantworten Sie die Fragen der Reihe nach; die erste Antwort entscheidet oft schon alles. Außenseite und Rauminneres erfordern weder dasselbe Material noch dieselbe Maßaufteilung. Notieren Sie die Antworten auf Papier und halten Sie sie griffbereit. Entscheiden mehrere Personen im Haushalt mit, teilen Sie die Liste, dann wird die Diskussion kürzer. Die Kriterien der Tabelle weisen die Richtung, die Einbausituation schließt die Entscheidung ab. Jede Frage <u>baut auf der vorigen auf</u>, ändern Sie die Reihenfolge also nicht.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Schneidet die Sonne außerhalb des Glases ab — effizienteste Wärmesteuerung",
-      "Windfestigkeit (Seitenkanal-Verriegelungssystem)",
-      "Balkon-/Veranden-/Terrassenabdeckungsfunktion",
-      "Motorisierte Automatisierung als Standard"
+      "<strong>Soll der Behang außen am Fenster hängen?</strong> Wenn ja, kommt die Zip-Markise infrage; wenn nein, reicht ein Plissee.",
+      "<strong>Möchten Sie drinnen das Licht steuern?</strong> Dann wählen Sie das Plissee; Zip ist dafür nicht gebaut.",
+      "<strong>Hat die Scheibe eine besondere Form?</strong> Ist die Form unregelmäßig oder dürfen Sie nicht bohren, lautet die Antwort Plissee; Modelle mit Haken und Klemmfix lassen sich ohne Bohren anbringen."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Außenabdeckung benötigen"
+     "text": "Außen und innen: zwei verschiedene Aufgaben"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Zip-Plissee wählen Sie, wenn…</strong> Für Balkon-/Veranden-/Terrassenabdeckung und Außen-Sonnensteuerung ist Zip die Lösung.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Innensteuerung benötigen"
+     "text": "<p>Die Zip-Markise ist ein Außensonnenschutz, dessen Hauptteile ein Aluminiumkasten, ein Motor und technisches Textilgewebe sind. Die beiden Tuchkanten werden in seitlichen Führungen gespannt; der Name kommt vom Reißverschlussprinzip. Diese Führungen halten das Tuch an den Seiten fest. Es gibt Ausführungen, die Wind und Regen standhalten können. Ein Hersteller nennt bestimmte Festigkeitswerte, doch sie sind nicht durch einen unabhängigen Test belegt. Diese Seite wiederholt diese Zahlen nicht. Wer vor einer Terrasse, außen am Balkon oder an einer Glasfläche Schutz sucht, findet in Zip eine echte Lösung. Das Plissee übernimmt diese Aufgabe nicht. Weil das System an der Außenseite montiert wird, bestimmt die Witterung die Wahl.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Für Innenprivatsphäre, Abdunklung und Formfenster ist Plissee die Antwort.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie starke Sonneneinstrahlung haben"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Südausgerichtete Häuser profitieren am meisten von der Kombination aus Zip außen + Plissee innen.</p>"
+     "text": "<p>Das Plissee arbeitet auf der Innenseite derselben Scheibe. Der einlagige Stoff faltet sich wie eine Ziehharmonika und sammelt sich beim Öffnen auf engem Raum. Bei der Bedienung von oben und unten lässt es sich von oben wie von unten öffnen. Der untere Teil bleibt geschlossen, während der obere Tageslicht einlässt. Transparente Stoffe mildern das Licht, Sonnenschutzstoffe nehmen die Blendung, Blackout hält das Licht weitgehend ab. Die Waben des Wabenstoffs können Wärme- und Schalldämmung unterstützen. Als Bedienung stehen Kette, schnurloses System oder Motor zur Wahl. Alle diese Merkmale zielen auf Komfort im Raum. Die Hitze von draußen schon vor der Scheibe abzufangen, ist die Aufgabe eines anderen Produkts.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Die Hitzefrage"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das Zip-Plissee ist für Außen, das Plissee für Innen — sie sind keine direkten Konkurrenten. Für Innere-Plissee-Bedürfnisse Plissee; für Balkon-/Außenabdeckung Zip.</p>"
+     "text": "<p>Das Produkt, das die Temperatur von außen beeinflusst, ist die Zip-Markise. Im Sommer wird unerwünschte Hitze aufgehalten, bevor sie eindringt. Im Winter mindert sie die Wirkung des Windes und trägt so dazu bei, den Wärmeverlust zu begrenzen. Das Plissee trifft die Hitze erst an der Scheibe. Bis dahin hat sich das Glas schon erwärmt. Wabenstoff kann die Dämmung unterstützen, senkt die eintreffende Last aber nicht auf null. Bei einer Westlage mit Nachmittagssonne wirkt Zip wirksamer. Der eigentliche Unterschied liegt darin, auf welcher Seite der Scheibe der Behang hängt. Diese Einschätzung beruht auf allgemeiner Logik; einen unabhängigen Vergleich, der beide Produkte nebeneinander misst, gibt es nicht.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Kasten und zwei seitliche Führungen sind die Teile einer Zip-Anlage. Sie werden am Baukörper befestigt; Maß- und Montagedetails erhalten Sie vom Anbieter des Produkts. Beim Plissee sieht es anders aus. Am Kippfenster funktioniert die Hakenvariante, und sie lässt sich leicht abnehmen und wieder einhängen. Das verschraubte Modell passt auf PVC-Rahmen und nicht zu öffnende Glasflächen am Balkon. Es gibt auch eine selbstklebende Ausführung. Schnurlose Klemmfix-Systeme mit Federspannung werden ohne Bohren in den Flügel angebracht. Sie messen von innen; jeder zu öffnende Flügel erhält eigene Breiten- und Höhenangaben. In einer Mietwohnung zählt eine Lösung ohne Bohrlöcher. Die Maße geben Sie bei der Bestellung selbst ein; die Anleitung auf der Website hilft dabei. In unseren Servicegebieten ist der Aufmaß-Termin kostenlos.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pflege und Reinigung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Pflege eines Plissees beschränkt sich aufs Abwischen. Ein leicht angefeuchteter Schwamm genügt, ob das Plissee geöffnet oder geschlossen ist. Scharfe Reiniger können den Stoff beschädigen, gehen Sie also behutsam vor. Die Zip-Markise hängt im Freien und ist Staub und Regen ausgesetzt. Die Reinigungsschritte beschreibt diese Seite nicht, denn das Vorgehen hängt von Stoff und Hersteller ab. Fordern Sie beim Anbieter eine schriftliche Pflegeanleitung an. Drinnen lässt sich das Plissee mit einem alltäglichen Abwischen frisch halten. Gibt der Verkäufer diese Auskunft nicht, ist es klug, den Kauf zu verschieben. Daten, die den Pflegeaufwand beider Modelle vergleichen, liegen nicht vor.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Arbeitet auf der Innenseite der Scheibe und ist vor der Witterung geschützt.",
+      "Öffnet sich von unten und von oben, sodass nur der benötigte Teil freigegeben wird.",
+      "Maßanfertigung für unregelmäßige Scheiben wie Dreieck, Trapez, Kreis und Schräge.",
+      "Klemmfix, Haken und Klebevarianten sitzen ohne Bohren am Flügel.",
+      "Mit einmal Abwischen wieder sauber."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile der Zip-Markise"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hält im Sommer unerwünschte Hitze fern, bevor sie eindringt.",
+      "Mindert im Winter die Wirkung des Windes und hilft so gegen Wärmeverlust.",
+      "Es gibt Stoffe, die Wind und Regen standhalten.",
+      "Hält das gespannte Tuch in seitlichen Führungen und bleibt an der Fassade ordentlich."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist die Zip-Markise die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>An manchen Orten ist Zip der einzig sinnvolle Weg. Bei einer Terrasse, einer großen Glasfläche oder einem ungeschützten Balkon möchten Sie die Hitze vielleicht abhalten, bevor sie den Raum erreicht. Das Plissee greift hier nicht ein. Wo die Hitzelast hoch ist und außen montiert werden kann, macht Zip den Unterschied. Der motorische Betrieb ist für manche Nutzer zudem ein Komfort. Suchen Sie kein Produkt für draußen, können Sie diesen Abschnitt überspringen. Geht es um einen Behang für die Außenseite, ist <em>Zip die richtige Wahl</em>; das Plissee erfüllt ein anderes Bedürfnis. Beim Preis wirken Maße und Materialart auf beide Produkte gleich.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei der Auswahl wiederholen sich drei Fehler. Der erste: die Zip-Markise für einen Innenbehang zu halten; sie ist ein System für draußen. Der zweite: ein Plissee außen anbringen zu wollen. Das Plissee ist für die Innenseite ausgelegt. Der dritte: die Wind- und Hitzeaussage eines einzelnen Herstellers für einen unabhängigen Test zu halten. Lassen Sie sich die Zahlen nicht mit einer Broschüre, sondern mit einem amtlichen Messbericht bestätigen. Beim Plissee passiert oft ein Messfehler: Nehmen Sie das Innenmaß für jeden Flügel einzeln. Ein Muster zeigt Ihnen die Farbe in Ihrem Raum und verlangt keine Bestellung. Allen drei Fehlern ist gemeinsam, dass man ohne Belege handelt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Denken Sie bei einem Innenraum an ein Plissee, ist jetzt das Ansehen dran. Im Katalog stehen Lichtvarianten und Farben nebeneinander. Die Farbe beurteilen Sie am Muster, im Licht Ihres Raums. Ein Aufmaß-Termin verringert die Abweichung; für Adressen im Servicegebiet ist das Aufmaß kostenlos. Möchten Sie eine andere Lösung abwägen, werfen Sie einen Blick auf die <a href=\"/de/vergleiche/\">Seite mit den Vergleichen</a>. Suchen Sie Zip für draußen, gehen Sie weiter in dem Wissen, dass das Plissee diese Aufgabe nicht erfüllt. Die drei Schritte ergänzen sich. Die Struktur klärt sich im Katalog, der Farbton am Muster, das Maß beim Termin. Jede Stufe verringert die Abweichung der nächsten. Für ein Muster ist kein Kauf nötig. Die Messanleitung finden Sie auf der Website.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Vereinbaren Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +658,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Kann Zip-Plissee drinnen installiert werden?",
-       "answer": "<p>Technisch kann es installiert werden, aber sein Zweck ist die Außenfassade; Seitenkanalprofile wirken innen sperrig. Für Innenraum sind Plissee oder Rollo die richtige Wahl.</p>"
+       "question": "Was ist der Hauptunterschied zwischen Zip-Markise und Plissee?",
+       "answer": "<p>Die Zip-Markise ist ein Außensonnenschutz, der vor dem Fenster angebracht wird; ihr Tuch wird in seitlichen Führungen gespannt. Das Plissee ist ein einlagiger Stoff, der auf der Innenseite der Scheibe arbeitet, sich wie eine Ziehharmonika faltet und nach Maß gefertigt wird.</p>"
       },
       {
-       "question": "Kann das Plissee auf Balkonen verwendet werden?",
-       "answer": "<p>Nein. Das Plissee ist ein Innenprodukt; es wird bei Wind und Regen beschädigt. Für Balkonabdeckung sind Zip-Plissee oder Glasbalkon-Systeme geeignet.</p>"
+       "question": "Ist eine Zip-Markise wind- und regenfest?",
+       "answer": "<p>Es gibt Stoffe, die Wind und Regen standhalten. Die von einem Hersteller genannten Festigkeitswerte sind nicht durch einen unabhängigen Test bestätigt; für eine verbindliche Grenze verlangen Sie das Prüfzeugnis des Produkts.</p>"
       },
       {
-       "question": "Welches System schneidet mehr Wärme ab?",
-       "answer": "<p>Da das Zip-Plissee die Sonne außerhalb des Glases abschneidet, ist es technisch die effizienteste Wärmesteuerung. Das Plissee bleibt im Inneren des Glases; seine Zellstoffe.performen dennoch gut.</p>"
+       "question": "Kann ich ein Plissee außen am Balkon anbringen?",
+       "answer": "<p>Nein. Ein Plissee ist ein Innenprodukt und wird auf der Innenseite der Scheibe montiert. Um draußen Sonne und Wind abzufangen, braucht es einen Außensonnenschutz wie die Zip-Markise.</p>"
       },
       {
-       "question": "Warum ist der Preisunterschied so groß?",
-       "answer": "<p>Das Zip-System erfordert Aluminiumgehäuse, Seitenkanalprofile, windfesten Stoff und in der Regel einen Motor; das Plissee funktioniert mit nur Glasprofil und Stoff.</p>"
+       "question": "Hilft eine Zip-Markise bei der Wärmedämmung?",
+       "answer": "<p>Ja. Im Sommer hält sie unerwünschte Hitze draußen, im Winter mindert sie die Wirkung des Windes und hilft so gegen Wärmeverlust. Beim Plissee kann Wabenstoff die Dämmung unterstützen.</p>"
+      },
+      {
+       "question": "Lässt sich eine Zip-Markise an einer Formscheibe anbringen?",
+       "answer": "<p>Die Schienenführung braucht eine gerade Öffnung; für dreieckige, trapezförmige oder runde Flächen ist sie nicht geeignet. Für solche Scheiben wird das Plissee nach Maß gefertigt und folgt der Form.</p>"
+      },
+      {
+       "question": "Was passt besser in eine Mietwohnung?",
+       "answer": "<p>Wenn Sie nicht bohren dürfen, kommen beim Plissee die Klemmfix-, Haken- und Klebevarianten ins Spiel. Die Zip-Markise wird an der Fassade befestigt; als Mieter brauchen Sie dafür die Erlaubnis des Vermieters.</p>"
       }
      ]
     }
@@ -571,163 +688,194 @@
   "fr": {
    "title": "Store plissé vs Store zip",
    "slug": "store-plisse-vs-store-zip",
-   "summary": "Le store zip est un système extérieur/véranda résistant au vent avec canaux latéraux. Le store plissé est une solution intérieure. Les zones d'usage diffèrent.",
-   "meta_title": "Store plissé vs Store zip : intérieur et extérieur",
-   "meta_description": "Store plissé vs Store zip : lieu d’usage, résistance au vent, contrôle thermique et prix. Balcon ou pièce ? Comparez les deux et faites le bon choix.",
+   "summary": "Le store zip affronte soleil et vent à l’extérieur de la fenêtre, le store plissé gère la lumière dans la pièce. Huit critères, trois questions, un verdict honnête.",
+   "meta_title": "Store plissé vs Store zip: différences et choix",
+   "meta_description": "Store plissé vs Store zip: le zip affronte soleil et vent dehors, le plissé gère la lumière dans la pièce. Huit critères, trois questions, verdict honnête.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le store zip se fixe à l’extérieur de la fenêtre, le store plissé sur la face intérieure de la vitre. Les deux ne remplissent donc pas la même fonction. Ce sont deux protections de fenêtre, mais leurs missions diffèrent. Le zip est une protection qui travaille devant la façade : la toile est tendue dans des coulisses latérales. Le plissé gère la lumière et les regards à l’intérieur. Pour ombrager une terrasse ou un balcon, on parle de zip. Pour filtrer la lumière du jour depuis la pièce, préserver l’intimité ou couvrir une vitre de forme, le plissé s’impose. Les deux ne se remplacent pas. Le tableau de huit critères suit ; la liste juste après accélère le choix.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du store zip sur huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store zip"
+      "Store zip",
+      "Avantage"
      ],
      "rows": [
       [
-       "Zone d'application",
-       "Intérieur",
-       "Façade extérieure/balcon"
+       "Emplacement",
+       "Intérieur, face intérieure de la vitre",
+       "Extérieur, à l’extérieur de la fenêtre",
+       "Égalité"
       ],
       [
-       "Résistance au vent",
-       "—",
-       "Canal latéral, élevé"
+       "Vent et pluie",
+       "Non conçu pour l’extérieur",
+       "Toiles adaptées au vent et à la pluie disponibles",
+       "Zip"
       ],
       [
-       "Point de coupure de chaleur",
-       "Face intérieure vitre",
-       "Face extérieure vitre (le plus efficace)"
+       "Soleil d’été",
+       "Arrête la chaleur au niveau de la vitre",
+       "Bloque la chaleur indésirable avant son entrée",
+       "Zip"
       ],
       [
-       "Montage",
-       "Sans perçage/DIY",
-       "Professionnel"
+       "Déperdition en hiver",
+       "La toile nid d’abeille peut aider l’isolation",
+       "Réduit le vent et contribue ainsi à limiter les pertes de chaleur",
+       "Égalité"
       ],
       [
-       "Vie privée (de l'intérieur)",
-       "Oui",
-       "Partiellement"
+       "Vitres de forme",
+       "Convient aux triangles, trapèzes, formes rondes et pentes",
+       "Les coulisses exigent une ouverture droite",
+       "Plissé"
       ],
       [
-       "Occultation",
-       "Complet avec occultant",
-       "Le screen n'occulte pas"
+       "Pose",
+       "À crochets, vissée, adhésive ou klemmfix",
+       "Coffre en aluminium et moteur fixés à la façade",
+       "Plissé"
       ],
       [
-       "Prix",
-       "Économie-milieu",
-       "Élevé (moteur+caisson)"
+       "Commande",
+       "À chaînette, sans cordon ou motorisée",
+       "Système motorisé",
+       "Plissé"
       ],
       [
-       "Option motorisée",
-       "Oui",
-       "Standard"
+       "Ce qui fait le prix",
+       "Dimensions, toile, type de commande",
+       "Dimensions, toile, moteur",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store zip"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Division intérieur et extérieur"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store zip est un système de store extérieur avec une haute résistance au vent où le tissu fonctionne en se verrouillant dans des canaux latéraux. Il est utilisé pour couvrir balcons, vérandas, terrasses et vitrages de façade extérieure. Les versions motorisées sont courantes.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé, en revanche, est un pare-soleil intérieur monté sur la face intérieure de la vitre. Les deux produits travaillent sur des façades différentes : l'un dirige la lumière de l'extérieur, l'autre de l'intérieur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Pourquoi les deux pourraient-ils être nécessaires ?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store zip prévient la charge thermique le plus efficacement en coupant le soleil à l'extérieur de la vitre. Cependant, il ne fournit pas de contrôle intérieur, vie privée et décoration. Le store plissé fournit un contrôle intérieur instantané, vie privée complète et occultation. Dans les maisons orientées sud, la combinaison zip extérieur + plissé intérieur fournit le plus haut confort.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Coût et installation"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store zip nécessite un montage professionnel, des profils de canal latéral et généralement un moteur. Le plus cher des stores intérieurs. Le store plissé peut être installé même par l'utilisateur sans perçage. Son coût est significativement inférieur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Contrôle intérieur instantané et vie privée complète",
-      "Sans perçage, peut être installé par l'utilisateur",
-      "Coût beaucoup plus bas",
-      "Obscurité complète avec occultant",
-      "S'adapte à toutes vitrages y compris fenêtres à forme"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store zip"
+     "text": "Le choix en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Décidez d’abord où ira le store. Trois questions règlent cela en quelques minutes. Aucune ne demande de connaissance technique. Un coup d’œil à la fenêtre suffit. Avec trois réponses, les options sont déjà réduites. Répondez dans l’ordre ; la première réponse suffit souvent. La face extérieure et l’intérieur de la pièce n’exigent ni le même matériau ni la même répartition des dimensions. Notez vos réponses sur papier et gardez-les à portée de main. Si plusieurs personnes du foyer décident, partagez la liste : la discussion sera plus courte. Les critères du tableau montrent la direction, la configuration des lieux achève la décision. Chaque question <u>prolonge la précédente</u>, ne changez donc pas l’ordre.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Coupe le soleil à l'extérieur de la vitre — contrôle thermique le plus efficace",
-      "Résistance au vent (système de verrouillage canal latéral)",
-      "Fonction de couverture balcon/véranda/terrasse",
-      "Automatisation motorisée standard"
+      "<strong>Le store sera-t-il à l’extérieur de la fenêtre ?</strong> Si oui, le store zip entre en jeu ; sinon, un store plissé suffit.",
+      "<strong>Voulez-vous gérer la lumière dans la pièce ?</strong> Alors choisissez le plissé ; le zip n’est pas fait pour cela.",
+      "<strong>La vitre est-elle de forme particulière ?</strong> Si la forme est irrégulière ou si vous ne pouvez pas percer, la réponse est le plissé ; les modèles à crochets et klemmfix se posent sans perçage."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez besoin de couverture extérieure"
+     "text": "Dehors et dedans : deux missions distinctes"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store zip : à choisir si…</strong> Pour couverture balcon/véranda/terrasse et contrôle solaire extérieur, le zip est la solution.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez besoin de contrôle intérieur"
+     "text": "<p>Le store zip est une protection solaire extérieure dont les pièces principales sont un coffre en aluminium, un moteur et une toile textile technique. Les deux bords de la toile sont tendus dans des coulisses latérales ; le nom vient du principe de la fermeture à glissière. Ces coulisses maintiennent la toile sur les côtés. Il existe des versions capables de résister au vent et à la pluie. Un fabricant annonce des valeurs de résistance précises, mais aucun test indépendant ne les a validées. Cette page ne reprend pas ces chiffres. Pour qui cherche une protection devant une terrasse, à l’extérieur d’un balcon ou sur une surface vitrée, le zip est une vraie solution. Le plissé ne remplit pas cette mission. Comme il s’agit d’un système posé en face extérieure, la météo guide le choix.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Pour vie privée intérieure, occultation et fenêtres à forme, le plissé est la réponse.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez une forte exposition solaire"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Les maisons orientées sud bénéficient le plus de la combinaison zip extérieur + plissé intérieur.</p>"
+     "text": "<p>Le store plissé travaille sur la face intérieure de cette même vitre. La toile à une couche se replie en accordéon et se range sur un espace étroit lorsqu’on la remonte. Avec la commande haut-bas, il s’ouvre par le haut comme par le bas. La partie basse reste fermée pendant que la partie haute laisse entrer la lumière du jour. Le voile adoucit la lumière, la toile solaire coupe l’éblouissement, l’occultant la bloque en grande partie. Les alvéoles de la toile nid d’abeille peuvent soutenir l’isolation thermique et phonique. Chaînette, système sans cordon ou moteur au choix. Toutes ces caractéristiques visent le confort à l’intérieur. Arrêter la chaleur du dehors avant la vitre relève d’un autre produit.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "La question de la chaleur"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store zip est pour l'extérieur, le plissé est pour l'intérieur — ce ne sont pas des rivaux directs. Pour besoins de store intérieur, plissé ; pour couverture balcon/extérieur, zip.</p>"
+     "text": "<p>Le produit qui agit sur la température depuis l’extérieur est le store zip. En été, la chaleur indésirable est arrêtée avant d’entrer. En hiver, il réduit l’effet du vent, ce qui contribue à limiter les pertes de chaleur. Le store plissé rencontre la chaleur au niveau de la vitre. À ce moment, le verre est déjà chaud. La toile nid d’abeille peut aider l’isolation, mais elle ne ramène pas la charge entrante à zéro. Sur une fenêtre orientée à l’ouest, qui reçoit le soleil de l’après-midi, le zip semble plus efficace. La vraie différence tient au côté de la vitre où se trouve le store. Ce jugement repose sur un raisonnement général ; aucune comparaison indépendante ne mesure les deux produits côte à côte.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un coffre et deux coulisses latérales composent un store zip. Ces pièces se fixent à la structure ; les détails de mesure et de pose se demandent à l’entreprise qui vend le produit. Pour le plissé, le tableau est différent. Sur une fenêtre ouvrante, le modèle à crochets convient et se démonte et se remet facilement. Le modèle vissé va sur les cadres PVC et sur les vitrages de balcon fixes. Il existe aussi une version adhésive. Les systèmes klemmfix sans cordon, à ressort, se posent sans percer le battant. Vous mesurez par l’intérieur ; chaque battant ouvrant reçoit sa propre largeur et sa propre hauteur. En location, une solution sans trou compte beaucoup. Vous saisissez les dimensions vous-même à la commande ; le guide du site vous accompagne. Dans nos zones d’intervention, la visite de relevé est gratuite.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Entretien et nettoyage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’entretien d’un store plissé se résume à un coup d’éponge. Une éponge légèrement humide suffit, que le store soit replié ou descendu. Les produits agressifs peuvent abîmer la toile, allez-y donc doucement. Le store zip reste à l’air libre, exposé à la poussière et à la pluie. Cette page ne détaille pas les étapes de nettoyage, car la méthode varie selon la toile et le fabricant. Demandez au vendeur des consignes d’entretien écrites. À l’intérieur, un simple essuyage quotidien garde le store en bon état. Si le vendeur ne communique pas ces informations, mieux vaut reporter l’achat. Aucune donnée ne compare la fréquence d’entretien des deux modèles.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et inconvénients"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les atouts du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Travaille sur la face intérieure de la vitre, à l’abri des intempéries.",
+      "S’ouvre par le bas comme par le haut : seule la partie utile est dégagée.",
+      "Fabriqué sur mesure pour les vitres irrégulières : triangles, trapèzes, ronds et pentes.",
+      "Les modèles klemmfix, à crochets et adhésifs se posent sur le battant sans perçage.",
+      "Se remet en état d’un coup d’éponge."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les atouts du store zip"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Bloque en été la chaleur indésirable avant son entrée.",
+      "Réduit en hiver l’effet du vent, ce qui contribue à limiter les pertes de chaleur.",
+      "Des toiles résistant au vent et à la pluie existent.",
+      "Maintient la toile tendue dans les coulisses latérales et reste net sur la façade."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le store zip est-il plus pertinent ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>À certains endroits, le zip est la seule voie raisonnable. Avec une terrasse, une grande surface vitrée ou un balcon sans protection, vous voudrez peut-être bloquer la chaleur avant qu’elle n’atteigne la pièce. Le plissé n’intervient pas ici. Là où la charge thermique est forte et où la pose en extérieur est possible, le zip fait la différence. Son fonctionnement motorisé est aussi un confort pour certains. Si vous ne cherchez pas un produit à poser dehors, vous pouvez passer cette partie. Si ce que vous voulez est un store de façade, <em>le zip est le bon choix</em> ; le plissé répond à un autre besoin. Côté prix, les dimensions et le type de matériau pèsent de la même façon sur les deux produits.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Trois faux pas reviennent au moment du choix. Le premier : prendre le store zip pour un store d’intérieur ; c’est une structure d’extérieur. Le deuxième : envisager de poser un store plissé dehors. Le plissé est conçu pour la face intérieure. Le troisième : tenir l’affirmation d’un seul fabricant sur le vent et la chaleur pour un test indépendant. Faites confirmer les chiffres par un rapport de mesure officiel, pas par une brochure. Avec le plissé, l’erreur de mesure est fréquente : prenez la cote intérieure séparément pour chaque battant. Un échantillon vous montre la couleur dans votre pièce, sans exiger de commande. Ce que les trois erreurs ont en commun : agir sans justificatif.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vous pensez à un store plissé pour l’intérieur, il est temps de le voir. Dans le catalogue, les variantes de lumière et les coloris se côtoient. La couleur se juge sur l’échantillon, dans la lumière de votre pièce. Une visite de mesure réduit la marge d’erreur ; pour les adresses situées dans notre zone d’intervention, la visite est gratuite. Pour comparer une autre solution, consultez la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. Si vous cherchez un zip pour l’extérieur, avancez en sachant que le plissé ne remplit pas cette mission. Les trois étapes se complètent. La texture se précise dans le catalogue, la teinte sur l’échantillon, les dimensions lors du rendez-vous. Chaque étape réduit l’écart de la suivante. Aucun achat n’est exigé pour demander un échantillon. Le guide de mesure figure sur le site.</p><ol><li>Parcourez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +886,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Le store zip peut-il être installé à l'intérieur ?",
-       "answer": "<p>Techniquement il peut être installé mais son but est la façade extérieure ; les profils de canal latéral semblent encombrants à l'intérieur. Pour l'intérieur, le plissé ou le store enrouleur est le bon choix.</p>"
+       "question": "Quelle est la différence essentielle entre un store zip et un store plissé ?",
+       "answer": "<p>Le store zip est une protection solaire extérieure posée à l’extérieur de la fenêtre ; sa toile est tendue dans des coulisses latérales. Le store plissé est une toile à une couche qui travaille sur la face intérieure de la vitre, se replie en accordéon et se fabrique sur mesure.</p>"
       },
       {
-       "question": "Le plissé peut-il être utilisé sur les balcons ?",
-       "answer": "<p>Non. Le plissé est un produit intérieur ; il est endommagé par le vent et la pluie. Pour la couverture de balcon, le store zip ou les systèmes de balcon vitré sont appropriés.</p>"
+       "question": "Le store zip résiste-t-il au vent et à la pluie ?",
+       "answer": "<p>Des toiles résistant au vent et à la pluie existent. Les valeurs annoncées par un fabricant n’ont pas été confirmées par un test indépendant ; pour une limite ferme, demandez le certificat d’essai du produit.</p>"
       },
       {
-       "question": "Quel système coupe le mieux la chaleur ?",
-       "answer": "<p>Comme le store zip coupe le soleil à l'extérieur de la vitre, c'est techniquement le contrôle thermique le plus efficace. Le plissé reste à l'intérieur de la vitre ; ses tissus cellulaires performent encore bien.</p>"
+       "question": "Puis-je poser un store plissé à l’extérieur d’un balcon ?",
+       "answer": "<p>Non. Le store plissé est un produit d’intérieur et se pose sur la face intérieure de la vitre. Pour affronter le soleil et le vent dehors, il faut une protection solaire extérieure comme le store zip.</p>"
       },
       {
-       "question": "Pourquoi la différence de prix est-elle si grande ?",
-       "answer": "<p>Le système zip nécessite un boîtier aluminium, des profils de canal latéral, un tissu résistant au vent et généralement un moteur ; le plissé fonctionne avec seulement profil de vitre et tissu.</p>"
+       "question": "Le store zip aide-t-il l’isolation thermique ?",
+       "answer": "<p>Oui. En été, il empêche la chaleur indésirable d’entrer ; en hiver, il réduit l’effet du vent et contribue à limiter les pertes de chaleur. Avec le plissé, la toile nid d’abeille peut aider l’isolation.</p>"
+      },
+      {
+       "question": "Peut-on poser un store zip sur une vitre de forme ?",
+       "answer": "<p>Les coulisses exigent une ouverture droite ; le zip ne convient pas aux surfaces triangulaires, trapézoïdales ou rondes. Pour ces vitres, le store plissé est fabriqué sur mesure et épouse la forme.</p>"
+      },
+      {
+       "question": "Lequel convient le mieux en location ?",
+       "answer": "<p>Si vous ne pouvez pas percer, les versions klemmfix, à crochets et adhésives du store plissé sont adaptées. Le store zip se fixe à la façade ; en tant que locataire, vous aurez besoin de l’accord du propriétaire.</p>"
       }
      ]
     }
@@ -760,163 +916,194 @@
   "nl": {
    "title": "Plisségordijn vs. Zip-plissé",
    "slug": "plissegordijn-vs-zip-plisse",
-   "summary": "Zip-plissé is een windbestendig buiten-/veranda-systeem met zijkanalen. Plissé is een binnenoplossing. Gebruiksgebieden verschillen.",
-   "meta_title": "Plisségordijn vs. Zip-plissé: binnen en buiten",
-   "meta_description": "Plisségordijn vs. Zip-plissé: gebruikslocatie, windbestendigheid, warmtecontrole en prijs. Balkon of kamer? Vergelijk beide en maak de juiste keuze.",
+   "summary": "Een zip-screen vangt zon en wind buiten het raam op, een plisségordijn regelt het licht in de kamer. Acht criteria, drie vragen en een eerlijk oordeel.",
+   "meta_title": "Plisségordijn vs. Zip-plissé: verschillen en keuze",
+   "meta_description": "Plisségordijn vs. Zip-plissé: zon en wind buiten het raam opvangen of het licht binnen regelen. Acht criteria, drie vragen en een eerlijk oordeel.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Een zip-screen komt aan de buitenkant van het raam, een plisségordijn aan de binnenkant van het glas. De twee doen dus niet hetzelfde werk. Beide zijn raambekleding, maar hun taken verschillen. Zip is een bescherming die voor de gevel werkt: het doek wordt in zijgeleiders strak gehouden. Plissé regelt binnen licht en inkijk. Wilt u een terras of balkon beschaduwen, dan komt zip ter sprake. Wilt u van binnenuit daglicht filteren, privacy bewaren of vormglas bedekken, dan komt plissé naar voren. De twee vervangen elkaar niet. De tabel met acht criteria staat hieronder; de lijst direct daarna versnelt de keuze.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plisségordijn en zip-screen vergeleken op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Zip-plissé"
+      "Zip-screen",
+      "Voordeel"
      ],
      "rows": [
       [
-       "Toepassingsgebied",
-       "Binnen",
-       "Buitenfacade/balkon"
+       "Plaatsing",
+       "Binnen, aan de binnenkant van het glas",
+       "Buiten, aan de buitenkant van het raam",
+       "Gelijkspel"
       ],
       [
-       "Windbestendigheid",
-       "—",
-       "Zijkanaal, hoog"
+       "Wind en regen",
+       "Niet ontworpen voor buiten",
+       "Stoffen voor wind en regen beschikbaar",
+       "Zip"
       ],
       [
-       "Warmte-afsnijdingspunt",
-       "Binnen glas",
-       "Buiten glas (meest efficiënt)"
+       "Zomerzon",
+       "Vangt de warmte pas op bij het glas",
+       "Houdt ongewenste warmte tegen voordat die binnenkomt",
+       "Zip"
+      ],
+      [
+       "Warmteverlies in de winter",
+       "Honingraatstof kan de isolatie ondersteunen",
+       "Vermindert de wind en helpt zo warmteverlies te beperken",
+       "Gelijkspel"
+      ],
+      [
+       "Vormglas",
+       "Geschikt voor driehoek, trapezium, rond en schuin glas",
+       "De geleiders vragen een rechte opening",
+       "Plissé"
       ],
       [
        "Montage",
-       "Boor-vrij/DIY",
-       "Professioneel"
+       "Met haken, geschroefd, zelfklevend of klemmfix",
+       "Aluminium kast en motor worden aan de gevel bevestigd",
+       "Plissé"
       ],
       [
-       "Privacy (van binnen)",
-       "Ja",
-       "Gedeeltelijk"
+       "Bediening",
+       "Met ketting, zonder koord of gemotoriseerd",
+       "Gemotoriseerd systeem",
+       "Plissé"
       ],
       [
-       "Blackout",
-       "Volledig met blackout",
-       "Screen blackout niet"
-      ],
-      [
-       "Prijs",
-       "Economy-midden",
-       "Hoog (motor+koker)"
-      ],
-      [
-       "Gemotoriseerde optie",
-       "Ja",
-       "Standaard"
+       "Wat de prijs bepaalt",
+       "Maat, stof, bedieningstype",
+       "Maat, stof, motor",
+       "Gelijkspel"
       ]
-     ],
-     "caption": "Plissé vs Zip-plissé vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Binnen- en buitenverdeling"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het zip-plissé is een buiten-gordijnsysteem met hoge windbestendigheid waar de stof werkt door in zijkanalen te vergrendelen. Het wordt gebruikt om balkons, veranda's, terrassen en buitenfacadeglas te bedekken. Gemotoriseerde versies zijn gebruikelijk.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het plissé-gordijn daarentegen is een binnen-zonwering gemonteerd op de binnenkant van het glas. De twee producten werken op verschillende facades: één stuurt licht van buitenaf, de andere van binnenaf.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Waarom kunnen beide nodig zijn?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het zip-plissé voorkomt de warmtebelasting het efficiëntst door de zon buiten het glas af te snijden. Echter biedt het geen binnencontrole, privacy en decoratie. Het plissé-gordijn biedt onmiddellijke binnencontrole, volledige privacy en blackout. In zuid-georiënteerde huizen biedt de combinatie van buiten zip + binnen plissé het hoogste comfort.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Kosten en installatie"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het zip-plissé vereist professionele montage, zijkanaalprofielen en meestal een motor. Het duurste van de binnenplissé's. Het plissé-gordijn kan zelfs door de gebruiker zonder boren worden geïnstalleerd. De kosten zijn significant lager.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Onmiddellijke binnencontrole en volledige privacy",
-      "Boor-vrij, kan door gebruiker worden geïnstalleerd",
-      "Veel lagere kosten",
-      "Volledige duisternis met blackout",
-      "Past op elk glas inclusief vormramen"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Zip-plissé voordelen"
+     "text": "Kiezen in drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bepaal eerst waar het gordijn komt. Drie vragen regelen dat in een paar minuten. Geen enkele vraagt technische kennis. Een korte blik op het raam is genoeg. Met drie antwoorden zijn de opties al beperkt. Beantwoord ze op volgorde; het eerste antwoord beslist vaak al. De buitenkant en het interieur van de kamer vragen niet om hetzelfde materiaal of dezelfde maatindeling. Schrijf uw antwoorden op papier en houd ze bij de hand. Beslissen meer mensen in huis mee, deel dan de lijst; dan wordt het gesprek korter. De criteria in de tabel wijzen de richting, de situatie ter plekke maakt de keuze af. Elke vraag <u>bouwt voort op de vorige</u>, dus verander de volgorde niet.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Sneed de zon buiten het glas af — meest efficiënte warmteregeling",
-      "Windbestendigheid (zijkanaal-vergrendelingssysteem)",
-      "Balkon-/veranda-/terras-bekledingsfunctie",
-      "Gemotoriseerde automatisering als standaard"
+      "<strong>Komt het gordijn buiten het raam?</strong> Zo ja, dan komt een zip-screen in beeld; zo nee, dan volstaat plissé.",
+      "<strong>Wilt u binnen het licht regelen?</strong> Kies dan plissé; zip is daar niet voor gemaakt.",
+      "<strong>Heeft het glas een bijzondere vorm?</strong> Is de vorm onregelmatig of mag u niet boren, dan is het antwoord plissé; modellen met haken en klemmfix gaan zonder boren op."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u buitenbedekking nodig heeft"
+     "text": "Buiten en binnen: twee aparte taken"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Zip-plissé als…</strong> Voor balkon-/veranda-/terras-bekking en buiten-zoncontrole is zip de oplossing.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u binnencontrole nodig heeft"
+     "text": "<p>Een zip-screen is een buitenzonwering met een aluminium kast, een motor en technisch textiel als hoofdonderdelen. De twee randen van het doek worden in zijgeleiders gespannen; de naam komt van het ritsprincipe. Die geleiders houden het doek aan de zijkanten vast. Er bestaan uitvoeringen die wind en regen kunnen weerstaan. Een fabrikant noemt bepaalde sterktewaarden, maar die zijn niet met een onafhankelijke test bevestigd. Deze pagina herhaalt die cijfers niet. Wie bescherming zoekt voor een terras, buiten een balkon of bij een glaspartij, vindt in zip een echte oplossing. Plissé neemt die taak niet over. Omdat het systeem aan de buitenkant komt, bepalen de weersomstandigheden de keuze.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Voor binnenprivacy, blackout en vormramen is plissé het antwoord.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u sterke zonnestraling heeft"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Zuid-georiënteerde huizen profiteren het meest van zip buiten + plissé binnen combinatie.</p>"
+     "text": "<p>Plissé werkt aan de binnenkant van datzelfde glas. De enkellaagse stof vouwt zich als een harmonica en verzamelt zich op een smalle strook als u hem opent. Bij bediening van boven en van onder gaat het gordijn zowel van boven als van onder open. Het onderste deel blijft dicht terwijl het bovenste daglicht binnenlaat. Doorschijnende stof tempert het licht, zonwerende stof haalt de verblinding weg, verduisterende stof houdt het licht grotendeels tegen. De cellen van honingraatstof kunnen warmte- en geluidsisolatie ondersteunen. Als bediening kunt u kiezen voor ketting, zonder koord of motor. Al deze kenmerken richten zich op comfort binnen. De hitte van buiten al vóór het glas tegenhouden is het werk van een ander product.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "De warmtevraag"
     },
     {
      "type": "paragraph",
-     "text": "<p>Zip-plissé is voor buiten, plissé is voor binnen — ze zijn geen directe rivalen. Voor binnenplissé-behoeften plissé; voor balkon-/buitenbedekking zip.</p>"
+     "text": "<p>Het product dat de temperatuur van buitenaf beïnvloedt, is het zip-screen. In de zomer wordt ongewenste warmte tegengehouden voordat die binnenkomt. In de winter vermindert het de werking van de wind en helpt zo warmteverlies te beperken. Plissé ontmoet de warmte pas bij het glasoppervlak. Dan is het glas al warm. Honingraatstof kan de isolatie ondersteunen, maar brengt de binnenkomende belasting niet terug naar nul. Op een raam op het westen dat de middagzon krijgt, lijkt zip effectiever. Het echte verschil is aan welke kant van het glas het gordijn hangt. Dit oordeel berust op algemene redenering; een onafhankelijke vergelijking die beide producten naast elkaar meet, bestaat niet.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en maten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een kast en twee zijgeleiders zijn de onderdelen van een zip-opstelling. Ze worden aan de constructie bevestigd; details over meten en montage krijgt u van het bedrijf dat het product verkoopt. Bij plissé ligt het anders. Aan een draai-kiepraam werkt het type met haken, en het is makkelijk te verwijderen en weer op te hangen. Het geschroefde model past op pvc-kozijnen en op vaste glaspartijen van een balkon. Er is ook een zelfklevende variant. Klemmfix-systemen zonder koord, met veerspanning, worden zonder boren in het raamblad aangebracht. U meet aan de binnenkant; elk te openen raam krijgt een eigen breedte en hoogte. In een huurwoning telt een oplossing zonder gaten. U voert de maten bij het bestellen zelf in; de gids op de site helpt daarbij. In onze servicegebieden is de opmeetafspraak gratis.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Onderhoud en reiniging"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het onderhoud van plissé komt neer op afnemen. Een licht bevochtigde spons is genoeg, of het gordijn nu opgetrokken of neergelaten is. Scherpe schoonmaakmiddelen kunnen de stof beschadigen, dus ga voorzichtig te werk. Een zip-screen hangt in de buitenlucht en staat bloot aan stof en regen. Deze pagina beschrijft de reinigingsstappen niet, want de methode verschilt per stof en per fabrikant. Vraag het bedrijf waar u koopt om schriftelijke onderhoudsinstructies. Binnen houdt u het gordijn fris met een gewone veegbeurt. Deelt de verkoper deze informatie niet, dan is het verstandig de aankoop uit te stellen. Er zijn geen gegevens die de onderhoudsfrequentie van beide modellen vergelijken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Werkt aan de binnenkant van het glas en is beschermd tegen het weer.",
+      "Opent van onder en van boven, zodat alleen het benodigde deel vrijkomt.",
+      "Op maat gemaakt voor onregelmatig glas: driehoeken, trapezia, cirkels en schuine vlakken.",
+      "Klemmfix-, haak- en kleefvarianten zitten zonder boren op het raamblad.",
+      "Met een veegbeurt weer netjes."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van een zip-screen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Houdt in de zomer ongewenste warmte tegen voordat die binnenkomt.",
+      "Vermindert in de winter de werking van de wind en helpt zo warmteverlies te beperken.",
+      "Er zijn stoffen die wind en regen weerstaan.",
+      "Houdt het gespannen doek in zijgeleiders en blijft netjes op de gevel."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is een zip-screen de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Op sommige plekken is zip de enige zinnige weg. Met een terras, een grote glaspartij of een onbeschermd balkon wilt u de warmte misschien tegenhouden voordat die de kamer bereikt. Plissé komt hier niet in beeld. Waar de warmtebelasting hoog is en aan de buitenkant gemonteerd kan worden, maakt zip het verschil. De motorbediening is voor sommige gebruikers ook een gemak. Zoekt u geen product voor buiten, dan kunt u deze paragraaf overslaan. Is wat u zoekt een gevelscherm, dan is <em>zip de juiste keuze</em>; plissé past bij een andere behoefte. Wat de prijs betreft, werken maat en materiaalsoort op beide producten op dezelfde manier door.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij het kiezen komen drie misstappen terug. De eerste: een zip-screen voor een binnengordijn houden; het is een constructie voor buiten. De tweede: overwegen een plisségordijn buiten te plaatsen. Plissé is ontworpen voor de binnenkant. De derde: de wind- en warmtebewering van één fabrikant voor een onafhankelijke test aanzien. Laat de cijfers bevestigen met een officieel meetrapport, niet met een brochure. Bij plissé komt een meetfout vaak voor: neem de binnenmaat voor elk raamblad apart. Een stofstaal laat u de kleur in uw eigen kamer zien en vraagt geen bestelling. Wat de drie fouten gemeen hebben, is handelen zonder onderbouwing.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Denkt u aan plissé voor binnen, dan is het tijd om het te bekijken. In de catalogus staan de lichtvarianten en kleuren naast elkaar. De kleur beoordeelt u op het stofstaal, in het licht van uw eigen kamer. Een opmeetafspraak verkleint de foutmarge; voor adressen binnen ons servicegebied is het opmeten gratis. Wilt u een andere oplossing afwegen, kijk dan op de <a href=\"/nl/vergelijkingen/\">pagina met vergelijkingen</a>. Zoekt u zip voor buiten, ga dan verder met de wetenschap dat plissé die taak niet vervult. De drie stappen vullen elkaar aan. De structuur wordt duidelijk in de catalogus, de tint op het stofstaal, de maat bij de afspraak. Elke stap verkleint de afwijking van de volgende. Voor een stofstaal is geen aankoop nodig. De meetgids staat op de site.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Plan een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1114,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Kan zip-plissé binnen worden geïnstalleerd?",
-       "answer": "<p>Technisch kan het worden geïnstalleerd maar zijn doel is de buitenfacade; zijkanaalprofielen zien er binnen omslachtig uit. Voor binnenruimte zijn plissé of rolgordijn de juiste keuze.</p>"
+       "question": "Wat is het belangrijkste verschil tussen een zip-screen en een plisségordijn?",
+       "answer": "<p>Een zip-screen is een buitenzonwering die buiten het raam komt; het doek wordt in zijgeleiders gespannen. Een plisségordijn is een enkellaagse stof die aan de binnenkant van het glas werkt, als een harmonica vouwt en op maat wordt gemaakt.</p>"
       },
       {
-       "question": "Kan plissé op balkons worden gebruikt?",
-       "answer": "<p>Nee. Plissé is een binnenproduct; het wordt beschadigd bij wind en regen. Voor balkonbedekking zijn zip-plissé of glasbalkon-systemen geschikt.</p>"
+       "question": "Is een zip-screen bestand tegen wind en regen?",
+       "answer": "<p>Er zijn stoffen die wind en regen weerstaan. De sterktewaarden die een fabrikant noemt, zijn niet met een onafhankelijke test bevestigd; vraag voor een harde grens om het testcertificaat van het product.</p>"
       },
       {
-       "question": "Welk systeem snijdt meer warmte af?",
-       "answer": "<p>Aangezien zip-plissé de zon buiten het glas afsnijdt, is het technisch de meest efficiënte warmteregeling. Plissé blijft binnen het glas; zijn cellulaire stoffen presteren nog steeds goed.</p>"
+       "question": "Kan ik een plisségordijn buiten een balkon plaatsen?",
+       "answer": "<p>Nee. Een plisségordijn is een binnenproduct en komt aan de binnenkant van het glas. Om buiten zon en wind op te vangen, is een buitenzonwering zoals een zip-screen nodig.</p>"
       },
       {
-       "question": "Waarom is het prijsverschil zo groot?",
-       "answer": "<p>Het zip-systeem vereist aluminium behuizing, zijkanaalprofielen, windbestendige stof en meestal een motor; plissé werkt met alleen glasprofiel en stof.</p>"
+       "question": "Helpt een zip-screen bij warmte-isolatie?",
+       "answer": "<p>Ja. In de zomer houdt het ongewenste warmte buiten, in de winter vermindert het de werking van de wind en helpt het warmteverlies te beperken. Bij plissé kan honingraatstof de isolatie ondersteunen.</p>"
+      },
+      {
+       "question": "Kan een zip-screen op vormglas?",
+       "answer": "<p>De geleiders vragen een rechte opening; voor driehoekige, trapeziumvormige of ronde vlakken is het niet geschikt. Voor dit glas wordt plissé op maat gemaakt en volgt het de vorm.</p>"
+      },
+      {
+       "question": "Wat past beter in een huurwoning?",
+       "answer": "<p>Mag u niet boren, dan komen bij plissé de klemmfix-, haak- en kleefvarianten in beeld. Een zip-screen wordt aan de gevel bevestigd; als huurder hebt u daarvoor toestemming van de verhuurder nodig.</p>"
       }
      ]
     }

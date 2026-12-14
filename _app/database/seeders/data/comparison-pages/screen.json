@@ -4,163 +4,186 @@
   "tr": {
    "title": "Plise Perde vs Screen Perde",
    "slug": "plise-perde-vs-screen-perde",
-   "summary": "Screen perde teknik kumaşıyla güneşi kırar ve dış görüşü korur. Plise perde mahremiyet ve karartma odaklı. Ofis-ev ayrımını karşılaştırın.",
-   "meta_title": "Plise Perde vs Screen Perde: Güneş Kontrolü",
-   "meta_description": "Plise Perde vs Screen Perde: dış görüş, güneş filtreleme, gece mahremiyeti ve kullanım alanları. Hangisinin size uygun olduğunu karşılaştırmayla görün.",
+   "summary": "Screen perde güneşi süzerek odayı serin tutar, plise perde ise ışığı ve karanlığı kademelendirir. Sekiz ölçütlü tablo, üç soruluk rehber ve dürüst bir karar bölümü.",
+   "meta_title": "Plise Perde vs Screen Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Screen Perde: Screen güneşi süzüp odayı serin tutar, plise ışığı kademelendirir. Sekiz ölçütlü tablo ve üç soruluk rehberle seçin.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Screen doku, sıcağı cama ulaşmadan zayıflatmak için kullanılır. UV ve güneş ışınlarını azaltır, odanın aşırı ısınmasını önler. Plise perde ise aydınlığı yönetir: yumuşatabilir, kısabilir, tümüyle kesebilir. Manzarayı korumak istiyorsanız screen avantajlıdır. Geceleri karanlık lazımsa ya da cam şekilliyse plise öne geçer. Türkçe kaynaklarda bu kategori için net teknik değer az bulunur; bu yüzden yazıda rakam yoktur. İki ürün farklı görevler üstlenir. Yatak odası, salon ve mutfak aynı kararı vermez. Tabloda sekiz ölçüt yarışır, üç kısa soru da seçimi odanıza bağlar.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile screen perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Screen Perde"
+      "Screen Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
-       "Görüş (açıkken)",
-       "Kısmen",
-       "Dışarıyı görürsünüz"
+       "UV ve güneş azaltma",
+       "Güneşlik doku yoğun güneşi ve parlaklığı keser",
+       "Kumaş UV ve güneş ışınlarını azaltmak için kullanılır",
+       "Screen"
       ],
       [
-       "Gece mahremiyeti",
-       "Evet",
-       "Hayır"
+       "Aşırı ısınma",
+       "Güneşlik ve blackout dokularla azaltılabilir",
+       "Odanın aşırı ısınmasını önler",
+       "Berabere"
       ],
       [
-       "Güneş filtreleme",
-       "Kısmen",
-       "%95 UV keser"
+       "Dışarıyı görme",
+       "Tül dışarıdan görünürlüğü azaltır",
+       "Görüş, kumaşın açıklık oranına göre sürer",
+       "Screen"
       ],
       [
-       "Karartma",
-       "Blackout ile tam",
-       "Hayır"
+       "Tam karanlık",
+       "Blackout dokuyla mümkün",
+       "Amaç karartma değil, güneşi süzmektir",
+       "Plise"
       ],
       [
        "Isı yalıtımı",
-       "İki yönlü",
-       "Sadece güneş"
+       "Petek hücreli kumaş yardımcı olabilir",
+       "Yalıtım bilgisi doğrulanmadı",
+       "Plise"
       ],
       [
-       "Şekilli pencere",
-       "Evet",
-       "Hayır"
+       "Şekilli cam",
+       "Üçgen, trapez, yuvarlak, eğimli yüzeye uygun",
+       "Şekilli camda üreticiden teyit gerekir",
+       "Plise"
       ],
       [
-       "Ofis uyumu",
-       "Kısmen",
-       "Evet"
+       "Kumanda",
+       "Zincirli, ipsiz ya da motorlu",
+       "Zincirle kumanda edilen modeller var",
+       "Berabere"
       ],
       [
-       "Estetik",
-       "Kumaş dokulu",
-       "Teknik mesh"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, kumaş açıklığı, kumanda",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Screen Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Farklı Problemlere İki Teknik Çözüm"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Screen perde, fiberglas/PVC karışımı örgü kumaşıyla güneş ışığını %95'e kadar filtrelerken dışarıyı görmeye devam etmenizi sağlayan teknik bir stor sistemi. Plise perde ise katlanır kumaşıyla mahremiyet, karartma ve yalıtım odaklı.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Screen perdenin temel işlevi \"güneşi kesip görüşü korumak\"tır: açık durumda bile manzara görünür.. Ancak gece içerisi aydınlıkken ters etkiyle dışarıdan görünür olursunuz. Plise perde tam örtme sağlar. Açıkken de top-downla seçici görüş verir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Kullanım Alanı Ayrımı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Screen perde ofisler, cephe camları ve manzara odaklı mekânlarda standart. Parlama kesmede rakipsiz. Plise perde ev odalarında, mahremiyet istenen cephelerde ve şekilli pencerelerde doğru seçim.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Isı ve Enerji"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Screen kumaş güneş ısısını camdan önce keserek iç mekânı serin tutar. Plise petekli yapısıyla hem yazın hem kışın iki yönlü yalıtım sağlar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Gece-gündüz kesintisiz mahremiyet",
-      "Blackout kumaşla tam karanlık",
-      "Yaz+kış iki yönlü ısı yalıtımı",
-      "Şekilli ve çift cam arası uyumlu",
-      "Ev dekorasyonuna sıcak kumaş dokusu"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Screen Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kısa bir yoklama işi çoğu zaman bitirir. Pencerenin baktığı yönü, odanın kullanım amacını ve camın biçimini düşünün. Öğleden sonra kızışan bir salon ile geceleri uyunan bir oda aynı ürünü istemez. Aşağıdaki sorular bu farkı görünür kılar. Her cevap bir adayı eler; kalanı daha dikkatle incelersiniz. Cevapları kâğıda yazarsanız alım anında <u>aklınız karışmaz</u>. Soruları camın önünde, gün ortasında cevaplamak en sağlıklı yoldur. Öğle saatinde bakmak, ışığın gerçek hâlini gösterir. Notlarınızı ev halkıyla paylaşmak, ortak tercihe götürür.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Perde kapalıyken bile dış görüş devam eder",
-      "Güneş parlamasını %95 keser (ekran çalışması)",
-      "Cam öncesi ısı kesme — serinlik",
-      "Ofis ve cephe standardı"
+      "<strong>Dışarıyı görmeye devam etmek şart mı?</strong> Evetse screen kumaşa bakın; hayırsa sıradaki soruya bakın.",
+      "<strong>Geceleri karanlık gerekir mi?</strong> Gerekiyorsa blackout dokulu plise seçin; değilse son soruya ilerleyin.",
+      "<strong>Camınız şekilli mi?</strong> Öyleyse plise ölçüye özel üretilir; dikdörtgense iki ürün de adaydır."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Manzarayı kaybetmeden güneşi kesmek istiyorsanız"
+     "text": "Sıcak ve UV Kontrolü"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Screen Perde seçin eğer…</strong> Screen perde açıkken bile görüş sağlar; çalışma odalarında parlama kesmek için idealdir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Gece mahremiyeti ve karartma gerekiyorsa"
+     "text": "<p>Screen kumaşın görevi, sıcağı daha içeri girmeden zayıflatmaktır. Doku, UV ve güneş ışınlarını azaltacak biçimde hazırlanır. Böylece öğleden sonra kızışan odanın sıcaklığı yükselmez. Etkinin derecesi açıklık oranına bağlıdır. Yabancı bir üretici UV değerini yüzdeyle vermiş olabilir. Bu sayı Türkiye'deki ürünlere uygulanamaz, bu yüzden yüzde yazılmadı. Açıklık oranı hem görüşü hem odaya giren parlaklığı etkiler. İkisi birlikte hareket eder; birini seçmek, ötekini de belirler. Tanıtım metninde UV ve ısı verisini arayın; yoksa satıcıya sorun. Rakamsız anlatım bu kategoride dürüst olanıdır.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Screen gece içeriden görünürsünüz; plise her saat tam mahremiyet verir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ev ortamına sıcak doku istiyorsanız"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plisenin kumaş dokusu screen'in teknik mesh görünümünden daha evseldir.</p>"
+     "text": "<p>Plise bu işe başka bir yoldan yaklaşır. Seçenekler arasında tül, yarı karartma ve blackout da bulunur. Güneşlik dokular yoğun parlaklığı keser, tül ise ışığı yumuşatır. Üst-alt çift yönlü kontrolde alt bölüm kapalı, üst bölüm açık kalabilir. Gündüz aydınlığı böylece içeri girer, gizlilik de korunur. Isı konusunda petek hücreli kumaş yardımcı olabilir, fakat ölçülü bir kıyas değeri bulunmuyor. Cephe hangi saatte en çok vuruluyorsa, dokuyu o saate göre seçin. Parlaklığı gün boyu tek ayarla çözmek mümkün olmaz; kademeli açmak bunun içindir.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Görüş ve Karartma"
     },
     {
      "type": "paragraph",
-     "text": "<p>Görüşü koruyup güneşi kesmek isteyen ofis/manzara odaklı kullanımda screen, mahremiyet ve karartma isteyen ev kullanımında plise doğru seçimdir. İhtiyaç tanımı netse karar kolaydır.</p>"
+     "text": "<p>Manzara ile gizlilik çoğu evde karşıt iki istektir. Screen, açıklık oranı sayesinde manzarayı tümüyle kapatmaz. Görüş derecesi dokuya göre değişir. Gece iç lamba yanarken dışarıdan görünürlüğü numunede denemek gerekir. Plisede tül sokaktan bakışı kısıtlar; yarı karartma ve blackout seçenekleri dışarıdan gelen aydınlığı daha çok keser. Screen ise bu iş için tasarlanmamıştır. Yatak odasında ya da televizyon odasında bu fark belirleyicidir. Seçimi bu odaya göre yapın. Türkiye'de tanıtılan bir screen stor modeli polyesterdir, zincirle kumanda edilir ve alüminyum kasalıdır. Bu, tek bir örneğin tarifidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Delik açmadan perde takabilir misiniz? Plisede evet. Kancalı tip açılır camlara takılır, kolayca takılıp çıkarılır. Vidalı tip, PVC doğramalı pencerelere ve sabit balkon camlarına uygundur; yapışkanlı tip de var. Cam kanadına delmeden bağlanan klemmfix düzenekleri de mevcuttur. Screen için montaj ayrıntısını ilan bilgisinden kontrol edin. Plisede ölçü iç cam yüzeyinden alınır; açılır camın her kanadı kendi en ve boyuyla girilir. Rehber sitededir. Ölçüyü iki kez alıp karşılaştırın, farklıysa yeniden ölçün. Hizmet bölgelerinde keşif ziyaretinden ücret istenmez.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Blackout dokuyla ışığı büyük ölçüde keser.",
+      "Çift yönlü çalışır; ihtiyaç duyulmayan kısım kapalı kalabilir.",
+      "Şekilli camlarda, üçgenden yuvarlağa kadar, sipariş ölçüsüyle çalışır.",
+      "Delik açmadan takmak için kanca, yapışkan ya da klemmfix yolu vardır.",
+      "Bakımı için ıslak bir bez bile iş görür."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Screen Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "UV ve güneş ışınlarını azaltır.",
+      "Odanın aşırı ısınmasını önler.",
+      "Dışarıyı görmeyi sürdürmeye izin verir.",
+      "Görüş ve ışık geçirgenliği açıklık oranına göre seçilir.",
+      "Zincirle kumanda edilen sade modelleri vardır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Screen Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Asıl derdiniz sıcaksa screen daha doğrudur. Batıya bakan, öğleden sonra bunalan bir odada bu yapı işe yarar. Dışarıyı seyretmekten vazgeçmek istemiyorsanız da öyle. Koyu ortam aramıyorsanız plisenin üstünlükleri bu odada devreye girmez. Screen bu durumda <em>makul bir tercihtir</em>. Plise ise karanlık, şekilli cam ve delmeden montaj istenen yerlerde yerini korur. Fiyat iki üründe de ebada, dokuya ve kumanda tipine bağlı kalır. Güncel bilgi ilgili ürünün bilgi metnindedir. Tercihi tek satıra bağlamayın. Rakibin kazandığı satırları da değerlendirin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İlk yanlış, screen dokuyu bir blackout perdesi sanmaktır. Amacı sıcağı süzmektir, ışığı kesmek değildir. Önce ürünün ne vaat ettiğini okuyun. İkinci yanlış, yabancı ürünlerin yüzdelerini Türkiye'deki ürüne uyarlamaktır. Her ürünün değeri kendi tanıtımında okunmalıdır. Üçüncü yanlış, ölçüyü pencere çerçevesinin dışından almaktır. Plisede iç cam ölçüsü esas alınır. Örnek bu üç yanlışı azaltır: dokunun geçirgenliğini gözünüzle görürsünüz. Numune için alışveriş şartı yoktur. Birkaç santimlik sapma bile hissedilir; perde camı tam örtmeyebilir. Bu üç noktayı sipariş öncesi kontrol etmek yeter.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kararınızı verdiyseniz katalog sizi bekler. Katalogda dokular ve renkler yan yana görünür. Fotoğraf, ışığın dokudan geçişini tam yansıtmaz; bunun için numune vardır. Numune istemek satın almayı gerektirmez. Ölçüm randevusu rakam hatasına karşı güvencedir; hizmet bölgenizde keşfe ücret yazılmaz. Başka türlerle kıyas yapacaksanız <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasında</a> diğer rakipleri bulursunuz. Her adım bir öncekini doğrular, bu yüzden sırayı değiştirmeyin. Gün ışığının odaya hangi saatte girdiğini not etmek, seçimi de kolaylaştırır. Hizmet alanının dışındaysanız yazılı rehberle kendiniz ölçebilirsiniz. Ölçü için iç cam yüzeyi esas alınır.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +194,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Screen perde gece mahremiyet sağlar mı?",
-       "answer": "<p>Hayır. Screen kumaşın çalışma mantığı \"içeriden dışarıya görüş\" üzerinedir; gece içerisi aydınlıkken dışarıdan içerisi görünür. Mahremiyet için plise veya ek fon perde gerekir.</p>"
+       "question": "Screen perde nedir?",
+       "answer": "<p>Screen perde, UV ve güneş ışınlarını azaltmak için kullanılan bir kumaştan yapılır. Odanın aşırı ısınmasını önler. Görüş ve ışık geçirgenliği kumaşın açıklık oranına göre değişir.</p>"
       },
       {
-       "question": "Plise perde screen gibi dışarıyı gösterir mi?",
-       "answer": "<p>Tam olarak değil. Plisenin sheer kumaşları yumuşak ışık geçirir ama screen'in net görüş etkisini vermez. Görüş kritikse screen üstündür.</p>"
+       "question": "Screen perde karartma yapar mı?",
+       "answer": "<p>Hayır. Amacı güneşi süzmektir, ışığı tamamen kesmek değildir. Yatak odasında koyu ortam isteniyorsa blackout kumaşlı plise daha mantıklıdır.</p>"
       },
       {
-       "question": "Hangi oda için hangisi?",
-       "answer": "<p>Çalışma odası ve manzara cephesi: screen. Yatak odası, banyo, sokak cephesi: plise. Salon gündüz ağırlıklıysa screen, gece kullanımlıysa plise tercih edilir.</p>"
+       "question": "Screen perde dışarıyı görmeyi engeller mi?",
+       "answer": "<p>Genellikle engellemez. Görüş derecesi kumaşın açıklık oranına göre değişir. Gece iç ışık yanarken dışarıdan görünürlüğü numunede kendiniz deneyin.</p>"
       },
       {
-       "question": "Screen perde ısı keser mi?",
-       "answer": "<p>Evet, güneş ısısını camdan önce keser ve yazın serinlik sağlar; ancak kışın soğuk yalıtımı yapmaz. Plise petekli yapısıyla her iki mevsimde çalışır.</p>"
+       "question": "Plise perde güneşten korur mu?",
+       "answer": "<p>Evet. Güneşlik doku yoğun güneşi ve parlaklığı keser, tül ışığı yumuşatır. Üst-alt çift yönlü kontrolle yalnız gereken bölümü açabilirsiniz.</p>"
+      },
+      {
+       "question": "Şekilli camlara screen perde takılır mı?",
+       "answer": "<p>Şekilli camlarda screen kullanımı için kaynak bulunamadı; satıcıdan netleştirin. Eğimli ya da yuvarlak çerçeve için ölçüye özel plise üretilir.</p>"
+      },
+      {
+       "question": "Screen perdenin UV değeri nedir?",
+       "answer": "<p>Değer ürüne ve kumaş açıklığına göre değişir. Yabancı bir üründe verilen yüzde, Türkiye'de satılan ürünlere uygulanamaz. Kesin değer için ürün sayfasındaki teknik bilgiye bakın.</p>"
       }
      ]
     }
@@ -193,163 +224,186 @@
   "en": {
    "title": "Pleated Blind vs Screen Blind",
    "slug": "pleated-blind-vs-screen-blind",
-   "summary": "Screen blind breaks sunlight with its technical fabric and preserves outside view. Pleated blind is privacy and blackout focused. Compare office-home distinction.",
-   "meta_title": "Pleated Blind vs Screen Blind: Sun Control, Privacy",
-   "meta_description": "Pleated Blind vs Screen Blind: outside view, sun filtering, night-time privacy and where each is used. See which of the two suits you best now.",
+   "summary": "A screen blind filters the sun and keeps the room cooler; a pleated blind adjusts light in steps. Eight-criteria table, three-question guide, honest verdict.",
+   "meta_title": "Pleated Blind vs Screen Blind: Differences and Choice",
+   "meta_description": "Pleated Blind vs Screen Blind: A screen filters sun and cools the room; pleats adjust light in steps. Eight-criteria table, three questions and a verdict.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Screen fabric is used to weaken heat before it reaches the glass. It reduces UV and solar rays and keeps the room from overheating. A pleated blind, by contrast, manages brightness: it can soften the light, cut it back or shut it out completely. If you want to keep the view, screen has the edge. If you need darkness at night or the glass has a special shape, the pleated blind comes out ahead. Clear technical values for this category are hard to find in Turkish sources, so the text gives no figures. The two products do different jobs. A bedroom, a living room and a kitchen do not reach the same decision. Eight criteria compete in the table, and three short questions tie the choice to your room.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparison of the pleated blind and the screen blind across eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Screen Blind"
+      "Screen Blind",
+      "Edge"
      ],
      "rows": [
       [
-       "View (when open)",
-       "Partly",
-       "You see outside"
+       "UV and solar reduction",
+       "Sun-shade fabric cuts strong sun and glare",
+       "The fabric is used to reduce UV and solar rays",
+       "Screen"
       ],
       [
-       "Nighttime privacy",
-       "Yes",
-       "No"
+       "Overheating",
+       "Can be reduced with sun-shade and blackout fabrics",
+       "Keeps the room from overheating",
+       "Tie"
       ],
       [
-       "Sun filtering",
-       "Partly",
-       "Cuts 95% UV"
+       "View to the outside",
+       "Sheer fabric reduces visibility from outside",
+       "The view stays, depending on the fabric’s openness factor",
+       "Screen"
       ],
       [
-       "Blackout",
-       "Full with blackout",
-       "No"
+       "Full darkness",
+       "Possible with blackout fabric",
+       "The aim is to filter the sun, not to darken",
+       "Pleated"
       ],
       [
-       "Heat insulation",
-       "Two-way",
-       "Sun only"
+       "Thermal insulation",
+       "Cellular honeycomb fabric can help",
+       "Insulation information was not verified",
+       "Pleated"
       ],
       [
-       "Shaped window",
-       "Yes",
-       "No"
+       "Shaped glass",
+       "Suits triangular, trapezoidal, round and angled surfaces",
+       "For shaped glass, confirm with the manufacturer",
+       "Pleated"
       ],
       [
-       "Office compatibility",
-       "Partly",
-       "Yes"
+       "Control",
+       "Chain, cordless or motorized",
+       "Models operated by chain are available",
+       "Tie"
       ],
       [
-       "Aesthetics",
-       "Fabric textured",
-       "Technical mesh"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, fabric openness, control",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Screen Blind comparison table"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Two Technical Solutions for Different Problems"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The screen blind is a technical roller system that filters sunlight up to 95% with its fibreglass/PVC blended mesh fabric while allowing you to continue seeing outside. The pleated blind, on the other hand, focuses on privacy, blackout and insulation with its folding fabric.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The screen blind's basic function is \"cutting the sun while preserving the view\": the view remains visible even when open. However, at night when the interior is lit, you become visible from outside in reverse. The pleated blind provides full coverage. Even when open, it gives selective view with top-down.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Area of Use Division"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The screen blind is standard in offices, facade glass and view-oriented spaces. Unmatched in glare cutting. The pleated blind is the right choice for home rooms, privacy-needed facades and shaped windows.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Heat and Energy"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The screen fabric cuts sun heat before it reaches the glass, keeping the interior cool. The pleated with its cellular structure provides two-way insulation in both summer and winter.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Pleated Blind Pros"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Uninterrupted day-night privacy",
-      "Full darkness with blackout fabric",
-      "Two-way heat insulation in summer+winter",
-      "Compatible with shaped and between-glass",
-      "Warm fabric texture for home decoration"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Screen Blind Pros"
+     "text": "Choosing in Three Questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A short check often settles it. Think about the direction the window faces, what the room is used for and the shape of the glass. A living room that heats up in the afternoon and a room slept in at night do not want the same product. The questions below make that difference visible. Each answer rules out one candidate, and you examine the rest more closely. If you write the answers on paper, <u>you will not get confused</u> at the time of purchase. The best way is to answer the questions in front of the window in the middle of the day. Looking at noon shows the real light. Sharing your notes with the household leads to a shared choice.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Outside view continues even when blind is closed",
-      "Cuts 95% sun glare (screen effect)",
-      "Heat cutting before glass — coolness",
-      "Office and facade standard"
+      "<strong>Is keeping the view essential?</strong> If so, look at screen fabric; if not, go to the next question.",
+      "<strong>Do you need darkness at night?</strong> If you do, choose a pleated blind with blackout fabric; if not, move on to the last question.",
+      "<strong>Is your glass shaped?</strong> If so, the pleated blind is made to measure; if it is rectangular, both products are candidates."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you work from home or have a view"
+     "text": "Heat and UV Control"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Screen Blind if…</strong> For office/view-oriented use wanting to preserve view while cutting sun, screen is standard.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If privacy is important"
+     "text": "<p>The job of screen fabric is to weaken heat before it comes inside. The fabric is made to reduce UV and solar rays. This way, the temperature of a room that heats up in the afternoon does not climb. How strong the effect is depends on the openness factor. A foreign manufacturer may state the UV value as a percentage. That number cannot be applied to products in Turkey, so no percentage is given here. The openness factor affects both the view and the brightness entering the room. The two move together; choosing one decides the other. Look for UV and heat data in the product description; if it is missing, ask the seller. In this category, an account without figures is the honest one.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> For bedrooms, bathrooms and street facades, pleated provides privacy and blackout.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have special windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated works on shaped windows where screen cannot be applied.</p>"
+     "text": "<p>The pleated blind approaches this from another direction. The options include sheer, semi-blackout and blackout. Sun-shade fabrics cut strong glare, while sheer softens the light. With top-down bottom-up control, the lower section can stay closed while the upper section is open. Daylight comes in that way, and privacy is kept. For heat, a cellular honeycomb fabric can help, but there is no measured comparison value. Choose the fabric for the hour when the facade gets hit hardest. One setting cannot solve brightness all day long; opening in steps exists for this.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "View and Darkening"
     },
     {
      "type": "paragraph",
-     "text": "<p>Screen for office/view-oriented use wanting to preserve view while cutting sun; pleated for privacy and blackout needs. They serve different purposes.</p>"
+     "text": "<p>In most homes, the view and privacy are two opposing wishes. Thanks to its openness factor, screen does not block the view completely. How much you see depends on the fabric. With an indoor lamp on at night, you should test visibility from outside on a sample. With a pleated blind, sheer fabric limits glances from the street; the semi-blackout and blackout options cut more of the light coming from outside. Screen is not designed for that job. In a bedroom or a TV room this difference decides. Make the choice for that room. A screen roller model presented in Turkey is polyester, chain-operated and has an aluminum cassette. That describes one single example.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Can you hang a blind without drilling? With a pleated blind, yes. The hook-on type attaches to opening windows and is easy to mount and remove. The screw-mounted type suits windows with PVC frames and fixed balcony glass; there is also an adhesive type. Klemmfix mechanisms, which attach to the window sash without drilling, are available as well. For screen, check the installation details in the listing. For a pleated blind, measure from the inner glass surface; each sash of an opening window is entered with its own width and height. The guide is on the site. Measure twice and compare, and measure again if the numbers differ. In service areas, no fee is charged for the survey visit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pros of the Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "It blocks most of the light with blackout fabric.",
+      "It works in two directions; the part you do not need can stay closed.",
+      "It works on shaped glass, from triangular to round, with a made-to-measure order.",
+      "To mount it without drilling, there are hook-on, adhesive or klemmfix options.",
+      "Even a damp cloth does the job for care."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pros of the Screen Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "It reduces UV and solar rays.",
+      "It keeps the room from overheating.",
+      "It lets you keep the view to the outside.",
+      "View and light transmission are chosen by the openness factor.",
+      "It has simple models operated by chain."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is the Screen Blind the Better Choice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If your main concern is heat, screen is the better choice. In a west-facing room that gets stuffy in the afternoon, this structure helps. The same goes if you do not want to give up watching the outdoors. If you are not looking for a dark room, the pleated blind’s strengths do not come into play here. In that case screen is <em>a reasonable choice</em>. The pleated blind holds its place where darkness, shaped glass and installation without drilling are wanted. For both products, the price depends on size, fabric and control type. Current information is in the product’s own description. Do not tie the decision to one row. Weigh the rows the rival wins too.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Three Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The first mistake is to take screen fabric for a blackout blind. Its purpose is to filter heat, not to cut the light. Read first what the product promises. The second mistake is to apply the percentages of foreign products to a product in Turkey. Each product’s value must be read in its own description. The third mistake is to measure from outside the window frame. For a pleated blind, the inner glass measurement is the basis. A sample reduces these three mistakes: you see the fabric’s transparency with your own eyes. You do not have to buy anything to get a sample. Even a deviation of a few centimeters is noticeable; the blind may not cover the glass completely. Checking these three points before ordering is enough.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you have decided, the catalog is waiting. In the catalog, fabrics and colors appear side by side. A photo does not fully show how light passes through the fabric; that is what the sample is for. Requesting a sample does not require a purchase. The measurement appointment guards against number errors; in your service area, no fee is charged for the survey. If you want to compare with other types, you will find the other rivals on the <a href=\"/en/comparisons/\">comparisons page</a>. Each step confirms the previous one, so do not change the order. Noting the hour when daylight enters the room also makes the choice easier. If you are outside the service area, you can measure yourself with the written guide. For measuring, the inner glass surface is the basis.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +414,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Does screen blind provide nighttime privacy?",
-       "answer": "<p>No. The screen fabric's working logic is based on \"view from inside to outside\"; when interior lights are on at night, it is visible from outside. For privacy, pleated or additional curtain is needed.</p>"
+       "question": "What is a screen blind?",
+       "answer": "<p>A screen blind is made of a fabric used to reduce UV and solar rays. It keeps the room from overheating. View and light transmission vary with the fabric’s openness factor.</p>"
       },
       {
-       "question": "Does pleated show outside like screen?",
-       "answer": "<p>Not exactly. Pleated's sheer fabrics pass soft light but do not give screen's clear view effect. If view is critical, screen is superior.</p>"
+       "question": "Does a screen blind darken a room?",
+       "answer": "<p>No. Its purpose is to filter the sun, not to cut the light completely. If you want a dark room in the bedroom, a pleated blind with blackout fabric makes more sense.</p>"
       },
       {
-       "question": "Which one for which room?",
-       "answer": "<p>Study room and view facade: screen. Bedroom, bathroom, street facade: pleated. Living room daytime-heavy: screen, night-use: pleated is preferred.</p>"
+       "question": "Does a screen blind block the view to the outside?",
+       "answer": "<p>Generally it does not. How much you see depends on the fabric’s openness factor. With the indoor light on at night, test the visibility from outside on a sample yourself.</p>"
       },
       {
-       "question": "Does screen blind cut heat?",
-       "answer": "<p>Yes, it cuts sun heat before the glass and provides coolness in summer; however, it does not provide cold insulation in winter. Pleated works in both seasons with its cellular structure.</p>"
+       "question": "Does a pleated blind protect from the sun?",
+       "answer": "<p>Yes. Sun-shade fabric cuts strong sun and glare, and sheer softens the light. With top-down bottom-up control, you can open only the section you need.</p>"
+      },
+      {
+       "question": "Can a screen blind be fitted to shaped glass?",
+       "answer": "<p>No source was found on using screen blinds on shaped glass; clarify this with the seller. For an angled or round frame, a made-to-measure pleated blind is produced.</p>"
+      },
+      {
+       "question": "What is the UV value of a screen blind?",
+       "answer": "<p>The value varies with the product and the fabric’s openness. A percentage given for a foreign product cannot be applied to products sold in Turkey. For the exact value, see the technical information on the product page.</p>"
       }
      ]
     }
@@ -382,163 +444,186 @@
   "de": {
    "title": "Plissee vs. Screen-Plissee",
    "slug": "plissee-vs-screen-plissee",
-   "summary": "Screen-Plissee bricht Sonnenlicht mit technischem Stoff und erhält die Außenansicht. Plissee ist auf Privatsphäre und Blackout fokussiert. Büro-Wohn-Unterschied vergleichen.",
-   "meta_title": "Plissee vs. Screen-Plissee: Sonnenschutz, Privatsphäre",
-   "meta_description": "Plissee vs. Screen-Plissee: Ausblick, Sonnenfilterung, Privatsphäre bei Nacht und Einsatzbereiche. Sehen Sie im Vergleich, welches zu Ihnen passt.",
+   "summary": "Screen filtert die Sonne und hält den Raum kühler, ein Plissee stuft Licht und Dunkelheit ab. Tabelle mit acht Kriterien, drei Fragen und ein ehrliches Fazit.",
+   "meta_title": "Plissee vs. Screen-Plissee: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Screen-Plissee: Screen filtert die Sonne und hält den Raum kühler, das Plissee stuft Licht ab. Acht Kriterien, drei Fragen, ein Fazit.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Screen-Gewebe dient dazu, die Hitze abzuschwächen, bevor sie das Glas erreicht. Es mindert UV- und Sonnenstrahlen und verhindert, dass sich der Raum übermäßig aufheizt. Ein Plissee dagegen steuert die Helligkeit: Es kann das Licht mildern, dämpfen oder ganz abhalten. Wollen Sie die Aussicht behalten, ist Screen im Vorteil. Brauchen Sie nachts Dunkelheit oder hat das Glas eine besondere Form, liegt das Plissee vorn. Klare technische Werte für diese Kategorie sind in türkischen Quellen kaum zu finden, deshalb nennt der Text keine Zahlen. Die beiden Produkte übernehmen verschiedene Aufgaben. Schlafzimmer, Wohnzimmer und Küche treffen nicht dieselbe Entscheidung. In der Tabelle treten acht Kriterien an, drei kurze Fragen binden die Wahl an Ihren Raum.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Vergleich von Plissee und Screen-Plissee in acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Screen-Plissee"
+      "Screen-Plissee",
+      "Vorteil"
      ],
      "rows": [
       [
-       "Sicht (bei geöffnetem)",
-       "Teilweise",
-       "Sie sehen nach draußen"
+       "UV- und Sonnenminderung",
+       "Sonnenschutzstoff hält starke Sonne und Blendung ab",
+       "Das Gewebe dient dazu, UV- und Sonnenstrahlen zu mindern",
+       "Screen"
       ],
       [
-       "Nachtprivatsphäre",
-       "Ja",
-       "Nein"
+       "Überhitzung",
+       "Lässt sich mit Sonnenschutz- und Blackout-Stoffen mindern",
+       "Verhindert, dass sich der Raum übermäßig aufheizt",
+       "Unentschieden"
       ],
       [
-       "Sonnenfilterung",
-       "Teilweise",
-       "Schneidet 95% UV"
+       "Blick nach draußen",
+       "Ein Voile-Stoff mindert die Einsehbarkeit von außen",
+       "Die Sicht bleibt, je nach Offenheitsfaktor des Gewebes",
+       "Screen"
       ],
       [
-       "Abdunklung",
-       "Voll mit Blackout",
-       "Nein"
+       "Völlige Dunkelheit",
+       "Mit Blackout-Stoff möglich",
+       "Ziel ist, die Sonne zu filtern, nicht abzudunkeln",
+       "Plissee"
       ],
       [
        "Wärmedämmung",
-       "Zweiseitig",
-       "Nur Sonne"
+       "Wabenstoff kann helfen",
+       "Angaben zur Dämmung wurden nicht geprüft",
+       "Plissee"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Nein"
+       "Formglas",
+       "Passt auf dreieckige, trapezförmige, runde und schräge Flächen",
+       "Bei Formglas ist eine Bestätigung des Herstellers nötig",
+       "Plissee"
       ],
       [
-       "Büro-Kompatibilität",
-       "Teilweise",
-       "Ja"
+       "Bedienung",
+       "Mit Kette, ohne Schnur oder mit Motor",
+       "Es gibt Modelle mit Kettenbedienung",
+       "Unentschieden"
       ],
       [
-       "Ästhetik",
-       "Stofftexturiert",
-       "Technisches Mesh"
+       "Was den Preis bestimmt",
+       "Größe, Stoff, Bedienungsart",
+       "Größe, Offenheit des Gewebes, Bedienung",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Screen-Plissee Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Zwei technische Lösungen für unterschiedliche Probleme"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Screen-Plissee ist ein technisches Rollo-System, das Sonnenlicht mit seinem Glasfaser-/PVC-Gemischgewebe-Gewebe bis zu 95% filtert und gleichzeitig den Blick nach draußen ermöglicht. Das Plissee dagegen konzentriert sich mit seinem faltenden Stoff auf Privatsphäre, Abdunklung und Dämmung.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die Grundfunktion des Screen-Plissees ist „die Sonne abschneiden und die Sicht bewahren“: Der Blick bleibt auch bei geöffnetem Zustand sichtbar. Bei Nacht jedoch, wenn der Innenraum beleuchtet ist, werden Sie umgekehrt von außen sichtbar. Das Plissee bietet vollständige Abdeckung. Auch bei geöffnetem Zustand gibt es selektive Sicht mit Top-down.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Einsatzbereich-Trennung"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Screen-Plissee ist Standard in Büros, Fassadenglas und sichtorientierten Räumen. Unübertroffen beim Blendlicht-Ausschneiden. Das Plissee ist die richtige Wahl für Wohnräume, Privatsphäre-behaftete Fassaden und Formfenster.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wärme und Energie"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Der Screen-Stoff schneidet die Sonnenwärme vor dem Glas ab und hält den Innenraum kühl. Das Plissee mit seiner Zellstruktur bietet zweibahnige Dämmung sowohl im Sommer als auch im Winter.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Nahtlose Tag-Nacht-Privatsphäre",
-      "Volle Dunkelheit mit Blackout-Stoff",
-      "Zweiseitige Wärmedämmung im Sommer+Winter",
-      "Kompatibel mit Form- und Zwischenverglasung",
-      "Warme Stofftextur für Inneneinrichtung"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Screen-Plissee Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eine kurze Prüfung erledigt die Sache oft. Denken Sie an die Himmelsrichtung des Fensters, den Zweck des Raums und die Form des Glases. Ein Wohnzimmer, das sich nachmittags aufheizt, und ein Raum, in dem man nachts schläft, wollen nicht dasselbe Produkt. Die Fragen unten machen diesen Unterschied sichtbar. Jede Antwort scheidet einen Kandidaten aus, den Rest prüfen Sie genauer. Schreiben Sie die Antworten auf Papier, behalten Sie beim Kauf <u>den Überblick</u>. Am besten beantworten Sie die Fragen mittags vor dem Fenster. Der Blick zur Mittagszeit zeigt das wirkliche Licht. Teilen Sie Ihre Notizen mit dem Haushalt, führt das zu einer gemeinsamen Wahl.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Außenansicht bleibt auch bei geschlossenem Plissee",
-      "Schneidet 95% Sonnenblendung (Screen-Effekt)",
-      "Wärmeabschnitt vor Glas — Kühle",
-      "Büro- und Fassadenstandard"
+      "<strong>Muss die Aussicht erhalten bleiben?</strong> Wenn ja, sehen Sie sich Screen-Gewebe an; wenn nein, gehen Sie zur nächsten Frage.",
+      "<strong>Brauchen Sie nachts Dunkelheit?</strong> Wenn ja, wählen Sie ein Plissee mit Blackout-Stoff; wenn nein, gehen Sie zur letzten Frage.",
+      "<strong>Ist Ihr Glas eine Sonderform?</strong> Wenn ja, wird das Plissee nach Maß gefertigt; bei einem Rechteck kommen beide Produkte infrage."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie von zu Hause arbeiten oder eine Aussicht haben"
+     "text": "Wärme- und UV-Kontrolle"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Screen-Plissee wählen Sie, wenn…</strong> Für Büro-/sichtorientierte Nutzung, die die Sicht bewahren und die Sonne abschneiden will, ist Screen Standard.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Privatsphäre wichtig ist"
+     "text": "<p>Das Screen-Gewebe soll die Hitze abschwächen, bevor sie hereinkommt. Das Gewebe wird so gefertigt, dass es UV- und Sonnenstrahlen mindert. So steigt die Temperatur eines Raums, der sich nachmittags aufheizt, nicht an. Wie stark die Wirkung ist, hängt vom Offenheitsfaktor ab. Ein ausländischer Hersteller gibt den UV-Wert womöglich in Prozent an. Diese Zahl lässt sich nicht auf Produkte in der Türkei übertragen, deshalb steht hier kein Prozentwert. Der Offenheitsfaktor beeinflusst sowohl die Sicht als auch die Helligkeit im Raum. Beides bewegt sich gemeinsam; die Wahl des einen bestimmt das andere. Suchen Sie in der Produktbeschreibung nach UV- und Wärmewerten; fehlen sie, fragen Sie den Verkäufer. Eine Darstellung ohne Zahlen ist in dieser Kategorie die ehrliche.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Für Schlafzimmer, Badezimmer und Straßenseiten-Fassaden bietet Plissee Privatsphäre und Abdunklung.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Sonderfenster haben"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee funktioniert an Formfenstern, wo Screen nicht anwendbar ist.</p>"
+     "text": "<p>Das Plissee geht das Thema auf anderem Weg an. Zur Auswahl stehen unter anderem Voile, Halbverdunkelung und Blackout. Sonnenschutzstoffe halten starke Blendung ab, Voile mildert das Licht. Bei der Bedienung von oben und unten kann der untere Teil geschlossen und der obere offen bleiben. So kommt das Tageslicht herein, und die Privatsphäre bleibt gewahrt. Bei der Wärme kann ein Wabenstoff helfen, einen gemessenen Vergleichswert gibt es aber nicht. Wählen Sie den Stoff nach der Stunde, in der die Fassade am stärksten getroffen wird. Die Helligkeit lässt sich nicht den ganzen Tag mit einer einzigen Einstellung lösen; dafür gibt es das stufenweise Öffnen.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Sicht und Abdunklung"
     },
     {
      "type": "paragraph",
-     "text": "<p>Screen für Büro-/sichtorientierte Nutzung, die die Sicht bewahren und die Sonne abschneiden will; Plissee für Privatsphäre- und Abdunklungsbedürfnisse. Sie dienen unterschiedlichen Zwecken.</p>"
+     "text": "<p>Aussicht und Privatsphäre sind in den meisten Wohnungen zwei gegensätzliche Wünsche. Dank des Offenheitsfaktors versperrt Screen die Aussicht nicht ganz. Wie viel Sicht bleibt, hängt vom Gewebe ab. Wie gut man bei eingeschalteter Innenlampe nachts von außen hineinsieht, sollten Sie am Muster testen. Beim Plissee schränkt Voile die Blicke von der Straße ein; Halbverdunkelung und Blackout halten mehr Licht von außen ab. Screen ist für diese Aufgabe nicht gedacht. In Schlafzimmer oder Fernsehzimmer ist dieser Unterschied entscheidend. Treffen Sie die Wahl für diesen Raum. Ein in der Türkei angebotenes Screen-Rollo besteht aus Polyester, wird per Kette bedient und hat eine Aluminiumkassette. Das beschreibt nur ein einzelnes Beispiel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lässt sich ein Plissee ohne Bohren anbringen? Beim Plissee ja. Die Variante mit Haken hält an Fenstern zum Öffnen und lässt sich leicht anbringen und abnehmen. Die Variante zum Schrauben eignet sich für Fenster mit PVC-Rahmen und für fest stehende Balkonverglasungen; es gibt auch eine Klebevariante. Dazu kommen Klemmfix-Vorrichtungen, die ohne Bohren am Fensterflügel halten. Bei Screen prüfen Sie die Montagedetails in der Angebotsbeschreibung. Beim Plissee messen Sie an der inneren Glasfläche; jeder Flügel eines Fensters zum Öffnen wird mit eigener Breite und Höhe eingetragen. Die Anleitung finden Sie auf der Seite. Messen Sie zweimal und vergleichen Sie; weichen die Zahlen ab, messen Sie neu. Im Servicegebiet wird für den Besuch zur Aufnahme kein Entgelt verlangt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Mit Blackout-Stoff hält es den Großteil des Lichts ab.",
+      "Es arbeitet in zwei Richtungen; der nicht benötigte Teil kann geschlossen bleiben.",
+      "Bei Formglas, vom Dreieck bis zum Rund, funktioniert es per Maßbestellung.",
+      "Zur Montage ohne Bohren gibt es Haken, Klebung oder Klemmfix.",
+      "Zur Pflege genügt schon ein feuchtes Tuch."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Screen-Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Es mindert UV- und Sonnenstrahlen.",
+      "Es verhindert, dass sich der Raum übermäßig aufheizt.",
+      "Es erlaubt, die Sicht nach draußen zu behalten.",
+      "Sicht und Lichtdurchlass werden über den Offenheitsfaktor gewählt.",
+      "Es gibt schlichte Modelle mit Kettenbedienung."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist das Screen-Plissee die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ist Ihr Hauptproblem die Hitze, ist Screen die bessere Wahl. In einem nach Westen gelegenen Raum, der nachmittags stickig wird, hilft dieser Aufbau. Das gilt auch, wenn Sie nicht auf den Blick nach draußen verzichten möchten. Suchen Sie kein dunkles Umfeld, kommen die Stärken des Plissees hier nicht zum Tragen. Screen ist dann <em>eine vernünftige Wahl</em>. Das Plissee behauptet seinen Platz, wo Dunkelheit, Formglas und Montage ohne Bohren gefragt sind. Der Preis hängt bei beiden Produkten von Größe, Stoff und Bedienungsart ab. Aktuelle Angaben stehen in der Beschreibung des jeweiligen Produkts. Binden Sie die Entscheidung nicht an eine einzige Zeile. Bewerten Sie auch die Zeilen, die der Konkurrent gewinnt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der erste Fehler ist, Screen-Gewebe für ein Verdunkelungsrollo zu halten. Es soll die Hitze filtern, nicht das Licht abhalten. Lesen Sie zuerst, was das Produkt verspricht. Der zweite Fehler ist, die Prozentwerte ausländischer Produkte auf ein Produkt in der Türkei zu übertragen. Der Wert jedes Produkts muss in dessen eigener Beschreibung gelesen werden. Der dritte Fehler ist, außerhalb des Fensterrahmens zu messen. Beim Plissee gilt das Maß der inneren Glasfläche. Ein Muster verringert diese drei Fehler: Sie sehen den Durchlass des Gewebes mit eigenen Augen. Für das Muster müssen Sie nichts kaufen. Schon eine Abweichung von wenigen Zentimetern ist spürbar; das Plissee deckt das Glas womöglich nicht ganz ab. Diese drei Punkte vor der Bestellung zu prüfen, genügt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Haben Sie sich entschieden, wartet der Katalog. Im Katalog sehen Sie Stoffe und Farben nebeneinander. Ein Foto zeigt nicht vollständig, wie das Licht durch das Gewebe fällt; dafür gibt es das Muster. Ein Muster anzufordern, setzt keinen Kauf voraus. Der Aufmaß-Termin schützt vor Zahlenfehlern; in Ihrem Servicegebiet wird für die Aufnahme kein Entgelt verlangt. Möchten Sie mit anderen Arten vergleichen, finden Sie die übrigen Konkurrenten auf der <a href=\"/de/vergleiche/\">Vergleichsseite</a>. Jeder Schritt bestätigt den vorherigen, ändern Sie deshalb die Reihenfolge nicht. Auch die Uhrzeit zu notieren, zu der das Tageslicht in den Raum fällt, erleichtert die Wahl. Liegen Sie außerhalb des Servicegebiets, können Sie mit der schriftlichen Anleitung selbst messen. Als Maß gilt die innere Glasfläche.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Vereinbaren Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +634,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Bietet Screen-Plissee Nachtprivatsphäre?",
-       "answer": "<p>Nein. Die Arbeitslogik des Screen-Stoffs basiert auf „Blick von innen nach außen“; bei eingeschalteter Nachtbeleuchtung ist es von außen sichtbar. Für Privatsphäre wird Plissee oder zusätzliche Gardine benötigt.</p>"
+       "question": "Was ist ein Screen-Plissee?",
+       "answer": "<p>Ein Screen-Plissee besteht aus einem Gewebe, das UV- und Sonnenstrahlen mindern soll. Es verhindert, dass sich der Raum übermäßig aufheizt. Sicht und Lichtdurchlass hängen vom Offenheitsfaktor des Gewebes ab.</p>"
       },
       {
-       "question": "Zeigt das Plissee nach draußen wie Screen?",
-       "answer": "<p>Nicht genau. Die Sheer-Stoffe des Plissees lassen weiches Licht durch, aber nicht den klaren Sicht-Effekt des Screens. Wenn Sicht kritisch ist, ist Screen überlegen.</p>"
+       "question": "Verdunkelt ein Screen-Plissee?",
+       "answer": "<p>Nein. Es soll die Sonne filtern, nicht das Licht ganz abhalten. Wenn Sie im Schlafzimmer ein dunkles Umfeld möchten, ist ein Plissee mit Blackout-Stoff sinnvoller.</p>"
       },
       {
-       "question": "Welches für welchen Raum?",
-       "answer": "<p>Arbeitszimmer und Aussichts-Fassade: Screen. Schlafzimmer, Badezimmer, Straßenseite: Plissee. Wohnzimmer taglastig: Screen, Nachtgebrauch: Plissee wird bevorzugt.</p>"
+       "question": "Versperrt ein Screen-Plissee den Blick nach draußen?",
+       "answer": "<p>In der Regel nicht. Wie viel Sicht bleibt, hängt vom Offenheitsfaktor des Gewebes ab. Testen Sie die Einsehbarkeit von außen bei eingeschaltetem Innenlicht nachts selbst am Muster.</p>"
       },
       {
-       "question": "Schneidet das Screen-Plissee Wärme ab?",
-       "answer": "<p>Ja, es schneidet die Sonnenwärme vor dem Glas ab und bietet Kühle im Sommer; es bietet jedoch keine Kälte-Dämmung im Winter. Plissee funktioniert mit seiner Zellstruktur in beiden Jahreszeiten.</p>"
+       "question": "Schützt ein Plissee vor der Sonne?",
+       "answer": "<p>Ja. Sonnenschutzstoff hält starke Sonne und Blendung ab, Voile mildert das Licht. Mit der Bedienung von oben und unten können Sie nur den Teil öffnen, den Sie brauchen.</p>"
+      },
+      {
+       "question": "Lässt sich ein Screen-Plissee an Formglas anbringen?",
+       "answer": "<p>Zur Verwendung von Screen an Formglas fand sich keine Quelle; klären Sie das mit dem Verkäufer. Für einen schrägen oder runden Rahmen wird ein Plissee nach Maß gefertigt.</p>"
+      },
+      {
+       "question": "Welchen UV-Wert hat ein Screen-Plissee?",
+       "answer": "<p>Der Wert hängt vom Produkt und von der Offenheit des Gewebes ab. Ein Prozentwert, der für ein ausländisches Produkt genannt wird, lässt sich nicht auf in der Türkei verkaufte Produkte übertragen. Den genauen Wert finden Sie in den technischen Angaben auf der Produktseite.</p>"
       }
      ]
     }
@@ -571,163 +664,186 @@
   "fr": {
    "title": "Store plissé vs Store screen",
    "slug": "store-plisse-vs-store-screen",
-   "summary": "Le store screen brise la lumière du soleil avec son tissu technique et préserve la vue extérieure. Le store plissé est axé intimité et occultation. Comparez la distinction bureau-maison.",
-   "meta_title": "Store plissé vs Store screen : contrôle solaire",
-   "meta_description": "Store plissé vs Store screen : vue extérieure, filtrage solaire, intimité nocturne et usages. La comparaison montre lequel vous convient le mieux.",
+   "summary": "Le screen filtre le soleil et garde la pièce fraîche ; le plissé dose la lumière par paliers. Tableau de huit critères, trois questions, verdict honnête.",
+   "meta_title": "Store plissé vs Store screen: différences et choix",
+   "meta_description": "Store plissé vs Store screen: le screen filtre le soleil et garde la pièce fraîche, le plissé dose la lumière. Huit critères et verdict honnête.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le tissu screen sert à affaiblir la chaleur avant qu’elle n’atteigne la vitre. Il réduit les UV et les rayons du soleil et évite la surchauffe de la pièce. Le store plissé, lui, gère la clarté : il peut adoucir la lumière, la réduire ou la couper entièrement. Si vous voulez garder la vue, le screen a l’avantage. Si vous avez besoin d’obscurité la nuit ou si la vitre a une forme spéciale, le plissé passe devant. Les sources turques donnent peu de valeurs techniques nettes pour cette catégorie ; le texte ne contient donc aucun chiffre. Les deux produits ont des rôles différents. Une chambre, un salon et une cuisine ne prennent pas la même décision. Huit critères s’affrontent dans le tableau, et trois questions courtes lient le choix à votre pièce.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du store screen sur huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store screen"
+      "Screen",
+      "Avantage"
      ],
      "rows": [
       [
-       "Vue (quand ouvert)",
-       "Partiellement",
-       "Vous voyez l'extérieur"
+       "Réduction des UV et du soleil",
+       "Le tissu pare-soleil coupe le soleil vif et l’éblouissement",
+       "Le tissu sert à réduire les UV et les rayons du soleil",
+       "Screen"
       ],
       [
-       "Vie privée nocturne",
-       "Oui",
-       "Non"
+       "Surchauffe",
+       "Peut être réduite avec les tissus pare-soleil et occultants",
+       "Évite la surchauffe de la pièce",
+       "Égalité"
       ],
       [
-       "Filtrage solaire",
-       "Partiellement",
-       "Coupe 95% UV"
+       "Vue vers l’extérieur",
+       "Le voilage réduit la visibilité depuis l’extérieur",
+       "La vue reste, selon le facteur d’ouverture du tissu",
+       "Screen"
       ],
       [
-       "Occultation",
-       "Complet avec occultant",
-       "Non"
+       "Obscurité totale",
+       "Possible avec un tissu occultant",
+       "Le but est de filtrer le soleil, pas d’obscurcir",
+       "Plissé"
       ],
       [
        "Isolation thermique",
-       "Bidirectionnelle",
-       "Soleil uniquement"
+       "Le tissu alvéolé peut aider",
+       "L’information sur l’isolation n’a pas été vérifiée",
+       "Plissé"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Non"
+       "Vitre de forme spéciale",
+       "Convient aux surfaces triangulaires, trapézoïdales, rondes et inclinées",
+       "Pour une vitre de forme spéciale, confirmation du fabricant nécessaire",
+       "Plissé"
       ],
       [
-       "Compatibilité bureau",
-       "Partiellement",
-       "Oui"
+       "Commande",
+       "À chaînette, sans cordon ou motorisée",
+       "Des modèles à commande par chaînette existent",
+       "Égalité"
       ],
       [
-       "Esthétique",
-       "Texture tissu",
-       "Maille technique"
+       "Ce qui fixe le prix",
+       "Dimensions, tissu, type de commande",
+       "Dimensions, ouverture du tissu, commande",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store screen"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Deux solutions techniques pour problèmes différents"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store screen est un système de store enrouleur technique qui filtre la lumière du soleil jusqu'à 95% avec son tissu en maille en fibres de verre/PVC tout en vous permettant de continuer à voir l'extérieur. Le store plissé, en revanche, se concentre sur la vie privée, l'occultation et l'isolation avec son tissu de pliage.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>La fonction de base du store screen est \"couper le soleil tout en préservant la vue\" : la vue reste visible même quand il est ouvert. Cependant, la nuit lorsque l'intérieur est éclairé, vous devenez visible de l'extérieur à l'envers. Le store plissé fournit une couverture complète. Même quand il est ouvert, il donne une vue sélective avec top-down.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Division des zones d'application"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store screen est standard dans les bureaux, vitrages de façade et espaces orientés vue. Inégalé pour la coupure des éblouissements. Le store plissé est le bon choix pour pièces de maison, façades nécessitant vie privée et fenêtres à forme.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Chaleur et énergie"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le tissu screen coupe la chaleur du soleil avant qu'elle n'atteigne la vitre, gardant l'intérieur frais. Le plissé avec sa structure cellulaire fournit une isolation bidirectionnelle en été comme en hiver.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Vie privée jour-nuit ininterrompue",
-      "Obscurité complète avec tissu occultant",
-      "Isolation thermique bidirectionnelle en été+hiver",
-      "Compatible avec vitrages à forme et entre-verres",
-      "Texture de tissu chaude pour décoration intérieure"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store screen"
+     "text": "Choisir en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un court sondage règle souvent l’affaire. Pensez à l’orientation de la fenêtre, à l’usage de la pièce et à la forme de la vitre. Un salon qui chauffe l’après-midi et une chambre où l’on dort la nuit ne veulent pas le même produit. Les questions ci-dessous rendent cette différence visible. Chaque réponse écarte un candidat ; vous examinez le reste de plus près. Si vous notez les réponses sur papier, <u>vous ne vous embrouillerez pas</u> au moment de l’achat. Le plus sûr est de répondre devant la vitre, en pleine journée. Regarder à midi montre la vraie lumière. Partager vos notes avec le foyer mène à un choix commun.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Vue extérieure continue même quand le store est fermé",
-      "Coupe 95% des éblouissements solaires (effet screen)",
-      "Coupure de chaleur avant la vitre — fraîcheur",
-      "Standard bureau et façade"
+      "<strong>Faut-il garder la vue vers l’extérieur ?</strong> Si oui, regardez le tissu screen ; sinon, passez à la question suivante.",
+      "<strong>Avez-vous besoin d’obscurité la nuit ?</strong> Si oui, choisissez un plissé à tissu occultant ; sinon, passez à la dernière question.",
+      "<strong>Votre vitre est-elle de forme spéciale ?</strong> Si oui, le plissé est fabriqué sur mesure ; si elle est rectangulaire, les deux produits sont candidats."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous travaillez de chez vous ou avez une vue"
+     "text": "Contrôle de la chaleur et des UV"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store screen : à choisir si…</strong> Pour usage bureau/orienté vue voulant préserver la vue tout en coupant le soleil, le screen est standard.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si la vie privée est importante"
+     "text": "<p>Le tissu screen a pour rôle d’affaiblir la chaleur avant qu’elle n’entre. Le tissu est conçu pour réduire les UV et les rayons du soleil. Ainsi, la température d’une pièce qui chauffe l’après-midi ne monte pas. Le degré d’effet dépend du facteur d’ouverture. Un fabricant étranger a pu donner la valeur UV en pourcentage. Ce chiffre ne s’applique pas aux produits vendus en Turquie, c’est pourquoi aucun pourcentage n’est indiqué. Le facteur d’ouverture influence à la fois la vue et la clarté qui entre dans la pièce. Les deux vont ensemble ; choisir l’un détermine l’autre. Cherchez les données UV et thermiques dans la description du produit ; à défaut, interrogez le vendeur. Dans cette catégorie, un exposé sans chiffres est le plus honnête.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Pour chambres, salles de bain et façades vers la rue, le plissé fournit vie privée et occultation.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez des fenêtres spéciales"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé fonctionne sur fenêtres à forme où le screen ne peut pas être appliqué.</p>"
+     "text": "<p>Le plissé aborde le sujet autrement. Les options comprennent le voilage, le mi-occultant et l’occultant. Les tissus pare-soleil coupent l’éblouissement intense, le voilage adoucit la lumière. Avec la commande haut-bas, la partie basse peut rester fermée et la partie haute ouverte. La clarté du jour entre ainsi, et l’intimité est préservée. Pour la chaleur, un tissu alvéolé peut aider, mais il n’existe pas de valeur de comparaison mesurée. Choisissez le tissu selon l’heure où la façade est la plus exposée. Régler la clarté toute la journée avec un seul réglage est impossible ; l’ouverture par paliers sert à cela.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Vue et occultation"
     },
     {
      "type": "paragraph",
-     "text": "<p>Screen pour usage bureau/orienté vue voulant préserver la vue tout en coupant le soleil ; plissé pour besoins de vie privée et occultation. Ils servent des objectifs différents.</p>"
+     "text": "<p>Dans la plupart des logements, la vue et l’intimité sont deux envies opposées. Grâce à son facteur d’ouverture, le screen ne ferme pas entièrement la vue. Le degré de visibilité varie selon le tissu. Avec une lampe allumée à l’intérieur la nuit, il faut tester sur un échantillon la visibilité depuis l’extérieur. Avec un plissé, le voilage limite les regards de la rue ; les options mi-occultante et occultante coupent davantage la lumière venue du dehors. Le screen n’est pas conçu pour cela. Dans une chambre ou une pièce télé, cette différence est décisive. Faites le choix selon cette pièce. Un modèle de store screen présenté en Turquie est en polyester, à commande par chaînette et à coffre en aluminium. Ce n’est que la description d’un seul exemple.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Peut-on poser un store sans percer ? Avec un plissé, oui. Le type à crochets se fixe sur les fenêtres ouvrantes et se pose et se retire facilement. Le type à visser convient aux fenêtres à cadre PVC et aux vitres fixes de balcon ; il existe aussi un type adhésif. Des dispositifs klemmfix, qui se fixent sur le battant sans percer, sont également disponibles. Pour le screen, vérifiez le détail de la pose dans l’annonce. Pour le plissé, la mesure se prend sur la surface intérieure de la vitre ; chaque battant d’une fenêtre ouvrante est saisi avec sa propre largeur et sa propre hauteur. Le guide se trouve sur le site. Mesurez deux fois et comparez ; si les chiffres diffèrent, mesurez de nouveau. Dans les zones de service, la visite de relevé est gratuite.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et limites"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Atouts du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Il coupe l’essentiel de la lumière avec un tissu occultant.",
+      "Il fonctionne dans les deux sens ; la partie inutile peut rester fermée.",
+      "Sur les vitres de forme spéciale, du triangle au rond, il convient grâce à la commande sur mesure.",
+      "Pour une pose sans perçage, il y a les crochets, l’adhésif ou le klemmfix.",
+      "Pour l’entretien, un simple chiffon humide suffit."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Atouts du store screen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Il réduit les UV et les rayons du soleil.",
+      "Il évite la surchauffe de la pièce.",
+      "Il permet de garder la vue vers l’extérieur.",
+      "La vue et la transmission de la lumière se choisissent selon le facteur d’ouverture.",
+      "Il propose des modèles simples à commande par chaînette."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le store screen est-il plus adapté ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si votre vrai souci est la chaleur, le screen est plus adapté. Dans une pièce exposée à l’ouest, où l’on étouffe l’après-midi, cette structure aide. Il en va de même si vous ne voulez pas renoncer à regarder dehors. Si vous ne cherchez pas un milieu sombre, les atouts du plissé n’entrent pas en jeu dans cette pièce. Le screen est alors <em>un choix raisonnable</em>. Le plissé garde sa place là où l’on veut de l’obscurité, une vitre de forme spéciale et une pose sans perçage. Pour les deux produits, le prix dépend des dimensions, du tissu et du type de commande. L’information à jour figure dans la description du produit concerné. Ne liez pas le choix à une seule ligne. Considérez aussi les lignes que le rival remporte.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La première erreur est de prendre le tissu screen pour un store occultant. Son but est de filtrer la chaleur, pas de couper la lumière. Lisez d’abord ce que le produit promet. La deuxième erreur est d’appliquer à un produit vendu en Turquie les pourcentages de produits étrangers. La valeur de chaque produit se lit dans sa propre description. La troisième erreur est de mesurer à l’extérieur du cadre de la fenêtre. Pour le plissé, la mesure de la vitre côté intérieur fait foi. Un échantillon réduit ces trois erreurs : vous voyez de vos yeux la transparence du tissu. L’échantillon n’oblige pas à acheter. Même un écart de quelques centimètres se remarque ; le store risque de ne pas couvrir entièrement la vitre. Vérifier ces trois points avant la commande suffit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vous avez décidé, le catalogue vous attend. Dans le catalogue, les tissus et les teintes apparaissent côte à côte. Une photo ne rend pas tout à fait le passage de la lumière à travers le tissu ; c’est le rôle de l’échantillon. Demander un échantillon n’oblige pas à acheter. La visite de relevé protège des erreurs de chiffres ; dans votre zone de service, aucun frais n’est demandé pour le relevé. Pour comparer avec d’autres types, retrouvez les autres rivaux sur la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. Chaque étape confirme la précédente, ne changez donc pas l’ordre. Noter l’heure à laquelle la lumière du jour entre dans la pièce facilite aussi le choix. Hors de la zone de service, vous pouvez mesurer vous-même avec le guide écrit. Pour la mesure, la surface intérieure de la vitre fait foi.</p><ol><li>Parcourez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez une <a href=\"/fr/rendez-vous-mesure/\">visite de relevé</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +854,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Le store screen fournit-il de la vie privée nocturne ?",
-       "answer": "<p>Non. La logique de fonctionnement du tissu screen est basée sur \"vue de l'intérieur vers l'extérieur\" ; lorsque les lumières intérieures sont allumées la nuit, il est visible de l'extérieur. Pour la vie privée, le plissé ou un rideau supplémentaire est nécessaire.</p>"
+       "question": "Qu’est-ce qu’un store screen ?",
+       "answer": "<p>Un store screen est fait d’un tissu servant à réduire les UV et les rayons du soleil. Il évite la surchauffe de la pièce. La vue et la transmission de la lumière varient selon le facteur d’ouverture du tissu.</p>"
       },
       {
-       "question": "Le plissé montre-t-il l'extérieur comme le screen ?",
-       "answer": "<p>Pas exactement. Les tissus sheer du plissé laissent passer une lumière douce mais ne donnent pas l'effet de vue claire du screen. Si la vue est critique, le screen est supérieur.</p>"
+       "question": "Un store screen occulte-t-il ?",
+       "answer": "<p>Non. Son but est de filtrer le soleil, pas de couper complètement la lumière. Si vous voulez une pièce sombre dans une chambre, un plissé à tissu occultant est plus logique.</p>"
       },
       {
-       "question": "Lequel pour quelle pièce ?",
-       "answer": "<p>Bureau et façade avec vue : screen. Chambre, salle de bain, façade rue : plissé. Salon à dominante diurne : screen, usage nocturne : plissé est préféré.</p>"
+       "question": "Un store screen empêche-t-il de voir dehors ?",
+       "answer": "<p>En général, non. Le degré de visibilité varie selon le facteur d’ouverture du tissu. Avec la lumière intérieure allumée la nuit, testez vous-même sur un échantillon la visibilité depuis l’extérieur.</p>"
       },
       {
-       "question": "Le store screen coupe-t-il la chaleur ?",
-       "answer": "<p>Oui, il coupe la chaleur du soleil avant la vitre et fournit de la fraîcheur en été ; cependant, il ne fournit pas d'isolation froide en hiver. Le plissé fonctionne dans les deux saisons avec sa structure cellulaire.</p>"
+       "question": "Le store plissé protège-t-il du soleil ?",
+       "answer": "<p>Oui. Le tissu pare-soleil coupe le soleil vif et l’éblouissement, le voilage adoucit la lumière. Avec la commande haut-bas, vous n’ouvrez que la partie nécessaire.</p>"
+      },
+      {
+       "question": "Peut-on poser un store screen sur une vitre de forme spéciale ?",
+       "answer": "<p>Aucune source n’a été trouvée sur l’usage du screen sur les vitres de forme spéciale ; clarifiez ce point avec le vendeur. Pour un cadre incliné ou rond, un plissé est fabriqué sur mesure.</p>"
+      },
+      {
+       "question": "Quelle est la valeur UV d’un store screen ?",
+       "answer": "<p>La valeur varie selon le produit et l’ouverture du tissu. Un pourcentage donné pour un produit étranger ne s’applique pas aux produits vendus en Turquie. Pour la valeur exacte, consultez les informations techniques de la fiche produit.</p>"
       }
      ]
     }
@@ -760,163 +884,186 @@
   "nl": {
    "title": "Plisségordijn vs. Screen-plissé",
    "slug": "plissegordijn-vs-screen-plisse",
-   "summary": "Screen-plissé breekt zonlicht met technische stof en behoudt het buitenzicht. Plissé is privacy- en blackout-georiënteerd. Vergelijk kantoor-thuis-onderscheid.",
-   "meta_title": "Plisségordijn vs. Screen-plissé: zonwering en privacy",
-   "meta_description": "Plisségordijn vs. Screen-plissé: uitzicht, zonfiltering, privacy 's nachts en gebruiksgebieden. De vergelijking laat zien welke van de twee bij u past.",
+   "summary": "Screen filtert de zon en houdt de kamer koeler; een plisségordijn regelt het licht stapsgewijs. Tabel met acht criteria, gids met drie vragen en een eerlijk oordeel.",
+   "meta_title": "Plisségordijn vs. Screen-plissé: verschillen en keuze",
+   "meta_description": "Plisségordijn vs. Screen-plissé: screen filtert de zon en houdt de kamer koeler, plissé regelt licht stapsgewijs. Acht criteria en drie vragen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Screendoek dient om de hitte te verzwakken voordat die het glas bereikt. Het vermindert uv- en zonnestralen en voorkomt dat de kamer te heet wordt. Een plisségordijn regelt daarentegen de helderheid: het kan het licht verzachten, dempen of helemaal tegenhouden. Wilt u het uitzicht behouden, dan heeft screen het voordeel. Hebt u ’s nachts duisternis nodig of heeft het glas een bijzondere vorm, dan loopt het plisségordijn voorop. Duidelijke technische waarden voor deze categorie zijn in Turkse bronnen schaars, daarom bevat de tekst geen cijfers. De twee producten vervullen verschillende taken. Slaapkamer, woonkamer en keuken nemen niet dezelfde beslissing. In de tabel strijden acht criteria, en drie korte vragen koppelen de keuze aan uw kamer.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Vergelijking van plisségordijn en screen-plissé op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Screen-plissé"
+      "Screen-plissé",
+      "Voordeel"
      ],
      "rows": [
       [
-       "Zicht (wanneer open)",
-       "Gedeeltelijk",
-       "U ziet naar buiten"
+       "Vermindering van uv en zon",
+       "Zonwerende stof houdt felle zon en verblinding tegen",
+       "De stof wordt gebruikt om uv- en zonnestralen te verminderen",
+       "Screen"
       ],
       [
-       "Nachtprivacy",
-       "Ja",
-       "Nee"
+       "Oververhitting",
+       "Kan worden verminderd met zonwerende en verduisterende stoffen",
+       "Voorkomt dat de kamer te heet wordt",
+       "Gelijkspel"
       ],
       [
-       "Zonfiltering",
-       "Gedeeltelijk",
-       "Sneed 95% UV"
+       "Uitzicht naar buiten",
+       "Vitrage vermindert de zichtbaarheid van buitenaf",
+       "Het uitzicht blijft, afhankelijk van de openheidsfactor van de stof",
+       "Screen"
       ],
       [
-       "Blackout",
-       "Volledig met blackout",
-       "Nee"
+       "Volledige duisternis",
+       "Mogelijk met verduisterende stof",
+       "Het doel is de zon te filteren, niet te verduisteren",
+       "Plissé"
       ],
       [
        "Warmte-isolatie",
-       "Twee-richtingen",
-       "Alleen zon"
+       "Celstof kan helpen",
+       "Informatie over isolatie is niet gecontroleerd",
+       "Plissé"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Nee"
+       "Glas met een bijzondere vorm",
+       "Geschikt voor driehoekige, trapeziumvormige, ronde en schuine vlakken",
+       "Bij glas met een bijzondere vorm is bevestiging van de fabrikant nodig",
+       "Plissé"
       ],
       [
-       "Kantoor-compatibiliteit",
-       "Gedeeltelijk",
-       "Ja"
+       "Bediening",
+       "Met ketting, zonder koord of motorisch",
+       "Er zijn modellen met kettingbediening",
+       "Gelijkspel"
       ],
       [
-       "Esthetiek",
-       "Stof-textuur",
-       "Technisch mesh"
+       "Wat de prijs bepaalt",
+       "Maat, stof, bedieningstype",
+       "Maat, openheid van de stof, bediening",
+       "Gelijkspel"
       ]
-     ],
-     "caption": "Plissé vs Screen-plissé vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Twee technische oplossingen voor verschillende problemen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het screen-plissé is een technisch rolgordijnsysteem dat zonlicht met zijn glasvezel-/PVC-blend-geweefde stof tot 95% filtert terwijl u nog steeds naar buiten kunt kijken. Het plissé-gordijn daarentegen richt zich met zijn vouwende stof op privacy, blackout en isolatie.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>De basisfunctie van het screen-plissé is \"de zon afsnijden terwijl het zicht wordt behouden\": het zicht blijft zichtbaar zelfs wanneer open. Echter, 's nachts wanneer de binnenkant is verlicht, wordt u omgekeerd van buitenaf zichtbaar. Het plissé-gordijn biedt volledige dekking. Zelfs wanneer open geeft het selectief zicht met top-down.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Toepassingsgebiedverdeling"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het screen-plissé is standaard in kantoren, facadeglas en zichtgerichte ruimtes. Onverslaanbaar bij zonlicht-demping. Het plissé-gordijn is de juiste keuze voor woonruimtes, privacy-behovende facades en vormramen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Warmte en energie"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>De screen-stof snijdt de zonnewarmte af voordat deze het glas bereikt, waardoor de binnenkant koel blijft. Het plissé met zijn cellulaire structuur biedt twee-richtings isolatie in zowel de zomer als winter.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Ononderbroken dag-nacht privacy",
-      "Volledige duisternis met blackout-stof",
-      "Twee-richtings warmte-isolatie in zomer+winter",
-      "Compatibel met vorm- en tussenverglas",
-      "Warme stoftextuur voor interieur"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Screen-plissé voordelen"
+     "text": "Kiezen in drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een korte peiling beslist het vaak. Denk aan de richting waarop het raam uitkijkt, het gebruiksdoel van de kamer en de vorm van het glas. Een woonkamer die ’s middags opwarmt en een kamer waarin ’s nachts wordt geslapen, willen niet hetzelfde product. De vragen hieronder maken dat verschil zichtbaar. Elk antwoord sluit een kandidaat uit; de rest bekijkt u nauwkeuriger. Schrijft u de antwoorden op papier, dan <u>raakt u bij de aankoop niet in de war</u>. De beste manier is de vragen midden op de dag voor het raam te beantwoorden. Kijken rond het middaguur toont het echte licht. Uw aantekeningen delen met het huishouden leidt tot een gezamenlijke keuze.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Buitenzicht blijft behouden zelfs wanneer gordijn gesloten is",
-      "Sneed 95% zon-verblinding (screen-effect)",
-      "Warmte-afsnijding voor glas — koelte",
-      "Kantoor- en facade-standaard"
+      "<strong>Moet het uitzicht blijven?</strong> Zo ja, kijk dan naar screendoek; zo niet, ga dan naar de volgende vraag.",
+      "<strong>Hebt u ’s nachts duisternis nodig?</strong> Zo ja, kies dan een plisségordijn met verduisterende stof; zo niet, ga dan naar de laatste vraag.",
+      "<strong>Heeft uw glas een bijzondere vorm?</strong> Zo ja, dan wordt het plisségordijn op maat gemaakt; is het rechthoekig, dan komen beide producten in aanmerking."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u thuis werkt of een uitzicht heeft"
+     "text": "Warmte- en uv-beheersing"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Screen-plissé als…</strong> Voor kantoor-/zichtgerichte gebruik die het zicht wil behouden terwijl de zon wordt afgesneden, is screen standaard.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als privacy belangrijk is"
+     "text": "<p>Screendoek heeft als taak de hitte te verzwakken voordat die binnenkomt. De stof wordt gemaakt om uv- en zonnestralen te verminderen. Zo stijgt de temperatuur van een kamer die ’s middags opwarmt niet. Hoe sterk het effect is, hangt af van de openheidsfactor. Een buitenlandse fabrikant geeft de uv-waarde mogelijk als percentage. Dat getal is niet toepasbaar op producten in Turkije, daarom staat hier geen percentage. De openheidsfactor beïnvloedt zowel het uitzicht als de helderheid in de kamer. Beide bewegen samen; de keuze voor het een bepaalt het ander. Zoek uv- en warmtegegevens in de productbeschrijving; ontbreken ze, vraag het dan de verkoper. In deze categorie is een verhaal zonder cijfers het eerlijkste.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Voor slaapkamers, badkamers en straat-facades biedt plissé privacy en blackout.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u speciale ramen heeft"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé werkt op vormramen waar screen niet kan worden toegepast.</p>"
+     "text": "<p>Het plisségordijn pakt dit anders aan. Tot de opties behoren vitrage, halfverduisterend en verduisterend. Zonwerende stoffen houden felle verblinding tegen, vitrage verzacht het licht. Bij bediening van boven en van onder kan het onderste deel dicht blijven en het bovenste open. Zo komt het daglicht binnen en blijft de privacy bewaard. Voor warmte kan een celstof helpen, maar er is geen gemeten vergelijkingswaarde. Kies de stof naar het uur waarop de gevel het hardst wordt getroffen. De helderheid de hele dag met één instelling regelen kan niet; stapsgewijs openen is hiervoor bedoeld.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Uitzicht en verduistering"
     },
     {
      "type": "paragraph",
-     "text": "<p>Screen voor kantoor-/zichtgerichte gebruik die het zicht wil behouden terwijl de zon wordt afgesneden; plissé voor privacy- en blackout-behoeften. Ze dienen verschillende doelen.</p>"
+     "text": "<p>In de meeste huizen zijn uitzicht en privacy twee tegengestelde wensen. Dankzij de openheidsfactor sluit screen het uitzicht niet helemaal af. Hoeveel u ziet, hangt van de stof af. Met een lamp aan binnen ’s nachts moet u de zichtbaarheid van buitenaf op een staal testen. Bij een plisségordijn beperkt vitrage de blikken van de straat; de opties halfverduisterend en verduisterend houden meer licht van buiten tegen. Screen is daar niet voor ontworpen. In een slaapkamer of tv-kamer is dit verschil bepalend. Maak de keuze voor die kamer. Een in Turkije aangeboden screen-rolgordijn is van polyester, wordt met een ketting bediend en heeft een aluminium cassette. Dat beschrijft slechts één voorbeeld.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en maten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kunt u een gordijn ophangen zonder te boren? Met een plisségordijn wel. Het type met haken hangt aan te openen ramen en is makkelijk te plaatsen en te verwijderen. Het schroeftype past op ramen met een pvc-kozijn en op vaste balkonbeglazing; er is ook een klevend type. Ook klemmfix-systemen, die zonder boren aan de raamvleugel vastzitten, zijn beschikbaar. Controleer bij screen de montagedetails in de advertentie. Bij het plisségordijn meet u aan de binnenkant van het glas; elke vleugel van een te openen raam voert u in met een eigen breedte en hoogte. De gids staat op de site. Meet twee keer en vergelijk; verschillen de getallen, meet dan opnieuw. In servicegebieden wordt voor het opmeetbezoek niets gerekend.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van plisségordijnen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Met verduisterende stof houdt het het meeste licht tegen.",
+      "Het werkt in twee richtingen; het deel dat u niet nodig hebt, kan dicht blijven.",
+      "Op glas met een bijzondere vorm, van driehoek tot rond, werkt het met een bestelling op maat.",
+      "Om zonder boren te monteren zijn er haken, klevend of klemmfix.",
+      "Voor onderhoud volstaat zelfs een vochtige doek."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van screen-plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het vermindert uv- en zonnestralen.",
+      "Het voorkomt dat de kamer te heet wordt.",
+      "Het laat u het uitzicht naar buiten behouden.",
+      "Uitzicht en lichtdoorlating worden gekozen via de openheidsfactor.",
+      "Het heeft eenvoudige modellen met kettingbediening."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is screen-plissé de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is hitte uw voornaamste zorg, dan is screen de betere keuze. In een kamer op het westen die ’s middags benauwd wordt, helpt deze opbouw. Hetzelfde geldt als u het uitzicht niet wilt opgeven. Zoekt u geen donkere omgeving, dan komen de sterke punten van het plisségordijn in deze kamer niet tot hun recht. Screen is dan <em>een redelijke keuze</em>. Het plisségordijn behoudt zijn plek waar duisternis, glas met een bijzondere vorm en montage zonder boren gewenst zijn. De prijs hangt bij beide producten af van maat, stof en bedieningstype. Actuele informatie staat in de beschrijving van het betreffende product. Koppel de keuze niet aan één regel. Weeg ook de regels die de concurrent wint.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De eerste fout is screendoek voor een verduisterend gordijn aanzien. Het doel is hitte te filteren, niet licht tegen te houden. Lees eerst wat het product belooft. De tweede fout is de percentages van buitenlandse producten toe te passen op een product in Turkije. De waarde van elk product moet in de eigen beschrijving worden gelezen. De derde fout is buiten het raamkozijn meten. Bij het plisségordijn geldt de maat van het binnenglas. Een staal verkleint deze drie fouten: u ziet de doorlating van de stof met eigen ogen. Voor een staal hoeft u niets te kopen. Zelfs een afwijking van enkele centimeters is merkbaar; het gordijn bedekt het glas mogelijk niet helemaal. Deze drie punten vóór de bestelling controleren is genoeg.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hebt u besloten, dan wacht de catalogus. In de catalogus staan stoffen en kleuren naast elkaar. Een foto toont niet helemaal hoe licht door de stof valt; daarvoor is het staal er. Een staal aanvragen vraagt geen aankoop. De opmeetafspraak beschermt tegen getalfouten; in uw servicegebied wordt voor het opmeten niets gerekend. Wilt u met andere soorten vergelijken, dan vindt u de andere concurrenten op de <a href=\"/nl/vergelijkingen/\">vergelijkingspagina</a>. Elke stap bevestigt de vorige, wijzig de volgorde dus niet. Ook het uur noteren waarop het daglicht de kamer binnenvalt, maakt de keuze makkelijker. Valt u buiten het servicegebied, dan kunt u zelf meten met de schriftelijke gids. Als maat geldt de binnenkant van het glas.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Plan een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1074,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Biedt screen-plissé nachtprivacy?",
-       "answer": "<p>Nee. De werklogica van de screen-stof is gebaseerd op \"zicht van binnen naar buiten\"; wanneer de binnenverlichting 's nachts aan staat, is het van buitenaf zichtbaar. Voor privacy is plissé of extra gordijn nodig.</p>"
+       "question": "Wat is een screengordijn?",
+       "answer": "<p>Een screengordijn is gemaakt van een stof die uv- en zonnestralen vermindert. Het voorkomt dat de kamer te heet wordt. Uitzicht en lichtdoorlating verschillen met de openheidsfactor van de stof.</p>"
       },
       {
-       "question": "Toont plissé naar buiten zoals screen?",
-       "answer": "<p>Niet precies. De sheer-stoffen van plissé laten zacht licht door maar geven niet het heldere zicht-effect van screen. Als zicht kritiek is, is screen superieur.</p>"
+       "question": "Verduistert een screengordijn?",
+       "answer": "<p>Nee. Het doel is de zon te filteren, niet het licht volledig tegen te houden. Wilt u in de slaapkamer een donkere omgeving, dan is een plisségordijn met verduisterende stof logischer.</p>"
       },
       {
-       "question": "Welke voor welke kamer?",
-       "answer": "<p>Kantoor enzicht-facade: screen. Slaapkamer, badkamer, straat-facade: plissé. Woonkamer daglastig: screen, nachtgEBRUIK: plissé wordt geprefereerd.</p>"
+       "question": "Belemmert een screengordijn het uitzicht naar buiten?",
+       "answer": "<p>Over het algemeen niet. Hoeveel u ziet, hangt af van de openheidsfactor van de stof. Test met binnenverlichting aan ’s nachts zelf op een staal hoe zichtbaar u van buitenaf bent.</p>"
       },
       {
-       "question": "Sneed screen-plissé warmte af?",
-       "answer": "<p>Ja, het snijdt de zonnewarmte voor het glas af en biedt koelte in de zomer; het biedt echter geen kou-isolatie in de winter. Plissé werkt met zijn cellulaire structuur in beide seizoenen.</p>"
+       "question": "Beschermt een plisségordijn tegen de zon?",
+       "answer": "<p>Ja. Zonwerende stof houdt felle zon en verblinding tegen, vitrage verzacht het licht. Met bediening van boven en van onder opent u alleen het deel dat nodig is.</p>"
+      },
+      {
+       "question": "Kan een screengordijn op glas met een bijzondere vorm?",
+       "answer": "<p>Over het gebruik van screen op glas met een bijzondere vorm is geen bron gevonden; vraag het de verkoper. Voor een schuin of rond kozijn wordt een plisségordijn op maat gemaakt.</p>"
+      },
+      {
+       "question": "Wat is de uv-waarde van een screengordijn?",
+       "answer": "<p>De waarde verschilt per product en per openheid van de stof. Een percentage dat voor een buitenlands product wordt genoemd, is niet toepasbaar op producten die in Turkije worden verkocht. Zie voor de exacte waarde de technische informatie op de productpagina.</p>"
       }
      ]
     }

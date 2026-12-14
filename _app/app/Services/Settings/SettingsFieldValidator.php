@@ -59,6 +59,11 @@ final readonly class SettingsFieldValidator
     private const array IDENTIFIER_PATTERNS = [
         'integrations.ga4_measurement_id' => '/^G-[A-Z0-9]{4,20}$/D',
         'integrations.gtm_container_id' => '/^GTM-[A-Z0-9]{4,12}$/D',
+        // A star score: one to five, with at most one decimal.
+        'contact.google_rating' => '/^(?:[1-4](?:\.\d)?|5(?:\.0)?)$/D',
+        // A store address, or a lone `#` until the app is in the store (the badge then leads nowhere yet).
+        'general.app_store_link' => '/^(?:#|https:\/\/\S+)$/D',
+        'general.google_play_link' => '/^(?:#|https:\/\/\S+)$/D',
         'integrations.meta_pixel_id' => '/^\d{3,20}$/D',
         // A GSM alphanumeric sender name has at most eleven characters (CR-02).
         'messaging.sms_sender_header' => '/^.{3,11}$/Du',
@@ -109,7 +114,7 @@ final readonly class SettingsFieldValidator
     private const string PHONE_SUFFIX = '_e164';
 
     /** @var list<string> addresses that are only ever printed for visitors, so they must be encrypted in transit */
-    private const array HTTPS_ONLY = ['legal.etbis_verification_url', 'contact.maps_share_url', 'contact.maps_url'];
+    private const array HTTPS_ONLY = ['legal.etbis_verification_url', 'contact.maps_share_url', 'contact.maps_url', 'contact.google_reviews_url', 'general.owner_url'];
 
     /** Contact lines printed as plain text on pages, documents and the machine-readable mirrors: the longest each may be, and no markup. */
     private const array PLAIN_TEXT_LENGTHS = [
@@ -203,7 +208,7 @@ final readonly class SettingsFieldValidator
         return match (true) {
             // Only the types the shop knows how to check (config/uploads.php); security.txt needs an address that reaches someone.
             $key === self::RATE_LIMITS_KEY => is_array($value) && RateLimitBounds::accepts($value),
-            $key === self::BRAND_COLOUR_KEY => is_string($value) && app(BrandColour::class)->contrastWithWhite($value) >= BrandColour::MINIMUM_CONTRAST,
+            $key === self::BRAND_COLOUR_KEY => is_string($value) && app(BrandColour::class)->isReadable($value),
             $key === self::UPLOAD_TYPES_KEY => is_array($value) && array_diff(array_map(strval(...), $value), self::knownUploadTypes()) === [],
             $key === self::SECURITY_CONTACT_KEY => $this->passes(is_string($value) ? (string) preg_replace('/^mailto:/', '', $value) : $value, 'email'),
             // The bar is one line on a phone (CJ-03).

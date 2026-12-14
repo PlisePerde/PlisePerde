@@ -17,6 +17,9 @@ return [
 
     'name' => env('APP_NAME', 'Laravel'),
 
+    /** The site version the footer shows beside the site map link; empty hides it. */
+    'version' => env('APP_VERSION'),
+
     /*
     | The web folder when it is not <application>/public (a simple hosting with one public_html folder); null keeps the default.
     */

@@ -26,7 +26,6 @@ final readonly class FooterPageLinks
         'samples' => 'samples.title',
         'blog' => 'store.blog.title',
         'appointment.request' => 'store.appointment.title',
-        'dealer.application' => 'store.dealer.title',
         'site-map' => 'layout.sitemap.title',
     ];
 
@@ -62,7 +61,7 @@ final readonly class FooterPageLinks
     {
         return DB::table('pages')->join('page_translations', 'page_translations.page_id', '=', 'pages.id')
             ->join('slugs', static fn ($join) => $join->on('slugs.page_id', '=', 'pages.id')->on('slugs.locale', '=', 'page_translations.locale'))
-            ->where('pages.status', PublicationStatus::Published->value)->whereNotIn('pages.kind', ['legal', Page::KIND_HOME, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::INFO_KINDS])
+            ->where('pages.status', PublicationStatus::Published->value)->whereNotIn('pages.kind', ['legal', Page::KIND_HOME, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::BLOG_CATEGORY_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::INFO_KINDS])
             ->where('page_translations.locale', $locale)->where('page_translations.is_ready', true)
             ->orderBy('pages.id')->limit(self::COMPANY_PAGES)->get(['pages.id', 'page_translations.title', 'slugs.slug'])->all();
     }

@@ -18,7 +18,7 @@
                         <x-store.icon :name="$item['icon']" size="lg" />
                         <span class="max-w-full wrap-anywhere hyphens-auto">{{ $item['label'] }}</span>
                         @if (($item['cart'] ?? false) || ($item['badge'] ?? 0) > 0)
-                            <span aria-hidden="true" @if ($item['cart'] ?? false) data-cart-badge @endif @if (($item['badge'] ?? 0) === 0) hidden @endif class="type-data absolute top-1 left-1/2 ms-2 bg-action-primary px-1 text-text-inverse"><span data-cart-badge-count>{{ $item['badge'] ?? 0 }}</span></span>
+                            <span aria-hidden="true" @if ($item['cart'] ?? false) data-cart-badge @endif @if (($item['badge'] ?? 0) === 0) hidden @endif class="type-data absolute top-1 left-1/2 ms-2 bg-action-primary px-1 text-action-primary-fg"><span data-cart-badge-count>{{ $item['badge'] ?? 0 }}</span></span>
                         @endif
                     </x-store.link>
                 @endif

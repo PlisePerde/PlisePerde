@@ -24,6 +24,9 @@ return [
     /** Edge length of the maskable icon; the artwork keeps inside the safe zone, the rest is filled with the theme colour. */
     'maskable_size' => 512,
 
+    /** Corner radius of the plain install icons, in percent of their side; maskable icons stay square. */
+    'corner_radius_percent' => 22,
+
     /** Share of the maskable icon that holds the artwork, in percent (W3C safe zone is a circle of 80 %). */
     'maskable_artwork_percent' => 80,
 

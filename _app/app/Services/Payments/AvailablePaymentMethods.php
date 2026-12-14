@@ -17,21 +17,17 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class AvailablePaymentMethods
 {
-    public function __construct(private PaymentSettings $settings, private EnabledCardMethod $card, private BankTransferPayments $transfers, private BaseCurrency $baseCurrency, private DomesticZones $zones) {}
+    public function __construct(private PaymentSettings $settings, private EnabledCardMethod $card, private BankTransferPayments $transfers, private BaseCurrency $baseCurrency) {}
 
     /**
-     * The methods of a cart: card payment (iyzico, PayTR) only in a domestic region (personas.md: the EU pays by bank transfer
-     * or orders on WhatsApp), the rest as forCurrency() says.
+     * The methods of a cart: the ones its currency allows, as forCurrency() says. A card is offered in every region (14.12.2026, ADR-0806):
+     * the hosted card providers charge in the cart's own currency.
      *
      * @return list<PaymentMethod> in display order
      */
     public function forCart(?Cart $cart): array
     {
-        $methods = $this->forCurrency($this->currencyOf($cart));
-
-        return $cart instanceof Cart && ! $this->zones->isDomestic($cart->zone_id)
-            ? array_values(array_filter($methods, static fn (PaymentMethod $method): bool => ! $method->isCard()))
-            : $methods;
+        return $this->forCurrency($this->currencyOf($cart));
     }
 
     /**

@@ -45,6 +45,7 @@ final readonly class SettingsArrayFields
 
     private const array KINDS = [
         'general.brand_slogan' => ArrayFieldKind::LocalizedText,
+        'general.footer_description' => ArrayFieldKind::LocalizedText,
         'cart.room_suggestions' => ArrayFieldKind::LocalizedText,
         'contact.form_topics' => ArrayFieldKind::LocalizedLongText,
         'legal.additional_cookies' => ArrayFieldKind::LocalizedLongText,
@@ -74,6 +75,7 @@ final readonly class SettingsArrayFields
         'backup.destinations' => ArrayFieldKind::StringList,
         'payments.cash_on_delivery_product_types' => ArrayFieldKind::StringList,
         'regions.detection_order' => ArrayFieldKind::StringList,
+        'regions.locale_countries' => ArrayFieldKind::LocalizedText,
         'security.mfa_required_roles' => ArrayFieldKind::StringList,
         'security.allowed_upload_mimes' => ArrayFieldKind::StringList,
         'seo.indexable_locales' => ArrayFieldKind::StringList,

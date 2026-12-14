@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="content" :title="__('samples.title')" :description="__('samples.intro')" />
+    <x-store.page-header :title="__('samples.title')" :description="__('samples.intro')" />
 
     <section class="container-page section-space">
         <livewire:store.fabric-sample-catalog />

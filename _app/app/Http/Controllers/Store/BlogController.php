@@ -6,6 +6,8 @@ namespace App\Http\Controllers\Store;
 
 use App\Services\Catalog\Listing\ForeignPageParameter;
 use App\Services\Catalog\Listing\ListingParams;
+use App\Services\Content\BlogCategoryPages;
+use App\Services\Content\BlogPageTexts;
 use App\Services\Content\PublishedPosts;
 use App\Services\Routing\PagePaginator;
 use App\Services\Routing\StorePages;
@@ -22,13 +24,15 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 
 /**
- * The blog index at /blog/: published posts that are ready in the visitor's language, newest first, paged under the page
- * parameter name of the language (URL-42): `?sayfa=2` has its own canonical, `?sayfa=1` goes to the bare address and a page past the
- * last one is a 404 (URL-45). The page size is `blog.per_page`.
+ * The blog index at /blog/: published posts that are ready in the visitor's language, cornerstone guides first, then newest first, paged
+ * under the page parameter name of the language (URL-42): `?sayfa=2` has its own canonical, `?sayfa=1` goes to the bare address and a
+ * page past the last one is a 404 (URL-45). The page size is `blog.per_page`. Above the list stand the introduction, the cornerstone
+ * guides and the categories; a topic link of the old kind (`?konu=`) goes to the category page (ADR-0803). A search shows every match on
+ * one page that is not indexed.
  */
 final readonly class BlogController
 {
-    public function __construct(private PublishedPosts $posts, private StorePages $pages, private SeoMetaResolver $seo, private ListingParams $listingParams, private JsonLdBuilder $jsonLd, private RouteAlternates $routes, private PagedAlternates $pagedAlternates, private GeneralSettings $general, private RouteSeoDefaults $defaults, private ForeignPageParameter $foreignPage) {}
+    public function __construct(private PublishedPosts $posts, private StorePages $pages, private SeoMetaResolver $seo, private ListingParams $listingParams, private JsonLdBuilder $jsonLd, private RouteAlternates $routes, private PagedAlternates $pagedAlternates, private GeneralSettings $general, private RouteSeoDefaults $defaults, private ForeignPageParameter $foreignPage, private BlogCategoryPages $categories, private BlogPageTexts $texts) {}
 
     public function __invoke(Request $request): View|RedirectResponse
     {
@@ -39,12 +43,15 @@ final readonly class BlogController
         }
 
         $base = $this->pages->url('blog');
-        $topics = $this->posts->topics($locale);
         $topic = $this->query($request, 'blog.topic_parameter', $locale);
         $search = $this->query($request, 'blog.search_parameter', $locale);
 
-        if (isset($topics[$topic]) || $search !== '') {
-            return $this->filtered($base, $topics, isset($topics[$topic]) ? $topic : null, $search, $locale);
+        if ($topic !== '') {
+            return redirect($this->categoryAddress($topic, $locale) ?? $base, 301);
+        }
+
+        if ($search !== '') {
+            return $this->filtered($base, $search, $locale);
         }
 
         $name = $this->listingParams->name('page', $locale);
@@ -56,7 +63,7 @@ final readonly class BlogController
         }
 
         $page = $raw === null ? 1 : (int) $raw;
-        $total = $this->posts->count($locale);
+        $total = $this->posts->listedCount($locale);
         abort_if($page > max(1, (int) ceil($total / $perPage)), 404);
 
         $paginator = new PagePaginator($this->posts->page($locale, $page, $perPage), $total, $perPage, $page, ['path' => $base, 'pageName' => $name]);
@@ -65,21 +72,32 @@ final readonly class BlogController
         $default = $this->defaults->for(SeoTarget::ROUTE_BLOG_INDEX, $locale);
         $title = $default['title'];
         $site = rtrim($this->general->site_url, '/');
-        $listed = array_values(array_map(static fn (array $item): array => ['name' => (string) $item['title'], 'url' => $site.$item['url']], $paginator->items()));
+        $startHere = $this->posts->cornerstones($locale);
+        // What the page shows, in the order it shows it: the "start here" guides above the first page of the list.
+        $shown = $page === 1 ? [...$startHere, ...$paginator->items()] : $paginator->items();
+        $listed = array_values(array_map(static fn (array $item): array => ['name' => (string) $item['title'], 'url' => $site.$item['url'], 'date' => $item['date']?->toAtomString()], $shown));
+        $before = $page === 1 ? 0 : ($page - 1) * $perPage + count($startHere);
         $alternates = $this->routes->indexable('blog', $locale) ? $this->routes->all('blog') : [];
 
         if ($page > 1) {
-            $alternates = $this->pagedAlternates->apply($alternates, fn (string $code): ?string => $this->posts->count($code) > ($page - 1) * $perPage ? $this->listingParams->name('page', $code).'='.$page : null);
+            $alternates = $this->pagedAlternates->apply($alternates, fn (string $code): ?string => $this->posts->listedCount($code) > ($page - 1) * $perPage ? $this->listingParams->name('page', $code).'='.$page : null);
         }
 
+        $texts = $this->texts->for($locale);
+
         return view('store.blog', [
-            ...$this->tools($base, $topics, null, '', $locale),
+            ...$this->tools($base, $this->categories->cards($locale), '', $locale),
+            'intro' => $texts['intro'] ?? (string) __('store.blog.intro'),
+            'startHere' => $page === 1 ? $startHere : [],
+            'categoryCards' => $this->categories->cards($locale),
+            'trust' => $texts['trust_text'] === null ? null : ['title' => $texts['trust_title'], 'text' => $texts['trust_text']],
+            'next' => $this->texts->nextStep($locale),
             'items' => $paginator->items(),
             'paginator' => $paginator,
             'firstUrl' => $base,
             'canonical' => $canonical,
             'alternates' => $alternates,
-            'jsonLd' => $this->jsonLd->category($title, (string) $default['description'], $canonical, $locale, $this->jsonLd->trail($locale, $title, $canonical), $listed, ($page - 1) * $perPage),
+            'jsonLd' => $this->jsonLd->blogIndex($title, (string) $default['description'], $canonical, $locale, $this->jsonLd->trail($locale, $title, $canonical), $listed, $before),
             'seo' => $this->seo->resolve(SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX), $locale, $default['page_type'], $default['title'], $default['description'], page: $page),
         ]);
     }
@@ -92,17 +110,34 @@ final readonly class BlogController
     }
 
     /**
-     * A topic or a search shows every match on one page. The page is not indexed: its posts are listed by the index itself.
-     *
-     * @param  array<string, string>  $topics
+     * The address of the category page an old topic link names (`?konu=genel`), or null when no visible category has that address.
      */
-    private function filtered(string $base, array $topics, ?string $topic, string $search, string $locale): View
+    private function categoryAddress(string $topic, string $locale): ?string
+    {
+        foreach ($this->categories->cards($locale) as $card) {
+            if (basename(rtrim($card['path'], '/')) === $topic) {
+                return $card['path'];
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * A search shows every match on one page. The page is not indexed: its posts are listed by the index itself.
+     */
+    private function filtered(string $base, string $search, string $locale): View
     {
         $default = $this->defaults->for(SeoTarget::ROUTE_BLOG_INDEX, $locale);
 
         return view('store.blog', [
-            ...$this->tools($base, $topics, $topic, $search, $locale),
-            'items' => $this->posts->matching($locale, $topic, $search),
+            ...$this->tools($base, $this->categories->cards($locale), $search, $locale),
+            'intro' => $this->texts->for($locale)['intro'] ?? (string) __('store.blog.intro'),
+            'startHere' => [],
+            'categoryCards' => $this->categories->cards($locale),
+            'trust' => null,
+            'next' => null,
+            'items' => $this->posts->matching($locale, $search),
             'paginator' => null,
             'firstUrl' => $base,
             'canonical' => $this->routes->canonical('blog', $locale),
@@ -115,20 +150,15 @@ final readonly class BlogController
     }
 
     /**
-     * The search box and the topic links above the list.
+     * The search box and the links to the category pages above the list.
      *
-     * @param  array<string, string>  $topics
+     * @param  list<array{name: string, title: string, summary: string|null, url: string, path: string, count: int}>  $categories
      * @return array{search: string, searchName: string, searchAction: string, topics: list<array{label: string, url: string, current: bool}>, isFiltered: bool}
      */
-    private function tools(string $base, array $topics, ?string $topic, string $search, string $locale): array
+    private function tools(string $base, array $categories, string $search, string $locale): array
     {
-        $name = (string) __('blog.topic_parameter', [], $locale);
-        $links = [];
+        $links = array_map(static fn (array $card): array => ['label' => $card['name'], 'url' => $card['path'], 'current' => false], $categories);
 
-        foreach ($topics as $slug => $label) {
-            $links[] = ['label' => $label, 'url' => $base.'?'.$name.'='.$slug, 'current' => $slug === $topic];
-        }
-
-        return ['search' => $search, 'searchName' => (string) __('blog.search_parameter', [], $locale), 'searchAction' => $base, 'topics' => $links, 'isFiltered' => $topic !== null || $search !== ''];
+        return ['search' => $search, 'searchName' => (string) __('blog.search_parameter', [], $locale), 'searchAction' => $base, 'topics' => $links, 'isFiltered' => $search !== ''];
     }
 }

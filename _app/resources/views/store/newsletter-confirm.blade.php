@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('newsletter.confirm.title')" :description="__('page_header.descriptions.newsletter_confirm')" />
+    <x-store.page-header :title="__('newsletter.confirm.title')" :description="__('page_header.descriptions.newsletter_confirm')" />
 
     <section class="container-page section-space">
         @if ($state === 'ask')

@@ -4,29 +4,28 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    {{-- Page header type B (Q-12): title, lead, then author, dates, reading time and the share action. --}}
-    <x-store.page-header type="blog-post" :schema="false" :title="$title" :description="$excerpt" :breadcrumbs="$breadcrumbs">
-        <p class="type-caption w-full">
-            @if ($author)@if ($authorUrl)<x-store.link :href="$authorUrl" rel="author" class="tap inline-flex min-h-11 items-center underline">{{ __('store.blog.by', ['author' => $author]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $author]) }}@endif · @endif
-            <time datetime="{{ $published?->toDateString() }}">{{ $published ? app(\App\Services\Localization\ShopClock::class)->displayDate($published) : '' }}</time>
-            @if ($updated) · {{ __('store.blog.updated') }} <time datetime="{{ $updated->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($updated) }}</time>@endif
-            @if ($minutes) · {{ __('store.blog.minutes', ['count' => $minutes]) }}@endif
-        </p>
-        <x-store.button type="button" variant="secondary" data-shell-share>{{ __('store.pwa.share') }}</x-store.button>
-    </x-store.page-header>
+    <x-store.page-header :schema="false" :title="$title" :description="$excerpt" :breadcrumbs="$breadcrumbs" />
 
-    <div class="container-page min-w-0">
-        <x-store.toc target="#post-body" :headings="count($tocHeadings) >= 2 ? $tocHeadings : []" />
-    </div>
-
-    <article id="post-body" class="container-page section-space min-w-0">
+    <div class="container-page section-space flex min-w-0 flex-wrap items-start gap-group lg:gap-x-10">
+    <article id="post-body" class="min-w-0 flex-1 basis-96">
         <div class="flex min-w-0 flex-col gap-stack">
         @if ($cover !== null)
             <img src="{{ $cover->url }}" srcset="{{ $cover->srcset }}" sizes="(min-width: 48rem) 48rem, 100vw" alt="{{ $cover->alt !== '' ? $cover->alt : $title }}" width="{{ $cover->width }}" height="{{ $cover->height }}" fetchpriority="high" decoding="async" class="aspect-[16/9] w-full object-cover">
         @endif
             <x-store.content-blocks :blocks="$blocks" anchored />
+            <p class="type-caption" data-byline>
+                @if ($author)@if ($authorUrl)<x-store.link :href="$authorUrl" rel="author" class="tap inline-flex min-h-11 items-center underline">{{ __('store.blog.by', ['author' => $author]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $author]) }}@endif · @endif
+                <time datetime="{{ $published?->toDateString() }}">{{ $published ? app(\App\Services\Localization\ShopClock::class)->displayDate($published) : '' }}</time>
+                @if ($updated) · {{ __('store.blog.updated') }} <time datetime="{{ $updated->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($updated) }}</time>@endif
+                @if ($minutes) · {{ __('store.blog.minutes', ['count' => $minutes]) }}@endif
+            </p>
         </div>
     </article>
+    <div class="blog-sidebar contents w-full shrink-0 lg:flex lg:w-64 lg:max-w-64 lg:flex-col lg:gap-form-section" data-post-sidebar>
+        <x-store.toc class="max-lg:order-first max-lg:w-full" target="#post-body" :headings="count($tocHeadings) >= 2 ? $tocHeadings : []" :sticky="false" :ruled="true" />
+        <x-store.blog-sidebar :bare="true" :action="$searchAction" :name="$searchName" :categories="$blogCategories" :all-url="$searchAction" :current="$currentCategory" />
+    </div>
+    </div>
 
     @php
         $relatedItems = [];

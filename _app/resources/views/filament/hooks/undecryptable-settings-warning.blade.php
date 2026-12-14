@@ -5,7 +5,7 @@
 @if ($keys !== [])
     <x-filament::callout
         color="danger"
-        icon="heroicon-o-key"
+        icon="heroicon-m-key"
         :heading="__('settings_rules.undecryptable_title')"
         :description="__('settings_rules.undecryptable_body', ['fields' => implode(', ', $fields)])"
     />

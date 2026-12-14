@@ -5,445 +5,595 @@
   "tr": {
    "title": "Kış Bahçesi Plise Perde",
    "slug": "kis-bahcesi-plise-perde",
-   "summary": "Kış bahçesinde cam yüzeyin çokluğu ısı ve parlama yaratır; yan ve eğimli tavan camlarına ölçüyle uygulanan, petek kumaş seçenekli plise perde bu yükü hafifletir.",
-   "meta_title": "Kış Bahçesi Plise Perde | Tavan ve Yan Camlara",
-   "meta_description": "Kış Bahçesi Plise Perde: kış bahçesi yan ve tavan camları için ölçüye özel üretim; güneşi yönetir, gün boyu ışığı ve ısıyı dengeler, rahat kullanım sunar.",
+   "summary": "Kış bahçesinde tavan ve yan camlar güneşi farklı açılarla alır. Plise perde her cama ayrı ışık sınıfı seçmenize ve parlamayı yönetmenize izin verir.",
+   "meta_title": "Kış Bahçesi Plise Perde: Tavan ve Yan Camlar",
+   "meta_description": "Kış Bahçesi Plise Perde: tavan, eğimli ve yan camlarda parlamayı süzen, ölçüye özel üretilen perde. Işık sınıfını ve sistemi cama göre seçin.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Kış Bahçesinde Plise Perde Neden Uygun?"
+     "text": "Her Yönden Güneş Alan Mekân"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kış bahçesi neredeyse tamamen camdan oluşur. Yazın öğle güneşi içeriyi bunaltır, kışın cam yüzeyi soğuk hissi verir. Tavan camlarının büyük bölümüne klasik bir perde asmak ise çoğu zaman mümkün değildir.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde kanatla birlikte hareket ettiği için hem yan camlara hem de eğimli ya da yatay tavan camlarına özel ölçüyle uygulanabilir. Işık da her cepheden aynı gelmez: sabah doğu, öğleden sonra batı güneşi vurur. Her cephe için ayrı kumaş ve açıklık seçebilirsiniz.</p>"
+     "text": "<p>Kış Bahçesi Plise Perde, cam yüzeyi geniş bir mekânda güneşi ve parlamayı yönetir. Duvar yok denecek kadar azdır, çatı da camdır. Gün boyu dönen güneş her yüzü sırayla ısıtır. Sabah doğu camı kamaştırır, öğleden sonra batı cephesi bunaltır. Cam alan genişledikçe <u>gölge bulmak</u> zorlaşır. Bu mekân gün ışığını sevenlerindir; amaç kesmek değil, ayarlamaktır. Plise her cama kendi ölçüsünde üretildiği için <strong>her cepheye ayrı ışık sınıfı</strong> seçtirir. Doğuyu açık, batıyı kapalı tutmak mümkündür. Kahvaltı köşesi doğuda, okuma köşesi batıda kalıyorsa oturma düzeni de buna göre kurulur.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kış Bahçesi İçin Hangi Kumaş ve Model?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Güneşin Yoğun Olduğu Tavan Camları"
+     "text": "Tavan ile Yan Yüz Aynı İşi Görmez"
     },
     {
      "type": "paragraph",
-     "text": "<p>Tavandan gelen ışık doğrudan ve sert olduğu için bu camlarda yarı karartma ya da gün ışığı kumaşı uygundur. Perdeyi kademeli kapatarak bitkilere ve oturma alanına düşen ışığı ayarlarsınız. Açık renkli kumaşlar ışığı yumuşatır, koyu renkler daha çok keser. Karar vermeden önce numuneyi cama tutup gün boyu izlemek iyi bir yöntemdir.</p>"
+     "text": "<p>Tepedeki cam ile yandaki cam aynı işi görür mü? Hayır. Yan yüz güneşi belli bir açıyla alır, üst yüzey öğle saatinde dik yük bindirir. Aynı kumaş iki yerde farklı sonuç verir. Tepede <strong>yarı karartma</strong> yoğunluğu keserken yan camda manzarayı koruyan tül yeterli olabilir. Tam karartma bu mekânda nadiren aranır; kenarlardan <u>ışık sızabileceğini</u> bilmek gerekir. Yüksek bölümlerde motorlu ya da dokunuşla çalışan düzen aranır. Çocuklar da kullanıyorsa sarkan kordon sorun çıkarır; dokunuşla çalışan model daha uygundur.</p>"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Cam ile Oda Arasında Hava Katmanı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Petek (hücresel) kumaş, cam ile oda arasında bir hava katmanı oluşturur ve yalıtıma yardımcı olur. Kışın soğuk camın etkisini yumuşatmaya katkı sağlar; kesin bir tasarruf rakamı vermiyoruz.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Yüksek Camlar İçin Motorlu Kullanım"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Tavana yakın ve ulaşılması zor kanatları elle yönetmek zahmetlidir. Motorlu ve uzaktan kumandalı seçenekle bu camlar oturduğunuz yerden açılır ve kapanır; birden çok cam grup kontrolüyle yönetilebilir.</p>"
+     "type": "table",
+     "columns": [
+      "Pencere durumu",
+      "Seçilecek ışık ve açılış",
+      "Dikkat noktası"
+     ],
+     "rows": [
+      [
+       "Güneye bakan tavan camı",
+       "Yarı karartma, gün boyu kademeli kapanış",
+       "Öğle saatinde parlama artar"
+      ],
+      [
+       "Batıya bakan yan yüz",
+       "Yarı karartma; alçak güneşe karşı",
+       "Akşamüstü güneş göz hizasına iner"
+      ],
+      [
+       "Alınlıktaki üçgen cam",
+       "Tül, biçime göre kesilmiş perde",
+       "Yüksekte olduğundan motorlu çalışma düşünülebilir"
+      ],
+      [
+       "Bahçeye açılan kapı camı",
+       "Kanatla hareket eden kasalı sistem",
+       "Sık kullanılan geçişte kordonsuz seçenek rahat eder"
+      ]
+     ],
+     "caption": "Kış bahçesinde pencere durumuna göre seçim"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kış Bahçesi Camları İçin Ölçü ve Montaj"
+     "text": "Isınan Cam, İç Perde, Dış Gölgeleme"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kış bahçesinde camlar farklı açılarda, bazen üçgen ya da yamuk biçimlerde olur. Eğimli, tavan ve şekilli camlara özel ölçüyle uygulanır; çift cam arası montaj seçeneği de vardır. Her camı ayrı ölçün; aynı cephedeki camlar bile birbirinden farklı çıkabilir.</p>"
+     "text": "<p>Güneş alan cam ısınır, sıcaklık odaya yayılır. İçerideki perde bu ısıyı camın içeri bakan yüzünde karşılar; dışarıda durdurmaz. Çatıya ya da cama dışarıdan eklenen <strong>gölgeleme</strong> ise ışınları cama varmadan keser. Genel kabul de bu yöndedir: dış gölgeleme ısı konusunda iç perdeden daha etkilidir. Plise perde parlamayı ve doğrudan aydınlığı denetleyen bir <strong>iç çözümdür</strong>; ısı yükünü ortadan kaldırmayı vaat etmez. Yine de öğle saatinde perdeyi indirmek, oturma köşesinin güneşle yüz yüze kalmasını önler. Kış güneşi alçaktan gelir, odanın derinliğine uzanır. O mevsimde perdeyi açmak <em>kış aydınlığını</em> içeri alır.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "text": "Cam Cephelerin Hızlı Dağılımı"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Kış bahçesinin tavan camlarına plise perde takılır mı?",
-       "answer": "<p>Eğimli ve yatay camlar için özel ölçüyle üretim yapılır. Cam açısı ve kanat ölçüsü netleştikten sonra uygun sistem seçilir.</p>"
-      },
-      {
-       "question": "Yazın sera etkisini azaltır mı?",
-       "answer": "<p>Güneşi cam hizasında kesen kumaşlar içeri giren ısıyı azaltmaya yardımcı olur. Petek kumaş ek bir hava katmanı oluşturur.</p>"
-      },
-      {
-       "question": "Petek kumaş kışın işe yarar mı?",
-       "answer": "<p>Camla oda arasında hava katmanı oluşturduğu için yalıtıma yardımcı olur. Yine de kesin bir enerji tasarrufu vaat edilmez.</p>"
-      },
-      {
-       "question": "Bitkilerin olduğu ortamda hangi kumaş seçilmeli?",
-       "answer": "<p>Gün ışığı kumaşı bitkilere ışık vermeye devam eder. Yoğun güneş alan kısımlar için yarı karartma da kullanılabilir.</p>"
-      }
+      "Dik yan camlar: alçak açıdan gelen güneşi tül ya da yarı karartma yumuşatır.",
+      "Tavan camı: tepeden vuran güneşi yarı karartma keser, tül gün ışığını korur.",
+      "Üçgen alınlık: biçime göre kesilen perde boşluk bırakmaz, dışarı taşmaz.",
+      "Bahçe kapısı camı: kanatla birlikte hareket eden düzen geçişi engellemez."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Camınız Hangisine Benziyor?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Pencereniz başınızın üstünde, yataya yakın bir cam mı?",
+      "Pencereniz eğimle yükselen bir yan yüz mü?",
+      "Pencereniz sivri uçlu, üçgen bir alınlık mı?",
+      "Pencereniz dik duran, dikdörtgen bir cam mı?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Rengi kış bahçesinin kendi aydınlığında seçmek hata payını azaltır. <a href=\"/kumas-numuneleri/\">Kumaş numuneleri</a> bu karşılaştırmayı gün boyu yapmanıza izin verir. İlk soruya olumlu yanıt verenlere <a href=\"/tavan-plise-perde/\">tavan plise perde</a> yol gösterir. İkinci soru <a href=\"/egimli-plise-perde/\">eğimli plise perde</a>, üçüncü soru <a href=\"/ucgen-plise-perde/\">üçgen plise perde</a> yönünü gösterir. Dördüncü soru <a href=\"/yatay-plise-perde/\">yatay plise perde</a> demektir. Benzer ihtiyaçlar <a href=\"/veranda-plise-perde/\">veranda</a> ve <a href=\"/cati-kati-plise-perde/\">çatı katı</a> sayfalarında da işlenir. Numune üzerinde <em>üç sınıfın farkı</em> gözle ayrılır. Kenardan sızan ışık da ancak yerinde fark edilir. Seçimi camın duruşuna bakarak yapın; tablo bu eşleşmeyi hızlandırır. Kış bahçesi çoğunlukla birden fazla bölümden oluşur, her bölüm ayrı değerlendirilir.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kış bahçesinin tavan camına plise perde uygulanır mı?",
+     "answer": "Yataya yakın camlar için tavan sistemi vardır; yan teller perdeyi yüzeye yakın tutar. Cam ölçüsü ve eğimi sipariş sırasında belirtilir, perde buna göre üretilir."
+    },
+    {
+     "question": "Kış bahçesinde hangi ışık sınıfı seçilir?",
+     "answer": "Güneşin tepeden geldiği camlarda yarı karartma, manzaranın korunacağı yan yüzlerde tül uygundur. Tam karartmada kenarlardan ışık sızabilir; çoğu kış bahçesi için gerekmez."
+    },
+    {
+     "question": "Plise perde kış bahçesinin ısınmasını önler mi?",
+     "answer": "Hayır, ısınmayı ortadan kaldırmaz. Perde cam ısındıktan sonra iç yüzde durur ve parlamayı kısar. Dışarıdan yapılan gölgeleme ışınları camdan önce keser; ikisi farklı çözümlerdir."
+    },
+    {
+     "question": "Yüksek camlar nasıl yönetilir?",
+     "answer": "Ulaşılması zor camlar için motorlu seçenek bulunur. Alt uca dokunmayla çalışan modelde sarkan parça olmaz; kapı önlerinde de rahat kullanılır."
     }
    ]
   },
   "en": {
    "title": "Pleated Blind for Winter Garden",
    "slug": "pleated-blind-for-winter-garden",
-   "summary": "A winter garden has so much glass that heat and glare build up. Made-to-measure pleated blinds with honeycomb fabric options for side and sloped roof glass ease the load.",
-   "meta_title": "Pleated Blind for Winter Garden | Roof and Side Glass",
-   "meta_description": "Pleated Blind for Winter Garden: made-to-measure blinds for winter garden side and roof windows that manage the sun and balance light and heat.",
+   "summary": "In a winter garden the roof and side glass take the sun at different angles. A pleated blind lets you choose a separate light class for each window and manage glare.",
+   "meta_title": "Pleated Blind for Winter Garden: Roof and Sides",
+   "meta_description": "Pleated Blind for Winter Garden: made-to-measure blinds that filter glare on roof, sloped and side glass. Choose light class and system by window.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Why Are Pleated Blinds a Good Fit for a Winter Garden?"
+     "text": "A Space That Takes Sun From Every Direction"
     },
     {
      "type": "paragraph",
-     "text": "<p>A winter garden is made almost entirely of glass. In summer the midday sun makes the inside stifling, and in winter the glass surface feels cold. Hanging a classic blind on most of the roof glass is often not possible.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Because a pleated blind moves with the sash, it can be made to measure for side windows as well as sloped or horizontal roof windows. The light does not come from the same direction on every side either: the morning sun hits the east, the afternoon sun the west. You can choose a different fabric and opening for each side.</p>"
+     "text": "<p>A Pleated Blind for Winter Garden manages sun and glare in a space with a large glass area. There are almost no walls, and the roof is glass too. The sun moving around through the day warms each face in turn. In the morning the east glass dazzles, and in the afternoon the west facade is overwhelming. As the glass area grows, <u>finding shade</u> gets harder. This space belongs to people who love daylight; the aim is not to cut it but to adjust it. Because a pleated blind is made to the measurement of each window, it lets you choose <strong>a separate light class for each facade</strong>. It is possible to keep the east open and the west closed. If the breakfast corner is in the east and the reading corner in the west, the seating is arranged accordingly.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Fabric and Model for a Winter Garden?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Roof Windows in Strong Sun"
+     "text": "Roof and Side Do Not Do the Same Job"
     },
     {
      "type": "paragraph",
-     "text": "<p>Because light from the ceiling is direct and harsh, room-darkening or light-filtering fabric suits these windows. By closing the blind in steps, you adjust the light that falls on plants and the seating area. Light-colored fabrics soften the light, while dark ones cut more of it. Before deciding, holding a sample up to the glass and watching it through the day is a good method.</p>"
+     "text": "<p>Does the glass overhead do the same job as the glass at the side? No. The side face takes the sun at a certain angle, while the upper surface carries a direct load at noon. The same fabric gives different results in two places. Overhead, <strong>room-darkening</strong> cuts the intensity, while at the side window a sheer that keeps the view may be enough. Blackout is rarely sought in this space; you should know that <u>light can leak in</u> at the edges. For high sections, a motorized or touch-operated arrangement is sought. If children use the space too, a hanging cord becomes a problem; a touch-operated model is more suitable.</p>"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "An Air Layer Between Glass and Room"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Honeycomb (cellular) fabric creates an air layer between the window and the room and helps with insulation. It helps soften the effect of cold glass in winter; we do not give a specific savings figure.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Motorized Use for High Windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Operating sashes that sit close to the ceiling and are hard to reach by hand is a chore. With the motorized, remote-controlled option, these windows open and close from where you sit, and several windows can be managed with group control.</p>"
+     "type": "table",
+     "columns": [
+      "Window situation",
+      "Light class and operation to choose",
+      "Point to watch"
+     ],
+     "rows": [
+      [
+       "South-facing roof glass",
+       "Room-darkening, closing in stages through the day",
+       "Glare increases at noon"
+      ],
+      [
+       "West-facing side face",
+       "Room-darkening; against the low sun",
+       "In late afternoon the sun comes down to eye level"
+      ],
+      [
+       "Triangular glass in the gable",
+       "Sheer, a blind cut to the shape",
+       "Because it is high, motorized operation can be considered"
+      ],
+      [
+       "Door glass opening to the garden",
+       "Cased system that moves with the sash",
+       "On a much-used passage, a cordless option is easier"
+      ]
+     ],
+     "caption": "Choosing by window situation in a winter garden"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Measuring and Installing for Winter Garden Windows"
+     "text": "Heated Glass, Interior Blind, Exterior Shading"
     },
     {
      "type": "paragraph",
-     "text": "<p>In a winter garden, windows sit at different angles and are sometimes triangular or trapezoid. Sloped, overhead and shaped windows are made to custom measurements, and there is also an option to mount between double glazing. Measure each window separately; even windows on the same side can turn out different from one another.</p>"
+     "text": "<p>Glass that takes the sun heats up, and the warmth spreads into the room. The blind inside meets this heat on the inward face of the glass; it does not stop it outside. <strong>Shading</strong> added to the roof or glass from outside, on the other hand, cuts the rays before they reach the glass. The general view points the same way: exterior shading does more about heat than an interior blind. A pleated blind is <strong>an interior solution</strong> that controls glare and direct brightness; it does not promise to remove the heat load. Even so, lowering the blind at noon keeps the seating corner from facing the sun head-on. Winter sun comes in low and reaches deep into the room. In that season, opening the blind lets in <em>winter light</em>.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Frequently Asked Questions"
+     "text": "Quick Layout of the Glass Facades"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Can a pleated blind be fitted to the roof windows of a winter garden?",
-       "answer": "<p>Custom-measured production is available for sloped and horizontal windows. The right system is chosen once the glass angle and sash size are clear.</p>"
-      },
-      {
-       "question": "Does it reduce the greenhouse effect in summer?",
-       "answer": "<p>Fabrics that cut the sun at glass level help reduce the heat coming in. Honeycomb fabric creates an additional air layer.</p>"
-      },
-      {
-       "question": "Is honeycomb fabric useful in winter?",
-       "answer": "<p>Because it creates an air layer between the glass and the room, it helps with insulation. Still, no specific energy savings are promised.</p>"
-      },
-      {
-       "question": "Which fabric should I choose where there are plants?",
-       "answer": "<p>Light-filtering fabric keeps giving light to the plants. For areas that get strong sun, room-darkening fabric can also be used.</p>"
-      }
+      "Upright side glass: a sheer or room-darkening softens the sun that arrives at a low angle.",
+      "Roof glass: room-darkening cuts the sun beating down from above, a sheer keeps the daylight.",
+      "Triangular gable: a blind cut to the shape leaves no gap and does not spill over.",
+      "Garden door glass: an arrangement that moves with the sash does not block the passage."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Which Does Your Window Look Like?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Is your window glass overhead, close to flat?",
+      "Is your window a side face that rises with a slope?",
+      "Is your window a triangular gable with a pointed top?",
+      "Is your window an upright, rectangular pane?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Choosing the color in the winter garden's own light reduces room for error. The <a href=\"/kumas-numuneleri/\">fabric samples</a> let you make this comparison through the whole day. For those who answer yes to the first question, the <a href=\"/tavan-plise-perde/\">ceiling pleated blind</a> shows the way. The second question points to the <a href=\"/egimli-plise-perde/\">sloped pleated blind</a>, and the third to the <a href=\"/ucgen-plise-perde/\">triangular pleated blind</a>. The fourth question means a <a href=\"/yatay-plise-perde/\">horizontal pleated blind</a>. Similar needs are covered on the <a href=\"/veranda-plise-perde/\">veranda</a> and <a href=\"/cati-kati-plise-perde/\">attic</a> pages as well. On a sample, <em>the difference between the three classes</em> can be told by eye. Light leaking in at the edge can only be noticed on site. Make the choice by looking at how the window sits; the table speeds up this matching. A winter garden is often made up of more than one section, and each section is assessed separately.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Can a pleated blind be fitted to the roof glass of a winter garden?",
+     "answer": "There is a ceiling system for windows close to flat; side wires keep the blind close to the surface. The size and slope of the glass are stated when ordering, and the blind is made accordingly."
+    },
+    {
+     "question": "Which light class should you choose in a winter garden?",
+     "answer": "Room-darkening suits glass where the sun comes from overhead, and a sheer suits side faces where the view is kept. With blackout, light can leak in at the edges; most winter gardens do not need it."
+    },
+    {
+     "question": "Does a pleated blind stop a winter garden from heating up?",
+     "answer": "No, it does not remove the heating. The blind stays on the inside face after the glass has already heated and reduces glare. Shading fitted outside cuts the rays before the glass; the two are different solutions."
+    },
+    {
+     "question": "How are high windows managed?",
+     "answer": "For windows that are hard to reach, a motorized option is available. A model that works by touching the bottom end has no hanging part, and is also comfortable to use in front of doors."
     }
    ]
   },
   "de": {
    "title": "Plissee für Wintergarten",
    "slug": "plissee-fuer-wintergarten",
-   "summary": "Im Wintergarten sorgt die große Glasfläche für Hitze und Blendung; ein Plissee nach Maß, auch mit Wabenstoff, entlastet Seiten- und Dachfenster.",
-   "meta_title": "Plissee für Wintergarten | Für Dach- und Seitenfenster",
-   "meta_description": "Plissee für Wintergarten: Plissee nach Maß für Seiten- und Dachfenster im Wintergarten: steuert die Sonne und gleicht Licht und Wärme zuverlässig aus.",
+   "summary": "Im Wintergarten nehmen Dach- und Seitenfenster die Sonne aus verschiedenen Winkeln auf. Das Plissee erlaubt für jedes Fenster eine eigene Lichtklasse und steuert die Blendung.",
+   "meta_title": "Plissee für Wintergarten: Dach und Seitenfenster",
+   "meta_description": "Plissee für Wintergarten: Das Plissee nach Maß filtert die Blendung an Dach-, Schräg- und Seitenfenstern. Lichtklasse und System passend zum Glas.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Warum ist ein Plissee im Wintergarten geeignet?"
+     "text": "Ein Raum, in den die Sonne von allen Seiten fällt"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Wintergarten besteht fast ganz aus Glas. Im Sommer macht die Mittagssonne den Raum stickig, im Winter vermittelt die Glasfläche ein Gefühl von Kälte. Einen klassischen Vorhang an den großen Dachflächen aus Glas aufzuhängen, ist meist gar nicht möglich.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Da sich das Plissee mit dem Flügel bewegt, lässt es sich per Maßanfertigung sowohl an Seitenfenstern als auch an schrägen oder waagerechten Dachfenstern einsetzen. Auch das Licht kommt nicht von jeder Seite gleich: Morgens trifft die Ostsonne, nachmittags die Westsonne ein. Für jede Seite können Sie ein eigenes Gewebe und einen eigenen Öffnungsgrad wählen.</p>"
+     "text": "<p>Ein Plissee für den Wintergarten steuert in einem Raum mit großen Glasflächen Sonne und Blendung. Wände gibt es kaum, auch das Dach ist aus Glas. Die über den Tag wandernde Sonne erwärmt nacheinander jede Seite. Morgens blendet das Ostfenster, am Nachmittag setzt die Westseite zu. Je größer die Glasfläche, desto schwerer ist es, <u>Schatten zu finden</u>. Dieser Raum gehört denen, die Tageslicht lieben; das Ziel ist nicht, es abzuhalten, sondern zu regulieren. Da das Plissee für jedes Fenster in dessen eigenem Maß gefertigt wird, lässt es <strong>für jede Fassadenseite eine eigene Lichtklasse</strong> wählen. Den Osten offen, den Westen geschlossen zu halten, ist möglich. Liegt die Frühstücksecke im Osten und die Leseecke im Westen, richtet sich auch die Sitzordnung danach.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches Gewebe und welches Modell für den Wintergarten?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Dachfenster mit intensiver Sonne"
+     "text": "Dach und Seitenfläche leisten nicht dasselbe"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das Licht von oben ist direkt und hart; an diesen Fenstern eignet sich ein Gewebe mit Verdunkelung (Dimout) oder ein Tageslichtgewebe. Indem Sie das Plissee stufenweise schließen, regulieren Sie das Licht, das auf Pflanzen und Sitzbereich fällt. Helle Gewebe machen das Licht weicher, dunkle halten mehr zurück. Vor der Entscheidung ist es sinnvoll, das Muster ans Fenster zu halten und den Tag über zu beobachten.</p>"
+     "text": "<p>Leistet das Glas oben dasselbe wie das Glas an der Seite? Nein. Die Seitenfläche empfängt die Sonne in einem bestimmten Winkel, die obere Fläche wird zur Mittagszeit senkrecht belastet. Derselbe Stoff liefert an beiden Stellen ein anderes Ergebnis. Oben nimmt <strong>abdunkelnd</strong> die Intensität, am Seitenfenster kann ein transparenter Stoff genügen, der die Aussicht erhält. Verdunkelung wird in diesem Raum selten gesucht; man muss wissen, dass an den Rändern <u>Licht durchdringen kann</u>. Bei hohen Abschnitten sucht man eine motorisierte oder per Berührung bediente Lösung. Nutzen auch Kinder den Raum, macht eine herabhängende Kordel Probleme; das per Berührung bediente Modell ist besser geeignet.</p>"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Luftschicht zwischen Glas und Raum"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Wabenstoff bildet zwischen Glas und Raum eine Luftschicht und unterstützt die Dämmung. Im Winter trägt er dazu bei, die Wirkung der kalten Glasfläche abzumildern; eine bestimmte Ersparnis nennen wir nicht.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Motorisierte Bedienung für hohe Fenster"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Flügel nahe der Decke und schwer erreichbare Flügel von Hand zu bedienen, ist mühsam. Mit der motorisierten Variante mit Fernbedienung lassen sich diese Fenster vom Sitzplatz aus öffnen und schließen; mehrere Fenster können als Gruppe gesteuert werden.</p>"
+     "type": "table",
+     "columns": [
+      "Fensterlage",
+      "Licht und Öffnung",
+      "Worauf Sie achten sollten"
+     ],
+     "rows": [
+      [
+       "Dachfenster nach Süden",
+       "Abdunkelnd, im Tagesverlauf stufenweise schließen",
+       "Zur Mittagszeit nimmt die Blendung zu"
+      ],
+      [
+       "Seitenfläche nach Westen",
+       "Abdunkelnd; gegen die tiefstehende Sonne",
+       "Die Abendsonne steht in Augenhöhe"
+      ],
+      [
+       "Dreieckiges Fenster im Giebel",
+       "Transparent, nach der Form zugeschnitten",
+       "Wegen der Höhe kann motorisierter Betrieb sinnvoll sein"
+      ],
+      [
+       "Fenster in der Gartentür",
+       "Kassettensystem, das sich mit dem Flügel bewegt",
+       "Beim häufig genutzten Durchgang ist die Ausführung ohne Kordel bequem"
+      ]
+     ],
+     "caption": "Auswahl im Wintergarten je nach Fensterlage"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Aufmaß und Montage für Wintergartenfenster"
+     "text": "Aufgeheiztes Glas, Innenplissee, Außenbeschattung"
     },
     {
      "type": "paragraph",
-     "text": "<p>Im Wintergarten liegen die Fenster in unterschiedlichen Winkeln, manchmal dreieckig oder trapezförmig. Für schräge, Dach- und Sonderfenster wird nach Sondermaß gefertigt; auch die Montage zwischen den Scheiben ist möglich. Messen Sie jedes Fenster einzeln, denn selbst Fenster an derselben Seite können voneinander abweichen.</p>"
+     "text": "<p>Das Glas, auf das die Sonne trifft, erwärmt sich, die Wärme verteilt sich im Raum. Der Vorhang innen fängt diese Wärme auf der Raumseite des Glases ab; draußen hält er sie nicht auf. Eine auf Dach oder Glas von außen angebrachte <strong>Beschattung</strong> dagegen hält die Strahlen ab, bevor sie das Glas erreichen. Auch die allgemeine Auffassung geht in diese Richtung: Außenbeschattung wirkt bei der Hitze besser als ein Innenvorhang. Das Plissee ist eine <strong>Innenlösung</strong>, die Blendung und direktes Licht steuert; es verspricht nicht, die Wärmelast zu beseitigen. Dennoch bewahrt es die Sitzecke vor der Mittagssonne, wenn man das Plissee zur Mittagszeit schließt. Die Wintersonne kommt aus niedrigem Winkel und reicht tief in den Raum. Öffnet man das Plissee in dieser Jahreszeit, lässt es <em>das Winterlicht</em> herein.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Häufige Fragen"
+     "text": "Schneller Überblick über die Glasseiten"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Lässt sich ein Plissee an den Dachfenstern des Wintergartens anbringen?",
-       "answer": "<p>Für schräge und waagerechte Fenster wird nach Sondermaß gefertigt. Sobald Fensterwinkel und Flügelmaß feststehen, wird das passende System ausgewählt.</p>"
-      },
-      {
-       "question": "Verringert es im Sommer den Treibhauseffekt?",
-       "answer": "<p>Gewebe, die die Sonne auf Fensterhöhe abhalten, helfen, die einströmende Wärme zu verringern. Wabenstoff bildet zusätzlich eine Luftschicht.</p>"
-      },
-      {
-       "question": "Hilft Wabenstoff im Winter?",
-       "answer": "<p>Da er zwischen Glas und Raum eine Luftschicht bildet, unterstützt er die Dämmung. Eine bestimmte Energieersparnis wird dennoch nicht versprochen.</p>"
-      },
-      {
-       "question": "Welches Gewebe sollte ich bei Pflanzen wählen?",
-       "answer": "<p>Ein Tageslichtgewebe lässt den Pflanzen weiter Licht. Für Bereiche mit starker Sonne kann auch ein Gewebe mit Verdunkelung (Dimout) verwendet werden.</p>"
-      }
+      "Senkrechte Seitenfenster: Die Sonne aus niedrigem Winkel mildern transparente oder abdunkelnde Stoffe.",
+      "Dachfenster: Abdunkelnd hält die von oben einfallende Sonne ab, transparent erhält das Tageslicht.",
+      "Dreieckiger Giebel: Ein nach der Form zugeschnittenes Plissee lässt keine Lücke und ragt nicht über.",
+      "Glas der Gartentür: Eine Anordnung, die sich mit dem Flügel bewegt, behindert den Durchgang nicht."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welchem gleicht Ihr Fenster?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Ist Ihr Fenster ein Glas über Ihrem Kopf, nahe der Waagerechten?",
+      "Ist Ihr Fenster eine geneigte Seitenfläche?",
+      "Ist Ihr Fenster ein spitzer, dreieckiger Giebel?",
+      "Ist Ihr Fenster ein senkrecht stehendes rechteckiges Glas?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Farbe im eigenen Licht des Wintergartens auszuwählen, verringert das Fehlerrisiko. Die <a href=\"/de/stoffmuster/\">Stoffmuster</a> erlauben diesen Vergleich über den ganzen Tag. Wer die erste Frage mit Ja beantwortet, wird vom <a href=\"/de/deckenplissee/\">Deckenplissee</a> geleitet. Die zweite Frage weist auf das <a href=\"/de/schraegplissee/\">Schrägplissee</a>, die dritte auf das <a href=\"/de/dreiecksplissee/\">Dreiecksplissee</a>. Die vierte Frage heißt <a href=\"/de/horizontales-plissee/\">horizontales Plissee</a>. Ähnliche Bedürfnisse behandeln auch die Seiten <a href=\"/de/plissee-fuer-veranda/\">Veranda</a> und <a href=\"/de/plissee-fuer-dachgeschoss/\">Dachgeschoss</a>. Am Muster erkennt das Auge <em>den Unterschied der drei Klassen</em>. Auch das am Rand durchscheinende Licht fällt erst vor Ort auf. Treffen Sie die Wahl nach der Lage des Fensters; die Tabelle beschleunigt diese Zuordnung. Ein Wintergarten besteht meist aus mehreren Abschnitten, jeder wird gesondert bewertet.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Lässt sich ein Plissee am Dachfenster eines Wintergartens anbringen?",
+     "answer": "Für Fenster nahe der Waagerechten gibt es das Deckensystem; seitliche Führungen halten das Plissee dicht an der Fläche. Maß und Neigung des Fensters geben Sie bei der Bestellung an, das Plissee wird danach gefertigt."
+    },
+    {
+     "question": "Welche Lichtklasse wählt man im Wintergarten?",
+     "answer": "An Fenstern, durch die die Sonne von oben kommt, passt abdunkelnd, an Seitenflächen, an denen die Aussicht erhalten bleiben soll, transparent. Bei Verdunkelung kann an den Rändern Licht durchdringen; für die meisten Wintergärten ist sie nicht nötig."
+    },
+    {
+     "question": "Verhindert ein Plissee das Aufheizen des Wintergartens?",
+     "answer": "Nein, das Aufheizen beseitigt es nicht. Das Plissee sitzt an der Innenseite, nachdem sich das Glas erwärmt hat, und mildert die Blendung. Eine Beschattung von außen hält die Strahlen vor dem Glas ab; beides sind unterschiedliche Lösungen."
+    },
+    {
+     "question": "Wie bedient man hohe Fenster?",
+     "answer": "Für schwer erreichbare Fenster gibt es eine motorisierte Option. Beim Modell, das durch Berühren der Unterschiene bedient wird, hängt kein Teil herab; es lässt sich auch vor Türen bequem nutzen."
     }
    ]
   },
   "fr": {
    "title": "Store plissé pour véranda",
    "slug": "store-plisse-pour-veranda",
-   "summary": "En véranda, le verre crée chaleur et éblouissement. Le store plissé sur mesure, avec option nid d’abeille, allège ces contraintes sur les vitres latérales et de toit.",
+   "summary": "Dans une véranda, le toit et les vitres latérales reçoivent le soleil sous des angles différents. Le store plissé permet de choisir une classe de lumière par vitre et de gérer l’éblouissement.",
    "meta_title": "Store plissé pour véranda | Toit et vitres latérales",
-   "meta_description": "Store plissé pour véranda : store sur mesure pour vitres latérales et de toit de véranda : il gère le soleil et équilibre lumière et chaleur.",
+   "meta_description": "Store plissé pour véranda : store sur mesure qui filtre l’éblouissement sur les vitres de toit, inclinées et latérales. Classe de lumière selon la vitre.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Pourquoi le store plissé convient-il à une véranda ?"
+     "text": "Un espace qui reçoit le soleil de partout"
     },
     {
      "type": "paragraph",
-     "text": "<p>Une véranda est presque entièrement en verre. En été, le soleil de midi y étouffe, en hiver, la surface vitrée donne une sensation de froid. Et suspendre un rideau classique sous la plus grande partie d’un toit vitré est souvent impossible.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé suivant le mouvement de l’ouvrant, il peut être posé sur mesure aussi bien sur les vitres latérales que sur les vitres de toit inclinées ou horizontales. La lumière ne vient pas non plus de la même façade : le soleil de l’est le matin, celui de l’ouest l’après-midi. Vous pouvez choisir un tissu et une ouverture différents pour chaque façade.</p>"
+     "text": "<p>Le store plissé pour véranda gère le soleil et l’éblouissement dans un espace à grande surface vitrée. Les murs sont presque absents, le toit lui aussi est en verre. Le soleil, qui tourne toute la journée, chauffe chaque face à son tour. Le matin, la vitre côté est éblouit ; l’après-midi, la façade ouest écrase. Plus la surface vitrée grandit, plus <u>trouver de l’ombre</u> devient difficile. Cet espace appartient à ceux qui aiment la lumière du jour ; le but n’est pas de la couper, mais de la régler. Le store plissé étant fabriqué à la dimension de chaque vitre, il permet de choisir <strong>une classe de lumière par façade</strong>. On peut garder l’est ouvert et l’ouest fermé. Si le coin petit-déjeuner est à l’est et le coin lecture à l’ouest, l’aménagement des places s’organise de la même façon.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Quel tissu et quel modèle pour une véranda ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Vitres de toit très ensoleillées"
+     "text": "Le toit et le côté ne font pas le même travail"
     },
     {
      "type": "paragraph",
-     "text": "<p>La lumière venue du toit étant directe et dure, un tissu semi-occultant ou tamisant convient à ces vitres. En fermant le store par paliers, vous réglez la lumière qui tombe sur les plantes et sur le coin salon. Les tissus clairs adoucissent la lumière, les teintes foncées en coupent davantage. Avant de décider, il est judicieux de tenir l’échantillon contre la vitre et de l’observer tout au long de la journée.</p>"
+     "text": "<p>La vitre du haut et la vitre latérale font-elles le même travail ? Non. La face latérale reçoit le soleil sous un certain angle, la surface du dessus supporte à midi une charge verticale. Un même tissu donne deux résultats différents. En haut, un <strong>tamisant</strong> coupe l’intensité ; sur la vitre latérale, un transparent qui garde la vue peut suffire. L’occultant est rarement recherché dans cet espace ; il faut savoir que <u>de la lumière peut filtrer</u> par les bords. Dans les parties hautes, on cherche un dispositif motorisé ou à manœuvre tactile. Si des enfants utilisent la pièce, le cordon qui pend pose problème ; le modèle à manœuvre tactile convient mieux.</p>"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Une couche d’air entre la vitre et la pièce"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le tissu nid d’abeille (alvéolaire) crée une couche d’air entre la vitre et la pièce et contribue à l’isolation. Il aide à atténuer l’effet de la vitre froide en hiver. Nous ne donnons pas de chiffre d’économie précis.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Utilisation motorisée pour les vitres hautes"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Manœuvrer à la main des vantaux proches du plafond et difficiles d’accès est pénible. Avec l’option motorisée et télécommandée, ces vitres s’ouvrent et se ferment depuis votre fauteuil, et plusieurs vitres peuvent se commander par groupe.</p>"
+     "type": "table",
+     "columns": [
+      "Situation de la fenêtre",
+      "Lumière et ouverture à choisir",
+      "Point d’attention"
+     ],
+     "rows": [
+      [
+       "Vitre de toit orientée au sud",
+       "Tamisant, fermeture progressive dans la journée",
+       "L’éblouissement augmente à midi"
+      ],
+      [
+       "Face latérale orientée à l’ouest",
+       "Tamisant ; contre le soleil bas",
+       "En fin de journée, le soleil descend à hauteur des yeux"
+      ],
+      [
+       "Vitre triangulaire du pignon",
+       "Transparent, store découpé selon la forme",
+       "Étant en hauteur, un fonctionnement motorisé peut être envisagé"
+      ],
+      [
+       "Vitre de la porte donnant sur le jardin",
+       "Système en caisson qui suit le battant",
+       "Sur un passage fréquent, l’option sans cordon est plus commode"
+      ]
+     ],
+     "caption": "Choix selon la situation de la fenêtre dans la véranda"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Mesure et pose pour les vitres de véranda"
+     "text": "Vitre chaude, store intérieur, protection extérieure"
     },
     {
      "type": "paragraph",
-     "text": "<p>Dans une véranda, les vitres ont des angles différents, parfois des formes triangulaires ou trapézoïdales. Pour les vitres inclinées, de toit et de forme, la fabrication se fait sur mesure, et l’option de montage entre double vitrage existe aussi. Mesurez chaque vitre séparément : même sur une même façade, elles peuvent différer.</p>"
+     "text": "<p>Une vitre exposée au soleil chauffe, et la chaleur se diffuse dans la pièce. Le store intérieur reçoit cette chaleur sur la face de la vitre tournée vers l’intérieur ; il ne l’arrête pas dehors. L’<strong>ombrage</strong> ajouté à l’extérieur, sur le toit ou la vitre, coupe les rayons avant qu’ils n’atteignent la vitre. L’avis général va dans ce sens : l’ombrage extérieur est plus efficace que le store intérieur pour la chaleur. Le store plissé est une <strong>solution intérieure</strong> qui contrôle l’éblouissement et l’éclairage direct ; il ne promet pas de supprimer la charge thermique. Baisser le store à midi évite quand même que le coin salon se retrouve face au soleil. Le soleil d’hiver arrive bas et s’allonge au fond de la pièce. En cette saison, ouvrir le store laisse entrer la <em>clarté d’hiver</em>.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Questions fréquentes"
+     "text": "La répartition rapide des façades vitrées"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Peut-on poser un store plissé sur les vitres de toit d’une véranda ?",
-       "answer": "<p>Pour les vitres inclinées et horizontales, la fabrication se fait sur mesure. Le système adapté est choisi une fois l’angle de la vitre et la dimension de l’ouvrant précisés.</p>"
-      },
-      {
-       "question": "Réduit-il l’effet de serre en été ?",
-       "answer": "<p>Les tissus qui coupent le soleil au niveau de la vitre aident à réduire la chaleur qui entre. Le tissu nid d’abeille crée une couche d’air supplémentaire.</p>"
-      },
-      {
-       "question": "Le tissu nid d’abeille est-il utile en hiver ?",
-       "answer": "<p>Comme il crée une couche d’air entre la vitre et la pièce, il contribue à l’isolation. Aucune économie d’énergie précise n’est toutefois promise.</p>"
-      },
-      {
-       "question": "Quel tissu choisir dans un espace avec des plantes ?",
-       "answer": "<p>Un tissu tamisant continue de donner de la lumière aux plantes. Pour les parties très ensoleillées, le semi-occultant peut aussi être utilisé.</p>"
-      }
+      "Vitres latérales droites : transparent ou tamisant pour adoucir le soleil bas.",
+      "Vitre de toit : le tamisant coupe le soleil qui tombe d’en haut, le transparent garde la lumière du jour.",
+      "Pignon triangulaire : le store découpé selon la forme ne laisse pas de vide et ne déborde pas.",
+      "Vitre de porte du jardin : le dispositif qui suit le battant ne gêne pas le passage."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "À quoi ressemble votre vitre ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Votre fenêtre est-elle une vitre presque horizontale, au-dessus de votre tête ?",
+      "Votre fenêtre est-elle une face latérale qui monte en pente ?",
+      "Votre fenêtre est-elle un pignon triangulaire à pointe ?",
+      "Votre fenêtre est-elle une vitre droite et rectangulaire ?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Choisir la couleur dans la lumière même de la véranda réduit la marge d’erreur. Les <a href=\"/fr/echantillons-de-tissu/\">échantillons de tissu</a> permettent de faire cette comparaison tout au long de la journée. À ceux qui répondent oui à la première question, le <a href=\"/fr/store-plisse-de-plafond/\">store plissé de plafond</a> montre la voie. La deuxième question mène au <a href=\"/fr/store-plisse-incline/\">store plissé incliné</a>, la troisième au <a href=\"/fr/store-plisse-triangulaire/\">store plissé triangulaire</a>. La quatrième question veut dire <a href=\"/fr/store-plisse-horizontal/\">store plissé horizontal</a>. Des besoins voisins sont traités aux pages <a href=\"/fr/store-plisse-pour-veranda-ouverte/\">véranda ouverte</a> et <a href=\"/fr/store-plisse-pour-combles/\">combles</a>. Sur l’échantillon, <em>la différence entre trois classes</em> se distingue à l’œil. La lumière qui filtre par le bord ne se remarque que sur place. Faites le choix en regardant la position de la vitre ; le tableau accélère cette correspondance. Une véranda comporte le plus souvent plusieurs parties, chacune s’évalue à part.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Peut-on poser un store plissé sur la vitre de toit d’une véranda ?",
+     "answer": "Il existe un système de plafond pour les vitres proches de l’horizontale ; des fils latéraux gardent le store près de la surface. Les dimensions et l’inclinaison de la vitre sont précisées à la commande, et le store est fabriqué en conséquence."
+    },
+    {
+     "question": "Quelle classe de lumière choisir dans une véranda ?",
+     "answer": "Sur les vitres où le soleil arrive d’en haut, le tamisant convient ; sur les faces latérales où l’on veut garder la vue, le transparent. Avec l’occultant, de la lumière peut filtrer par les bords ; il n’est pas nécessaire dans la plupart des vérandas."
+    },
+    {
+     "question": "Un store plissé empêche-t-il la véranda de chauffer ?",
+     "answer": "Non, il ne supprime pas l’échauffement. Le store reste sur la face intérieure une fois la vitre chauffée et réduit l’éblouissement. L’ombrage posé à l’extérieur coupe les rayons avant la vitre ; ce sont deux solutions différentes."
+    },
+    {
+     "question": "Comment gérer les vitres hautes ?",
+     "answer": "Pour les vitres difficiles à atteindre, il existe une option motorisée. Sur le modèle qui se manœuvre en touchant la barre du bas, aucune partie ne pend ; il est aussi commode devant les portes."
     }
    ]
   },
   "nl": {
    "title": "Plisségordijn voor Wintertuin",
    "slug": "plissegordijn-voor-wintertuin",
-   "summary": "In een wintertuin zorgt veel glas voor warmte en schittering. Een plisségordijn op maat, ook met honingraatstof, haalt de druk eraf bij zij- en dakramen.",
-   "meta_title": "Plisségordijn voor Wintertuin | Dak- en zijramen",
-   "meta_description": "Plisségordijn voor Wintertuin: plisségordijn op maat voor zij- en dakramen van de wintertuin: regelt de zon en brengt licht en warmte in balans.",
+   "summary": "In een wintertuin vangen dak- en zijruiten de zon onder verschillende hoeken. Met een plisségordijn kiest u per raam een eigen lichtklasse en regelt u de weerkaatsing.",
+   "meta_title": "Plisségordijn voor Wintertuin: dak en zijruiten",
+   "meta_description": "Plisségordijn voor Wintertuin: op maat gemaakt, filtert weerkaatsing in dak-, schuine en zijruiten. Kies de lichtklasse en het systeem naar het raam.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Waarom is een plisségordijn geschikt voor een wintertuin?"
+     "text": "Een ruimte die uit elke richting zon krijgt"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een wintertuin bestaat bijna helemaal uit glas. In de zomer maakt de middagzon het binnen benauwd, in de winter geeft het glas een koud gevoel. Een klassiek gordijn ophangen aan het grootste deel van de dakramen is meestal niet mogelijk.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Omdat een plisségordijn met de raamvleugel meebeweegt, kan het op maat worden toegepast op zijramen en op schuine of horizontale dakramen. Het licht komt ook niet aan elke kant hetzelfde binnen: 's ochtends schijnt de zon vanuit het oosten, 's middags vanuit het westen. Voor elke gevel kunt u een andere stof en openingshoogte kiezen.</p>"
+     "text": "<p>Een plisségordijn voor de wintertuin regelt de zon en de weerkaatsing in een ruimte met veel glas. Er zijn nauwelijks muren en ook het dak is van glas. De zon draait de hele dag rond en verwarmt elke zijde om beurten. 's Ochtends verblindt het oostelijke glas, in de namiddag drukt de westgevel. Naarmate het glasoppervlak groter is, wordt <u>schaduw vinden</u> lastiger. Deze ruimte is voor wie van daglicht houdt; het doel is niet weren, maar regelen. Omdat plissé voor elk raam op eigen maat wordt gemaakt, kunt u <strong>per gevel een andere lichtklasse</strong> kiezen. Het oosten open en het westen gesloten houden kan. Ligt het ontbijthoekje op het oosten en de leeshoek op het westen, dan wordt ook de zitopstelling daarop ingericht.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke stof en welk model voor een wintertuin?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Dakramen met veel zon"
+     "text": "Dak en zijvlak doen niet hetzelfde werk"
     },
     {
      "type": "paragraph",
-     "text": "<p>Omdat het licht van boven direct en fel is, zijn verduisterende stof (dimout) of lichtfilterende stof geschikt voor deze ramen. Door het gordijn stapsgewijs te sluiten regelt u het licht dat op de planten en de zithoek valt. Lichte stoffen verzachten het licht, donkere houden meer tegen. Voor u beslist, is het verstandig om het stofstaal een dag lang voor het raam te houden en te bekijken.</p>"
+     "text": "<p>Doet het glas in het dak hetzelfde werk als het glas in de zijkant? Nee. Het zijvlak vangt de zon onder een bepaalde hoek op, het bovenvlak krijgt op het middaguur een loodrechte belasting. Dezelfde stof geeft op twee plekken een ander resultaat. In het dak neemt <strong>semi-verduisterend</strong> de intensiteit weg, terwijl aan de zijkant een transparante stof die het uitzicht bewaart genoeg kan zijn. Volledig verduisterend wordt in deze ruimte zelden gezocht; men moet weten dat <u>licht langs de randen kan komen</u>. Voor hoge delen zoekt men een gemotoriseerde opstelling of een die met een aanraking werkt. Gebruiken ook kinderen de ruimte, dan geeft een hangend koord problemen; een model dat met een aanraking werkt, past beter.</p>"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Luchtlaag tussen glas en kamer"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Honingraatstof (cellenstructuur) vormt een luchtlaag tussen het glas en de kamer en helpt bij de isolatie. Het dempt in de winter de koude uitstraling van het glas; een precies besparingscijfer geven wij niet.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Gemotoriseerd gebruik bij hoge ramen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Vleugels vlak onder het plafond en moeilijk bereikbare vleugels met de hand bedienen is lastig. Met de gemotoriseerde uitvoering met afstandsbediening opent en sluit u deze ramen vanaf uw zitplaats; meerdere ramen kunnen via groepsbediening worden aangestuurd.</p>"
+     "type": "table",
+     "columns": [
+      "Situatie van het raam",
+      "Te kiezen licht en bediening",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Dakraam op het zuiden",
+       "Semi-verduisterend, de hele dag in stappen sluitend",
+       "Op het middaguur neemt de weerkaatsing toe"
+      ],
+      [
+       "Zijvlak op het westen",
+       "Semi-verduisterend; tegen de lage zon",
+       "De avondzon komt op ooghoogte"
+      ],
+      [
+       "Driehoekig glas in de puntgevel",
+       "Transparant, gordijn op de vorm gesneden",
+       "Omdat het hoog zit, kan een gemotoriseerde bediening worden overwogen"
+      ],
+      [
+       "Glas van de deur naar de tuin",
+       "Kasplisségordijn dat met de vleugel meebeweegt",
+       "In een veel gebruikte doorgang is een koordloze optie handig"
+      ]
+     ],
+     "caption": "Keuze naar de situatie van het raam in de wintertuin"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Maat en montage voor wintertuinramen"
+     "text": "Opwarmend glas, binnengordijn, buitenzonwering"
     },
     {
      "type": "paragraph",
-     "text": "<p>In een wintertuin hebben de ramen verschillende hoeken en soms een driehoekige of trapeziumvorm. Voor schuine, dak- en gevormde ramen wordt het op maat toegepast; er is ook een montageoptie tussen dubbel glas. Meet elk raam apart op; zelfs ramen aan dezelfde gevel kunnen van elkaar verschillen.</p>"
+     "text": "<p>Glas dat zon krijgt, warmt op en de warmte verspreidt zich door de ruimte. Het gordijn binnen vangt die warmte aan de binnenkant van het glas op; het houdt haar niet buiten. <strong>Zonwering</strong> die buiten aan het dak of het glas wordt bevestigd, houdt de stralen daarentegen tegen voordat ze het glas bereiken. Algemeen wordt aangenomen dat buitenzonwering voor de warmte effectiever is dan een binnengordijn. Een plisségordijn is een <strong>oplossing aan de binnenkant</strong> die de weerkaatsing en het directe licht regelt; het belooft de warmtebelasting niet weg te nemen. Toch voorkomt het neerlaten van het gordijn op het middaguur dat de zithoek recht in de zon zit. De winterzon komt laag en reikt diep in de kamer. In dat seizoen laat het openen van het gordijn <em>het winterlicht</em> binnen.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Veelgestelde vragen"
+     "text": "Snelle verdeling van de glazen gevels"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Kan een plisségordijn op de dakramen van de wintertuin?",
-       "answer": "<p>Voor schuine en horizontale ramen wordt op maat geproduceerd. Zodra de raamhoek en de vleugelmaat vaststaan, wordt het passende systeem gekozen.</p>"
-      },
-      {
-       "question": "Vermindert het het broeikaseffect in de zomer?",
-       "answer": "<p>Stoffen die de zon op raamhoogte tegenhouden, helpen de binnenkomende warmte te verminderen. Honingraatstof vormt een extra luchtlaag.</p>"
-      },
-      {
-       "question": "Helpt honingraatstof in de winter?",
-       "answer": "<p>Omdat het een luchtlaag tussen het glas en de kamer vormt, helpt het bij de isolatie. Een precieze energiebesparing wordt echter niet beloofd.</p>"
-      },
-      {
-       "question": "Welke stof kies ik in een ruimte met planten?",
-       "answer": "<p>Lichtfilterende stof blijft licht aan de planten geven. Voor delen met veel zon kan ook verduisterende stof (dimout) worden gebruikt.</p>"
-      }
+      "Verticale zijruiten: transparant of semi-verduisterend verzacht de zon die onder lage hoek komt.",
+      "Dakraam: semi-verduisterend houdt de zon van boven tegen, transparant bewaart het daglicht.",
+      "Driehoekige puntgevel: een gordijn op de vorm gesneden laat geen opening en steekt niet uit.",
+      "Glas van de tuindeur: een opstelling die met de vleugel meebeweegt, blokkeert de doorgang niet."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Op welk raam lijkt het uwe?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Zit uw raam boven uw hoofd, bijna horizontaal?",
+      "Is uw raam een zijvlak dat schuin oploopt?",
+      "Is uw raam een puntige, driehoekige gevel?",
+      "Is uw raam een rechtopstaand, rechthoekig glas?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De kleur kiezen in het eigen licht van de wintertuin verkleint de kans op fouten. Met <a href=\"/nl/stofstalen/\">stofstalen</a> kunt u die vergelijking de hele dag maken. Wie de eerste vraag met ja beantwoordt, vindt zijn weg bij het <a href=\"/nl/plafondplissegordijn/\">plafondplisségordijn</a>. De tweede vraag wijst naar <a href=\"/nl/schuinplissegordijn/\">schuin plisségordijn</a>, de derde naar <a href=\"/nl/driehoekplissegordijn/\">driehoekig plisségordijn</a>. De vierde vraag betekent <a href=\"/nl/horizontaal-plissegordijn/\">horizontaal plisségordijn</a>. Vergelijkbare behoeften komen ook aan bod op de pagina's <a href=\"/nl/plissegordijn-voor-veranda/\">veranda</a> en <a href=\"/nl/plissegordijn-voor-zolder/\">zolder</a>. Op het staal zijn <em>de verschillen tussen drie klassen</em> met het oog te zien. Licht dat langs de rand komt, merkt u pas ter plaatse. Kies naar de stand van het raam; de tabel versnelt die koppeling. Een wintertuin bestaat meestal uit meerdere delen en elk deel wordt apart beoordeeld.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kan er een plisségordijn op het dakraam van een wintertuin?",
+     "answer": "Voor bijna horizontale ramen is er een plafondsysteem; zijgeleiders houden het gordijn dicht bij het vlak. De maat en de helling van het raam worden bij de bestelling opgegeven, het gordijn wordt daarnaar gemaakt."
+    },
+    {
+     "question": "Welke lichtklasse kies ik in de wintertuin?",
+     "answer": "Op ramen waar de zon van boven komt, past semi-verduisterend; op zijvlakken waar het uitzicht moet blijven, transparant. Bij volledig verduisterend kan licht langs de randen komen; voor de meeste wintertuinen is dat niet nodig."
+    },
+    {
+     "question": "Voorkomt een plisségordijn dat de wintertuin opwarmt?",
+     "answer": "Nee, het neemt de opwarming niet weg. Het gordijn blijft aan de binnenkant staan nadat het glas is opgewarmd en dempt de weerkaatsing. Zonwering aan de buitenkant houdt de stralen vóór het glas tegen; het zijn verschillende oplossingen."
+    },
+    {
+     "question": "Hoe bedien ik hoge ramen?",
+     "answer": "Voor moeilijk bereikbare ramen is er een gemotoriseerde optie. Bij een model dat door aanraking werkt, hangt er geen deel; het is ook handig bij deuren."
     }
    ]
   }

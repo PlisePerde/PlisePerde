@@ -4,162 +4,191 @@
   "tr": {
    "title": "Plise Perde vs Duet Perde",
    "slug": "plise-perde-vs-duet-perde",
-   "summary": "Duet (duette) perde hücreli kumaşıyla yalıtım odaklı. Plise perde ise aynı katlanır mantığı daha ekonomik ve esnek ölçülerde sunar.",
-   "meta_title": "Plise Perde vs Duet Perde: Yalıtım ve Fiyat",
-   "meta_description": "Plise Perde vs Duet Perde: yalıtım performansı, ölçü esnekliği, fiyat ve kullanım alanları. Çift katlı sistemle karşılaştırın, size uygun olanı bulun.",
+   "summary": "Duette, petekli perdenin markalı sürümüdür; plise perde ise camın biçimine uyar. Sekiz ölçütlü tablo, üç soruluk rehber ve dürüst bir karar bölümü.",
+   "meta_title": "Plise Perde vs Duet Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Duet Perde: Duette petekli perdenin markalı sürümüdür, plise camın biçimine uyar. Sekiz ölçütlü tablo, üç soruluk rehber ve karar bölümü.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Duette, bir perde türünün adı olmaktan çok bir isimdir. Petekli perdenin markalı sürümüdür ve kendini orijinal petekli perde diye tanıtır. Hava hapseden yapısı yalıtım sağlar. Plise ise tek katmanlı harmonika dokudur; yine de hücreli bir seçeneği vardır. Isı ve ses öne çıkıyorsa Duet ciddi bir adaydır. Cam şekilliyse ya da delik açamıyorsanız plise yerini alır. Tablo sekiz ölçütü sıralar, üç soru da yönü gösterir. Bu yüzden ikisini bire bir rakip saymak yanıltıcıdır. Seçimi odanın ihtiyacı belirler.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile Duette perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Duet Perde"
+      "Duet Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
        "Isı yalıtımı",
-       "Kısmen",
-       "En yüksek"
+       "Petek hücreli kumaş seçeneğiyle yardımcı olabilir",
+       "Hava hapseden petek yapı; Architella iki katmanlı",
+       "Duet"
       ],
       [
-       "Fiyat",
-       "Ekonomik-orta",
-       "Üst segment"
+       "Ses yalıtımı",
+       "Petek hücreli kumaşla yardımcı olabilir",
+       "Üreticiye göre dış sesin büyük bölümünü emer",
+       "Berabere"
       ],
       [
-       "Ölçü esnekliği",
-       "Evet",
-       "Kısmen"
+       "Akıllı ev uyumu",
+       "Motorlu seçenek var, kumanda sipariş sırasında seçilir",
+       "Akıllı ev sistemlerine uyumlu motorlu modeller",
+       "Duet"
       ],
       [
-       "Şekilli pencere",
-       "Evet",
-       "Kısmen"
+       "Dikey kullanım",
+       "Üst-alt çift yönlü açılır",
+       "Vertiglide adlı ayrı sistem",
+       "Duet"
       ],
       [
-       "Karartma",
-       "Blackout ile tam",
-       "Blackout ile tam"
+       "Şekilli cam",
+       "Üçgen, trapez, yuvarlak, eğimli yüzeye uygun",
+       "Şekilli camda üreticiden teyit gerekir",
+       "Plise"
+      ],
+      [
+       "Delmeden montaj",
+       "Kancalı, yapışkanlı ya da klemmfix",
+       "Ürüne göre değişir, doğrulanmalı",
+       "Plise"
       ],
       [
        "Temizlik",
-       "Kolay",
-       "Hücre içi hassas"
+       "Nemli bezle silinir",
+       "Üreticiye göre antistatik, toza dayanıklı",
+       "Berabere"
       ],
       [
-       "Motorlu seçenek",
-       "Evet",
-       "Evet"
-      ],
-      [
-       "Çocuk güvenliği",
-       "Evet",
-       "Evet"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, model, motor seçimi",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Duet Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Duet Nedir, Pliseden Nasıl Ayrılır?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Duet perde (duette), honeycomb sınıfının bilinen versiyonu: iki katmanlı hücreli kumaş katlanarak açılır ve içindeki hava boşlukları yalıtım sağlar. Plise perde ise tek katmanlı katlanır kumaşla aynı estetik dili daha basit yapıda sunar.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Dışarıdan bakıldığında iki ürün neredeyse aynı görünür. Ayrım. Kesit yapısı, yalıtım performansı, fiyat ve ölçü esnekliğinde.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ne Zaman Duet, Ne Zaman Plise?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Duet perde, enerji verimliliğinin kritik olduğu büyük cam yüzeylerde (kış bahçeleri, geniş salonlar) hücre yapısıyla fark yara. Plise perde ise daha geniş geometri desteğiyle (üçgen, daire, eğimli, çift cam arası) her pencereye uyar ve daha ulaşılabilir fiyat sunar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Bakım ve Kullanım"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Duet hücreleri içine zamanla toz girebilir. Plise tek parça kumaş olduğu için silme temizlik kolay. İki sistem de ipli/yaylı veya motorlu çalışabilir. Çocuk güvenliği bakımından kablosuz versiyonları mevcut.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Aynı katlanır estetik daha düşük fiyata",
-      "Üçgen, daire, eğimli gibi özel formlarda daha esnek",
-      "Tek parça kumaş — temizliği kolay",
-      "Çift cam arası ve dar camlarda çalışır"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Duet Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üç soru ile elemeye başlayın. Önce camın biçimine bakın; dikdörtgen olmayan yüzey tabloyu hemen değiştirir. Sonra evde uzaktan yönetilen bir kurulum olup olmadığını düşünün. En sonda ısı ile sesin sizin için ne kadar ağır bastığını tartın. Cevaplar çelişirse kâğıda iki sütun açıp artıları yazın; kısa bir liste çoğu zaman yeter. Sorular aşağıda sıralıdır, <u>en güçlü elemeden başlar</u>. Telefonunuza not alırsanız alım anında tereddüt yaşamazsınız. Bu işlem beş dakikayı geçmez, yanlış ürünü baştan eler. Yanıtları not etmek, ev halkıyla tartışmayı da kısaltır.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Hücreli yapıyla üstün ısı ve ses yalıtımı",
-      "Geniş cam yüzeylerde homojen görünüm",
-      "Enerji faturasına uzun vadeli katkı",
-      "Premium segment algısı"
+      "<strong>Camınız dikdörtgen dışı mı?</strong> Öyleyse plise ölçüye özel yapılır; değilse ikinci soruya geçin.",
+      "<strong>Akıllı ev sisteminiz var mı?</strong> Varsa Duette'in uyumlu motorlu modellerini inceleyin.",
+      "<strong>Isı ve ses birinci öncelik mi?</strong> Öyleyse petekli yapı güçlüdür; değilse plise yeter."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Geniş cam yüzeylerinde yalıtım istiyorsanız"
+     "text": "Petek Yapısı ve Architella"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Duet Perde seçin eğer…</strong> Kış bahçesi ve geniş salonlarda duet'in hücreli yapısı enerji tasarrufu sağlar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Özel form veya dar pencereleriniz varsa"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise üçgen, daire ve çift cam arası gibi duet'in sınırlı kaldığı yüzeylerde çalışır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Bütçe dengeli tutulacaksa"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Aynı görsel dil ve işlevsellik, daha ulaşılabilir fiyatla.</p>"
+     "text": "<p>Duet, bu perdeyi tek bir isim altında sunar. Kumaşın içindeki hücreler hava hapseder ve ısı geçişini yavaşlatır. Architella adlı seri iki katmanlı bir yapı taşır; üretici maksimum enerji verimliliği sağladığını söyler. Bu cümle firmaya aittir, bağımsız ölçüm sonucu bulunmuyor. Plisedeki hücreli tür benzer fikre dayanır, yine de markalı yapıyla bire bir eşitlenemez. Kıyas için teknik değerleri iki sayfada yan yana okuyun. Tek katmanlı klasik plise bu işi daha az üstlenir. Plise ise dokusunu harmonika gibi katlayarak toplar.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Akıllı Ev ve Dikey Kullanım"
     },
     {
      "type": "paragraph",
-     "text": "<p>Duet perde yalıtım performansıyla, plise perde ölçü esnekliği ve fiyat dengesiyle öne çıkar. Yalıtım kritikse duet; şekilli pencere, çift cam arası veya bütçe öncelikliyse plise doğru seçimdir.</p>"
+     "text": "<p>Motorlu Duet modelleri akıllı ev sistemleriyle uyumludur. Perdeyi telefondan ya da bir senaryodan yönetmek isteyenler için bu büyük bir artıdır. Plisede de motor seçeneği vardır; kumanda tercihi sipariş sırasında belirlenir. Plise için uyum bilgisi sitede yer almıyor, bu yüzden tabloda Duet öne alındı. Dikey kullanım için ayrı bir düzenek mevcuttur: Vertiglide. Plise ise üst-alt çift yönlü kontrolle aydınlığı kademeli ayarlar. Düzenek seçimi, perdenin hangi yönde hareket edeceğine bağlıdır. Yönü önce belirleyin. Seçerken uyumlu altyapıyı kontrol edin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ses Yalıtımı ve Temizlik"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ses de vurgulanan konulardan biridir. Firmaya göre kumaş, dış ses enerjisinin büyük bölümünü emer. Bağımsız testle doğrulanmış değer yoktur; ifade beyan olarak okunmalıdır. Temizlikte de benzer bir söz var: doku antistatiktir ve toza dayanıklıdır. Plisede bakım nemli bez ya da süngerle yapılır, açık veya kapalı konumda. Güçlü kimyasallardan uzak durun. İki ürünün bakımı basit görünür. Asıl fark, beyanların kendi odanızda sınanmasıdır. Toz tutma davranışını örnekte deneyin. Sesin kaynağı sokak ya da komşu olabilir; beklentiyi buna uyarlayın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Delik açmak mümkün müdür? Bu soru kiracıları en çok ilgilendirir. Plisede kancalı, vidalı, yapışkanlı ve klemmfix türler vardır. Klemmfix, cam kanadına delmeden bağlanan, kablosuz yay gergili bir mekanizmadır. Kancalı model açılır camlarda kolay takılıp çıkarılır. Vidalı model PVC pencerede ve açılmayan cam balkon camında kullanılır. Duet için montaj ayrıntısı doğrulanmadı; üreticiden öğrenin. Plisede ölçü iç cam yüzeyinden alınır, her açılır kanat ayrı yazılır. Hizmet bölgesindeyseniz ölçüyü yerinde alacak keşif ziyareti bedelsizdir. Rehber sitede mevcuttur. Takılıp çıkarılabilen çeşit, taşınırken perdeyi de götürmenizi sağlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Biçimli camlara (üçgen, trapez, yuvarlak, eğimli) sipariş ölçüsüyle uyar.",
+      "Matkap istemeyen üç yol sunar: kancalı, yapışkanlı ve klemmfix.",
+      "İki yönlü açılış sayesinde alt kısmı kapalı tutup üstü açabilirsiniz.",
+      "Zincirli, ipsiz ve motorlu mekanizmalar bulunur.",
+      "Katlanıp toplandığında kompakt kalır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Duet Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hava hapseden petek yapısıyla yalıtım sağlar.",
+      "Architella, üreticiye göre iki katmanlı petekle maksimum enerji verimliliği sunar.",
+      "Akıllı ev sistemlerine uyumlu motorlu modelleri vardır.",
+      "Dikey kullanım için ayrı bir sistem (Vertiglide) sunar.",
+      "Üreticiye göre kumaşı antistatik ve toza dayanıklıdır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Duet Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ev uzaktan yönetilen bir altyapıyla çalışıyorsa Duet daha uygundur. Isı konforu ya da ses öncelikliyse yine öyle. Dikey bir yüzeyi örtecekseniz özel düzeneği olan perde avantaj sağlar. Camınız dikdörtgense, delik açmak da sorun değilse plisenin üstünlükleri devreye girmez. Bu durumda markalı yapı <em>makul bir tercihtir</em>. Plise, şekilli cam ile delmeden montaj için güvenli yoldur. Fiyat iki üründe de ebada, dokuya, kontrol tipine bağlıdır. Güncel bilgiyi ürün sayfasından okuyun. Kararı tek ölçüte dayandırmayın; kazanılan satırları birlikte okuyun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beyanı bağımsız test sonucu sanmak ilk yanlıştır. Architella ve ses iddiaları firmaya aittir. İkinci yanlış, uyumu satın almadan teyit etmemektir; kumanda donanımı ile altyapı eşleşmelidir. Üçüncü yanlış, şekilli camı unutup standart ölçüyle sipariş vermektir. Eğimli ya da yuvarlak camda ölçü tek başına yetmez. Ürünün o biçime göre üretildiğini görmek gerekir. Bu adım küçük görünür. Doku örneği isteyip tonu odanızda görmek üç yanlışı da azaltır. Örnek için alışveriş şartı yoktur. Birkaç santim fark, kenarlarda aralık bırakabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aday belliyse alım adımlarına başlayın. Katalogda bütün dokular ve diğer seçenekler yan yana görünür. Örnek tonu, ışığın geçişini kendi odanızda gösterir. Yerinde ölçüm, rakam hatasını azaltır. Bir üçüncü türe de bakmak isterseniz <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasındaki</a> diğer yazılara göz atın. Üç adımı sırayla atmak, hatalı alımı önler. Fotoğrafta aynı duran iki yüzey, odada farklı davranabilir. Son söz, dokunun sizin ışığınızda nasıl durduğuna aittir. Hizmet bölgesi dışındaysanız ölçü rehberi tek başına yol gösterir. Çok kanatlı camda her kanadın ölçüsü ayrı satıra girer. Numune talebi, satın almaya bağlı değildir.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -170,20 +199,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Duet perde ile plise perde farkı nedir?",
-       "answer": "<p>Duet iki katmanlı hücreli kumaştan oluşur ve yalıtımı öndedir; plise tek katmanlı katlanır kumaştır, daha kompakt ve ekonomiktir. Görünüm olarak birbirine çok benzerler.</p>"
+       "question": "Duette perde nedir?",
+       "answer": "<p>Duette, honeycomb (petekli) perde türünün markalı sürümüdür. Hava hapseden petek yapısı yalıtım sağlar. Üretici kendini orijinal petekli perde olarak tanımlar. Plise perde ise tek katmanlı harmonika kumaştır.</p>"
       },
       {
-       "question": "Duet perde şekilli pencereye olur mu?",
-       "answer": "<p>Sınırlı olarak. Duet hücreli kumaşı özel formlarda plise kadar esnek değildir; üçgen, daire ve eğimli pencerelerde plise daha güvenli seçimdir.</p>"
+       "question": "Duette ile honeycomb perde aynı mıdır?",
+       "answer": "<p>Duette, honeycomb perde türünün markalı bir ürünüdür. Yani honeycomb tür adıdır, Duette ise o türün markasıdır. Her honeycomb perde Duette değildir.</p>"
       },
       {
-       "question": "Hangisi daha iyi yalıtır?",
-       "answer": "<p>Duet. Hücre içindeki hava boşlukları ısı köprüsünü keser. Plise tek katmanlıdır; ancak petekli plise kumaşları ara çözüm sunar.</p>"
+       "question": "Architella nedir?",
+       "answer": "<p>Architella, Duette'in iki katmanlı petek yapısına sahip modelidir. Üreticiye göre maksimum enerji verimliliği sağlar. Bu değer bağımsız bir testle doğrulanmış değildir; ürün sayfasındaki teknik bilgiyi inceleyin.</p>"
       },
       {
-       "question": "Fiyat farkı ne kadar?",
-       "answer": "<p>Duet genellikle pliseye göre üst segment fiyatlanır. Ölçüye ve kumaş tipine göre değişir; kesin karşılaştırma için ölçüye özel fiyat alınmalıdır.</p>"
+       "question": "Duette akıllı ev sistemleriyle çalışır mı?",
+       "answer": "<p>Üreticiye göre akıllı ev sistemlerine uyumlu motorlu modelleri vardır. Hangi sistemle çalıştığını satın almadan önce ürün sayfasından doğrulayın. Plisede de motorlu seçenek bulunur; kumanda tercihi sipariş sırasında yapılır.</p>"
+      },
+      {
+       "question": "Duette şekilli camlara takılır mı?",
+       "answer": "<p>Duette için şekilli cam uyumu belgelenmedi; üreticiye danışın. Plise ise cam biçimini sipariş ölçüsüne çevirir: trapez, yuvarlak ya da eğimli çerçeve de bu kapsamdadır.</p>"
+      },
+      {
+       "question": "Kiralık evde hangisi daha uygun?",
+       "answer": "<p>Delik açmak istemiyorsanız plisenin kancalı, yapışkanlı ya da klemmfix seçenekleri uygundur. Duette için montaj ayrıntısı doğrulanmadı; satın almadan önce üreticiye danışın.</p>"
       }
      ]
     }
@@ -192,162 +229,191 @@
   "en": {
    "title": "Pleated Blind vs Duette Blind",
    "slug": "pleated-blind-vs-duette-blind",
-   "summary": "Duette blind is insulation-focused with its cellular fabric. Pleated blind offers the same folding logic more economically and in flexible sizes.",
-   "meta_title": "Pleated Blind vs Duette Blind: Insulation and Price",
-   "meta_description": "Pleated Blind vs Duette Blind: insulation performance, size flexibility, price and where each is used. Find the one that suits your window best.",
+   "summary": "Duette is the branded honeycomb blind, while a pleated blind adapts to the shape of the glass. Eight-criteria table, three-question guide and an honest verdict.",
+   "meta_title": "Pleated Blind vs Duette Blind: Differences and Choice",
+   "meta_description": "Pleated Blind vs Duette Blind: Duette is the branded honeycomb design; pleats adapt to the glass. Eight criteria, a three-question guide and a verdict.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Duette is less a type of blind than a name. It is the branded version of the honeycomb blind, and it presents itself as the original honeycomb. Its air-trapping structure provides insulation. A pleated blind is a single-layer accordion fabric, though it also comes in a cellular option. If heat and sound matter most, Duette is a serious candidate. If the glass has an unusual shape or you cannot drill, the pleated blind takes its place. The table lists eight criteria and three questions point the way. That is why treating the two as direct rivals is misleading. The room’s needs decide the choice.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparison of the pleated blind and the Duette blind across eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Duette Blind"
+      "Duette Blind",
+      "Edge"
      ],
      "rows": [
       [
-       "Heat insulation",
-       "Partly",
-       "Highest"
+       "Thermal insulation",
+       "Can help with the cellular honeycomb fabric option",
+       "Air-trapping honeycomb structure; Architella has two layers",
+       "Duette"
       ],
       [
-       "Price",
-       "Economy-mid",
-       "Upper segment"
+       "Sound insulation",
+       "Can help with the cellular fabric",
+       "Absorbs most outside sound, according to the manufacturer",
+       "Tie"
       ],
       [
-       "Measurement flexibility",
-       "Yes",
-       "Partly"
+       "Smart home compatibility",
+       "Motorized option available; the remote is chosen when ordering",
+       "Motorized models compatible with smart home systems",
+       "Duette"
       ],
       [
-       "Shaped window",
-       "Yes",
-       "Partly"
+       "Vertical use",
+       "Opens from top and bottom",
+       "A separate system called Vertiglide",
+       "Duette"
       ],
       [
-       "Blackout",
-       "Full with blackout",
-       "Full with blackout"
+       "Shaped glass",
+       "Suits triangular, trapezoidal, round and angled surfaces",
+       "For shaped glass, confirm with the manufacturer",
+       "Pleated"
+      ],
+      [
+       "No-drill installation",
+       "Hook-on, adhesive or klemmfix",
+       "Varies by product; needs to be verified",
+       "Pleated"
       ],
       [
        "Cleaning",
-       "Easy",
-       "Sensitive inside cells"
+       "Wipe with a damp cloth",
+       "Antistatic and dust-resistant, according to the manufacturer",
+       "Tie"
       ],
       [
-       "Motorised option",
-       "Yes",
-       "Yes"
-      ],
-      [
-       "Child safety",
-       "Yes",
-       "Yes"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, model, motor choice",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Duette Blind comparison table"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "What Is Duette, How Does It Differ from Pleated?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The duette blind is the known version of the honeycomb class: dual-layer cellular fabric folds open and the air spaces inside provide insulation. The pleated blind offers the same aesthetic language with a single-layer folding fabric in a simpler structure.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>From the outside, the two products look almost identical. The difference is in the cross-section structure, insulation performance, price and measurement flexibility.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "When Duette, When Pleated?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The duette blind makes a difference with its cell structure on large glass surfaces (winter gardens, wide living rooms) where energy efficiency is critical. The pleated blind fits every window with wider geometry support (triangular, round, sloped, between-glass) and offers a more accessible price.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Maintenance and Use"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Dust can enter duette cells over time. Since pleated is a single-piece fabric, wipe cleaning is easy. Both systems can work corded/spring or motorised. Cordless versions are available for child safety.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Pleated Blind Pros"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Same folding aesthetic at lower price",
-      "More flexible on special shapes like triangular, round, sloped",
-      "Single-piece fabric — easy cleaning",
-      "Works on between-glass and narrow glass"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Duette Blind Pros"
+     "text": "Choosing in Three Questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Start narrowing it down with three questions. First, look at the shape of the glass; a non-rectangular surface changes the table at once. Then ask whether your home has a remotely controlled setup. Last, weigh how much heat and sound matter to you. If the answers conflict, draw two columns on paper and list the pluses; a short list is often enough. The questions below are ordered, <u>starting with the strongest filter</u>. If you note them on your phone, you will not hesitate at the moment of purchase. This takes no more than five minutes and rules out the wrong product early. Writing down the answers also shortens the discussion with the rest of the household.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Superior heat and sound insulation with cellular structure",
-      "Homogeneous appearance on wide glass surfaces",
-      "Long-term contribution to energy bills",
-      "Premium segment perception"
+      "<strong>Is your glass non-rectangular?</strong> If so, the pleated blind is made to measure; if not, move on to the second question.",
+      "<strong>Do you have a smart home system?</strong> If you do, look at the compatible motorized Duette models.",
+      "<strong>Are heat and sound your first priority?</strong> If so, the honeycomb structure is strong; if not, the pleated blind is enough."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If energy efficiency is your priority"
+     "text": "Honeycomb Structure and Architella"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Duette Blind if…</strong> If insulation performance is critical, duette's cell structure is superior.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want price-performance balance"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated offers the same folding look at a more accessible price with wider shape support.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have special shaped windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated works on between-glass and narrow glass where duette is limited.</p>"
+     "text": "<p>Duette offers this blind under a single name. The cells inside the fabric trap air and slow heat transfer. The series called Architella has a two-layer structure; the manufacturer says it provides maximum energy efficiency. That statement belongs to the company, and no independent measurement is available. The cellular type of pleated blind rests on a similar idea, but it cannot be equated with the branded structure one to one. To compare, read the technical values side by side on the two pages. A classic single-layer pleated blind does less of this job. The pleated blind, by contrast, gathers its fabric by folding it like an accordion.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Smart Home and Vertical Use"
     },
     {
      "type": "paragraph",
-     "text": "<p>Duette stands out with insulation performance, pleated with measurement flexibility and price balance. For insulation-critical large surfaces, duette; for shape flexibility and budget, pleated.</p>"
+     "text": "<p>Motorized Duette models are compatible with smart home systems. For anyone who wants to run the blind from a phone or a scene, that is a big plus. The pleated blind also has a motor option; the remote is chosen when you order. The site gives no compatibility information for the pleated blind, so the table puts Duette ahead. A separate mechanism exists for vertical use: Vertiglide. The pleated blind, on the other hand, adjusts daylight in steps with top-down bottom-up control. The mechanism you choose depends on which way the blind should move. Decide the direction first. When choosing, check the compatible infrastructure.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sound Insulation and Cleaning"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sound is one of the topics the brand stresses. According to the company, the fabric absorbs most of the outside sound energy. There is no value confirmed by independent testing; read the statement as a claim. A similar claim is made about cleaning: the fabric is antistatic and dust-resistant. A pleated blind is cleaned with a damp cloth or sponge, whether open or closed. Stay away from strong chemicals. Care looks simple for both products. The real difference is testing the claims in your own room. Try how the fabric holds dust on a sample. The source of noise may be the street or a neighbor; match your expectations to it.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is drilling possible? This question matters most to renters. Pleated blinds come in hook-on, screw-mounted, adhesive and klemmfix types. Klemmfix is a cordless, spring-tensioned mechanism that attaches to the window sash without drilling. The hook-on model is easy to mount and remove on opening windows. The screw-mounted model is used on PVC windows and on fixed glass balcony panes. For Duette, the installation details were not verified; ask the manufacturer. For a pleated blind, measure the inner glass surface and enter each opening sash separately. If you are in the service area, the survey visit that takes the measurements on site is free. The guide is on the site. A type that can be mounted and removed lets you take the blind with you when you move.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pros of the Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "It fits shaped glass (triangular, trapezoidal, round, angled) with a made-to-measure order.",
+      "It offers three ways to avoid a drill: hook-on, adhesive and klemmfix.",
+      "Thanks to two-way opening, you can keep the bottom closed and open the top.",
+      "Chain, cordless and motorized mechanisms are available.",
+      "It stays compact when folded and gathered."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Pros of the Duette Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Its air-trapping honeycomb structure provides insulation.",
+      "According to the manufacturer, Architella offers maximum energy efficiency with a two-layer honeycomb.",
+      "It has motorized models compatible with smart home systems.",
+      "It offers a separate system for vertical use (Vertiglide).",
+      "According to the manufacturer, its fabric is antistatic and dust-resistant."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is the Duette Blind the Better Choice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If your home runs on a remotely controlled setup, Duette is the better fit. The same goes when thermal comfort or sound comes first. For covering a vertical surface, a blind with a dedicated mechanism has the edge. If your glass is rectangular and drilling is no problem, the pleated blind’s strengths do not come into play. In that case the branded structure is <em>a reasonable choice</em>. For shaped glass and installation without drilling, the pleated blind is the safe route. For both products, the price depends on size, fabric and control type. Read the current information on the product page. Do not base the decision on a single criterion; read the rows each product wins together.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Three Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The first mistake is taking a claim for an independent test result. The Architella and sound claims belong to the company. The second mistake is not confirming compatibility before buying; the remote hardware and the infrastructure must match. The third mistake is forgetting the shaped glass and ordering a standard size. On angled or round glass, size alone is not enough. You need to see that the product is made for that shape. This step looks small. Requesting a fabric sample and seeing the shade in your own room reduces all three mistakes. You do not have to buy anything to get a sample. A difference of a few centimeters can leave gaps at the edges.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If you have a candidate, start the purchase steps. The catalog shows every fabric and the other options side by side. A sample shows the shade and how light passes through in your own room. Measuring on site reduces number errors. If you want to look at a third type, browse the other pages on the <a href=\"/en/comparisons/\">comparisons page</a>. Taking the three steps in order prevents a wrong purchase. Two surfaces that look the same in a photo can behave differently in the room. The last word belongs to how the fabric looks in your light. If you are outside the service area, the measuring guide alone will lead the way. For multi-sash glass, each sash goes on its own line. A sample request does not depend on a purchase.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -358,20 +424,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "What is the difference between duette and pleated?",
-       "answer": "<p>Duette consists of dual-layer cellular fabric and leads in insulation; pleated is single-layer folding fabric, more compact and economical. They look very similar.</p>"
+       "question": "What is a Duette blind?",
+       "answer": "<p>Duette is the branded version of the honeycomb blind type. Its air-trapping honeycomb structure provides insulation. The manufacturer describes itself as the original honeycomb blind. A pleated blind, by contrast, is a single-layer fabric folded like an accordion.</p>"
       },
       {
-       "question": "Does duette fit shaped windows?",
-       "answer": "<p>Limited. Duette's cellular fabric is not as flexible as pleated in special shapes; on triangular, round and sloped windows, pleated is the safer choice.</p>"
+       "question": "Is Duette the same as a honeycomb blind?",
+       "answer": "<p>Duette is a branded product of the honeycomb blind type. So honeycomb is the name of the type, and Duette is the brand of that type. Not every honeycomb blind is a Duette.</p>"
       },
       {
-       "question": "Which insulates better?",
-       "answer": "<p>Duette. The air spaces inside cells cut the heat bridge. Pleated is single-layered; however, cellular pleated fabrics offer a middle solution.</p>"
+       "question": "What is Architella?",
+       "answer": "<p>Architella is the Duette model with a two-layer honeycomb structure. According to the manufacturer, it provides maximum energy efficiency. This value has not been confirmed by an independent test; check the technical information on the product page.</p>"
       },
       {
-       "question": "How much is the price difference?",
-       "answer": "<p>Duette is generally priced in the upper segment compared to pleated. It varies by measurement and fabric type; for a definitive comparison, a custom-size quote should be obtained.</p>"
+       "question": "Does Duette work with smart home systems?",
+       "answer": "<p>According to the manufacturer, it has motorized models compatible with smart home systems. Confirm which system it works with on the product page before you buy. The pleated blind also has a motorized option; the remote is chosen when you order.</p>"
+      },
+      {
+       "question": "Can Duette be fitted to shaped glass?",
+       "answer": "<p>Compatibility of Duette with shaped glass has not been documented; ask the manufacturer. A pleated blind, on the other hand, turns the glass shape into an order measurement: trapezoidal, round or angled frames are covered too.</p>"
+      },
+      {
+       "question": "Which one suits a rental home better?",
+       "answer": "<p>If you do not want to drill, the hook-on, adhesive or klemmfix options of the pleated blind are suitable. For Duette, the installation details were not verified; ask the manufacturer before you buy.</p>"
       }
      ]
     }
@@ -380,162 +454,191 @@
   "de": {
    "title": "Plissee vs. Duette-Plissee",
    "slug": "plissee-vs-duette-plissee",
-   "summary": "Duette-Plissee ist dämmungsorientiert mit zelligem Stoff. Plissee bietet dieselbe Faltlogik wirtschaftlicher und in flexiblen Maßen.",
-   "meta_title": "Plissee vs. Duette-Plissee: Dämmung und Preis",
-   "meta_description": "Plissee vs. Duette-Plissee: Dämmleistung, Maßflexibilität, Preis und Einsatzbereiche. Finden Sie das System, das am besten zu Ihrem Fenster passt.",
+   "summary": "Duette ist das Markenplissee mit Waben, ein Plissee passt sich der Glasform an. Tabelle mit acht Kriterien, Leitfaden mit drei Fragen und ein ehrliches Fazit.",
+   "meta_title": "Plissee vs. Duette-Plissee: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Duette-Plissee: Duette ist das Markenplissee mit Waben, ein Plissee passt sich der Glasform an. Acht Kriterien, drei Fragen, Fazit.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Duette ist weniger eine Bauart als ein Name. Es ist die Markenversion des Wabenplissees und stellt sich als das ursprüngliche Wabenplissee vor. Die Struktur schließt Luft ein und dämmt dadurch. Ein Plissee ist ein einlagiger Harmonikastoff, hat aber ebenfalls eine Variante mit Waben. Stehen Wärme und Schall im Vordergrund, ist Duette ein ernsthafter Kandidat. Hat das Glas eine besondere Form oder dürfen Sie nicht bohren, übernimmt das Plissee. Die Tabelle nennt acht Kriterien, drei Fragen zeigen die Richtung. Beide als direkte Konkurrenten zu sehen, führt deshalb in die Irre. Der Bedarf des Raums entscheidet.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Vergleich von Plissee und Duette-Plissee in acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Duette-Plissee"
+      "Duette-Plissee",
+      "Vorteil"
      ],
      "rows": [
       [
        "Wärmedämmung",
-       "Teilweise",
-       "Höchste"
+       "Kann mit der Variante aus Wabenstoff helfen",
+       "Luft einschließende Wabenstruktur; Architella ist zweilagig",
+       "Duette"
       ],
       [
-       "Preis",
-       "Economy-mittel",
-       "Obere Kategorie"
+       "Schalldämmung",
+       "Kann mit Wabenstoff helfen",
+       "Nimmt laut Hersteller den Großteil des Außenschalls auf",
+       "Unentschieden"
       ],
       [
-       "Maßflexibilität",
-       "Ja",
-       "Teilweise"
+       "Smart-Home-Kompatibilität",
+       "Motorisierte Variante vorhanden; die Fernbedienung wählen Sie bei der Bestellung",
+       "Motorisierte Modelle, die mit Smart-Home-Systemen kompatibel sind",
+       "Duette"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Teilweise"
+       "Senkrechter Einsatz",
+       "Öffnet sich von oben und von unten",
+       "Eigenes System namens Vertiglide",
+       "Duette"
       ],
       [
-       "Abdunklung",
-       "Voll mit Blackout",
-       "Voll mit Blackout"
+       "Formglas",
+       "Passt auf dreieckige, trapezförmige, runde und schräge Flächen",
+       "Bei Formglas ist eine Bestätigung des Herstellers nötig",
+       "Plissee"
+      ],
+      [
+       "Montage ohne Bohren",
+       "Mit Haken, Klebung oder Klemmfix",
+       "Je nach Produkt verschieden, muss geprüft werden",
+       "Plissee"
       ],
       [
        "Reinigung",
-       "Einfach",
-       "Sensibel in Zellen"
+       "Mit feuchtem Tuch abwischen",
+       "Laut Hersteller antistatisch und staubabweisend",
+       "Unentschieden"
       ],
       [
-       "Motorisierte Option",
-       "Ja",
-       "Ja"
-      ],
-      [
-       "Kindersicherheit",
-       "Ja",
-       "Ja"
+       "Was den Preis bestimmt",
+       "Größe, Stoff, Bedienungsart",
+       "Größe, Modell, Motorwahl",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Duette-Plissee Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Was ist Duette, wie unterscheidet es sich vom Plissee?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Duette-Plissee ist die bekannte Version der Wabenklasse: Zweilagiger zellulärer Stoff faltet sich auf und die Lufträume darin bieten Dämmung. Das Plissee bietet dieselbe ästhetische Sprache mit einem einlagigen faltenden Stoff in einer einfacheren Struktur.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Von außen sehen die beiden Produkte fast identisch aus. Der Unterschied liegt in der Querschnittsstruktur, Dämmleistung, Preis und Maßflexibilität.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wann Duette, wann Plissee?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Duette-Plissee macht mit seiner Zellstruktur auf großen Glasflächen (Wintergärten, breite Wohnzimmer) einen Unterschied, wo Energieeffizienz kritisch ist. Das Plissee passt mit breiterer Geometrie-Unterstützung (dreieckig, rund, schräg, Zwischenverglasung) an jedes Fenster und bietet einen zugänglicheren Preis.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wartung und Nutzung"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Staub kann mit der Zeit in Duette-Zellen eindringen. Da das Plissee einteiliger Stoff ist, ist Abwischreinigung einfach. Beide Systeme können schnur-/feder- oder motorbetrieben arbeiten. Schnurlose Versionen sind für Kindersicherheit verfügbar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Dieselbe Falt-Ästhetik zu niedrigerem Preis",
-      "Flexibler an Sonderformen wie dreieckig, rund, schräg",
-      "Einteiliger Stoff — einfache Reinigung",
-      "Funktioniert an Zwischenverglasung und schmalem Glas"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Duette-Plissee Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beginnen Sie die Auswahl mit drei Fragen. Schauen Sie zuerst auf die Form des Glases; eine Fläche, die kein Rechteck ist, ändert die Tabelle sofort. Überlegen Sie dann, ob Ihr Zuhause fernbedient gesteuert wird. Wägen Sie zuletzt ab, wie wichtig Ihnen Wärme und Schall sind. Widersprechen sich die Antworten, zeichnen Sie zwei Spalten auf Papier und notieren die Vorteile; eine kurze Liste genügt oft. Die Fragen unten sind geordnet, <u>die stärkste Auswahl steht vorn</u>. Notieren Sie sie auf dem Handy, zögern Sie beim Kauf nicht. Das dauert höchstens fünf Minuten und schließt das falsche Produkt früh aus. Wer die Antworten festhält, verkürzt auch die Absprache im Haushalt.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Überlegene Wärme- und Schalldämmung mit Zellstruktur",
-      "Homogenes Erscheinungsbild auf breiten Glasflächen",
-      "Langfristiger Beitrag zur Energierechnung",
-      "Premium-Segment-Wahrnehmung"
+      "<strong>Ist Ihr Glas nicht rechteckig?</strong> Dann wird das Plissee nach Maß gefertigt; wenn nicht, gehen Sie zur zweiten Frage.",
+      "<strong>Haben Sie ein Smart-Home-System?</strong> Wenn ja, sehen Sie sich die kompatiblen motorisierten Duette-Modelle an.",
+      "<strong>Haben Wärme und Schall Vorrang?</strong> Dann ist die Wabenstruktur stark; wenn nicht, genügt das Plissee."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Energieeffizienz Ihre Priorität ist"
+     "text": "Wabenstruktur und Architella"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Duette-Plissee wählen Sie, wenn…</strong> Wenn Dämmleistung kritisch ist, ist die Zellstruktur von Duette überlegen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Preis-Leistungs-Balance wollen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee bietet denselben Falte-Look zu einem zugänglicheren Preis mit breiterer Formunterstützung.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Sonderformfenster haben"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee funktioniert an Zwischenverglasung und schmalem Glas, wo Duette eingeschränkt ist.</p>"
+     "text": "<p>Duette bietet dieses Plissee unter einem einzigen Namen an. Die Zellen im Stoff schließen Luft ein und bremsen den Wärmedurchgang. Die Serie Architella hat einen zweilagigen Aufbau; der Hersteller sagt, sie sorge für maximale Energieeffizienz. Diese Aussage stammt vom Unternehmen, eine unabhängige Messung liegt nicht vor. Die Wabenvariante des Plissees beruht auf einer ähnlichen Idee, lässt sich aber nicht eins zu eins mit der Markenstruktur gleichsetzen. Zum Vergleich lesen Sie die technischen Werte auf beiden Seiten nebeneinander. Ein klassisches einlagiges Plissee leistet hier weniger. Das Plissee dagegen legt seinen Stoff wie eine Ziehharmonika zusammen.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Smart Home und senkrechter Einsatz"
     },
     {
      "type": "paragraph",
-     "text": "<p>Duette sticht mit Dämmleistung hervor, Plissee mit Maßflexibilität und Preisbalance. Für dämmungskritische große Flächen Duette; für Formflexibilität und Budget Plissee.</p>"
+     "text": "<p>Motorisierte Duette-Modelle sind mit Smart-Home-Systemen kompatibel. Wer das Plissee per Handy oder Szene steuern möchte, hat damit einen großen Vorteil. Auch das Plissee hat eine Motorvariante; die Fernbedienung wählen Sie bei der Bestellung. Zur Kompatibilität des Plissees nennt die Seite keine Angaben, deshalb liegt in der Tabelle Duette vorn. Für den senkrechten Einsatz gibt es eine eigene Vorrichtung: Vertiglide. Das Plissee stellt die Helligkeit dagegen mit der Bedienung von oben und unten stufenweise ein. Die Wahl der Vorrichtung hängt davon ab, in welche Richtung sich das Plissee bewegen soll. Legen Sie zuerst die Richtung fest. Prüfen Sie bei der Auswahl die passende Infrastruktur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Schalldämmung und Reinigung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Auch der Schall gehört zu den betonten Themen. Laut Unternehmen nimmt der Stoff den Großteil der Schallenergie von außen auf. Einen durch unabhängige Tests belegten Wert gibt es nicht; lesen Sie die Aussage als Herstellerangabe. Bei der Reinigung heißt es ähnlich: Das Gewebe sei antistatisch und staubabweisend. Ein Plissee pflegen Sie mit einem feuchten Tuch oder Schwamm, geöffnet oder geschlossen. Meiden Sie starke Chemikalien. Bei beiden Produkten wirkt die Pflege einfach. Der eigentliche Unterschied liegt darin, die Angaben im eigenen Raum zu prüfen. Testen Sie am Muster, wie der Stoff Staub hält. Die Quelle des Lärms kann Straße oder Nachbar sein; richten Sie Ihre Erwartung darauf aus.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ist Bohren möglich? Diese Frage betrifft Mieter am meisten. Plissees gibt es mit Haken, zum Schrauben, zum Kleben und als Klemmfix. Klemmfix ist ein kabelloser Mechanismus mit Federspannung, der ohne Bohren am Fensterflügel hält. Das Modell mit Haken lässt sich an Fenstern zum Öffnen leicht anbringen und abnehmen. Das Modell zum Schrauben kommt an PVC-Fenstern und an fest stehenden Balkonverglasungen zum Einsatz. Zur Montage von Duette wurden keine Einzelheiten geprüft; fragen Sie den Hersteller. Beim Plissee messen Sie an der inneren Glasfläche und tragen jeden Öffnungsflügel einzeln ein. Im Servicegebiet ist der Termin kostenlos, bei dem das Maß vor Ort genommen wird. Die Anleitung finden Sie auf der Seite. Eine abnehmbare Variante erlaubt es, das Plissee beim Umzug mitzunehmen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Es passt per Maßbestellung auf Formglas (dreieckig, trapezförmig, rund, schräg).",
+      "Es bietet drei Wege ohne Bohrer: mit Haken, Klebung und Klemmfix.",
+      "Dank der Öffnung in zwei Richtungen bleibt der untere Teil geschlossen, während sich der obere öffnet.",
+      "Es gibt Mechanismen mit Kette, ohne Schnur und mit Motor.",
+      "Gefaltet und zusammengeschoben bleibt es kompakt."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Duette-Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Die Luft einschließende Wabenstruktur dämmt.",
+      "Architella bietet laut Hersteller mit zweilagiger Wabe maximale Energieeffizienz.",
+      "Es hat motorisierte Modelle, die mit Smart-Home-Systemen kompatibel sind.",
+      "Für den senkrechten Einsatz gibt es ein eigenes System (Vertiglide).",
+      "Laut Hersteller ist der Stoff antistatisch und staubabweisend."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist das Duette-Plissee die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Läuft Ihr Zuhause mit fernbedienter Steuerung, passt Duette besser. Das gilt auch, wenn Wärmekomfort oder Schall Vorrang haben. Soll eine senkrechte Fläche verdeckt werden, hat ein Produkt mit eigener Vorrichtung Vorteile. Ist Ihr Glas rechteckig und Bohren kein Problem, kommen die Stärken des Plissees nicht zum Tragen. Dann ist die Markenstruktur <em>eine vernünftige Wahl</em>. Für Formglas und Montage ohne Bohren ist das Plissee der sichere Weg. Der Preis hängt bei beiden Produkten von Größe, Stoff und Bedienungsart ab. Lesen Sie die aktuellen Angaben auf der Produktseite. Stützen Sie die Entscheidung nicht auf ein einziges Kriterium; lesen Sie die gewonnenen Zeilen gemeinsam.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der erste Fehler ist, eine Herstellerangabe für ein unabhängiges Testergebnis zu halten. Die Aussagen zu Architella und zum Schall stammen vom Unternehmen. Der zweite Fehler ist, die Kompatibilität nicht vor dem Kauf zu bestätigen; Fernbedienung und Infrastruktur müssen zusammenpassen. Der dritte Fehler ist, Formglas zu vergessen und in Standardgröße zu bestellen. Bei schrägem oder rundem Glas genügt das Maß allein nicht. Sie müssen sehen, dass das Produkt für diese Form gefertigt wird. Dieser Schritt wirkt klein. Ein Stoffmuster anzufordern und den Farbton im eigenen Raum zu sehen, verringert alle drei Fehler. Für das Muster müssen Sie nichts kaufen. Ein Unterschied von wenigen Zentimetern kann an den Rändern Spalten lassen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Steht der Kandidat fest, beginnen Sie mit den Kaufschritten. Im Katalog sehen Sie alle Stoffe und die übrigen Optionen nebeneinander. Das Muster zeigt Farbton und Lichtdurchlass in Ihrem eigenen Raum. Das Aufmaß vor Ort verringert Zahlenfehler. Möchten Sie noch eine dritte Art ansehen, finden Sie weitere Beiträge auf der <a href=\"/de/vergleiche/\">Vergleichsseite</a>. Die drei Schritte der Reihe nach zu gehen, verhindert einen Fehlkauf. Zwei Flächen, die auf dem Foto gleich aussehen, können sich im Raum unterschiedlich verhalten. Das letzte Wort hat, wie der Stoff in Ihrem Licht wirkt. Liegen Sie außerhalb des Servicegebiets, weist Ihnen allein die Messanleitung den Weg. Bei Glas mit mehreren Flügeln kommt jedes Maß in eine eigene Zeile. Die Musteranfrage ist nicht an einen Kauf gebunden.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Vereinbaren Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -546,20 +649,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Was ist der Unterschied zwischen Duette und Plissee?",
-       "answer": "<p>Duette besteht aus zweilagigem zellulärem Stoff und führt bei der Dämmung; das Plissee ist einlagiger faltender Stoff, kompakter und wirtschaftlicher. Sie sehen sehr ähnlich aus.</p>"
+       "question": "Was ist ein Duette-Plissee?",
+       "answer": "<p>Duette ist die Markenversion des Wabenplissees. Die Luft einschließende Wabenstruktur dämmt. Der Hersteller beschreibt sich selbst als das ursprüngliche Wabenplissee. Ein Plissee dagegen ist ein einlagiger Stoff, der wie eine Ziehharmonika gefaltet wird.</p>"
       },
       {
-       "question": "Passt Duette an Formfenster?",
-       "answer": "<p>Begrenzt. Der zelluläre Stoff von Duette ist nicht so flexibel wie das Plissee bei Sonderformen; an dreieckigen, runden und schrägen Fenstern ist das Plissee die sicherere Wahl.</p>"
+       "question": "Ist Duette dasselbe wie ein Wabenplissee?",
+       "answer": "<p>Duette ist ein Markenprodukt der Bauart Wabenplissee. Wabenplissee ist also der Name der Bauart, Duette die Marke dieser Bauart. Nicht jedes Wabenplissee ist ein Duette.</p>"
       },
       {
-       "question": "Was dämmt besser?",
-       "answer": "<p>Duette. Die Lufträume in den Zellen unterbrechen die Wärmebrücke. Das Plissee ist einlagig; jedoch bieten zelluläre Plissee-Stoffe eine mittlere Lösung.</p>"
+       "question": "Was ist Architella?",
+       "answer": "<p>Architella ist das Duette-Modell mit zweilagiger Wabenstruktur. Laut Hersteller sorgt es für maximale Energieeffizienz. Dieser Wert ist nicht durch einen unabhängigen Test belegt; lesen Sie die technischen Angaben auf der Produktseite.</p>"
       },
       {
-       "question": "Wie groß ist die Preisdifferenz?",
-       "answer": "<p>Duette wird im Allgemeinen im Vergleich zum Plissee in der oberen Kategorie bepreist. Es variiert nach Maß und Stofftyp; für einen endgültigen Vergleich sollte ein Angebot auf Maß eingeholt werden.</p>"
+       "question": "Funktioniert Duette mit Smart-Home-Systemen?",
+       "answer": "<p>Laut Hersteller gibt es motorisierte Modelle, die mit Smart-Home-Systemen kompatibel sind. Bestätigen Sie vor dem Kauf auf der Produktseite, mit welchem System es arbeitet. Auch das Plissee hat eine motorisierte Variante; die Fernbedienung wählen Sie bei der Bestellung.</p>"
+      },
+      {
+       "question": "Passt Duette an Formglas?",
+       "answer": "<p>Die Eignung von Duette für Formglas ist nicht belegt; fragen Sie den Hersteller. Das Plissee dagegen setzt die Glasform in ein Bestellmaß um: Auch trapezförmige, runde oder schräge Rahmen gehören dazu.</p>"
+      },
+      {
+       "question": "Was passt besser in eine Mietwohnung?",
+       "answer": "<p>Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Haken, Klebung oder Klemmfix. Zur Montage von Duette wurden keine Einzelheiten geprüft; fragen Sie vor dem Kauf den Hersteller.</p>"
       }
      ]
     }
@@ -568,162 +679,191 @@
   "fr": {
    "title": "Store plissé vs Store plissé duo",
    "slug": "store-plisse-vs-store-plisse-duo",
-   "summary": "Le store plissé duo est axé isolation avec son tissu cellulaire. Le store plissé offre la même logique de pliage plus économiquement et en tailles flexibles.",
-   "meta_title": "Store plissé vs Store plissé duo : isolation et prix",
-   "meta_description": "Store plissé vs Store plissé duo : performance d’isolation, souplesse de taille, prix et usages. Trouvez le store le mieux adapté à votre fenêtre.",
+   "summary": "Duette est le store nid d’abeille de marque, le plissé épouse la forme de la vitre. Tableau de huit critères, guide en trois questions et verdict honnête.",
+   "meta_title": "Store plissé vs Store plissé duo: différences et choix",
+   "meta_description": "Store plissé vs Store plissé duo: Duette est le nid d’abeille de marque, le plissé épouse la vitre. Huit critères, trois questions et un verdict honnête.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Duette est moins un type de store qu’un nom. C’est la version de marque du store nid d’abeille, qui se présente comme le nid d’abeille d’origine. Sa structure emprisonne l’air et isole. Le store plissé est un tissu en accordéon à une seule couche, mais il existe aussi en version alvéolée. Si la chaleur et le bruit comptent avant tout, Duette est un candidat sérieux. Si la vitre a une forme particulière ou si vous ne pouvez pas percer, le plissé prend le relais. Le tableau aligne huit critères et trois questions donnent la direction. Voir les deux comme des rivaux directs serait donc trompeur. Le besoin de la pièce tranche.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du store Duette sur huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store plissé duo"
+      "Duette",
+      "Avantage"
      ],
      "rows": [
       [
        "Isolation thermique",
-       "Partiellement",
-       "Le plus haut"
+       "Peut aider avec le tissu alvéolé en option",
+       "Structure en nid d’abeille qui emprisonne l’air ; Architella a deux couches",
+       "Duette"
       ],
       [
-       "Prix",
-       "Économie-milieu",
-       "Segment supérieur"
+       "Isolation acoustique",
+       "Peut aider avec le tissu alvéolé",
+       "Absorbe l’essentiel du bruit extérieur, selon le fabricant",
+       "Égalité"
       ],
       [
-       "Flexibilité de mesure",
-       "Oui",
-       "Partiellement"
+       "Compatibilité maison connectée",
+       "Option motorisée ; la télécommande se choisit à la commande",
+       "Modèles motorisés compatibles avec les systèmes de maison connectée",
+       "Duette"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Partiellement"
+       "Usage vertical",
+       "S’ouvre par le haut et par le bas",
+       "Système distinct nommé Vertiglide",
+       "Duette"
       ],
       [
-       "Occultation",
-       "Complet avec occultant",
-       "Complet avec occultant"
+       "Vitre de forme spéciale",
+       "Convient aux surfaces triangulaires, trapézoïdales, rondes et inclinées",
+       "Pour une vitre de forme spéciale, confirmation du fabricant nécessaire",
+       "Plissé"
       ],
       [
-       "Nettoyage",
-       "Facile",
-       "Sensible à l'intérieur des cellules"
+       "Pose sans perçage",
+       "À crochets, adhésive ou klemmfix",
+       "Varie selon le produit, à vérifier",
+       "Plissé"
       ],
       [
-       "Option motorisée",
-       "Oui",
-       "Oui"
+       "Entretien",
+       "S’essuie avec un chiffon humide",
+       "Antistatique et résistant à la poussière, selon le fabricant",
+       "Égalité"
       ],
       [
-       "Sécurité enfant",
-       "Oui",
-       "Oui"
+       "Ce qui fixe le prix",
+       "Dimensions, tissu, type de commande",
+       "Dimensions, modèle, choix du moteur",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store plissé duo"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Qu'est-ce que le duo, comment diffère-t-il du plissé ?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé duo est la version connue de la classe nid d'abeille : le tissu cellulaire bicouche se plie et les espaces d'air à l'intérieur fournissent l'isolation. Le store plissé offre le même langage esthétique avec un tissu de pliage monocouche dans une structure plus simple.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>De l'extérieur, les deux produits se ressemblent presque à l'identique. La différence est dans la structure de section transversale, la performance d'isolation, le prix et la flexibilité de mesure.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Quand duo, quand plissé ?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé duo fait une différence avec sa structure cellulaire sur de grandes surfaces vitrées (jardins d'hiver, grands salons) où l'efficacité énergétique est critique. Le store plissé s'adapte à toutes les fenêtres avec un support géométrique plus large (triangulaire, rond, incliné, entre-verres) et offre un prix plus accessible.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Entretien et utilisation"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>La poussière peut pénétrer dans les cellules du duo avec le temps. Comme le plissé est un tissu d'un seul tenant, le nettoyage par essuyage est facile. Les deux systèmes peuvent fonctionner à cordon/ressort ou motorisés. Des versions sans cordon sont disponibles pour la sécurité enfant.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Même esthétique de pliage à prix inférieur",
-      "Plus flexible sur formes spéciales comme triangulaire, rond, incliné",
-      "Tissu d'un seul tenant — nettoyage facile",
-      "Fonctionne sur entre-verres et vitrages étroits"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store plissé duo"
+     "text": "Choisir en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Commencez le tri par trois questions. Regardez d’abord la forme de la vitre ; une surface non rectangulaire change tout de suite le tableau. Demandez-vous ensuite si votre logement a une installation pilotée à distance. Pesez enfin l’importance de la chaleur et du bruit pour vous. Si les réponses se contredisent, tracez deux colonnes sur une feuille et notez les atouts ; une courte liste suffit souvent. Les questions ci-dessous sont classées, <u>de l’élimination la plus forte à la plus faible</u>. Notez-les sur votre téléphone et vous n’hésiterez pas au moment de l’achat. Cela prend cinq minutes au plus et écarte tôt le mauvais produit. Noter les réponses raccourcit aussi la discussion avec le reste du foyer.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Isolation thermique et phonique supérieure avec structure cellulaire",
-      "Apparence homogène sur grandes surfaces vitrées",
-      "Contribution à long terme aux factures d'énergie",
-      "Perception de segment premium"
+      "<strong>Votre vitre n’est-elle pas rectangulaire ?</strong> Si oui, le plissé est fabriqué sur mesure ; sinon, passez à la deuxième question.",
+      "<strong>Avez-vous un système de maison connectée ?</strong> Si oui, regardez les modèles motorisés compatibles de Duette.",
+      "<strong>La chaleur et le bruit sont-ils votre première priorité ?</strong> Si oui, la structure en nid d’abeille est solide ; sinon, le plissé suffit."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si l'efficacité énergétique est votre priorité"
+     "text": "Structure en nid d’abeille et Architella"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé duo : à choisir si…</strong> Si la performance d'isolation est critique, la structure cellulaire du duo est supérieure.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez un équilibre prix-performance"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé offre le même look plié à un prix plus accessible avec un support de forme plus large.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez des fenêtres à forme spéciale"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé fonctionne sur entre-verres et vitrages étroits où le duo est limité.</p>"
+     "text": "<p>Duette propose ce store sous un seul nom. Les alvéoles du tissu emprisonnent l’air et ralentissent le passage de la chaleur. La série Architella a une structure à deux couches ; le fabricant affirme qu’elle assure une efficacité énergétique maximale. Cette phrase vient de l’entreprise, et aucune mesure indépendante n’existe. Le type alvéolé du plissé repose sur une idée proche, sans pouvoir être mis sur le même plan que la structure de marque. Pour comparer, lisez les valeurs techniques côte à côte sur les deux pages. Un plissé classique à une couche en fait moins. Le plissé, lui, rassemble son tissu en le pliant comme un accordéon.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Maison connectée et usage vertical"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le duo se démarque avec la performance d'isolation, le plissé avec la flexibilité de mesure et l'équilibre des prix. Pour surfaces grandes critiques en isolation, duo ; pour flexibilité de forme et budget, plissé.</p>"
+     "text": "<p>Les modèles Duette motorisés sont compatibles avec les systèmes de maison connectée. Pour qui veut piloter le store depuis un téléphone ou un scénario, c’est un net avantage. Le plissé a lui aussi une option motorisée ; la télécommande se choisit à la commande. Le site ne donne aucune information de compatibilité pour le plissé, c’est pourquoi le tableau place Duette devant. Un dispositif distinct existe pour l’usage vertical : Vertiglide. Le plissé règle, lui, la clarté par paliers grâce à la commande haut-bas. Le choix du dispositif dépend du sens dans lequel le store doit se déplacer. Fixez d’abord ce sens. Au moment de choisir, vérifiez l’infrastructure compatible.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Isolation acoustique et entretien"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le bruit fait aussi partie des thèmes mis en avant. Selon l’entreprise, le tissu absorbe l’essentiel de l’énergie sonore extérieure. Aucune valeur n’est confirmée par un test indépendant ; lisez cette phrase comme une déclaration. Une promesse du même genre existe pour l’entretien : le tissu est antistatique et résistant à la poussière. Pour le plissé, l’entretien se fait au chiffon humide ou à l’éponge, store ouvert ou fermé. Évitez les produits chimiques puissants. L’entretien des deux produits paraît simple. La vraie différence tient à l’essai des déclarations dans votre propre pièce. Testez sur un échantillon la façon dont le tissu retient la poussière. La source du bruit peut être la rue ou un voisin ; adaptez vos attentes à cela.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Peut-on percer ? Cette question concerne surtout les locataires. Le plissé existe en versions à crochets, à visser, adhésive et klemmfix. Le klemmfix est un mécanisme sans fil, à ressort, qui se fixe sur le battant sans percer. Le modèle à crochets se pose et se retire facilement sur les fenêtres ouvrantes. Le modèle à visser s’utilise sur les fenêtres en PVC et sur les vitres fixes de balcon. Pour Duette, le détail de la pose n’a pas été vérifié ; demandez au fabricant. Pour le plissé, la mesure se prend sur la surface intérieure de la vitre et chaque battant ouvrant s’inscrit à part. Dans la zone de service, la visite de relevé qui prend les mesures sur place est gratuite. Le guide se trouve sur le site. Une version amovible permet d’emporter le store en cas de déménagement.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et limites"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Atouts du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Il s’adapte aux vitres de forme spéciale (triangulaire, trapézoïdale, ronde, inclinée) grâce à la commande sur mesure.",
+      "Il offre trois solutions sans perceuse : à crochets, adhésive et klemmfix.",
+      "Grâce à l’ouverture dans les deux sens, vous pouvez garder le bas fermé et ouvrir le haut.",
+      "Des mécanismes à chaînette, sans cordon et motorisés existent.",
+      "Il reste compact une fois plié et rassemblé."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Atouts du store Duette"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sa structure en nid d’abeille qui emprisonne l’air isole.",
+      "Selon le fabricant, Architella offre une efficacité énergétique maximale avec un nid d’abeille à deux couches.",
+      "Il propose des modèles motorisés compatibles avec les systèmes de maison connectée.",
+      "Il offre un système distinct pour l’usage vertical (Vertiglide).",
+      "Selon le fabricant, son tissu est antistatique et résistant à la poussière."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le store Duette est-il plus adapté ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si votre logement fonctionne avec une installation pilotée à distance, Duette convient mieux. Il en va de même quand le confort thermique ou le bruit passe en premier. Pour couvrir une surface verticale, un store doté d’un dispositif dédié a l’avantage. Si votre vitre est rectangulaire et que percer ne pose aucun problème, les atouts du plissé n’entrent pas en jeu. La structure de marque est alors <em>un choix raisonnable</em>. Pour une vitre de forme spéciale et une pose sans perçage, le plissé est la voie sûre. Pour les deux produits, le prix dépend des dimensions, du tissu et du type de commande. Lisez l’information à jour sur la fiche produit. Ne fondez pas la décision sur un seul critère ; lisez ensemble les lignes remportées.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La première erreur est de prendre une déclaration pour le résultat d’un test indépendant. Les affirmations sur Architella et sur le bruit viennent de l’entreprise. La deuxième erreur est de ne pas confirmer la compatibilité avant l’achat ; le matériel de télécommande et l’infrastructure doivent correspondre. La troisième est d’oublier la vitre de forme spéciale et de commander une dimension standard. Sur une vitre inclinée ou ronde, la mesure ne suffit pas. Il faut voir que le produit est fabriqué pour cette forme. Cette étape paraît mineure. Demander un échantillon de tissu et voir la teinte dans votre pièce réduit les trois erreurs. L’échantillon n’oblige pas à acheter. Un écart de quelques centimètres peut laisser des jours sur les bords.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si votre candidat est choisi, lancez les étapes d’achat. Le catalogue montre tous les tissus et les autres options côte à côte. L’échantillon montre la teinte et le passage de la lumière dans votre pièce. Une mesure sur place réduit les erreurs de chiffres. Pour regarder un troisième type, parcourez les autres articles de la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. Suivre les trois étapes dans l’ordre évite un mauvais achat. Deux surfaces identiques en photo peuvent se comporter différemment dans la pièce. Le dernier mot revient à l’effet du tissu sous votre lumière. Hors de la zone de service, le guide de mesure suffit pour vous guider. Pour une vitre à plusieurs battants, la mesure de chaque battant occupe une ligne distincte. La demande d’échantillon ne dépend pas d’un achat.</p><ol><li>Parcourez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez une <a href=\"/fr/rendez-vous-mesure/\">visite de relevé</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -734,20 +874,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Quelle est la différence entre duo et plissé ?",
-       "answer": "<p>Le duo se compose d'un tissu cellulaire bicouche et mène en isolation ; le plissé est un tissu de pliage monocouche, plus compact et économique. Ils se ressemblent beaucoup.</p>"
+       "question": "Qu’est-ce qu’un store Duette ?",
+       "answer": "<p>Duette est la version de marque du type de store nid d’abeille. Sa structure alvéolée qui emprisonne l’air isole. Le fabricant se décrit comme le store nid d’abeille d’origine. Le store plissé, lui, est un tissu à une seule couche plié en accordéon.</p>"
       },
       {
-       "question": "Le duo convient-il aux fenêtres à forme ?",
-       "answer": "<p>Limitée. Le tissu cellulaire du duo n'est pas aussi flexible que le plissé dans les formes spéciales ; sur fenêtres triangulaires, rondes et inclinées, le plissé est le choix le plus sûr.</p>"
+       "question": "Duette et store nid d’abeille, est-ce la même chose ?",
+       "answer": "<p>Duette est un produit de marque du type nid d’abeille. Nid d’abeille est donc le nom du type, et Duette la marque de ce type. Tous les stores nid d’abeille ne sont pas des Duette.</p>"
       },
       {
-       "question": "Lequel isole mieux ?",
-       "answer": "<p>Duo. Les espaces d'air à l'intérieur des cellules coupent le pont thermique. Le plissé est monocouche ; cependant, des tissus plissés cellulaires offrent une solution intermédiaire.</p>"
+       "question": "Qu’est-ce qu’Architella ?",
+       "answer": "<p>Architella est le modèle Duette à structure alvéolée à deux couches. Selon le fabricant, il assure une efficacité énergétique maximale. Cette valeur n’est pas confirmée par un test indépendant ; consultez les informations techniques de la fiche produit.</p>"
       },
       {
-       "question": "Quelle est la différence de prix ?",
-       "answer": "<p>Le duo est généralement prixé dans le segment supérieur par rapport au plissé. Cela varie selon la mesure et le type de tissu ; pour une comparaison définitive, un devis sur mesure doit être obtenu.</p>"
+       "question": "Duette fonctionne-t-il avec les systèmes de maison connectée ?",
+       "answer": "<p>Selon le fabricant, il existe des modèles motorisés compatibles avec les systèmes de maison connectée. Avant l’achat, vérifiez sur la fiche produit avec quel système il fonctionne. Le plissé a aussi une option motorisée ; la télécommande se choisit à la commande.</p>"
+      },
+      {
+       "question": "Duette se pose-t-il sur une vitre de forme spéciale ?",
+       "answer": "<p>La compatibilité de Duette avec les vitres de forme spéciale n’est pas documentée ; interrogez le fabricant. Le plissé, lui, traduit la forme de la vitre en mesure de commande : un cadre trapézoïdal, rond ou incliné est aussi couvert.</p>"
+      },
+      {
+       "question": "Lequel convient le mieux à un logement en location ?",
+       "answer": "<p>Si vous ne voulez pas percer, les versions du plissé à crochets, adhésive ou klemmfix conviennent. Pour Duette, le détail de la pose n’a pas été vérifié ; interrogez le fabricant avant l’achat.</p>"
       }
      ]
     }
@@ -756,162 +904,191 @@
   "nl": {
    "title": "Plisségordijn vs. Duette-plissé",
    "slug": "plissegordijn-vs-duette-plisse",
-   "summary": "Duette-plissé is isolatie-georiënteerd met cellulaire stof. Plissé biedt dezelfde vouwlogica economischer en in flexibele maten.",
-   "meta_title": "Plisségordijn vs. Duette-plissé: isolatie en prijs",
-   "meta_description": "Plisségordijn vs. Duette-plissé: isolatieprestatie, maatflexibiliteit, prijs en gebruiksgebieden. Vind het gordijn dat het best bij uw raam past.",
+   "summary": "Duette is het merk-honingraatgordijn, een plisségordijn volgt de vorm van het glas. Tabel met acht criteria, gids met drie vragen en een eerlijk oordeel.",
+   "meta_title": "Plisségordijn vs. Duette-plissé: verschillen en keuze",
+   "meta_description": "Plisségordijn vs. Duette-plissé: Duette is het merk-honingraatgordijn, plissé volgt de glasvorm. Acht criteria, drie vragen en een eerlijk oordeel.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Duette is minder een soort gordijn dan een naam. Het is de merkversie van het honingraatgordijn en presenteert zich als het oorspronkelijke honingraatgordijn. De structuur houdt lucht vast en isoleert zo. Een plisségordijn is een enkellaagse harmonicastof, maar bestaat ook in een uitvoering met cellen. Staan warmte en geluid voorop, dan is Duette een serieuze kandidaat. Heeft het glas een bijzondere vorm of mag u niet boren, dan neemt het plisségordijn het over. De tabel zet acht criteria op een rij en drie vragen wijzen de richting. Beide als directe concurrenten zien, is daarom misleidend. De behoefte van de kamer beslist.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Vergelijking van plisségordijn en Duette-plissé op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Duette-plissé"
+      "Duette-plissé",
+      "Voordeel"
      ],
      "rows": [
       [
        "Warmte-isolatie",
-       "Gedeeltelijk",
-       "Hoogste"
+       "Kan helpen met de uitvoering in celstof",
+       "Honingraatstructuur die lucht vasthoudt; Architella heeft twee lagen",
+       "Duette"
       ],
       [
-       "Prijs",
-       "Economy-midden",
-       "Bovenste segment"
+       "Geluidsisolatie",
+       "Kan helpen met celstof",
+       "Neemt volgens de fabrikant het grootste deel van het geluid van buiten op",
+       "Gelijkspel"
       ],
       [
-       "Maatflexibiliteit",
-       "Ja",
-       "Gedeeltelijk"
+       "Smarthome-compatibiliteit",
+       "Motorische uitvoering beschikbaar; de afstandsbediening kiest u bij de bestelling",
+       "Motorische modellen die compatibel zijn met smarthomesystemen",
+       "Duette"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Gedeeltelijk"
+       "Verticaal gebruik",
+       "Opent van boven en van onder",
+       "Apart systeem genaamd Vertiglide",
+       "Duette"
       ],
       [
-       "Blackout",
-       "Volledig met blackout",
-       "Volledig met blackout"
+       "Glas met een bijzondere vorm",
+       "Geschikt voor driehoekige, trapeziumvormige, ronde en schuine vlakken",
+       "Bij glas met een bijzondere vorm is bevestiging van de fabrikant nodig",
+       "Plissé"
       ],
       [
-       "Schoonmaak",
-       "Eenvoudig",
-       "Gevoelig binnen cellen"
+       "Monteren zonder boren",
+       "Met haken, klevend of klemmfix",
+       "Verschilt per product, moet worden gecontroleerd",
+       "Plissé"
       ],
       [
-       "Gemotoriseerde optie",
-       "Ja",
-       "Ja"
+       "Reiniging",
+       "Afnemen met een vochtige doek",
+       "Volgens de fabrikant antistatisch en stofbestendig",
+       "Gelijkspel"
       ],
       [
-       "Kinderveiligheid",
-       "Ja",
-       "Ja"
+       "Wat de prijs bepaalt",
+       "Maat, stof, bedieningstype",
+       "Maat, model, motorkeuze",
+       "Gelijkspel"
       ]
-     ],
-     "caption": "Plissé vs Duette-plissé vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Wat is Duette, hoe verschilt het van plissé?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het duette-plissé is de bekende versie van de honingraatklasse: tweelaags cellulair stof vouwt open en de luchtruimtes erin bieden isolatie. Het plissé-gordijn biedt dezelfde esthetische taal met een eenlaags vouwende stof in een eenvoudigere structuur.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Van buiten zien de twee producten er bijna identiek uit. Het verschil zit in de dwarsdoorsnede, isolatieprestatie, prijs en maatflexibiliteit.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wanneer Duette, wanneer plissé?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het duette-plissé maakt een verschil met zijn celstructuur op grote glasoppervlakken (wintertuinen, brede tussenruimtes) waar energie-efficiëntie kritiek is. Het plissé-gordijn past met bredere geometrie-ondersteuning (driehoekig, rond, schuin, tussenverglas) op elk raam en biedt een toegankelijkere prijs.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Onderhoud en gebruik"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Stof kan na verloop van tijd in duette-cellen binnendringen. Aangezien plissé een eenstuks stof is, is afvegen simpel. Beide systemen kunnen koord-/veer- of gemotoriseerd werken. Snoerloze versies zijn beschikbaar voor kinderveiligheid.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Dezelfde vouwworstesthetiek tegen lagere prijs",
-      "Flexibeler op speciale vormen zoals driehoekig, rond, schuin",
-      "Eenstuks stof — eenvoudig schoonmaken",
-      "Werkt op tussenverglas en smal glas"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Duette-plissé voordelen"
+     "text": "Kiezen in drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Begin de selectie met drie vragen. Kijk eerst naar de vorm van het glas; een niet-rechthoekig vlak verandert de tabel meteen. Bedenk daarna of uw huis een systeem op afstand bedient. Weeg ten slotte hoe zwaar warmte en geluid voor u wegen. Spreken de antwoorden elkaar tegen, teken dan twee kolommen op papier en noteer de pluspunten; een korte lijst volstaat vaak. De vragen hieronder staan op volgorde, <u>te beginnen met de sterkste selectie</u>. Noteert u ze op uw telefoon, dan twijfelt u niet op het moment van aankoop. Dit duurt hooguit vijf minuten en sluit het verkeerde product vroeg uit. Wie de antwoorden vastlegt, bekort ook het overleg met de rest van het huishouden.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Superieure warmte- en geluid-isolatie met celstructuur",
-      "Homogene uitstraling op brede glasoppervlakken",
-      "Langetermijnbijdrage aan energierekening",
-      "Premium segment-waarneming"
+      "<strong>Is uw glas niet rechthoekig?</strong> Dan wordt het plisségordijn op maat gemaakt; zo niet, ga dan naar de tweede vraag.",
+      "<strong>Hebt u een smarthomesysteem?</strong> Zo ja, bekijk dan de compatibele motorische Duette-modellen.",
+      "<strong>Gaan warmte en geluid voor?</strong> Dan is de honingraatstructuur sterk; zo niet, dan volstaat het plisségordijn."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als energie-efficiëntie uw prioriteit is"
+     "text": "Honingraatstructuur en Architella"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Duette-plissé als…</strong> Als isolatieprestatie kritiek is, is de celstructuur van duette superieur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u prijs-prestatiratio wilt"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé biedt dezelfde vouwworst-look tegen een toegankelijkere prijs met bredere vormondersteuning.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u speciale vormramen heeft"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé werkt op tussenverglas en smal glas waar duette beperkt is.</p>"
+     "text": "<p>Duette biedt dit gordijn aan onder één naam. De cellen in de stof houden lucht vast en vertragen de warmteoverdracht. De serie Architella heeft een opbouw met twee lagen; de fabrikant zegt dat ze maximale energie-efficiëntie levert. Die uitspraak komt van het bedrijf, een onafhankelijke meting is er niet. De celuitvoering van het plisségordijn berust op een soortgelijk idee, maar is niet een op een gelijk te stellen met de merkstructuur. Lees voor de vergelijking de technische waarden op beide pagina’s naast elkaar. Een klassiek enkellaags plisségordijn doet hier minder. Het plisségordijn verzamelt zijn stof juist door die als een harmonica te vouwen.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Smarthome en verticaal gebruik"
     },
     {
      "type": "paragraph",
-     "text": "<p>Duette valt op met isolatieprestatie, plissé met maatflexibiliteit en prijsevenwicht. Voor isolatiekritieke grote oppervlakken duette; voor vormflexibiliteit en budget plissé.</p>"
+     "text": "<p>Motorische Duette-modellen zijn compatibel met smarthomesystemen. Voor wie het gordijn met de telefoon of via een scène wil bedienen, is dat een groot pluspunt. Ook het plisségordijn heeft een motoruitvoering; de afstandsbediening kiest u bij de bestelling. De site geeft geen compatibiliteitsinformatie voor het plisségordijn, daarom zet de tabel Duette voorop. Voor verticaal gebruik bestaat een apart systeem: Vertiglide. Het plisségordijn regelt het licht juist trapsgewijs met bediening van boven en van onder. De keuze van het systeem hangt af van de richting waarin het gordijn moet bewegen. Bepaal eerst die richting. Controleer bij het kiezen de passende infrastructuur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Geluidsisolatie en reiniging"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ook geluid hoort bij de benadrukte onderwerpen. Volgens het bedrijf neemt de stof het grootste deel van de geluidsenergie van buiten op. Een waarde die met een onafhankelijke test is bevestigd, bestaat niet; lees de uitspraak als een bewering. Voor de reiniging klinkt een soortgelijke belofte: de stof is antistatisch en stofbestendig. Een plisségordijn onderhoudt u met een vochtige doek of spons, open of dicht. Houd sterke chemicaliën uit de buurt. Het onderhoud van beide producten lijkt eenvoudig. Het echte verschil is dat u de beweringen in uw eigen kamer test. Probeer op een staal hoe de stof stof vasthoudt. De bron van het geluid kan de straat of een buurman zijn; stem uw verwachting daarop af.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en maten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mag er geboord worden? Deze vraag raakt huurders het meest. Plisségordijnen bestaan met haken, om te schroeven, klevend en als klemmfix. Klemmfix is een snoerloos, veerspannend mechanisme dat zonder boren aan de raamvleugel vastzit. Het model met haken is bij te openen ramen makkelijk te plaatsen en te verwijderen. Het schroefmodel wordt gebruikt bij pvc-ramen en vaste balkonbeglazing. Voor Duette zijn de montagedetails niet gecontroleerd; vraag het de fabrikant. Bij het plisségordijn meet u aan de binnenkant van het glas en voert u elke openslaande vleugel apart in. In het servicegebied is de opmeetafspraak, waarbij de maten ter plaatse worden genomen, gratis. De gids staat op de site. Met een uitvoering die u kunt verwijderen, neemt u het gordijn mee als u verhuist.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van plisségordijnen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het past op glas met een bijzondere vorm (driehoekig, trapeziumvormig, rond, schuin) met een bestelling op maat.",
+      "Het biedt drie manieren zonder boor: met haken, klevend en klemmfix.",
+      "Dankzij het openen in twee richtingen kunt u de onderkant dicht laten en de bovenkant openen.",
+      "Er zijn mechanismen met ketting, zonder koord en met motor.",
+      "Het blijft compact als het gevouwen en opgeschoven is."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van Duette-plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "De honingraatstructuur die lucht vasthoudt, isoleert.",
+      "Volgens de fabrikant biedt Architella maximale energie-efficiëntie met een honingraat van twee lagen.",
+      "Het heeft motorische modellen die compatibel zijn met smarthomesystemen.",
+      "Het biedt een apart systeem voor verticaal gebruik (Vertiglide).",
+      "Volgens de fabrikant is de stof antistatisch en stofbestendig."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is Duette-plissé de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Werkt uw huis met een systeem op afstand, dan past Duette beter. Hetzelfde geldt als warmtecomfort of geluid voorgaat. Moet een verticaal vlak worden bedekt, dan heeft een gordijn met een eigen systeem het voordeel. Is uw glas rechthoekig en is boren geen probleem, dan komen de sterke punten van het plisségordijn niet tot hun recht. In dat geval is de merkstructuur <em>een redelijke keuze</em>. Voor glas met een bijzondere vorm en montage zonder boren is het plisségordijn de veilige weg. De prijs hangt bij beide producten af van maat, stof en bedieningstype. Lees de actuele informatie op de productpagina. Baseer de beslissing niet op één criterium; lees de gewonnen regels samen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De eerste fout is een bewering aanzien voor het resultaat van een onafhankelijke test. De uitspraken over Architella en geluid komen van het bedrijf. De tweede fout is de compatibiliteit niet voor de aankoop bevestigen; de hardware van de afstandsbediening en de infrastructuur moeten bij elkaar passen. De derde fout is glas met een bijzondere vorm vergeten en een standaardmaat bestellen. Bij schuin of rond glas is de maat alleen niet genoeg. U moet zien dat het product voor die vorm wordt gemaakt. Deze stap lijkt klein. Een stofstaal aanvragen en de tint in uw eigen kamer zien, verkleint alle drie de fouten. Voor een staal hoeft u niets te kopen. Een verschil van enkele centimeters kan spleten langs de randen geven.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Staat uw kandidaat vast, begin dan met de aankoopstappen. De catalogus toont alle stoffen en de overige opties naast elkaar. Het staal laat de tint en de lichtdoorlating in uw eigen kamer zien. Opmeten ter plaatse verkleint de kans op getalfouten. Wilt u ook een derde soort bekijken, kijk dan bij de andere artikelen op de <a href=\"/nl/vergelijkingen/\">vergelijkingspagina</a>. De drie stappen op volgorde zetten, voorkomt een verkeerde aankoop. Twee vlakken die er op de foto hetzelfde uitzien, kunnen zich in de kamer anders gedragen. Het laatste woord is aan hoe de stof er in uw licht uitziet. Valt u buiten het servicegebied, dan wijst de meetgids alleen u de weg. Bij glas met meerdere vleugels komt de maat van elke vleugel op een eigen regel. Een stalenaanvraag is niet aan een aankoop gebonden.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Plan een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -922,20 +1099,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Wat is het verschil tussen duette en plissé?",
-       "answer": "<p>Duette bestaat uit tweelaags cellulair stof en leidt bij isolatie; plissé is eenlaags vouwende stof, compacter en economischer. Ze zien er erg vergelijkbaar uit.</p>"
+       "question": "Wat is een Duette-gordijn?",
+       "answer": "<p>Duette is de merkversie van het honingraatgordijn. De honingraatstructuur die lucht vasthoudt, isoleert. De fabrikant omschrijft zichzelf als het oorspronkelijke honingraatgordijn. Een plisségordijn is daarentegen een enkellaagse stof die als een harmonica wordt gevouwen.</p>"
       },
       {
-       "question": "Past duette op vormramen?",
-       "answer": "<p>Beperkt. Het cellulaire stof van duette is niet zo flexibel als plissé bij speciale vormen; op driehoekige, ronde en schuine ramen is plissé de veiligere keuze.</p>"
+       "question": "Is Duette hetzelfde als een honingraatgordijn?",
+       "answer": "<p>Duette is een merkproduct van het type honingraatgordijn. Honingraat is dus de naam van het type en Duette het merk van dat type. Niet elk honingraatgordijn is een Duette.</p>"
       },
       {
-       "question": "Wat isoleert beter?",
-       "answer": "<p>Duette. De luchtruimtes binnen cellen doorsnijden de warmtebrug. Plissé is eenlaags; echter bieden cellulaire plissé-stoffen een middensegmentoplossing.</p>"
+       "question": "Wat is Architella?",
+       "answer": "<p>Architella is het Duette-model met een honingraatstructuur van twee lagen. Volgens de fabrikant levert het maximale energie-efficiëntie. Deze waarde is niet met een onafhankelijke test bevestigd; bekijk de technische informatie op de productpagina.</p>"
       },
       {
-       "question": "Hoe groot is het prijsverschil?",
-       "answer": "<p>Duette wordt over het algemeen geprijsd in het bovenste segment vergeleken met plissé. Het varieert naar maat en stoftype; voor een definitieve vergelijking moet een offerte op maat worden verkregen.</p>"
+       "question": "Werkt Duette met smarthomesystemen?",
+       "answer": "<p>Volgens de fabrikant zijn er motorische modellen die compatibel zijn met smarthomesystemen. Controleer voor de aankoop op de productpagina met welk systeem het werkt. Ook het plisségordijn heeft een motorische optie; de afstandsbediening kiest u bij de bestelling.</p>"
+      },
+      {
+       "question": "Past Duette op glas met een bijzondere vorm?",
+       "answer": "<p>De geschiktheid van Duette voor glas met een bijzondere vorm is niet gedocumenteerd; vraag het de fabrikant. Het plisségordijn vertaalt de glasvorm daarentegen naar een bestelmaat: ook een trapeziumvormig, rond of schuin kozijn valt daaronder.</p>"
+      },
+      {
+       "question": "Welke past beter bij een huurwoning?",
+       "answer": "<p>Wilt u niet boren, dan zijn de uitvoeringen van het plisségordijn met haken, klevend of klemmfix geschikt. Voor Duette zijn de montagedetails niet gecontroleerd; vraag het de fabrikant voor u koopt.</p>"
       }
      ]
     }

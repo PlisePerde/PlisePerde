@@ -89,11 +89,11 @@ final class CorporatePages
     }
 
     /**
-     * The address of the dealer application form in the language.
+     * The address of the dealership page (the application form is on it) in the language; null while the page is not shown in that language.
      */
-    public function dealerApplicationPath(string $locale): string
+    public function dealershipPath(string $locale): ?string
     {
-        return $this->routes->path('dealer.application', $locale);
+        return $this->pageLink($this->pageOfKey(CorporatePageKey::Dealership), $locale)['path'] ?? null;
     }
 
     /**

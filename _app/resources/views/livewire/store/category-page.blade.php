@@ -149,7 +149,7 @@
                         @foreach (range(1, $result['last_page']) as $page)
                             <li class="border-e border-b border-border">
                                 @if ($page === $state->page)
-                                    <span aria-current="page" class="tap type-data inline-flex min-w-11 items-center justify-center bg-action-primary px-3 text-text-inverse">{{ $page }}</span>
+                                    <span aria-current="page" class="tap type-data inline-flex min-w-11 items-center justify-center bg-action-primary px-3 text-action-primary-fg">{{ $page }}</span>
                                 @else
                                     <x-store.link :href="$pageUrl($page)" class="tap type-data inline-flex min-w-11 items-center justify-center px-3 hover:bg-surface-muted" :aria-label="__('store.page_number', ['page' => $page])">{{ $page }}</x-store.link>
                                 @endif

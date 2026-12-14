@@ -9,7 +9,7 @@ use App\Settings\ContactSettings;
 use App\Settings\GeneralSettings;
 
 /**
- * Name, address, coordinates, phone, e-mail and opening hours of the business as text, from the one source every surface reads
+ * Name, address, coordinates, phone, e-mail, opening hours, owner and developer of the business as text, from the one source every surface reads
  * (`general` and `contact` settings): llms.txt and every Markdown mirror print these lines (AI-25).
  */
 final readonly class BusinessInfo
@@ -42,6 +42,16 @@ final readonly class BusinessInfo
             (string) __('llms.fields.address', [], $locale) => $this->address(),
             (string) __('llms.fields.coordinates', [], $locale) => $coordinates,
             (string) __('llms.fields.hours', [], $locale) => implode('; ', $this->hours->lines($locale)),
+            (string) __('llms.fields.owner', [], $locale) => $this->company((string) $this->general->owner_name, (string) $this->general->owner_url),
+            (string) __('llms.fields.developer', [], $locale) => $this->company($this->general->developer_name, $this->general->developer_url),
         ]), static fn (string $value): bool => $value !== '');
+    }
+
+    /**
+     * The company that owns the shop or built the site, with its address, as the footer names it; empty while either is not set.
+     */
+    private function company(string $name, string $url): string
+    {
+        return trim($name) === '' || trim($url) === '' ? '' : trim($name).' ('.trim($url).')';
     }
 }

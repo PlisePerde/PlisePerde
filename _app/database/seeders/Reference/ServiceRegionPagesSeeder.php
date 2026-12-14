@@ -69,7 +69,7 @@ final class ServiceRegionPagesSeeder extends Seeder
                 'content_blocks' => PageBlocks::document((array) $row['blocks']), 'content_version' => PageBlocks::VERSION, 'is_ready' => true,
             ]);
             Slug::query()->create(['locale' => $locale, 'slug' => $slug, 'page_id' => $page->id, 'is_reserved' => false]);
-            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description']]);
+            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description'], 'faq' => array_values((array) ($row['faq'] ?? []))]);
         }
 
         return $page;

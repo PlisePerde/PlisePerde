@@ -36,7 +36,7 @@ use Illuminate\Support\Facades\Cache;
  */
 final readonly class SitemapBuilder
 {
-    public const array TYPES = ['pages', 'categories', 'products', 'blog', 'systems', 'comparisons', 'service-regions', 'usage-areas', 'services', 'brands', 'montages', 'catalogs', 'corporate', 'contracts', 'policies', 'images'];
+    public const array TYPES = ['pages', 'categories', 'products', 'blog', 'blog-categories', 'systems', 'comparisons', 'service-regions', 'usage-areas', 'services', 'brands', 'montages', 'catalogs', 'corporate', 'contracts', 'policies', 'images'];
 
     /** The picture sitemap lists addresses again that their own type file lists; the HTML site map must not repeat them. */
     public const string IMAGES = 'images';
@@ -232,7 +232,7 @@ final readonly class SitemapBuilder
 
         /** @var list<Entry> $entries */
         $entries = Cache::remember($key, config()->integer('seo.documents.ttl_seconds'), fn (): array => $this->withoutRedirects($this->freshRows(fn (): array => match ($type) {
-            'pages' => [...$this->pageEntries->fixed($locale), ...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereNotIn('kind', [...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS])->with('translations'))],
+            'pages' => [...$this->pageEntries->fixed($locale), ...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereNotIn('kind', [...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::BLOG_CATEGORY_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS])->with('translations'))],
             'corporate' => [...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::CORPORATE_KINDS)->with('translations')), ...$this->pageEntries->corporate($locale)],
             'contracts' => $this->pageEntries->legal($locale, 'contracts'),
             'policies' => $this->pageEntries->legal($locale, 'policies'),
@@ -247,6 +247,7 @@ final readonly class SitemapBuilder
             'categories' => $this->content($locale, 'category_id', Category::query()->where('status', PublicationStatus::Published)->with(['translations', 'media'])),
             'products' => $this->content($locale, 'product_id', Product::query()->where('status', PublicationStatus::Published)->with(['translations', 'media'])),
             'blog' => $this->content($locale, 'post_id', Post::query()->where('status', PublicationStatus::Published)->with(['translations', 'media'])),
+            'blog-categories' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::BLOG_CATEGORY_KINDS)->with('translations')),
             self::IMAGES => $this->withImages($locale),
             default => [],
         })));

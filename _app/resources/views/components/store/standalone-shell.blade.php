@@ -1,4 +1,4 @@
-@props(['title', 'withScripts' => false])
+@props(['title', 'heading' => null, 'withScripts' => false])
 
 @php
     $locale = app()->getLocale();
@@ -7,6 +7,7 @@
     $brand = rescue(static fn (): string => app(\App\Settings\GeneralSettings::class)->brand_name, config('app.name'), false);
     // This shell must render even when the database is the reason for the error, so the language home falls back to the configured root.
     $homePath = rescue(static fn (): string => app(\App\Services\Routing\ContentUrl::class)->home(), config('store.home_path'), false);
+    $logo = rescue(static fn (): ?string => app(\App\Services\Seo\StoreHead::class)->brandFileUrl(app(\App\Settings\GeneralSettings::class)->logo), null, false);
 @endphp
 <!doctype html>
 <html lang="{{ app(\App\Services\Seo\StoreHead::class)->htmlLanguage($locale) }}">
@@ -25,10 +26,20 @@
 <body class="flex min-h-screen min-h-dvh flex-col bg-surface text-text-strong">
     <header class="border-b border-border bg-surface">
         <div class="container-page flex items-center justify-between gap-4 py-2">
-            <a href="{{ $homePath }}" class="tap type-card-title inline-flex min-h-11 min-w-0 items-center gap-2 break-words"><span aria-hidden="true" class="size-3 shrink-0 bg-action-primary"></span>{{ $brand }}</a>
+            <a href="{{ $homePath }}" class="tap type-card-title inline-flex min-h-11 min-w-0 items-center gap-2 break-words">
+                @if ($logo !== null)
+                    <img src="{{ $logo }}" alt="{{ $brand }}" width="192" height="32" class="h-9.5 w-auto max-w-48 object-contain">
+                @else
+                    <span aria-hidden="true" class="size-3 shrink-0 bg-action-primary"></span>{{ $brand }}
+                @endif
+            </a>
         </div>
     </header>
-    <main id="main" class="container-page section-space min-w-0 flex-1">{{ $slot }}</main>
+    <main id="main" class="min-w-0 flex-1">
+        {{-- The same page header as every storefront page (PH-13); no path, and nothing in it reads the database. --}}
+        <x-store.page-header :title="$heading ?? $title" :breadcrumbs="[]" :schema="false" />
+        <div class="container-page min-w-0">{{ $slot }}</div>
+    </main>
     <footer class="border-t border-border bg-surface-muted">
         <div class="container-page flex flex-wrap items-center justify-between gap-action py-stack text-sm break-words text-text-body">
             <p>{{ $brand }}</p>

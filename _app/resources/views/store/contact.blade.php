@@ -3,7 +3,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="content" :title="$title" :description="__('contact_page.intro')" :breadcrumbs="$breadcrumbs" :schema="false" />
+    <x-store.page-header :title="$title" :description="__('contact_page.intro')" :breadcrumbs="$breadcrumbs" :schema="false" />
 
     <section class="container-page section-space grid min-w-0 grid-cols-1 gap-group lg:grid-cols-2 lg:gap-8">
         <div class="flex min-w-0 flex-col gap-group">

@@ -97,6 +97,12 @@ return [
             'Indiquez vos coordonnées de livraison et envoyez la demande.',
         ],
     ],
+    'version_history' => [
+        'title' => 'Historique des versions',
+        'lines' => [
+            'Cette page liste les changements de version du site.',
+        ],
+    ],
     'auth_login' => [
         'title' => 'Connexion',
         'lines' => [

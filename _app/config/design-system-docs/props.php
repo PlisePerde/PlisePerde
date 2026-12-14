@@ -754,6 +754,12 @@ return [
             'default' => 'Extra actions.',
         ],
     ],
+    'measure-drawing' => [
+        'props' => [
+            'figure' => 'The number written on the width line, 404 by default.',
+        ],
+        'slots' => [],
+    ],
     'empty-state' => [
         'props' => [
             'title' => 'Heading.',
@@ -896,7 +902,6 @@ return [
     'footer' => [
         'props' => [
             'columns' => 'Link columns.',
-            'legalLinks' => 'Legal links.',
         ],
     ],
     'footnote' => [
@@ -1325,6 +1330,17 @@ return [
             'level' => 'Heading element level; the look does not change.',
         ],
     ],
+    'google-rating' => [
+        'props' => [],
+    ],
+    'newsletter-band' => [
+        'props' => [
+            'live' => 'Binds the fields to the Livewire newsletter form instead of posting the page.',
+            'sent' => 'Shows the confirmation state.',
+            'failure' => 'Refusal shown under the form, already translated.',
+            'emailError' => 'Error of the email field.',
+        ],
+    ],
     'newsletter-signup' => [
         'props' => [
             'action' => 'Address the form posts to.',
@@ -1454,7 +1470,6 @@ return [
     ],
     'page-header' => [
         'props' => [
-            'type' => 'PageHeaderType value.',
             'title' => 'Heading text, already translated.',
             'description' => 'Sentence under the heading.',
             'breadcrumbs' => 'Trail rows.',
@@ -2251,6 +2266,13 @@ return [
             'default' => 'Panel body.',
         ],
     ],
+    'need-picker' => [
+        'props' => [
+            'needs' => 'Each need as id, icon, title, text (or null) and popular; the id names the tab and its panel.',
+            'label' => 'Accessible name of the tab list.',
+        ],
+        'slots' => [],
+    ],
     'tabs' => [
         'props' => [
             'tabs' => 'Tab id and label pairs.',
@@ -2413,6 +2435,7 @@ return [
         'slots' => [
             'default' => 'Trigger element.',
             'visual' => 'A small picture shown before the hint text.',
+            'action' => 'A link shown after the hint text.',
         ],
     ],
     'topbar' => [

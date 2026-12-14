@@ -5,7 +5,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="product" :schema="false" :title="$name" :description="$tagline" :breadcrumbs="$breadcrumbs" data-recent-product="{{ $productPublicId }}" data-recent-limit="{{ max(1, app(\App\Settings\AppearanceSettings::class)->recently_viewed_count) }}" />
+    <x-store.page-header :schema="false" :title="$name" :description="$tagline" :breadcrumbs="$breadcrumbs" data-recent-product="{{ $productPublicId }}" data-recent-limit="{{ max(1, app(\App\Settings\AppearanceSettings::class)->recently_viewed_count) }}" />
 
     @php
         // The "new" badge sits on the picture; the other badges stay with the text.

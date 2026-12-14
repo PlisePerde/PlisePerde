@@ -5,505 +5,590 @@
   "tr": {
    "title": "Hastane Plise Perde",
    "slug": "hastane-plise-perde",
-   "summary": "Hastanede dinlenme, mahremiyet ve kolay temizlik birlikte aranır; ölçüye özel, sarkan ipsiz plise perde toplu siparişle uygulanır.",
-   "meta_title": "Hastane Plise Perde | Mahremiyet ve Işık Kontrolü",
-   "meta_description": "Hastane Plise Perde: hasta odaları, muayene ve bekleme alanları için silinebilir kumaş seçenekli, sarkan ipsiz, hijyenik ve mahremiyet sağlayan çözümler.",
+   "summary": "Hasta odasında perde, dinlenme ile aydınlık arasındaki dengeyi kurar. Işık sınıfı, açılış yönü ve çalışma biçimi, odanın kullanıcısına göre seçilir.",
+   "meta_title": "Hastane Plise Perde: Gün Işığı ve Mahremiyet",
+   "meta_description": "Hastane Plise Perde: hasta odası, koğuş ve bekleme salonu camlarında ışığı ayarlayan, dışarıdan bakışı kesen, cam biçimine göre ölçüye özel perde seçimi.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Hastanede Plise Perde Neden Uygun?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Hastane odasındaki perdenin iki işi vardır: hastanın dinlenmesini kolaylaştırmak ve odayı dışarıdan görülmeye karşı korumak. Gündüz oda aydınlık kalmalı, gece ya da öğle dinlenmesinde ışık kısılabilmelidir.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde ışığı kademeli ayarlamaya olanak verir; hasta ve ziyaretçinin ihtiyacına göre açıklık değişebilir. Kumaşı düz katlandığı ve sarkan ipi olmadığı için sağlık binalarında rahat kullanılır, düz yüzeyi de temizliği kolaylaştırır.</p>"
+     "text": "<p>Hastane Plise Perde, hasta odası camlarında gün ışığı ile mahremiyeti dengeleyen, ölçüye üretilen örtüdür. Yatan kişi günün büyük kısmını aynı dört duvar arasında geçirir. Pencere, saatin ve havanın tek göstergesi olabilir. Tamamen kapanırsa oda daralır; tamamen açılırsa koridor, bahçe ya da karşı bina odaya girer. Katlar istenen yükseklikte durduğu için ara konumlar da kullanılır. Sabah güneşi yastığa düşüyorsa yalnız o bölüm örtülür; öğle saatinde cam sonuna dek açılır. <strong>Işık sınıfı</strong> günün düzenini, açılış biçimi ise elin nereye uzanacağını belirler.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hastane İçin Hangi Kumaş ve Model?"
+     "text": "Yatak Başından Bakınca Pencere"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Hasta Odaları İçin Işık Düzeyi"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Gündüz için gün ışığı kumaşı yumuşak bir aydınlık verir. Dinlenme ve gece uykusu için blackout ya da yarı karartma seçilebilir. Açık tonlu kumaş ışığı yumuşak yayar, blackout kumaş odayı belirgin biçimde karartır; hangi odada hangisinin kullanılacağını önceden belirlemek işi kolaylaştırır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Muayene ve Görüşme Odaları İçin Mahremiyet"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Muayene odasında perde dışarıdan bakışı keserken odayı karanlık yapmamalıdır. Top-down modelde alt kısım kapalı, üst kısım açık bırakılabilir; mahremiyet korunur, oda aydınlık kalır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Bekleme Alanları ve Ortak Mekânlar"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bekleme alanlarında cam bölmelere uygulanan düzgün katlı bir kumaş mekâna derli toplu bir görünüm verir. Sık dokunulan alanlarda nemli bezle silinebilen kumaş seçenekleri temizliği kolaylaştırır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Hastane Camları İçin Ölçü ve Montaj"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sağlık binalarında camlar oda oda farklı ölçüde olabilir; plise perde her cama ölçüye özel üretildiği için bu çeşitlilik sorun olmaz. Kablosuz, yay gergili mekanizmada sarkan ip yoktur; çocuk hasta odalarında ve engelli kullanıcıların alanlarında bu, güvenlik açısından olumlu bir ayrıntıdır. Hareket kısıtlı hastalar için motorlu ve uzaktan kumandalı seçenek de değerlendirilebilir.</p>"
+     "type": "table",
+     "columns": [
+      "Pencere durumu",
+      "Seçilecek ışık ve açılış",
+      "Dikkat noktası"
+     ],
+     "rows": [
+      [
+       "Tek kişilik oda, yatak cama paralel",
+       "Yarı karartma; ortadan bölünen model",
+       "Sabah güneşinin göz hizasına gelmesi"
+      ],
+      [
+       "Çok yataklı koğuş",
+       "Her cam kanadına ayrı yarı karartma",
+       "Kanatların farklı yönlere bakması"
+      ],
+      [
+       "Bekleme salonu",
+       "Tül; geniş yüzeyde dikey düzen",
+       "Gün boyu kayan güneş açısı"
+      ],
+      [
+       "Koridora bakan görüşme camı",
+       "Yarı karartma; yalnız alt yarı kapalı",
+       "Akşam iç ışıkla dışarıdan görünen siluet"
+      ]
+     ],
+     "caption": "Hastane mekânına göre seçim"
     },
     {
      "type": "paragraph",
-     "text": "<p>Yatak başı üniteleri gibi donanımın pencereye yakınlığını ölçü alırken göz önüne alın. Perde kanat bazında çalıştığı için geniş camlarda her kanada ayrı perde takılır; yalnız yatağa bakan kanadı kapatıp diğerini açık bırakabilirsiniz.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Çok sayıda oda içeren projeler için toplu sipariş ve kurumsal teklifte satış ekibimizle görüşebilirsiniz. Kumaş numunesi ve ölçü planlaması proje görüşmesinde birlikte netleştirilir.</p>"
+     "text": "<p>Aynı koridordaki üç oda üç farklı örtü ister mi? Çoğu zaman evet. Tek kişilik odada dinlenme önde gelir, koğuşta bakışları kesmek. Bekleme salonunda ferah görünüm korunur. <em>Tül</em> sert aydınlığı yumuşatır; yatak başındaki parlamayı <em>yarı karartma</em> kısar. <strong>Tam karartma</strong> gündüz uykusuna yarar, yan hatlardan hafif aydınlık geçebilir. Bazı modellerde iki bölüm <strong>ayrı hareket eder</strong>. Pencerenin üstü açık, altı kapalı kalabilir: gün ışığı girer, bakış kesilir. Hangisinin hangi odaya uyduğunu çoğu zaman yön ile yatağın konumu söyler.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "text": "Doğu, Batı, Kuzey: Gün Ritmi"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Doğuya bakan koğuşta güneş gün doğarken uyuyanı bulur. Batıya bakan odada sorun öğleden sonra başlar; alçalan güneş doğrudan göze gelir. Kuzey camı gün boyu sakin kalır, perdeye az iş düşer. Yatış uzadıkça bu farklar hissedilir; haftalar süren tedavide perde her gün yeniden devreye girer. Aynı binanın katları bile başka bir kumaş isteyebilir. Camı tek tek değerlendirmek, hepsine aynı örtüyü asmaktan iyidir. Sabah, öğle ve akşam içeride durup güneşin nasıl kaydığını izleyin. Not almak, unutulan saatleri geri getirir. <u>En sorunlu saat</u> hangisiyse seçimi ona göre yapın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Perdeyi Kim Yönetecek?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Hastane odalarında blackout kumaş kullanılabilir mi?",
-       "answer": "<p>Evet. Dinlenme ve gece uykusu için blackout ya da yarı karartma kumaş seçilebilir; gündüz için gün ışığı kumaşı düşünülebilir.</p>"
-      },
-      {
-       "question": "Perde nasıl temizlenir?",
-       "answer": "<p>Silinebilir kumaş seçenekleri nemli bezle temizlenir. Hangi kumaşın hangi alanda kullanılacağı proje görüşmesinde belirlenir.</p>"
-      },
-      {
-       "question": "Sarkan ip olmaması neden önemli?",
-       "answer": "<p>Kablosuz sistemde dolanabilecek bir kordon bulunmaz. Bu, çocuk hasta odalarında ve engelli kullanıcıların alanlarında güvenliği artırır.</p>"
-      },
-      {
-       "question": "Çok sayıda oda için toplu sipariş verilebilir mi?",
-       "answer": "<p>Evet. Kurumsal teklif için satış ekibimizle görüşebilirsiniz; her oda ölçüsüne göre üretim planlanır.</p>"
-      },
-      {
-       "question": "Hareket kısıtlı hastalar perdeyi nasıl kullanır?",
-       "answer": "<p>Motorlu ve uzaktan kumandalı seçenekle perde yataktan kalkmadan yönetilebilir.</p>"
-      }
+      "Hasta: dinlenirken loş, uyanıkken aydınlık bir oda ister.",
+      "Ziyaretçi: dışarıyı gören, bunaltmayan bir bekleme alanında rahat eder.",
+      "Personel: gözlem için yeterli aydınlık, ekranda yansımasız bir masa arar.",
+      "Çocuk servisi: kordonsuz çalışan model gerekir."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Mekanizma, kumaştan önce seçilir. Yataktan kalkamayan hasta için kumandayla çalışan motorlu seçenek işe yarar. Hemşire odaya girip çıkarken tek elle dokunabilmeli; <em>alt uca dokunarak</em> çalışan kordonsuz model bunu sağlar. Çocuk servisinde sarkan ip ayrı bir uyarıdır, çünkü ipe takılan küçük bir çocuk boğulabilir. Yüksekteki ya da dolabın arkasında kalan camlarda motor, günlük kullanımı rahatlatır. Kordonlu, kordonsuz ve motorlu üç yoldan hangisinin sunulduğu ürüne göre değişir; ürün sayfası bunu gösterir. Karar bu sırayla verilince sipariş de sadeleşir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kendi Camınızı Tartın"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Pencereniz yatağa doğrudan güneş düşürüyor mu?",
+      "Koridora ya da dış cepheye mi bakıyorsunuz?",
+      "Bu oda çocuk hastaların kaldığı bir serviste mi?",
+      "Cam yüksekte ya da mobilyanın arkasında mı kalıyor?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Rengi ve dokuyu odanın kendi ışığında görmek amacıyla <a href=\"/kumas-numuneleri/\">kumaş numuneleri</a> istenir. Geniş bekleme camlarında <a href=\"/dikey-plise-perde/\">dikey plise perde</a>, oda pencerelerinde <a href=\"/yatay-plise-perde/\">yatay plise perde</a> düşünülür. Hastanenizin iç yönergeleri perde seçimini etkiliyorsa bunu kurumunuzdan ve üreticiden öğrenin. Muayene bölümü için <a href=\"/klinik-plise-perde/\">klinik</a>, cihazlı çalışma odaları için <a href=\"/laboratuvar-plise-perde/\">laboratuvar</a> sayfasına bakılabilir. Dokuz sistemin tamamı <a href=\"/plise-perde-sistemleri/\">sistem rehberinde</a> toplanır. Koridordaki renk tonunu oda renkleriyle uyumlu tutmak, katın bütününe düzen verir. Her odanın sorusu kullanıcısına bakılarak ayrıca yanıtlanır. Birinde işe yarayan çözüm ötekinde yetersiz kalabilir.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Hasta odasında hangi ışık sınıfı seçilir?",
+     "answer": "Gündüz için tül ya da yarı karartma, dinlenme saati için tam karartma düşünülür. Tam karartmada yan hatlardan hafif ışık sızabilir. Üst ve alt bölümü bağımsız açılan model iki ihtiyacı birleştirir."
+    },
+    {
+     "question": "Koğuşta tek perde yeterli olur mu?",
+     "answer": "Camlar farklı yönlere bakıyorsa her kanada ayrı perde gerekir. Plise perde cam biçimine göre ölçüye üretildiği için her kanat kendi aydınlığına göre ayarlanır."
+    },
+    {
+     "question": "Çocuk servisinde kordonlu perde sorun olur mu?",
+     "answer": "Sarkan kordon küçük çocuklar için boğulma tehlikesi taşır. Alt uca dokunarak çalışan kordonsuz seçenek bulunur. Kurumunuzun kendi düzenlemelerini kurumunuzdan öğrenin."
+    },
+    {
+     "question": "Hareketi kısıtlı hasta perdeyi nasıl açar?",
+     "answer": "Motorlu çalışma seçeneğinde kumanda kullanılır. Kordon çekmek ya da pencereye uzanmak gerekmez; perde yataktan yönetilir. Sunulan mekanizma ürüne göre değişir."
     }
    ]
   },
   "en": {
    "title": "Pleated Blind for Hospital",
    "slug": "pleated-blind-for-hospital",
-   "summary": "In hospitals, rest, privacy and easy cleaning all matter. Made-to-measure pleated blinds with no hanging cord are supplied through bulk orders.",
-   "meta_title": "Pleated Blind for Hospital | Privacy and Light Control",
-   "meta_description": "Pleated Blind for Hospital: cordless blinds with wipeable fabric options for patient rooms, exam rooms and waiting areas, with privacy and light control.",
+   "summary": "In a patient room the blind sets the balance between rest and light. The light class, opening direction and operation are chosen by who uses the room.",
+   "meta_title": "Pleated Blind for Hospital: Daylight and Privacy",
+   "meta_description": "Pleated Blind for Hospital: made-to-measure blinds for patient room, ward and waiting area windows that adjust light and block views from outside.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Why Are Pleated Blinds a Good Fit for a Hospital?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>A blind in a hospital room has two jobs: to help the patient rest and to protect the room from being seen into from outside. The room should stay bright during the day, and the light should be able to be dimmed at night or during a midday rest.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>A pleated blind lets you adjust the light in steps, so the opening can change with the needs of the patient and visitors. Because the fabric folds flat and has no hanging cord, it is comfortable to use in healthcare buildings, and its smooth surface makes cleaning easier.</p>"
+     "text": "<p>A Pleated Blind for Hospital is a made-to-measure covering that balances daylight and privacy on patient room windows. A person in a bed spends most of the day within the same four walls. The window can be the only indicator of the time and the weather. If it closes completely, the room feels cramped; if it opens completely, the corridor, the garden or the building opposite enters the room. Because the pleats stop at any height you want, in-between positions are used too. If morning sun falls on the pillow, only that section is covered; at noon the window opens all the way. <strong>The light class</strong> sets the day's routine, and the opening style decides where the hand reaches.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Fabric and Model for a Hospital?"
+     "text": "The Window as Seen From the Bedhead"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Light Level for Patient Rooms"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>For daytime, light-filtering fabric gives a soft brightness. For rest and night sleep, blackout or room-darkening fabric can be chosen. Light-colored fabric spreads light softly, while blackout fabric darkens the room noticeably; deciding in advance which one goes in which room makes the job easier.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Privacy for Exam and Consultation Rooms"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In an exam room, the blind should block views from outside without making the room dark. With a top-down model, the lower part can be kept closed and the upper part open; privacy is kept and the room stays bright.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Waiting Areas and Shared Spaces"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In waiting areas, neatly folded fabric on glass partitions gives the space a tidy look. In areas that are touched often, fabric options that wipe clean with a damp cloth make cleaning easier.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Measuring and Installing for Hospital Windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In healthcare buildings, windows can differ in size from room to room; because pleated blinds are made to measure for each window, this variety is not a problem. The cordless, spring-tensioned mechanism has no hanging cord; in children's patient rooms and in areas used by people with disabilities, this is a positive detail for safety. For patients with limited mobility, the motorized, remote-controlled option can also be considered.</p>"
+     "type": "table",
+     "columns": [
+      "Window situation",
+      "Light class and operation to choose",
+      "Point to watch"
+     ],
+     "rows": [
+      [
+       "Single room, bed parallel to the window",
+       "Room-darkening; a model that divides at the middle",
+       "Morning sun reaching eye level"
+      ],
+      [
+       "Multi-bed ward",
+       "Separate room-darkening on each window leaf",
+       "The leaves facing different directions"
+      ],
+      [
+       "Waiting room",
+       "Sheer; vertical arrangement on a wide surface",
+       "The angle of the sun moving through the day"
+      ],
+      [
+       "Consultation glass facing the corridor",
+       "Room-darkening; only the lower half closed",
+       "A silhouette visible from outside with evening lighting"
+      ]
+     ],
+     "caption": "Choosing by hospital space"
     },
     {
      "type": "paragraph",
-     "text": "<p>When measuring, take into account how close equipment such as bedhead units is to the window. Because the blind works sash by sash, a separate blind is fitted to each sash on wide windows; you can close only the sash facing the bed and leave the other open.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>For projects with many rooms, you can talk to our sales team about a bulk order and a corporate quote. The fabric sample and measuring plan are settled together in the project meeting.</p>"
+     "text": "<p>Do three rooms along the same corridor want three different coverings? Often yes. In a single room rest comes first, in a ward cutting the gaze. In the waiting room an airy look is kept. A <em>sheer</em> softens harsh light; <em>room-darkening</em> reduces glare at the bedhead. <strong>Blackout</strong> serves daytime sleep, though a faint light can pass along the side lines. On some models the two sections <strong>move separately</strong>. The top of the window can stay open and the bottom closed: daylight comes in and the gaze is cut. Which one fits which room is often told by the direction and the position of the bed.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Frequently Asked Questions"
+     "text": "East, West, North: The Rhythm of the Day"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>In a ward facing east, the sun finds the sleeper at dawn. In a room facing west, the trouble starts in the afternoon; the lowering sun comes straight to the eyes. A north window stays calm all day, and the blind has little to do. As a stay lengthens, these differences are felt; in treatment lasting weeks the blind comes into play every day. Even floors of the same building may want a different fabric. Judging each window one by one is better than hanging the same covering on all of them. Stand inside in the morning, at noon and in the evening and watch how the sun moves. Taking notes brings back the forgotten hours. Make the choice according to <u>the most troublesome hour</u>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Who Will Operate the Blind?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Can blackout fabric be used in hospital rooms?",
-       "answer": "<p>Yes. Blackout or room-darkening fabric can be chosen for rest and night sleep, and light-filtering fabric can be considered for daytime.</p>"
-      },
-      {
-       "question": "How is the blind cleaned?",
-       "answer": "<p>Wipeable fabric options are cleaned with a damp cloth. Which fabric is used in which area is decided in the project meeting.</p>"
-      },
-      {
-       "question": "Why does having no hanging cord matter?",
-       "answer": "<p>In a cordless system there is no cord to get tangled in. This increases safety in children's patient rooms and in areas used by people with disabilities.</p>"
-      },
-      {
-       "question": "Can a bulk order be placed for many rooms?",
-       "answer": "<p>Yes. For a corporate quote, you can talk to our sales team; production is planned according to the size of each room.</p>"
-      },
-      {
-       "question": "How do patients with limited mobility use the blind?",
-       "answer": "<p>With the motorized, remote-controlled option, the blind can be operated without getting out of bed.</p>"
-      }
+      "Patient: wants a dim room while resting and a bright one when awake.",
+      "Visitor: feels at ease in a waiting area that has a view out and does not feel stifling.",
+      "Staff: looks for enough light for observation and a desk free of screen reflections.",
+      "Children's ward: a cordless model is needed."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The mechanism is chosen before the fabric. For a patient who cannot get out of bed, a motorized option run by remote is useful. A nurse coming in and out of the room should be able to operate it with one hand; a cordless model that works <em>by touching the bottom end</em> allows that. In a children's ward a hanging cord is a separate warning, because a small child caught in a cord can be strangled. On windows that are high or behind a cabinet, a motor eases daily use. Which of the three ways, corded, cordless or motorized, is offered varies by product; the product page shows it. When the decision is made in this order, the order becomes simpler too.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Weigh Your Own Window"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Does your window put direct sun on the bed?",
+      "Does it face the corridor or the exterior wall?",
+      "Is this room in a ward where child patients stay?",
+      "Is the glass high up or behind furniture?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>To see the color and texture in the room's own light, ask for <a href=\"/kumas-numuneleri/\">fabric samples</a>. For wide waiting-room windows consider a <a href=\"/dikey-plise-perde/\">vertical pleated blind</a>, and for room windows a <a href=\"/yatay-plise-perde/\">horizontal pleated blind</a>. If your hospital's internal guidelines affect the choice of blind, learn about it from your institution and the manufacturer. For the examination section, see the <a href=\"/klinik-plise-perde/\">clinic</a> page, and for rooms with equipment, the <a href=\"/laboratuvar-plise-perde/\">laboratory</a> page. All nine systems are gathered in the <a href=\"/plise-perde-sistemleri/\">systems guide</a>. Keeping the color tone in the corridor in harmony with the room colors gives the whole floor order. The question of each room is answered separately by looking at its user. A solution that works in one may fall short in another.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Which light class should you choose in a patient room?",
+     "answer": "Consider a sheer or room-darkening for daytime and blackout for rest hours. With blackout, a faint light can leak along the side lines. A model whose upper and lower sections open independently combines the two needs."
+    },
+    {
+     "question": "Is a single blind enough in a ward?",
+     "answer": "If the windows face different directions, each leaf needs its own blind. Because a pleated blind is made to measure for the shape of the glass, each leaf is adjusted to its own light."
+    },
+    {
+     "question": "Is a corded blind a problem in a children's ward?",
+     "answer": "A hanging cord carries a strangulation hazard for small children. A cordless option that works by touching the bottom end is available. Learn your institution's own rules from your institution."
+    },
+    {
+     "question": "How does a patient with limited mobility open the blind?",
+     "answer": "On the motorized option you use a remote. There is no need to pull a cord or reach the window; the blind is run from the bed. The mechanism offered varies by product."
     }
    ]
   },
   "de": {
    "title": "Plissee für Krankenhaus",
    "slug": "plissee-fuer-krankenhaus",
-   "summary": "Im Krankenhaus zählen Ruhe, Privatsphäre und leichte Reinigung; Plissees nach Maß ohne herabhängende Schnur gibt es auch als Sammelbestellung.",
-   "meta_title": "Plissee für Krankenhaus | Privatsphäre, Lichtkontrolle",
-   "meta_description": "Plissee für Krankenhaus: Plissee ohne herabhängende Schnur mit abwischbarem Gewebe für Patientenzimmer, Behandlungs- und Wartebereiche mit Sichtschutz.",
+   "summary": "Im Krankenzimmer stellt das Plissee das Gleichgewicht zwischen Ruhe und Helligkeit her. Lichtklasse, Öffnung und Bedienung richten sich nach der Person im Raum.",
+   "meta_title": "Plissee für Krankenhaus: Tageslicht & Privatsphäre",
+   "meta_description": "Plissee für Krankenhaus: Das Plissee nach Maß regelt in Patientenzimmern, Mehrbettzimmern und Wartebereichen das Licht und hält Blicke von außen ab.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Warum ist ein Plissee im Krankenhaus geeignet?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Der Vorhang im Krankenhauszimmer hat zwei Aufgaben: dem Patienten die Erholung zu erleichtern und das Zimmer vor Einblicken von außen zu schützen. Tagsüber soll der Raum hell bleiben, nachts oder bei der Mittagsruhe muss sich das Licht dämpfen lassen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee erlaubt es, das Licht stufenweise einzustellen; der Öffnungsgrad lässt sich je nach Bedarf von Patient und Besuchern ändern. Da das Gewebe flach gefaltet ist und keine herabhängende Schnur hat, lässt es sich in Gesundheitsbauten problemlos nutzen, und die glatte Oberfläche erleichtert die Reinigung.</p>"
+     "text": "<p>Ein Plissee für das Krankenhaus ist ein nach Maß gefertigter Behang, der an Patientenzimmerfenstern Tageslicht und Privatsphäre ausgleicht. Wer im Bett liegt, verbringt den größten Teil des Tages zwischen denselben vier Wänden. Das Fenster kann der einzige Anzeiger für Uhrzeit und Wetter sein. Schließt es ganz, wird der Raum eng; öffnet es ganz, dringen Flur, Garten oder das Gebäude gegenüber in den Raum. Da die Lagen in der gewünschten Höhe stehen bleiben, lassen sich auch Zwischenstellungen nutzen. Fällt die Morgensonne auf das Kopfkissen, wird nur dieser Abschnitt abgedeckt; zur Mittagszeit öffnet sich das Fenster ganz. Die <strong>Lichtklasse</strong> bestimmt die Ordnung des Tages, die Art des Öffnens, wohin die Hand greift.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches Gewebe und welches Modell fürs Krankenhaus?"
+     "text": "Das Fenster aus Sicht des Kopfendes"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Lichtverhältnisse in Patientenzimmern"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Für den Tag sorgt ein Tageslichtgewebe für weiche Helligkeit. Für Ruhe und Nachtschlaf lässt sich ein Blackout-Gewebe oder ein Gewebe mit Verdunkelung (Dimout) wählen. Helle Gewebe verteilen das Licht sanft, ein Blackout-Gewebe verdunkelt den Raum deutlich; es erleichtert die Arbeit, vorab festzulegen, welches Gewebe in welchem Zimmer verwendet wird.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Privatsphäre in Untersuchungs- und Gesprächsräumen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Im Untersuchungsraum soll das Plissee Blicke von außen abhalten, ohne den Raum zu verdunkeln. Beim Top-down-Modell kann der untere Teil geschlossen und der obere offen bleiben; die Privatsphäre bleibt gewahrt, und der Raum bleibt hell.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wartebereiche und gemeinsam genutzte Räume"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In Wartebereichen verleiht ein gleichmäßig gefaltetes Gewebe an Glaswänden dem Raum ein aufgeräumtes Aussehen. In häufig berührten Bereichen erleichtern feucht abwischbare Gewebe die Reinigung.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Aufmaß und Montage für Krankenhausfenster"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In Gesundheitsbauten können die Fenster von Zimmer zu Zimmer unterschiedlich groß sein; da das Plissee für jedes Fenster nach Maß gefertigt wird, ist diese Vielfalt kein Problem. Der kabellose Mechanismus mit Federspannung hat keine herabhängende Schnur; in Zimmern für Kinder und in Bereichen für Nutzer mit Behinderung ist das unter Sicherheitsaspekten ein positives Detail. Für Patienten mit eingeschränkter Beweglichkeit kann auch die motorisierte Variante mit Fernbedienung in Betracht gezogen werden.</p>"
+     "type": "table",
+     "columns": [
+      "Fensterlage",
+      "Licht und Öffnung",
+      "Worauf Sie achten sollten"
+     ],
+     "rows": [
+      [
+       "Einzelzimmer, Bett parallel zum Fenster",
+       "Abdunkelnd; in der Mitte geteiltes Modell",
+       "Die Morgensonne trifft die Augenhöhe"
+      ],
+      [
+       "Mehrbettzimmer",
+       "Für jeden Fensterflügel eigenes Abdunkelnd",
+       "Die Flügel blicken in verschiedene Richtungen"
+      ],
+      [
+       "Wartebereich",
+       "Transparent; vertikale Anordnung auf breiter Fläche",
+       "Im Tagesverlauf wandernder Sonnenwinkel"
+      ],
+      [
+       "Gesprächsfenster zum Flur",
+       "Abdunkelnd; nur die untere Hälfte geschlossen",
+       "Abends von außen sichtbare Silhouette bei Innenlicht"
+      ]
+     ],
+     "caption": "Auswahl im Krankenhaus nach Bereich"
     },
     {
      "type": "paragraph",
-     "text": "<p>Berücksichtigen Sie beim Aufmaß, wie nah Ausstattung wie Bettkopfeinheiten am Fenster steht. Da das Plissee flügelweise arbeitet, wird bei breiten Fenstern für jeden Flügel ein eigenes Plissee angebracht; Sie können nur den Flügel zum Bett schließen und den anderen offen lassen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Für Projekte mit vielen Zimmern können Sie mit unserem Vertriebsteam über Sammelbestellung und Firmenangebot sprechen. Gewebemuster und Aufmaßplanung werden im Projektgespräch gemeinsam geklärt.</p>"
+     "text": "<p>Verlangen drei Zimmer am selben Flur drei verschiedene Behänge? Meist ja. Im Einzelzimmer steht die Ruhe im Vordergrund, im Mehrbettzimmer das Abhalten der Blicke. Im Wartebereich bleibt der luftige Anblick erhalten. <em>Transparent</em> mildert die harte Helligkeit; <em>abdunkelnd</em> dämpft die Blendung am Kopfende. <strong>Verdunkelung</strong> eignet sich für den Tagesschlaf; über die Seitenlinien kann leichtes Licht durchdringen. Bei manchen Modellen <strong>bewegen sich zwei Teile getrennt</strong>. Das Fenster kann oben offen und unten geschlossen sein: Tageslicht kommt herein, der Blick wird unterbunden. Welches Modell zu welchem Raum passt, sagen meist Himmelsrichtung und Lage des Bettes.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Häufige Fragen"
+     "text": "Ost, West, Nord: der Rhythmus des Tages"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Im Mehrbettzimmer nach Osten trifft die Sonne beim Aufgehen die Schlafenden. Im Zimmer nach Westen beginnt das Problem am Nachmittag; die tiefstehende Sonne fällt direkt ins Auge. Das Nordfenster bleibt den ganzen Tag ruhig, das Plissee hat wenig zu tun. Je länger der Aufenthalt, desto stärker werden diese Unterschiede spürbar; bei wochenlanger Behandlung kommt das Plissee jeden Tag neu zum Einsatz. Selbst die Etagen desselben Gebäudes können einen anderen Stoff verlangen. Jedes Fenster einzeln zu bewerten ist besser, als überall denselben Behang aufzuhängen. Bleiben Sie morgens, mittags und abends im Raum und beobachten Sie, wie die Sonne wandert. Notizen holen vergessene Uhrzeiten zurück. Wählen Sie nach <u>der problematischsten Stunde</u>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wer bedient das Plissee?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Kann man in Krankenhauszimmern ein Blackout-Gewebe verwenden?",
-       "answer": "<p>Ja. Für Ruhe und Nachtschlaf lässt sich ein Blackout-Gewebe oder ein Gewebe mit Verdunkelung (Dimout) wählen; für den Tag kommt ein Tageslichtgewebe in Betracht.</p>"
-      },
-      {
-       "question": "Wie wird das Plissee gereinigt?",
-       "answer": "<p>Abwischbare Gewebe werden mit einem feuchten Tuch gereinigt. Welches Gewebe in welchem Bereich eingesetzt wird, legen wir im Projektgespräch fest.</p>"
-      },
-      {
-       "question": "Warum ist es wichtig, dass keine Schnur herabhängt?",
-       "answer": "<p>Beim kabellosen System gibt es keine Kordel, in der man sich verfangen könnte. Das erhöht die Sicherheit in Zimmern für Kinder und in Bereichen für Nutzer mit Behinderung.</p>"
-      },
-      {
-       "question": "Kann ich für viele Zimmer eine Sammelbestellung aufgeben?",
-       "answer": "<p>Ja. Für ein Firmenangebot können Sie mit unserem Vertriebsteam sprechen; die Fertigung wird nach dem Maß jedes Zimmers geplant.</p>"
-      },
-      {
-       "question": "Wie bedienen Patienten mit eingeschränkter Beweglichkeit das Plissee?",
-       "answer": "<p>Mit der motorisierten Variante mit Fernbedienung lässt sich das Plissee bedienen, ohne aus dem Bett aufzustehen.</p>"
-      }
+      "Patient: wünscht sich beim Ausruhen einen dämmrigen, im Wachzustand einen hellen Raum.",
+      "Besucher: fühlt sich in einem Wartebereich wohl, der nach draußen sieht und nicht bedrückt.",
+      "Personal: braucht für die Beobachtung genügend Helligkeit und einen Tisch ohne Spiegelung auf dem Bildschirm.",
+      "Kinderstation: ein Modell ohne Kordel ist nötig."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Mechanismus wird vor dem Stoff gewählt. Für Patienten, die nicht aufstehen können, ist die motorisierte Option mit Fernbedienung nützlich. Beim Betreten und Verlassen des Raums muss das Pflegepersonal mit einer Hand zugreifen können; das Modell ohne Kordel, das <em>durch Berühren der Unterschiene</em> bedient wird, ermöglicht das. Auf der Kinderstation ist die herabhängende Schnur eine eigene Warnung, weil sich ein kleines Kind in der Schnur verfangen und ersticken kann. An hoch liegenden Fenstern oder solchen hinter dem Schrank erleichtert der Motor den täglichen Gebrauch. Welcher der drei Wege, mit Kordel, ohne Kordel oder motorisiert, angeboten wird, hängt vom Produkt ab; die Produktseite zeigt es. Wird die Entscheidung in dieser Reihenfolge getroffen, vereinfacht sich auch die Bestellung.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Prüfen Sie Ihr Fenster"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Fällt die Sonne direkt auf das Bett?",
+      "Blickt das Zimmer zum Flur oder zur Außenfassade?",
+      "Liegt dieses Zimmer auf einer Station für Kinder als Patienten?",
+      "Liegt das Fenster hoch oder hinter einem Möbelstück?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Um Farbe und Struktur im eigenen Licht des Raums zu sehen, fordert man <a href=\"/de/stoffmuster/\">Stoffmuster</a> an. An breiten Wartebereichsfenstern kommt das <a href=\"/de/vertikales-plissee/\">vertikale Plissee</a>, an Zimmerfenstern das <a href=\"/de/horizontales-plissee/\">horizontale Plissee</a> in Frage. Beeinflussen interne Richtlinien Ihres Krankenhauses die Wahl des Plissees, erfahren Sie das bei Ihrer Einrichtung und beim Hersteller. Für den Behandlungsbereich kann man die Seite <a href=\"/de/plissee-fuer-klinik/\">Klinik</a>, für Arbeitsräume mit Geräten die Seite <a href=\"/de/plissee-fuer-labor/\">Labor</a> ansehen. Alle neun Systeme sind im <a href=\"/de/plissees-systeme/\">Systemratgeber</a> zusammengefasst. Den Farbton im Flur auf die Zimmerfarben abzustimmen, gibt der ganzen Etage Ordnung. Die Frage jedes Zimmers wird mit Blick auf die Nutzer gesondert beantwortet. Was in einem hilft, kann im anderen nicht ausreichen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Welche Lichtklasse wählt man im Patientenzimmer?",
+     "answer": "Für den Tag kommen transparent oder abdunkelnd in Frage, für die Ruhezeit Verdunkelung. Bei Verdunkelung kann an den Seitenlinien leichtes Licht durchdringen. Das Modell, dessen oberer und unterer Teil unabhängig öffnen, verbindet beide Bedürfnisse."
+    },
+    {
+     "question": "Genügt im Mehrbettzimmer ein einziges Plissee?",
+     "answer": "Blicken die Fenster in verschiedene Richtungen, braucht jeder Flügel ein eigenes Plissee. Da das Plissee nach der Fensterform nach Maß gefertigt wird, lässt sich jeder Flügel auf sein eigenes Licht einstellen."
+    },
+    {
+     "question": "Ist ein Plissee mit Kordel auf der Kinderstation ein Problem?",
+     "answer": "Eine herabhängende Kordel birgt für kleine Kinder Erstickungsgefahr. Es gibt eine Option ohne Kordel, die durch Berühren der Unterschiene bedient wird. Die hausinternen Regelungen erfahren Sie bei Ihrer Einrichtung."
+    },
+    {
+     "question": "Wie öffnet ein Patient mit eingeschränkter Beweglichkeit das Plissee?",
+     "answer": "Bei der motorisierten Option wird eine Fernbedienung benutzt. Man muss weder an einer Kordel ziehen noch zum Fenster greifen; das Plissee lässt sich vom Bett aus steuern. Der angebotene Mechanismus hängt vom Produkt ab."
     }
    ]
   },
   "fr": {
    "title": "Store plissé pour hôpital",
    "slug": "store-plisse-pour-hopital",
-   "summary": "À l’hôpital, on cherche repos, intimité et nettoyage facile. Le store plissé sur mesure, sans cordon pendant, s’installe en commande groupée.",
-   "meta_title": "Store plissé pour hôpital | Intimité et lumière",
-   "meta_description": "Store plissé pour hôpital : store sans cordon pendant et tissus lavables pour chambres, salles de consultation et d’attente, intimité assurée.",
+   "summary": "Dans une chambre d’hôpital, le store établit l’équilibre entre repos et clarté. La classe de lumière, le sens d’ouverture et le mode de manœuvre se choisissent selon l’utilisateur de la pièce.",
+   "meta_title": "Store plissé pour hôpital | Lumière et intimité",
+   "meta_description": "Store plissé pour hôpital : store sur mesure selon la vitre, qui règle la lumière en chambre, en salle commune et en salle d’attente et coupe les regards.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Pourquoi le store plissé convient-il à un hôpital ?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Le store d’une chambre d’hôpital a deux rôles : favoriser le repos du patient et protéger la chambre des regards extérieurs. De jour, la chambre doit rester claire. Pour la nuit ou la sieste, la lumière doit pouvoir être atténuée.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé permet de régler la lumière par paliers : l’ouverture varie selon les besoins du patient et des visiteurs. Son tissu se replie à plat et n’a aucun cordon pendant : il s’utilise sans souci dans les bâtiments de santé, et sa surface lisse facilite le nettoyage.</p>"
+     "text": "<p>Le store plissé pour hôpital est un store fabriqué sur mesure qui équilibre la lumière du jour et l’intimité sur les vitres des chambres de patients. La personne alitée passe l’essentiel de la journée entre les mêmes quatre murs. La fenêtre peut être le seul repère de l’heure et du temps qu’il fait. Si elle se ferme tout à fait, la pièce se resserre ; si elle s’ouvre tout à fait, le couloir, le jardin ou l’immeuble d’en face entrent dans la chambre. Les plis s’arrêtant à la hauteur voulue, les positions intermédiaires sont utilisées aussi. Si le soleil du matin tombe sur l’oreiller, seule cette partie se couvre ; à midi, la vitre s’ouvre entièrement. La <strong>classe de lumière</strong> règle le rythme de la journée, le mode d’ouverture décide où la main doit aller.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Quel tissu et quel modèle pour un hôpital ?"
+     "text": "La fenêtre vue depuis la tête du lit"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Niveau de lumière dans les chambres de patients"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>De jour, un tissu tamisant donne une clarté douce. Pour le repos et le sommeil de la nuit, on peut choisir du blackout ou du semi-occultant. Un tissu clair diffuse la lumière en douceur, un tissu blackout assombrit nettement la pièce : décider à l’avance quel tissu va dans quelle chambre facilite le travail.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Intimité des salles de consultation et d’entretien"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>En salle de consultation, le store doit couper la vue depuis l’extérieur sans assombrir la pièce. Avec le modèle top-down, la partie basse peut rester fermée et la partie haute ouverte : l’intimité est préservée, et la pièce reste claire.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Salles d’attente et espaces communs"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Dans les salles d’attente, un tissu bien plissé posé sur les cloisons vitrées donne à l’espace un aspect soigné. Dans les zones très touchées, les tissus lavables à l’éponge humide facilitent le nettoyage.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Mesure et pose pour les vitres d’hôpital"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Dans les bâtiments de santé, les vitres peuvent différer d’une chambre à l’autre : le store plissé étant fabriqué sur mesure pour chaque vitre, cette diversité ne pose pas de problème. Le mécanisme sans fil à ressort n’a aucun cordon pendant : dans les chambres d’enfants et les espaces des personnes à mobilité réduite, c’est un détail positif pour la sécurité. Pour les patients à mobilité réduite, l’option motorisée et télécommandée peut aussi être envisagée.</p>"
+     "type": "table",
+     "columns": [
+      "Situation de la fenêtre",
+      "Lumière et ouverture à choisir",
+      "Point d’attention"
+     ],
+     "rows": [
+      [
+       "Chambre individuelle, lit parallèle à la vitre",
+       "Tamisant ; modèle qui se divise par le milieu",
+       "Le soleil du matin qui arrive à hauteur des yeux"
+      ],
+      [
+       "Salle commune à plusieurs lits",
+       "Tamisant distinct pour chaque battant de vitre",
+       "Des battants tournés dans des directions différentes"
+      ],
+      [
+       "Salle d’attente",
+       "Transparent ; disposition verticale sur la grande surface",
+       "L’angle du soleil qui se déplace dans la journée"
+      ],
+      [
+       "Vitre de parloir donnant sur le couloir",
+       "Tamisant ; seule la moitié basse fermée",
+       "La silhouette visible de l’extérieur avec l’éclairage du soir"
+      ]
+     ],
+     "caption": "Choix selon le local de l’hôpital"
     },
     {
      "type": "paragraph",
-     "text": "<p>En prenant les mesures, tenez compte de la proximité des équipements, comme les têtes de lit. Le store fonctionnant vantail par vantail, un store distinct se pose sur chaque vantail des grandes vitres : vous pouvez ne fermer que le vantail qui donne sur le lit et laisser l’autre ouvert.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Pour les projets comportant de nombreuses chambres, vous pouvez parler de la commande groupée et de l’offre professionnelle avec notre équipe commerciale. L’échantillon de tissu et la planification des mesures se précisent ensemble lors de l’entretien de projet.</p>"
+     "text": "<p>Trois chambres d’un même couloir demandent-elles trois stores différents ? Le plus souvent, oui. Dans la chambre individuelle, le repos passe en premier ; dans la salle commune, couper les regards. Dans la salle d’attente, on garde un aspect aéré. Le <em>transparent</em> adoucit la lumière dure ; le <em>tamisant</em> réduit l’éblouissement au chevet. L’<strong>occultant</strong> sert au sommeil de jour ; un peu de lumière peut passer par les lignes latérales. Sur certains modèles, les deux parties <strong>bougent séparément</strong>. Le haut de la fenêtre peut rester ouvert et le bas fermé : la lumière du jour entre, le regard est coupé. Ce qui convient à chaque chambre est le plus souvent indiqué par l’orientation et la position du lit.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Questions fréquentes"
+     "text": "Est, ouest, nord : le rythme de la journée"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Dans une salle commune orientée à l’est, le soleil trouve le dormeur dès l’aube. Dans une chambre orientée à l’ouest, le problème commence l’après-midi ; le soleil bas arrive droit dans les yeux. La vitre nord reste calme toute la journée, le store a peu à faire. Quand le séjour se prolonge, ces différences se sentent ; dans un traitement qui dure des semaines, le store est de nouveau sollicité chaque jour. Même les étages d’un même bâtiment peuvent demander un autre tissu. Évaluer chaque vitre une à une vaut mieux que de poser le même store partout. Restez dans la pièce le matin, à midi et le soir pour voir comment le soleil se déplace. Prendre des notes ramène les heures oubliées. Faites le choix selon <u>l’heure la plus gênante</u>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Qui manœuvrera le store ?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Peut-on utiliser un tissu blackout dans les chambres d’hôpital ?",
-       "answer": "<p>Oui. Pour le repos et le sommeil de la nuit, on peut choisir du blackout ou du semi-occultant, et un tissu tamisant pour le jour.</p>"
-      },
-      {
-       "question": "Comment nettoie-t-on le store ?",
-       "answer": "<p>Les tissus lavables se nettoient à l’éponge humide. Le choix du tissu pour chaque zone est arrêté lors de l’entretien de projet.</p>"
-      },
-      {
-       "question": "Pourquoi l’absence de cordon pendant est-elle importante ?",
-       "answer": "<p>Le système sans fil n’a aucun cordon dans lequel on pourrait s’emmêler. Cela renforce la sécurité dans les chambres d’enfants et les espaces des personnes à mobilité réduite.</p>"
-      },
-      {
-       "question": "Peut-on passer une commande groupée pour de nombreuses chambres ?",
-       "answer": "<p>Oui. Pour une offre professionnelle, contactez notre équipe commerciale : la fabrication est planifiée selon les dimensions de chaque chambre.</p>"
-      },
-      {
-       "question": "Comment les patients à mobilité réduite utilisent-ils le store ?",
-       "answer": "<p>Avec l’option motorisée et télécommandée, le store se commande sans quitter le lit.</p>"
-      }
+      "Le patient : il veut une chambre sombre pour se reposer et claire quand il est éveillé.",
+      "Le visiteur : il est à l’aise dans une salle d’attente qui voit dehors et n’oppresse pas.",
+      "Le personnel : il cherche assez de clarté pour observer et un bureau sans reflet sur l’écran.",
+      "Le service pour enfants : il faut un modèle qui fonctionne sans cordon."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le mécanisme se choisit avant le tissu. Pour le patient qui ne peut pas quitter son lit, l’option motorisée avec télécommande est utile. L’infirmière qui entre et sort doit pouvoir toucher d’une seule main ; le modèle sans cordon qui se manœuvre <em>en touchant la barre du bas</em> le permet. Dans un service pour enfants, la cordelette qui pend est un avertissement à part, car un jeune enfant pris dans la cordelette peut s’étrangler. Sur les vitres hautes ou cachées derrière une armoire, le moteur facilite l’usage quotidien. Le produit indique laquelle des trois voies, à cordon, sans cordon ou motorisée, est proposée ; la page du produit le montre. Quand la décision se prend dans cet ordre, la commande se simplifie aussi.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Évaluez votre propre vitre"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Votre fenêtre fait-elle tomber le soleil directement sur le lit ?",
+      "Donne-t-elle sur le couloir ou sur la façade extérieure ?",
+      "Cette chambre se trouve-t-elle dans un service où séjournent des enfants ?",
+      "La vitre est-elle en hauteur ou derrière un meuble ?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>On demande des <a href=\"/fr/echantillons-de-tissu/\">échantillons de tissu</a> afin de voir la couleur et la texture dans la lumière même de la pièce. Sur les grandes vitres d’attente, on envisage le <a href=\"/fr/store-plisse-vertical/\">store plissé vertical</a> ; sur les fenêtres de chambre, le <a href=\"/fr/store-plisse-horizontal/\">store plissé horizontal</a>. Si les consignes internes de votre hôpital influencent le choix du store, renseignez-vous auprès de votre établissement et du fabricant. Pour le secteur des consultations, on peut consulter la page <a href=\"/fr/store-plisse-pour-clinique/\">clinique</a> ; pour les salles de travail avec appareils, la page <a href=\"/fr/store-plisse-pour-laboratoire/\">laboratoire</a>. Les neuf systèmes sont réunis dans le <a href=\"/fr/plisses-systemes/\">guide des systèmes</a>. Garder la teinte du couloir en harmonie avec les couleurs des chambres donne de l’ordre à l’étage entier. La question de chaque chambre se traite séparément selon son utilisateur. Une solution qui marche pour l’une peut ne pas suffire pour l’autre.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Quelle classe de lumière choisir dans une chambre de patient ?",
+     "answer": "On envisage un transparent ou un tamisant pour la journée, un occultant pour les heures de repos. Avec l’occultant, un peu de lumière peut filtrer par les lignes latérales. Le modèle dont les parties haute et basse s’ouvrent indépendamment réunit les deux besoins."
+    },
+    {
+     "question": "Un seul store suffit-il dans une salle commune ?",
+     "answer": "Si les vitres sont tournées dans des directions différentes, chaque battant demande son propre store. Le store plissé étant fabriqué sur mesure selon la forme de la vitre, chaque battant se règle selon sa propre clarté."
+    },
+    {
+     "question": "Un store à cordon pose-t-il problème dans un service pour enfants ?",
+     "answer": "Le cordon qui pend comporte un danger d’étranglement pour les jeunes enfants. Il existe une option sans cordon, qui se manœuvre en touchant la barre du bas. Renseignez-vous sur les règles propres à votre établissement auprès de lui."
+    },
+    {
+     "question": "Comment un patient à mobilité réduite ouvre-t-il le store ?",
+     "answer": "Avec l’option motorisée, on utilise la télécommande. Il n’y a ni cordon à tirer ni fenêtre à atteindre ; le store se manœuvre depuis le lit. Le mécanisme proposé varie selon le produit."
     }
    ]
   },
   "nl": {
    "title": "Plisségordijn voor Ziekenhuis",
    "slug": "plissegordijn-voor-ziekenhuis",
-   "summary": "In een ziekenhuis zoekt men rust, privacy en gemakkelijk schoonmaken. Plisségordijnen op maat zonder hangend koord zijn in bulk te bestellen.",
-   "meta_title": "Plisségordijn voor Ziekenhuis | Privacy en lichtregie",
-   "meta_description": "Plisségordijn voor Ziekenhuis: koordloze plisségordijnen met afneembare stof voor patiëntenkamers, spreek- en wachtruimtes, met privacy en lichtregeling.",
+   "summary": "In de patiëntenkamer brengt het gordijn rust en daglicht in evenwicht. Lichtklasse, openingsrichting en bediening worden gekozen naar de gebruiker van de kamer.",
+   "meta_title": "Plisségordijn voor Ziekenhuis: daglicht",
+   "meta_description": "Plisségordijn voor Ziekenhuis: regelt het licht in kamers, zalen en wachtruimtes, houdt inkijk tegen en wordt op maat gemaakt. Met gids voor lichtklasse.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Waarom is een plisségordijn geschikt voor een ziekenhuis?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Een gordijn in een ziekenhuiskamer heeft twee taken: de rust van de patiënt bevorderen en de kamer beschermen tegen inkijk van buiten. Overdag moet de kamer licht blijven, 's nachts of tijdens de middagrust moet het licht gedempt kunnen worden.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Met een plisségordijn regelt u het licht stap voor stap; de helderheid kan worden aangepast aan wat patiënt en bezoek nodig hebben. Omdat de stof vlak opvouwt en er geen hangend koord is, is het gemakkelijk te gebruiken in zorggebouwen; het gladde oppervlak maakt schoonmaken ook eenvoudiger.</p>"
+     "text": "<p>Een plisségordijn voor het ziekenhuis is een gordijn op maat dat in patiëntenkamers daglicht en privacy in evenwicht brengt. Wie in bed ligt, brengt het grootste deel van de dag tussen dezelfde vier muren door. Het raam kan de enige aanwijzing zijn voor het uur en het weer. Sluit het helemaal, dan wordt de kamer benauwd; staat het helemaal open, dan komen gang, tuin of het gebouw aan de overkant de kamer binnen. Omdat de plooien op elke gewenste hoogte blijven staan, zijn ook tussenstanden bruikbaar. Valt de ochtendzon op het kussen, dan wordt alleen dat deel afgedekt; op het middaguur gaat het raam helemaal open. De <strong>lichtklasse</strong> bepaalt de dagorde, de manier van openen waar de hand moet reiken.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke stof en welk model voor een ziekenhuis?"
+     "text": "Het raam gezien vanaf het hoofdeinde"
     },
     {
-     "type": "heading",
-     "level": 3,
-     "text": "Lichtniveau voor patiëntenkamers"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Voor overdag geeft lichtfilterende stof een zacht licht. Voor rust en nachtslaap kan blackout of verduisterende stof (dimout) worden gekozen. Stof in een lichte tint verspreidt het licht zacht, blackout-stof maakt de kamer merkbaar donker; het helpt als u van tevoren bepaalt welke stof in welke kamer komt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Privacy voor spreek- en gesprekskamers"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In een spreekkamer moet het gordijn het zicht van buiten blokkeren zonder de kamer donker te maken. Bij het top-down-model kan het onderste deel gesloten en het bovenste deel open blijven; de privacy blijft behouden en de kamer blijft licht.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wachtruimtes en gemeenschappelijke ruimtes"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Een netjes geplooide stof voor glazen wanden in wachtruimtes geeft de ruimte een verzorgde uitstraling. In veel aangeraakte ruimtes maken stoffen die met een vochtige doek kunnen worden afgenomen het schoonmaken gemakkelijker.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Maat en montage voor ziekenhuisramen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>In zorggebouwen kunnen de ramen van kamer tot kamer verschillende maten hebben; omdat een plisségordijn voor elk raam op maat wordt gemaakt, is die verscheidenheid geen probleem. Het koordloze mechanisme met veerspanning heeft geen hangend koord; in kamers voor kinderen en in ruimtes voor gebruikers met een beperking is dat qua veiligheid een positief detail. Voor patiënten met beperkte mobiliteit kan ook de gemotoriseerde uitvoering met afstandsbediening worden overwogen.</p>"
+     "type": "table",
+     "columns": [
+      "Situatie van het raam",
+      "Te kiezen licht en bediening",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Eenpersoonskamer, bed evenwijdig aan het raam",
+       "Semi-verduisterend; model dat in het midden wordt gedeeld",
+       "De ochtendzon die op ooghoogte valt"
+      ],
+      [
+       "Zaal met meerdere bedden",
+       "Aparte semi-verduisterende stof voor elk raamdeel",
+       "De deelramen kijken in verschillende richtingen"
+      ],
+      [
+       "Wachtruimte",
+       "Transparant; verticale opstelling op een breed vlak",
+       "De hoek van de zon die de hele dag verschuift"
+      ],
+      [
+       "Gesprekraam naar de gang",
+       "Semi-verduisterend; alleen de onderste helft gesloten",
+       "Het silhouet dat 's avonds met binnenlicht van buiten zichtbaar is"
+      ]
+     ],
+     "caption": "Keuze naar de ruimte in het ziekenhuis"
     },
     {
      "type": "paragraph",
-     "text": "<p>Houd bij het opmeten rekening met hoe dicht apparatuur, zoals een bedpaneel, bij het raam staat. Omdat het gordijn per raamvleugel werkt, wordt bij brede ramen op elke vleugel een apart gordijn geplaatst; u kunt alleen de vleugel bij het bed sluiten en de andere open laten.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Voor projecten met veel kamers kunt u bij ons verkoopteam terecht voor een bulkbestelling en een zakelijke offerte. Het stofstaal en de meetplanning worden in het projectgesprek samen vastgelegd.</p>"
+     "text": "<p>Vragen drie kamers aan dezelfde gang drie verschillende gordijnen? Meestal wel. In de eenpersoonskamer staat rust voorop, in de zaal het tegenhouden van blikken. In de wachtruimte blijft het ruime uitzicht behouden. <em>Transparant</em> verzacht hard licht; <em>semi-verduisterend</em> neemt de weerkaatsing bij het hoofdeinde weg. <strong>Volledig verduisterend</strong> past bij slaap overdag; langs de zijkanten kan een zwak licht komen. Bij sommige modellen <strong>bewegen twee delen apart</strong>. De bovenkant van het raam kan open en de onderkant dicht blijven: daglicht komt binnen, de blik wordt afgesneden. Welk model bij welke kamer past, wordt meestal door de richting en de plek van het bed bepaald.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Veelgestelde vragen"
+     "text": "Oost, west, noord: het ritme van de dag"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>In een zaal op het oosten vindt de zon bij zonsopgang de slapers. In een kamer op het westen begint het probleem in de namiddag; de lage zon valt direct in de ogen. Een raam op het noorden blijft de hele dag rustig en vraagt weinig van het gordijn. Naarmate het verblijf langer duurt, voelt men die verschillen; bij een behandeling van weken komt het gordijn elke dag opnieuw in beeld. Zelfs de verdiepingen van hetzelfde gebouw kunnen een andere stof vragen. Elk raam afzonderlijk beoordelen is beter dan overal hetzelfde gordijn op te hangen. Blijf 's ochtends, 's middags en 's avonds binnen en volg hoe de zon schuift. Aantekeningen halen vergeten uren terug. Kies naar <u>het meest problematische uur</u>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wie bedient het gordijn?"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Kan blackout-stof in ziekenhuiskamers worden gebruikt?",
-       "answer": "<p>Ja. Voor rust en nachtslaap kan blackout of verduisterende stof (dimout) worden gekozen; voor overdag kunt u lichtfilterende stof overwegen.</p>"
-      },
-      {
-       "question": "Hoe wordt het gordijn schoongemaakt?",
-       "answer": "<p>Afneembare stoffen worden met een vochtige doek gereinigd. Welke stof in welke ruimte komt, wordt in het projectgesprek bepaald.</p>"
-      },
-      {
-       "question": "Waarom is het belangrijk dat er geen hangend koord is?",
-       "answer": "<p>Bij het koordloze systeem is er geen koord waarin iemand verstrikt kan raken. Dat verhoogt de veiligheid in kamers voor kinderen en in ruimtes voor gebruikers met een beperking.</p>"
-      },
-      {
-       "question": "Kan een bulkbestelling voor veel kamers worden geplaatst?",
-       "answer": "<p>Ja. Voor een zakelijke offerte kunt u contact opnemen met ons verkoopteam; de productie wordt gepland op de maat van elke kamer.</p>"
-      },
-      {
-       "question": "Hoe bedienen patiënten met beperkte mobiliteit het gordijn?",
-       "answer": "<p>Met de gemotoriseerde uitvoering met afstandsbediening kan het gordijn worden bediend zonder uit bed te komen.</p>"
-      }
+      "Patiënt: wil een schemerige kamer om te rusten en een lichte kamer als hij wakker is.",
+      "Bezoeker: zit goed in een wachtruimte die uitzicht heeft en niet benauwt.",
+      "Personeel: zoekt genoeg licht voor observatie en een bureau zonder weerkaatsing op het scherm.",
+      "Kinderafdeling: een koordloos model is nodig."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het mechanisme wordt vóór de stof gekozen. Voor een patiënt die het bed niet kan verlaten, is een gemotoriseerde optie met afstandsbediening nuttig. Een verpleegkundige die de kamer in en uit loopt, moet het met één hand kunnen aanraken; een koordloos model dat <em>door de onderkant aan te raken</em> werkt, maakt dat mogelijk. Op de kinderafdeling is een hangend touw een aparte waarschuwing, omdat een klein kind dat erin verward raakt, kan stikken. Bij hoge ramen of ramen achter een kast maakt een motor het dagelijks gebruik makkelijker. Welke van de drie wegen, met koord, koordloos of gemotoriseerd, wordt aangeboden, verschilt per product; de productpagina toont dat. In deze volgorde beslissen maakt ook de bestelling eenvoudiger.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Weeg uw eigen raam"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Laat uw raam direct zon op het bed vallen?",
+      "Kijkt u uit op de gang of de buitengevel?",
+      "Ligt deze kamer in een afdeling voor kinderen?",
+      "Zit het raam hoog of achter meubilair?"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Om kleur en structuur in het eigen licht van de kamer te zien, vraagt men <a href=\"/nl/stofstalen/\">stofstalen</a> aan. Bij brede wachtruimteramen denkt men aan <a href=\"/nl/verticaal-plissegordijn/\">verticaal plisségordijn</a>, bij kamerramen aan <a href=\"/nl/horizontaal-plissegordijn/\">horizontaal plisségordijn</a>. Beïnvloeden de interne richtlijnen van uw ziekenhuis de keuze van het gordijn, vraag dat dan aan uw instelling en aan de fabrikant. Voor het spreekuurgedeelte kan men de pagina <a href=\"/nl/plissegordijn-voor-kliniek/\">kliniek</a> bekijken, voor werkruimten met apparatuur de pagina <a href=\"/nl/plissegordijn-voor-laboratorium/\">laboratorium</a>. Alle negen systemen staan in de <a href=\"/nl/plisse-systemen/\">systeemgids</a>. De kleurtoon op de gang afstemmen op de kamerkleuren geeft de hele verdieping samenhang. De vraag van elke kamer wordt apart beantwoord naar de gebruiker. Wat in de ene werkt, kan in de andere tekortschieten.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Welke lichtklasse kies ik in een patiëntenkamer?",
+     "answer": "Voor overdag denkt men aan transparant of semi-verduisterend, voor het rustuur aan volledig verduisterend. Bij volledig verduisterend kan langs de zijkanten een zwak licht komen. Een model waarvan het boven- en onderdeel onafhankelijk opengaan, combineert beide behoeften."
+    },
+    {
+     "question": "Is één gordijn genoeg in een zaal?",
+     "answer": "Kijken de ramen in verschillende richtingen, dan is voor elk raamdeel een apart gordijn nodig. Omdat een plisségordijn op maat van de vorm van het raam wordt gemaakt, wordt elk raamdeel naar het eigen licht afgesteld."
+    },
+    {
+     "question": "Is een gordijn met koord een probleem op een kinderafdeling?",
+     "answer": "Een hangend koord houdt voor jonge kinderen een verstikkingsgevaar in. Er is een koordloze optie die door aanraking van de onderkant werkt. Vraag naar de eigen regels van uw instelling bij uw instelling."
+    },
+    {
+     "question": "Hoe opent een patiënt met beperkte beweging het gordijn?",
+     "answer": "Bij gemotoriseerde bediening wordt een afstandsbediening gebruikt. Aan een koord trekken of naar het raam reiken is niet nodig; het gordijn wordt vanuit bed bediend. Het aangeboden mechanisme verschilt per product."
     }
    ]
   }

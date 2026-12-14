@@ -2,537 +2,597 @@
  "kind": "system",
  "locales": {
   "tr": {
-   "title": "Üçgen Plise Perde",
+   "title": "Üçgen Plise Perde Sistemi",
    "slug": "ucgen-plise-perde",
-   "summary": "Üçgen ve alınlık pencereleri için özel form üretimi. Çatı katları ve mimari camlarda kesintisiz uyum.",
-   "meta_title": "Üçgen Plise Perde | Çatı Katı Camları",
-   "meta_description": "Üçgen Plise Perde: çatı katı ve alınlık pencereleri için açıya göre kalıplanan özel form üretimi. Hareketli veya sabit panel, ölçüye özel yapılır.",
+   "summary": "Üçgen formlu camın kenarlarına göre kesilen, sabit ya da hareketli uygulanabilen plise sistemi. Nasıl çalıştığını ve nerede sınır taşıdığını bu sayfada okuyun.",
+   "meta_title": "Üçgen Plise Perde Sistemi | Alınlık Camlar",
+   "meta_description": "Üçgen Plise Perde Sistemi: alınlık ve çatı katı gibi üçgen formlu camlar için ölçüye göre kesilen yapı. Çalışma biçimi, güçlü ve zayıf yanları.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Üçgen Plise Perde Sistemi, katlı kumaşı üçgen formlu camın dış hattına göre kesen sistemdir. Hazır dikdörtgen bir perde üçgen bir camda ya boşluk bırakır ya da taşar. Burada örtü üçgenin uzunluklarına göre baştan ölçülür, katlar da eğik yanı izler. Alınlık duvarındaki cam, çatı katının sivri bölümü ve mimari amaçla çizilmiş üçgen açıklıklar bu sistemin alanıdır. Sonuçta perde yüzeyin çizgisini bozmaz, <strong>üçgen formu görünür kılar, gizlemez</strong>. Katlar yatay kalır; üst uca doğru her biri kısalır. Böylece sivri uç da kapalı, düzgün ve dengeli durur.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Öne Çıkan Özellikler"
+     "text": "Eğik Kenara Uyan Düzen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dikdörtgen formda katlar düz bir hatta toplanır. Üçgende üst kenar eğiktir, perdenin eni tepeye doğru daralır. Kesim, bu daralmayı en baştan hesaba katar. Üreticiler üçgen camlar için hem sabit hem hareketli düzenler sunar. Hareketli düzende örtü, yanlardaki ince kordonlarla ya da alt kısımdaki bir kılavuz profille yönlendirilir. Dik üçgenlerde, katları yelpaze gibi açan serbest asılı yapı da kullanılır. Bu yapı yalnız üstten tutunur ve alt ucu serbest bırakılır. <em>Hangi düzenin seçileceği</em> formla ve ulaşılabilirliğine bağlıdır; erişilmez yerdeki bir camda sabit uygulama işi kolaylaştırır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Üçgen Sistemin Belirgin Özellikleri"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Açıya Göre Kalıplama: Üçgenin tüm açı ve kenarları ölçülerek tekil üretim yapılır.",
-      "Hareketli veya Sabit: Açılı kenarda toplanan hareketli sistem ya da sabit form paneli.",
-      "Mimari Uyum: Form pencerenin tasarım karakterini koruyan kesintisiz görünüm.",
-      "Işık & Gizlilik Dengesi: Gün ışığını süzerken iç mekanı dışarıya kapatan kumaş seçenekleri."
+      "Forma göre kesim: örtünün hattı, üç uzunluğa göre ayrı ayrı belirlenir.",
+      "Boşluksuz örtü: dikdörtgen perdenin köşelerde bıraktığı aralık oluşmaz.",
+      "Sabit ya da hareketli düzen: camın erişimine göre iki yoldan biri seçilir.",
+      "Mimariye uyum: yüzey, cephenin üçgen çizgisini bozmadan ona eşlik eder.",
+      "Işık sınıfı: tül, yarı karartma ve tam karartma kumaşların üçü de üretilebilir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Üçgen Plise Perde Sistemi Nedir?"
+     "text": "Hangi Camlarda Kullanılır"
     },
     {
      "type": "paragraph",
-     "text": "<p>Üçgen plise perde; çatı katı alınlıkları, asma tavan pencereleri ve mimari üçgen formlu camlar için özel olarak üretilen plise sistemidir. Pencerenin açılarına ve kenar ölçülerine göre tekil olarak kalıplanır; hazır ölçü değil, tamamen projeye özel üretimdir.</p>"
+     "text": "<p>Üçgen camlar çoğunlukla çatının eğimini taşıyan duvarlarda görülür. Alınlık camı bunların başında gelir. Galeri boşluklarında ve üst katlarda da rastlanır. Zeminden uzak oldukları için bu yerlerde kullanım kolaylığı ayrı bir ölçüt olur. Yükseklik gizlilik sorusunu da doğurur. Dışarıdan bakışı kesmek, perdenin tek işi değildir; dışarıdan bakışı ne kadar keseceğini örtünün geçirgenliği belirler. Tablo, sık karşılaşılan üç durumu ve her birinde bakılacak noktayı gösterir. Camınız hangisine benziyorsa, sistemin size ne sunduğunu o satırdan okuyabilirsiniz. Karışık formlarda üretici ayrıca değerlendirme yapar.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Alan / pencere",
+      "Bu sistemin yaptığı",
+      "Dikkat edilecek nokta"
+     ],
+     "rows": [
+      [
+       "Alınlık camı",
+       "Duvarın üçgen formunu kenarına kadar örter",
+       "Cam yüksekteyse sabit ya da hareketli düzen önceden seçilmeli"
+      ],
+      [
+       "Çatı katı penceresi",
+       "Gün ışığını süzer, yüksek camda gizlilik sağlar",
+       "Eğimli düzlemli çatı penceresiyle karıştırılmamalı"
+      ],
+      [
+       "Galeri ve asma kat camı",
+       "Büyük üçgen yüzeyi tek parça kaplar",
+       "Alan büyüdükçe sabit uygulama daha rahat yönetilir"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Nasıl Çalışır?"
+     "level": 2,
+     "text": "Sınırları ve Komşu Sistemler"
     },
     {
      "type": "paragraph",
-     "text": "<p>Üçgen formlarda iki tip çözüm vardır: kumaşın yalnızca alt kenardan kısmi hareket ettiği <strong>hareketli üçgen</strong> ve tamamen sabit üretilen <strong>form kumaş</strong> paneller. Hangi tipin uygun olduğu, üçgenin açısına ve perdeyi kullanma beklentinize göre belirlenir. Açılı üst kenarda hareketli sistemde kumaş, açıyı takip eden kılavuz rayı boyunca toplanır.</p>"
+     "text": "<p>Sistem üç düz yanlı camlar için tasarlanır. Dar tepe noktası ile geniş taban arasındaki oran, katların görünümünü etkiler. Kemerli ya da eğri hatlı camlarda <a href=\"/yuvarlak-plise-perde/\">yuvarlak plise perde</a> veya <a href=\"/oval-plise-perde/\">oval plise perde</a> devreye girer. Çatı yüzeyine yatık bir düzlemde duran cam için <a href=\"/egimli-plise-perde/\">eğimli plise perde</a> uygundur. Dört köşeli, dik açılı camlarda <a href=\"/yatay-plise-perde/\">yatay plise perde</a> yeterlidir. Yamuk ya da beşgen formlar ayrı değerlendirilir. En güvenli yol, şeklini üreticiyle baştan netleştirmektir. Bütün seçenekler <a href=\"/plise-perde-sistemleri/\">sistemler sayfasında</a> yan yana durur. Karar verirken önce şekle, sonra erişime bakın.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantajları"
+     "level": 2,
+     "text": "Üçgen Sistem Size Uygun mu"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Milimetrik form uyumu:</strong> Üçgenin her açısı ölçülerek kalıplanır; boşluk kalmaz.",
-      "<strong>Mimari koruma:</strong> Özel form pencerelerin mimari karakteri standart perdeyle bozulmaz.",
-      "<strong>Işık yönetimi:</strong> Çatı katı ve galeri boşluklarında gündüz ışığından feragat etmeden gizlilik sağlar."
+      "Camınızın üç kenarı da düz mü?",
+      "Cam, zeminden uzakta ya da elin ulaşmadığı yerde mi duruyor?",
+      "Cephedeki üçgen çizginin perdeyle bozulmamasını mı istiyorsunuz?",
+      "Perdenin her gün açılması gerekmiyor mu, yani sabit uygulama işinize yarar mı?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İdeal Kullanım Alanları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Çatı katı ve tavan arası pencereler",
-      "Villa ve ev alınlık (gable) camları",
-      "Asma kat galeri pencereleri",
-      "Mimari üçgen form camlar",
-      "Ahşap çatı strüktür camları"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montaj Bilgisi"
     },
     {
      "type": "paragraph",
-     "text": "<p>Üçgen pencerelerde açı ve kenar ölçülerinin hassas alınması gerekir; keşif formumuzdaki şablonla veya ekibimizin yerinde ölçümüyle üretim ölçüsü çıkarılır.</p>"
+     "text": "<p>Sınıf seçimini odanın kullanımı belirler. Bu odalar çoğunlukla gün boyu aydınlıktır, bu da seçimi etkiler. Tül gün ışığını yumuşatır, yarı karartma görüşü kapatır. Tam karartmada ise kenarlardan hafif ışık sızabilir; yüksekte bu etki geceleri belirginleşir. Bu yüzden sınıf, odanın amacına göre seçilir. Doku ve rengi karşılaştırmak için <a href=\"/kumas-numuneleri/\">kumaş numunelerinden</a> örnek alın. <u>Gün ışığında bakmak</u> en sağlıklı karşılaştırmayı verir. Kenar uzunlukları ve ölçü ayrıntıları için <a href=\"/olcu-rehberi/\">ölçü rehberi</a> hazırdır. Ton kararı numuneyle netleşir; ışık kararı ise konumla. Çoğu zaman ikisi birlikte düşünülür.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Üçgen plise perde açılıp kapanır mı?",
+     "answer": "İki düzen vardır: sabit uygulama ya da hareketli yapı. Hareketli düzende kumaş kordon veya kılavuz profille yönlendirilir. Yüksekteki camlarda sabit uygulama çoğunlukla işi kolaylaştırır."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "question": "Üçgen plise perde hazır dikdörtgen perdeden kesilir mi?",
+     "answer": "Hayır. Her üçgenin kenar uzunlukları farklıdır; kumaş cama göre baştan ölçülür. Dikdörtgen bir perdeyi kesmek, katların eğik kenarla uyumunu bozar."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Üçgen pencere perdesi açılıp kapanır mı?",
-       "answer": "<p>Üçgenin formuna bağlıdır. Eşkenar ve geniş açılı üçgenlerde alt kenardan toplanan hareketli sistem yapılabilir; dar açılı (daralan) üçgenlerde ise sabit form paneli önerilir.</p>"
-      },
-      {
-       "question": "Ölçüyü kendim alabilir miyim?",
-       "answer": "<p>Üç kenar uzunluğu ve iki açı bilgisi yeterlidir. Keşif formumuzdaki şemayı izleyerek alabilirsiniz; emin olamazsanız ücretsiz yerinde ölçü hizmetimiz var.</p>"
-      },
-      {
-       "question": "Üçgen plise perde fiyatı standart olandan farklı mı?",
-       "answer": "<p>Evet, form üretim özel kalıplama gerektirdiği için standart dikdörtgen perdeden farklı fiyatlanır. Net fiyat için ölçülerinizi iletmeniz yeterli.</p>"
-      },
-      {
-       "question": "Karartma kumaşı üçgen formda kullanılır mı?",
-       "answer": "<p>Evet, üçgen panellerde de karartma ve yarı geçirgen kumaş seçeneklerimiz kullanılabilir.</p>"
-      }
-     ]
+     "question": "Üçgen sistem hangi camlarda kullanılır?",
+     "answer": "Alınlık camları, çatı katı pencereleri, galeri boşlukları ve mimari amaçla çizilmiş üçgen açıklıklar bu sistemin alanıdır. Üç kenarı da düz olan camlar için uygundur."
+    },
+    {
+     "question": "Eğimli çatı camı için üçgen sistem uygun mu?",
+     "answer": "Eğimli düzlemde duran pencereler için eğimli plise perde sistemi daha doğrudur. Üçgen sistem, camın biçimi üçgen olduğunda seçilir; çatının eğimi tek başına ölçüt sayılmaz."
     }
    ]
   },
   "en": {
-   "title": "Triangular Pleated Blind",
+   "title": "Triangular Pleated Blind System",
    "slug": "triangular-pleated-blind",
-   "summary": "Special form production for triangular and transom windows. Seamless fit in attic floors and architectural glass.",
-   "meta_title": "Triangular Pleated Blind | Attic Windows",
-   "meta_description": "Triangular Pleated Blind: special shape moulded to the angle for attic and gable windows. Movable or fixed panel options, made to your measurements.",
+   "summary": "This pleated system is cut to the edges of a triangular window and can be fixed or movable. Read here how it works and where it reaches its limits.",
+   "meta_title": "Triangular Pleated Blind System | Gable Windows",
+   "meta_description": "Triangular Pleated Blind System: a blind cut to measure for triangular windows such as gable and attic glass. How it works, its strengths and limits.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The Triangular Pleated Blind System cuts the pleated fabric to follow the outline of a triangular window. A ready-made rectangular blind either leaves a gap or overhangs on a triangular window. Here the fabric is measured from the start according to the lengths of the triangle, and the pleats follow the slanted side. Gable wall windows, the pointed section of an attic and triangular openings drawn for architectural reasons are the domain of this system. In the end, the blind does not disturb the line of the surface: <strong>it makes the triangular shape visible rather than hiding it</strong>. The pleats stay horizontal, and each one gets shorter toward the top. That way the pointed tip also stays covered, neat and balanced.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Key Features"
+     "text": "A Layout That Follows the Slanted Edge"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a rectangular shape, the pleats gather along a straight line. In a triangle, the top edge is slanted, and the width of the blind narrows toward the peak. The cut takes this narrowing into account from the start. Manufacturers offer both fixed and movable layouts for triangular windows. In the movable layout, the blind is guided by thin cords at the sides or by a guide profile at the bottom. For right triangles, a free-hanging design that fans the pleats open is also used. This design is held only at the top, and the bottom end is left free. <em>Which layout to choose</em> depends on the shape and how reachable the glass is; on a window you cannot reach, a fixed installation makes the job easier.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Distinctive Features of the Triangular System"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Moulding to Angle: Individual production by measuring all angles and edges of the triangle.",
-      "Movable or Fixed: Movable system gathering on the angled edge or fixed form panel.",
-      "Architectural Harmony: Seamless appearance preserving the design character of the form window.",
-      "Light & Privacy Balance: Fabric options that filter daylight while closing the interior to the outside."
+      "Cut to the shape: the outline of the blind is set separately from the three lengths.",
+      "No gaps: the openings a rectangular blind leaves at the corners do not appear.",
+      "Fixed or movable layout: one of the two is chosen according to how reachable the glass is.",
+      "Fits the architecture: the surface accompanies the triangular line of the facade without disturbing it.",
+      "Light level: sheer, light filtering and blackout fabrics can all be made."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "What Is the Triangular Pleated Blind System?"
+     "text": "Which Windows It Is Used On"
     },
     {
      "type": "paragraph",
-     "text": "<p>The triangular pleated blind is a pleated system specially produced for attic transoms, clerestory windows and architectural triangular glass. It is individually moulded according to the window's angles and edge measurements; it is not ready-made, it is entirely project-specific production.</p>"
+     "text": "<p>Triangular windows are mostly found on walls that carry the slope of the roof. The gable window comes first among them. They also appear in gallery spaces and on upper floors. Because they are far from the floor, ease of use becomes a separate criterion in these places. Height also raises the question of privacy. Blocking the view from outside is not the only job of a blind; how much it blocks depends on the transparency of the fabric. The table shows three common situations and what to check in each. Whichever one your window resembles, you can read from that row what the system offers you. For mixed shapes, the manufacturer makes a separate assessment.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Space / window",
+      "What this system does",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "Gable window",
+       "Covers the triangular shape of the wall right up to the edge",
+       "If the glass is high, choose a fixed or movable layout beforehand"
+      ],
+      [
+       "Attic window",
+       "Filters daylight and provides privacy on high glass",
+       "Do not confuse it with a roof window set on a sloped plane"
+      ],
+      [
+       "Gallery and mezzanine glass",
+       "Covers a large triangular surface in one piece",
+       "The larger the area, the easier a fixed installation is to manage"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "How Does It Work?"
+     "level": 2,
+     "text": "Limits and Neighboring Systems"
     },
     {
      "type": "paragraph",
-     "text": "<p>There are two types of solutions in triangular forms: the <strong>movable triangle</strong> where the fabric moves partially only from the bottom edge and the completely fixed <strong>form fabric</strong> panels. Which type is suitable is determined according to the triangle's angle and your expectation of using the blind. In the movable system on an angled top edge, the fabric gathers along the guide rail that follows the angle.</p>"
+     "text": "<p>The system is designed for windows with three straight sides. The ratio between the narrow peak and the wide base affects how the pleats look. For arched or curved windows, the <a href=\"/en/round-pleated-blind/\">round pleated blind</a> or the <a href=\"/en/oval-pleated-blind/\">oval pleated blind</a> comes into play. For glass that lies on a plane tilted against the roof surface, the <a href=\"/en/sloped-pleated-blind/\">sloped pleated blind</a> is the right one. For square-cornered windows with right angles, the <a href=\"/en/horizontal-pleated-blind/\">horizontal pleated blind</a> is enough. Trapezoid or pentagon shapes are assessed separately. The safest way is to clarify the shape with the manufacturer from the start. All the options sit side by side on the <a href=\"/en/systems/\">systems page</a>. When deciding, look first at the shape and then at the reach.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Advantages"
+     "level": 2,
+     "text": "Is the Triangular System Right for You?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Millimetric form fit:</strong> Every angle of the triangle is measured and moulded; no gap remains.",
-      "<strong>Architectural preservation:</strong> The architectural character of special-form windows is not spoiled by standard blinds.",
-      "<strong>Light management:</strong> Provides privacy in attic and gallery spaces without giving up daytime light."
+      "Are all three sides of your window straight?",
+      "Is the glass far from the floor or out of reach?",
+      "Do you want the triangular line of the facade to stay undisturbed by the blind?",
+      "Does the blind not need to open every day, that is, would a fixed installation work for you?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideal Use Areas"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Attic and loft windows",
-      "Villa and house gable glazing",
-      "Mezzanine gallery windows",
-      "Architectural triangular glazing",
-      "Wooden roof structure glazing"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Installation Information"
     },
     {
      "type": "paragraph",
-     "text": "<p>For triangular windows the angle and edge measurements must be taken precisely; the production measurement is obtained with the template in our survey form or with our team's on-site measurement.</p>"
+     "text": "<p>The use of the room decides the light level. These rooms are mostly bright all day, and that affects the choice. A sheer fabric softens the daylight, and light filtering closes the view. With blackout, a little light can leak in around the edges; up high, this effect becomes more noticeable at night. That is why the level is chosen according to the purpose of the room. To compare texture and color, take a sample from the <a href=\"/en/fabric-samples/\">fabric samples</a>. <u>Looking in daylight</u> gives the most reliable comparison. For edge lengths and measuring details, the <a href=\"/en/measuring-guide/\">measuring guide</a> is ready. The sample settles the choice of tone, while the position settles the question of light. Most of the time, the two are considered together.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Does a triangular pleated blind open and close?",
+     "answer": "There are two layouts: a fixed installation or a movable design. In the movable layout, the fabric is guided by a cord or a guide profile. On high windows, a fixed installation usually makes the job easier."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Frequently Asked Questions"
+     "question": "Is a triangular pleated blind cut from a ready-made rectangular blind?",
+     "answer": "No. Every triangle has different side lengths, so the fabric is measured to the window from the start. Cutting down a rectangular blind would spoil how the pleats match the slanted edge."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Does a triangular window blind open and close?",
-       "answer": "<p>It depends on the triangle's form. Movable systems that gather from the bottom edge can be made on equilateral and wide-angled triangles; on narrow-angled (tapering) triangles a fixed form panel is recommended.</p>"
-      },
-      {
-       "question": "Can I take the measurement myself?",
-       "answer": "<p>The three edge lengths and two angle information is sufficient. You can take them by following the scheme in our survey form; if you are not sure, we have a free on-site measurement service.</p>"
-      },
-      {
-       "question": "Is the triangular pleated blind price different from standard?",
-       "answer": "<p>Yes, since form production requires special moulding, it is priced differently from standard rectangular blinds. It is enough to send us your measurements for a clear price.</p>"
-      },
-      {
-       "question": "Is blackout fabric used on triangular form?",
-       "answer": "<p>Yes, our blackout and semi-transparent fabric options can also be used on triangular panels.</p>"
-      }
-     ]
+     "question": "Which windows is the triangular system used on?",
+     "answer": "Gable windows, attic windows, gallery spaces and triangular openings drawn for architectural reasons are the domain of this system. It suits windows whose three sides are all straight."
+    },
+    {
+     "question": "Is the triangular system suitable for a sloped roof window?",
+     "answer": "For windows that sit on a sloped plane, the sloped pleated blind system is the better choice. The triangular system is chosen when the shape of the glass is a triangle; the slope of the roof alone is not a criterion."
     }
    ]
   },
   "de": {
-   "title": "Dreiecksplissee",
+   "title": "Dreiecksplissee-System",
    "slug": "dreiecksplissee",
-   "summary": "Spezialformproduktion für dreieckige und Oberlichtfenster. Nahtlose Passform in Dachgeschossen und architektonischen Verglasungen.",
-   "meta_title": "Dreiecksplissee | Dachgeschoss und Giebel",
-   "meta_description": "Dreiecksplissee: Spezialformfertigung nach Winkel für Dachgeschoss- und Giebelfenster. Mit beweglichen oder festen Panelen, als Maßanfertigung für Sie.",
+   "summary": "Dieses Plissee-System wird passend zu den Kanten einer dreieckigen Scheibe zugeschnitten und lässt sich fest oder beweglich ausführen. Lesen Sie hier, wie es funktioniert und wo seine Grenzen liegen.",
+   "meta_title": "Dreiecksplissee-System | Giebelfenster",
+   "meta_description": "Dreiecksplissee-System: Nach Maß geschnitten für dreieckige Scheiben wie Giebelfenster und Dachgeschoss. Funktionsweise, Stärken und Schwächen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Das Dreiecksplissee-System schneidet das gefaltete Gewebe nach der Außenkontur einer dreieckigen Scheibe zu. Ein fertiges rechteckiges Plissee lässt an einer dreieckigen Scheibe entweder Lücken oder steht über. Hier wird der Behang von Anfang an nach den Längen des Dreiecks gemessen, und die Falten folgen der schrägen Seite. Das Fenster in der Giebelwand, der spitze Teil des Dachgeschosses und aus architektonischen Gründen gezeichnete dreieckige Öffnungen sind das Einsatzgebiet. So stört das Plissee die Linie der Fläche nicht, <strong>es macht die Dreiecksform sichtbar und versteckt sie nicht</strong>. Die Falten bleiben waagerecht und werden zur oberen Spitze hin jeweils kürzer. So steht auch die Spitze geschlossen, ordentlich und ausgewogen.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Hauptmerkmale"
+     "text": "Der Aufbau für die schräge Kante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Rechteck sammeln sich die Falten an einer geraden Linie. Im Dreieck ist die obere Kante schräg, die Breite des Plissees nimmt zur Spitze hin ab. Der Zuschnitt berücksichtigt diese Verjüngung von Anfang an. Für dreieckige Scheiben bieten Hersteller sowohl feste als auch bewegliche Ausführungen an. Bei der beweglichen Ausführung wird das Plissee über dünne Schnüre an den Seiten oder über ein Führungsprofil am unteren Teil gelenkt. Bei rechtwinkligen Dreiecken wird auch ein frei hängender Aufbau verwendet, der die Falten wie einen Fächer öffnet. Er wird nur oben gehalten, das untere Ende bleibt frei. <em>Welche Ausführung gewählt wird</em>, hängt von der Form und von der Erreichbarkeit ab; bei einer unzugänglichen Scheibe erleichtert die feste Ausführung die Arbeit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Die Merkmale des Dreieckssystems"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Formung nach Winkel: Individuelle Fertigung durch Vermessen aller Winkel und Kanten des Dreiecks.",
-      "Beweglich oder Fest: Bewegliches System, das sich an der geneigten Kante sammelt, oder festes Formpaneel.",
-      "Architektonische Harmonie: Nahtloses Erscheinungsbild, das den Designcharakter des Formfensters bewahrt.",
-      "Licht- & Privatheitsbalance: Stoffoptionen, die Tageslicht filtern und den Innenraum nach außen abschirmen."
+      "Zuschnitt nach Form: Die Linie des Behangs wird nach den drei Längen einzeln bestimmt.",
+      "Lückenlose Abdeckung: Die Spalten, die ein rechteckiges Plissee in den Ecken lässt, entstehen nicht.",
+      "Feste oder bewegliche Ausführung: Je nach Erreichbarkeit der Scheibe wählen Sie einen von zwei Wegen.",
+      "Passend zur Architektur: Die Fläche begleitet die Dreieckslinie der Fassade, ohne sie zu stören.",
+      "Lichtklasse: Lichtdurchlässige, halbverdunkelnde und vollständig verdunkelnde Stoffe sind alle möglich."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Was ist das Dreieck-Plissee-System?"
+     "text": "Für welche Scheiben es verwendet wird"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das Dreieck-Plissee ist ein speziell für Dachgeschoss-Oberlichter, Fensterbänder und architektonische Dreieckverglasungen gefertigtes Plissee-System. Es wird individuell nach den Winkeln und Kantenmaßen des Fensters geformt; es ist keine Standardgröße, sondern eine vollständig projektspezifische Fertigung.</p>"
+     "text": "<p>Dreieckige Scheiben finden sich meist in Wänden, die die Dachneigung tragen. Das Giebelfenster steht an erster Stelle. Man trifft sie auch bei Galerieräumen und in oberen Etagen. Da sie weit vom Boden entfernt sind, wird die Bedienbarkeit hier zu einem eigenen Kriterium. Die Höhe wirft auch die Frage der Privatsphäre auf. Den Blick von außen zu unterbinden ist nicht die einzige Aufgabe des Plissees; wie stark es ihn unterbindet, bestimmt die Lichtdurchlässigkeit des Behangs. Die Tabelle zeigt drei häufige Fälle und den jeweils zu beachtenden Punkt. Welcher Zeile Ihre Scheibe ähnelt, dort lesen Sie ab, was das System Ihnen bietet. Bei gemischten Formen nimmt der Hersteller eine eigene Beurteilung vor.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bereich / Fenster",
+      "Was dieses System leistet",
+      "Worauf zu achten ist"
+     ],
+     "rows": [
+      [
+       "Giebelfenster",
+       "Deckt die Dreiecksform der Wand bis zur Kante ab",
+       "Bei hoch liegender Scheibe sollte vorab die feste oder bewegliche Ausführung gewählt werden"
+      ],
+      [
+       "Dachgeschossfenster",
+       "Filtert das Tageslicht und sorgt bei hohen Scheiben für Privatsphäre",
+       "Nicht mit einem Dachfenster in geneigter Ebene verwechseln"
+      ],
+      [
+       "Galerie- und Zwischengeschossscheibe",
+       "Bedeckt die große Dreiecksfläche in einem Stück",
+       "Je größer die Fläche, desto leichter lässt sich die feste Ausführung handhaben"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Wie funktioniert es?"
+     "level": 2,
+     "text": "Grenzen und Nachbarsysteme"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bei Dreieckformen gibt es zwei Lösungsarten: das <strong>bewegliche Dreieck</strong>, bei dem sich der Stoff nur von der unteren Kante teilweise bewegt, und die vollständig feste <strong>Formstoff</strong>-Paneele. Welche Art geeignet ist, wird je nach Winkel des Dreiecks und Ihrer Erwartung an die Plissee-Nutzung festgelegt. Beim beweglichen System an der geneigten Oberkante sammelt sich der Stoff entlang der winkelfolgenden Führungsschiene.</p>"
+     "text": "<p>Das System ist für Scheiben mit drei geraden Seiten ausgelegt. Das Verhältnis zwischen schmaler Spitze und breiter Basis beeinflusst die Optik der Falten. Bei bogenförmigen oder gekrümmten Scheiben kommen das <a href=\"/de/rundplissee/\">Rundplissee</a> oder das <a href=\"/de/ovalplissee/\">Ovalplissee</a> zum Einsatz. Für eine Scheibe, die in einer geneigten Ebene der Dachfläche liegt, eignet sich das <a href=\"/de/schraegplissee/\">Schrägplissee</a>. Bei viereckigen, rechtwinkligen Scheiben genügt das <a href=\"/de/horizontales-plissee/\">horizontale Plissee</a>. Trapez- oder Fünfeckformen werden gesondert beurteilt. Am sichersten ist es, die Form vorab mit dem Hersteller zu klären. Alle Optionen stehen auf der <a href=\"/de/plissees-systeme/\">Seite der Systeme</a> nebeneinander. Achten Sie bei der Entscheidung zuerst auf die Form, dann auf die Erreichbarkeit.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Vorteile"
+     "level": 2,
+     "text": "Passt das Dreieckssystem zu Ihnen?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Millimetergenaue Formpassung:</strong> Jeder Winkel des Dreiecks wird gemessen und geformt; es bleibt keine Lücke.",
-      "<strong>Architektonische Bewahrung:</strong> Der architektonische Charakter von Sonderformfenstern wird durch Standardplissees nicht gestört.",
-      "<strong>Lichtmanagement:</strong> Bietet Privatsphäre in Dachgeschoss- und Galerieräumen, ohne auf Tageslicht zu verzichten."
+      "Sind alle drei Kanten Ihrer Scheibe gerade?",
+      "Liegt die Scheibe weit vom Boden entfernt oder außer Reichweite?",
+      "Möchten Sie, dass die Dreieckslinie an der Fassade nicht durch das Plissee gestört wird?",
+      "Muss das Plissee nicht täglich geöffnet werden, kommt Ihnen also eine feste Ausführung gelegen?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale Einsatzbereiche"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Dachgeschoss- und Dachbodenfenster",
-      "Giebelverglasungen an Villen und Häusern",
-      "Galeriefenster über Zwischengeschossen",
-      "Dreieckige Architekturverglasungen",
-      "Glasflächen in Holz-Dachstühlen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montageinformationen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bei Dreiecksfenstern müssen Winkel und Kantenmaße präzise abgenommen werden; das Fertigungsmaß ergibt sich über die Schablone in unserem Aufmaßformular oder die Vor-Ort-Vermessung unseres Teams.</p>"
+     "text": "<p>Die Wahl der Klasse bestimmt die Nutzung des Raums. Diese Räume sind meist den ganzen Tag hell, was die Auswahl beeinflusst. Lichtdurchlässiger Stoff mildert das Tageslicht, halbverdunkelnd nimmt die Sicht. Bei vollständiger Verdunklung kann an den Rändern leicht Licht eindringen; in der Höhe wird dieser Effekt nachts deutlicher. Deshalb richtet sich die Klasse nach dem Zweck des Raums. Um Gewebe und Farbe zu vergleichen, fordern Sie Muster aus den <a href=\"/de/stoffmuster/\">Stoffmustern</a> an. <u>Bei Tageslicht anzusehen</u> ergibt den zuverlässigsten Vergleich. Für Kantenlängen und Maßdetails steht die <a href=\"/de/messanleitung/\">Messanleitung</a> bereit. Der Farbton wird am Muster klar, die Lichtfrage an der Lage. Meist denkt man beides zusammen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Lässt sich das Dreiecksplissee öffnen und schließen?",
+     "answer": "Es gibt zwei Ausführungen: fest oder beweglich. Bei der beweglichen wird das Gewebe über Schnur oder Führungsprofil gelenkt. An hohen Scheiben erleichtert die feste Ausführung meist die Arbeit."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Häufig gestellte Fragen"
+     "question": "Wird das Dreiecksplissee aus einem fertigen rechteckigen Plissee zugeschnitten?",
+     "answer": "Nein. Jedes Dreieck hat andere Kantenlängen; das Gewebe wird von Anfang an passend zur Scheibe gemessen. Ein rechteckiges Plissee zuzuschneiden würde die Falten nicht mehr mit der schrägen Kante in Einklang bringen."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Öffnet und schließt sich ein Dreiecksfenster-Plissee?",
-       "answer": "<p>Es hängt von der Form des Dreiecks ab. Bei gleichseitigen und weitwinkligen Dreiecken kann ein von der Unterkante sammelndes Bewegungssystem gefertigt werden; bei spitzwinkligen (sich verjüngenden) Dreiecken wird ein festes Formpaneel empfohlen.</p>"
-      },
-      {
-       "question": "Kann ich das Maß selbst abnehmen?",
-       "answer": "<p>Die drei Kantenlängen und zwei Winkelangaben genügen. Sie können sie nach dem Schema in unserem Angebotformular abnehmen; bei Unsicherheit bieten wir einen kostenlosen Vor-Ort-Messservice.</p>"
-      },
-      {
-       "question": "Unterscheidet sich der Preis des Dreieckplissees vom Standard?",
-       "answer": "<p>Ja, da die Formfertigung eine spezielle Formgebung erfordert, wird sie anders bepreist als Standardrechteckplissees. Für einen klaren Preis genügt es, uns Ihre Maße zu senden.</p>"
-      },
-      {
-       "question": "Wird Blackout-Stoff auf Dreieckform verwendet?",
-       "answer": "<p>Ja, unsere Blackout- und halbtransparenten Stoffoptionen können auch auf Dreieckpaneelen verwendet werden.</p>"
-      }
-     ]
+     "question": "An welchen Scheiben wird das Dreieckssystem verwendet?",
+     "answer": "Giebelfenster, Dachgeschossfenster, Galerieräume und aus architektonischen Gründen gezeichnete dreieckige Öffnungen sind sein Einsatzgebiet. Es eignet sich für Scheiben, deren drei Kanten alle gerade sind."
+    },
+    {
+     "question": "Ist das Dreieckssystem für ein geneigtes Dachfenster geeignet?",
+     "answer": "Für Fenster in einer geneigten Ebene ist das Schrägplissee-System richtiger. Das Dreieckssystem wird gewählt, wenn die Form der Scheibe dreieckig ist; die Dachneigung allein ist kein Kriterium."
     }
    ]
   },
   "nl": {
-   "title": "Driehoekplisségordijn",
+   "title": "Driehoekig plisségordijnsysteem",
    "slug": "driehoekplissegordijn",
-   "summary": "Speciale vormproductie voor driehoekige en bovenlichtramen. Naadloze pasvorm in zolders en architectonische beglazing.",
-   "meta_title": "Driehoekplisségordijn | Zolder- en gevelramen",
-   "meta_description": "Driehoekplisségordijn: speciale vorm op maat van de hoek voor zolder- en gevelramen. Beweegbare of vaste panelen, geheel als maatwerk voor u gemaakt.",
+   "summary": "Een plisségordijnsysteem dat naar de zijden van driehoekig glas wordt gesneden, vast of beweegbaar. Lees op deze pagina hoe het werkt en waar de grenzen liggen.",
+   "meta_title": "Driehoekig plisségordijnsysteem | Puntgevelramen",
+   "meta_description": "Driehoekig plisségordijnsysteem: op maat gesneden voor driehoekig glas, zoals puntgevels en zolderramen. Werking, sterke en zwakke punten op deze pagina.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Het driehoekige plisségordijnsysteem snijdt de gevouwen stof naar de buitenlijn van driehoekig glas. Een kant-en-klaar rechthoekig gordijn laat in een driehoekig raam een gat of steekt eroverheen. Hier wordt het doek vooraf naar de lengtes van de driehoek gemeten en volgen de vouwen de schuine zijde. Glas in een puntgevel, de spitse top van een zolder en driehoekige openingen die om architectonische redenen zijn getekend, vormen het terrein van dit systeem. Het gordijn verstoort de lijn van het vlak niet en <strong>laat de driehoekige vorm zien in plaats van die te verbergen</strong>. De vouwen blijven horizontaal en worden naar de top toe steeds korter. Zo blijft ook de spitse punt gesloten, netjes en evenwichtig.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Belangrijkste kenmerken"
+     "text": "Een opbouw die bij de schuine zijde past"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In een rechthoek verzamelen de vouwen zich op een rechte lijn. In een driehoek is de bovenrand schuin en wordt het gordijn naar de top toe smaller. De snede houdt van meet af aan rekening met die versmalling. Fabrikanten bieden voor driehoekig glas zowel vaste als beweegbare opbouw aan. Bij de beweegbare opbouw wordt het doek met dunne koorden langs de zijkanten of met een geleideprofiel onderaan geleid. Bij rechthoekige driehoeken wordt ook een vrijhangende opbouw gebruikt, waarbij de vouwen als een waaier uitwaaieren. Die opbouw hecht alleen bovenaan en het onderste uiteinde blijft vrij. <em>Welke opbouw u kiest</em> hangt af van de vorm en van de bereikbaarheid; bij glas dat u niet kunt bereiken, maakt een vaste uitvoering het werk gemakkelijker.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "De kenmerken van het driehoekige systeem"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Vorming naar hoek: Individuele productie door alle hoeken en randen van de driehoek te meten.",
-      "Bewegend of Vast: Bewegend systeem dat op de schuine rand verzamelt of vast vormpaneel.",
-      "Architectonische harmonie: Naadloze uitstraling die het ontwerpmatige karakter van het vormraam bewaart.",
-      "Licht- & privacybalans: Stofopties die daglicht filteren en de binnenruimte naar buiten afsluiten."
+      "Gesneden naar de vorm: de lijn van het doek wordt afzonderlijk bepaald naar de drie lengtes.",
+      "Dekking zonder gaten: de spleten die een rechthoekig gordijn in de hoeken laat, ontstaan niet.",
+      "Vaste of beweegbare opbouw: afhankelijk van de bereikbaarheid van het glas kiest u een van beide.",
+      "Bij de architectuur passend: het gordijn volgt de driehoekige lijn van de gevel zonder die te verstoren.",
+      "Lichtklasse: lichtdoorlatende, halfverduisterende en volledig verduisterende stoffen zijn alle drie mogelijk."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wat is het driehoek-plissé-systeem?"
+     "text": "Bij welk glas wordt het gebruikt"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het driehoek-plissé is een speciaal voor zolder-Oberlichter, raamstroken en architectonische driehoekverglasungen geproduceerd plissé-systeem. Het wordt individueel naar de hoeken en randmaten van het raam gevormd; het is geen standaardmaat maar een volledig projectspecifieke productie.</p>"
+     "text": "<p>Driehoekig glas ziet u meestal in muren die de helling van het dak volgen. Het puntgevelraam staat daarbij vooraan. Ook bij galerijen en op bovenverdiepingen komt het voor. Omdat het ver van de vloer zit, is gebruiksgemak op deze plekken een aparte maatstaf. De hoogte roept ook de vraag naar privacy op. Inkijk tegengaan is niet het enige doel van een gordijn; hoeveel inkijk het tegenhoudt, hangt af van de doorlaatbaarheid van het doek. De tabel toont drie vaak voorkomende situaties en waar u in elk geval op let. Lijkt uw raam op een van deze rijen, dan leest u daar wat het systeem u biedt. Bij gemengde vormen beoordeelt de fabrikant het apart.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ruimte / raam",
+      "Wat dit systeem doet",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Puntgevelraam",
+       "Bedekt de driehoekige vorm van de muur tot aan de rand",
+       "Zit het glas hoog, kies dan vooraf een vaste of beweegbare opbouw"
+      ],
+      [
+       "Zolderraam",
+       "Filtert het daglicht en geeft privacy bij hoog glas",
+       "Niet te verwarren met een dakraam in een hellend dakvlak"
+      ],
+      [
+       "Glas van galerij en tussenverdieping",
+       "Bedekt het grote driehoekige vlak in één stuk",
+       "Naarmate het oppervlak groter is, is een vaste uitvoering gemakkelijker te beheren"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Hoe werkt het?"
+     "level": 2,
+     "text": "Grenzen en naburige systemen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bij driehoekvormen zijn er twee oplossingen: de <strong>bewegende driehoek</strong> waarbij de stof zich alleen vanaf de onderrand gedeeltelijk beweegt, en de volledig vaste <strong>vormstof</strong>-panelen. Welke soort geschikt is, wordt bepaald door de hoek van de driehoek en uw verwachting van het gebruik van het gordijn. Bij het bewegende systeem op de schuine bovenrand verzamelt de stof zich langs de hoekvolgende geleiderail.</p>"
+     "text": "<p>Het systeem is ontworpen voor glas met drie rechte zijden. De verhouding tussen de smalle top en de brede basis beïnvloedt hoe de vouwen eruitzien. Bij gebogen of boogvormig glas komt het <a href='/nl/rondplissegordijn/'>ronde plisségordijn</a> of het <a href='/nl/ovaalplissegordijn/'>ovale plisségordijn</a> in beeld. Voor glas dat in een vlak schuin in het dak ligt, past het <a href='/nl/schuinplissegordijn/'>schuine plisségordijn</a>. Bij vierhoekig glas met rechte hoeken volstaat het <a href='/nl/horizontaal-plissegordijn/'>horizontale plisségordijn</a>. Trapeziums of vijfhoeken worden apart beoordeeld. De veiligste weg is de vorm vooraf met de fabrikant te bespreken. Alle opties staan naast elkaar op de <a href='/nl/plisse-systemen/'>pagina met systemen</a>. Kijk bij uw keuze eerst naar de vorm en dan naar de bereikbaarheid.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Voordelen"
+     "level": 2,
+     "text": "Past het driehoekige systeem bij u?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Millimeternauwkeurige vormpassing:</strong> Elke hoek van de driehoek wordt gemeten en gevormd; er blijft geen spleet over.",
-      "<strong>Architectonische bewaring:</strong> Het architectonische karakter van speciale-vorm-ramen wordt door standaardplissés niet verstoord.",
-      "<strong>Lichtbeheer:</strong> Biedt privacy in zolder- en galerijruimtes zonder op daglicht te verzichten."
+      "Zijn alle drie de zijden van uw raam recht?",
+      "Zit het glas ver van de vloer of buiten het bereik van uw hand?",
+      "Wilt u dat de driehoekige lijn van de gevel door het gordijn niet wordt verstoord?",
+      "Hoeft het gordijn niet elke dag open, zodat een vaste uitvoering u van pas komt?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale gebruiksgebieden"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Zolder- en dakkapelraam",
-      "Gable-beglazing van villa's en huizen",
-      "Galerijramen boven mezzanines",
-      "Driehoekige architectonische beglazing",
-      "Glasvlakken in houten dakconstructies"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montage-informatie"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bij driehoekige ramen moeten hoek en kantmaten nauwkeurig worden afgenomen; het productiemaat volgt uit de sjabloon in ons inmeetformulier of de inmeetbeurt van ons team ter plaatse.</p>"
+     "text": "<p>De keuze van de klasse hangt af van het gebruik van de kamer. Deze kamers zijn meestal de hele dag licht, en dat beïnvloedt de keuze. Een lichtdoorlatende stof maakt het daglicht zachter, halfverduisterend sluit het zicht af. Bij volledige verduistering kan er langs de randen een beetje licht doorkomen; op grote hoogte wordt dat effect 's nachts duidelijker. Kies de klasse daarom naar het doel van de kamer. Neem om structuur en kleur te vergelijken een staal uit de <a href='/nl/stofstalen/'>stofstalen</a>. <u>Kijken bij daglicht</u> geeft de betrouwbaarste vergelijking. Voor de lengtes van de zijden en andere meetdetails staat de <a href='/nl/meetgids/'>meetgids</a> klaar. De tint wordt met het staal duidelijk, de lichtkeuze met de ligging. Meestal bekijkt u beide samen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kan een driehoekig plisségordijn open en dicht?",
+     "answer": "Er zijn twee opbouwen: een vaste uitvoering of een beweegbare. Bij de beweegbare opbouw wordt de stof met koorden of een geleideprofiel gestuurd. Bij hoog glas maakt een vaste uitvoering het werk meestal gemakkelijker."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Veelgestelde vragen"
+     "question": "Wordt een driehoekig plisségordijn uit een kant-en-klaar rechthoekig gordijn gesneden?",
+     "answer": "Nee. Elke driehoek heeft andere zijden; de stof wordt vooraf naar het glas gemeten. Een rechthoekig gordijn bijsnijden verstoort de aansluiting van de vouwen op de schuine zijde."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Opent en sluit een driehoekraam-plissé zich?",
-       "answer": "<p>Het hangt af van de vorm van de driehoek. Bij gelijkzijdige en wijthoekige driehoeken kan een vanaf de onderrand verzamelend bewegingssysteem worden gemaakt; bij spitswinkelige (uitlopend) driehoeken wordt een vast vormpaneel aanbevolen.</p>"
-      },
-      {
-       "question": "Kan ik de maat zelf nemen?",
-       "answer": "<p>De drie randlengtes en twee hoekgegevens volstaan. U kunt ze nemen volgens het schema in ons offerteformulier; bij onzekerheid bieden we een gratis inmeetservice ter plaatse.</p>"
-      },
-      {
-       "question": "Is de prijs van het driehoekplissé anders dan de standaard?",
-       "answer": "<p>Ja, omdat de vormproductie een speciale vormgeving vereist, wordt deze anders geprijsd dan standaard rechthoekige plissés. Voor een duidelijke prijs volstaat het om ons uw maten te sturen.</p>"
-      },
-      {
-       "question": "Wordt blackout-stof op driehoekvorm gebruikt?",
-       "answer": "<p>Ja, onze blackout- en halfdoorschijnende stofopties kunnen ook op driehoekpanelen worden gebruikt.</p>"
-      }
-     ]
+     "question": "Bij welk glas wordt het driehoekige systeem gebruikt?",
+     "answer": "Puntgevelramen, zolderramen, galerijopeningen en driehoekige openingen die om architectonische redenen zijn getekend, vormen het terrein van dit systeem. Het is geschikt voor glas waarvan alle drie de zijden recht zijn."
+    },
+    {
+     "question": "Is het driehoekige systeem geschikt voor een hellend dakraam?",
+     "answer": "Voor ramen in een hellend vlak is het schuine plisségordijnsysteem juister. Het driehoekige systeem kiest u wanneer het glas zelf driehoekig is; de helling van het dak is op zichzelf geen maatstaf."
     }
    ]
   },
   "fr": {
-   "title": "Store plissé triangulaire",
+   "title": "Système de store plissé triangulaire",
    "slug": "store-plisse-triangulaire",
-   "summary": "Production spéciale en forme pour fenêtres triangulaires et vasistas. Adaptation parfaite dans combles et vitrages architecturaux.",
-   "meta_title": "Store plissé triangulaire | Fenêtres de combles",
-   "meta_description": "Store plissé triangulaire : forme spéciale moulée selon l'angle pour fenêtres de combles et de pignon. Panneau mobile ou fixe, fabriqué sur mesure.",
+   "summary": "Un système plissé découpé selon les côtés d'une vitre triangulaire, qui peut être fixe ou mobile. Cette page explique son fonctionnement et ses limites.",
+   "meta_title": "Système de store plissé triangulaire | Pignons",
+   "meta_description": "Système de store plissé triangulaire : pour les vitres de pignon et de comble, une découpe sur mesure selon trois côtés. Fonctionnement, atouts, limites.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le système de store plissé triangulaire découpe le tissu plissé selon le contour d'une vitre de forme triangulaire. Un store rectangulaire prêt à poser laisse un vide dans une vitre triangulaire, ou la déborde. Ici, le tissu est mesuré dès le départ d'après les longueurs du triangle, et les plis suivent le côté incliné. La vitre d'un mur pignon, la pointe d'un comble et les ouvertures triangulaires dessinées à des fins architecturales sont le domaine de ce système. Le store ne casse donc pas la ligne de la surface : <strong>il met la forme triangulaire en valeur, il ne la cache pas</strong>. Les plis restent horizontaux ; chacun raccourcit vers le sommet. La pointe reste ainsi fermée, nette et équilibrée.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Caractéristiques principales"
+     "text": "Une structure qui suit le côté incliné"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans une forme rectangulaire, les plis se rassemblent sur une ligne droite. Dans un triangle, le bord supérieur est incliné et la largeur du store se réduit vers le sommet. La découpe tient compte de ce rétrécissement dès le début. Pour les vitres triangulaires, les fabricants proposent des montages fixes comme mobiles. Dans le montage mobile, le tissu est guidé par de fins cordons latéraux ou par un profilé de guidage en partie basse. Pour les triangles rectangles, on utilise aussi une structure suspendue librement qui ouvre les plis en éventail. Elle ne tient que par le haut, et l'extrémité basse reste libre. <em>Le choix du montage</em> dépend de la forme et de l'accessibilité ; sur une vitre inaccessible, un montage fixe facilite le travail.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Les caractéristiques marquantes du système triangulaire"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Moulage selon l'angle: Fabrication individuelle en mesurant tous les angles et bords du triangle.",
-      "Mobile ou Fixe: Système mobile qui se rassemble sur le bord incliné ou panneau de forme fixe.",
-      "Harmonie architecturale: Apparence sans couture préservant le caractère design de la fenêtre de forme.",
-      "Équilibre lumière & intimité: Options de tissus qui filtrent la lumière du jour tout en fermant l'intérieur vers l'extérieur."
+      "Découpe selon la forme : le contour du tissu est déterminé séparément d'après les trois longueurs.",
+      "Couverture sans vide : pas d'espace dans les angles, comme en laisserait un store rectangulaire.",
+      "Montage fixe ou mobile : on choisit l'une des deux voies selon l'accès à la vitre.",
+      "Accord avec l'architecture : la surface accompagne la ligne triangulaire de la façade sans la casser.",
+      "Classe de lumière : voile, tamisant et occultant peuvent tous trois être fabriqués."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Qu'est-ce que le système de store plissé triangulaire ?"
+     "text": "Sur quelles vitres l'utilise-t-on ?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé triangulaire est un système de store plissé spécialement produit pour les fenêtres de pavillon de combles, les fenêtres à bandeaux et les vitrages architecturaux triangulaires. Il est moulé individuellement selon les angles et les mesures des bords de la fenêtre ; ce n'est pas une taille standard, c'est une fabrication entièrement spécifique au projet.</p>"
+     "text": "<p>Les vitres triangulaires se trouvent le plus souvent sur les murs qui portent la pente du toit. La vitre de pignon vient en tête. On en rencontre aussi dans les galeries et à l'étage. Comme elles sont éloignées du sol, la facilité d'usage devient un critère à part. La hauteur soulève aussi la question de l'intimité. Couper les vues n'est pas la seule fonction du store ; la transmission du tissu décide de ce que l'on voit de l'extérieur. Le tableau montre trois situations fréquentes et le point à surveiller dans chacune. Quelle que soit la ligne qui ressemble à votre vitre, vous y lisez ce que le système vous apporte. Pour les formes mixtes, le fabricant fait une évaluation à part.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Pièce / fenêtre",
+      "Ce que fait ce système",
+      "Point d'attention"
+     ],
+     "rows": [
+      [
+       "Vitre de pignon",
+       "Couvre jusqu'au bord la forme triangulaire du mur",
+       "Si la vitre est haute, le montage fixe ou mobile se choisit à l'avance"
+      ],
+      [
+       "Fenêtre de comble",
+       "Filtre la lumière du jour et protège l'intimité sur une vitre haute",
+       "À ne pas confondre avec une fenêtre de toit à plan incliné"
+      ],
+      [
+       "Vitre de galerie ou de mezzanine",
+       "Couvre d'un seul tenant une grande surface triangulaire",
+       "Plus la surface est grande, plus le montage fixe est facile à gérer"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Comment ça marche ?"
+     "level": 2,
+     "text": "Ses limites et les systèmes voisins"
     },
     {
      "type": "paragraph",
-     "text": "<p>Dans les formes triangulaires, il y a deux solutions : le <strong>triangle mobile</strong> où le tissu ne bouge partiellement que depuis le bord inférieur, et les panneaux <strong>tissu de forme</strong> entièrement fixes. Le type approprié est déterminé selon l'angle du triangle et votre attente d'utilisation du store. Dans le système mobile sur le bord supérieur incliné, le tissu se rassemble le long du rail de guidage qui suit l'angle.</p>"
+     "text": "<p>Le système est conçu pour les vitres à trois côtés droits. Le rapport entre le sommet étroit et la base large influence l'aspect des plis. Pour les vitres cintrées ou à lignes courbes, le <a href='/fr/store-plisse-rond/'>store plissé rond</a> ou le <a href='/fr/store-plisse-ovale/'>store plissé ovale</a> entre en jeu. Pour une vitre posée sur un plan couché dans le toit, le <a href='/fr/store-plisse-incline/'>store plissé incliné</a> convient. Pour une vitre à quatre angles droits, le <a href='/fr/store-plisse-horizontal/'>store plissé horizontal</a> suffit. Les formes trapézoïdales ou pentagonales sont évaluées à part. Le plus sûr est de préciser la forme avec le fabricant dès le départ. Toutes les options figurent côte à côte sur la <a href='/fr/plisses-systemes/'>page des systèmes</a>. Au moment de décider, regardez d'abord la forme, puis l'accès.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantages"
+     "level": 2,
+     "text": "Le système triangulaire vous convient-il ?"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Ajustement de forme millimétrique :</strong> Chaque angle du triangle est mesuré et moulé ; aucun espace ne reste.",
-      "<strong>Préservation architecturale :</strong> Le caractère architectural des fenêtres à forme spéciale n'est pas gâché par les stores standard.",
-      "<strong>Gestion de la lumière :</strong> Offre de l'intimité dans les combles et galeries sans renoncer à la lumière du jour."
+      "Les trois côtés de votre vitre sont-ils droits ?",
+      "La vitre est-elle loin du sol ou hors de portée de la main ?",
+      "Voulez-vous que la ligne triangulaire de la façade ne soit pas gâchée par le store ?",
+      "Le store n'a-t-il pas besoin de s'ouvrir chaque jour, autrement dit un montage fixe vous convient-il ?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Domaines d'utilisation idéaux"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Fenêtres de combles et de mansarde",
-      "Vitrages de pignon de villas et maisons",
-      "Fenêtres de galerie au-dessus des mezzanines",
-      "Vitrages architecturaux triangulaires",
-      "Vitrages dans les charpentes en bois"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Informations de pose"
     },
     {
      "type": "paragraph",
-     "text": "<p>Pour les fenêtres triangulaires, l'angle et les cotes des côtés doivent être mesurés précisément ; la cote de fabrication est obtenue avec le gabarit de notre formulaire de mesure ou la mesure sur place de notre équipe.</p>"
+     "text": "<p>L'usage de la pièce détermine la classe de lumière. Ces pièces sont souvent lumineuses toute la journée, ce qui influence le choix. Le voile adoucit la lumière du jour, le tamisant ferme la vue. En occultant total, un peu de lumière peut passer sur les bords ; en hauteur, cet effet se remarque davantage la nuit. La classe se choisit donc selon la fonction de la pièce. Pour comparer la texture et la couleur, demandez un échantillon parmi les <a href='/fr/echantillons-de-tissu/'>échantillons de tissu</a>. <u>Regarder à la lumière du jour</u> donne la comparaison la plus fiable. Pour la longueur des côtés et les détails de mesure, le <a href='/fr/guide-de-mesure/'>guide de mesure</a> est disponible. Le ton se décide avec l'échantillon, la lumière avec l'emplacement. Le plus souvent, les deux se pensent ensemble.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Le store plissé triangulaire s'ouvre-t-il et se ferme-t-il ?",
+     "answer": "Il existe deux montages : fixe ou mobile. Dans le montage mobile, le tissu est guidé par un cordon ou un profilé de guidage. Sur les vitres en hauteur, le montage fixe facilite souvent les choses."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Questions fréquentes"
+     "question": "Le store plissé triangulaire est-il découpé dans un store rectangulaire prêt à poser ?",
+     "answer": "Non. Chaque triangle a des longueurs de côtés différentes ; le tissu est mesuré d'après la vitre dès le départ. Découper un store rectangulaire romprait l'accord des plis avec le côté incliné."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Un store de fenêtre triangulaire s'ouvre-t-il et se ferme-t-il ?",
-       "answer": "<p>Cela dépend de la forme du triangle. Sur les triangles équilatéraux et à grand angle, un système mobile se rassemblant depuis le bord inférieur peut être fabriqué ; sur les triangles à angle aigu (effilés), un panneau de forme fixe est recommandé.</p>"
-      },
-      {
-       "question": "Puis-je prendre la mesure moi-même ?",
-       "answer": "<p>Les trois longueurs de bords et deux angles suffisent. Vous pouvez les prendre en suivant le schéma de notre formulaire de devis ; en cas de doute, nous avons un service de mesure sur place gratuit.</p>"
-      },
-      {
-       "question": "Le prix du store plissé triangulaire est-il différent du standard ?",
-       "answer": "<p>Oui, comme la fabrication de forme nécessite un moulage spécial, elle est tarifée différemment des stores rectangulaires standard. Pour un prix clair, il suffit de nous envoyer vos mesures.</p>"
-      },
-      {
-       "question": "Le tissu blackout est-il utilisé sur la forme triangulaire ?",
-       "answer": "<p>Oui, nos options de tissus blackout et semi-transparents peuvent aussi être utilisées sur les panneaux triangulaires.</p>"
-      }
-     ]
+     "question": "Sur quelles vitres utilise-t-on le système triangulaire ?",
+     "answer": "Les vitres de pignon, les fenêtres de comble, les galeries et les ouvertures triangulaires dessinées à des fins architecturales sont son domaine. Il convient aux vitres dont les trois côtés sont droits."
+    },
+    {
+     "question": "Le système triangulaire convient-il à une vitre de toit inclinée ?",
+     "answer": "Pour les fenêtres posées sur un plan incliné, le système plissé incliné est plus juste. Le système triangulaire se choisit quand la forme de la vitre est triangulaire ; la pente du toit ne suffit pas comme critère."
     }
    ]
   }

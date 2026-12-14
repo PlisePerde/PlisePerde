@@ -41,6 +41,7 @@ return [
         'Your application is reviewed and we get back to you as soon as possible.',
     ],
     'form_page' => 'Form Page',
+    'dealer_form_on_page' => 'The application form is at the end of this page; it can only be filled in on the web page.',
     'form_page_text' => 'The form can only be filled in on the web page: :url',
     'other_brands' => 'Other Brands',
     'sitemap_note' => 'Each link goes to the Markdown mirror of the page when it has one, and to the web page otherwise.',

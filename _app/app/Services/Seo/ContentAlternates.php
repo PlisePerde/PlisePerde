@@ -10,6 +10,7 @@ use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
 use App\Models\Slug;
+use App\Services\Content\BlogCategoryPages;
 use App\Services\Localization\Locales;
 use App\Services\Routing\ContentUrl;
 use App\Settings\SeoSettings;
@@ -23,7 +24,7 @@ use Illuminate\Support\Collection;
  */
 final readonly class ContentAlternates
 {
-    public function __construct(private SeoSettings $seo, private Locales $locales, private ContentUrl $urls, private SeoMetaResolver $resolver) {}
+    public function __construct(private SeoSettings $seo, private Locales $locales, private ContentUrl $urls, private SeoMetaResolver $resolver, private BlogCategoryPages $blogCategories) {}
 
     /**
      * The content's addresses by language.
@@ -104,6 +105,8 @@ final readonly class ContentAlternates
     public function readable(Model $model, string $locale): bool
     {
         return match (true) {
+            // A blog category answers only in a language where it holds a published post (ADR-0803).
+            $model instanceof Page && $model->kind === Page::KIND_BLOG_CATEGORY => $model->status === PublicationStatus::Published && ($model->translation($locale)->is_ready ?? false) && $this->blogCategories->hasPosts($model, $locale),
             $model instanceof Page, $model instanceof Post => $model->status === PublicationStatus::Published && ($model->translation($locale)->is_ready ?? false),
             $model instanceof Product, $model instanceof Category => $model->status === PublicationStatus::Published && $model->isPublishedIn($locale),
             default => false,

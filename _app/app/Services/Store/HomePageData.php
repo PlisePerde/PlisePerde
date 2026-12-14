@@ -56,7 +56,7 @@ final readonly class HomePageData
             'alternates' => $this->alternates->all(),
             'seo' => $this->seo->resolve(SeoTarget::route(SeoTarget::ROUTE_HOME), $locale, $seoDefault['page_type'], $seoDefault['title'], $seoDefault['description']),
             'markdownUrl' => $this->mirror->has(MarkdownMirror::HOME_SLUG, $locale) ? $this->mirror->url(MarkdownMirror::HOME_SLUG, $locale) : null,
-            'jsonLd' => $this->jsonLd->home($this->alternates->canonical(), $this->pages->url('search'), $locale),
+            'jsonLd' => $this->jsonLd->home($this->alternates->canonical(), $this->pages->url('search'), $locale, $this->models($blocks, $categories, $locale), $this->prices($blocks, $locale)),
             'homeUrl' => $this->urls->path('', $locale),
             'slogan' => $slogan,
             'blocks' => $blocks,
@@ -67,6 +67,57 @@ final readonly class HomePageData
             'newArrivals' => $this->arrivals->latest($locale, NewArrivals::HOME_COUNT),
             'storeSummary' => $this->storeReviews->summary(),
             'storeReviews' => $this->storeReviews->latest(firstLocale: $locale),
+        ];
+    }
+
+    /**
+     * The model row as the page shows it: the built page's category block, or the default layout's cards under the default words.
+     *
+     * @param  list<array<string, mixed>>|null  $blocks
+     * @param  list<array<string, mixed>>  $categories
+     * @return array{name: string, description: string, items: list<array{name: string, url: string}>}|null
+     */
+    private function models(?array $blocks, array $categories, string $locale): ?array
+    {
+        $block = $blocks === null ? ['items' => $categories] : collect($blocks)->firstWhere('type', 'categories');
+
+        if (! is_array($block) || ($block['items'] ?? []) === []) {
+            return null;
+        }
+
+        return [
+            'name' => (string) ($block['title'] ?? __('store.home.categories_title', ['brand' => $this->general->brand_name], $locale)),
+            'description' => (string) ($block['intro'] ?? __('store.home.models_intro', [], $locale)),
+            'items' => array_map(static fn (array $item): array => ['name' => (string) $item['name'], 'url' => (string) $item['url']], array_values($block['items'])),
+        ];
+    }
+
+    /**
+     * The price section as the page shows it: its heading, its sentence and every product of its tabs, tab by tab.
+     *
+     * @param  list<array<string, mixed>>|null  $blocks
+     * @return array{name: string, description: string, items: list<array{name: string, url: string}>}|null
+     */
+    private function prices(?array $blocks, string $locale): ?array
+    {
+        $block = $blocks === null ? null : collect($blocks)->first(static fn (array $block): bool => ($block['type'] ?? null) === 'products' && isset($block['tabs']));
+
+        if (! is_array($block)) {
+            return null;
+        }
+
+        $items = [];
+
+        foreach ($block['tabs'] as $tab) {
+            foreach ($tab['cards'] as $card) {
+                $items[] = ['name' => (string) $card['name'], 'url' => (string) $card['url']];
+            }
+        }
+
+        return [
+            'name' => (string) ($block['title'] ?? __('store.home.new_title', [], $locale)),
+            'description' => (string) ($block['intro'] ?? __('store.home.new_description', [], $locale)),
+            'items' => $items,
         ];
     }
 }

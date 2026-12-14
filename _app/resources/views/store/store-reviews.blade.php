@@ -3,7 +3,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="content" :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
+    <x-store.page-header :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
 
     @if ($blocks !== [])
         <article class="container-page section-space-bottom min-w-0">
@@ -11,7 +11,7 @@
         </article>
     @endif
 
-    <section class="container-page section-space" aria-labelledby="store-reviews-heading">
+    <section class="container-page section-space-bottom" aria-labelledby="store-reviews-heading">
         <div class="flex min-w-0 flex-col gap-group">
             <x-store.title-block :title="__('store.info_pages.reviews')" :level="2" id="store-reviews-heading" />
             <livewire:store.store-review-list />

@@ -90,6 +90,7 @@ final readonly class ProductMirror
                 'vatLabel' => $breakdown instanceof PriceBreakdown ? $this->display->label($this->display->zone(), $product) : null,
                 'canonical' => $canonical,
                 'category' => $this->category($product, $locale),
+                'trail' => $this->trail($product, $locale),
                 'facts' => $this->facts($product, $breakdown, $locale),
                 'steps' => $product->type->requiresDimensions() ? array_values((array) trans('mirror_rich.order_steps', [], $locale)) : [],
                 'assurances' => [...$this->dispatchLine($product, $locale), ...array_map(static fn (array $item): array => ['label' => $item['label'], 'text' => $item['text']], $this->assurances->trustItems($product, $product->type->requiresDimensions()))],
@@ -134,6 +135,23 @@ final readonly class ProductMirror
      *
      * @return array{name: string, url: string}|null
      */
+    /**
+     * The path above the product title, as the page shows it: the home page, the category, the product.
+     */
+    private function trail(Product $product, string $locale): string
+    {
+        $category = $this->category($product, $locale);
+        $steps = ['['.$this->general->brand_name.']('.$this->urls->absolute('', $locale).')'];
+
+        if ($category !== null) {
+            $steps[] = '['.$category['name'].']('.$category['url'].')';
+        }
+
+        $steps[] = (string) $product->translated('name', $locale);
+
+        return implode(' › ', $steps);
+    }
+
     private function category(Product $product, string $locale): ?array
     {
         $category = $product->categories()->where('status', PublicationStatus::Published)->orderBy('categories.id')->first();

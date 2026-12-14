@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Http\Controllers\Store;
 
 use App\Contracts\ContentTypePage;
+use App\Data\Media\ResponsiveImage;
 use App\Enums\CorporatePageKey;
 use App\Enums\PublicationStatus;
 use App\Models\CatalogPage;
@@ -39,6 +40,7 @@ use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\JsonLdBuilder;
 use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\BreadcrumbMenus;
 use App\Services\Store\ContentVersions;
 use App\Services\Store\ListingCards;
 use App\ValueObjects\SeoTarget;
@@ -60,6 +62,8 @@ final readonly class PageController implements ContentTypePage
         abort_if(in_array($page->kind, Page::SERVICE_REGION_KINDS, true) && $locale !== $this->locales->default()->code, 404);
         // A brand page lives under the brand segment only (ADR-0777); its slug at the root would be a second address.
         abort_if($page->kind === Page::KIND_BRAND, 404);
+        // The same holds for a blog category page (ADR-0803).
+        abort_if($page->kind === Page::KIND_BLOG_CATEGORY, 404);
         abort_if($page->status === PublicationStatus::Archived, 410);
         $this->versions->refuse($page, $locale);
         $translation = $page->translation($locale);
@@ -104,7 +108,7 @@ final readonly class PageController implements ContentTypePage
         $trail = $this->jsonLd->trail($locale, $translation->title, $url, [...($hub === null ? [] : [$hub]), ...$ancestors]);
         $blocks = (array) ($translation->content_blocks['blocks'] ?? []);
         $seo = $this->seo->resolve(SeoTarget::of($page), $locale, 'page', $translation->title, [$translation->summary, PageBlocks::bodyText($blocks)]);
-        $byline = in_array($page->kind, PageEditor::BYLINE_KINDS, true);
+        $byline = in_array($page->kind, PageEditor::BYLINE_KINDS, true) || $isComparisonHub;
         $author = $byline ? $page->author : null;
         // The FAQ page also shows the questions of the FAQ screen; the markup is written from the same list (ICR-19).
         $faq = [...$seo->faq, ...$this->faqs->forPage($page->kind, $locale)];
@@ -141,26 +145,35 @@ final readonly class PageController implements ContentTypePage
             $isOfferingHub => $this->jsonLd->serviceOfferingHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $offeringCards), $questions),
             $offering instanceof ServiceOffering => $this->jsonLd->serviceOffering($translation->title, $translation->summary, $url, $locale, $trail, $offering->offering_key->serviceType(), (string) __('store.usage_areas.country'), $hub, $questions),
             $isUsageHub => $this->jsonLd->usageAreaHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $this->usageAreas->flat($locale)), $questions),
-            $usage instanceof UsageArea => $this->jsonLd->usageArea($translation->title, $translation->summary, $url, $locale, $trail, (string) __('store.usage_areas.service_type'), $usage->group_key->getLabel(), (string) __('store.usage_areas.country'), $hub, $questions),
-            $isRegionHub => $this->jsonLd->serviceRegionHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $regionHub['roots'] ?? [])),
+            $usage instanceof UsageArea => $this->jsonLd->usageArea($translation->title, $translation->summary, $url, $locale, $trail, (string) __('store.usage_areas.service_type'), $usage->group_key->getLabel(), (string) __('store.usage_areas.country'), $hub, $questions, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $sameGroup)),
+            $isRegionHub => $this->jsonLd->serviceRegionHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $regionHub['roots'] ?? []), $questions),
             $region instanceof ServiceRegion && $around !== null => $this->jsonLd->serviceRegion(
                 $translation->title, $translation->summary, $url, $locale, $trail, $region->place_name, $region->level === ServiceRegion::LEVEL_COUNTRY, (string) __('store.service_regions.service_type.'.$mode),
                 $around['parent'] === null ? $hub : ['name' => $around['parent']['name'], 'url' => $around['parent']['url']],
                 array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $around['children']), $questions,
             ),
             $isHub => $this->jsonLd->systemHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']], $cards), $questions),
-            $isSystem => $this->jsonLd->system($translation->title, $translation->summary, $url, $locale, $trail, $questions, $hub, (string) __('store.usage_areas.service_type'), (string) __('store.usage_areas.country')),
-            $isComparisonHub => $this->jsonLd->comparisonHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']], $comparisonCards), $questions),
+            $isSystem => $this->jsonLd->system($translation->title, $translation->summary, $url, $locale, $trail, $questions, $hub, (string) __('store.systems.service_type'), (string) __('store.usage_areas.country'), array_values(array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']], array_filter($this->systems->cards($locale), static fn (array $card): bool => $card['url'] !== $url)))),
+            $isComparisonHub => $this->jsonLd->comparisonHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']] + ($card['image'] instanceof ResponsiveImage ? ['image' => $card['image']->url] : []), $comparisonCards), $questions, $translation->updated_at?->toIso8601String(), $page->published_at?->toIso8601String()),
             $isComparison => $this->jsonLd->comparison($translation->title, $translation->summary, $url, $locale, $trail, $questions, $this->comparisons->compared($blocks), $hub, $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
             $info !== null => $this->jsonLd->infoPage($translation->title, $translation->summary, $url, $locale, $trail, $infoItems, $questions),
             default => $this->jsonLd->page($translation->title, $translation->summary, $url, $locale, $trail, $questions),
         };
 
+        $shown = $this->blockData->fill($blocks, $locale);
+        // The comparison and the systems hub show their introduction first, then the cards, then the matrix and the rest.
+        $firstHeading = $isComparisonHub || $isHub || $isUsageHub ? array_find_key($shown, static fn (array $block): bool => ($block['type'] ?? null) === 'heading') : null;
+        $intro = $firstHeading === null ? [] : array_slice($shown, 0, $firstHeading);
+        $shown = $firstHeading === null ? $shown : array_slice($shown, $firstHeading);
+
         return [
+            'isComparison' => $isComparison,
+            'cover' => $isComparison ? $this->comparisons->cover($page, $locale, $translation->title) : null,
+            'introBlocks' => $intro,
             'relatedSourceId' => $page->id,
             'info' => $info,
             'corporateCards' => $corporateCards,
-            'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership ? ['href' => $this->corporate->dealerApplicationPath($locale), 'label' => (string) __('store.corporate.dealer.action', [], $locale)] : null, 'hub' => $hub],
+            'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership, 'hub' => $hub],
             'brandCards' => $brandCards,
             'catalogCards' => $catalogCards,
             'catalog' => $catalog instanceof CatalogPage ? ['cards' => array_map(fn ($item): array => $this->listingCards->card($item, false), $catalogItems), 'category' => $this->catalogs->categoryLink($catalog, $locale), 'others' => $this->catalogs->others($catalog, $locale), 'hub' => $hub] : null,
@@ -177,13 +190,23 @@ final readonly class PageController implements ContentTypePage
             'alternates' => $this->alternates->for($page, $locale),
             'title' => $translation->title,
             'summary' => $translation->summary,
-            'blocks' => $this->blockData->fill($blocks, $locale),
+            'blocks' => $isComparisonHub ? $this->comparisons->linkMatrix($shown, $comparisonCards) : $shown,
             'faq' => $faq,
-            'byline' => $byline ? ['author' => $author?->name, 'authorUrl' => $this->authors->linkFor($author, $locale), 'published' => $page->published_at, 'updated' => $translation->updated_at] : null,
+            'byline' => $byline ? ['author' => $author?->name, 'authorUrl' => $this->authors->linkFor($author, $locale), 'published' => $isComparisonHub ? null : $page->published_at, 'updated' => $translation->updated_at] : null,
             'canonical' => $url,
             'seo' => $seo,
             'markdownUrl' => $this->mirror->offers($page, $locale) ? $this->mirror->url($slug, $locale) : null,
-            'breadcrumbs' => $this->jsonLd->crumbs($trail),
+            'breadcrumbs' => app(BreadcrumbMenus::class)->attach($this->jsonLd->crumbs($trail), 1, $hub === null ? [] : match (true) {
+                $isSystem => $this->systems->cards($locale),
+                $isComparison => $this->comparisons->cards($locale),
+                $offering instanceof ServiceOffering => $this->offerings->cards($locale),
+                $mounting instanceof Mounting => $this->mountings->cards($locale),
+                $catalog instanceof CatalogPage => $this->catalogs->cards($locale),
+                $usage instanceof UsageArea => $this->usageAreas->flat($locale),
+                $region instanceof ServiceRegion => $this->regions->hub($locale)['provinces'],
+                $corporateKey !== null && $corporateKey !== CorporatePageKey::Hub => $this->corporate->cards($locale),
+                default => [],
+            }, (string) parse_url($url, PHP_URL_PATH)),
             'jsonLd' => $jsonLd,
         ];
     }

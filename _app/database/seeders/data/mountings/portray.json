@@ -4,575 +4,855 @@
         "tr": {
             "title": "Portraylı Plise Perde",
             "slug": "portrayli-plise-perde",
-            "summary": "Portraylı montaj, perdeyi kumaşı dört kenardan tutan bir çerçeveye alır; eğimli çatı pencereleri ve kış bahçesi camları için kullanılır.",
-            "meta_title": "Portraylı Plise Perde: Eğimli Cam ve Çatı Penceresi",
-            "meta_description": "Portraylı Plise Perde, eğimli çatı pencereleri ve kış bahçesi camlarında kumaşı çerçeveyle gergin tutar. Uygun camlar ve montaj adımları bu rehberde.",
+            "summary": "Portraylı tipte portray adı verilen tutucular doğramaya sabitlenir, ray onların mandallarına oturur. Parçaların işi, takma adımları ve sınırlar bu sayfada.",
+            "meta_title": "Portraylı Plise Perde: Parçalar ve Takma Adımları",
+            "meta_description": "Portraylı Plise Perde: portray tutucuların ve rayın çalışma biçimi, takma adımları, sık hatalar, söküm ve terimin üreticiye göre değişen anlamı.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Portraylı Montaj Nedir?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Portraylı sistemde plise perde, <strong>portray</strong> adı verilen bir çerçeve profilinin içine yerleştirilir. Çerçeve kumaşı dört kenardan tutar; böylece perde eğimli ya da yatay camda da sarkmadan durur.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Standart ray sistemlerinin tutunamadığı çatı pencereleri, tavan camları ve kış bahçesi çatıları bu tipin konusudur. Çerçeve cama göre özel ölçüyle üretilir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Montaj genellikle doğramaya vida veya klipsle yapılır. Çerçeve kumaşı sürekli gergin tuttuğu için perde, yatay duran camlarda bile düzgün bir görüntü verir. Ölçü ve üretim bu tipte her cam için ayrı ele alınır.</p>"
+                    "text": "<p>Portraylı plise perdede, portray adı verilen küçük tutucular çerçeveye sabitlenir; ray bunlara bastırılarak oturur. Gergi yayları rayın içinde gizlidir, dışarıda ayak ya da kanca görünmez. Sektörde bu sözcük her firmada aynı anlama gelmez. Bazı kataloglarda portray bir profil ailesinin adıdır, bazılarında klipse benzeyen bir tutucudur. Burada, katalog ve kurulum anlatımlarında en yaygın kullanım esas alınır. <strong>Kendi doğramanıza uyup uymadığını</strong> sipariş sırasında doğrulamak, yanlış sipariş riskini ortadan kaldırır. Çıtanın yan kesitini gösteren yakın bir resim, bu doğrulamanın en pratik yoludur.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Ne Zaman Tercih Edilir?"
+                    "text": "Portray ve Ray Nasıl Çalışır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sistem iki bölümden oluşur, ikisi de basittir: çerçeveye oturan portraylar ile onlara geçen ray. Portrayların üzerinde küçük tırnaklar bulunur. Ray, onlara hafifçe bastırılarak yerine oturur. Gergi yayı rayın içinde kaldığından yüzeyde aksesuar görünmez; perde sade ve bütünleşik durur. Üreticiler bu yapıyı özellikle PVC yüzeyler için anlatır. Alüminyum ya da ahşap çerçevede takma biçimini üreticiye sormak gerekir, çünkü ayrıntı ürünün tasarımına göre değişir. Gizli yay, perdenin çevresinde sade bir çizgi oluşturur. <em>Terim aynı olsa da parça aynı olmayabilir.</em></p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Parça",
+                        "Görevi",
+                        "Dikkat"
+                    ],
+                    "rows": [
+                        [
+                            "Portray (tutucu)",
+                            "Rayı doğramaya bağlar",
+                            "Hizalı ve aynı düzlemde olmalı"
+                        ],
+                        [
+                            "Mandal",
+                            "Rayı yerinde tutar",
+                            "Eğik itilirse zarar görür"
+                        ],
+                        [
+                            "Ray (profil)",
+                            "Kumaşı taşır",
+                            "Mandallara dik açıyla bastırılır"
+                        ],
+                        [
+                            "Gergi yayı",
+                            "Kumaşı gergin tutar",
+                            "Rayın içinde gizlidir"
+                        ],
+                        [
+                            "Bağlantı elemanı",
+                            "Portrayı doğramaya sabitler",
+                            "Paketle gelen parça kullanılır"
+                        ]
+                    ],
+                    "caption": "Portraylı sistemin parçaları"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başlamadan Önce Hazırlanacaklar"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Eğimli çatı pencereleri ve tavan pencereleri",
-                        "Kış bahçesi tavan camları",
-                        "Eğimli veranda ve teras camları",
-                        "Çatı katı ve loft mekânlar",
-                        "Perdenin camla bütünleşik görünmesini isteyenler"
+                        "Perdeyle gelen portraylar ve bağlantı elemanları.",
+                        "Kalem ve metre; konumları işaretlemek için.",
+                        "Su terazisi; portraylar aynı düzlemde olmalı.",
+                        "Tornavida ya da akülü matkap.",
+                        "Üreticinin ölçü ve bağlantı bilgisi."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Çerçeve içinde kalan kumaş toza ve dış etkiye karşı korunur; perde camın bir parçası gibi görünür.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Portraylı Perde Nasıl Takılır?"
+                    "text": "Portraylı Plise Perde Nasıl Takılır?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Çerçevenin oturacağı cam iç boşluğunu en ve boy olarak dikkatle ölçün; bu ölçü üretime esas olur.",
-                        "Çerçeveyi cama yerleştirin ve dört köşenin cam kenarlarıyla hizalandığını kontrol edin.",
-                        "Çerçeveyi doğramaya klips ya da vida aparatlarıyla sabitleyin; eğimli konumlarda iki kişi çalışmak işi kolaylaştırır.",
-                        "Kumaşın çerçeve içinde gergin durduğunu görün, gerekirse gerdirme ayarını yapın.",
-                        "Perdeyi açıp kapatarak mekanizmanın eğimli yüzeyde düzgün çalıştığını doğrulayın."
+                        "Çıta kesitini ve doğrama üreticisini kontrol edip portray uyumunu doğrulayın.",
+                        "Portray konumlarını işaretleyin; hepsi aynı düzlemde ve hizalı olsun.",
+                        "Portrayları vidayla ya da üreticinin verdiği elemanla sabitleyin.",
+                        "Rayı mandallara dik açıyla ve hafifçe bastırarak oturtun.",
+                        "Gergi yayının rayın içinde serbest çalıştığını perdeyi oynatarak yoklayın.",
+                        "Perde ile pencere kolu ya da duvar arasında boşluk kaldığını kontrol edin."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Tavana ya da duvara takılan portraylarda yer çok önemlidir. Kataloglar, perdenin mermere ya da pencere kollarına çarpmaması için ön kısımdan, yeterli mesafeyle takılmasını söyler. Hizası bozuk portraylara ray oturmaz; güç uygulanırsa kırılır. Bunun yerine portrayı yeniden hizalayın. Eğik itilen ray mandalı bozabilir. Üreticinin kendi ürünü için verdiği ölçü ve bağlantı bilgisi, bu genel anlatımın daima önündedir. Takmadan önce rayı boş olarak mandallara denemek, sürprizleri azaltır. Terazi bu denemede en iyi yardımcıdır. İki kişi çalışmak hizayı kolaylaştırır.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Dikkat Edilecekler"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Ölçü Hassasiyeti"
+                    "text": "Yaygın Hatalar ve Çözümleri"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Çerçeve camın iç ölçüsüne göre özel üretildiği için ölçü hatasına yer yoktur. Eğimli ve yüksek konumlarda ölçüyü ve montajı yerinde birlikte yapmak daha rahat olur; hizmet bölgelerinde keşif randevusu bunun için kullanılabilir.</p>"
+                    "text": "<p>Ray oturmuyorsa portraylar çoğunlukla <u>aynı düzlemde</u> değildir. Bu durum, ilk denemede en sık karşılaşılan sorundur. Birkaç milimetrelik fark, rayı eğri bırakır. Terazi bu sorunu önceden gösterir. Ray gevşek duruyorsa portray doğru konumda olmayabilir ya da ray yanlış itilmiştir. Perde mermere çarpıyorsa portraylar geride kalmış demektir. Tablo dört belirtiyi eşler. Hiçbirinde ray zorlanmaz; <strong>önce portray düzeltilir</strong>, sonra ray yeniden oturtulur. Zorlama tırnağı kırar ve parça değişimi gerektirir. Ürün kodunu ve resmi saklayın. Her düzeltmeden sonra perdeyi bir kez açıp kapatın.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Cam Biçimi"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Portray düz cam yüzeyler içindir. Bombeli ya da kavisli camlarda çerçeve oturmaz; böyle bir camınız varsa önce bizimle görüşün. Üçgen, trapez gibi şekilli camlar özel ölçüyle yapılır.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Montaj tipi sipariş sırasında seçilir; kararsızsanız iletişim kanalları yardımcı olur.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Belirti",
+                        "Olası neden",
+                        "Çözüm"
+                    ],
+                    "rows": [
+                        [
+                            "Ray mandala oturmuyor",
+                            "Portraylar hizasız",
+                            "Portrayı sökün, terazi ile yeniden sabitleyin"
+                        ],
+                        [
+                            "Ray gevşek duruyor",
+                            "Portray konumu yanlış ya da ray eğik itilmiş",
+                            "Rayı çıkarıp dik açıyla yeniden bastırın"
+                        ],
+                        [
+                            "Perde mermere çarpıyor",
+                            "Portraylar geride kalmış",
+                            "Portrayları öne alın"
+                        ],
+                        [
+                            "Kumaş gergin değil",
+                            "Gergi yayı serbest çalışmıyor",
+                            "Rayı çıkarıp yayın takılmadığından emin olun"
+                        ]
+                    ],
+                    "caption": "Belirti, neden ve çözüm"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Portraylı Perdeyi Çıkarmak"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Portraylı plise perde hangi eğimlerde kullanılabilir?",
-                            "answer": "<p>Dik konumdaki camdan yatay tavan camına kadar farklı eğimlerde kullanılır. Çerçeve kumaşı dört kenardan tuttuğu için eğim değişse de kumaş gergin kalır.</p>"
-                        },
-                        {
-                            "question": "Bombeli veya kavisli camlara portray uygulanır mı?",
-                            "answer": "<p>Hayır. Portray çerçevesi düz cam yüzeyler için üretilir; bombeli ya da kavisli camlarda oturmaz. Bu tür camlar için özel çözüm konuşulmalıdır.</p>"
-                        },
-                        {
-                            "question": "Portraylı montajda ölçüyü nasıl almalıyım?",
-                            "answer": "<p>Cam iç boşluğunun genişlik ve yüksekliğini dikkatle ölçün. Emin değilseniz sitedeki ölçü rehberine bakın ya da hizmet bölgenizdeyse keşif randevusu isteyin.</p>"
-                        },
-                        {
-                            "question": "Portraylı perdeyi kendim takabilir miyim?",
-                            "answer": "<p>Düz ve erişilebilir camlarda mümkündür. Eğimli ve yüksek konumlarda iki kişiyle çalışmak gerekir; zorlanırsanız montaj hizmetini sipariş sırasında seçebilirsiniz.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Çıkarma tek harekettir, ama çapraz çekilmez. Rayı iki ucundan eşit kuvvetle portraylardan ayırın. Tek uçtan çekilen ray, hem mandalı hem de portrayı yorar. Portraylar vidayla bağlandığı için sökülürlerse yuvaları açıkta kalır. Kiracıysanız bu noktayı baştan düşünün; teslimde yuvalar sorulabilir. Delik açtırmayan bir tip istiyorsanız <a href=\"/yapiskanli-plise-perde/\">yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\">kancalı</a> seçeneğe bakın. Perdeyi saklarken tırnakların ezilmemesi için raya yük bindirmeyin. Düz bir zeminde, kumaşı katlı hâlde tutmak en güvenli saklama biçimidir. Rayın üstüne ağır bir eşya koymayın; kumaş kırışır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Usta Çağırmalı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Doğramanın portraya uyup uymadığı net değilse, kesit fotoğrafı ve ürün bilgisi kararı kolaylaştırır. Böyle bir resim çoğu belirsizliği giderir. Yüksek bir pencerede portrayların hizasını tutturmak tek kişiyle zordur. Çok geniş perdede portray sayısı artar, hizalama hatası da büyür. Bu durumlarda <a href=\"/montaj/\">montaj hizmeti</a> ekibine danışabilirsiniz. Eğimli çatı penceresi bu tipin konusu değildir; o açıklıklar için <a href=\"/egimli-plise-perde/\">eğimli plise perde</a> sistemine bakın. Yapı uymuyorsa yapışkanlı ya da kancalı tip değerlendirilir. Kararı kesiti görmeden vermeyin; ölçü ve yüzey önce gelir.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Portray nedir?",
+                    "answer": "Sektörde portray, plise perde rayını doğramaya bağlayan tutucunun ya da bu tutucuya uyan profil ailesinin adıdır. Terim üreticiye göre değişir; siparişte doğramanızla uyumunu doğrulayın."
+                },
+                {
+                    "question": "Portraylı tip delik açar mı?",
+                    "answer": "Portraylar vidayla bağlandığı için küçük yuvalar kalır. Delik istemiyorsanız yapışkanlı ya da kancalı tip uygundur."
+                },
+                {
+                    "question": "Gergi yayı nerede durur?",
+                    "answer": "Gergi yayı rayın içinde gizlidir. Dışarıda ayak ya da kanca görünmez, perde sade durur."
+                },
+                {
+                    "question": "Portraylı tip her doğramaya uyar mı?",
+                    "answer": "Hayır. Üreticiler bu yapıyı özellikle PVC yüzeyler için anlatır. Alüminyum ve ahşap çerçevede üreticiye danışın."
                 }
             ]
         },
         "en": {
             "title": "Portrait Pleated Blind",
             "slug": "portrait-pleated-blind",
-            "summary": "Portrait frame installation puts the blind in a frame that holds the fabric on all four edges, for slanted roof windows and conservatory glass.",
-            "meta_title": "Portrait Pleated Blind: Slanted Glass, Roof Windows",
-            "meta_description": "Portrait Pleated Blind installation keeps the fabric taut in a frame on slanted roof windows and conservatory glass. See suitable glass and steps.",
+            "summary": "In the portray type, holders called portray are fixed to the frame, and the headrail sits on their latch tabs. This page covers the parts, installation steps and limits.",
+            "meta_title": "Portrait Pleated Blind: Parts and Installation",
+            "meta_description": "Portrait Pleated Blind: how portray holders and the headrail work, installation steps, common mistakes, removal and what the term means by maker.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What Is Portrait Frame Installation?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>In the portrait frame system, the pleated blind is set inside a frame profile called a <strong>portrait frame</strong> (known as a portray in Turkish). The frame holds the fabric on all four edges, so the blind stays in place without sagging on slanted or horizontal glass too.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Roof windows, ceiling glass and conservatory roofs, which standard rail systems cannot grip, are what this type is for. The frame is made to a custom size for the glass.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Installation is usually done to the frame with screws or clips. Because the frame keeps the fabric taut at all times, the blind looks neat even on glass that lies flat. With this type, measuring and production are handled separately for each piece of glass.</p>"
+                    "text": "<p>On a portray pleated blind, small holders called portray are fixed to the frame, and the headrail snaps onto them under pressure. The tension springs are hidden inside the headrail; no foot or hook shows outside. In the trade, this word does not mean the same thing at every company. In some catalogs, portray is the name of a profile family; in others, it is a holder that resembles a clip. Here, the most common usage in catalogs and installation guides is taken as the basis. <strong>Verifying that it suits your own frame</strong> at the time of ordering removes the risk of a wrong order. A close-up photo showing the side section of the bead is the most practical way to verify.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "When Is It Preferred?"
+                    "text": "How Do the Portray and Headrail Work?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The system has two parts, and both are simple: the portray holders that sit on the frame and the headrail that snaps onto them. The portray holders carry small latch tabs. The headrail seats by pressing lightly onto them. The tension spring stays inside the headrail, so no accessory is visible on the surface; the blind looks clean and integrated. Manufacturers describe this design especially for PVC surfaces. On an aluminum or wood frame, the method of fitting must be asked of the manufacturer, because the detail varies with the product's design. The hidden spring forms a clean line around the blind. <em>The term may be the same, but the part may not be.</em></p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Part",
+                        "Function",
+                        "Watch out for"
+                    ],
+                    "rows": [
+                        [
+                            "Portray (holder)",
+                            "Connects the headrail to the frame",
+                            "Must be aligned and in the same plane"
+                        ],
+                        [
+                            "Latch tab",
+                            "Holds the headrail in place",
+                            "Damaged if pushed at an angle"
+                        ],
+                        [
+                            "Headrail (profile)",
+                            "Carries the fabric",
+                            "Pressed onto the latch tabs at a right angle"
+                        ],
+                        [
+                            "Tension spring",
+                            "Keeps the fabric taut",
+                            "Hidden inside the headrail"
+                        ],
+                        [
+                            "Fastener",
+                            "Fixes the portray to the frame",
+                            "Use the part supplied in the pack"
+                        ]
+                    ],
+                    "caption": "Parts of the portray system"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Prepare Before You Start"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Slanted roof windows and skylights",
-                        "Conservatory ceiling glass",
-                        "Sloped porch and terrace glass",
-                        "Attic and loft spaces",
-                        "For those who want the blind to look integrated with the glass"
+                        "The portray holders and fasteners supplied with the blind.",
+                        "Pencil and tape measure to mark the positions.",
+                        "Spirit level; the portray holders must be in the same plane.",
+                        "Screwdriver or cordless drill.",
+                        "The manufacturer's dimension and fastening information."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>The fabric inside the frame is protected from dust and outside effects; the blind looks like a part of the glass.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Is a Portrait Frame Blind Installed?"
+                    "text": "How to Install a Portray Pleated Blind"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Carefully measure the inner opening of the glass where the frame will sit, in width and height; this measurement is the basis for production.",
-                        "Place the frame on the glass and check that its four corners line up with the edges of the glass.",
-                        "Fix the frame to the window frame with clips or screw fittings; on slanted positions, working with two people makes the job easier.",
-                        "Check that the fabric stays taut inside the frame, and adjust the tension if needed.",
-                        "Open and close the blind to confirm that the mechanism works smoothly on the slanted surface."
+                        "Check the bead section and the frame manufacturer to confirm the portray fits.",
+                        "Mark the portray positions; all should be in the same plane and aligned.",
+                        "Fix the portray holders with screws or with the fastener the manufacturer supplies.",
+                        "Seat the headrail on the latch tabs at a right angle, pressing lightly.",
+                        "Move the blind to check that the tension spring works freely inside the headrail.",
+                        "Check that a gap remains between the blind and the window handle or wall."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Position is very important for portray holders fitted to a ceiling or wall. Catalogs say the blind should be fitted from the front with enough distance, so that it does not hit the sill or the window handles. The headrail will not seat on misaligned portray holders; if force is applied, it breaks. Realign the portray instead. A headrail pushed at an angle can damage the latch tab. The dimension and fastening information a manufacturer gives for its own product always overrides this general description. Before installing, trying the empty headrail on the latch tabs reduces surprises. The level is the best helper in this trial. Working in pairs makes alignment easier.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "What to Watch Out For"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Measuring Precision"
+                    "text": "Common Mistakes and Fixes"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Because the frame is made to custom size for the inner dimensions of the glass, there is no room for measuring errors. On slanted and high positions, it is easier to measure and install together on site; a survey appointment in our service areas can be used for this.</p>"
+                    "text": "<p>If the headrail does not seat, the portray holders are usually not <u>in the same plane</u>. This is the most common problem on a first attempt. A difference of a few millimeters leaves the headrail crooked. A level shows this problem in advance. If the headrail sits loose, the portray may be in the wrong position or the headrail was pushed wrongly. If the blind hits the sill, the portray holders are set too far back. The table matches four symptoms. In none of them is the headrail forced; <strong>first the portray is corrected</strong>, then the headrail is seated again. Forcing breaks the tab and requires a part replacement. Keep the product code and the receipt. After each correction, open and close the blind once.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Glass Shape"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>The portrait frame is for flat glass surfaces. The frame does not seat on bowed or curved glass; if you have glass like that, talk to us first. Shaped glass such as triangles and trapezoids is made to custom measurements.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>You choose the installation type when you order; if you are unsure, our contact channels can help.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Likely cause",
+                        "Fix"
+                    ],
+                    "rows": [
+                        [
+                            "Headrail does not seat on the latch tab",
+                            "Portray holders are misaligned",
+                            "Remove the portray and fix it again with a level"
+                        ],
+                        [
+                            "Headrail sits loose",
+                            "Portray position is wrong or headrail was pushed at an angle",
+                            "Remove the headrail and press it again at a right angle"
+                        ],
+                        [
+                            "Blind hits the sill",
+                            "Portray holders are set too far back",
+                            "Move the portray holders forward"
+                        ],
+                        [
+                            "Fabric is not taut",
+                            "Tension spring is not working freely",
+                            "Remove the headrail and make sure the spring is not caught"
+                        ]
+                    ],
+                    "caption": "Symptom, cause and fix"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "Removing a Portray Blind"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "At which slopes can a portrait frame pleated blind be used?",
-                            "answer": "<p>It is used at different slopes, from upright glass to horizontal ceiling glass. Because the frame holds the fabric on all four edges, the fabric stays taut even as the slope changes.</p>"
-                        },
-                        {
-                            "question": "Can a portrait frame be used on bowed or curved glass?",
-                            "answer": "<p>No. The portrait frame is made for flat glass surfaces; it does not seat on bowed or curved glass. A custom solution would need to be discussed for this kind of glass.</p>"
-                        },
-                        {
-                            "question": "How should I measure for portrait frame installation?",
-                            "answer": "<p>Carefully measure the width and height of the inner opening of the glass. If you are not sure, look at the measuring guide on the site, or ask for a survey appointment if you are in our service area.</p>"
-                        },
-                        {
-                            "question": "Can I install a portrait frame blind myself?",
-                            "answer": "<p>It is possible on flat, accessible glass. On slanted and high positions, you need to work with two people; if you struggle, you can choose the installation service when you order.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Removal is a single movement, but it is not pulled diagonally. Release the headrail from the portray holders with equal force at both ends. A headrail pulled from one end strains both the latch tab and the portray. Because portray holders are fixed with screws, their holes stay exposed if they are removed. If you rent, think about this from the start; the holes may be questioned at handover. If you want a type that needs no drilling, look at the <a href=\"/en/adhesive-pleated-blind/\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\">hook</a> option. When storing the blind, do not load the headrail, so the tabs are not crushed. Keeping the fabric folded on a flat surface is the safest way to store it. Do not put a heavy item on the headrail; the fabric will crease.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When to Call a Fitter"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If it is unclear whether the frame suits the portray, a section photo and the product information make the decision easier. Such a picture clears up most uncertainty. On a high window, keeping the portray holders aligned is hard for one person. On a very wide blind, the number of portray holders rises and the alignment error grows. In these cases, you can consult the <a href=\"/en/free-installation/\">installation service</a> team. A sloped roof window is outside the scope of this type; for those openings, see the <a href=\"/en/sloped-pleated-blind/\">sloped pleated blind</a> system. If the structure does not fit, the adhesive or hook type is considered. Do not decide without seeing the section; measurements and surface come first.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "What is a portray?",
+                    "answer": "In the trade, portray is the name of the holder that connects a pleated blind headrail to the frame, or of the profile family that suits that holder. The term varies by manufacturer; confirm at the time of ordering that it fits your frame."
+                },
+                {
+                    "question": "Does the portray type need drilling?",
+                    "answer": "Because portray holders are fixed with screws, small holes remain. If you want no holes, the adhesive or hook type is suitable."
+                },
+                {
+                    "question": "Where is the tension spring?",
+                    "answer": "The tension spring is hidden inside the headrail. No foot or hook shows outside, and the blind looks clean."
+                },
+                {
+                    "question": "Does the portray type fit every frame?",
+                    "answer": "No. Manufacturers describe this design especially for PVC surfaces. For aluminum and wood frames, consult the manufacturer."
                 }
             ]
         },
         "de": {
             "title": "Plissee mit Portrait",
             "slug": "plissee-mit-portrait",
-            "summary": "Beim Portrait-Rahmen sitzt das Plissee in einem Rahmen, der den Stoff an vier Kanten hält; er wird für geneigte Dachfenster und Wintergartenscheiben verwendet.",
-            "meta_title": "Plissee mit Portrait: Rahmen für geneigte Scheiben",
-            "meta_description": "Plissee mit Portrait: Der Rahmen hält den Stoff an geneigten Dachfenstern und Wintergartenscheiben straff. Geeignete Scheiben und Montageschritte.",
+            "summary": "Beim Typ mit Portray werden Halter, Portray genannt, am Rahmen befestigt; die Schiene rastet in ihre Laschen ein. Funktion der Teile, Montageschritte und Grenzen stehen hier.",
+            "meta_title": "Plissee mit Portrait: Teile und Montageschritte",
+            "meta_description": "Plissee mit Portrait: Funktion von Portray-Haltern und Schiene, Montageschritte, häufige Fehler, Abbau und die je nach Hersteller wechselnde Bedeutung.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Was ist die Montage mit Portrait-Rahmen?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Beim System mit Portrait-Rahmen wird das Plissee in ein Rahmenprofil eingesetzt, das hier <strong>Portrait</strong> genannt wird. Der Rahmen hält den Stoff an vier Kanten; so hängt das Plissee auch an geneigten oder waagerechten Scheiben nicht durch.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Dachfenster, Deckenscheiben und Wintergartendächer, an denen Standard-Schienensysteme nicht halten, sind das Einsatzgebiet dieser Art. Der Rahmen wird auf Maß für die jeweilige Scheibe gefertigt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die Montage erfolgt in der Regel mit Schrauben oder Klammern am Rahmen. Da der Portrait-Rahmen den Stoff dauerhaft gespannt hält, sieht das Plissee selbst an waagerecht liegenden Scheiben gleichmäßig aus. Aufmaß und Fertigung werden bei dieser Art für jede Scheibe gesondert behandelt.</p>"
+                    "text": "<p>Beim Plissee mit Portray werden kleine Halter, Portray genannt, am Rahmen befestigt; die Schiene wird darauf aufgedrückt. Die Spannfedern liegen verdeckt in der Schiene, außen sind weder Fuß noch Haken zu sehen. In der Branche hat das Wort nicht bei jeder Firma dieselbe Bedeutung. In manchen Katalogen ist Portray der Name einer Profilfamilie, in anderen ein clipähnlicher Halter. Hier gilt die in Katalogen und Montagebeschreibungen häufigste Verwendung. Wer bei der Bestellung bestätigt, <strong>dass es zum eigenen Rahmen passt</strong>, schließt das Risiko einer Fehlbestellung aus. Ein Nahfoto, das den seitlichen Querschnitt der Leiste zeigt, ist dafür der praktischste Weg.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wann wird sie gewählt?"
+                    "text": "Wie arbeiten Portray und Schiene zusammen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Das System besteht aus zwei einfachen Teilen: den Portrays am Rahmen und der Schiene, die darauf sitzt. Auf den Portrays befinden sich kleine Laschen. Die Schiene wird leicht aufgedrückt und rastet ein. Da die Spannfeder in der Schiene bleibt, ist außen kein Zubehör sichtbar; das Plissee wirkt schlicht und geschlossen. Hersteller beschreiben diese Bauweise besonders für PVC-Flächen. Bei Aluminium- oder Holzrahmen fragen Sie den Hersteller nach der Montageart, denn Einzelheiten hängen vom Produktdesign ab. Die verdeckte Feder bildet rund um das Plissee eine ruhige Linie. <em>Auch bei gleichem Begriff kann das Teil ein anderes sein.</em></p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Teil",
+                        "Aufgabe",
+                        "Hinweis"
+                    ],
+                    "rows": [
+                        [
+                            "Portray (Halter)",
+                            "Verbindet die Schiene mit dem Rahmen",
+                            "Ausgerichtet und in einer Ebene"
+                        ],
+                        [
+                            "Lasche",
+                            "Hält die Schiene an ihrem Platz",
+                            "Wird beschädigt, wenn sie schief gedrückt wird"
+                        ],
+                        [
+                            "Schiene (Profil)",
+                            "Trägt den Stoff",
+                            "Wird im rechten Winkel auf die Laschen gedrückt"
+                        ],
+                        [
+                            "Spannfeder",
+                            "Hält den Stoff gespannt",
+                            "Liegt verdeckt in der Schiene"
+                        ],
+                        [
+                            "Befestigungselement",
+                            "Fixiert das Portray am Rahmen",
+                            "Das mitgelieferte Teil verwenden"
+                        ]
+                    ],
+                    "caption": "Teile des Systems mit Portray"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Das sollten Sie vorbereiten"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Geneigte Dachfenster und Deckenfenster",
-                        "Deckenscheiben von Wintergärten",
-                        "Geneigte Scheiben von Veranden und Terrassen",
-                        "Dachgeschosse und Loft-Räume",
-                        "Wenn das Plissee optisch mit der Scheibe verschmelzen soll"
+                        "Die mit dem Plissee gelieferten Portrays und Befestigungselemente.",
+                        "Bleistift und Maßband, um die Positionen zu markieren.",
+                        "Wasserwaage; die Portrays müssen in einer Ebene liegen.",
+                        "Schraubendreher oder Akkuschrauber.",
+                        "Maß- und Anschlussangaben des Herstellers."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Der Stoff im Rahmen ist vor Staub und äußeren Einflüssen geschützt; das Plissee wirkt wie ein Teil der Scheibe.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "So montieren Sie ein Plissee mit Portrait-Rahmen"
+                    "text": "So montieren Sie ein Plissee mit Portray"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Messen Sie den lichten Innenraum der Scheibe, in den der Rahmen kommt, in Breite und Höhe sorgfältig aus; dieses Maß ist die Grundlage für die Fertigung.",
-                        "Setzen Sie den Rahmen in die Scheibe ein und prüfen Sie, ob die vier Ecken mit den Scheibenkanten fluchten.",
-                        "Befestigen Sie den Rahmen mit Klammern oder Schrauben am Rahmen; bei geneigten Lagen ist die Arbeit zu zweit leichter.",
-                        "Prüfen Sie, ob der Stoff im Rahmen gespannt sitzt, und stellen Sie bei Bedarf die Spannung nach.",
-                        "Öffnen und schließen Sie das Plissee und prüfen Sie, ob der Mechanismus auf der geneigten Fläche sauber arbeitet."
+                        "Prüfen Sie Leistenquerschnitt und Rahmenhersteller und bestätigen Sie, dass das Portray passt.",
+                        "Markieren Sie die Portray-Positionen; alle sollen in einer Ebene und ausgerichtet liegen.",
+                        "Befestigen Sie die Portrays mit Schrauben oder dem vom Hersteller gelieferten Element.",
+                        "Setzen Sie die Schiene im rechten Winkel und mit leichtem Druck auf die Laschen.",
+                        "Bewegen Sie das Plissee und prüfen Sie, ob die Spannfeder in der Schiene frei arbeitet.",
+                        "Prüfen Sie, dass zwischen Plissee und Fenstergriff oder Wand Abstand bleibt."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Portrays an Decke oder Wand ist die Position besonders wichtig. Kataloge empfehlen, vorn mit ausreichendem Abstand zu montieren, damit das Plissee nicht an Fensterbank oder Fenstergriffe stößt. Auf schief sitzenden Portrays rastet die Schiene nicht ein; mit Gewalt bricht sie. Richten Sie stattdessen das Portray neu aus. Eine schief gedrückte Schiene kann die Lasche beschädigen. Maß- und Anschlussangaben des Herstellers für sein Produkt gehen dieser allgemeinen Darstellung stets vor. Wer die leere Schiene vor dem Einbau probeweise auf die Laschen setzt, vermeidet Überraschungen. Die Wasserwaage ist dabei der beste Helfer. Zu zweit lässt sich die Ausrichtung leichter halten.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Was zu beachten ist"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Genauigkeit beim Aufmaß"
+                    "text": "Häufige Fehler und Lösungen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Da der Rahmen nach dem Innenmaß der Scheibe gefertigt wird, ist kein Messfehler zulässig. An geneigten und hoch gelegenen Stellen ist es einfacher, Aufmaß und Montage gemeinsam vor Ort durchzuführen; dafür können Sie in den Servicegebieten den Besichtigungstermin nutzen.</p>"
+                    "text": "<p>Sitzt die Schiene nicht, liegen die Portrays meist <u>nicht in einer Ebene</u>. Das ist das häufigste Problem beim ersten Versuch. Ein Unterschied von wenigen Millimetern lässt die Schiene schief stehen. Die Wasserwaage zeigt das vorher. Sitzt die Schiene locker, ist das Portray womöglich falsch platziert oder die Schiene wurde falsch gedrückt. Stößt das Plissee an die Fensterbank, sitzen die Portrays zu weit hinten. Die Tabelle ordnet vier Symptome zu. In keinem Fall wird die Schiene erzwungen; <strong>zuerst wird das Portray korrigiert</strong>, dann wird die Schiene neu aufgesetzt. Gewalt bricht die Lasche und macht einen Teiletausch nötig. Bewahren Sie Produktcode und Foto auf. Öffnen und schließen Sie das Plissee nach jeder Korrektur einmal.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Form der Scheibe"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Der Portrait-Rahmen ist für ebene Glasflächen gedacht. An gewölbten oder gebogenen Scheiben sitzt der Rahmen nicht; wenn Sie eine solche Scheibe haben, sprechen Sie uns zuerst an. Scheiben in Formen wie Dreieck oder Trapez werden auf Sondermaß gefertigt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die Montageart wird bei der Bestellung ausgewählt; wenn Sie unsicher sind, helfen unsere Kontaktkanäle.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Mögliche Ursache",
+                        "Lösung"
+                    ],
+                    "rows": [
+                        [
+                            "Die Schiene sitzt nicht auf der Lasche",
+                            "Die Portrays sind nicht ausgerichtet",
+                            "Portray lösen und mit der Wasserwaage neu befestigen"
+                        ],
+                        [
+                            "Die Schiene sitzt locker",
+                            "Portray-Position falsch oder Schiene schief gedrückt",
+                            "Schiene abnehmen und im rechten Winkel neu aufdrücken"
+                        ],
+                        [
+                            "Das Plissee stößt an die Fensterbank",
+                            "Die Portrays sitzen zu weit hinten",
+                            "Portrays nach vorn setzen"
+                        ],
+                        [
+                            "Der Stoff ist nicht gespannt",
+                            "Die Spannfeder arbeitet nicht frei",
+                            "Schiene abnehmen und sicherstellen, dass die Feder nicht hakt"
+                        ]
+                    ],
+                    "caption": "Symptom, Ursache und Lösung"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Plissee mit Portray abnehmen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Bei welchen Neigungen kann das Plissee mit Portrait-Rahmen verwendet werden?",
-                            "answer": "<p>Es wird bei unterschiedlichen Neigungen verwendet, von senkrecht stehenden Scheiben bis zur waagerechten Deckenscheibe. Da der Rahmen den Stoff an vier Kanten hält, bleibt der Stoff auch bei veränderter Neigung gespannt.</p>"
-                        },
-                        {
-                            "question": "Lässt sich der Portrait-Rahmen an gewölbten oder gebogenen Scheiben anwenden?",
-                            "answer": "<p>Nein. Der Portrait-Rahmen wird für ebene Glasflächen gefertigt; an gewölbten oder gebogenen Scheiben sitzt er nicht. Für solche Scheiben muss eine Sonderlösung besprochen werden.</p>"
-                        },
-                        {
-                            "question": "Wie messe ich bei der Montage mit Portrait-Rahmen richtig?",
-                            "answer": "<p>Messen Sie Breite und Höhe des lichten Innenraums der Scheibe sorgfältig. Wenn Sie unsicher sind, sehen Sie sich die Anleitung zum Aufmaß auf der Website an oder vereinbaren Sie in Ihrem Servicegebiet einen Besichtigungstermin.</p>"
-                        },
-                        {
-                            "question": "Kann ich ein Plissee mit Portrait-Rahmen selbst montieren?",
-                            "answer": "<p>An ebenen und gut erreichbaren Scheiben ist das möglich. An geneigten und hoch gelegenen Stellen sollten Sie zu zweit arbeiten; wenn es schwierig wird, können Sie bei der Bestellung die Montage dazubuchen.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Das Abnehmen ist ein einziger Handgriff, aber nicht diagonal. Lösen Sie die Schiene an beiden Enden mit gleicher Kraft von den Portrays. Wird nur an einem Ende gezogen, leiden Lasche und Portray. Da Portrays verschraubt sind, liegen ihre Löcher frei, wenn man sie abbaut. Mieter sollten das vorher bedenken; bei der Übergabe können die Löcher Fragen aufwerfen. Wenn Sie einen Typ ohne Bohrung möchten, sehen Sie sich die Variante <a href=\"/de/plissee-mit-klebeband/\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\">mit Haken</a> an. Belasten Sie die Schiene bei der Lagerung nicht, damit die Laschen nicht gequetscht werden. Am sichersten lagern Sie das Plissee gefaltet auf ebenem Boden. Stellen Sie nichts Schweres auf die Schiene; der Stoff knittert.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann eine Fachkraft sinnvoll ist"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ist unklar, ob der Rahmen zum Portray passt, erleichtern ein Querschnittsfoto und Produktangaben die Entscheidung. Ein solches Bild räumt die meisten Unklarheiten aus. An einem hohen Fenster ist es allein schwer, die Portrays auszurichten. Bei sehr breitem Plissee steigt die Zahl der Portrays und damit der Ausrichtungsfehler. Fragen Sie in diesen Fällen das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a>. Schräge Dachfenster gehören nicht zu diesem Typ; für solche Öffnungen finden Sie das <a href=\"/de/schraegplissee/\">Schrägplissee</a>. Passt die Bauart nicht, kommt der Typ mit Klebeband oder Haken infrage. Entscheiden Sie nicht ohne den Querschnitt; Maß und Untergrund kommen zuerst.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Was ist ein Portray?",
+                    "answer": "In der Branche bezeichnet Portray den Halter, der die Plisseeschiene am Rahmen befestigt, oder die dazu passende Profilfamilie. Der Begriff variiert je nach Hersteller; bestätigen Sie bei der Bestellung die Passung zu Ihrem Rahmen."
+                },
+                {
+                    "question": "Wird beim Typ mit Portray gebohrt?",
+                    "answer": "Portrays werden verschraubt, daher bleiben kleine Löcher. Wer nicht bohren möchte, wählt den Typ mit Klebeband oder Haken."
+                },
+                {
+                    "question": "Wo sitzt die Spannfeder?",
+                    "answer": "Die Spannfeder liegt verdeckt in der Schiene. Außen sind weder Fuß noch Haken zu sehen; das Plissee wirkt schlicht."
+                },
+                {
+                    "question": "Passt der Typ mit Portray an jeden Rahmen?",
+                    "answer": "Nein. Hersteller beschreiben diese Bauweise besonders für PVC-Flächen. Fragen Sie bei Aluminium- und Holzrahmen den Hersteller."
                 }
             ]
         },
         "nl": {
             "title": "Plisségordijn met portrait",
             "slug": "plissegordijn-met-portrait",
-            "summary": "Bij montage met portrait-kader wordt het gordijn in een kader geplaatst dat de stof aan vier zijden vasthoudt; voor schuine dakramen en serreramen.",
-            "meta_title": "Plisségordijn met portrait: schuin glas, dakramen",
-            "meta_description": "Plisségordijn met portrait houdt de stof strak in een kader op schuine dakramen en serreglas. Lees welke ramen geschikt zijn en hoe u monteert.",
+            "summary": "Bij het type met portray worden houders, portray genoemd, aan het kozijn bevestigd en klikt het profiel op hun tabs. Werking van de onderdelen, stappen en grenzen.",
+            "meta_title": "Plisségordijn met portrait: onderdelen en stappen",
+            "meta_description": "Plisségordijn met portrait: werking van portrayhouders en profiel, montagestappen, veelgemaakte fouten, demontage en de wisselende betekenis van de term.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wat is montage met portrait-kader?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bij een systeem met portrait-kader wordt het plisségordijn geplaatst in een kaderprofiel dat <strong>portrait</strong> wordt genoemd. Het kader houdt de stof aan vier zijden vast, zodat het gordijn ook op schuin of horizontaal glas niet doorzakt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Dakramen, plafondramen en serredaken, waarop standaard railsystemen niet kunnen houden, zijn het toepassingsgebied van dit type. Het kader wordt op maat van het glas gemaakt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>De montage gebeurt meestal met schroeven of clips in het kozijn. Doordat het kader de stof voortdurend strak houdt, geeft het gordijn ook op horizontaal glas een netjes beeld. Opmeten en productie worden bij dit type voor elk raam apart behandeld.</p>"
+                    "text": "<p>Bij een plisségordijn met portray worden kleine houders, portray genoemd, aan het kozijn bevestigd; het profiel wordt erop gedrukt. De veren zitten verborgen in het profiel, dus buiten zijn geen steunen of haken te zien. In de branche heeft dit woord niet bij elk bedrijf dezelfde betekenis. In sommige catalogi is portray de naam van een profielfamilie, in andere een houder die op een clip lijkt. Hier geldt het meest gebruikte begrip in catalogi en montagebeschrijvingen. Controleer bij de bestelling <strong>of het bij uw eigen kozijn past</strong>; dat voorkomt een verkeerde bestelling. Een close-upfoto van de doorsnede van de lat is hiervoor de handigste weg.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wanneer kiest u dit type?"
+                    "text": "Hoe werken portray en profiel?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het systeem bestaat uit twee delen en beide zijn eenvoudig: de portrayhouders op het kozijn en het profiel dat erop klikt. Op de portrays zitten kleine tabs. Het profiel komt op zijn plek door er licht tegen te drukken. De spanveer blijft in het profiel, dus op het oppervlak is geen accessoire te zien; het gordijn oogt strak en geïntegreerd. Fabrikanten beschrijven deze constructie vooral voor pvc-oppervlakken. Bij een aluminium of houten kozijn moet u de fabrikant naar de montagewijze vragen, omdat het detail met het ontwerp wisselt. De verborgen veer geeft rond het gordijn een rustige lijn. <em>Dezelfde term betekent niet altijd hetzelfde onderdeel.</em></p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Onderdeel",
+                        "Taak",
+                        "Let op"
+                    ],
+                    "rows": [
+                        [
+                            "Portray (houder)",
+                            "Verbindt het profiel met het kozijn",
+                            "Moet uitgelijnd zijn en in hetzelfde vlak zitten"
+                        ],
+                        [
+                            "Tab",
+                            "Houdt het profiel op zijn plek",
+                            "Raakt beschadigd als het scheef wordt aangedrukt"
+                        ],
+                        [
+                            "Profiel",
+                            "Draagt de stof",
+                            "Wordt haaks op de tabs aangedrukt"
+                        ],
+                        [
+                            "Spanveer",
+                            "Houdt de stof strak",
+                            "Zit verborgen in het profiel"
+                        ],
+                        [
+                            "Bevestigingsmiddel",
+                            "Zet de portray vast op het kozijn",
+                            "Gebruik het onderdeel uit de verpakking"
+                        ]
+                    ],
+                    "caption": "Onderdelen van het portraysysteem"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat u vooraf klaarlegt"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Schuine dakramen en plafondramen",
-                        "Plafondglas van serres",
-                        "Schuin glas van veranda’s en terrassen",
-                        "Zolderverdiepingen en lofts",
-                        "Wie wil dat het gordijn één geheel met het glas lijkt te vormen"
+                        "De portrays en bevestigingsmiddelen uit de verpakking.",
+                        "Potlood en meetlint om de posities te markeren.",
+                        "Een waterpas; de portrays moeten in hetzelfde vlak zitten.",
+                        "Een schroevendraaier of accuboormachine.",
+                        "De maat- en bevestigingsgegevens van de fabrikant."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>De stof in het kader is beschermd tegen stof en invloeden van buiten; het gordijn lijkt een onderdeel van het glas.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Zo plaatst u een gordijn met portrait-kader"
+                    "text": "Een plisségordijn met portray monteren"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Meet de binnenruimte van het glas waarin het kader komt zorgvuldig op breedte en hoogte; deze maat is bepalend voor de productie.",
-                        "Plaats het kader tegen het glas en controleer of de vier hoeken aansluiten op de randen van het glas.",
-                        "Bevestig het kader met clips of schroefbeslag aan het kozijn; bij schuine posities is het prettiger om met twee personen te werken.",
-                        "Controleer of de stof strak in het kader staat en stel zo nodig de spanning bij.",
-                        "Open en sluit het gordijn om te controleren of het mechanisme op het schuine oppervlak goed werkt."
+                        "Controleer de doorsnede van de lat en de kozijnfabrikant en bevestig dat de portray past.",
+                        "Markeer de posities van de portrays; ze moeten allemaal in hetzelfde vlak en op één lijn liggen.",
+                        "Zet de portrays vast met schroeven of het bevestigingsmiddel van de fabrikant.",
+                        "Zet het profiel haaks en met lichte druk op de tabs.",
+                        "Controleer door het gordijn te bewegen dat de spanveer vrij werkt in het profiel.",
+                        "Controleer dat er ruimte is tussen het gordijn en de raamgreep of de muur."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij portrays die aan plafond of muur komen, is de plek zeer belangrijk. Catalogi zeggen dat ze aan de voorzijde en met voldoende afstand moeten komen, zodat het gordijn niet tegen de vensterbank of de raamgrepen stoot. Op slecht uitgelijnde portrays klikt het profiel niet; met kracht breekt het. Lijn de portray in dat geval opnieuw uit. Een scheef aangedrukt profiel kan de tab beschadigen. De maat- en bevestigingsgegevens die de fabrikant voor zijn eigen product geeft, gaan altijd voor op deze algemene uitleg. Het profiel vooraf leeg op de tabs proberen vermindert verrassingen. De waterpas is bij die proef de beste hulp. Met twee personen gaat het uitlijnen gemakkelijker.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Waar u op moet letten"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Nauwkeurig opmeten"
+                    "text": "Veelgemaakte fouten en oplossingen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Omdat het kader op maat van de binnenmaat van het glas wordt gemaakt, is er geen ruimte voor meetfouten. Bij schuine en hooggelegen ramen is het gemakkelijker om opmeten en montage ter plaatse samen te doen; in de servicegebieden kunt u daarvoor een afspraak voor opmeten gebruiken.</p>"
+                    "text": "<p>Klikt het profiel niet vast, dan liggen de portrays meestal niet <u>in hetzelfde vlak</u>. Dit is het probleem dat bij de eerste poging het vaakst voorkomt. Een verschil van enkele millimeters laat het profiel scheef zitten. De waterpas toont dit van tevoren. Zit het profiel los, dan staat de portray mogelijk niet op de juiste plek of is het profiel verkeerd aangedrukt. Stoot het gordijn tegen de vensterbank, dan zitten de portrays te ver naar achteren. De tabel koppelt vier klachten. In geen geval forceert u het profiel; <strong>eerst corrigeert u de portray</strong>, daarna klikt u het profiel opnieuw vast. Forceren breekt de tab en vraagt vervanging van het onderdeel. Bewaar productcode en foto. Open en sluit het gordijn na elke correctie een keer.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Vorm van het glas"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het portrait-kader is bedoeld voor vlakke glasoppervlakken. Op bolle of gebogen glas zit het kader niet goed; hebt u zulk glas, neem dan eerst contact met ons op. Glas met een vorm zoals een driehoek of trapezium wordt op maat gemaakt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het montagetype kiest u tijdens het bestellen; bent u er niet zeker van, dan helpen onze contactkanalen.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Klacht",
+                        "Mogelijke oorzaak",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "Het profiel klikt niet op de tab",
+                            "De portrays zijn niet uitgelijnd",
+                            "Haal de portray los en zet hem opnieuw vast met de waterpas"
+                        ],
+                        [
+                            "Het profiel zit los",
+                            "De portray zit verkeerd of het profiel is scheef aangedrukt",
+                            "Haal het profiel los en druk het opnieuw haaks aan"
+                        ],
+                        [
+                            "Het gordijn stoot tegen de vensterbank",
+                            "De portrays staan te ver naar achteren",
+                            "Zet de portrays naar voren"
+                        ],
+                        [
+                            "De stof is niet strak",
+                            "De spanveer werkt niet vrij",
+                            "Haal het profiel los en controleer dat de veer goed zit"
+                        ]
+                    ],
+                    "caption": "Klacht, oorzaak en oplossing"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Het gordijn met portray verwijderen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Bij welke hellingen kan een plisségordijn met portrait-kader worden gebruikt?",
-                            "answer": "<p>Het wordt gebruikt bij verschillende hellingen, van verticaal glas tot horizontaal plafondglas. Omdat het kader de stof aan vier zijden vasthoudt, blijft de stof ook bij een andere helling strak.</p>"
-                        },
-                        {
-                            "question": "Kan een portrait-kader op bol of gebogen glas?",
-                            "answer": "<p>Nee. Het portrait-kader wordt gemaakt voor vlakke glasoppervlakken en zit niet goed op bol of gebogen glas. Voor dit soort glas moet een speciale oplossing worden besproken.</p>"
-                        },
-                        {
-                            "question": "Hoe meet ik op bij montage met portrait-kader?",
-                            "answer": "<p>Meet de breedte en hoogte van de binnenruimte van het glas zorgvuldig. Bent u er niet zeker van, kijk dan in de meetgids op de site of vraag, als u in een servicegebied woont, een afspraak voor opmeten aan.</p>"
-                        },
-                        {
-                            "question": "Kan ik een gordijn met portrait-kader zelf monteren?",
-                            "answer": "<p>Bij vlak en goed bereikbaar glas is dat mogelijk. Bij schuine en hooggelegen posities moet u met twee personen werken; als het lastig wordt, kunt u bij het bestellen de montageservice kiezen.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Losmaken is één beweging, maar niet diagonaal trekken. Haal het profiel aan beide uiteinden met gelijke kracht van de portrays. Een profiel dat aan één kant wordt getrokken, belast zowel de tab als de portray. Omdat portrays met schroeven zijn bevestigd, blijven na verwijderen de gaten zichtbaar. Huurt u, denk daar dan vooraf over na; bij de oplevering kan naar de gaten worden gevraagd. Wilt u een type zonder boren, kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\">met haken</a>. Belast het profiel bij opslag niet, zodat de tabs niet worden platgedrukt. Op een vlakke ondergrond bewaart u de stof het veiligst opgevouwen. Leg geen zwaar voorwerp op het profiel; de stof gaat kreuken.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer schakelt u een vakman in?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Is niet duidelijk of het kozijn bij de portray past, dan maken een foto van de doorsnede en productinformatie de beslissing gemakkelijker. Zo'n foto neemt de meeste onzekerheid weg. Bij een hoog raam is het lastig om de portrays alleen op één lijn te krijgen. Bij een zeer breed gordijn groeit het aantal portrays en wordt de kans op uitlijnfouten groter. In die gevallen kunt u advies vragen aan het team van de <a href=\"/nl/gratis-montage/\">montageservice</a>. Een schuin dakraam valt buiten dit type; voor die openingen kijkt u bij het <a href=\"/nl/schuinplissegordijn/\">schuine plisségordijn</a>. Past de constructie niet, dan komt het type met tape of haken in aanmerking. Beslis niet zonder de doorsnede te zien; maat en ondergrond gaan voor.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Wat is portray?",
+                    "answer": "In de branche is portray de naam van de houder die het plisségordijn aan het kozijn bevestigt, of van de profielfamilie die bij die houder past. De term verschilt per fabrikant; controleer bij de bestelling of hij bij uw kozijn past."
+                },
+                {
+                    "question": "Boort het type met portray gaten?",
+                    "answer": "Omdat portrays met schroeven worden bevestigd, blijven er kleine gaten achter. Wilt u niet boren, dan zijn de types met tape of haken geschikt."
+                },
+                {
+                    "question": "Waar zit de spanveer?",
+                    "answer": "De spanveer zit verborgen in het profiel. Buiten zijn geen steunen of haken te zien en het gordijn oogt strak."
+                },
+                {
+                    "question": "Past het type met portray op elk kozijn?",
+                    "answer": "Nee. Fabrikanten beschrijven deze constructie vooral voor pvc-oppervlakken. Raadpleeg bij aluminium en houten kozijnen de fabrikant."
                 }
             ]
         },
         "fr": {
             "title": "Store plissé portrait",
             "slug": "store-plisse-portrait",
-            "summary": "Le montage portrait place le store dans un cadre qui maintient le tissu sur quatre côtés, pour les fenêtres de toit inclinées et les vérandas.",
-            "meta_title": "Store plissé portrait : vitrage incliné et toit",
-            "meta_description": "Store plissé portrait : son cadre maintient le tissu tendu sur les fenêtres de toit et les vérandas. Vitrages adaptés et étapes de pose détaillées.",
+            "summary": "Dans le type portray, des supports appelés portray sont fixés au dormant et le rail se pose sur leurs languettes. Rôle des pièces, étapes de pose et limites sont détaillés ici.",
+            "meta_title": "Store plissé portrait : pièces et étapes de pose",
+            "meta_description": "Store plissé portrait : fonctionnement des supports portray et du rail, étapes de pose, erreurs fréquentes, dépose et sens du terme selon le fabricant.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Qu’est-ce que le montage portrait ?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Dans un système portrait, le store plissé est placé à l’intérieur d’un profilé de cadre appelé <strong>portrait</strong>. Le cadre maintient le tissu sur quatre côtés, si bien que le store ne s’affaisse pas, même sur un vitrage incliné ou horizontal.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Ce type s’adresse aux fenêtres de toit, aux verrières de plafond et aux toits de véranda, là où les systèmes de rail standard ne tiennent pas. Le cadre est fabriqué sur mesure pour la vitre.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>La pose se fait généralement sur le dormant, par vis ou par clips. Le cadre maintenant le tissu constamment tendu, le store garde un bel aspect même sur une vitre horizontale. Pour ce type, la mesure et la fabrication sont traitées séparément pour chaque vitrage.</p>"
+                    "text": "<p>Sur un store plissé à portray, de petits supports appelés portray sont fixés au cadre ; le rail s'y emboîte par pression. Les ressorts de tension sont cachés dans le rail ; ni pied ni crochet n'apparaissent à l'extérieur. Dans le secteur, ce mot n'a pas le même sens chez tous les fabricants. Dans certains catalogues, portray désigne une famille de profilés ; dans d'autres, un support proche d'un clip. Ici, on retient l'usage le plus courant dans les catalogues et les notices. <strong>Vérifier à la commande que le système convient à votre châssis</strong> supprime le risque d'erreur. Une photo rapprochée de la section de la parclose est le moyen le plus pratique de le vérifier.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Quand le choisir ?"
+                    "text": "Comment fonctionnent le portray et le rail ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le système se compose de deux parties, toutes deux simples : les portray fixés au cadre et le rail qui s'y emboîte. Les portray portent de petites languettes. Le rail se met en place en appuyant légèrement dessus. Comme le ressort de tension reste dans le rail, aucun accessoire n'apparaît en surface ; le store reste sobre et intégré. Les fabricants décrivent cette structure surtout pour les surfaces en PVC. Sur un cadre en aluminium ou en bois, il faut demander au fabricant le mode de pose, car le détail varie selon la conception du produit. Le ressort caché dessine une ligne nette autour du store. <em>Le terme peut être le même sans que la pièce le soit.</em></p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Pièce",
+                        "Fonction",
+                        "Attention"
+                    ],
+                    "rows": [
+                        [
+                            "Portray (support)",
+                            "Relie le rail au dormant",
+                            "Alignés et dans le même plan"
+                        ],
+                        [
+                            "Languette",
+                            "Maintient le rail en place",
+                            "Elle s'abîme si on pousse de biais"
+                        ],
+                        [
+                            "Rail (profilé)",
+                            "Porte le tissu",
+                            "Se presse perpendiculairement aux languettes"
+                        ],
+                        [
+                            "Ressort de tension",
+                            "Maintient le tissu tendu",
+                            "Caché à l'intérieur du rail"
+                        ],
+                        [
+                            "Élément de fixation",
+                            "Fixe le portray au dormant",
+                            "Utilisez la pièce fournie dans l'emballage"
+                        ]
+                    ],
+                    "caption": "Pièces du système portray"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "À préparer avant de commencer"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Pour les fenêtres de toit inclinées et les verrières de plafond",
-                        "Pour les vitrages de plafond de véranda",
-                        "Pour les vitrages inclinés de pergola et de terrasse",
-                        "Pour les combles et les lofts",
-                        "Pour ceux qui veulent que le store se fonde dans la vitre"
+                        "Les portray et les éléments de fixation fournis avec le store.",
+                        "Un crayon et un mètre, pour repérer les positions.",
+                        "Un niveau à bulle ; les portray doivent être dans le même plan.",
+                        "Un tournevis ou une perceuse-visseuse.",
+                        "Les informations de mesure et de fixation du fabricant."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le tissu restant dans le cadre est protégé de la poussière et des agressions extérieures, et le store paraît faire partie de la vitre.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment poser un store portrait ?"
+                    "text": "Comment poser un store plissé portray ?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Mesurez avec soin la largeur et la hauteur de l’espace intérieur de la vitre où le cadre prendra place : cette mesure sert de base à la fabrication.",
-                        "Placez le cadre contre la vitre et vérifiez que les quatre coins sont alignés avec les bords du vitrage.",
-                        "Fixez le cadre au dormant avec les clips ou les vis : sur une position inclinée, travailler à deux facilite la tâche.",
-                        "Vérifiez que le tissu reste tendu dans le cadre et réglez la tension si nécessaire.",
-                        "Ouvrez et fermez le store pour confirmer que le mécanisme fonctionne bien sur la surface inclinée."
+                        "Contrôlez la section de la parclose et le fabricant du châssis, puis vérifiez la compatibilité avec le portray.",
+                        "Repérez la position des portray ; tous doivent être dans le même plan et alignés.",
+                        "Fixez les portray à la vis ou avec l'élément fourni par le fabricant.",
+                        "Posez le rail sur les languettes, perpendiculairement, en appuyant légèrement.",
+                        "Déplacez le store pour vérifier que le ressort de tension travaille librement dans le rail.",
+                        "Vérifiez qu'il reste un jeu entre le store et la poignée de fenêtre ou le mur."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pour les portray posés au plafond ou au mur, l'emplacement est essentiel. Les catalogues demandent de les placer côté avant, avec une distance suffisante, pour que le store ne heurte ni la tablette ni les poignées de fenêtre. Le rail ne se pose pas sur des portray mal alignés ; en forçant, il casse. Réalignez plutôt le portray. Un rail poussé de biais peut abîmer la languette. La cote et les informations de fixation données par le fabricant pour son produit priment toujours sur ce guide général. Essayer le rail à vide sur les languettes avant la pose réduit les surprises. Le niveau est le meilleur allié pour cet essai. Travailler à deux facilite l'alignement.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Points d’attention"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Précision de la mesure"
+                    "text": "Erreurs fréquentes et solutions"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le cadre étant fabriqué sur mesure d’après la dimension intérieure de la vitre, une erreur de mesure n’est pas permise. Sur les positions inclinées et en hauteur, il est plus simple de mesurer et de poser ensemble sur place : le rendez-vous de visite dans nos zones de service peut servir à cela.</p>"
+                    "text": "<p>Si le rail ne s'emboîte pas, les portray ne sont le plus souvent pas <u>dans le même plan</u>. C'est le problème le plus courant au premier essai. Un décalage de quelques millimètres laisse le rail de travers. Le niveau à bulle le révèle d'avance. Si le rail est lâche, le portray n'est peut-être pas bien placé, ou le rail a été poussé de biais. Si le store heurte la tablette, les portray sont trop en arrière. Le tableau associe quatre symptômes. Dans aucun cas on ne force le rail ; <strong>on corrige d'abord le portray</strong>, puis on remet le rail en place. Forcer casse la languette et impose de changer la pièce. Conservez la référence du produit et une photo. Après chaque correction, ouvrez et fermez le store une fois.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Forme du vitrage"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le cadre portrait est prévu pour les vitrages plans. Sur un vitrage bombé ou courbe, le cadre ne se cale pas : si c’est votre cas, contactez-nous d’abord. Les vitrages de forme particulière, comme les triangles ou les trapèzes, sont réalisés sur mesure.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le type de montage se choisit lors de la commande. Si vous hésitez, nos moyens de contact vous aident.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptôme",
+                        "Cause probable",
+                        "Solution"
+                    ],
+                    "rows": [
+                        [
+                            "Le rail ne s'emboîte pas dans la languette",
+                            "Portray non alignés",
+                            "Déposez le portray, fixez-le de nouveau au niveau à bulle"
+                        ],
+                        [
+                            "Le rail est lâche",
+                            "Mauvaise position du portray ou rail poussé de biais",
+                            "Retirez le rail et pressez-le de nouveau perpendiculairement"
+                        ],
+                        [
+                            "Le store heurte la tablette",
+                            "Portray trop en arrière",
+                            "Avancez les portray"
+                        ],
+                        [
+                            "Le tissu n'est pas tendu",
+                            "Le ressort de tension ne travaille pas librement",
+                            "Retirez le rail et vérifiez que le ressort n'est pas coincé"
+                        ]
+                    ],
+                    "caption": "Symptôme, cause et solution"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Retirer un store portray"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Sous quelles inclinaisons peut-on utiliser un store plissé portrait ?",
-                            "answer": "<p>On l’utilise pour des inclinaisons très variées, d’une vitre verticale à une verrière de plafond horizontale. Le cadre maintenant le tissu sur quatre côtés, celui-ci reste tendu quelle que soit l’inclinaison.</p>"
-                        },
-                        {
-                            "question": "Le cadre portrait s’applique-t-il aux vitrages bombés ou courbes ?",
-                            "answer": "<p>Non. Le cadre portrait est fabriqué pour les vitrages plans et ne se cale pas sur un vitrage bombé ou courbe. Pour ce type de vitrage, il faut étudier une solution spécifique.</p>"
-                        },
-                        {
-                            "question": "Comment prendre la mesure pour un montage portrait ?",
-                            "answer": "<p>Mesurez avec soin la largeur et la hauteur de l’espace intérieur de la vitre. En cas de doute, consultez le guide de mesure du site ou, si vous êtes dans une zone de service, demandez un rendez-vous de visite.</p>"
-                        },
-                        {
-                            "question": "Puis-je poser moi-même un store portrait ?",
-                            "answer": "<p>C’est possible sur les vitrages plans et accessibles. Sur les positions inclinées et en hauteur, il faut être deux. Si vous avez des difficultés, vous pouvez choisir le service de pose lors de la commande.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Le retrait se fait en un seul geste, mais pas en tirant en diagonale. Détachez le rail des portray en appliquant la même force aux deux extrémités. Un rail tiré d'un seul bout fatigue la languette comme le portray. Les portray étant fixés à la vis, leurs logements restent visibles s'ils sont déposés. Si vous êtes locataire, pensez-y dès le départ ; à la restitution, on peut vous interroger sur ces trous. Si vous voulez un type sans perçage, regardez l'option <a href=\"/fr/store-plisse-adhesif/\">adhésive</a> ou <a href=\"/fr/store-plisse-a-crochets/\">à crochets</a>. Pour le rangement, ne chargez pas le rail afin de ne pas écraser les languettes. Sur un sol plat, tissu plié, le rangement est le plus sûr. Ne posez aucun objet lourd sur le rail ; le tissu se froisse.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand faire appel à un professionnel ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si l'on ignore si le châssis convient au portray, une photo de la section et les informations du produit facilitent la décision. Une telle image lève la plupart des doutes. Sur une fenêtre haute, aligner les portray à une seule personne est difficile. Sur un store très large, les portray se multiplient et l'erreur d'alignement grandit. Dans ces cas, vous pouvez consulter l'équipe de <a href=\"/fr/pose-gratuite/\">pose gratuite</a>. Une fenêtre de toit inclinée ne relève pas de ce type ; pour ces ouvertures, voyez le <a href=\"/fr/store-plisse-incline/\">store plissé incliné</a>. Si la structure ne convient pas, on envisage le type adhésif ou à crochets. Ne décidez pas sans avoir vu la section ; la mesure et la surface passent avant.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Qu'est-ce que le portray ?",
+                    "answer": "Dans le secteur, le portray est le nom du support qui relie le rail du store plissé au dormant, ou de la famille de profilés compatibles avec ce support. Le terme varie selon le fabricant ; vérifiez à la commande la compatibilité avec votre châssis."
+                },
+                {
+                    "question": "Le type portray demande-t-il de percer ?",
+                    "answer": "Les portray étant fixés à la vis, de petits trous restent. Si vous ne voulez pas percer, le type adhésif ou à crochets convient."
+                },
+                {
+                    "question": "Où se trouve le ressort de tension ?",
+                    "answer": "Le ressort de tension est caché dans le rail. Ni pied ni crochet n'apparaît à l'extérieur ; le store reste sobre."
+                },
+                {
+                    "question": "Le type portray convient-il à tous les châssis ?",
+                    "answer": "Non. Les fabricants décrivent cette structure surtout pour les surfaces en PVC. Sur un cadre en aluminium ou en bois, consultez le fabricant."
                 }
             ]
         }

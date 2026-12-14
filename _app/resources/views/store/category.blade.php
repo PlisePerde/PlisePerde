@@ -4,11 +4,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="category" :schema="false" :title="$name" :description="$description" :breadcrumbs="$breadcrumbs" :chips="$headerChips">
-        @if ($measuringGuideUrl)
-            <x-store.button variant="secondary" :href="$measuringGuideUrl">{{ __('page_header.measure_guide') }}</x-store.button>
-        @endif
-    </x-store.page-header>
+    <x-store.page-header :schema="false" :title="$name" :description="$description" :breadcrumbs="$breadcrumbs" />
 
     <x-store.subcategory-tiles :categories="$subcategories" />
 

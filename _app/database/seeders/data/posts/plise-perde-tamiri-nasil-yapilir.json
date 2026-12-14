@@ -1,0 +1,1134 @@
+{
+ "locales": {
+  "tr": {
+   "title": "Plise Perde Tamiri Nasıl Yapılır?",
+   "excerpt": "Plise perde tamiri teşhisle başlar: gerginlik ayarı, klips değişimi ve kanal temizliği evde yapılır; kopan ip, kumaş hasarı ve motor sorunu ayrıdır.",
+   "meta_title": "Plise Perde Tamiri Nasıl Yapılır? Arıza Rehberi",
+   "meta_description": "Plise Perde Tamiri Nasıl Yapılır? Belirtiden arızayı bulun, evde yapılabilecek onarımları ve uzman gereken durumları öğrenin. Pratik teşhis rehberi.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Plise perde tamiri, arızanın teşhisiyle başlar. Gerginlik ayarı, klips takası ve kanal temizliği evde yapılabilir. Kopan ip, hasarlı pile hattı ve motor arızası ise ayrı değerlendirilir. İp, kumaştan geçip profillerde kilitlenir; tek ipteki aksama tüm düzeni etkiler. Aynı belirti birden çok nedenden doğar. Yerinde durmayan perdede ip gevşek, braket de eğri çıkabilir. Tek bir klipsin kırılması bile perdeyi yerinden çıkarabilir. Nedeni bulmadan eleman takmak, aynı arızanın geri dönmesine yol açar. Önce belirtiyi saptayın, ardından <strong>nedene göre</strong> ilerleyin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Önce Teşhis: Belirtiden Nedene"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dokunmadan önce <em>ray ve braketin düzlüğünü</em> denetleyin. Montaj yüzeyi eğriyse perde hangi ipten çekilirse çekilsin yamuk çalışır. Perdeyi tam açıp kapatarak sorunun her konumda mı, belli bir noktada mı çıktığını izleyin. İpin geçiş yolunu iki yönden fotoğraflayın; kopma ya da söküm olursa yeniden kurmak kolaylaşır. Perdenin hangi yana yattığını yazın. Model adı ile ölçüleri de kaydedin; yedek ararken lazım olur. Mekanizmanın içte nasıl işlediğini merak ediyorsanız <a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">perdenin iç işleyişi</a> yazısı yol gösterir. Bu denemeyi yavaş ve zorlamadan yapın.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Belirtiye göre teşhis ve yönlendirme",
+     "columns": [
+      "Belirti",
+      "Olası neden",
+      "Ne yapılır?",
+      "Kendiniz mi, uzman mı?"
+     ],
+     "rows": [
+      [
+       "Perde yerinde durmuyor, kendiliğinden iniyor",
+       "İp gevşek ya da ipi sabitleyen parça kaymış",
+       "İp gerginliğini ayarlayın",
+       "Kendiniz"
+      ],
+      [
+       "Perde yamuk açılıyor",
+       "İki ipin gerginliği eşit değil ya da braket eğri",
+       "Braketi düzleyin, iplerin gerginliğini eşitleyin",
+       "Kendiniz; düzelmezse uzman"
+      ],
+      [
+       "Perde zor ve sert hareket ediyor",
+       "İp fazla gergin ya da kanalda kir var",
+       "Gerginliği azaltın, kanalı fırçalayın",
+       "Kendiniz"
+      ],
+      [
+       "Hareket sırasında gıcırtı geliyor",
+       "Kanalda toz var ya da ip bir delik kenarına sürtüyor",
+       "Kanalı temizleyin, ipin geçtiği delikleri inceleyin",
+       "Kendiniz; ses sürerse uzman"
+      ],
+      [
+       "Perde hiç hareket etmiyor",
+       "İp kopmuş",
+       "Tüm iplerin birlikte yenilenmesi gerekir",
+       "Kendiniz ya da uzman"
+      ],
+      [
+       "Perde yerinden çıkıyor",
+       "Klips ya da köşe takımı kırılmış",
+       "Profil ölçüsüne uygun parça takın",
+       "Kendiniz"
+      ],
+      [
+       "Pile hattı yırtılmış, kumaş solmuş ya da kıvrımlar bozulmuş",
+       "Kumaşın katlanma düzeni hasar görmüş",
+       "Onarım yoktur; yeni perde gerekir",
+       "Üretici ya da satıcı"
+      ],
+      [
+       "Motor ya da kumanda yanıt vermiyor",
+       "Elektrikli aksam arızalı",
+       "Kumanda pilini sınayın, sonrasına dokunmayın",
+       "Uzman"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Evde Yapılabilen Onarımlar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Perde kendiliğinden iniyorsa ip gevşemiştir. İki ip eşit gergin olmalıdır; biri gevşekse perde o yana yatar. Fazla gergin ip de aksaklık çıkarır: perde zor oynar, ray eğilebilir. İpi iki ucunda sabitleyen bir bileşen varsa ayar ondan yapılır; yoksa <em>ürünle gelen yönergeye</em> uyun. Yamuk çalışma çoğu zaman montajdan gelir: su terazisiyle braketlerin hizasını denetleyin, vidaları elle yoklayın. Braket eğriyse ipler eşitlense bile perde yan çalışır. Eğilmiş ray de aynı görüntüyü verir. Rayı zorlayıp doğrultmayın; üreticiye danışın.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Perdeyi tamamen kapatın, ip yolunu fotoğraflayın.",
+      "İpi sabitleyen parça varsa gevşetin.",
+      "İki ipi aynı miktarda çekin, gerginliği elinizle kıyaslayın.",
+      "Sabitleyen parçayı yeniden sıkın.",
+      "Perdeyi iki kez açıp kapatın; yamuklık sürüyorsa braket düzlüğüne dönün."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Klips ya da köşe takımı kırıldıysa perde yerinde durmaz. Yeni parçanın profil ölçüsüyle birebir uyması şarttır; milimetrelik fark mekanizmayı kilitler. Kırık olanı örnek alın, çıkarmadan önce konumunu fotoğraflayın. Ölçüye uygun <a href=\"/plise-perde-yedek-parca/\">uyumlu yedek parçalar</a> ayrı sayfada listelenir. Plastik gövdeyi pensle sökmeyin, çatlar. Gıcırtı ile sert hareket çoğu zaman kanaldaki tozdan gelir. Yumuşak, kuru bir fırçayı kanal boyunca tek yönde gezdirin. Yağ, sprey ya da nemli bez kullanmadan önce üretici talimatına bakın. Perdenin yıkanması için <a href=\"/plise-perde-temizligi-nasil-yapilir/\">perdenin genel temizliği</a> yöntemi gerekir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "İp Koptuysa Ne Yapılır?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bir ip koptuysa kalanlar da aynı yıpranmaya uğramıştır. Bu nedenle <u>hepsi birlikte</u> değişir. Yeni ipin kalınlığı eskisiyle eşleşmelidir; kalın ip profil deliklerinde sıkışır. Eski ipten kesilmiş bir örnek yanınızda olsun. Aşınma en sık delik kenarlarında ve uç kapaklarında başlar. Aynı yerde tekrar kopma oluyorsa iç yapıda keskin bir kenar ya da bozuk bir makara bulunabilir. Giderilmezse yenisi de orada kopar. Eski ipe yenisini düğümlemek kalıcı çözüm sayılmaz. <a href=\"/plise-perde-ipi-nasil-degistirilir/\">İpi baştan geçirme adımları</a> ayrı bir yazıda anlatılır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kumaş Hasarı Onarılır mı?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Küçük bir leke ya da yüzeysel çizik işleyişi bozmaz. <strong>Pile hattındaki yırtık</strong>, solma ve kıvrım bozulması ise onarılamaz. Şeffaf onarım bandı gibi çözümler geçici, estetik açıdan da sınırlıdır; kıvrım düzenini geri getirmez. Yurt dışındaki bir yedek parça satıcısının kılavuzu da bu hasarlarda perdenin değiştirilmesini söyler. Yalnız kumaşın yenilenip yenilenemeyeceği, perdenin üretim sistemine bağlıdır. Bunu perdeyi aldığınız firmaya sorun. Kumaş siparişi vermeden önce, sistemin buna izin verip vermediğini yazılı öğrenin. Aksi halde ödediğiniz tutar boşa gidebilir.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Hasara göre karar",
+     "columns": [
+      "Hasar",
+      "Onarılabilir mi?",
+      "Ne yapılır?"
+     ],
+     "rows": [
+      [
+       "Küçük yüzey lekesi ya da çizik",
+       "Estetik olarak",
+       "İşleyişi bozmuyorsa dokunmayın"
+      ],
+      [
+       "Pile hattında yırtık",
+       "Hayır",
+       "Yeni perde"
+      ],
+      [
+       "Solma ya da kıvrım bozulması",
+       "Hayır",
+       "Yeni perde"
+      ],
+      [
+       "Sökülen kenar",
+       "Güvenilir değil",
+       "Üreticiye danışın"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ne Zaman Uzman, Ne Zaman Yeni Perde?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Elektrikli aksama kendiniz müdahale etmeyin. <a href=\"/motorlu-plise-perde/\">Motorlu modellerde</a> motor, kart ve kablo işleri üreticiye ya da yetkili servise aittir. Kumanda pilini sınamak dışında açmayı denemeyin. Eğimli pencere ve cam arası sistemler kendi düzenlerine göre onarılır. Eğimli montajlı perdeler için de bu yola başvurun. Yenileme kararı çoğu zaman tek bir elemandan değil, birkaç aksamın birlikte yıpranmasından doğar. Aşağıdaki liste uzman ya da yeni alım gerektiren durumları sıralar. Garanti kapsamındaki ürünü sökmeden önce satıcıya yazın. Servis çağırırken belirtiyi, model adını hazır tutun.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Motor, kumanda ya da kablo arızası: yalnız uzman.",
+      "Rayda eğilme ya da çatlak: profili zorlamak hasarı büyütür.",
+      "Aynı ip tekrar tekrar kopuyor: iç yapıda hasar var.",
+      "Birden çok parça aynı anda arızalı: tek tek onarım anlamını yitirir.",
+      "Kumaş solmuş, pileler açılmış: yeni perde.",
+      "Yedek parça bulunamıyor: yeni perde."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tamirden Sonra Çocuk Güvenliği"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Onarım sırasında ipin boyu ya da yolu farklılaşabilir. Çocuk ve evcil hayvan bulunan evde bu ayrıntı önem taşır. Erişilebilir ip boğulma riski doğurur. EN 13120 standardı, iç mekân perdelerinde tehlikeli döngünün ortadan kalkmasını ister. Standart küçük çocuğu referans alır. Onarımdan sonra ipi <strong>serbest döngü</strong> oluşturmayacak biçimde bırakın. Sarkan ucun kalmadığından emin olmak için perdeyi tam açık ve tam kapalı konumda inceleyin. İzin verilen uzunluklar modele bağlıdır; sınırlar ürün etiketinde yazar. <a href=\"/cocuk-guvenligi/\">Onarım sonrası ip güvenliği</a> sayfasında konu ayrıntılıdır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tamirde Kaçınılacak Hatalar"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "İp koptuktan sonra perdeyi zorlayarak açıp kapatmak: kalan ipler de yorulur.",
+      "Profil ölçüsüne uymayan klips ya da köşe takımı kullanmak: mekanizma sıkışır.",
+      "Plastik gövdeyi pensle sökmek: gövde çatlar.",
+      "Kumaşı ütülemek ya da sıcak suyla düzeltmek: kıvrımlar bozulur.",
+      "Üretici izin vermeden yağ ya da kimyasal sürmek: kanal ve kumaş zarar görebilir."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perde ipi koparsa ne yapmalıyım?",
+     "answer": "Perdeyi zorlamayın. Kopan ipin yanında kalanlar da yıpranmıştır; hepsi birlikte yenilenir. Yeni ipin kalınlığı eskisiyle eşleşmeli, ip yolu önceden fotoğraflanmalıdır. Aynı noktada tekrar kopma oluyorsa ipin sürtündüğü keskin kenarı arayın. Ayrıntılı adımlar ayrı bir rehberde anlatılır. Kendiniz yapmak istemiyorsanız bir uzmana başvurun."
+    },
+    {
+     "question": "Plise perde neden kendi kendine iniyor?",
+     "answer": "En sık neden gevşek iptir. Tutucu ya da durdurucu düğme kaymış olabilir. Önce iki ipin gerginliğini ve braketin sıkılığını denetleyin. Gerginliği eşitledikten sonra perde yine iniyorsa sistem aşınmış ya da bir parçası bozulmuş demektir. O zaman yedek parça veya uzman desteği gerekir."
+    },
+    {
+     "question": "Plise perde yamuk açılıyorsa nasıl düzeltilir?",
+     "answer": "İki ipin gerginliği eşit olmalıdır; farklıysa perde gevşek tarafa yatar. Ray ile braketin düz durduğunu da denetleyin. Gerginliği eşitlemek ve montajı düzeltmek sonuç vermezse ip iç yolda bir yere takılıyor ya da ray eğilmiş olabilir. Eğilen profili kuvvetle doğrultmayın."
+    },
+    {
+     "question": "Plise perdenin kumaşı yırtılırsa tamir edilebilir mi?",
+     "answer": "Küçük yüzey hasarı estetik açıdan sınırlı onarılabilir. Pile hattındaki yırtık, açılan pile ya da sökülen kenar kalıcı onarılamaz. Üreticiler çoğunlukla bu durumda yeni perde önerir. Yalnız kumaşı yenilemenin mümkün olup olmadığı perdenin üretim sistemine bağlıdır; bunu üreticiye sorun."
+    },
+    {
+     "question": "Plise perde tamiri için yedek parça nereden alınır?",
+     "answer": "Parçanın profil ölçüsü ve ip kalınlığı perdenize uymalıdır. Uyumsuz parça mekanizmayı sıkıştırır. Eski klipsi ya da köşe takımını örnek olarak yanınıza alın. Parçayı perdeyi aldığınız üreticiden ya da yedek parça kategorisinden temin edin. Emin değilseniz ürün bilgisini üreticiye iletin."
+    },
+    {
+     "question": "Motorlu plise perde bozulursa kendim tamir edebilir miyim?",
+     "answer": "Elektrikli aksama müdahale etmeyin. Kumanda pilini yenilemek dışında motor, kart ve kablo işleri üreticiye ya da yetkili servise aittir. Yanlış müdahale sistemi bozar, güvenlik riski de doğurur. Belirtiyi not alıp üreticiyle iletişime geçin."
+    }
+   ]
+  },
+  "en": {
+   "title": "How to Repair a Pleated Blind",
+   "excerpt": "Repair starts with diagnosis: tension adjustment, clip replacement and channel cleaning are done at home; a broken cord, fabric damage and motor faults are separate.",
+   "meta_title": "How to Repair a Pleated Blind: Fault Guide",
+   "meta_description": "How to Repair a Pleated Blind: find the fault from the symptom, learn which repairs you can do at home and when an expert is needed. A practical guide.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Repairing a pleated blind starts with diagnosing the fault. Tension adjustment, clip replacement and channel cleaning can be done at home. A broken cord, a damaged pleat line and a motor fault are judged separately. The cord runs through the fabric and locks in the rails; a fault in one cord affects the whole system. The same symptom has more than one cause. On a blind that will not stay put, the cord may be slack and the bracket crooked. Even one broken clip can pull the blind loose. Fitting a part without finding the cause lets the same fault return. First pin down the symptom, then proceed <strong>by cause</strong>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Diagnosis First: From Symptom to Cause"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Before touching anything, check <em>that the rail and bracket are straight</em>. If the mounting surface is crooked, the blind runs slanted whichever cord is pulled. Open and close the blind fully and see whether the problem shows in every position or at one point. Photograph the cord path from two directions; this makes rebuilding easier after a break or removal. Write down which side the blind leans to. Record the model name and the dimensions too; you need them when looking for spares. If you wonder how the mechanism works inside, the article on <a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">the inner workings of the blind</a> is a guide. Do this test slowly and without force.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Diagnosis and referral by symptom",
+     "columns": [
+      "Symptom",
+      "Likely cause",
+      "What to do",
+      "Yourself or an expert?"
+     ],
+     "rows": [
+      [
+       "Blind does not stay in place, lowers by itself",
+       "Cord is slack or the part fixing the cord has slipped",
+       "Adjust the cord tension",
+       "Yourself"
+      ],
+      [
+       "Blind opens crooked",
+       "Tension of the two cords is uneven or the bracket is crooked",
+       "Level the bracket and equalize the cord tension",
+       "Yourself; an expert if it does not improve"
+      ],
+      [
+       "Blind moves hard and stiff",
+       "Cord is too tight or the channel is dirty",
+       "Reduce the tension and brush the channel",
+       "Yourself"
+      ],
+      [
+       "A squeak while moving",
+       "Dust in the channel or the cord rubs a hole edge",
+       "Clean the channel and check the holes the cord passes through",
+       "Yourself; an expert if the noise continues"
+      ],
+      [
+       "Blind does not move at all",
+       "Cord is broken",
+       "All the cords need to be replaced together",
+       "Yourself or an expert"
+      ],
+      [
+       "Blind comes off its mount",
+       "Clip or corner set is broken",
+       "Fit a part that matches the rail size",
+       "Yourself"
+      ],
+      [
+       "Pleat line is torn, fabric faded or pleats deformed",
+       "The folding pattern of the fabric is damaged",
+       "There is no repair; a new blind is needed",
+       "Manufacturer or seller"
+      ],
+      [
+       "Motor or remote does not respond",
+       "Electrical part is faulty",
+       "Test the remote battery; touch nothing beyond that",
+       "Expert"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Repairs You Can Do at Home"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If the blind lowers by itself, the cord has gone slack. Both cords must be equally taut; if one is slack, the blind leans that way. A cord too tight also causes trouble: the blind moves hard and the rail may bend. If a component fixes the cord, adjust from it; if not, follow <em>the instructions that came with the product</em>. Crooked running often comes from installation: check the brackets with a spirit level and test the screws by hand. A crooked bracket makes the blind run sideways even with equal cords. A bent rail gives the same picture. Do not force the rail straight; consult the manufacturer.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Close the blind fully and photograph the cord path.",
+      "If there is a part fixing the cord, loosen it.",
+      "Pull both cords by the same amount and compare the tension with your hand.",
+      "Tighten the fixing part again.",
+      "Open and close the blind twice; if the slant continues, go back to the bracket alignment."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If a clip or corner set is broken, the blind does not stay in place. The new part must match the rail size exactly; a millimeter of difference locks the mechanism. Take the broken one as a sample and photograph its position before taking it out. <a href=\"/en/pleated-blind-spare-parts/\">Compatible spare parts</a> are listed on a separate page. Do not pry out the plastic body with pliers; it cracks. A squeak and stiff movement often come from dust in the channel. Run a soft, dry brush along the channel in one direction. Check the manufacturer's instructions before using oil, spray or a damp cloth. Washing the blind needs the method in <a href=\"/en/how-to-clean-a-pleated-blind/\">general blind cleaning</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Do If the Cord Breaks"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If one cord broke, the others wore the same way. That is why <u>all of them</u> are replaced together. The new cord must match the old one in thickness; a thick cord jams in the rail holes. Keep a cut sample of the old cord. Wear starts most often at hole edges and end caps. If it breaks in the same place again, a sharp edge or faulty pulley may sit inside; unless removed, it breaks the new cord too. Knotting a new cord onto the old is not a lasting fix. The steps for <a href=\"/en/how-to-replace-a-pleated-blind-cord/\">threading the cord from scratch</a> are in another article.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Can Fabric Damage Be Repaired?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A small stain or a surface scratch does not affect operation. <strong>A tear in the pleat line</strong>, fading and pleat deformation cannot be repaired. Solutions such as clear repair tape are temporary and limited in looks; they do not restore the pleat pattern. A guide from a spare-parts seller abroad also says to replace the blind for these damages. Whether only the fabric can be renewed depends on the blind's production system. Ask the company you bought the blind from. Before ordering fabric, find out in writing whether the system allows it. Otherwise the amount you pay may be wasted.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Decision by damage",
+     "columns": [
+      "Damage",
+      "Repairable?",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Small surface stain or scratch",
+       "Cosmetically",
+       "Leave it if it does not affect operation"
+      ],
+      [
+       "Tear in the pleat line",
+       "No",
+       "New blind"
+      ],
+      [
+       "Fading or pleat deformation",
+       "No",
+       "New blind"
+      ],
+      [
+       "Frayed edge",
+       "Not reliable",
+       "Consult the manufacturer"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When an Expert, When a New Blind?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Do not tamper with the electrical parts yourself. On <a href=\"/en/motorised-pleated-blind/\">motorized models</a>, motor, board and cable work belongs to the manufacturer or an authorized service. Apart from testing the remote battery, do not try to open it. Sloped windows and between-the-glass systems are repaired according to their own design. Use that route for blinds on sloped installations too. The decision to replace often comes not from a single part but from several parts wearing out together. The list below shows the cases that need an expert or a new purchase. Write to the seller before taking a blind under warranty apart. Keep the symptom and the model name ready when you call service.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Motor, remote or cable fault: experts only.",
+      "Bend or crack in the rail: forcing the profile enlarges the damage.",
+      "The same cord breaks again and again: there is damage in the inner structure.",
+      "Several parts fail at once: repairing one by one loses its point.",
+      "Fabric faded, pleats opened: new blind.",
+      "No spare part can be found: new blind."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Child Safety After Repair"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>During repair the length or path of the cord may change. In a home with children and pets this detail matters. An accessible cord creates a strangulation risk. EN 13120 requires that dangerous loops be eliminated on indoor blinds. The standard takes a small child as its reference. After repair, leave the cord so that it forms no <strong>free loop</strong>. To be sure no dangling end is left, inspect the blind fully open and fully closed. The permitted lengths depend on the model; the limits are on the product label. The topic is covered in detail on the page on <a href=\"/en/child-safety/\">cord safety after repair</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mistakes to Avoid When Repairing"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Forcing the blind open and closed after a cord breaks: the remaining cords tire too.",
+      "Using a clip or corner set that does not match the rail size: the mechanism jams.",
+      "Prying out the plastic body with pliers: the body cracks.",
+      "Ironing the fabric or straightening it with hot water: the pleats are ruined.",
+      "Applying oil or chemicals without the manufacturer's permission: the channel and fabric can be damaged."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "What should I do if the pleated blind cord breaks?",
+     "answer": "Do not force the blind. The cords next to the broken one are worn too; all are replaced together. The new cord must match the old one in thickness, and the cord path must be photographed beforehand. If breakage happens again at the same point, look for the sharp edge the cord rubs against. The detailed steps are in a separate guide. If you do not want to do it yourself, turn to an expert."
+    },
+    {
+     "question": "Why does a pleated blind lower by itself?",
+     "answer": "The most common cause is a slack cord. The holder or the stop button may have slipped. First check the tension of the two cords and the tightness of the bracket. If the blind still lowers after you equalize the tension, the system is worn or a part is faulty. Then spare parts or expert help is needed."
+    },
+    {
+     "question": "How do I fix a pleated blind that opens crooked?",
+     "answer": "The tension of the two cords must be equal; if it differs, the blind leans to the slack side. Also check that the rail and bracket are straight. If equalizing the tension and fixing the installation do not help, the cord may be catching somewhere on the inner path or the rail may be bent. Do not straighten a bent profile by force."
+    },
+    {
+     "question": "Can a torn pleated blind fabric be repaired?",
+     "answer": "A small surface damage can be repaired to a limited cosmetic extent. A tear in the pleat line, an opened pleat or a frayed edge cannot be repaired permanently. Manufacturers mostly recommend a new blind in this case. Whether renewing only the fabric is possible depends on the production system of the blind; ask the manufacturer."
+    },
+    {
+     "question": "Where do I get spare parts for pleated blind repair?",
+     "answer": "The rail size and cord thickness of the part must fit your blind. An incompatible part jams the mechanism. Bring the old clip or corner set with you as a sample. Get the part from the manufacturer you bought the blind from or from the spare-parts category. If unsure, send the product information to the manufacturer."
+    },
+    {
+     "question": "If a motorized pleated blind breaks, can I repair it myself?",
+     "answer": "Do not tamper with the electrical parts. Apart from replacing the remote battery, motor, board and cable work belongs to the manufacturer or an authorized service. A wrong intervention breaks the system and creates a safety risk. Note the symptom and contact the manufacturer."
+    }
+   ]
+  },
+  "de": {
+   "title": "Wie repariert man ein Plissee?",
+   "excerpt": "Die Reparatur beginnt mit der Diagnose: Spannung einstellen, Clip ersetzen und Kanal reinigen gehen zu Hause; gerissene Schnur, Stoffschäden und Motorprobleme sind Sonderfälle.",
+   "meta_title": "Wie repariert man ein Plissee? Fehlerratgeber",
+   "meta_description": "Wie repariert man ein Plissee? Vom Symptom zur Ursache, mit Reparaturen für zu Hause und Hinweisen, wann Fachleute nötig sind. Ein Diagnoseleitfaden.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Die Reparatur eines Plissees beginnt mit der Diagnose. Spannung einstellen, Clip tauschen und Kanal reinigen sind zu Hause machbar. Gerissene Schnur, beschädigte Faltenlinie und Motorstörung werden getrennt beurteilt. Die Schnur läuft durch den Stoff und klemmt in den Schienen; eine Störung an einer Schnur beeinflusst das ganze System. Dasselbe Symptom hat oft mehrere Ursachen. Bleibt das Plissee nicht stehen, kann die Schnur locker oder der Halter schief sein. Schon ein einziger gebrochener Clip kann das Plissee lösen. Wer Teile tauscht, ohne die Ursache zu kennen, bekommt denselben Fehler zurück. Stellen Sie zuerst das Symptom fest und gehen Sie dann <strong>nach der Ursache</strong> vor.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Erst die Diagnose: vom Symptom zur Ursache"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Prüfen Sie vor jedem Eingriff, ob <em>Schiene und Halter gerade sitzen</em>. Ist die Montagefläche schief, läuft das Plissee schief, an welcher Schnur Sie auch ziehen. Öffnen und schließen Sie das Plissee ganz und beobachten Sie, ob das Problem überall oder nur an einer Stelle auftritt. Fotografieren Sie den Schnurverlauf aus zwei Richtungen; bei Riss oder Ausbau erleichtert das den Neuaufbau. Notieren Sie, zu welcher Seite das Plissee kippt. Halten Sie Modellnamen und Maße fest; sie werden bei der Ersatzteilsuche gebraucht. Wie der Mechanismus innen arbeitet, erklärt der Beitrag <a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">Funktionsweise des Plissees</a>. Gehen Sie langsam und ohne Gewalt vor.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Diagnose und Weiterleitung nach Symptom",
+     "columns": [
+      "Symptom",
+      "Mögliche Ursache",
+      "Was tun?",
+      "Selbst oder Fachbetrieb?"
+     ],
+     "rows": [
+      [
+       "Das Plissee bleibt nicht stehen, sinkt von selbst",
+       "Schnur locker oder das Teil, das sie fixiert, verrutscht",
+       "Schnurspannung einstellen",
+       "Selbst"
+      ],
+      [
+       "Das Plissee öffnet sich schief",
+       "Spannung beider Schnüre ungleich oder Halter schief",
+       "Halter ausrichten, Schnurspannung angleichen",
+       "Selbst; bei Misserfolg Fachbetrieb"
+      ],
+      [
+       "Das Plissee läuft schwer und hakt",
+       "Schnur zu straff oder Schmutz im Kanal",
+       "Spannung verringern, Kanal ausbürsten",
+       "Selbst"
+      ],
+      [
+       "Beim Bewegen quietscht es",
+       "Staub im Kanal oder die Schnur reibt an einer Lochkante",
+       "Kanal reinigen, Löcher der Schnur prüfen",
+       "Selbst; hält das Geräusch an, Fachbetrieb"
+      ],
+      [
+       "Das Plissee bewegt sich gar nicht",
+       "Schnur gerissen",
+       "Alle Schnüre gemeinsam erneuern",
+       "Selbst oder Fachbetrieb"
+      ],
+      [
+       "Das Plissee löst sich",
+       "Clip oder Eckstück gebrochen",
+       "Teil passend zum Schienenmaß einsetzen",
+       "Selbst"
+      ],
+      [
+       "Faltenlinie eingerissen, Stoff verblasst oder Falten verformt",
+       "Faltordnung des Stoffs beschädigt",
+       "Keine Reparatur möglich; neues Plissee nötig",
+       "Hersteller oder Händler"
+      ],
+      [
+       "Motor oder Fernbedienung reagiert nicht",
+       "Elektrik defekt",
+       "Batterie der Fernbedienung prüfen, sonst nichts anfassen",
+       "Fachbetrieb"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Reparaturen für zu Hause"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sinkt das Plissee von selbst, ist die Schnur locker. Beide Schnüre müssen gleich straff sein; ist eine locker, kippt das Plissee auf diese Seite. Auch eine zu straffe Schnur stört: Das Plissee läuft schwer, die Schiene kann sich verbiegen. Gibt es ein Teil, das die Schnur an beiden Enden fixiert, wird dort eingestellt; sonst folgen Sie <em>der Anleitung des Produkts</em>. Schiefer Lauf kommt oft von der Montage: Prüfen Sie die Halter mit der Wasserwaage und die Schrauben von Hand. Sitzt der Halter schief, läuft das Plissee seitlich, auch bei gleicher Schnurspannung. Eine verbogene Schiene zeigt dasselbe Bild. Biegen Sie sie nicht zurecht, fragen Sie den Hersteller.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Schließen Sie das Plissee ganz und fotografieren Sie den Schnurverlauf.",
+      "Lösen Sie das Teil, das die Schnur fixiert, falls vorhanden.",
+      "Ziehen Sie beide Schnüre um denselben Betrag an und vergleichen Sie die Spannung mit der Hand.",
+      "Ziehen Sie das Fixierteil wieder fest.",
+      "Öffnen und schließen Sie das Plissee zweimal; bleibt es schief, prüfen Sie erneut die Halter."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ist ein Clip oder Eckstück gebrochen, hält das Plissee nicht. Das neue Teil muss exakt zum Schienenmaß passen; ein Millimeter Unterschied blockiert den Mechanismus. Nehmen Sie das gebrochene Teil als Muster und fotografieren Sie vor dem Entfernen seine Lage. <a href=\"/de/plissee-ersatzteile/\">Passende Ersatzteile</a> sind auf einer eigenen Seite aufgelistet. Lösen Sie das Kunststoffgehäuse nicht mit der Zange, es bricht. Quietschen und schwerer Lauf kommen meist von Staub im Kanal. Führen Sie eine weiche, trockene Bürste in einer Richtung durch den Kanal. Lesen Sie die Herstellerangaben, bevor Sie Öl, Spray oder ein feuchtes Tuch verwenden. Für das Waschen brauchen Sie die Methode aus <a href=\"/de/wie-reinigt-man-ein-plissee/\">der allgemeinen Reinigung</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Was tun bei gerissener Schnur?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ist eine Schnur gerissen, sind die übrigen ebenso verschlissen. Deshalb werden <u>alle gemeinsam</u> gewechselt. Die neue Schnur muss so dick sein wie die alte; eine dickere klemmt in den Schienenlöchern. Halten Sie ein Stück der alten Schnur als Muster bereit. Verschleiß beginnt meist an Lochkanten und Endkappen. Reißt die Schnur wieder an derselben Stelle, kann innen eine scharfe Kante oder eine defekte Rolle sitzen. Wird das nicht behoben, reißt auch die neue dort. Eine neue Schnur an die alte zu knoten ist keine dauerhafte Lösung. Wie die Schnur komplett neu eingezogen wird, beschreibt <a href=\"/de/wie-wechselt-man-die-plissee-kordel/\">der Schnurwechsel</a> in einem eigenen Beitrag.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Lässt sich Stoffschaden reparieren?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein kleiner Fleck oder ein oberflächlicher Kratzer stört die Funktion nicht. <strong>Ein Riss in der Faltenlinie</strong>, Ausbleichen und verformte Falten lassen sich dagegen nicht reparieren. Lösungen wie transparentes Reparaturband sind vorübergehend und optisch begrenzt; die Faltordnung stellen sie nicht wieder her. Auch die Anleitung eines ausländischen Ersatzteilhändlers empfiehlt bei solchen Schäden den Austausch. Ob nur der Stoff erneuert werden kann, hängt vom Fertigungssystem des Plissees ab. Fragen Sie dazu die Firma, bei der Sie gekauft haben. Lassen Sie sich vor einer Stoffbestellung schriftlich bestätigen, dass das System das erlaubt. Sonst ist das Geld womöglich verloren.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Entscheidung je nach Schaden",
+     "columns": [
+      "Schaden",
+      "Reparierbar?",
+      "Was tun?"
+     ],
+     "rows": [
+      [
+       "Kleiner Fleck oder Kratzer",
+       "Optisch",
+       "Nicht anfassen, wenn die Funktion nicht leidet"
+      ],
+      [
+       "Riss in der Faltenlinie",
+       "Nein",
+       "Neues Plissee"
+      ],
+      [
+       "Verblasst oder Falten verformt",
+       "Nein",
+       "Neues Plissee"
+      ],
+      [
+       "Aufgelöster Rand",
+       "Nicht zuverlässig",
+       "Den Hersteller fragen"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann Fachbetrieb, wann neues Plissee?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Greifen Sie nicht selbst in die Elektrik ein. Bei <a href=\"/de/motorisiertes-plissee/\">motorisierten Modellen</a> sind Motor, Platine und Kabel Sache des Herstellers oder des autorisierten Service. Außer der Batterie der Fernbedienung öffnen Sie nichts. Schrägfenster und Systeme zwischen Scheiben werden nach ihrer eigenen Bauart repariert. Gehen Sie auch bei Plissees an Schrägfenstern so vor. Die Entscheidung für Ersatz folgt oft nicht aus einem einzelnen Teil, sondern aus dem gleichzeitigen Verschleiß mehrerer. Die Liste unten nennt Fälle für Fachleute oder Neukauf. Schreiben Sie dem Händler, bevor Sie ein Produkt in Garantie ausbauen. Halten Sie beim Anruf Symptom und Modellnamen bereit.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Motor-, Fernbedienungs- oder Kabelstörung: nur Fachleute.",
+      "Verbogene oder gerissene Schiene: Gewalt am Profil vergrößert den Schaden.",
+      "Dieselbe Schnur reißt immer wieder: Der Schaden sitzt im Inneren.",
+      "Mehrere Teile gleichzeitig defekt: Einzelreparaturen verlieren ihren Sinn.",
+      "Stoff verblasst, Falten aufgegangen: neues Plissee.",
+      "Ersatzteile nicht zu bekommen: neues Plissee."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kindersicherheit nach der Reparatur"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bei der Reparatur können Länge oder Verlauf der Schnur sich ändern. In Haushalten mit Kindern und Haustieren ist das wichtig. Erreichbare Schnüre bergen Strangulationsgefahr. Die Norm EN 13120 verlangt, dass bei Innenraumbehängen keine gefährliche Schlaufe entsteht. Die Norm geht vom Kleinkind aus. Lassen Sie die Schnur nach der Reparatur so, dass <strong>keine freie Schlaufe</strong> entsteht. Prüfen Sie das Plissee ganz geöffnet und ganz geschlossen, damit kein Ende herabhängt. Die zulässigen Längen hängen vom Modell ab; die Grenzen stehen auf dem Produktetikett. Das Thema wird auf der Seite <a href=\"/de/kindersicherheit/\">Schnursicherheit nach der Reparatur</a> ausführlich behandelt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fehler, die Sie bei der Reparatur vermeiden"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Das Plissee nach dem Riss mit Gewalt öffnen und schließen: Die übrigen Schnüre ermüden.",
+      "Einen Clip oder ein Eckstück verwenden, das nicht zum Schienenmaß passt: Der Mechanismus klemmt.",
+      "Das Kunststoffgehäuse mit der Zange lösen: Das Gehäuse bricht.",
+      "Den Stoff bügeln oder mit heißem Wasser glätten: Die Falten werden zerstört.",
+      "Öl oder Chemikalien ohne Erlaubnis des Herstellers auftragen: Kanal und Stoff können leiden."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Was tun, wenn die Plissee-Schnur reißt?",
+     "answer": "Bewegen Sie das Plissee nicht mit Gewalt. Neben der gerissenen sind auch die übrigen Schnüre verschlissen; alle werden gemeinsam erneuert. Die neue Schnur muss so dick sein wie die alte, der Verlauf wird vorher fotografiert. Reißt sie an derselben Stelle erneut, suchen Sie die scharfe Kante, an der sie reibt. Die Schritte stehen in einem eigenen Beitrag. Wollen Sie es nicht selbst tun, wenden Sie sich an einen Fachbetrieb."
+    },
+    {
+     "question": "Warum sinkt das Plissee von selbst?",
+     "answer": "Meist ist die Schnur locker. Halter oder Stopper können verrutscht sein. Prüfen Sie zuerst die Spannung beider Schnüre und den Sitz des Halters. Sinkt das Plissee nach dem Angleichen der Spannung weiter, ist das System verschlissen oder ein Teil defekt. Dann brauchen Sie Ersatzteile oder fachliche Hilfe."
+    },
+    {
+     "question": "Wie richtet man ein schief öffnendes Plissee?",
+     "answer": "Die Spannung beider Schnüre muss gleich sein; sonst kippt das Plissee zur lockeren Seite. Prüfen Sie auch, ob Schiene und Halter gerade sitzen. Helfen Angleichen und Montagekorrektur nicht, klemmt die Schnur an einer Stelle im Inneren oder die Schiene ist verbogen. Richten Sie das Profil nicht mit Kraft."
+    },
+    {
+     "question": "Lässt sich ein eingerissener Plisseestoff reparieren?",
+     "answer": "Kleine Oberflächenschäden lassen sich optisch nur begrenzt beheben. Ein Riss in der Faltenlinie, aufgegangene Falten oder ein aufgelöster Rand sind nicht dauerhaft reparierbar. Hersteller empfehlen dann meist ein neues Plissee. Ob sich nur der Stoff erneuern lässt, hängt vom Fertigungssystem des Plissees ab; fragen Sie den Hersteller."
+    },
+    {
+     "question": "Wo bekomme ich Ersatzteile für die Plissee-Reparatur?",
+     "answer": "Schienenmaß und Schnurdicke des Teils müssen zu Ihrem Plissee passen. Ein unpassendes Teil klemmt den Mechanismus. Nehmen Sie den alten Clip oder das Eckstück als Muster mit. Beziehen Sie das Teil beim Hersteller oder aus der Kategorie Ersatzteile. Sind Sie unsicher, schicken Sie die Produktangaben an den Hersteller."
+    },
+    {
+     "question": "Kann ich ein defektes motorisiertes Plissee selbst reparieren?",
+     "answer": "Greifen Sie nicht in die Elektrik ein. Außer dem Batteriewechsel der Fernbedienung gehören Motor, Platine und Kabel zum Hersteller oder zum autorisierten Service. Ein falscher Eingriff zerstört das System und birgt ein Sicherheitsrisiko. Notieren Sie das Symptom und wenden Sie sich an den Hersteller."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Comment réparer un store plissé ?",
+   "excerpt": "Réparer un store plissé commence par le diagnostic : tension du cordon, clip et canal se traitent à domicile ; cordon rompu, tissu abîmé et moteur sont à part.",
+   "meta_title": "Comment réparer un store plissé ? Guide des pannes",
+   "meta_description": "Comment réparer un store plissé ? Trouvez la panne d'après le symptôme, voyez les réparations possibles à domicile et les cas réservés au spécialiste.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>La réparation d'un store plissé commence par le diagnostic. Réglage de la tension, remplacement d'un clip et nettoyage du canal se font à domicile. Un cordon rompu, une ligne de pli abîmée et une panne de moteur se traitent à part. Le cordon traverse le tissu et se bloque dans les rails ; un seul cordon défaillant dérègle l'ensemble. Un symptôme a plusieurs causes. Un store qui ne tient pas peut avoir un cordon lâche ou un support de travers. Un seul clip cassé peut faire sortir le store. Poser une pièce sans trouver la cause ramène la panne. Relevez d'abord le symptôme, puis avancez <strong>selon la cause</strong>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "D'abord le diagnostic : du symptôme à la cause"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avant de toucher à quoi que ce soit, vérifiez <em>l'aplomb du rail et du support</em>. Si la surface de pose est de travers, le store se déforme quel que soit le cordon tiré. Ouvrez et fermez le store entièrement pour voir si le problème apparaît partout ou en un point précis. Photographiez le cheminement du cordon sous deux angles ; si le cordon casse ou si l'on démonte, la remise en état sera plus simple. Notez de quel côté le store penche. Inscrivez aussi le modèle et les dimensions, utiles pour chercher une pièce. Pour le fonctionnement interne, voyez <a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">le fonctionnement interne du store</a>. Faites ce test lentement, sans forcer.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Diagnostic et orientation selon le symptôme",
+     "columns": [
+      "Symptôme",
+      "Cause probable",
+      "Que faire ?",
+      "Soi-même ou spécialiste ?"
+     ],
+     "rows": [
+      [
+       "Le store ne tient pas, il descend tout seul",
+       "Cordon lâche ou pièce d'arrêt déplacée",
+       "Réglez la tension du cordon",
+       "Soi-même"
+      ],
+      [
+       "Le store s'ouvre de travers",
+       "Tension inégale des deux cordons ou support de travers",
+       "Redressez le support, égalisez la tension des cordons",
+       "Soi-même ; sinon spécialiste"
+      ],
+      [
+       "Le store bouge difficilement, avec dureté",
+       "Cordon trop tendu ou saleté dans le canal",
+       "Réduisez la tension, brossez le canal",
+       "Soi-même"
+      ],
+      [
+       "Un grincement se produit au mouvement",
+       "Poussière dans le canal ou cordon qui frotte sur un bord de trou",
+       "Nettoyez le canal, examinez les trous de passage",
+       "Soi-même ; si le bruit persiste, spécialiste"
+      ],
+      [
+       "Le store ne bouge plus du tout",
+       "Cordon rompu",
+       "Tous les cordons doivent être remplacés ensemble",
+       "Soi-même ou spécialiste"
+      ],
+      [
+       "Le store sort de son logement",
+       "Clip ou pièce d'angle cassé",
+       "Posez une pièce adaptée au profil",
+       "Soi-même"
+      ],
+      [
+       "Ligne de pli déchirée, tissu décoloré ou plis déformés",
+       "Le pliage du tissu est abîmé",
+       "Pas de réparation ; nouveau store nécessaire",
+       "Fabricant ou vendeur"
+      ],
+      [
+       "Moteur ou télécommande sans réponse",
+       "Partie électrique en panne",
+       "Testez la pile de la télécommande, ne touchez à rien d'autre",
+       "Spécialiste"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Réparations possibles à domicile"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un store qui descend tout seul a un cordon lâche. Les deux cordons doivent être également tendus ; si l'un est lâche, le store penche de ce côté. Trop tendu, le cordon gêne aussi : le store bouge mal et le rail peut se tordre. Si une pièce fixe les deux bouts du cordon, le réglage passe par elle ; sinon, suivez <em>la notice fournie</em>. Un fonctionnement de travers vient souvent de la pose : contrôlez les supports au niveau et les vis du doigt. Un support de travers incline le store même avec des cordons égaux ; un rail tordu aussi. Ne le redressez pas de force : consultez le fabricant.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Fermez entièrement le store et photographiez le cheminement du cordon.",
+      "Desserrez la pièce qui fixe le cordon, s'il y en a une.",
+      "Tirez les deux cordons de la même longueur et comparez la tension à la main.",
+      "Resserrez la pièce de fixation.",
+      "Ouvrez et fermez le store deux fois ; si l'inclinaison persiste, revoyez l'aplomb du support."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si un clip ou une pièce d'angle est cassé, le store ne tient pas. La nouvelle pièce doit correspondre exactement au profil ; un écart d'un millimètre bloque le mécanisme. Prenez la pièce cassée pour modèle ; photographiez sa position avant de la retirer. <a href=\"/fr/pieces-detachees-pour-stores-plisses/\">Les pièces de rechange compatibles</a> figurent sur une page à part. Ne retirez pas le boîtier plastique à la pince : il se fissure. Grincements et dureté viennent le plus souvent de la poussière du canal. Passez une brosse douce et sèche dans le canal, en un seul sens. Avant huile, spray ou chiffon humide, lisez la notice. Le lavage du store relève de <a href=\"/fr/comment-nettoyer-un-store-plisse/\">l'entretien courant du store</a>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Que faire si le cordon est rompu ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si un cordon est rompu, les autres ont subi la même usure. On les remplace donc <u>tous ensemble</u>. Le nouveau cordon doit avoir la même épaisseur que l'ancien ; un cordon épais se coince dans les trous du profil. Gardez un échantillon de l'ancien cordon. L'usure commence le plus souvent au bord des trous et aux capuchons d'extrémité. Si la rupture se reproduit au même endroit, un bord vif ou une poulie défectueuse se cache peut-être dans la structure. Sans correction, le nouveau cordon cassera aussi. Nouer le neuf à l'ancien n'est pas durable. <a href=\"/fr/comment-remplacer-le-cordon-d-un-store-plisse/\">Les étapes pour repasser le cordon</a> sont décrites dans un article à part.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Peut-on réparer le tissu ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Une petite tache ou une rayure superficielle ne gêne pas le fonctionnement. <strong>Une déchirure de la ligne de pli</strong>, une décoloration et des plis déformés ne se réparent pas. Un ruban de réparation transparent n'est qu'une solution provisoire, limitée sur le plan esthétique ; il ne rend pas l'ordre des plis. Le guide d'un vendeur de pièces étranger recommande aussi de remplacer le store. Seule la possibilité de renouveler le tissu dépend du système de fabrication ; demandez-le à l'entreprise qui vous a fourni le store. Avant de commander du tissu, faites confirmer par écrit que le système le permet. Sinon, la somme versée peut être perdue.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Décision selon le dégât",
+     "columns": [
+      "Dégât",
+      "Réparable ?",
+      "Que faire ?"
+     ],
+     "rows": [
+      [
+       "Petite tache ou rayure superficielle",
+       "Esthétiquement",
+       "Si le fonctionnement n'est pas gêné, n'y touchez pas"
+      ],
+      [
+       "Déchirure de la ligne de pli",
+       "Non",
+       "Nouveau store"
+      ],
+      [
+       "Décoloration ou plis déformés",
+       "Non",
+       "Nouveau store"
+      ],
+      [
+       "Bord défait",
+       "Pas fiable",
+       "Consultez le fabricant"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Spécialiste ou nouveau store : comment décider ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>N'intervenez pas vous-même sur la partie électrique. Sur <a href=\"/fr/store-plisse-motorise/\">les modèles motorisés</a>, moteur, carte et câbles relèvent du fabricant ou du service agréé. Hors le test de la pile de la télécommande, n'essayez pas d'ouvrir. Les fenêtres inclinées et les systèmes entre vitrages se réparent selon leur propre agencement. Les stores à pose inclinée suivent la même voie. La décision de remplacer vient souvent non d'une seule pièce, mais de l'usure de plusieurs organes ensemble. La liste ci-dessous énumère les cas qui demandent un spécialiste ou un nouveau store. Avant de démonter un produit sous garantie, écrivez au vendeur. Au service, donnez le symptôme et le modèle.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Panne de moteur, de télécommande ou de câble : spécialiste uniquement.",
+      "Rail tordu ou fissuré : forcer le profil aggrave le dégât.",
+      "Le même cordon casse sans cesse : la structure interne est abîmée.",
+      "Plusieurs pièces défaillantes à la fois : réparer pièce par pièce n'a plus de sens.",
+      "Tissu décoloré, plis ouverts : nouveau store.",
+      "Pièce de rechange introuvable : nouveau store."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sécurité des enfants après la réparation"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Lors d'une réparation, la longueur ou le chemin du cordon peut changer. Dans une maison avec enfants ou animaux, ce détail compte. Un cordon accessible crée un risque d'étranglement. La norme EN 13120 exige que les stores d'intérieur ne présentent aucune boucle dangereuse. Elle prend pour référence le jeune enfant. Après la réparation, ne laissez aucune <strong>boucle libre</strong> sur le cordon. Examinez le store entièrement ouvert, puis entièrement fermé, pour vous assurer qu'aucun bout ne pend. Les longueurs autorisées dépendent du modèle ; les limites figurent sur l'étiquette du produit. <a href=\"/fr/securite-des-enfants/\">La sécurité des cordons après réparation</a> est détaillée sur cette page.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Erreurs à éviter pendant la réparation"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Manœuvrer de force le store après la rupture d'un cordon : les cordons restants se fatiguent.",
+      "Poser un clip ou une pièce d'angle qui ne correspond pas au profil : le mécanisme se coince.",
+      "Retirer le boîtier plastique à la pince : le boîtier se fissure.",
+      "Repasser le tissu ou le redresser à l'eau chaude : les plis se déforment.",
+      "Huiler ou appliquer un produit chimique sans l'accord du fabricant : canal et tissu peuvent souffrir."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Que faire si le cordon du store plissé est rompu ?",
+     "answer": "Ne forcez pas le store. Les cordons restants sont aussi usés ; on les remplace tous ensemble. Le nouveau cordon doit avoir l'épaisseur de l'ancien, et son cheminement se photographie avant. Si la rupture revient au même point, cherchez le bord vif contre lequel il frotte. Les étapes sont décrites dans un guide à part. Sinon, adressez-vous à un spécialiste."
+    },
+    {
+     "question": "Pourquoi le store plissé descend-il tout seul ?",
+     "answer": "La cause la plus fréquente est un cordon lâche. L'arrêt ou le bouton d'arrêt a pu glisser. Contrôlez d'abord la tension des deux cordons et le serrage du support. Si le store descend encore après égalisation, le système est usé ou une pièce est défaillante. Il faut alors une pièce de rechange ou l'aide d'un spécialiste."
+    },
+    {
+     "question": "Comment redresser un store plissé qui s'ouvre de travers ?",
+     "answer": "La tension des deux cordons doit être égale ; sinon le store penche du côté lâche. Vérifiez aussi que le rail et le support sont droits. Si égaliser la tension et corriger la pose ne suffit pas, le cordon peut accrocher quelque part dans le cheminement, ou le rail est tordu. Ne redressez pas un profil tordu par la force."
+    },
+    {
+     "question": "Peut-on réparer le tissu déchiré d'un store plissé ?",
+     "answer": "Un petit dégât superficiel se répare avec un résultat esthétique limité. Une déchirure de la ligne de pli, un pli ouvert ou un bord défait ne se répare pas durablement. Les fabricants conseillent le plus souvent un nouveau store. La possibilité de renouveler seulement le tissu dépend du système de fabrication ; demandez-la au fabricant."
+    },
+    {
+     "question": "Où acheter des pièces de rechange pour réparer un store plissé ?",
+     "answer": "La pièce doit correspondre à votre store par la taille du profil et l'épaisseur du cordon. Une pièce incompatible bloque le mécanisme. Emportez l'ancien clip ou la pièce d'angle comme modèle. Procurez-vous la pièce auprès du fabricant du store ou dans la catégorie des pièces de rechange. En cas de doute, transmettez les informations du produit au fabricant."
+    },
+    {
+     "question": "Si mon store plissé motorisé tombe en panne, puis-je le réparer moi-même ?",
+     "answer": "N'intervenez pas sur la partie électrique. Hors le changement de pile de la télécommande, moteur, carte et câbles relèvent du fabricant ou du service agréé. Une intervention erronée endommage le système et crée un risque pour la sécurité. Notez le symptôme et contactez le fabricant."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Hoe repareer je een plisségordijn?",
+   "excerpt": "Herstel begint met de diagnose: spanning, klem en kanaal kunt u thuis aanpakken; een gebroken koord, stofschade en motorstoring zijn een ander geval.",
+   "meta_title": "Hoe repareer je een plisségordijn? Storingsgids",
+   "meta_description": "Hoe repareer je een plisségordijn? Vind de storing via het verschijnsel en lees wat u thuis kunt herstellen en wanneer een specialist nodig is.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Het herstel van een plisségordijn begint met de diagnose. Spanning bijstellen, een klem vervangen en het kanaal reinigen kunt u thuis. Een gebroken koord, beschadigde plooilijn en motorstoring beoordeelt u apart. Het koord loopt door de stof en vergrendelt in de profielen; een storing bij één koord raakt het hele systeem. Dezelfde klacht kan meerdere oorzaken hebben. Een gordijn dat niet blijft staan, heeft een los koord of een scheve houder. Eén gebroken klem kan het gordijn al laten losraken. Wie onderdelen vervangt zonder de oorzaak te kennen, krijgt dezelfde storing terug. Stel eerst het verschijnsel vast en ga dan <strong>op de oorzaak af</strong>.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Eerst diagnose: van verschijnsel naar oorzaak"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Controleer voordat u iets aanraakt <em>of profiel en houder recht zijn</em>. Is het montagevlak scheef, dan loopt het gordijn scheef, aan welk koord u ook trekt. Open en sluit het gordijn helemaal en kijk of het probleem overal optreedt of op één plek. Fotografeer de koordroute van twee kanten; dat helpt bij breuk of demontage. Noteer naar welke kant het gordijn hangt. Leg ook modelnaam en maten vast; u hebt ze nodig voor reserveonderdelen. Wilt u weten hoe het mechanisme binnenin werkt, lees dan <a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">de werking van het gordijn</a>. Doe deze proef langzaam en zonder kracht.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Diagnose en doorverwijzing per verschijnsel",
+     "columns": [
+      "Verschijnsel",
+      "Mogelijke oorzaak",
+      "Wat u doet",
+      "Zelf of specialist?"
+     ],
+     "rows": [
+      [
+       "Gordijn blijft niet staan en zakt vanzelf",
+       "Koord is los of het onderdeel dat het koord vastzet, is verschoven",
+       "Stel de koordspanning bij",
+       "Zelf"
+      ],
+      [
+       "Gordijn opent scheef",
+       "Spanning van de twee koorden verschilt of de houder staat scheef",
+       "Richt de houder recht en maak de spanning gelijk",
+       "Zelf; helpt het niet, specialist"
+      ],
+      [
+       "Gordijn beweegt zwaar en stroef",
+       "Koord te strak of vuil in het kanaal",
+       "Verminder de spanning, borstel het kanaal",
+       "Zelf"
+      ],
+      [
+       "Er klinkt gepiep bij beweging",
+       "Stof in het kanaal of koord schuurt langs een opening",
+       "Reinig het kanaal en bekijk de openingen waar het koord doorheen loopt",
+       "Zelf; blijft het geluid, specialist"
+      ],
+      [
+       "Gordijn beweegt helemaal niet",
+       "Koord gebroken",
+       "Alle koorden moeten samen worden vervangen",
+       "Zelf of specialist"
+      ],
+      [
+       "Gordijn komt los",
+       "Klem of hoekset gebroken",
+       "Plaats een onderdeel dat bij de profielmaat past",
+       "Zelf"
+      ],
+      [
+       "Plooilijn gescheurd, stof verkleurd of plooien vervormd",
+       "De vouwstructuur van de stof is beschadigd",
+       "Geen herstel mogelijk; nieuw gordijn nodig",
+       "Fabrikant of verkoper"
+      ],
+      [
+       "Motor of afstandsbediening reageert niet",
+       "Elektrisch deel defect",
+       "Test de batterij van de afstandsbediening en raak verder niets aan",
+       "Specialist"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Reparaties die u thuis kunt doen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Zakt het gordijn vanzelf, dan is het koord los. Beide koorden moeten even strak staan; is er één los, dan hangt het gordijn naar die kant. Een te strak koord geeft ook problemen: het gordijn loopt zwaar en het profiel kan buigen. Zit er een onderdeel dat het koord vastzet, stel dan daarmee af; anders volgt u <em>de bijgeleverde instructie</em>. Een scheve werking komt vaak van de montage: controleer met een waterpas de houders en voel aan de schroeven. Is een houder scheef, dan loopt het gordijn scheef, ook met gelijke koorden. Een gebogen profiel geeft hetzelfde beeld. Buig het niet recht, maar raadpleeg de fabrikant.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Sluit het gordijn helemaal en fotografeer het koordverloop.",
+      "Maak het onderdeel los dat het koord vastzet, als dat er is.",
+      "Trek beide koorden even ver aan en vergelijk de spanning met uw hand.",
+      "Zet het vastzettende onderdeel weer vast.",
+      "Open en sluit het gordijn twee keer; blijft het scheef, ga dan terug naar de stand van de houder."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is een klem of hoekset gebroken, dan blijft het gordijn niet hangen. Het nieuwe onderdeel moet precies bij de profielmaat passen; een millimeter verschil blokkeert het mechanisme. Neem het gebroken exemplaar als voorbeeld en fotografeer de plek vóór het weghalen. <a href=\"/nl/onderdelen-voor-plisse-gordijnen/\">Passende reserveonderdelen</a> staan op een aparte pagina. Haal het plastic niet los met een tang, want het barst. Piepen en zwaar lopen komen meestal van stof in het kanaal. Haal een zachte, droge borstel in één richting door het kanaal. Lees de fabrikantinstructie voordat u olie, spray of een vochtige doek gebruikt. Voor wassen is de methode van <a href=\"/nl/hoe-reinig-je-een-plissegordijn/\">het schoonmaken van het gordijn</a> nodig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat doet u als het koord is gebroken?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is er een koord gebroken, dan zijn de andere even versleten. Daarom vervangt u <u>alle samen</u>. De dikte van het nieuwe koord moet bij het oude passen; een dik koord klemt in de profielopeningen. Houd een afgeknipt stuk van het oude koord bij u. Slijtage begint meestal aan de randen van de openingen en bij de eindkappen. Breekt het koord steeds op dezelfde plek, dan zit er binnenin een scherpe rand of een kapotte katrol. Zonder herstel breekt het nieuwe koord daar ook. Een nieuw koord aan het oude knopen is geen blijvende oplossing. <a href=\"/nl/hoe-vervang-je-de-plisse-koord/\">De stappen om het koord opnieuw te leiden</a> staan in een apart artikel.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kan stofschade worden hersteld?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een kleine vlek of oppervlakkige kras stoort de werking niet. <strong>Een scheur in de plooilijn</strong>, verkleuring en vervormde plooien zijn niet te herstellen. Een transparante reparatietape is tijdelijk en ook uiterlijk beperkt; de plooiorde komt niet terug. De handleiding van een buitenlandse verkoper van reserveonderdelen raadt bij deze schade ook een nieuw gordijn aan. Of alleen de stof te vervangen is, hangt af van het productiesysteem van het gordijn. Vraag dat aan het bedrijf waar u het kocht. Laat vóór een stofbestelling schriftelijk bevestigen of het systeem dit toestaat. Anders kan het bedrag verloren gaan.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Besluit per schade",
+     "columns": [
+      "Schade",
+      "Te herstellen?",
+      "Wat u doet"
+     ],
+     "rows": [
+      [
+       "Kleine vlek of kras op het oppervlak",
+       "Uiterlijk wel",
+       "Laat het met rust als de werking niet lijdt"
+      ],
+      [
+       "Scheur in de plooilijn",
+       "Nee",
+       "Nieuw gordijn"
+      ],
+      [
+       "Verkleuring of vervormde plooien",
+       "Nee",
+       "Nieuw gordijn"
+      ],
+      [
+       "Losgeraakte rand",
+       "Niet betrouwbaar",
+       "Raadpleeg de fabrikant"
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer een specialist, wanneer een nieuw gordijn?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Grijp niet zelf in bij het elektrische deel. Bij <a href=\"/nl/gemotoriseerd-plissegordijn/\">modellen met motor</a> horen motor, print en kabel bij de fabrikant of een erkende service. Open niets behalve de batterij van de afstandsbediening. Schuine ramen en systemen tussen glas worden volgens hun eigen constructie hersteld. Ook voor gordijnen in een schuine montage geldt die route. De beslissing om te vervangen komt vaak niet van één onderdeel maar van slijtage van meerdere delen tegelijk. De lijst hieronder noemt gevallen voor een specialist of een nieuw gordijn. Schrijf de verkoper aan voordat u een product onder garantie losmaakt. Houd bij een servicebezoek het verschijnsel en de modelnaam klaar.</p>"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Storing van motor, afstandsbediening of kabel: alleen een specialist.",
+      "Profiel gebogen of gescheurd: forceren vergroot de schade.",
+      "Hetzelfde koord breekt telkens: er is schade aan de constructie.",
+      "Meerdere onderdelen zijn tegelijk defect: herstel per stuk heeft geen zin.",
+      "Stof verkleurd, plooien open: nieuw gordijn.",
+      "Reserveonderdelen niet te krijgen: nieuw gordijn."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kindveiligheid na het herstel"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij herstel kan de lengte of route van het koord veranderen. In een huis met kinderen en huisdieren telt dat detail. Een bereikbaar koord geeft een verstikkingsrisico. De norm EN 13120 eist dat gevaarlijke lussen bij binnenzonwering verdwijnen. De norm gaat uit van een jong kind. Laat het koord na het herstel zo hangen dat het <strong>geen vrije lus</strong> vormt. Bekijk het gordijn helemaal open en helemaal dicht om zeker te weten dat er geen hangend uiteinde is. De toegestane lengtes hangen af van het model; de grenzen staan op het productetiket. <a href=\"/nl/kindveiligheid/\">Koordveiligheid na herstel</a> staat op een aparte pagina.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fouten om te vermijden bij herstel"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het gordijn forceren na een gebroken koord: de overige koorden raken ook vermoeid.",
+      "Een klem of hoekset gebruiken die niet bij de profielmaat past: het mechanisme loopt vast.",
+      "Plastic met een tang losmaken: het plastic barst.",
+      "De stof strijken of met heet water rechtzetten: de plooien raken beschadigd.",
+      "Olie of chemicaliën gebruiken zonder toestemming van de fabrikant: kanaal en stof kunnen beschadigen."
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "question": "Wat doe ik als het koord van mijn plisségordijn breekt?",
+     "answer": "Forceer het gordijn niet. De koorden naast het gebroken koord zijn ook versleten, dus vervang ze allemaal. Het nieuwe koord moet even dik zijn als het oude en de route fotografeert u vooraf. Breekt het koord steeds op dezelfde plek, zoek dan een scherpe rand waar het langs schuurt. De stappen staan in een aparte gids. Wilt u het niet zelf doen, vraag dan een specialist."
+    },
+    {
+     "question": "Waarom zakt mijn plisségordijn vanzelf?",
+     "answer": "Meestal is een koord los. Het vastzetonderdeel of de stopknop kan zijn verschoven. Controleer eerst de spanning van beide koorden en de vastheid van de houder. Zakt het gordijn na het gelijkmaken nog steeds, dan is het systeem versleten of een onderdeel defect. Dan zijn reserveonderdelen of een specialist nodig."
+    },
+    {
+     "question": "Hoe corrigeer ik een plisségordijn dat scheef opent?",
+     "answer": "De spanning van beide koorden moet gelijk zijn; verschilt ze, dan hangt het gordijn naar de slappe kant. Controleer ook of profiel en houder recht staan. Helpen gelijke spanning en een rechte montage niet, dan blijft het koord ergens hangen of is het profiel gebogen. Buig een gebogen profiel niet met kracht recht."
+    },
+    {
+     "question": "Kan ik een gescheurde stof van een plisségordijn herstellen?",
+     "answer": "Een kleine oppervlakteschade is uiterlijk beperkt te herstellen. Een scheur in de plooilijn, open plooien of een losgeraakte rand zijn niet blijvend te herstellen. Fabrikanten raden dan meestal een nieuw gordijn aan. Of alleen de stof kan worden vervangen, hangt van het productiesysteem af; vraag het de fabrikant."
+    },
+    {
+     "question": "Waar koop ik reserveonderdelen voor het herstel van een plisségordijn?",
+     "answer": "Profielmaat en koorddikte moeten bij uw gordijn passen. Een onderdeel dat niet past, laat het mechanisme klemmen. Neem de oude klem of hoekset als voorbeeld mee. Koop het onderdeel bij de fabrikant van uw gordijn of in de categorie reserveonderdelen. Weet u het niet zeker, stuur de productgegevens dan naar de fabrikant."
+    },
+    {
+     "question": "Kan ik een kapot gemotoriseerd plisségordijn zelf herstellen?",
+     "answer": "Grijp niet in bij het elektrische deel. Behalve het vervangen van de batterij van de afstandsbediening horen motor, print en kabel bij de fabrikant of een erkende service. Verkeerd ingrijpen beschadigt het systeem en geeft een veiligheidsrisico. Noteer het verschijnsel en neem contact op met de fabrikant."
+    }
+   ]
+  }
+ }
+}

@@ -4,9 +4,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="content" :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs">
-        <x-store.contact-actions />
-    </x-store.page-header>
+    <x-store.page-header :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
 
     <article class="container-page section-space min-w-0">
         <div class="flex min-w-0 flex-col gap-stack">

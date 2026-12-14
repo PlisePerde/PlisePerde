@@ -14,6 +14,8 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\Relations\Pivot;
 use Illuminate\Support\Carbon;
 use Spatie\MediaLibrary\HasMedia;
 
@@ -64,5 +66,15 @@ final class Post extends Model implements HasMedia
     public function author(): BelongsTo
     {
         return $this->belongsTo(User::class, 'author_user_id');
+    }
+
+    /**
+     * The blog categories the post belongs to; `is_primary` marks the one the breadcrumb, the card label and the related reading follow.
+     *
+     * @return BelongsToMany<BlogCategory, $this, Pivot, 'pivot'>
+     */
+    public function categories(): BelongsToMany
+    {
+        return $this->belongsToMany(BlogCategory::class, 'blog_category_post')->withPivot('is_primary');
     }
 }

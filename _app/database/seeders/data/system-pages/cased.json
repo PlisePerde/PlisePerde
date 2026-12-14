@@ -2,542 +2,597 @@
  "kind": "system",
  "locales": {
   "tr": {
-   "title": "Kasalı Plise Perde",
+   "title": "Kasalı Plise Perde Sistemi",
    "slug": "kasali-plise-perde",
-   "summary": "Alüminyum kasa profili içine alınmış, pencere kanadına delmeden bütünleşen sistem — Perfect Fit tarzı modern çözüm.",
-   "meta_title": "Kasalı Plise Perde | Delmeden Montaj Sistemi",
-   "meta_description": "Kasalı Plise Perde: Perfect Fit sistemiyle pencere kanadına delmeden klipsle takılan çözüm. Çocuk güvenli, az ışık kaçıran, ölçüye özel üretim.",
+   "summary": "Katlı kumaşı alüminyum çerçevede taşıyan, kanada bağlanıp onunla birlikte açılan sistem. Yapısı, uygun açıklıklar ve sınırları bu sayfada anlatılıyor.",
+   "meta_title": "Kasalı Plise Perde Sistemi | Kanatla Hareket",
+   "meta_description": "Kasalı Plise Perde Sistemi: kumaşı alüminyum çerçevede taşıyıp pencere kanadıyla birlikte hareket eden yapı. Çalışma biçimi, uygun alanlar ve sınırlar.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Kasalı Plise Perde Sistemi, katlı kumaşı alüminyum bir çerçevede taşıyan, doğramaya bağlanan sistemdir. Duvara ya da tavana tutunmaz; açılır bölüme, yani kanada oturur. Kanat yatırıldığında ya da sonuna dek açıldığında örtü de onunla gelir. Dönüp açılan ve vasistas konumuna gelen modellerde bu davranış öne çıkar. Katlar profilin içinde toplanır, yan tarafa taşan parça kalmaz. Üst ya da alt çıtayı elle oynatırsınız; motorlu seçenekler de bulunur. Dışarıdan bakıldığında perde, camın uzantısı gibi görünür; <strong>camla birlikte yer değiştirir, perde sabit kalmaz</strong>.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Öne Çıkan Özellikler"
+     "text": "Alüminyum İskeletin Taşıdığı Düzen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sistemin kimliği iskelettedir. Kumaş, dört kenarı saran alüminyum profilin içinde katlanır. Klasik bir perdede ayrı bir montaj noktası gerekir. Burada gövde, cam çıtasına yerleşir. Asılı kordon bulunmadığı için yüzey düz kalır. Kanadı vasistasa aldığınızda örtü cama yakın durur, çünkü ikisi aynı parçanın üzerindedir. <em>Yer değiştiren şey, camın bütünüdür.</em> Çıta derinliği ve kasa kalınlığı, sistemin oturup oturmayacağını belirler. Bu iki ölçüyü üretici baştan sorar; tahminle ilerlenmez. Hazır modellerde bile çıtanın düzgünlüğü ayrıca bakılan bir noktadır, çünkü çarpık çıta çerçeveyi yerinde tutmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kasalı Yapının Öne Çıkan Özellikleri"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Delmeden Kurulum: Klipsli kasa sistemi sayesinde doğramaya zarar vermeden monte edilir.",
-      "Kanatla Bütünleşik: Perde pencere kanadıyla birlikte hareket eder; açık kanatta bile sabit durur.",
-      "Çocuk & Evcil Güvenli: Sarkan ip ve zincir yoktur; tamamen gövdeden kontrol edilir.",
-      "Az Işık Kaçağı: Kasa kenarları yan ışık sızıntısını minimize eder; karartmada üstün performans."
+      "Camla uyum: kanat açılırken ya da eğilirken örtü, camla aynı mesafede kalır.",
+      "Delmeden yerleşim: gövde doğramanın çıtasına oturduğu için duvarda iz oluşmaz.",
+      "İpsiz kullanım: elle oynayan çıtalar, asılı kordonu gereksiz kılar.",
+      "Düz duruş: katlar profilin içinde toplandığı için yüzey düzenli görünür.",
+      "Işık sınıfı: tül, yarı karartma ya da tam karartma seçilebilir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kasalı Plise Perde Sistemi Nedir?"
+     "text": "Hangi Açıklıklarda Çalışır"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kasalı plise perde, kumaş ve ray düzeneğinin dört kenarlı alüminyum bir kasa çerçevesi içine alındığı sistemdir. Kasa, pencere kanadının çıta profiline klipslerle tutturulur; vida veya delme gerektirmeden camla bütünleşmiş gibi görünür. Uluslararası piyasada \"Perfect Fit\" olarak da bilinen bu sistem, pencereyle birlikte açılıp kapanır.</p>"
+     "text": "<p>En uygun zemin, açılan ve vasistas çalışan PVC ya da alüminyum doğramalardır. Balkon kapısının camı da bu gruba girer. Havalandırmayı sık kullandığınız odalarda sistemin yararı hemen görülür; perde, camla birlikte yer değiştirir. Aşağıdaki tablo alışılmış üç durumu karşılaştırır. Her satırda sistemin yaptığı iş ile nelere bakılacağı yan yana durur. Kendi açıklığınızı satırlardan biriyle eşleştirdiğinizde karar kolaylaşır. Eşleşme yoksa komşu sistemler sıralanır; kasalı yapı her zaman ilk tercih sayılmaz; açıklığın yapısı belirler. Doğru eşleşme, sonradan çıkacak sorunları baştan eler.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Alan / pencere",
+      "Bu sistemin yaptığı",
+      "Dikkat edilecek nokta"
+     ],
+     "rows": [
+      [
+       "Vasistas kanat",
+       "Havalandırma sırasında perde camın önünde kalır",
+       "Açılma payı profille kapanmamalı"
+      ],
+      [
+       "Balkon kapısı camı",
+       "Kapı dönerken perdeyi birlikte taşır",
+       "Kapı kolunun profile çarpmaması denetlenir"
+      ],
+      [
+       "Çocuk odası",
+       "Sarkan ip bırakmaz",
+       "Çıtalar elle oynar, ulaşılmaz yükseklikte kalmamalı"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Nasıl Çalışır?"
+     "level": 2,
+     "text": "Başka Sistemin Gerektiği Durumlar"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kasa çerçevesi, pencere kanadının lastik fitilinin arkasına kayan özel klipslerle sabitlenir. Perde kasanın içinde alt-üst hareket eder; pencere kanadını açtığınızda perde de camla birlikte hareket eder. Bu sayede açılan pencerede bile perde yerinden oynamaz.</p>"
+     "text": "<p>Kasalı yapı her cama uymaz. Cam çıtası taşıyıcı olacak kadar derin değilse sistem oturmaz. Sabit camda açılma olmadığından asıl yarar kullanılmaz; orada <a href=\"/yatay-plise-perde/\">yatay plise perde</a> daha doğrudur. Çatıya eğik yerleşen camda <a href=\"/egimli-plise-perde/\">eğimli plise perde</a> düşünülür. Kumaşı camın iç aralığında barındıran farklı bir çözüm için <a href=\"/cift-cam-arasi-plise-perde/\">çift cam arası plise perde</a> vardır. Bütün seçenekleri yan yana görmek isterseniz <a href=\"/plise-perde-sistemleri/\">sistemler sayfası</a> bu karşılaştırmayı tek yerde toplar. Dar ya da yuvarlak çıtalı çerçeveler de başka çözüm ister. Bu durumda ölçü tahmin edilmez, doğrulanır.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantajları"
+     "level": 2,
+     "text": "Seçimden Önce Dört Soru"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Sıfır delme:</strong> Doğramaya tek bir vida bile atılmaz; kiralık evler ve kaplama doğramalar için ideal.",
-      "<strong>Bütünleşik görünüm:</strong> Kasa cam çerçevesini sarar; perde pencerenin parçası gibi durur.",
-      "<strong>Minimum ışık kaçağı:</strong> Kasa kenarları ışık sızıntısını ciddi ölçüde azaltır.",
-      "<strong>Çocuk güvenli:</strong> Sarkan kordon yoktur; kordsuz gövdeden kontrol edilir."
+      "Camınızın açılan ya da vasistas çalışan bir bölümü var mı?",
+      "Perdenin camla birlikte yer değiştirmesini istiyor musunuz?",
+      "Duvarda ya da tavanda delik açmak istemiyor musunuz?",
+      "Doğramanızda gövdeyi taşıyacak sağlam bir cam çıtası var mı?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İdeal Kullanım Alanları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "PVC pencere kanatları",
-      "Çift açılım (vasistas) pencereler",
-      "Kiralık ev ve ofisler",
-      "Çocuk ve bebek odaları",
-      "Kaplama/laminant doğramalar"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montaj Bilgisi"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ölçü, cam çıtası arasından alınır ve kasa o ölçüde üretilir. Montajda klipsler fitil arkasına kaydırılır; ortalama 5-10 dakika sürer ve alet gerektirmez. Pencere fitili uyumsuz nadir modellerde alternatif aparat öneriyoruz.</p>"
+     "text": "<p>Işık sınıfı odanın amacına göre seçilir. Hangi odada hangi sınıfın gerektiği, kullanım saatine bağlıdır. Tül gün ışığını süzer, yarı karartma yumuşatır. Tam karartmada kenarlardan hafif ışık sızabilir; <u>profil aralığı</u> bunu tümüyle gidermez. Bu yüzden yatak odasında ışık beklentisini baştan netleştirmek gerekir. Dokuyu ve rengi gün ışığında karşılaştırmak için <a href=\"/kumas-numuneleri/\">kumaş numunelerine</a> göz atabilirsiniz. Ölçü ve uygunluk soruları için ise <a href=\"/olcu-rehberi/\">ölçü rehberi</a> ayrıca hazırdır. <em>Doğramanın yapısı</em> kararı belirler; numune yalnızca görünümü netleştirir. Renk seçimi bundan sonra gelir; tonu odanın aydınlığıyla birlikte değerlendirmek yeterlidir.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kasalı plise perde pencere açılınca yerinde kalır mı?",
+     "answer": "Perde kanada bağlı olduğu için açılırken ya da eğilirken onunla birlikte gider. Camdan ayrılmaz, örtü rüzgârda sallanmaz. Açılma payının profille kapanmaması gerekir."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "question": "Kasalı sistemde ip ya da zincir bulunur mu?",
+     "answer": "Hayır. Kumaş, elle oynatılan üst ve alt çıtalarla yönetilir. Asılı kordon olmadığı için yüzey düz kalır. Motorlu seçenekler de vardır; bunlar ürün seçiminde ayrıca belirlenir."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Kasalı plise her PVC pencereye olur mu?",
-       "answer": "<p>Standart lastik fitilli PVC kanatların büyük çoğunluğuna uyar. Ölçü fotoğrafınızı paylaşırsanız üretimden önce uygunluk teyidi yapıyoruz.</p>"
-      },
-      {
-       "question": "Pencereyi açınca perde düşer mi?",
-       "answer": "<p>Hayır. Kasa kanada klipslerle sabitlendiği için pencereyi yatay veya vasistas açtığınızda perde camla birlikte hareket eder.</p>"
-      },
-      {
-       "question": "Ahşap veya alüminyum doğramaya olur mu?",
-       "answer": "<p>Kasalı sistem esasen PVC fitil profili gerektirir. Alüminyum/ahşap doğramalarda standart yatay plise veya telli sistemlerimiz daha uygundur.</p>"
-      },
-      {
-       "question": "Kasa rengi seçilebiliyor mu?",
-       "answer": "<p>Evet, kasa profilleri beyaz, gri, antrasit ve fildişi gibi doğrama renklerine uyumlu seçeneklerdedir.</p>"
-      }
-     ]
+     "question": "Kasalı plise perde ışığı tamamen keser mi?",
+     "answer": "Işık geçirgenliğini kumaşın sınıfı belirler: tül, yarı karartma ya da tam karartma. Tam karartma kumaşta bile kenarlardan hafif ışık sızabilir. Profil bunu tümüyle gidermez."
+    },
+    {
+     "question": "Kasalı sistem hangi pencerelerde kullanılmaz?",
+     "answer": "Cam çıtası gövdeyi taşıyacak kadar derin olmayan doğramalarda sistem oturmaz. Sabit camlarda açılma olmadığı için yararı azalır. Eğimli çatı pencereleri için eğimli sistem daha doğrudur."
     }
    ]
   },
   "en": {
-   "title": "Cased Pleated Blind",
+   "title": "Cased Pleated Blind System",
    "slug": "cased-pleated-blind",
-   "summary": "System integrated into an aluminium case profile, fitting the window sash without drilling — a modern Perfect Fit-style solution.",
-   "meta_title": "Cased Pleated Blind | Drill-Free Mounting System",
-   "meta_description": "Cased Pleated Blind: Perfect Fit system clipped onto the window sash without drilling. Child-safe, with low light leakage, and made to your measurements.",
+   "summary": "This system carries the pleated fabric in an aluminum frame that attaches to the sash and moves with it. Its structure, suitable openings and limits are explained here.",
+   "meta_title": "Cased Pleated Blind System | Moves With the Sash",
+   "meta_description": "Cased Pleated Blind System: an aluminum frame carries the fabric and moves together with the window sash. How it works, suitable spaces and limits.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The Cased Pleated Blind System carries the pleated fabric in an aluminum frame that attaches to the window frame. It does not hold on to the wall or the ceiling; it sits on the part that opens, the sash. When the sash is tilted or opened all the way, the blind comes with it. This behavior stands out on turn and tilt models. The pleats gather inside the profile, so no part spills over to the side. You move the top or bottom rail by hand; motorized options are available too. Seen from outside, the blind looks like an extension of the glass: <strong>it moves together with the glass and does not stay fixed</strong>.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Key Features"
+     "text": "The Layout the Aluminum Frame Carries"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The identity of the system lies in its frame. The fabric folds inside an aluminum profile that surrounds all four edges. A classic blind needs a separate mounting point. Here the body sits on the glazing bead. Since there is no hanging cord, the surface stays flat. When you tilt the sash, the blind stays close to the glass, because both are on the same part. <em>What moves is the glass as a whole.</em> The bead depth and the frame thickness decide whether the system will fit. The manufacturer asks for these two measurements up front; nobody goes by guesswork. Even on ready-made models, whether the bead is straight is checked separately, because a warped bead cannot hold the frame in place.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Key Features of the Cased Design"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Drill-Free Installation: Installed without damaging the frame thanks to the clip case system.",
-      "Integrated with the Sash: The blind moves with the window sash; stays fixed even on an open sash.",
-      "Child & Pet Safe: No hanging rope or chain; fully controlled from the body.",
-      "Low Light Leakage: Case edges minimise side light leakage; superior performance in blackout."
+      "Moves with the glass: when the sash opens or tilts, the blind stays at the same distance from the glass.",
+      "No drilling: the body sits on the bead of the window frame, so the wall is left unmarked.",
+      "Cordless use: rails you move by hand make a hanging cord unnecessary.",
+      "A flat look: the pleats gather inside the profile, so the surface looks tidy.",
+      "Light level: sheer, light filtering or blackout can be chosen."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "What Is the Cased Pleated Blind System?"
+     "text": "Which Openings It Works On"
     },
     {
      "type": "paragraph",
-     "text": "<p>The cased pleated blind is a system where the fabric and rail assembly is enclosed inside a four-edged aluminium case frame. The case is fixed to the glazing bead profile of the window sash with clips; it looks integrated with the glass without requiring screws or drilling. This system, also known internationally as \"Perfect Fit\", opens and closes together with the window.</p>"
+     "text": "<p>The best base is a PVC or aluminum window frame with tilting and turning sashes. The glass of a balcony door also falls into this group. In rooms where you ventilate often, the benefit is seen right away; the blind moves together with the glass. The table below compares three familiar situations. In each row, what the system does and what to check sit side by side. Once you match your own opening to one of the rows, the decision gets easier. If there is no match, neighboring systems come next; the cased design is not always the first choice, because the structure of the opening decides. A correct match rules out later problems from the start.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Space / window",
+      "What this system does",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "Tilting sash",
+       "Keeps the blind in front of the glass during ventilation",
+       "The tilt gap must not be blocked by the profile"
+      ],
+      [
+       "Balcony door glass",
+       "Carries the blind along as the door swings",
+       "Check that the door handle does not hit the profile"
+      ],
+      [
+       "Child's room",
+       "Leaves no hanging cord",
+       "The rails move by hand, so they must not sit at an unreachable height"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "How Does It Work?"
+     "level": 2,
+     "text": "When Another System Is Needed"
     },
     {
      "type": "paragraph",
-     "text": "<p>The case frame is fixed with special clips that slide behind the rubber gasket of the window sash. The blind moves up and down inside the case; when you open the window sash, the blind also moves with the glass. This way, even on an open window the blind does not move from its place.</p>"
+     "text": "<p>The cased design does not suit every window. If the glazing bead is not deep enough to carry the frame, the system will not sit. On fixed glass nothing opens, so the main benefit goes unused; there, a <a href=\"/en/horizontal-pleated-blind/\">horizontal pleated blind</a> is the better choice. For glass set into a pitched roof, consider a <a href=\"/en/sloped-pleated-blind/\">sloped pleated blind</a>. For a different solution that keeps the fabric inside the gap between the panes, there is the <a href=\"/en/between-glass-pleated-blind/\">between-glass pleated blind</a>. If you would like to see all the options side by side, the <a href=\"/en/systems/\">systems page</a> collects this comparison in one place. Narrow frames and frames with round beads also call for another solution. In that case, the measurement is not guessed but verified.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Advantages"
+     "level": 2,
+     "text": "Four Questions Before You Choose"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Zero drilling:</strong> Not a single screw is driven into the frame; ideal for rental homes and clad frames.",
-      "<strong>Integrated appearance:</strong> The case wraps the glass frame; the blind looks like part of the window.",
-      "<strong>Minimum light leakage:</strong> Case edges significantly reduce light seepage.",
-      "<strong>Child-safe:</strong> There is no hanging cord; it is controlled from the cordless body."
+      "Does your window have a section that opens or tilts?",
+      "Do you want the blind to move together with the glass?",
+      "Do you prefer not to drill holes in the wall or the ceiling?",
+      "Does your window frame have a sturdy glazing bead to carry the body?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideal Use Areas"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "PVC window sashes",
-      "Double-opening (tilt-turn) windows",
-      "Rented homes and offices",
-      "Children's and baby rooms",
-      "Coated/laminated frames"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Installation Information"
     },
     {
      "type": "paragraph",
-     "text": "<p>The measurement is taken between the glazing beads and the frame is produced to that size. During mounting the clips are slid behind the bead; it takes 5-10 minutes on average and requires no tools. For rare models with incompatible window beads we recommend alternative fittings.</p>"
+     "text": "<p>The light level is chosen according to the purpose of the room. Which level a room needs depends on the hours it is used. A sheer fabric filters daylight, and light filtering softens it. With blackout, a little light can leak in around the edges; the <u>gap in the profile</u> does not remove this completely. That is why, in a bedroom, you should settle your expectations about light from the start. To compare texture and color in daylight, you can look at the <a href=\"/en/fabric-samples/\">fabric samples</a>. For questions about measuring and fit, the <a href=\"/en/measuring-guide/\">measuring guide</a> is also ready. <em>The structure of the window frame</em> decides the matter; a sample only clarifies the look. The choice of color comes after that; it is enough to judge the tone together with the brightness of the room.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Does a cased pleated blind stay in place when the window opens?",
+     "answer": "Because the blind is attached to the sash, it goes with the sash when it opens or tilts. It does not separate from the glass, and the fabric does not sway in the wind. The tilt gap must not be blocked by the profile."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Frequently Asked Questions"
+     "question": "Does the cased system have a cord or a chain?",
+     "answer": "No. The fabric is operated with top and bottom rails that you move by hand. Because there is no hanging cord, the surface stays flat. Motorized options exist too; they are specified separately when you choose the product."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Does cased pleated fit every PVC window?",
-       "answer": "<p>It fits the vast majority of standard rubber-gasket PVC sashes. If you share your measurement photo, we confirm compatibility before production.</p>"
-      },
-      {
-       "question": "Does the blind fall when the window is opened?",
-       "answer": "<p>No. Since the case is fixed to the sash with clips, when you open the window horizontally or tilt-and-turn, the blind moves with the glass.</p>"
-      },
-      {
-       "question": "Does it work on wooden or aluminium frames?",
-       "answer": "<p>The cased system essentially requires a PVC gasket profile. On aluminium/wooden frames, our standard horizontal pleated or corded systems are more suitable.</p>"
-      },
-      {
-       "question": "Can the case colour be selected?",
-       "answer": "<p>Yes, case profiles are available in options compatible with frame colours such as white, grey, anthracite and ivory.</p>"
-      }
-     ]
+     "question": "Does a cased pleated blind block all the light?",
+     "answer": "The fabric's light level decides this: sheer, light filtering or blackout. Even with blackout fabric, a little light can leak in around the edges. The profile does not remove this completely."
+    },
+    {
+     "question": "Which windows is the cased system not used on?",
+     "answer": "The system will not sit on window frames where the glazing bead is not deep enough to carry the body. On fixed glass, its benefit is reduced because nothing opens. For sloped roof windows, the sloped system is the better choice."
     }
    ]
   },
   "de": {
-   "title": "Kassettenplissee",
+   "title": "Kassettenplissee-System",
    "slug": "kassettenplissee",
-   "summary": "System, in ein Aluminium-Kassettenprofil integriert, montiert sich bohren-frei am Fensterflügel — eine moderne Perfect-Fit-Lösung.",
-   "meta_title": "Kassettenplissee | Bohrfreies Montagesystem",
-   "meta_description": "Kassettenplissee: Perfect-Fit-System, das bohrfrei am Fensterflügel einrastet. Kindersicher, mit geringem Lichteinfall am Rand und als Maßanfertigung.",
+   "summary": "Das gefaltete Gewebe sitzt in einem Aluminiumrahmen, der am Flügel befestigt ist und sich mit ihm öffnet. Aufbau, geeignete Öffnungen und Grenzen erklärt diese Seite.",
+   "meta_title": "Kassettenplissee-System | Bewegt sich mit dem Flügel",
+   "meta_description": "Kassettenplissee-System: Das Gewebe sitzt im Aluminiumrahmen und bewegt sich mit dem Fensterflügel. Funktionsweise, geeignete Fenster und Grenzen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Das Kassettenplissee-System trägt das gefaltete Gewebe in einem Aluminiumrahmen, der am Fensterprofil befestigt wird. Es hängt nicht an der Wand oder an der Decke, sondern sitzt am beweglichen Teil, dem Flügel. Wird der Flügel gekippt oder ganz geöffnet, kommt das Plissee mit. Bei Dreh- und Kippfenstern fällt dieses Verhalten besonders auf. Die Falten sammeln sich im Profil, nichts ragt zur Seite heraus. Die obere oder untere Leiste bewegen Sie von Hand; es gibt auch motorisierte Varianten. Von außen betrachtet wirkt das Plissee wie eine Verlängerung der Scheibe; <strong>es bewegt sich mit dem Glas, das Plissee bleibt nicht stehen</strong>.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Hauptmerkmale"
+     "text": "Der Aufbau mit Aluminiumgerüst"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Besonderheit des Systems liegt im Gerüst. Das Gewebe faltet sich im Aluminiumprofil, das alle vier Kanten umschließt. Bei einem klassischen Plissee braucht es eine eigene Befestigungsstelle. Hier sitzt der Korpus an der Glasleiste. Da keine Schnur herabhängt, bleibt die Fläche glatt. Kippen Sie den Flügel, bleibt das Plissee nah an der Scheibe, denn beide sitzen am selben Bauteil. <em>Was sich bewegt, ist die gesamte Scheibe.</em> Ob das System passt, hängt von der Tiefe der Glasleiste und der Stärke des Rahmens ab. Diese beiden Maße fragt der Hersteller vorab ab; geschätzt wird nicht. Selbst bei fertigen Modellen wird die Ebenheit der Leiste eigens geprüft, denn eine verzogene Leiste hält den Rahmen nicht an seinem Platz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Die Merkmale des Kassettenaufbaus"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Montage ohne Bohren: Wird dank des Clip-Kassettensystems montiert, ohne den Rahmen zu beschädigen.",
-      "Mit dem Flügel integriert: Das Plissee bewegt sich mit dem Fensterflügel; bleibt auch am offenen Flügel fixiert.",
-      "Kinder- & Haustiersicher: Keine hängenden Seile oder Ketten; vollständig am Griff gesteuert.",
-      "Wenig Lichtaustritt: Kassettenkanten minimieren seitlichen Lichteinfall; überlegene Leistung bei Abdunklung."
+      "Gleichlauf mit der Scheibe: Beim Öffnen oder Kippen des Flügels bleibt das Plissee im gleichen Abstand zur Scheibe.",
+      "Befestigung ohne Bohren: Der Korpus sitzt an der Leiste des Fensterprofils, an der Wand bleiben keine Spuren.",
+      "Bedienung ohne Schnur: Von Hand bewegte Leisten machen eine herabhängende Schnur überflüssig.",
+      "Ebene Optik: Die Falten sammeln sich im Profil, die Fläche wirkt ordentlich.",
+      "Lichtklasse: Lichtdurchlässig, halbverdunkelnd oder vollständig verdunkelnd lässt sich wählen."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Was ist das Kassetten-Plissee-System?"
+     "text": "Bei welchen Öffnungen es funktioniert"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das Kassetten-Plissee ist ein System, bei dem Stoff und Schienenkonstruktion in einen vierkantigen Aluminiumrahmen eingefasst sind. Die Kassette wird mit Clips am Glasleistenprofil des Fensterflügels befestigt; sie sieht aus wie mit dem Glas integriert, ohne dass Schrauben oder Bohren nötig sind. Dieses international als \"Perfect Fit\" bekannte System öffnet und schließt sich mit dem Fenster.</p>"
+     "text": "<p>Am besten geeignet sind Dreh- und Kippfenster aus Kunststoff oder Aluminium. Auch die Scheibe einer Balkontür gehört dazu. In Räumen, die Sie häufig lüften, zeigt sich der Nutzen des Systems sofort; das Plissee bewegt sich mit der Scheibe. Die folgende Tabelle vergleicht drei übliche Fälle. In jeder Zeile stehen die Leistung des Systems und die zu prüfenden Punkte nebeneinander. Wenn Sie Ihre eigene Öffnung einer der Zeilen zuordnen, fällt die Entscheidung leichter. Passt keine, werden die Nachbarsysteme aufgelistet; das Kassettensystem ist nicht immer die erste Wahl, die Bauweise der Öffnung entscheidet. Die richtige Zuordnung schließt spätere Probleme von vornherein aus.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bereich / Fenster",
+      "Was dieses System leistet",
+      "Worauf zu achten ist"
+     ],
+     "rows": [
+      [
+       "Kippflügel",
+       "Das Plissee bleibt beim Lüften vor der Scheibe",
+       "Der Öffnungsspalt darf nicht vom Profil verschlossen werden"
+      ],
+      [
+       "Scheibe der Balkontür",
+       "Nimmt das Plissee beim Drehen der Tür mit",
+       "Prüfen, dass der Türgriff nicht am Profil anschlägt"
+      ],
+      [
+       "Kinderzimmer",
+       "Lässt keine herabhängende Schnur zurück",
+       "Die Leisten werden von Hand bewegt und dürfen nicht außer Reichweite liegen"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Wie funktioniert es?"
+     "level": 2,
+     "text": "Wann ein anderes System nötig ist"
     },
     {
      "type": "paragraph",
-     "text": "<p>Der Kassettenrahmen wird mit speziellen Clips fixiert, die hinter die Gummidichtung des Fensterflügels gleiten. Das Plissee bewegt sich innerhalb der Kassette auf und ab; wenn Sie den Fensterflügel öffnen, bewegt sich das Plissee mit dem Glas. So bleibt das Plissee auch am offenen Fenster an Ort und Stelle.</p>"
+     "text": "<p>Das Kassettensystem passt nicht zu jeder Scheibe. Ist die Glasleiste nicht tief genug, um den Korpus zu tragen, sitzt das System nicht. An einer Festverglasung wird der eigentliche Vorteil nicht genutzt, weil sie sich nicht öffnet; dort ist das <a href=\"/de/horizontales-plissee/\">horizontale Plissee</a> richtiger. Bei einer Scheibe, die schräg im Dach sitzt, kommt das <a href=\"/de/schraegplissee/\">Schrägplissee</a> in Betracht. Für eine andere Lösung, die das Gewebe im Zwischenraum der Scheiben unterbringt, gibt es das <a href=\"/de/zwischenverglasungsplissee/\">Zwischenverglasungsplissee</a>. Wenn Sie alle Optionen nebeneinander sehen möchten, bündelt die <a href=\"/de/plissees-systeme/\">Seite der Systeme</a> diesen Vergleich an einer Stelle. Auch schmale Rahmen oder solche mit runden Leisten brauchen eine andere Lösung. In diesem Fall wird das Maß nicht geschätzt, sondern geprüft.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Vorteile"
+     "level": 2,
+     "text": "Vier Fragen vor der Auswahl"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Null Bohren:</strong> Es wird nicht eine einzige Schraube in den Rahmen gesetzt; ideal für Mietwohnungen und furnierte Rahmen.",
-      "<strong>Integriertes Erscheinungsbild:</strong> Die Kassette umschließt den Glasrahmen; das Plissee wirkt wie ein Teil des Fensters.",
-      "<strong>Minimaler Lichteinfall:</strong> Die Kassettenkanten reduzieren den Lichteinfall deutlich.",
-      "<strong>Kindersicher:</strong> Es gibt keine hängende Schnur; es wird am schnurlosen Griff gesteuert."
+      "Hat Ihre Scheibe einen Teil, der sich öffnen oder kippen lässt?",
+      "Soll sich das Plissee mit der Scheibe bewegen?",
+      "Möchten Sie keine Löcher in Wand oder Decke bohren?",
+      "Hat Ihr Fensterprofil eine stabile Glasleiste, die den Korpus tragen kann?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale Einsatzbereiche"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "PVC-Fensterflügel",
-      "Dreh-Kipp-Fenster",
-      "Mietwohnungen und Büros",
-      "Kinder- und Babyzimmer",
-      "Beschichtete/laminierte Rahmen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montageinformationen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das Maß wird zwischen den Glasleisten abgenommen und der Rahmen wird in diesem Maß gefertigt. Bei der Montage werden die Clips hinter die Glasleiste geschoben; dauert im Schnitt 5-10 Minuten und erfordert kein Werkzeug. Für seltene Modelle mit inkompatiblen Glasleisten empfehlen wir alternative Beschläge.</p>"
+     "text": "<p>Die Lichtklasse richtet sich nach dem Zweck des Raums. Welche Klasse in welchem Raum nötig ist, hängt von der Nutzungszeit ab. Lichtdurchlässiger Stoff filtert das Tageslicht, halbverdunkelnd mildert es. Bei vollständiger Verdunklung kann an den Rändern leicht Licht eindringen; der <u>Spalt am Profil</u> beseitigt das nicht ganz. Deshalb sollten Sie Ihre Lichtvorstellung im Schlafzimmer von Anfang an klären. Um Gewebe und Farbe bei Tageslicht zu vergleichen, sehen Sie sich die <a href=\"/de/stoffmuster/\">Stoffmuster</a> an. Für Fragen zu Maß und Eignung steht die <a href=\"/de/messanleitung/\">Messanleitung</a> bereit. <em>Der Aufbau des Fensterprofils</em> entscheidet; das Muster schärft nur den Eindruck. Die Wahl der Farbe kommt danach; es genügt, den Ton zusammen mit der Helligkeit des Raums zu beurteilen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Bleibt das Kassettenplissee beim Öffnen des Fensters an seinem Platz?",
+     "answer": "Da das Plissee am Flügel befestigt ist, geht es beim Öffnen oder Kippen mit. Es löst sich nicht von der Scheibe, und der Behang schwingt im Wind nicht. Der Öffnungsspalt darf nicht vom Profil verschlossen werden."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Häufig gestellte Fragen"
+     "question": "Gibt es beim Kassettensystem Schnur oder Kette?",
+     "answer": "Nein. Das Gewebe wird über die von Hand bewegten oberen und unteren Leisten gesteuert. Da keine Schnur herabhängt, bleibt die Fläche glatt. Es gibt auch motorisierte Varianten; sie werden bei der Produktwahl gesondert festgelegt."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Passt Kassetten-Plissee an jedes PVC-Fenster?",
-       "answer": "<p>Es passt zu den meisten Standard-PVC-Flügeln mit Gummidichtung. Wenn Sie Ihr Maßfoto teilen, bestätigen wir die Eignung vor der Produktion.</p>"
-      },
-      {
-       "question": "Fällt das Plissee beim Öffnen des Fensters?",
-       "answer": "<p>Nein. Da die Kassette mit Clips am Flügel fixiert ist, bewegt sich das Plissee mit dem Glas, wenn Sie das Fenster waagerecht oder gekippt öffnen.</p>"
-      },
-      {
-       "question": "Funktioniert es an Holz- oder Aluminiumrahmen?",
-       "answer": "<p>Das Kassettensystem erfordert im Wesentlichen ein PVC-Dichtungsprofil. An Aluminium-/Holzrahmen sind unsere Standard-Plissees oder Schnursysteme besser geeignet.</p>"
-      },
-      {
-       "question": "Kann die Kassettenfarbe gewählt werden?",
-       "answer": "<p>Ja, Kassettenprofile sind in Optionen erhältlich, die zu Rahmenfarben wie Weiß, Grau, Anthrazit und Elfenbein passen.</p>"
-      }
-     ]
+     "question": "Verdunkelt das Kassettenplissee das Licht vollständig?",
+     "answer": "Die Lichtdurchlässigkeit bestimmt die Klasse des Stoffs: lichtdurchlässig, halbverdunkelnd oder vollständig verdunkelnd. Selbst bei vollständig verdunkelndem Stoff kann an den Rändern leicht Licht eindringen. Das Profil beseitigt dies nicht ganz."
+    },
+    {
+     "question": "An welchen Fenstern wird das Kassettensystem nicht verwendet?",
+     "answer": "Bei Fensterprofilen, deren Glasleiste nicht tief genug ist, um den Korpus zu tragen, sitzt das System nicht. An Festverglasungen sinkt der Nutzen, da sich nichts öffnet. Für geneigte Dachfenster ist das Schrägsystem richtiger."
     }
    ]
   },
   "nl": {
-   "title": "Kasplisségordijn",
+   "title": "Plisségordijnsysteem met frame",
    "slug": "kasplissegordijn",
-   "summary": "Systeem in een aluminium-kasprofiel geïntegreerd, boort-vrij monteerbaar aan de raamvleugel — een moderne Perfect-Fit-oplossing.",
-   "meta_title": "Kasplisségordijn | Boorvrij montagesysteem",
-   "meta_description": "Kasplisségordijn: Perfect Fit-systeem dat boorvrij aan de raamvleugel vastklikt. Kindveilig, met weinig lichtlek langs de randen en gemaakt op maat.",
+   "summary": "Dit systeem draagt de gevouwen stof in een aluminium frame dat aan de vleugel is bevestigd en er samen mee opent. De pagina legt de opbouw, de geschikte openingen en de grenzen uit.",
+   "meta_title": "Plisségordijnsysteem met frame | Beweegt met de vleugel",
+   "meta_description": "Plisségordijnsysteem met frame: de stof zit in een aluminium frame en beweegt mee met de raamvleugel. Werking, geschikte ruimtes en grenzen op deze pagina.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Het plisségordijnsysteem met frame draagt de gevouwen stof in een aluminium frame dat aan het kozijn wordt bevestigd. Het hecht niet aan de muur of het plafond, maar zit op het openende deel, dus op de vleugel. Kantelt of opent u de vleugel helemaal, dan gaat het doek mee. Vooral bij draaiende en kiepende modellen valt dit gedrag op. De vouwen liggen opgeborgen in het profiel, zodat er niets zijwaarts uitsteekt. U verschuift de boven- of onderlat met de hand; er zijn ook modellen met motor. Van buiten gezien lijkt het gordijn een verlengstuk van het glas: <strong>het beweegt mee met het glas en blijft niet op zijn plaats hangen</strong>.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Belangrijkste kenmerken"
+     "text": "De opbouw met het aluminium frame"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het karakter van het systeem zit in het frame. De stof vouwt zich binnen het aluminium profiel dat alle vier de kanten omsluit. Een gewoon gordijn heeft een apart bevestigingspunt nodig. Hier past de behuizing op de glaslat. Omdat er geen hangend koord is, blijft het oppervlak vlak. Zet u de vleugel in de kiepstand, dan blijft het gordijn dicht bij het glas, omdat beide aan hetzelfde onderdeel zitten. <em>Wat verplaatst, is het glas als geheel.</em> De diepte van de glaslat en de dikte van het kozijn bepalen of het systeem past. Die twee maten vraagt de fabrikant vooraf; er wordt niet op een schatting doorgewerkt. Ook bij kant-en-klare modellen wordt de rechtheid van de glaslat apart gecontroleerd, want een kromme lat houdt het frame niet op zijn plaats.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "De opvallende eigenschappen van het framesysteem"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Installatie zonder boren: Wordt dankzij het clip-kastsysteem gemonteerd zonder het kozijn te beschadigen.",
-      "Geïntegreerd met de vleugel: Het gordijn beweegt mee met de raamvleugel; blijft ook op een open vleugel vast.",
-      "Kind- & huisdiervriendelijk: Geen bungelende touwen of kettingen; volledig aan de greep bediend.",
-      "Lage lichtinval: Kastkanten minimaliseren zijdelingse lichtinval; superieure prestaties bij verduistering."
+      "Gelijk op met het glas: bij het openen of kiepen van de vleugel blijft het gordijn op dezelfde afstand van het glas.",
+      "Zonder boren: omdat de behuizing op de glaslat van het kozijn zit, blijft er geen spoor in de muur achter.",
+      "Zonder koord: met de hand verschuifbare latten maken een hangend koord overbodig.",
+      "Vlakke stand: de vouwen liggen in het profiel, dus het oppervlak ziet er netjes uit.",
+      "Lichtklasse: lichtdoorlatend, halfverduisterend of volledig verduisterend is mogelijk."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wat is het kast-plissé-systeem?"
+     "text": "In welke openingen werkt het"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het kast-plissé is een systeem waarbij de stof en railconstructie in een vierkante aluminium frame zijn opgenomen. De kast wordt met clips aan het glaslat-profiel van de raamvleugel bevestigd; het oogt geïntegreerd met het glas zonder dat bouten of boren nodig zijn. Dit internationaal als \"Perfect Fit\" bekende systeem opent en sluit mee met het raam.</p>"
+     "text": "<p>De beste ondergrond zijn draaiende en kiepende kunststof of aluminium kozijnen. Ook het glas van een balkondeur hoort bij deze groep. In kamers waar u vaak ventileert, merkt u het voordeel meteen; het gordijn verplaatst mee met het glas. De tabel hieronder vergelijkt drie gangbare situaties. In elke rij staan wat het systeem doet en waar u op moet letten naast elkaar. Past uw opening bij een van de rijen, dan wordt de keuze eenvoudiger. Is er geen overeenkomst, dan komen de naburige systemen aan bod; het framesysteem is niet altijd de eerste keuze, de opbouw van de opening bepaalt dat. Een juiste match voorkomt later problemen.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ruimte / raam",
+      "Wat dit systeem doet",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Kiepvleugel",
+       "Houdt het gordijn tijdens het ventileren voor het glas",
+       "De ruimte om te kantelen mag niet door het profiel worden dichtgezet"
+      ],
+      [
+       "Glas van balkondeur",
+       "Neemt het gordijn mee wanneer de deur draait",
+       "Controleer of de deurkruk het profiel niet raakt"
+      ],
+      [
+       "Kinderkamer",
+       "Laat geen hangend koord achter",
+       "De latten bewegen met de hand en mogen niet te hoog zitten om te bereiken"
+      ]
+     ],
+     "caption": "Ruimtes waar het framesysteem veel wordt gebruikt"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Hoe werkt het?"
+     "level": 2,
+     "text": "Wanneer een ander systeem nodig is"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het kastframe wordt met speciale clips vastgezet die achter de rubberen afdichting van de raamvleugel glijden. Het gordijn beweegt binnen de kast op en neer; wanneer u de raamvleugel opent, beweegt het gordijn met het glas mee. Zo blijft het gordijn ook op een open raam op zijn plaats.</p>"
+     "text": "<p>Het framesysteem past niet bij elk raam. Is de glaslat niet diep genoeg om het frame te dragen, dan blijft het niet zitten. Vast glas opent niet, dus het voornaamste voordeel komt niet tot zijn recht; daar is het <a href='/nl/horizontaal-plissegordijn/'>horizontale plisségordijn</a> juister. Voor glas dat schuin in het dak zit, kijkt u naar het <a href='/nl/schuinplissegordijn/'>schuine plisségordijn</a>. Voor een andere oplossing, waarbij de stof binnen de ruimte tussen het glas blijft, is er het <a href='/nl/tussenbeglazing-plissegordijn/'>plisségordijn tussen het glas</a>. Wilt u alle opties naast elkaar zien, dan brengt de <a href='/nl/plisse-systemen/'>pagina met systemen</a> die vergelijking op één plek samen. Smalle kozijnen of kozijnen met ronde glaslatten vragen ook om een andere oplossing. In dat geval wordt de maat niet geschat maar gecontroleerd.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Voordelen"
+     "level": 2,
+     "text": "Vier vragen vóór uw keuze"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Nul boren:</strong> Er wordt niet één bout in het kozijn gezet; ideaal voor huurwoningen en gemarineerde kozijnen.",
-      "<strong>Geïntegreerde uitstraling:</strong> De kast omhult het glasframe; het gordijn oogt als deel van het raam.",
-      "<strong>Minimale lichtinval:</strong> De kastkanten verminderen de lichtinval aanzienlijk.",
-      "<strong>Kindveilig:</strong> Er is geen bungelende draad; het wordt aan de koordloze greep bediend."
+      "Heeft uw raam een deel dat open- of kiepbaar is?",
+      "Wilt u dat het gordijn met het glas meebeweegt?",
+      "Wilt u geen gaten boren in de muur of het plafond?",
+      "Heeft uw kozijn een stevige glaslat die de behuizing kan dragen?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale gebruiksgebieden"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "PVC-raamvleugels",
-      "Draai-kip-ramen",
-      "Huurwoningen en kantoren",
-      "Kinder- en babykamers",
-      "Gelakte/gelamineerde kozijnen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montage-informatie"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het maat wordt tussen de glaslatten genomen en het kozijn wordt op dat maat gemaakt. Bij montage worden de clips achter de glaslat geschoven; duurt gemiddeld 5-10 minuten en vereist geen gereedschap. Voor zeldzame modellen met incompatibele glaslatten raden we alternatieve bevestigingen aan.</p>"
+     "text": "<p>De lichtklasse kiest u op basis van het doel van de kamer. Welke klasse waar nodig is, hangt af van het tijdstip van gebruik. Een lichtdoorlatende stof filtert het daglicht, halfverduisterend maakt het zachter. Bij volledige verduistering kan er langs de randen een beetje licht doorkomen; <u>de ruimte rond het profiel</u> neemt dat niet volledig weg. In de slaapkamer doet u er dus goed aan vooraf duidelijk te maken wat u van het licht verwacht. Om structuur en kleur bij daglicht te vergelijken, bekijkt u de <a href='/nl/stofstalen/'>stofstalen</a>. Voor vragen over opmeten en geschiktheid staat de <a href='/nl/meetgids/'>meetgids</a> klaar. <em>De opbouw van het kozijn</em> bepaalt de keuze; het staal maakt alleen het uiterlijk duidelijk. De kleurkeuze komt daarna; beoordeel de tint samen met de helderheid van de kamer.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Blijft een gordijn met frame op zijn plaats als het raam opengaat?",
+     "answer": "Het gordijn is aan de vleugel bevestigd en gaat bij het openen of kantelen mee. Het komt niet los van het glas en de stof waait niet heen en weer. De kantelruimte mag niet door het profiel worden dichtgezet."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Veelgestelde vragen"
+     "question": "Zit er een koord of ketting aan het framesysteem?",
+     "answer": "Nee. U bedient de stof met de boven- en onderlat, die u met de hand verschuift. Omdat er geen hangend koord is, blijft het oppervlak vlak. Er zijn ook modellen met motor; die kiest u apart bij de productkeuze."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Past kast-plissé op elk PVC-ram?",
-       "answer": "<p>Het past op de meeste standaard PVC-vleugels met rubberen afdichting. Als u uw maatfoto deelt, bevestigen we de geschiktheid voor productie.</p>"
-      },
-      {
-       "question": "Valt het gordijn bij het openen van het raam?",
-       "answer": "<p>Nee. Omdat de kast met clips aan de vleugel is bevestigd, beweegt het gordijn met het glas mee wanneer u het raam horizontaal of kantel-open opent.</p>"
-      },
-      {
-       "question": "Werkt het op houten of aluminiumkozijnen?",
-       "answer": "<p>Het kastsysteem vereist in wezen een PVC-afdichtingsprofiel. Op aluminium-/houten kozijnen zijn onze standaard plissés of koordsystemen geschikter.</p>"
-      },
-      {
-       "question": "Kan de kastkleur worden gekozen?",
-       "answer": "<p>Ja, kastprofielen zijn beschikbaar in opties die passen bij kozijnkleuren zoals wit, grijs, antraciet en ivoor.</p>"
-      }
-     ]
+     "question": "Houdt een plisségordijn met frame het licht helemaal tegen?",
+     "answer": "De lichtdoorlating hangt af van de klasse van de stof: lichtdoorlatend, halfverduisterend of volledig verduisterend. Ook bij volledig verduisterende stof kan er langs de randen een beetje licht doorkomen. Het profiel neemt dat niet volledig weg."
+    },
+    {
+     "question": "Bij welke ramen wordt het framesysteem niet gebruikt?",
+     "answer": "Bij kozijnen waarvan de glaslat niet diep genoeg is om de behuizing te dragen, past het systeem niet. Bij vast glas is er geen openende vleugel, dus het voordeel is kleiner. Voor schuine dakramen is het schuine systeem juister."
     }
    ]
   },
   "fr": {
-   "title": "Store plissé en caisson",
+   "title": "Système de store plissé en caisson",
    "slug": "store-plisse-en-caisson",
-   "summary": "Système intégré dans un profil de caisson aluminium, se posant sans perçage sur le vantail — une solution moderne type Perfect Fit.",
-   "meta_title": "Store plissé en caisson | Système de pose sans perçage",
-   "meta_description": "Store plissé en caisson : système Perfect Fit clipsé sur le vantail sans perçage. Sûr pour les enfants, avec peu de fuite de lumière, fabriqué sur mesure.",
+   "summary": "Le tissu plissé est porté par un cadre en aluminium, fixé à l'ouvrant et mobile avec lui. Cette page présente sa structure, les ouvertures adaptées et ses limites.",
+   "meta_title": "Système de store plissé en caisson | Suit l'ouvrant",
+   "meta_description": "Système de store plissé en caisson : un cadre en aluminium porte le tissu et suit l'ouvrant de la fenêtre. Fonctionnement, ouvertures adaptées et limites.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le système de store plissé en caisson porte le tissu plissé dans un cadre en aluminium fixé à la menuiserie. Il ne s'accroche ni au mur ni au plafond : il se pose sur la partie ouvrante, c'est-à-dire sur l'ouvrant. Quand l'ouvrant bascule ou s'ouvre en grand, le store l'accompagne. Ce comportement se remarque surtout sur les modèles oscillo-battants. Les plis se rassemblent à l'intérieur du profilé, sans aucune pièce qui déborde sur le côté. On manœuvre la barre haute ou basse à la main ; des options motorisées existent aussi. Vu de l'extérieur, le store semble prolonger la vitre : <strong>il se déplace avec elle, il ne reste pas fixe</strong>.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Caractéristiques principales"
+     "text": "Ce que porte le squelette en aluminium"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L'identité du système tient à son ossature. Le tissu se plisse à l'intérieur d'un profilé en aluminium qui entoure les quatre côtés. Un store classique exige un point de fixation séparé. Ici, le corps se loge dans la parclose. Sans cordon pendant, la surface reste plane. Quand vous mettez l'ouvrant en oscillo-battant, le store reste près de la vitre, car les deux sont portés par la même pièce. <em>Ce qui bouge, c'est l'ensemble de la vitre.</em> La profondeur de la parclose et l'épaisseur du cadre décident si le système peut se poser. Le fabricant demande d'emblée ces deux mesures ; on ne procède pas à l'estime. Même avec les modèles prêts à poser, la régularité de la parclose se vérifie à part, car une parclose gauchie ne retient pas le cadre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Les atouts de la structure en caisson"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Pose sans perçage: Installé sans endommager le cadre grâce au système de caisson à clips.",
-      "Intégré au vantail: Le store bouge avec le vantail de fenêtre ; reste fixe même sur un vantail ouvert.",
-      "Sûr pour enfants & animaux: Pas de cordes ou chaînes pendantes ; entièrement contrôlé sur le corps.",
-      "Faible fuite de lumière: Les bords du caisson minimisent les fuites de lumière latérales ; performance supérieure en obscurité."
+      "Accord avec la vitre : quand l'ouvrant s'ouvre ou bascule, le store reste à la même distance du verre.",
+      "Pose sans perçage : le corps se loge dans la parclose de la menuiserie, le mur ne garde aucune trace.",
+      "Utilisation sans cordon : les barres manœuvrées à la main rendent le cordon pendant inutile.",
+      "Aspect plan : les plis se rassemblent dans le profilé et la surface reste ordonnée.",
+      "Classe de lumière : voile, tamisant ou occultant au choix."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Qu'est-ce que le système de store plissé en caisson ?"
+     "text": "Dans quelles ouvertures fonctionne-t-il ?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé en caisson est un système où le tissu et l'ensemble du rail sont enfermés dans un cadre en aluminium à quatre côtés. Le caisson est fixé au profil de parclose du vantail de fenêtre avec des clips ; il semble intégré au verre sans avoir besoin de vis ni de perçage. Ce système, connu internationalement sous le nom de \"Perfect Fit\", s'ouvre et se ferme avec la fenêtre.</p>"
+     "text": "<p>Le terrain idéal, ce sont les menuiseries en PVC ou en aluminium à ouvrant et à oscillo-battant. La vitre d'une porte de balcon en fait partie. Dans les pièces où l'on aère souvent, l'intérêt du système se voit tout de suite : le store se déplace avec la vitre. Le tableau ci-dessous compare trois situations courantes. Dans chaque ligne figurent côte à côte ce que fait le système et ce qu'il faut vérifier. Quand vous associez votre ouverture à l'une des lignes, la décision devient plus simple. En l'absence de correspondance, on passe en revue les systèmes voisins ; le système en caisson n'est pas toujours le premier choix, c'est la structure de l'ouverture qui tranche. Une bonne correspondance écarte d'avance les problèmes ultérieurs.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Pièce / fenêtre",
+      "Ce que fait ce système",
+      "Point d'attention"
+     ],
+     "rows": [
+      [
+       "Ouvrant oscillo-battant",
+       "Garde le store devant la vitre pendant l'aération",
+       "Le jeu d'ouverture ne doit pas être bloqué par le profilé"
+      ],
+      [
+       "Vitre de porte de balcon",
+       "Emporte le store quand la porte tourne",
+       "On vérifie que la poignée ne heurte pas le profilé"
+      ],
+      [
+       "Chambre d'enfant",
+       "Ne laisse aucun cordon pendre",
+       "Les barres se manœuvrent à la main et ne doivent pas rester hors de portée"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Comment ça marche ?"
+     "level": 2,
+     "text": "Quand un autre système s'impose"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le cadre du caisson est fixé avec des clips spéciaux qui glissent derrière le joint en caoutchouc du vantail de fenêtre. Le store bouge de haut en bas à l'intérieur du caisson ; quand vous ouvrez le vantail, le store bouge avec le verre. Ainsi, même sur une fenêtre ouverte, le store ne bouge pas de sa place.</p>"
+     "text": "<p>La structure en caisson ne convient pas à toutes les vitres. Si la parclose n'est pas assez profonde pour porter le cadre, le système ne tient pas. Sur un vitrage fixe, comme rien ne s'ouvre, le principal avantage n'est pas utilisé ; le <a href='/fr/store-plisse-horizontal/'>store plissé horizontal</a> y est plus juste. Pour une vitre posée en biais sur le toit, on envisage le <a href='/fr/store-plisse-incline/'>store plissé incliné</a>. Pour une autre solution qui loge le tissu dans l'espace entre les vitres, il existe le <a href='/fr/store-plisse-entre-vitrages/'>store plissé entre vitrages</a>. Pour voir toutes les options côte à côte, la <a href='/fr/plisses-systemes/'>page des systèmes</a> réunit cette comparaison au même endroit. Les cadres étroits ou à parclose arrondie réclament aussi une autre solution. Dans ce cas, la mesure ne s'estime pas : elle se vérifie.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantages"
+     "level": 2,
+     "text": "Quatre questions avant de choisir"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Zéro perçage :</strong> Pas une seule vis n'est enfoncée dans le cadre ; idéal pour les locations et les cadres laqués.",
-      "<strong>Apparence intégrée :</strong> Le caisson enveloppe le cadre du verre ; le store semble faire partie de la fenêtre.",
-      "<strong>Fuite de lumière minimale :</strong> Les bords du caisson réduisent considérablement les infiltrations de lumière.",
-      "<strong>Sécurité enfant :</strong> Il n'y a pas de cordon pendant ; il se contrôle sur le corps sans cordon."
+      "Votre vitre a-t-elle une partie qui s'ouvre ou qui bascule ?",
+      "Voulez-vous que le store se déplace avec la vitre ?",
+      "Souhaitez-vous éviter de percer le mur ou le plafond ?",
+      "Votre menuiserie a-t-elle une parclose solide pour porter le corps du store ?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Domaines d'utilisation idéaux"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Battants de fenêtres PVC",
-      "Fenêtres à double battement (oscillobattantes)",
-      "Logements locatifs et bureaux",
-      "Chambres d'enfants et de bébé",
-      "Ouvrants laqués/stratifiés"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Informations de pose"
     },
     {
      "type": "paragraph",
-     "text": "<p>La mesure est prise entre les parcloses et le cadre est fabriqué à cette dimension. Lors de la pose, les clips sont glissés derrière la parclose ; cela prend 5 à 10 minutes en moyenne et ne nécessite aucun outil. Pour les rares modèles à parcloses incompatibles, nous recommandons des pièces alternatives.</p>"
+     "text": "<p>La classe de lumière se choisit selon la fonction de la pièce. Quelle classe pour quelle pièce, cela dépend des heures d'usage. Le voile filtre la lumière du jour, le tamisant l'adoucit. En occultant total, un peu de lumière peut filtrer sur les bords ; <u>l'espace entre les profilés</u> ne l'élimine pas entièrement. Dans une chambre, il vaut donc mieux clarifier d'emblée ses attentes en matière de lumière. Pour comparer la texture et la couleur à la lumière du jour, vous pouvez consulter les <a href='/fr/echantillons-de-tissu/'>échantillons de tissu</a>. Pour les questions de mesure et de compatibilité, le <a href='/fr/guide-de-mesure/'>guide de mesure</a> est disponible à part. <em>La structure de la menuiserie</em> décide ; l'échantillon ne fait que préciser l'aspect. Le choix de la couleur vient ensuite : il suffit d'évaluer la teinte avec la clarté de la pièce.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Le store plissé en caisson reste-t-il en place quand la fenêtre s'ouvre ?",
+     "answer": "Le store étant fixé à l'ouvrant, il suit le mouvement quand la fenêtre s'ouvre ou bascule. Il ne se sépare pas de la vitre et ne bat pas au vent. Le jeu d'ouverture ne doit pas être bloqué par le profilé."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Questions fréquentes"
+     "question": "Y a-t-il un cordon ou une chaînette sur le système en caisson ?",
+     "answer": "Non. Le tissu se manœuvre avec les barres haute et basse, déplacées à la main. Sans cordon pendant, la surface reste plane. Des options motorisées existent ; elles se précisent au moment du choix du produit."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Le store plissé en caisson convient-il à toutes les fenêtres PVC ?",
-       "answer": "<p>Il convient à la grande majorité des vantaux PVC standard avec joint en caoutchouc. Si vous partagez votre photo de mesure, nous confirmons la compatibilité avant production.</p>"
-      },
-      {
-       "question": "Le store tombe-t-il quand on ouvre la fenêtre ?",
-       "answer": "<p>Non. Comme le caisson est fixé au vantail avec des clips, le store bouge avec le verre quand vous ouvrez la fenêtre horizontalement ou en oscillo-battant.</p>"
-      },
-      {
-       "question": "Fonctionne-t-il sur les cadres bois ou aluminium ?",
-       "answer": "<p>Le système en caisson nécessite essentiellement un profil de joint PVC. Sur les cadres aluminium/bois, nos stores plissés standard ou nos systèmes à cordon sont plus adaptés.</p>"
-      },
-      {
-       "question": "La couleur du caisson peut-elle être choisie ?",
-       "answer": "<p>Oui, les profils de caisson sont disponibles dans des options compatibles avec les couleurs de cadre comme blanc, gris, anthracite et ivoire.</p>"
-      }
-     ]
+     "question": "Le store plissé en caisson coupe-t-il totalement la lumière ?",
+     "answer": "La transmission de la lumière dépend de la classe du tissu : voile, tamisant ou occultant. Même avec un tissu occultant, un peu de lumière peut passer sur les bords. Le profilé ne l'élimine pas entièrement."
+    },
+    {
+     "question": "Sur quelles fenêtres le système en caisson n'est-il pas utilisé ?",
+     "answer": "Il ne se pose pas sur les menuiseries dont la parclose n'est pas assez profonde pour porter le corps. Sur les vitrages fixes, comme rien ne s'ouvre, son intérêt diminue. Pour les fenêtres de toit inclinées, le système incliné est plus juste."
     }
    ]
   }

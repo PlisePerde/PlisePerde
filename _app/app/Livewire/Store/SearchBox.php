@@ -150,7 +150,11 @@ final class SearchBox extends Component
             'idle' => $this->idle(),
             'total' => $this->total,
             'inline' => $this->placement === 'bar',
-            'prefix' => $this->placement === 'bar' ? 'bar-' : '',
+            'prefix' => match ($this->placement) {
+                'bar' => 'bar-',
+                'page' => 'page-',
+                default => '',
+            },
             'debounce' => max(0, $settings->suggest_debounce_ms),
             'minChars' => max(1, $settings->suggest_min_chars),
             'recentLimit' => max(0, $settings->recent_max_items),

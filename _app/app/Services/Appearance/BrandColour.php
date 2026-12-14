@@ -14,8 +14,11 @@ use App\Settings\AppearanceSettings;
  */
 final class BrandColour
 {
-    /** White text on the brand colour has to stay readable (WCAG 2.2 AA, 1.4.3). */
+    /** Text on the brand colour has to stay readable, in white or in the ink of the storefront (WCAG 2.2 AA, 1.4.3). */
     public const float MINIMUM_CONTRAST = 4.5;
+
+    /** The ink the storefront prints on the brand colour (`gray-950`), the `--color-action-primary-fg` role. */
+    private const string INK = '#0a0a0a';
 
     private const string PATTERN = '/^#[0-9a-f]{6}$/i';
 
@@ -74,23 +77,58 @@ final class BrandColour
             $lines[] = "--color-primary-{$step}:{$colour}";
         }
 
+        // The built stylesheet prints ink on the brand colour; a colour dark enough for white text takes white.
+        if ($this->prefersWhiteText($this->primary())) {
+            $lines[] = '--color-action-primary-fg:#ffffff';
+        }
+
         return ':root{'.implode(';', $lines).'}';
+    }
+
+    /** True when text in the ink or in white can be read on the colour (WCAG AA); the panel accepts no other colour. */
+    public function isReadable(string $colour): bool
+    {
+        return max($this->contrastWithWhite($colour), $this->contrastWithInk($colour)) >= self::MINIMUM_CONTRAST;
+    }
+
+    /** Contrast of the storefront ink on a colour written as #rrggbb; 0 for anything else. */
+    public function contrastWithInk(string $colour): float
+    {
+        return $this->contrast($colour, self::INK);
     }
 
     /** Contrast of white text on a colour written as #rrggbb; 0 for anything else. */
     public function contrastWithWhite(string $colour): float
     {
+        return $this->contrast($colour, '#ffffff');
+    }
+
+    private function prefersWhiteText(string $colour): bool
+    {
+        return $this->contrastWithWhite($colour) > $this->contrastWithInk($colour);
+    }
+
+    private function contrast(string $colour, string $other): float
+    {
         if (preg_match(self::PATTERN, $colour) !== 1) {
             return 0.0;
         }
 
+        $lighter = max($this->luminance($colour), $this->luminance($other));
+        $darker = min($this->luminance($colour), $this->luminance($other));
+
+        return ($lighter + 0.05) / ($darker + 0.05);
+    }
+
+    private function luminance(string $colour): float
+    {
         [$red, $green, $blue] = array_map(static function (int $channel): float {
             $value = $channel / 255;
 
             return $value <= 0.04045 ? $value / 12.92 : (($value + 0.055) / 1.055) ** 2.4;
         }, $this->channels($colour));
 
-        return 1.05 / (0.2126 * $red + 0.7152 * $green + 0.0722 * $blue + 0.05);
+        return 0.2126 * $red + 0.7152 * $green + 0.0722 * $blue;
     }
 
     private function built(): string

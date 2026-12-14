@@ -21,7 +21,7 @@
         <button type="button" x-data x-on:click="history.length > 1 ? history.back() : window.location.assign(@js($homeUrl))" data-shell-back class="tap hidden app-bar-control size-11 items-center justify-center standalone:inline-flex [body[data-page-type=checkout]_&]:inline-flex [body[data-page-type=home]_&]:hidden" aria-label="{{ __('store.back') }}"><x-store.icon name="arrow-left" /></button>
         <button type="button" x-data x-on:click="$dispatch('open-shell-menu', { trigger: $el })" aria-haspopup="dialog" data-shell-menu class="tap inline-flex app-bar-control size-11 items-center justify-center standalone:hidden app-bar-aside [body[data-page-type=home]_&]:inline-flex" aria-label="{{ __('product_page.shell.open_menu') }}"><x-store.icon name="bars-3" /></button>
     @endif
-    <x-store.link :href="$homeUrl" data-shell-brand :title="$title" class="tap type-card-title flex min-w-0 flex-1 items-center overflow-hidden px-1 app-bar-aside [header[data-compact]_&]:hidden"><x-store.brand-mark class="min-w-0 max-w-full wrap-anywhere" /></x-store.link>
+    <x-store.link :href="$homeUrl" data-shell-brand :title="$title" class="tap type-card-title flex min-w-0 flex-1 items-center overflow-hidden px-1 app-bar-aside [header[data-compact]_&]:hidden"><x-store.brand-mark class="h-9.5 min-w-0 max-w-full wrap-anywhere" /></x-store.link>
     {{-- The visual copy of the page title once the header scrolled away (PH-10) and the title of the checkout bar; the h1 stays the only heading. --}}
     <p aria-hidden="true" data-shell-title class="type-card-title hidden min-w-0 flex-1 truncate px-1 [body[data-page-type=checkout]_&]:block [header[data-compact]_&]:block"></p>
     @if ($shareable)

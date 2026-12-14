@@ -21,6 +21,8 @@ use App\Filament\Support\DiscardDraftAction;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
 use App\Models\Post;
 use App\Services\Content\AuthorProfiles;
+use App\Services\Content\BlogCategoryAssignments;
+use App\Services\Content\BlogCategoryPages;
 use App\Services\Content\PostEditor;
 use App\Services\Localization\Locales;
 use App\Services\Media\SeoFileName;
@@ -29,7 +31,6 @@ use Filament\Actions\EditAction;
 use Filament\Forms\Components\DateTimePicker;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\SpatieMediaLibraryFileUpload;
-use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Resources\Resource;
 use Filament\Schemas\Components\Utilities\Get;
@@ -65,9 +66,7 @@ final class PostResource extends Resource
     public static function form(Schema $schema): Schema
     {
         return FormLayout::split($schema, [
-            ContentBlocksTabs::card('admin.posts', 'excerpt', static fn (string $prefix): array => [
-                TextInput::make($prefix.'.category_label')->label(__('admin.posts.category'))->helperText(__('admin.posts.category_hint'))->maxLength(80),
-            ]),
+            ContentBlocksTabs::card('admin.posts', 'excerpt'),
             SeoSection::faqSection(),
             RelatedLinksSection::make(),
             SeoSection::make()->columnSpanFull(),
@@ -80,6 +79,8 @@ final class PostResource extends Resource
             FormLayout::aside(__('form_layout.cards.details'), [
                 PublicImageUpload::apply(SpatieMediaLibraryFileUpload::make('cover')->label(__('admin.posts.cover'))->collection(Post::COVER_COLLECTION))
                     ->getUploadedFileNameForStorageUsing(static fn (TemporaryUploadedFile $file, Get $get): string => app(SeoFileName::class)->make((string) $get('translations.'.app(Locales::class)->default()->code.'.title'), $file->guessExtension() ?? 'webp')),
+                Select::make('primary_category_id')->label(__('admin.posts.primary_category'))->helperText(__('admin.posts.primary_category_hint'))->searchable()->placeholder(__('admin.posts.no_category'))->options(static fn (): array => app(BlogCategoryPages::class)->choices()),
+                Select::make('category_ids')->label(__('admin.posts.categories'))->helperText(__('admin.posts.categories_hint'))->multiple()->searchable()->options(static fn (): array => app(BlogCategoryPages::class)->choices()),
                 Select::make('author_user_id')->label(__('content_schedule.author'))->searchable()->options(static fn (): array => app(AuthorProfiles::class)->candidates())->default(static fn (): int|string|null => Auth::id()),
                 Toggle::make('is_cornerstone')->label(__('admin.posts.cornerstone')),
                 Toggle::make('significant_change')->label(__('admin.posts.significant_change'))->helperText(__('admin.posts.significant_change_hint'))->default(false)->visibleOn('edit'),
@@ -144,6 +145,18 @@ final class PostResource extends Resource
      */
     public static function stateOf(Post $post): array
     {
-        return ['is_cornerstone' => $post->is_cornerstone, 'status' => $post->status->value, 'publish_at' => $post->publish_at?->toDateTimeString(), 'published_at' => $post->published_at?->toDateTimeString(), 'author_user_id' => $post->author_user_id, 'translations' => ContentBlocksState::of($post, $post->translations, 'excerpt', ['category_label'])];
+        return ['is_cornerstone' => $post->is_cornerstone, 'status' => $post->status->value, 'publish_at' => $post->publish_at?->toDateTimeString(), 'published_at' => $post->published_at?->toDateTimeString(), 'author_user_id' => $post->author_user_id, ...self::categoryState($post), 'translations' => ContentBlocksState::of($post, $post->translations, 'excerpt')];
+    }
+
+    /**
+     * The categories of a post for the form: every category it belongs to and the primary one.
+     *
+     * @return array{category_ids: list<int>, primary_category_id: int|null}
+     */
+    private static function categoryState(Post $post): array
+    {
+        $assigned = app(BlogCategoryAssignments::class)->of($post);
+
+        return ['category_ids' => $assigned['ids'], 'primary_category_id' => $assigned['primary']];
     }
 }

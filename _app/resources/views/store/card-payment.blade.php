@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="order" :title="__('store.card.title')" :description="__('page_header.descriptions.card_payment')" />
+    <x-store.page-header :clamp="false" :title="__('store.card.title')" :description="__('page_header.descriptions.card_payment')" />
 
     <section class="container-page section-space">
         {{-- On a phone the provider's form stands edge to edge without a box of ours around it. --}}

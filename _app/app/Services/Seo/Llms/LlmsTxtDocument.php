@@ -63,11 +63,12 @@ final readonly class LlmsTxtDocument
     }
 
     /**
-     * @param  array{name: string, slug: string, description: string|null, brand?: true}  $entry
+     * @param  array{name: string, slug: string, description: string|null, brand?: true, blogCategory?: true}  $entry
      */
     private function line(array $entry, string $locale): string
     {
         $url = match (true) {
+            isset($entry['blogCategory']) => $this->mirror->hasBlogCategory($entry['slug'], $locale) ? $this->mirror->blogCategoryUrl($entry['slug'], $locale) : $this->urls->blogCategoryAbsolute($entry['slug'], $locale),
             isset($entry['brand']) => $this->mirror->hasBrand($entry['slug'], $locale) ? $this->mirror->brandUrl($entry['slug'], $locale) : $this->urls->brandAbsolute($entry['slug'], $locale),
             $this->mirror->for($entry['slug'], $locale) === null => $this->urls->absolute($entry['slug'], $locale),
             default => $this->mirror->url($entry['slug'], $locale),

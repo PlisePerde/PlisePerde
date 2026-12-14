@@ -37,16 +37,58 @@
 {!! $loop->iteration !!}. {!! $step !!}
 @endforeach
 
+@if ($finder !== null)
+## {!! $finder['title'] !!}
+
+@foreach ($finder['needs'] as $need)
+### {!! $need['title'] !!}
+
+@if ($need['text'] !== null)
+{!! $need['text'] !!}
+
+@endif
+@foreach ($need['picks'] as $pick)
+- [{!! $pick['name'] !!}]({!! $pick['url'] !!}): {!! $pick['reason'] !!}
+@foreach ($pick['facts'] as $fact)
+  - {!! $fact['label'] !!}: {!! $fact['value'] !!}
+@endforeach
+@endforeach
+
+@endforeach
+@endif
 @if ($categories !== [])
-## {!! __('mirror_content.categories') !!}
+## {!! $models['title'] !!}
+
+{!! $models['intro'] !!}
 
 @foreach ($categories as $category)
 - [{!! $category['name'] !!}]({!! $category['url'] !!})@if ($category['description'] !== null): {!! $category['description'] !!}@endif
 
 @endforeach
 
+@if ($models['all'] !== null)
+[{!! $models['all']['label'] !!}]({!! $models['all']['url'] !!})
+
 @endif
-@if ($products !== [])
+
+@endif
+@if ($prices !== null)
+## {!! $prices['title'] !!}
+
+{!! $prices['intro'] !!}
+
+@foreach ($prices['groups'] as $group)
+### [{!! $group['name'] !!}]({!! $group['url'] !!})
+
+@forelse ($group['products'] as $product)
+- [{!! $product['name'] !!}]({!! $product['url'] !!})@if ($product['price'] !== null) — {!! $product['price'] !!}@endif
+
+@empty
+{!! __('store.home.new_tab_empty') !!}
+@endforelse
+
+@endforeach
+@elseif ($products !== [])
 ## {!! __('mirror.products') !!}
 
 @foreach ($products as $product)

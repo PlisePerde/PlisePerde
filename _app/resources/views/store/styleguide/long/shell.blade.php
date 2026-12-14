@@ -3,7 +3,6 @@
     $longWide = ['label' => $long['word'], 'url' => '#main', 'picture' => null, 'children' => [['label' => $long['title'], 'url' => '#main'], ['label' => $long['code'], 'url' => '#main']]];
     $longTabs = [['url' => '#main', 'icon' => 'home', 'label' => $long['word'], 'active' => true], ['url' => '#main', 'icon' => 'shopping-bag', 'label' => $long['title'], 'badge' => 1234567]];
     $sgShellColumns = [['title' => $long['word'], 'links' => [['label' => $long['title'], 'url' => '#main'], ['label' => $long['code'], 'url' => '#main']]]];
-    $sgShellLegalLinks = [['label' => $long['title'], 'url' => '#main']];
     $sgShellLinks = [['target' => 'main', 'label' => $long['title']]];
 @endphp
 <div class="sg-long" data-specimen="long" data-specimen-of="announcement-bar" id="sg-l-announcement-bar" lang="{{ $german }}">
@@ -19,7 +18,7 @@
     <x-store.header :menu="$longMenu" :cart-count="1234567" :minimal="true" class="block!" />
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="footer" id="sg-l-footer" lang="{{ $german }}">
-    <x-store.footer :columns="$sgShellColumns" :legal-links="$sgShellLegalLinks" />
+    <x-store.footer :columns="$sgShellColumns" />
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="tab-bar" id="sg-l-tab-bar" data-contain lang="{{ $german }}">
     <x-store.tab-bar :items="$longTabs" class="static!" />

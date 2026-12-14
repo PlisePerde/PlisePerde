@@ -20,8 +20,7 @@
 @endphp
 <div class="blueprint relative flex min-w-0 flex-col items-start gap-stack border border-border p-hero">
     <x-store.corner-marks />
-    <p class="type-eyebrow">{{ __('errors.label', ['code' => $code]) }}</p>
-    <x-store.state-panel :variant="$variant" size="page" :level="1" :title="$panelTitle" :message="$panelMessage" compact class="w-full" data-error-panel>
+    <x-store.state-panel :variant="$variant" size="page" :level="2" :title="$panelTitle" :message="$panelMessage" compact class="w-full" data-error-panel>
     @if ($unavailable)
         <ul role="list" class="flex flex-wrap justify-center gap-2" aria-label="{{ __('store_languages.available_in') }}">
             @foreach ($unavailable->versions as $version)

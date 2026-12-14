@@ -7,6 +7,7 @@ namespace App\Filament\Resources\Pages;
 use App\Enums\InfoPageKey;
 use App\Enums\PublicationStatus;
 use App\Filament\Concerns\AddressesRecordsBySlug;
+use App\Filament\Resources\BlogCategories\BlogCategoryResource;
 use App\Filament\Resources\Brands\BrandResource;
 use App\Filament\Resources\CatalogPages\CatalogPageResource;
 use App\Filament\Resources\Comparisons\ComparisonResource;
@@ -123,7 +124,7 @@ final class PageResource extends Resource
     {
         $query = parent::getEloquentQuery();
 
-        return $query->with(['translations', 'panelSlugs'])->whereNotIn($query->getModel()->qualifyColumn('kind'), [Page::KIND_HOME, ...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS, ...Page::INFO_KINDS])->whereDoesntHave('info');
+        return $query->with(['translations', 'panelSlugs'])->whereNotIn($query->getModel()->qualifyColumn('kind'), [Page::KIND_HOME, ...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::BLOG_CATEGORY_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS, ...Page::INFO_KINDS])->whereDoesntHave('info');
     }
 
     /**
@@ -170,6 +171,10 @@ final class PageResource extends Resource
 
         if ($record instanceof Page && in_array($record->kind, Page::BRAND_KINDS, true)) {
             return BrandResource::getUrl($name, $parameters, $isAbsolute, $panel, $tenant, $shouldGuessMissingParameters, $configuration);
+        }
+
+        if ($record instanceof Page && in_array($record->kind, Page::BLOG_CATEGORY_KINDS, true)) {
+            return BlogCategoryResource::getUrl($name, $parameters, $isAbsolute, $panel, $tenant, $shouldGuessMissingParameters, $configuration);
         }
 
         if ($record instanceof Page && in_array($record->kind, Page::SERVICE_OFFERING_KINDS, true)) {

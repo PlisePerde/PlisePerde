@@ -43,7 +43,7 @@
             @php($block = $group['blocks'][0])
             @switch($block['type'])
                 @case('table')
-                    <x-store.data-table :caption="$block['caption'] ?? __('ds2_pages.content.table')" :columns="array_values($block['columns'])" :rows="array_map(array_values(...), array_values($block['rows']))" />
+                    <x-store.data-table :caption="$block['caption'] ?? __('ds2_pages.content.table')" :columns="array_values($block['columns'])" :rows="array_map(array_values(...), array_values($block['rows']))" :sticky="true" />
                     @break
                 @case('video')
                     <x-store.video-block :block="$block" />

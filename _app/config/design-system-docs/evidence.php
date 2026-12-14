@@ -500,6 +500,14 @@ return [
         ],
         'no_specimen' => 'Its words come from the language files and the network names; the render test covers it.',
     ],
+    'measure-drawing' => [
+        'stable_since' => '1.0.0',
+        'evidence' => [
+            'test' => 'tests/Feature/Storefront/MeasureDrawingTest.php',
+            'consumer' => 'resources/views/errors/storefront.blade.php',
+            'reviewed' => '2026-12-13',
+        ],
+    ],
     'corner-marks' => [
         'stable_since' => '1.0.0',
         'evidence' => [
@@ -1229,6 +1237,24 @@ return [
             'specimen' => 'sg-l-news-card',
             'no_consumer' => 'Corporate page block: the shop has no content type that carries it yet; ready for the corporate pages of the content module.',
             'reviewed' => '2026-12-05',
+        ],
+    ],
+    'google-rating' => [
+        'stable_since' => '2.2.0',
+        'evidence' => [
+            'test' => 'tests/Feature/Settings/GoogleRatingBadgeTest.php',
+            'specimen' => 'sg-l-google-rating',
+            'consumer' => 'resources/views/components/store/footer.blade.php',
+            'reviewed' => '2026-12-14',
+        ],
+    ],
+    'newsletter-band' => [
+        'stable_since' => '2.2.0',
+        'evidence' => [
+            'test' => 'tests/Feature/Messaging/NewsletterWithoutScriptTest.php',
+            'specimen' => 'sg-l-newsletter-band',
+            'consumer' => 'resources/views/components/store/footer.blade.php',
+            'reviewed' => '2026-12-14',
         ],
     ],
     'newsletter-signup' => [

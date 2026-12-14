@@ -3,7 +3,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="content" :schema="false" :title="$name" :description="$bio" :breadcrumbs="$breadcrumbs" />
+    <x-store.page-header :schema="false" :title="$name" :description="$bio" :breadcrumbs="$breadcrumbs" />
 
     @if ($bioHtml !== null)
         <section class="container-page pt-stack">

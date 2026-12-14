@@ -64,11 +64,31 @@ final readonly class ContentUrl
     }
 
     /**
-     * The address of a page of any kind: a brand page under its segment, every other page at the root.
+     * The address of a blog category page: the language's category segment and the slug (`/kategori/genel/`, `/en/category/general/`).
+     */
+    public function blogCategoryPath(string $slug, ?string $locale = null): string
+    {
+        $locale ??= $this->locales->default()->code;
+        $segment = config()->array('urls.blog_category_segments')[$locale] ?? config()->array('urls.blog_category_segments')[$this->locales->default()->code];
+
+        return $this->path((string) $segment.'/'.trim($slug, '/'), $locale);
+    }
+
+    public function blogCategoryAbsolute(string $slug, ?string $locale = null): string
+    {
+        return rtrim($this->general->site_url, '/').$this->blogCategoryPath($slug, $locale);
+    }
+
+    /**
+     * The address of a page of any kind: a brand page and a blog category page under their segments, every other page at the root.
      */
     public function pagePath(Page $page, string $slug, ?string $locale = null): string
     {
-        return $page->kind === Page::KIND_BRAND ? $this->brandPath($slug, $locale) : $this->path($slug, $locale);
+        return match ($page->kind) {
+            Page::KIND_BRAND => $this->brandPath($slug, $locale),
+            Page::KIND_BLOG_CATEGORY => $this->blogCategoryPath($slug, $locale),
+            default => $this->path($slug, $locale),
+        };
     }
 
     public function pageAbsolute(Page $page, string $slug, ?string $locale = null): string

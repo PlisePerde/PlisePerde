@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('storefront_states.expired_link_title')" />
+    <x-store.page-header :title="__('storefront_states.expired_link_title')" />
 
     <section class="container-page py-10" data-expired-link="verification">
         <x-store.state-panel variant="session-expired" :level="2" :message="__('storefront_states.expired_link_verification')">

@@ -28,6 +28,7 @@ use App\Services\Seo\JsonLdBuilder;
 use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\RelatedLinks;
 use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\BreadcrumbMenus;
 use App\Services\Store\ContentVersions;
 use App\Services\Store\FabricComparison;
 use App\Services\Store\PreselectedVariant;
@@ -121,7 +122,7 @@ final readonly class ProductController implements ContentTypePage
         return view('store.product', [
             'relatedSourceId' => $product->id,
             'alternates' => $this->alternates->for($product, $locale, $slugs),
-            'breadcrumbs' => $this->jsonLd->crumbs($trail),
+            'breadcrumbs' => app(BreadcrumbMenus::class)->attach($this->jsonLd->crumbs($trail), 1, $category === null ? [] : $this->productCategories->neighbours($product, $locale), (string) parse_url($url, PHP_URL_PATH)),
             'jsonLd' => $this->jsonLd->product($product, $name, $this->text->short($product, $locale), $url, $trail, $ratingSummary, $reviews, $locale, $seo->faq, $variant),
             'analyticsEvent' => $this->events->viewItem($product, $name),
             'priceBlock' => $this->priceBlock->for($product, $locale, $variant),

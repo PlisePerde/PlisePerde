@@ -1,0 +1,1 @@
+import{t as e}from"./keyboard-Al1EIuUi.js";document.addEventListener(`DOMContentLoaded`,()=>{document.querySelector(`meta[name="viewport"]`)?.setAttribute(`content`,`width=device-width, initial-scale=1, viewport-fit=cover`),e()});

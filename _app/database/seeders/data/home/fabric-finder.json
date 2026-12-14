@@ -1,0 +1,262 @@
+{
+    "tr": {
+        "intro": "İhtiyacınızı seçin, size uyan modeli görün. Her model ölçünüze göre kesilir; kumaş numunesi ücretsizdir.",
+        "needs": [
+            {
+                "title": "Güneş Alsın",
+                "text": "Işık içeri girsin, perde sade ve temiz dursun.",
+                "reasons": [
+                    "Desensiz, tek renk kumaş gün ışığını yumuşatarak içeri alır. Sade çizgisi her odaya uyar."
+                ]
+            },
+            {
+                "title": "Tamamen Karartsın",
+                "text": "Yatak odası, bebek odası ve ev sineması için.",
+                "reasons": [
+                    "Işık geçirmez kaplamalı ya da çok katmanlı kumaştan üretilir; yatak odası ve ev sineması için uygundur.",
+                    "Gündüz ışığı süzen kumaşın yanında, geceyi karartan ikinci bir kumaş taşır. Tek perde, iki ihtiyaç."
+                ]
+            },
+            {
+                "title": "Dışarısı Görünsün",
+                "text": "Gündüz manzarayı izlemek isteyenler için.",
+                "reasons": [
+                    "Tül kumaşlar ışığı geçirir, dışarıyı görünür bırakır. Akşam ışık yanarken içerisi dışarıdan seçilebilir.",
+                    "Gündüz tül katman manzarayı açık tutar; akşam ikinci kumaş görüşü kapatır."
+                ]
+            },
+            {
+                "title": "Akşam İçerisi Görünmesin",
+                "text": "Işık yanarken kimse içeriyi görmesin.",
+                "reasons": [
+                    "Gündüz tül katman açık kalır, akşam ikinci kumaş iner. İki kumaş birbirinden bağımsız hareket eder.",
+                    "Yarı karartma kumaşlar ışığı belirgin biçimde azaltır; oda tamamen kararmaz."
+                ]
+            },
+            {
+                "title": "Işığı Süzsün",
+                "text": "Güneş girsin, göz kamaştırmasın.",
+                "reasons": [
+                    "Hücreli yapı gün ışığını süzer ve odayı aydınlık tutar.",
+                    "Tül kumaş ışığı yumuşatır, odayı olabildiğince aydınlık bırakır."
+                ]
+            },
+            {
+                "title": "Isı ve Ses Yalıtımı",
+                "text": "Cam önünde ek bir hava katmanı isteyenler için.",
+                "reasons": [
+                    "Kumaşın içindeki hava odacıkları cam önünde ek bir hava katmanı oluşturur. Isı ve ses yalıtımına yardımcı olur.",
+                    "Hücreli yapıyı tül kumaşla birleştirir; hava katmanı kalır, oda aydınlık durur."
+                ]
+            }
+        ]
+    },
+    "en": {
+        "intro": "Choose what you need and see the model that fits. Every model is cut to size, and fabric samples are free.",
+        "needs": [
+            {
+                "title": "Let the Sun In",
+                "text": "Light comes in and the blind stays plain and clean.",
+                "reasons": [
+                    "Plain, single-colour fabric softens daylight as it lets it in. Its simple line suits every room."
+                ]
+            },
+            {
+                "title": "Block All Light",
+                "text": "For bedrooms, nurseries and home cinemas.",
+                "reasons": [
+                    "Made from fabric with a light-blocking coating or several layers; suited to bedrooms and home cinemas.",
+                    "Besides the daylight-filtering fabric it carries a second one that darkens the night. One blind, two needs."
+                ]
+            },
+            {
+                "title": "See the View Outside",
+                "text": "For anyone who wants the view by day.",
+                "reasons": [
+                    "Sheer fabrics let light through and keep the outside visible. With a light on in the evening, the room can be seen from outside.",
+                    "By day the sheer layer keeps the view open; in the evening the second fabric closes it."
+                ]
+            },
+            {
+                "title": "Private After Dark",
+                "text": "So nobody can look in once the lights are on.",
+                "reasons": [
+                    "The sheer layer stays open by day; the second fabric comes down in the evening. The two move independently.",
+                    "Semi-blackout fabrics cut the light noticeably; the room does not go fully dark."
+                ]
+            },
+            {
+                "title": "Soften the Light",
+                "text": "Let the sun in without the glare.",
+                "reasons": [
+                    "The cellular structure filters daylight and keeps the room bright.",
+                    "Sheer fabric softens the light and leaves the room as bright as it can be."
+                ]
+            },
+            {
+                "title": "Heat and Sound Insulation",
+                "text": "For an extra layer of air in front of the glass.",
+                "reasons": [
+                    "Air chambers inside the fabric form an extra layer of air in front of the glass. This helps insulate against heat and sound.",
+                    "It joins the cellular structure to sheer fabric: the air layer stays and the room stays bright."
+                ]
+            }
+        ]
+    },
+    "de": {
+        "intro": "Wählen Sie Ihr Bedürfnis und sehen Sie das passende Modell. Jedes Modell wird nach Maß gefertigt, Stoffmuster sind kostenlos.",
+        "needs": [
+            {
+                "title": "Sonne hereinlassen",
+                "text": "Das Licht kommt herein, das Plissee bleibt schlicht und klar.",
+                "reasons": [
+                    "Einfarbiger Stoff ohne Muster mildert das Tageslicht beim Einlassen. Die schlichte Linie passt in jeden Raum."
+                ]
+            },
+            {
+                "title": "Vollständig verdunkeln",
+                "text": "Für Schlafzimmer, Kinderzimmer und Heimkino.",
+                "reasons": [
+                    "Gefertigt aus Stoff mit lichtundurchlässiger Beschichtung oder mehreren Schichten; geeignet für Schlafzimmer und Heimkino.",
+                    "Neben dem Stoff, der das Tageslicht filtert, trägt es einen zweiten, der die Nacht verdunkelt. Ein Plissee, zwei Bedürfnisse."
+                ]
+            },
+            {
+                "title": "Draußen sehen",
+                "text": "Für alle, die tagsüber die Aussicht genießen möchten.",
+                "reasons": [
+                    "Transparente Stoffe lassen Licht durch und halten den Blick nach draußen frei. Bei Licht am Abend ist der Raum von außen erkennbar.",
+                    "Tagsüber hält die Tüllschicht die Aussicht offen; abends schließt der zweite Stoff den Blick."
+                ]
+            },
+            {
+                "title": "Abends nicht einsehbar",
+                "text": "Damit bei Licht niemand hineinsieht.",
+                "reasons": [
+                    "Die Tüllschicht bleibt tagsüber offen, abends kommt der zweite Stoff herunter. Beide Stoffe bewegen sich unabhängig.",
+                    "Halbverdunkelnde Stoffe mindern das Licht deutlich; der Raum wird nicht völlig dunkel."
+                ]
+            },
+            {
+                "title": "Licht filtern",
+                "text": "Sonne herein, ohne zu blenden.",
+                "reasons": [
+                    "Die Wabenstruktur filtert das Tageslicht und hält den Raum hell.",
+                    "Transparenter Stoff mildert das Licht und lässt den Raum so hell wie möglich."
+                ]
+            },
+            {
+                "title": "Wärme- und Schallschutz",
+                "text": "Für eine zusätzliche Luftschicht vor dem Glas.",
+                "reasons": [
+                    "Luftkammern im Stoff bilden vor dem Glas eine zusätzliche Luftschicht. Das unterstützt die Wärme- und Schalldämmung.",
+                    "Verbindet die Wabenstruktur mit Tüllstoff: Die Luftschicht bleibt, der Raum bleibt hell."
+                ]
+            }
+        ]
+    },
+    "fr": {
+        "intro": "Choisissez votre besoin et découvrez le modèle adapté. Chaque modèle est coupé sur mesure, l’échantillon de tissu est gratuit.",
+        "needs": [
+            {
+                "title": "Laisser entrer le soleil",
+                "text": "La lumière entre, le store reste sobre et net.",
+                "reasons": [
+                    "Un tissu uni, sans motif, adoucit la lumière du jour en la laissant entrer. Sa ligne simple convient à toutes les pièces."
+                ]
+            },
+            {
+                "title": "Obscurcir complètement",
+                "text": "Pour chambres, chambres d’enfant et home cinéma.",
+                "reasons": [
+                    "Fabriqué dans un tissu à enduit opaque ou à plusieurs couches ; adapté aux chambres et au home cinéma.",
+                    "À côté du tissu qui filtre la lumière du jour, il porte un second tissu qui obscurcit la nuit. Un store, deux besoins."
+                ]
+            },
+            {
+                "title": "Voir dehors",
+                "text": "Pour profiter de la vue en journée.",
+                "reasons": [
+                    "Les tissus transparents laissent passer la lumière et gardent la vue dégagée. Le soir, lumière allumée, la pièce se voit de l’extérieur.",
+                    "Le jour, la couche transparente garde la vue ouverte ; le soir, le second tissu la ferme."
+                ]
+            },
+            {
+                "title": "Pas de vue le soir",
+                "text": "Pour que personne ne voie à l’intérieur, lumière allumée.",
+                "reasons": [
+                    "La couche transparente reste ouverte le jour, le second tissu descend le soir. Les deux tissus bougent séparément.",
+                    "Les tissus mi-occultants réduisent nettement la lumière ; la pièce ne devient pas tout à fait sombre."
+                ]
+            },
+            {
+                "title": "Filtrer la lumière",
+                "text": "Le soleil entre, sans éblouir.",
+                "reasons": [
+                    "La structure alvéolée filtre la lumière du jour et garde la pièce lumineuse.",
+                    "Le tissu transparent adoucit la lumière et laisse la pièce aussi claire que possible."
+                ]
+            },
+            {
+                "title": "Isolation thermique et phonique",
+                "text": "Pour une couche d’air supplémentaire devant la vitre.",
+                "reasons": [
+                    "Les alvéoles du tissu forment une couche d’air supplémentaire devant la vitre. Cela aide à isoler de la chaleur et du bruit.",
+                    "Il allie la structure alvéolée à un tissu transparent : la couche d’air reste, la pièce reste lumineuse."
+                ]
+            }
+        ]
+    },
+    "nl": {
+        "intro": "Kies wat u nodig hebt en zie het model dat past. Elk model wordt op maat gesneden, een stofstaal is gratis.",
+        "needs": [
+            {
+                "title": "Zon binnenlaten",
+                "text": "Het licht komt binnen, het gordijn blijft strak en rustig.",
+                "reasons": [
+                    "Effen stof zonder motief verzacht het daglicht terwijl het binnenkomt. De rustige lijn past in elke kamer."
+                ]
+            },
+            {
+                "title": "Volledig verduisteren",
+                "text": "Voor slaapkamers, kinderkamers en thuisbioscopen.",
+                "reasons": [
+                    "Gemaakt van stof met lichtdichte coating of meerdere lagen; geschikt voor slaapkamers en thuisbioscopen.",
+                    "Naast de stof die het daglicht filtert, heeft het een tweede stof die de nacht verduistert. Eén gordijn, twee behoeften."
+                ]
+            },
+            {
+                "title": "Naar buiten kijken",
+                "text": "Voor wie overdag van het uitzicht wil genieten.",
+                "reasons": [
+                    "Transparante stoffen laten licht door en houden het zicht naar buiten vrij. Met licht aan is de kamer ’s avonds van buiten zichtbaar.",
+                    "Overdag houdt de transparante laag het uitzicht open; ’s avonds sluit de tweede stof het af."
+                ]
+            },
+            {
+                "title": "’s Avonds niet in te kijken",
+                "text": "Zodat niemand naar binnen kijkt als het licht aan is.",
+                "reasons": [
+                    "De transparante laag blijft overdag open, ’s avonds komt de tweede stof omlaag. De twee stoffen bewegen onafhankelijk.",
+                    "Halfverduisterende stoffen verminderen het licht merkbaar; de kamer wordt niet helemaal donker."
+                ]
+            },
+            {
+                "title": "Licht filteren",
+                "text": "De zon erin, zonder verblinding.",
+                "reasons": [
+                    "De honingraatstructuur filtert het daglicht en houdt de kamer helder.",
+                    "Transparante stof verzacht het licht en laat de kamer zo licht mogelijk."
+                ]
+            },
+            {
+                "title": "Warmte- en geluidsisolatie",
+                "text": "Voor een extra luchtlaag voor het glas.",
+                "reasons": [
+                    "Luchtkamers in de stof vormen een extra luchtlaag voor het glas. Dat helpt bij warmte- en geluidsisolatie.",
+                    "Het combineert de honingraatstructuur met transparante stof: de luchtlaag blijft, de kamer blijft licht."
+                ]
+            }
+        ]
+    }
+}

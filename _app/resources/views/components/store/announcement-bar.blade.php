@@ -16,7 +16,7 @@
         @if ($phone !== null || $dismissible)
             <div class="ms-auto flex items-center gap-3">
                 @if ($phone !== null)
-                    <a href="tel:{{ $phoneE164 }}" class="tap type-caption inline-flex min-h-11 items-center whitespace-nowrap text-text-inverse hover:underline max-md:hidden"><bdi dir="ltr">{{ $phone }}</bdi></a>
+                    <a href="tel:{{ $phoneE164 }}" class="tap type-caption inline-flex min-h-11 items-center whitespace-nowrap text-text-inverse max-md:hidden"><bdi dir="ltr">{{ $phone }}</bdi></a>
                 @endif
                 @if ($dismissible)
                     <button type="button" class="tap inline-flex size-11 items-center justify-center" aria-label="{{ __('store.close_announcement') }}" data-announcement-close><x-store.icon name="x-mark" size="sm" /></button>

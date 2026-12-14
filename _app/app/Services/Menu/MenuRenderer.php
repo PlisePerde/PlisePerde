@@ -34,7 +34,7 @@ final readonly class MenuRenderer
     public function __construct(private ContentUrl $urls, private RequestMemo $memo) {}
 
     /**
-     * @return list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, icon: ?string, wide: bool, category: ?string, picture: ?ResponsiveImage, children: list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, picture: ?ResponsiveImage}>}>
+     * @return list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, order: int, icon: ?string, wide: bool, category: ?string, picture: ?ResponsiveImage, children: list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, order: int, picture: ?ResponsiveImage}>}>
      */
     public function items(MenuLocation $location, ?string $locale = null): array
     {
@@ -108,7 +108,7 @@ final readonly class MenuRenderer
     }
 
     /**
-     * @return list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, icon: ?string, wide: bool, category: ?string, picture: ?ResponsiveImage, children: list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, picture: ?ResponsiveImage}>}>
+     * @return list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, order: int, icon: ?string, wide: bool, category: ?string, picture: ?ResponsiveImage, children: list<array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, order: int, picture: ?ResponsiveImage}>}>
      */
     private function build(MenuLocation $location, string $locale, string $current): array
     {
@@ -153,7 +153,7 @@ final readonly class MenuRenderer
     }
 
     /**
-     * @return array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string}
+     * @return array{label: string, url: string, active: bool, new_tab: bool, external: bool, route: ?string, order: int}
      */
     private function node(MenuItem $item, string $url, string $current): array
     {
@@ -164,6 +164,7 @@ final readonly class MenuRenderer
             'new_tab' => $item->opens_new_tab,
             'external' => str_starts_with($url, 'https://'),
             'route' => $item->route_key,
+            'order' => $item->sort_order,
         ];
     }
 

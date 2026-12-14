@@ -97,6 +97,12 @@ return [
             'Geben Sie Ihre Lieferdaten ein und senden Sie die Anfrage ab.',
         ],
     ],
+    'version_history' => [
+        'title' => 'Versionsverlauf',
+        'lines' => [
+            'Diese Seite listet die Versionsänderungen der Website auf.',
+        ],
+    ],
     'auth_login' => [
         'title' => 'Anmelden',
         'lines' => [

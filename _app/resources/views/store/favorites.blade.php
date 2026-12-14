@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('store.favorites.title')" :description="__('page_header.descriptions.favorites')" />
+    <x-store.page-header :title="__('store.favorites.title')" :description="__('page_header.descriptions.favorites')" />
 
     <section class="container-page section-space flex min-w-0 flex-col gap-group">
         <livewire:store.saved-products kind="favorites" />

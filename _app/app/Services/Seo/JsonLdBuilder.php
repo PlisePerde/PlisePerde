@@ -8,6 +8,7 @@ use App\Models\Product;
 use App\Models\ProductVariant;
 use App\Services\Content\RichText;
 use App\Services\Routing\ContentUrl;
+use App\Services\Seo\Schema\MobileApplicationNode;
 use App\Services\Seo\Schema\OrganizationNode;
 use App\Services\Seo\Schema\ProductGroupNode;
 use App\Services\Seo\Schema\ProductNode;
@@ -25,6 +26,9 @@ use App\Settings\GeneralSettings;
  */
 final readonly class JsonLdBuilder
 {
+    /** The pages that state the full organisation card: the contact and About pages (the home page has its own graph). */
+    private const array ORGANISATION_PAGE_TYPES = ['ContactPage', 'AboutPage'];
+
     public function __construct(
         private GeneralSettings $general,
         private ContentUrl $urls,
@@ -33,6 +37,7 @@ final readonly class JsonLdBuilder
         private StoreNode $store,
         private ProductNode $products,
         private ProductGroupNode $families,
+        private MobileApplicationNode $apps,
     ) {}
 
     /**
@@ -94,6 +99,7 @@ final readonly class JsonLdBuilder
     public function systemHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $systems, array $faq = []): array
     {
         $collection = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
+        $nodes = [$collection];
 
         if ($systems !== []) {
             $collection['mainEntity'] = ['@type' => 'ItemList', 'numberOfItems' => count($systems), 'itemListElement' => array_map(
@@ -102,21 +108,28 @@ final readonly class JsonLdBuilder
                 array_keys($systems),
             )];
             $collection['hasPart'] = array_map(static fn (array $item): array => ['@id' => $item['url'].'#webpage'], $systems);
+            $collection['about'] = ['@id' => $url.'#termset'];
+            $nodes = [$collection, [
+                '@type' => 'DefinedTermSet', '@id' => $url.'#termset', 'name' => $title, 'url' => $url, 'inLanguage' => $this->context->languageTag($locale),
+                'hasDefinedTerm' => array_map(static fn (array $item): array => ['@id' => $item['url'].'#system'], $systems),
+            ]];
         }
 
-        return $this->document($url, $locale, $breadcrumbs, [$collection, ...$this->faq($url, $locale, $faq)]);
+        return $this->document($url, $locale, $breadcrumbs, [...$nodes, ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
-     * One system page: a `WebPage` that is part of the site and of the systems hub, the made-to-measure service it is about
-     * (offered across the country by the shop; no price or visit claim is made here) and its questions (spec 078).
+     * One system page: a `WebPage` that is part of the site and of the systems hub, the system it is about as a `DefinedTerm` of the
+     * hub's `DefinedTermSet` (so a search engine reads it as one named system of the set, not as any other page type), the made-to-measure
+     * service of that system (no price or visit claim is made here), links to the other systems and its questions (spec 078).
      *
      * @param  list<Crumb>  $breadcrumbs  home, hub, the page
      * @param  list<Question>  $faq
      * @param  array{name: string, url: string}|null  $hub
+     * @param  list<Crumb>  $siblings  the other systems of the hub
      * @return array<string, mixed>
      */
-    public function system(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], ?array $hub = null, ?string $serviceType = null, ?string $country = null): array
+    public function system(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $faq = [], ?array $hub = null, ?string $serviceType = null, ?string $country = null, array $siblings = []): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
 
@@ -124,10 +137,25 @@ final readonly class JsonLdBuilder
             $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
         }
 
-        $nodes = [$page];
+        if ($siblings !== []) {
+            $page['relatedLink'] = array_map(static fn (array $item): string => $item['url'], $siblings);
+        }
+
+        $nodes = [];
+        $term = ['@type' => 'DefinedTerm', '@id' => $url.'#system', 'name' => $title, 'url' => $url, 'inLanguage' => $this->context->languageTag($locale)];
+
+        if ($summary !== null && $summary !== '') {
+            $term['description'] = $summary;
+        }
+
+        if ($hub !== null) {
+            $term['inDefinedTermSet'] = ['@id' => $hub['url'].'#termset'];
+        }
+
+        $page['about'] = ['@id' => $url.'#system'];
+        $nodes[] = $term;
 
         if ($serviceType !== null && $country !== null) {
-            $page['about'] = ['@id' => $url.'#service'];
             $page['mainEntity'] = ['@id' => $url.'#service'];
             $service = [
                 '@type' => 'Service', '@id' => $url.'#service', 'name' => $title, 'serviceType' => $serviceType, 'url' => $url,
@@ -139,27 +167,42 @@ final readonly class JsonLdBuilder
                 $service['description'] = $summary;
             }
 
-            $nodes = [$page, $service];
+            $nodes[] = $service;
         }
 
-        return $this->document($url, $locale, $breadcrumbs, [...$nodes, ...$this->faq($url, $locale, $faq)]);
+        return $this->document($url, $locale, $breadcrumbs, [$page, ...$nodes, ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
      * The comparisons hub: a `CollectionPage` whose `ItemList` and `hasPart` name every comparison page (spec 079).
      *
      * @param  list<Crumb>  $breadcrumbs
-     * @param  list<Crumb>  $comparisons  the comparison pages the hub lists, in order
+     * @param  list<array{name: string, url: string, image?: string}>  $comparisons  the comparison pages the hub lists, in order (a page may carry its card picture address as `image`)
      * @param  list<Question>  $faq
+     * @param  string|null  $modified  when the hub text last changed (ISO 8601)
+     * @param  string|null  $published  when the hub went live (ISO 8601)
+     * @param  string|null  $image  the address of the hub's main picture; nothing is written until the hub has one
      * @return array<string, mixed>
      */
-    public function comparisonHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $comparisons, array $faq = []): array
+    public function comparisonHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $comparisons, array $faq = [], ?string $modified = null, ?string $published = null, ?string $image = null): array
     {
         $collection = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
 
+        if ($published !== null) {
+            $collection['datePublished'] = $published;
+        }
+
+        if ($image !== null) {
+            $collection['primaryImageOfPage'] = ['@type' => 'ImageObject', 'url' => $image];
+        }
+
+        if ($modified !== null) {
+            $collection['dateModified'] = $modified;
+        }
+
         if ($comparisons !== []) {
             $collection['mainEntity'] = ['@type' => 'ItemList', 'numberOfItems' => count($comparisons), 'itemListElement' => array_map(
-                static fn (array $item, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'url' => $item['url'], 'name' => $item['name']],
+                static fn (array $item, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'url' => $item['url'], 'name' => $item['name']] + (isset($item['image']) ? ['image' => $item['image']] : []),
                 $comparisons,
                 array_keys($comparisons),
             )];
@@ -211,11 +254,12 @@ final readonly class JsonLdBuilder
      *
      * @param  list<Crumb>  $breadcrumbs
      * @param  list<Crumb>  $places  the places the hub lists, in order
+     * @param  list<Question>  $faq
      * @return array<string, mixed>
      */
-    public function serviceRegionHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $places): array
+    public function serviceRegionHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $places, array $faq = []): array
     {
-        $document = $this->comparisonHub($title, $summary, $url, $locale, $breadcrumbs, $places);
+        $document = $this->comparisonHub($title, $summary, $url, $locale, $breadcrumbs, $places, $faq);
         $document['@graph'][] = $this->absolute($this->store->toArray($this->urls->absolute('', $locale)));
 
         return $document;
@@ -309,11 +353,17 @@ final readonly class JsonLdBuilder
      * @param  list<Crumb>  $breadcrumbs  home, hub, the page
      * @param  array{name: string, url: string}|null  $hub
      * @param  list<Question>  $faq
+     * @param  list<Crumb>  $siblings  the other pages of the same group
      * @return array<string, mixed>
      */
-    public function usageArea(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $serviceType, string $group, string $country, ?array $hub, array $faq = []): array
+    public function usageArea(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $serviceType, string $group, string $country, ?array $hub, array $faq = [], array $siblings = []): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
+
+        if ($siblings !== []) {
+            $page['relatedLink'] = array_map(static fn (array $item): string => $item['url'], $siblings);
+        }
+
         $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = ['@id' => $url.'#service'];
         $page['mainEntity'] = ['@id' => $url.'#service'];
@@ -415,6 +465,62 @@ final readonly class JsonLdBuilder
         }
 
         return $this->document($url, $locale, $breadcrumbs, [...$nodes, ...$this->faq($url, $locale, $faq)]);
+    }
+
+    /**
+     * The blog index (spec 093): a `CollectionPage` whose main entity is the `Blog`, which names the posts the page shows (`blogPost`, only the
+     * visible ones), plus the same posts as an ordered `ItemList`. Nothing is said about dates the page does not show, and no questions are
+     * written: the index tells about the blog, the posts tell about their subjects.
+     *
+     * @param  list<Crumb>  $breadcrumbs
+     * @param  list<array{name: string, url: string, date: ?string}>  $posts  the posts of this page, in order
+     * @return array<string, mixed>
+     */
+    public function blogIndex(string $title, ?string $description, string $url, string $locale, array $breadcrumbs, array $posts, int $offset = 0): array
+    {
+        $page = $this->webPage('CollectionPage', $title, $url, $locale, $description);
+        $page['mainEntity'] = ['@id' => $url.'#blog'];
+        $blog = array_filter([
+            '@type' => 'Blog', '@id' => $url.'#blog', 'name' => $title, 'url' => $url, 'description' => $description === '' ? null : $description,
+            'inLanguage' => $this->context->languageTag($locale), 'publisher' => ['@id' => $this->context->organizationId()],
+            'blogPost' => array_map(static fn (array $post): array => array_filter(['@type' => 'BlogPosting', '@id' => $post['url'].'#article', 'url' => $post['url'], 'headline' => $post['name'], 'datePublished' => $post['date']], static fn (mixed $value): bool => $value !== null), $posts),
+        ], static fn (mixed $value): bool => $value !== null && $value !== []);
+        $nodes = [$page, $blog];
+
+        if ($posts !== []) {
+            $nodes[] = ['@type' => 'ItemList', '@id' => $url.'#list', 'numberOfItems' => count($posts), 'itemListElement' => array_map(
+                static fn (array $post, int $index): array => ['@type' => 'ListItem', 'position' => $offset + $index + 1, 'url' => $post['url'], 'name' => $post['name']],
+                $posts,
+                array_keys($posts),
+            )];
+        }
+
+        return $this->document($url, $locale, $breadcrumbs, $nodes);
+    }
+
+    /**
+     * One blog category page (spec 093): a `CollectionPage` of the posts it holds, a part of the blog index, with its ordered `ItemList`.
+     *
+     * @param  list<Crumb>  $breadcrumbs  home, blog, the category
+     * @param  array{name: string, url: string}  $blog  the blog index
+     * @param  list<array{name: string, url: string}>  $posts  the posts of this page, in order
+     * @return array<string, mixed>
+     */
+    public function blogCategory(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $blog, array $posts, int $offset = 0): array
+    {
+        $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
+        $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $blog['url'].'#webpage']];
+        $page['about'] = ['@type' => 'Thing', 'name' => $title];
+
+        if ($posts !== []) {
+            $page['mainEntity'] = ['@type' => 'ItemList', 'numberOfItems' => count($posts), 'itemListElement' => array_map(
+                static fn (array $post, int $index): array => ['@type' => 'ListItem', 'position' => $offset + $index + 1, 'url' => $post['url'], 'name' => $post['name']],
+                $posts,
+                array_keys($posts),
+            )];
+        }
+
+        return $this->document($url, $locale, $breadcrumbs, [$page]);
     }
 
     /**
@@ -565,15 +671,18 @@ final readonly class JsonLdBuilder
      *
      * @param  list<Crumb>  $breadcrumbs
      * @param  list<Question>  $faq
+     * @param  list<string>  $sections  the second-level headings of the article, the same ones its table of contents lists
      * @return array<string, mixed>
      */
-    public function post(string $title, ?string $excerpt, string $url, string $locale, array $breadcrumbs, ?string $author, ?string $published, ?string $modified, ?string $image = null, ?string $authorUrl = null, array $faq = []): array
+    public function post(string $title, ?string $excerpt, string $url, string $locale, array $breadcrumbs, ?string $author, ?string $published, ?string $modified, ?string $image = null, ?string $authorUrl = null, array $faq = [], array $sections = []): array
     {
         $article = array_filter([
             '@type' => 'BlogPosting', '@id' => $url.'#article', 'headline' => $title, 'url' => $url, 'inLanguage' => $this->context->languageTag($locale),
             'datePublished' => $published, 'dateModified' => $modified, 'description' => $excerpt === '' ? null : $excerpt, 'image' => $image,
-            'author' => $author === null ? null : array_filter(['@type' => 'Person', 'name' => $author, 'url' => $authorUrl], static fn (mixed $value): bool => $value !== null),
+            // A post with no named person is written by the shop's team: the organisation is its author.
+            'author' => $author === null ? ['@id' => $this->context->organizationId()] : array_filter(['@type' => 'Person', 'name' => $author, 'url' => $authorUrl], static fn (mixed $value): bool => $value !== null),
             'publisher' => ['@id' => $this->context->organizationId()],
+            'articleSection' => $sections === [] ? null : $sections,
             'mainEntityOfPage' => ['@id' => $url.'#webpage'],
         ], static fn (mixed $value): bool => $value !== null);
 
@@ -602,22 +711,50 @@ final readonly class JsonLdBuilder
     }
 
     /**
-     * The home page graph: the organisation, the site with its search action, the shop as a local business (SD-21…SD-24) and
-     * the page itself.
+     * The home page graph: the organisation, the site with its search action, the shop as a local business (SD-21…SD-24), the
+     * page itself and, when the page shows its model row, that row as an `ItemList`: the same cards, in the same order, under the
+     * same heading, so search engines and AI agents read the range the visitor sees.
      *
      * @param  string  $homeUrl  absolute home address in the page's language
      * @param  string  $searchUrl  absolute search page address in the page's language
+     * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}|null  $models  the model row; item addresses are site paths
+     * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}|null  $prices  the price section's products in tab order
      * @return array<string, mixed>
      */
-    public function home(string $homeUrl, string $searchUrl, string $locale): array
+    public function home(string $homeUrl, string $searchUrl, string $locale, ?array $models = null, ?array $prices = null): array
     {
         $site = $this->website($locale);
         $site['potentialAction'] = ['@type' => 'SearchAction', 'target' => ['@type' => 'EntryPoint', 'urlTemplate' => $searchUrl.'?q={search_term_string}'], 'query-input' => 'required name=search_term_string'];
+        $page = $this->webPage('WebPage', $this->general->brand_name, $homeUrl, $locale, $this->general->brand_slogan[$locale] ?? null, false);
+        $list = $models === null || $models['items'] === [] ? null : $this->homeList($homeUrl.'#models', $locale, $models);
+        $priceList = $prices === null || $prices['items'] === [] ? null : $this->homeList($homeUrl.'#prices', $locale, $prices);
 
-        return ['@context' => 'https://schema.org', '@graph' => [
-            $this->organization->toArray(withShipping: true), $site, $this->store->toArray($homeUrl),
-            $this->webPage('WebPage', $this->general->brand_name, $homeUrl, $locale, $this->general->brand_slogan[$locale] ?? null, false),
-        ]];
+        return ['@context' => 'https://schema.org', '@graph' => array_values(array_filter([
+            $this->organization->toArray(withShipping: true), $site, $this->store->toArray($homeUrl), $page, $list, $priceList,
+            ...$this->apps->nodes(),
+        ]))];
+    }
+
+    /**
+     * A list the home page shows (the model row, the price section): the same entries in the same order under the same heading.
+     * Entries are plain list items with a name and an address; no product or offer is claimed on a page that is not its own.
+     *
+     * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}  $list
+     * @return array<string, mixed>
+     */
+    private function homeList(string $id, string $locale, array $list): array
+    {
+        $origin = rtrim($this->general->site_url, '/');
+
+        return [
+            '@type' => 'ItemList', '@id' => $id, 'name' => $list['name'], 'description' => $list['description'],
+            'inLanguage' => $this->context->languageTag($locale), 'numberOfItems' => count($list['items']), 'itemListOrder' => 'https://schema.org/ItemListOrderAscending',
+            'itemListElement' => array_map(
+                static fn (array $item, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'url' => str_starts_with($item['url'], 'http') ? $item['url'] : $origin.$item['url'], 'name' => $item['name']],
+                $list['items'],
+                array_keys($list['items']),
+            ),
+        ];
     }
 
     /**
@@ -651,7 +788,9 @@ final readonly class JsonLdBuilder
      */
     private function document(string $url, string $locale, array $breadcrumbs, array $nodes): array
     {
-        return ['@context' => 'https://schema.org', '@graph' => $this->absolute([$this->organization->toArray(), $this->website($locale), $this->breadcrumbs($url, $breadcrumbs), ...$nodes])];
+        $statesTheOrganisation = array_filter($nodes, static fn (array $node): bool => in_array($node['@type'] ?? null, self::ORGANISATION_PAGE_TYPES, true)) !== [];
+
+        return ['@context' => 'https://schema.org', '@graph' => $this->absolute([$statesTheOrganisation ? $this->organization->toArray() : $this->organization->compact(), $this->website($locale), $this->breadcrumbs($url, $breadcrumbs), ...$nodes])];
     }
 
     /**
@@ -680,10 +819,14 @@ final readonly class JsonLdBuilder
      */
     private function website(string $locale): array
     {
-        return [
+        $developer = array_filter(['@type' => 'Organization', 'name' => trim($this->general->developer_name), 'url' => trim($this->general->developer_url)], static fn (string $value): bool => $value !== '');
+
+        return array_filter([
             '@type' => 'WebSite', '@id' => $this->context->websiteId(), 'url' => $this->urls->absolute('', $locale), 'name' => $this->general->brand_name,
             'inLanguage' => $this->context->languageTag($locale), 'publisher' => ['@id' => $this->context->organizationId()],
-        ];
+            // The company that built the site (general.developer_*); it is named as the site's maker, never as its publisher.
+            'creator' => isset($developer['name'], $developer['url']) ? $developer : null,
+        ], static fn (mixed $value): bool => $value !== null);
     }
 
     /**

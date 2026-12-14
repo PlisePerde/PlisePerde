@@ -1,0 +1,236 @@
+{
+  "categories": [
+    {
+      "sort": 0,
+      "posts": [
+        "plise-perde-nedir",
+        "plise-perde-nasil-yapilir",
+        "plise-perde-mekanizmasi-nasil-calisir"
+      ],
+      "locales": {
+        "tr": {
+          "title": "Genel",
+          "slug": "genel",
+          "summary": "Plise perdeyi tanıtan temel yazılar.",
+          "meta_title": "Genel Plise Perde Yazıları",
+          "meta_description": "Plise perde nedir, nasıl çalışır ve hangi parçalardan oluşur? Plise perdeyi tanıtan temel yazıları bu sayfada okuyun.",
+          "intro": "Plise perdeyi tanımak için üç soru yeter: nedir, nasıl üretilir, nasıl çalışır? Bu sayfadaki yazılar tam bu soruları yanıtlar. <strong>Kumaşın kıvrımı</strong> ısıyla sabitlenir, iki profil arasındaki iplerle hareket eder. Her yazı kendi konusuna odaklanır; tanımı okuyan üretime, üretimi okuyan mekanizmaya geçebilir. Terimler yazıdan yazıya aynı kalır, bu yüzden okuma sırası fark etmez; her yazı tek başına anlaşılır. <em>İlk kez plise perde düşünen</em> okur için doğru başlangıç noktası burasıdır. Ölçü, montaj ve bakım rehberleri <u>kendi kategorilerinde</u> toplanır."
+        },
+        "en": {
+          "title": "General",
+          "slug": "general",
+          "summary": "The basic articles that introduce the pleated blind.",
+          "meta_title": "General Pleated Blind Articles",
+          "meta_description": "What is a pleated blind, how does it work and what parts does it have? Read the basic articles that introduce the pleated blind on this page.",
+          "intro": "Three questions are enough to get to know a pleated blind: what is it, how is it made, how does it work? The articles on this page answer exactly these. <strong>The pleats of the fabric</strong> are set by heat, and the blind moves on cords between two rails. Each article stays on its own subject; a reader of the definition can go on to production, a reader of production to the mechanism. Terms stay the same from article to article, so the reading order does not matter and each article stands alone. <em>Anyone considering a pleated blind for the first time</em> can start here. The guides on measuring, installation and care are collected <u>in their own categories</u>."
+        },
+        "de": {
+          "title": "Allgemein",
+          "slug": "allgemein",
+          "summary": "Die grundlegenden Beiträge zur Vorstellung des Plissees.",
+          "meta_title": "Allgemeine Beiträge zum Plissee",
+          "meta_description": "Was ist ein Plissee, wie funktioniert es und aus welchen Teilen besteht es? Lesen Sie hier die grundlegenden Beiträge zum Plissee.",
+          "intro": "Drei Fragen genügen, um ein Plissee kennenzulernen: Was ist es, wie wird es hergestellt, wie funktioniert es? Die Beiträge auf dieser Seite beantworten genau diese Fragen. <strong>Die Falten des Stoffs</strong> werden mit Hitze fixiert, bewegt wird das Plissee über Schnüre zwischen zwei Schienen. Jeder Beitrag bleibt bei seinem Thema; wer die Definition gelesen hat, geht zur Herstellung über, wer die Herstellung kennt, zum Mechanismus. Die Begriffe bleiben von Beitrag zu Beitrag gleich, die Lesereihenfolge spielt also keine Rolle und jeder Beitrag steht für sich. <em>Wer zum ersten Mal ein Plissee erwägt</em>, beginnt am besten hier. Anleitungen zu Aufmaß, Montage und Pflege stehen <u>in eigenen Kategorien</u>."
+        },
+        "fr": {
+          "title": "Général",
+          "slug": "general",
+          "summary": "Les articles de base qui présentent le store plissé.",
+          "meta_title": "Articles généraux sur le store plissé",
+          "meta_description": "Qu’est-ce qu’un store plissé, comment fonctionne-t-il et de quelles pièces se compose-t-il ? Lisez ici les articles de base qui le présentent.",
+          "intro": "Trois questions suffisent pour connaître le store plissé : qu'est-ce que c'est, comment est-il fabriqué, comment fonctionne-t-il ? Les articles de cette page répondent précisément à ces questions. <strong>Les plis du tissu</strong> sont fixés à la chaleur, et le store se déplace sur des cordons entre deux rails. Chaque article reste sur son sujet ; qui a lu la définition passe à la fabrication, qui connaît la fabrication passe au mécanisme. Les termes restent identiques d'un article à l'autre, l'ordre de lecture importe donc peu et chaque article se comprend seul. <em>Qui envisage un store plissé pour la première fois</em> peut commencer ici. Les guides de mesure, de pose et d'entretien sont réunis <u>dans leurs propres catégories</u>."
+        },
+        "nl": {
+          "title": "Algemeen",
+          "slug": "algemeen",
+          "summary": "De basisartikelen die de plissé gordijnen introduceren.",
+          "meta_title": "Algemene artikelen over plissé gordijnen",
+          "meta_description": "Wat is een plissé gordijn, hoe werkt het en uit welke onderdelen bestaat het? Lees hier de basisartikelen die het plissé gordijn introduceren.",
+          "intro": "Drie vragen volstaan om een plisségordijn te leren kennen: wat is het, hoe wordt het gemaakt, hoe werkt het? De artikelen op deze pagina beantwoorden precies die vragen. <strong>De plooien van de stof</strong> worden met hitte vastgezet, en het gordijn beweegt op koorden tussen twee profielen. Elk artikel blijft bij zijn eigen onderwerp; wie de definitie las, gaat door naar de productie, wie de productie kent naar het mechanisme. De termen blijven van artikel tot artikel gelijk, dus de leesvolgorde maakt niet uit en elk artikel staat op zichzelf. <em>Wie voor het eerst aan een plisségordijn denkt</em>, kan hier beginnen. De gidsen over opmeten, monteren en onderhoud staan <u>in hun eigen categorieën</u>."
+        }
+      },
+      "previous": {
+        "tr": "Bu sayfada plise perdeyi tanıtan temel yazılar yer alır. Perdenin ne olduğunu, hangi parçalardan oluştuğunu ve nasıl çalıştığını buradan okuyabilirsiniz. İlk kez plise perde düşünen okur için doğru başlangıç noktasıdır. Her yazı tek bir soruya yanıt verir ve sade bir dille anlatır.",
+        "en": "This page holds the basic articles that introduce the pleated blind. Here you can read what the blind is, which parts it is made of and how it works. It is the right place to begin for a reader who is considering a pleated blind for the first time. Each article answers one question and explains it in plain language.",
+        "de": "Auf dieser Seite stehen die grundlegenden Beiträge, die das Plissee vorstellen. Hier lesen Sie, was ein Plissee ist, aus welchen Teilen es besteht und wie es funktioniert. Für alle, die zum ersten Mal an ein Plissee denken, ist das der richtige Einstieg. Jeder Beitrag beantwortet eine Frage und erklärt sie in einfacher Sprache.",
+        "fr": "Cette page réunit les articles de base qui présentent le store plissé. Vous y lirez ce qu’est un store plissé, de quelles pièces il se compose et comment il fonctionne. C’est le bon point de départ pour qui envisage un store plissé pour la première fois. Chaque article répond à une seule question et l’explique en termes simples.",
+        "nl": "Op deze pagina staan de basisartikelen die het plissé gordijn introduceren. Hier leest u wat een plissé gordijn is, uit welke onderdelen het bestaat en hoe het werkt. Voor wie voor het eerst aan een plissé gordijn denkt, is dit het juiste beginpunt. Elk artikel beantwoordt één vraag en legt het in eenvoudige taal uit."
+      }
+    },
+    {
+      "sort": 1,
+      "posts": [
+        "plise-perde-olcusu-nasil-alinir",
+        "plise-perde-montaji-nasil-yapilir",
+        "plise-perde-nasil-cikarilir"
+      ],
+      "locales": {
+        "tr": {
+          "title": "Ölçü ve Montaj",
+          "slug": "olcu-ve-montaj",
+          "summary": "Plise perdenin ölçüsünü alma, takma ve sökme rehberleri.",
+          "meta_title": "Ölçü ve Montaj Rehberleri",
+          "meta_description": "Plise perde ölçüsü nasıl alınır, nasıl takılır ve nasıl çıkarılır? Ölçü, montaj ve söküm rehberlerini bu sayfada okuyun.",
+          "intro": "Perde ne kadar iyi üretilirse üretilsin, yanlış ölçü ve eksik montaj sonucu bozar. Bu kategorideki üç yazı iki aşamayı birlikte anlatır. Ölçünün nereden alınacağı, perdenin nasıl takılacağı, gerektiğinde nasıl söküleceği sırayla gelir. <strong>Ölçülen yer, takılacak yerdir</strong>; sıra bu yüzden ölçüyle başlar. Her yazı ürünle gelen talimatı tamamlar, onun yerini tutmaz; çelişki olursa talimat geçerlidir. Cam balkon, PVC ve ahşap doğrama gibi farklı zeminler için <em>ayrı ayrı</em> uyarılar bulursunuz. Önce <u>ölçü yazısını</u> okumak, sonraki iki adımı kolaylaştırır."
+        },
+        "en": {
+          "title": "Measuring and Installation",
+          "slug": "measuring-and-installation",
+          "summary": "Guides to measuring, fitting and removing a pleated blind.",
+          "meta_title": "Measuring and Installation Guides",
+          "meta_description": "How do you measure, install and remove a pleated blind? Read the measuring, installation and removal guides on this page.",
+          "intro": "However well a blind is made, a wrong measurement or a faulty installation spoils the result. The three articles in this category cover both stages together. Where to measure, how to hang the blind and, when needed, how to take it down come in that order. <strong>The place you measure is the place you hang the blind</strong>, which is why the order starts with measuring. Each article complements the instructions that come with the product and never replaces them; if the two disagree, the instructions apply. You will find separate warnings for glazed balconies, PVC and wooden frames, <em>each on its own terms</em>. Reading <u>the measuring article</u> first makes the next two steps easier."
+        },
+        "de": {
+          "title": "Aufmaß und Montage",
+          "slug": "aufmass-und-montage",
+          "summary": "Ratgeber zum Aufmaß, zur Montage und zum Ausbau eines Plissees.",
+          "meta_title": "Ratgeber zu Aufmaß und Montage",
+          "meta_description": "Wie misst, montiert und demontiert man ein Plissee? Lesen Sie hier die Ratgeber zu Aufmaß, Montage und Ausbau.",
+          "intro": "Ein Plissee kann noch so gut gefertigt sein: Ein falsches Maß oder eine fehlerhafte Montage verdirbt das Ergebnis. Die drei Beiträge dieser Kategorie behandeln beide Stufen gemeinsam. Wo gemessen wird, wie das Plissee angebracht wird und wie man es bei Bedarf abnimmt, folgt in dieser Reihenfolge. <strong>Der gemessene Ort ist der Montageort</strong>; deshalb beginnt die Reihenfolge mit dem Aufmaß. Jeder Beitrag ergänzt die Anleitung des Produkts und ersetzt sie nie; bei einem Widerspruch gilt die Anleitung. Für Glasbalkone, Kunststoff- und Holzrahmen finden Sie <em>jeweils eigene</em> Hinweise. Wer zuerst <u>den Beitrag zum Aufmaß</u> liest, hat es bei den nächsten zwei Schritten leichter."
+        },
+        "fr": {
+          "title": "Mesure et pose",
+          "slug": "mesure-et-pose",
+          "summary": "Les guides pour mesurer, poser et retirer un store plissé.",
+          "meta_title": "Guides de mesure et de pose",
+          "meta_description": "Comment mesurer, poser et retirer un store plissé ? Lisez ici les guides de mesure, de pose et de dépose.",
+          "intro": "Quelle que soit la qualité de fabrication, une mauvaise mesure ou une pose défaillante gâche le résultat. Les trois articles de cette catégorie traitent ensemble ces deux étapes. Où mesurer, comment poser le store et, au besoin, comment le déposer se suivent dans cet ordre. <strong>L'endroit mesuré est l'endroit de la pose</strong> ; l'ordre commence donc par la mesure. Chaque article complète la notice fournie avec le produit sans la remplacer ; en cas de contradiction, la notice prévaut. Vous trouverez des avertissements distincts pour les balcons vitrés, les châssis en PVC et en bois, <em>chacun selon sa logique</em>. Lire <u>l'article sur la mesure</u> d'abord facilite les deux étapes suivantes."
+        },
+        "nl": {
+          "title": "Opmeten en monteren",
+          "slug": "opmeten-en-monteren",
+          "summary": "De gidsen voor het opmeten, monteren en verwijderen van een plissé gordijn.",
+          "meta_title": "Gidsen voor opmeten en monteren",
+          "meta_description": "Hoe meet, monteer en verwijder je een plissé gordijn? Lees hier de gidsen voor opmeten, monteren en verwijderen.",
+          "intro": "Hoe goed een gordijn ook is gemaakt, een verkeerde maat of een gebrekkige montage bederft het resultaat. De drie artikelen in deze categorie behandelen beide stappen samen. Waar u meet, hoe u het gordijn ophangt en zo nodig hoe u het weer afneemt, volgen in die volgorde. <strong>De plek waar u meet, is de plek waar u monteert</strong>; daarom begint de volgorde met opmeten. Elk artikel vult de handleiding bij het product aan en vervangt die nooit; bij tegenspraak geldt de handleiding. Voor glazen balkons, kunststof en houten kozijnen vindt u <em>elk een eigen</em> waarschuwing. Wie eerst <u>het artikel over opmeten</u> leest, heeft het bij de volgende twee stappen makkelijker."
+        }
+      },
+      "previous": {
+        "tr": "Bu sayfada plise perdenin ölçüsünü alma, takma ve sökme rehberleri yer alır. Pencereyi nasıl ölçeceğinizi, perdeyi nasıl monte edeceğinizi ve yerinden nasıl çıkaracağınızı adım adım okuyabilirsiniz. Doğru ölçü doğru montajın ilk adımıdır; bu yüzden ölçü yazısıyla başlayabilirsiniz.",
+        "en": "This page holds the guides to measuring, fitting and removing a pleated blind. You can read step by step how to measure the window, how to install the blind and how to take it down. A correct measurement is the first step of a correct installation, so you can begin with the measuring article.",
+        "de": "Auf dieser Seite stehen die Ratgeber zum Aufmaß, zur Montage und zum Ausbau eines Plissees. Sie lesen Schritt für Schritt, wie Sie das Fenster ausmessen, das Plissee montieren und wieder abnehmen. Ein richtiges Aufmaß ist der erste Schritt zu einer richtigen Montage, deshalb können Sie mit dem Beitrag zum Aufmaß beginnen.",
+        "fr": "Cette page réunit les guides pour mesurer, poser et retirer un store plissé. Vous y lirez pas à pas comment mesurer la fenêtre, installer le store et le déposer. Une mesure exacte est la première étape d’une bonne pose ; vous pouvez donc commencer par l’article sur la mesure.",
+        "nl": "Op deze pagina staan de gidsen voor het opmeten, monteren en verwijderen van een plissé gordijn. U leest stap voor stap hoe u het raam opmeet, het gordijn ophangt en weer afneemt. Een juiste maat is de eerste stap naar een goede montage, dus u kunt beginnen met het artikel over opmeten."
+      }
+    },
+    {
+      "sort": 2,
+      "posts": [
+        "plise-perde-temizligi-nasil-yapilir",
+        "plise-perde-ipi-nasil-degistirilir",
+        "plise-perde-tamiri-nasil-yapilir"
+      ],
+      "locales": {
+        "tr": {
+          "title": "Bakım ve Onarım",
+          "slug": "bakim-ve-onarim",
+          "summary": "Plise perdenin temizliği, ip değişimi ve tamiri için rehberler.",
+          "meta_title": "Bakım ve Onarım Rehberleri",
+          "meta_description": "Plise perde nasıl temizlenir, ipi nasıl değiştirilir ve nasıl tamir edilir? Bakım ve onarım rehberlerini bu sayfada okuyun.",
+          "intro": "Plise perde yıllarca çalışsa da ip aşınır, kumaş kirlenir, bir parça gevşer. Bu kategorideki yazılar günlük temizlikten kopan ip değişimine kadar ev ölçeğindeki işleri anlatır. <strong>Her yazı önce evde yapılabilecek işi</strong> söyler, sonra servis gerektiren durumları ayırır. Temizlikte etiket belirleyicidir; onarımda ipin yolunu belgelemek işin yarısıdır. Perde <em>motor ya da çok katlı yapı</em> taşıyorsa evde yapılabilecek iş azalır, servis payı büyür. Sıralamayı <u>belirtiye göre</u> seçebilirsiniz: kirlenme, kopma ya da eğri toplanma. Her belirti için ayrı bir bölüm vardır."
+        },
+        "en": {
+          "title": "Care and Repair",
+          "slug": "care-and-repair",
+          "summary": "Guides to cleaning, re-cording and repairing a pleated blind.",
+          "meta_title": "Care and Repair Guides",
+          "meta_description": "How do you clean, re-cord and repair a pleated blind? Read the care and repair guides on this page.",
+          "intro": "A pleated blind may run for years, yet the cord wears, the fabric gets dirty and a part works loose. The articles in this category describe household jobs, from everyday cleaning to replacing a broken cord. <strong>Each article first says what can be done at home</strong> and then separates the cases that need a service. For cleaning, the label decides; for repair, documenting the cord path is half the job. If the blind has <em>a motor or several layers</em>, the scope of home work shrinks and the share of service grows. You can pick the order <u>by symptom</u>: dirt, a broken cord or crooked gathering. Each symptom has its own section."
+        },
+        "de": {
+          "title": "Pflege und Reparatur",
+          "slug": "pflege-und-reparatur",
+          "summary": "Ratgeber zur Reinigung, zum Kordelwechsel und zur Reparatur eines Plissees.",
+          "meta_title": "Ratgeber zu Pflege und Reparatur",
+          "meta_description": "Wie reinigt, bespannt und repariert man ein Plissee? Lesen Sie hier die Ratgeber zu Pflege und Reparatur.",
+          "intro": "Ein Plissee kann jahrelang laufen, doch die Schnur nutzt sich ab, der Stoff verschmutzt und ein Teil lockert sich. Die Beiträge dieser Kategorie beschreiben Arbeiten im Haushalt, von der täglichen Reinigung bis zum Wechsel einer gerissenen Schnur. <strong>Jeder Beitrag sagt zuerst, was sich zu Hause erledigen lässt</strong>, und trennt dann die Fälle, die einen Service brauchen. Bei der Reinigung entscheidet das Etikett; bei der Reparatur ist das Dokumentieren des Schnurverlaufs die halbe Arbeit. Hat das Plissee <em>einen Motor oder mehrere Lagen</em>, schrumpft der Anteil der Hausarbeit und der des Services wächst. Die Reihenfolge wählen Sie <u>nach dem Symptom</u>: Schmutz, gerissene Schnur oder schiefes Zusammenschieben. Jedes Symptom hat einen eigenen Abschnitt."
+        },
+        "fr": {
+          "title": "Entretien et réparation",
+          "slug": "entretien-et-reparation",
+          "summary": "Les guides pour nettoyer, recorder et réparer un store plissé.",
+          "meta_title": "Guides d’entretien et de réparation",
+          "meta_description": "Comment nettoyer, recorder et réparer un store plissé ? Lisez ici les guides d’entretien et de réparation.",
+          "intro": "Un store plissé peut fonctionner des années, pourtant le cordon s'use, le tissu se salit et une pièce se desserre. Les articles de cette catégorie décrivent les travaux à l'échelle du foyer, du nettoyage courant au remplacement d'un cordon cassé. <strong>Chaque article dit d'abord ce qui se fait à la maison</strong>, puis distingue les cas qui exigent un technicien. Pour le nettoyage, l'étiquette décide ; pour la réparation, documenter le cheminement du cordon fait la moitié du travail. Si le store porte <em>un moteur ou plusieurs couches</em>, la part du travail à domicile se réduit et celle du service grandit. Vous choisissez l'ordre <u>selon le symptôme</u> : saleté, cordon cassé ou repli de travers. Chaque symptôme a sa section."
+        },
+        "nl": {
+          "title": "Onderhoud en reparatie",
+          "slug": "onderhoud-en-reparatie",
+          "summary": "De gidsen voor het reinigen, opnieuw koorden en repareren van een plissé gordijn.",
+          "meta_title": "Gidsen voor onderhoud en reparatie",
+          "meta_description": "Hoe reinig en repareer je een plissé gordijn en vervang je de koord? Lees hier de gidsen voor onderhoud en reparatie.",
+          "intro": "Een plisségordijn kan jaren meegaan, toch slijt het koord, wordt de stof vuil en komt een onderdeel los. De artikelen in deze categorie beschrijven klussen voor thuis, van dagelijks schoonmaken tot het vervangen van een gebroken koord. <strong>Elk artikel zegt eerst wat u thuis kunt doen</strong> en scheidt daarna de gevallen die service vragen. Bij reiniging beslist het etiket; bij reparatie is het vastleggen van het koordverloop het halve werk. Heeft het gordijn <em>een motor of meerdere lagen</em>, dan krimpt het deel dat u thuis kunt doen en groeit dat van de service. U kiest de volgorde <u>op basis van het symptoom</u>: vuil, een gebroken koord of scheef samenschuiven. Elk symptoom heeft een eigen onderdeel."
+        }
+      },
+      "previous": {
+        "tr": "Bu sayfada plise perdenin temizliği, ipinin değiştirilmesi ve tamiri için hazırlanan rehberler yer alır. Perdeyi nasıl temizleyeceğinizi, kopan ipi nasıl yenileyeceğinizi ve küçük arızaları nasıl gidereceğinizi buradan okuyabilirsiniz. Her yazı tek bir işi adım adım anlatır.",
+        "en": "This page holds the guides to cleaning, re-cording and repairing a pleated blind. You can read how to clean the blind, how to replace a broken cord and how to fix small faults. Each article explains one job step by step.",
+        "de": "Auf dieser Seite stehen die Ratgeber zur Reinigung, zum Kordelwechsel und zur Reparatur eines Plissees. Sie lesen, wie Sie das Plissee reinigen, eine gerissene Kordel ersetzen und kleine Schäden beheben. Jeder Beitrag erklärt eine Aufgabe Schritt für Schritt.",
+        "fr": "Cette page réunit les guides pour nettoyer, recorder et réparer un store plissé. Vous y lirez comment nettoyer le store, remplacer un cordon cassé et corriger les petites pannes. Chaque article explique une seule tâche pas à pas.",
+        "nl": "Op deze pagina staan de gidsen voor het reinigen, opnieuw koorden en repareren van een plissé gordijn. U leest hoe u het gordijn reinigt, een gebroken koord vervangt en kleine storingen verhelpt. Elk artikel legt één klus stap voor stap uit."
+      }
+    },
+    {
+      "sort": 3,
+      "posts": [
+        "plise-perde-kumasi-nasil-secilir",
+        "plise-perde-malzemeleri-nelerdir"
+      ],
+      "locales": {
+        "tr": {
+          "title": "Kumaş ve Malzeme",
+          "slug": "kumas-ve-malzeme",
+          "summary": "Plise perdenin kumaşını ve malzemelerini anlatan rehberler.",
+          "meta_title": "Kumaş ve Malzeme Rehberleri",
+          "meta_description": "Plise perde kumaşı nasıl seçilir ve perde hangi malzemelerden oluşur? Kumaş ve malzeme rehberlerini bu sayfada okuyun.",
+          "intro": "Aynı pencereye asılan iki perde arasındaki fark çoğu zaman kumaştadır. Bu kategori iki yazıdan oluşur. Biri ışık geçirgenliğini, karartma sınırlarını anlatır. Öbürü kumaşı, profili, kordonu, küçük parçaları tek tek tanıtır. <strong>Kumaş karartsa bile oda kararmayabilir</strong>; kordon delikleri ile kenar aralıkları ışık sızdırır. <em>Sipariş vermeden önce</em> okunursa beklenti, ürünle örtüşür. Numune görmek <u>seçimde ayrı bir adımdır</u>; her iki yazı bu adıma da değinir. Oda ve cephe tablosu, hangi kumaşla nereden başlanacağını gösterir. Parça adları her iki yazıda aynıdır."
+        },
+        "en": {
+          "title": "Fabric and Materials",
+          "slug": "fabric-and-materials",
+          "summary": "Guides to the fabric and the materials of a pleated blind.",
+          "meta_title": "Fabric and Material Guides",
+          "meta_description": "How do you choose pleated blind fabric and what is the blind made of? Read the fabric and material guides on this page.",
+          "intro": "The difference between two blinds on the same window usually lies in the fabric. This category has two articles. One covers light transmission and the limits of blackout. The other presents the fabric, the profile, the cord and the small parts one by one. <strong>A blackout fabric may still not darken the room</strong>; cord holes and edge gaps let light through. The room and facade table shows where to start with which fabric. Part names are the same in both articles. Read <em>before you order</em>, the expectation matches the product. Seeing a sample is <u>a separate step in the choice</u>; both articles touch on it."
+        },
+        "de": {
+          "title": "Stoff und Material",
+          "slug": "stoff-und-material",
+          "summary": "Ratgeber zu Stoff und Materialien eines Plissees.",
+          "meta_title": "Ratgeber zu Stoff und Material",
+          "meta_description": "Wie wählt man Plissee-Stoff und aus welchen Materialien besteht ein Plissee? Lesen Sie hier die Ratgeber zu Stoff und Material.",
+          "intro": "Der Unterschied zwischen zwei Plissees am selben Fenster liegt meist im Stoff. Diese Kategorie besteht aus zwei Beiträgen. Einer behandelt die Lichtdurchlässigkeit und die Grenzen der Verdunkelung. Der andere stellt Stoff, Schiene, Schnur und Kleinteile einzeln vor. <strong>Ein verdunkelnder Stoff dunkelt den Raum nicht unbedingt ab</strong>; Schnurlöcher und Randspalten lassen Licht durch. Die Tabelle nach Raum und Fassade zeigt, womit man bei welchem Stoff beginnt. Die Bauteilnamen sind in beiden Beiträgen gleich. Wer <em>vor der Bestellung</em> liest, dessen Erwartung passt zum Produkt. Ein Muster zu sehen ist <u>ein eigener Schritt bei der Wahl</u>; beide Beiträge gehen darauf ein."
+        },
+        "fr": {
+          "title": "Tissu et matériaux",
+          "slug": "tissu-et-materiaux",
+          "summary": "Les guides sur le tissu et les matériaux d’un store plissé.",
+          "meta_title": "Guides sur le tissu et les matériaux",
+          "meta_description": "Comment choisir le tissu d’un store plissé et de quoi est-il fait ? Lisez ici les guides sur le tissu et les matériaux.",
+          "intro": "La différence entre deux stores à la même fenêtre tient le plus souvent au tissu. Cette catégorie compte deux articles. L'un traite la transmission lumineuse et les limites de l'occultation. L'autre présente le tissu, le rail, le cordon et les petites pièces une à une. <strong>Un tissu occultant n'assombrit pas forcément la pièce</strong> ; les trous de cordon et les jours sur les bords laissent passer la lumière. Le tableau par pièce et par façade indique par quel tissu commencer. Les noms des pièces sont identiques dans les deux articles. Lu <em>avant la commande</em>, l'attente correspond au produit. Voir un échantillon est <u>une étape distincte du choix</u> ; les deux articles l'abordent."
+        },
+        "nl": {
+          "title": "Stof en materialen",
+          "slug": "stof-en-materialen",
+          "summary": "De gidsen over de stof en de materialen van een plissé gordijn.",
+          "meta_title": "Gidsen over stof en materialen",
+          "meta_description": "Hoe kies je plissé-stof en waaruit bestaat een plissé gordijn? Lees hier de gidsen over stof en materialen.",
+          "intro": "Het verschil tussen twee gordijnen voor hetzelfde raam zit meestal in de stof. Deze categorie bestaat uit twee artikelen. Het ene behandelt de lichtdoorlatendheid en de grenzen van verduistering. Het andere stelt stof, profiel, koord en kleine onderdelen een voor een voor. <strong>Een verduisterende stof maakt de kamer niet per se donker</strong>; koordgaatjes en randspleten laten licht door. De tabel per kamer en gevel laat zien met welke stof u begint. De namen van de onderdelen zijn in beide artikelen gelijk. Leest u <em>vóór het bestellen</em>, dan sluit de verwachting aan op het product. Een staal bekijken is <u>een aparte stap in de keuze</u>; beide artikelen gaan erop in."
+        }
+      },
+      "previous": {
+        "tr": "Bu sayfada plise perdenin kumaşını ve malzemelerini anlatan rehberler yer alır. Kumaşın nasıl seçileceğini ve perdenin hangi malzemelerden oluştuğunu buradan okuyabilirsiniz. Sipariş vermeden önce bu yazılara göz atmak, ihtiyacınıza uygun perdeyi belirlemenize yardımcı olur.",
+        "en": "This page holds the guides to the fabric and the materials of a pleated blind. You can read how to choose the fabric and which materials the blind is made of. A look at these articles before you order helps you decide on the blind that suits your need.",
+        "de": "Auf dieser Seite stehen die Ratgeber zu Stoff und Materialien eines Plissees. Sie lesen, wie Sie den Stoff auswählen und aus welchen Materialien das Plissee besteht. Ein Blick in diese Beiträge vor der Bestellung hilft Ihnen, das passende Plissee zu bestimmen.",
+        "fr": "Cette page réunit les guides sur le tissu et les matériaux d’un store plissé. Vous y lirez comment choisir le tissu et de quels matériaux le store se compose. Parcourir ces articles avant de commander vous aide à déterminer le store qui répond à votre besoin.",
+        "nl": "Op deze pagina staan de gidsen over de stof en de materialen van een plissé gordijn. U leest hoe u de stof kiest en uit welke materialen het gordijn bestaat. Een blik op deze artikelen vóór het bestellen helpt u het gordijn te bepalen dat bij uw behoefte past."
+      }
+    }
+  ],
+  "cornerstones": [
+    "plise-perde-nedir",
+    "plise-perde-olcusu-nasil-alinir",
+    "plise-perde-montaji-nasil-yapilir"
+  ]
+}

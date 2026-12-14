@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="legal" :title="__('store.cookies.preferences')" :description="__('page_header.descriptions.cookie_preferences')" />
+    <x-store.page-header :title="__('store.cookies.preferences')" :description="__('page_header.descriptions.cookie_preferences')" />
 
     <section class="container-page section-space flex min-w-0 flex-col gap-group">
         <livewire:store.cookie-consent :inline="true" />

@@ -19,7 +19,7 @@ final readonly class CategoryAncestors
     /**
      * The published parent categories, root first, for the breadcrumb trail (page-header.md §3).
      *
-     * @return list<array{name: string, url: string}>
+     * @return list<array{id: int, name: string, url: string}>
      */
     public function of(Category $category, string $locale): array
     {
@@ -32,7 +32,7 @@ final readonly class CategoryAncestors
             $slug = Slug::query()->where('category_id', $parent->id)->where('locale', $locale)->value('slug');
 
             if ($parent->status === PublicationStatus::Published && is_string($slug)) {
-                array_unshift($chain, ['name' => (string) $parent->translated('name', $locale), 'url' => $this->urls->absolute($slug, $locale)]);
+                array_unshift($chain, ['id' => $parent->id, 'name' => (string) $parent->translated('name', $locale), 'url' => $this->urls->absolute($slug, $locale)]);
             }
 
             $parent = $parent->parent;

@@ -1,765 +1,1160 @@
 {
- "kind": "comparison_hub",
- "locales": {
-  "tr": {
-   "title": "Plise Perde vs Perde Karşılaştırmaları",
-   "slug": "karsilastirmalar",
-   "summary": "Plise perde ile diğer perde sistemlerini yan yana karşılaştırın. Fiyat, montaj, karartma ve kullanım farklarını inceleyerek doğru kararı verin.",
-   "meta_title": "Plise Perde vs Perde Karşılaştırmaları",
-   "meta_description": "Plise Perde vs Perde Karşılaştırmaları: plise perdeyi diğer sistemlerle yan yana karşılaştırın; fiyat, montaj, karartma ve kullanım farkları.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde almadan önce çoğu kişi onu başka bir sistemle karşılaştırır: zebra, stor, jaluzi, honeycomb ve daha fazlası. Aşağıdaki karşılaştırmalar her rakip sistemin güçlü yönünü, plisenin nerede üstün geldiğini ve hangi senaryoda hangisinin daha mantıklı olduğunu tarafsızca özetler.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Her karşılaştırma sayfasında ölçüt tablosu, artı listeleri, karar kartları ve net bir sonuç bölümü bulunur. Önce matristen genel resmi görün, sonra ilgilendiğiniz eşleşmenin detay sayfasına geçin.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Özet Matrisi"
-    },
-    {
-     "type": "table",
-     "columns": [
-      "Eşleşme",
-      "Rakibin Güçlü Yönü",
-      "Plise Avantajı",
-      "Fiyat Karşılaştırması",
-      "En Uygun Senaryo"
-     ],
-     "rows": [
-      [
-       "Plise Perde vs Zebra Perde",
-       "Şeritli bantla anlık ışık ayarı",
-       "Şekilli ve dar pencerelerde tam uyum",
-       "Plise genelde daha ekonomik",
-       "Salon, geniş düz camlar"
-      ],
-      [
-       "Plise Perde vs Stor Perde",
-       "Ekonomik ve sade klasik",
-       "Ölçüye özel + delmeden montaj",
-       "Stor daha ucuz",
-       "Standart pencere, bütçe odaklı"
-      ],
-      [
-       "Plise Perde vs Jaluzi Perde",
-       "Milimetrik bant ayarı",
-       "Sessiz, toz tutmaz, modern",
-       "Benzer bant",
-       "Ofis, bant görünümü sevenler"
-      ],
-      [
-       "Plise Perde vs Tül Perde",
-       "Gündüz mahremiyeti + dekor",
-       "Karartma ve ışık kontrolü",
-       "Tül daha ekonomik",
-       "Katmanlı kombinasyon"
-      ],
-      [
-       "Plise Perde vs Honeycomb (Petek) Perde",
-       "En yüksek ısı yalıtımı",
-       "Daha kompakt ve ekonomik",
-       "Honeycomb daha pahalı",
-       "Enerji tasarrufu öncelikli"
-      ],
-      [
-       "Plise Perde vs Duet Perde",
-       "Hücreli kumaşla yalıtım",
-       "Ekonomik + esnek ölçü",
-       "Duet daha pahalı",
-       "Yalıtım odaklı kullanım"
-      ],
-      [
-       "Plise Perde vs Fon Perde",
-       "Hacimli dekoratif görünüm",
-       "Minimal ve fonksiyonel",
-       "Fon kumaşı pahalı olabilir",
-       "Klasik dekorasyon"
-      ],
-      [
-       "Plise Perde vs Japon (Panel) Perde",
-       "Geniş panel kapatma",
-       "Her cama ayrı uygulama",
-       "Benzer bant",
-       "Sürgülü kapı, büyük yüzey"
-      ],
-      [
-       "Plise Perde vs Screen Perde",
-       "Dış görüş + güneş kırma",
-       "Mahremiyet ve karartma",
-       "Benzer bant",
-       "Ofis, güneş alan cephe"
-      ],
-      [
-       "Plise Perde vs Zip Perde",
-       "Dış mekân rüzgar dayanımı",
-       "İç mekân estetiği",
-       "Zip daha pahalı",
-       "Veranda, dış cephe"
-      ],
-      [
-       "Plise Perde vs Karartma Perde",
-       "Tek işlevde tam karanlık",
-       "Karartma + fonksiyon birlikte",
-       "Benzer bant",
-       "Yatak odası, tam karanlık"
-      ],
-      [
-       "Plise Perde vs Dikey Perde",
-       "Geniş yüzeyde ekonomi",
-       "Modern, ev uyumlu görünüm",
-       "Dikey daha ekonomik",
-       "Ofis, çok geniş cam"
+  "kind": "comparison_hub",
+  "locales": {
+    "tr": {
+      "title": "Plise Perde vs Perde Karşılaştırmaları",
+      "slug": "karsilastirmalar",
+      "summary": "Plise perde ile diğer perde sistemlerini yan yana karşılaştırın. Fiyat, montaj, karartma ve kullanım farklarını inceleyerek doğru kararı verin.",
+      "meta_title": "Plise Perde vs Perde Karşılaştırmaları",
+      "meta_description": "Plise Perde vs Perde Karşılaştırmaları: plise perdeyi diğer sistemlerle yan yana karşılaştırın; fiyat, montaj, karartma ve kullanım farkları.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Pencereniz için hangi perde sistemi doğru çalışır? <strong>Tek cümlelik bir cevap yok.</strong> Seçimi camın biçimi, odanın ışık talebi ve evin mülkiyeti belirler. Bu sayfa on yedi rakibi tek tek tartar. Zebra, stor, jaluzi, honeycomb ve diğerleri aynı masada durur. Her sistemin güçlü yanı açıkça yazılır. Plisenin üstün kaldığı yerler de, geri düştüğü yerler de saklanmaz. Perde bir kez asılır, <em>yıllarca gözünüzün önünde</em> durur. Yanlış seçim hemen fark edilir. Amaç sizi bir ürüne itmek değil. Kararı kendi ölçütlerinizle verebilmeniz için lazım olan bilgiyi tek yerde toplamak.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>On yedi rakip, on yedi ayrı adres. Her biri aynı iskeleti taşır: ölçüt tablosu, artı listeleri, karar kartları ve sonuç bölümü. Sayfalar bağımsız okunur; sırayla gezmeniz şart değil. Her birinin sonunda <em>net bir sonuç</em> bulursunuz. İki adresi yan yana açıp kalem kalem kıyaslayabilirsiniz. Aşağıdaki görselli seçenekler sizi doğrudan ilgili yere götürür. Nereden başlayacağınızı bilmiyorsanız önce öncelik listesine, sonra özet matrisine göz atın. Matris her rakibin güçlü yönünü, plisenin avantajını ve bedel yönünü tek çizelgede gösterir. Ayrıntı lazım olduğunda ilgili sıradaki karşılaştırmaya geçmeniz yeter.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Önceliğinize Göre Seçin"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Seçim çoğu zaman tek bir gereksinime dayanır. Biri karanlık ister, öbürü yalıtım, bir başkası delik açmadan duvarı korumak. Bu bölüm, matrise girmeden hızlı bir ön eleme sağlar. Okuması kısa, etkisi büyük. İhtiyacınızı aşağıdaki başlıklardan biriyle eşleştirin. Her madde iki ya da üç rakibi gösterir. Bağlantı, o ikilinin karşılaştırma adresini açar. Bir gereksinim birden fazla maddeye uyuyorsa sorun yok. İki bağlantıyı da okuyun, çünkü aynı rakip farklı sorularda farklı sonuç verir. Örneğin stor perde hem bütçe hem kiralık ev maddesinde geçer.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Tam karanlık istiyorsanız: <a href=\"/plise-perde-vs-karartma-perde/\">karartma perde</a>, <a href=\"/plise-perde-vs-zebra-perde/\">zebra perde</a>, <a href=\"/plise-perde-vs-stor-perde/\">stor perde</a></li><li>Isı yalıtımı öncelikliyse: <a href=\"/plise-perde-vs-honeycomb-perde/\">honeycomb (petek) perde</a>, <a href=\"/plise-perde-vs-duet-perde/\">duet perde</a></li><li>Bütçe belirleyiciyse: <a href=\"/plise-perde-vs-stor-perde/\">stor perde</a>, <a href=\"/plise-perde-vs-dikey-perde/\">dikey perde</a></li><li>Pencereniz dar, eğimli veya şekilliyse: <a href=\"/plise-perde-vs-zebra-perde/\">zebra perde</a>, <a href=\"/plise-perde-vs-stor-perde/\">stor perde</a></li><li>Kiralık evdeyseniz (delmeden montaj): <a href=\"/plise-perde-vs-stor-perde/\">stor perde</a>, <a href=\"/plise-perde-vs-jaluzi-perde/\">jaluzi perde</a></li><li>Dış mekân veya güneş alan cepheyse: <a href=\"/plise-perde-vs-zip-perde/\">zip perde</a>, <a href=\"/plise-perde-vs-screen-perde/\">screen perde</a></li><li>Dekoratif bir katman istiyorsanız: <a href=\"/plise-perde-vs-tul-perde/\">tül perde</a>, <a href=\"/plise-perde-vs-fon-perde/\">fon perde</a>, <a href=\"/plise-perde-vs-kruvaze-perde/\">kruvaze perde</a></li><li>Geniş cam veya sürgülü kapıysa: <a href=\"/plise-perde-vs-japon-perde/\">japon (panel) perde</a>, <a href=\"/plise-perde-vs-dikey-perde/\">dikey perde</a></li><li>Doğal kumaş dokusu istiyorsanız: <a href=\"/plise-perde-vs-rustik-perde/\">rustik perde</a>, <a href=\"/plise-perde-vs-fon-perde/\">fon perde</a></li><li>Işığı yumuşak süzmek istiyorsanız: <a href=\"/plise-perde-vs-silhouette-perde/\">silhouette perde</a>, <a href=\"/plise-perde-vs-tul-perde/\">tül perde</a></li><li>Sinek ve sivrisineği dışarıda tutmak istiyorsanız: <a href=\"/plise-perde-vs-sineklik/\">sineklik</a>, <a href=\"/plise-perde-vs-plise-sineklik/\">plise sineklik</a></li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Özet Matrisi"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Fiyat sütunu, çizelgede en sık yanlış okunan alandır. \"Plise daha ekonomik\" ifadesi, plisenin o rakipten ucuz olduğunu söyler. \"Plise daha pahalı\" ise tersini. \"Benzer fiyat aralığı\" iki sistemin aynı bantta kaldığını anlatır. <strong>Ucuz olan her zaman uygun olan demek değildir.</strong> Yalnız bu alana bakmayın. Güçlü yön ve avantaj kolonları rakamın arkasındaki nedeni açıklar. Stor perde ucuz kalır, ama plise ölçüye özel üretimle fark yaratır. Son kolon ise ikilinin en iyi çalıştığı odayı ve kullanımı gösterir.</p>"
+        },
+        {
+          "type": "table",
+          "caption": "Plise perde ile 17 perde sisteminin yan yana karşılaştırması",
+          "columns": [
+            "Eşleşme",
+            "Rakibin Güçlü Yönü",
+            "Plise Avantajı",
+            "Fiyat Karşılaştırması",
+            "En Uygun Senaryo"
+          ],
+          "rows": [
+            [
+              "Plise Perde vs Zebra Perde",
+              "Şeritli bantla anlık ışık ayarı",
+              "Şekilli ve dar pencerelerde tam uyum",
+              "Plise daha ekonomik",
+              "Salon, geniş düz camlar"
+            ],
+            [
+              "Plise Perde vs Stor Perde",
+              "Ekonomik ve sade klasik",
+              "Ölçüye özel + delmeden montaj",
+              "Plise daha pahalı",
+              "Standart pencere, bütçe odaklı"
+            ],
+            [
+              "Plise Perde vs Jaluzi Perde",
+              "Milimetrik bant ayarı",
+              "Sessiz, toz tutmaz, modern",
+              "Benzer fiyat aralığı",
+              "Ofis, bant görünümü sevenler"
+            ],
+            [
+              "Plise Perde vs Tül Perde",
+              "Gündüz mahremiyeti + dekor",
+              "Karartma ve ışık kontrolü",
+              "Plise daha pahalı",
+              "Katmanlı kombinasyon"
+            ],
+            [
+              "Plise Perde vs Honeycomb (Petek) Perde",
+              "En yüksek ısı yalıtımı",
+              "Daha kompakt ve ekonomik",
+              "Plise daha ekonomik",
+              "Enerji tasarrufu öncelikli"
+            ],
+            [
+              "Plise Perde vs Duet Perde",
+              "Hücreli kumaşla yalıtım",
+              "Ekonomik + esnek ölçü",
+              "Plise daha ekonomik",
+              "Yalıtım odaklı kullanım"
+            ],
+            [
+              "Plise Perde vs Fon Perde",
+              "Hacimli dekoratif görünüm",
+              "Minimal ve fonksiyonel",
+              "Plise daha ekonomik",
+              "Klasik dekorasyon"
+            ],
+            [
+              "Plise Perde vs Japon (Panel) Perde",
+              "Geniş panel kapatma",
+              "Her cama ayrı uygulama",
+              "Benzer fiyat aralığı",
+              "Sürgülü kapı, büyük yüzey"
+            ],
+            [
+              "Plise Perde vs Screen Perde",
+              "Dış görüş + güneş kırma",
+              "Mahremiyet ve karartma",
+              "Benzer fiyat aralığı",
+              "Ofis, güneş alan cephe"
+            ],
+            [
+              "Plise Perde vs Zip Perde",
+              "Dış mekân rüzgar dayanımı",
+              "İç mekân estetiği",
+              "Plise daha ekonomik",
+              "Veranda, dış cephe"
+            ],
+            [
+              "Plise Perde vs Karartma Perde",
+              "Tek işlevde tam karanlık",
+              "Karartma + fonksiyon birlikte",
+              "Benzer fiyat aralığı",
+              "Yatak odası, tam karanlık"
+            ],
+            [
+              "Plise Perde vs Dikey Perde",
+              "Geniş yüzeyde ekonomi",
+              "Modern, ev uyumlu görünüm",
+              "Plise daha pahalı",
+              "Ofis, çok geniş cam"
+            ],
+            [
+              "Plise Perde vs Kruvaze Perde",
+              "Dökümlü, gösterişli perde görünümü",
+              "Şekilli camda ve gündüz ışığında üstünlük",
+              "Ebat ve seçime göre değişir",
+              "Oturma odası, dekoratif katman"
+            ],
+            [
+              "Plise Perde vs Rustik Perde",
+              "Doğal lif dokusu ve mekanizmasız sadelik",
+              "Kademeli ışık ayarı, şekilli cama uyum",
+              "Ebat ve seçime göre değişir",
+              "Sade, doğal dokulu dekor"
+            ],
+            [
+              "Plise Perde vs Silhouette Perde",
+              "Dilimlerle ışık süzme ve tam mahremiyet",
+              "Tek katman, matkapsız montaj",
+              "Ebat ve seçime göre değişir",
+              "Ana oda, ışık süzme öncelikli"
+            ],
+            [
+              "Plise Perde vs Sineklik",
+              "Sinek ve sivrisineği keser, hava geçirir",
+              "Işık ve mahremiyet kontrolü",
+              "Ebat ve seçime göre değişir",
+              "Açık pencerede havalandırma"
+            ],
+            [
+              "Plise Perde vs Plise Sineklik",
+              "Delikli tülle sinek engeli, kasete toplanır",
+              "Işık ve mahremiyet kontrolü",
+              "Ebat ve seçime göre değişir",
+              "Balkon kapısı, sık açılan pencere"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Üç soru hemen her karşılaştırmayı çözer. İlki camın biçimi. Dikdörtgen bir pencerede neredeyse her sistem iş görür. Üçgen, eğimli ya da dar doğramada ise <u>ölçüye özel üretim</u> öne geçer. İkincisi önceliğiniz. Tam karartma, ısı yalıtımı, dışarıyı görme ya da dekor, her biri farklı bir rakibi işaret eder. Üçüncüsü kalıcılık. Kiralık evde duvarı delmek istemezsiniz; <a href=\"/plise-perde-montaji/\">delmeden montaj ve tak-çıkar seçenekleri</a> burada belirleyici olur. Bu üçlüyü cevaplamadan kartlara bakmak kararı uzatır. Cevaplarınızı not edin, aday sayısı hızla düşer.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Ne Zaman Plise Seçmemelisiniz?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Dürüst bir karşılaştırma, rakibin kazandığı yeri de yazar. Plise her pencerede en iyi seçim sayılmaz. Sorun plisede değil, uyumsuzlukta. Dört durumda başka bir sistem sizin için daha mantıklıdır. Her başlığın sonundaki yönlendirme, o ikilinin tam analizine gider. Hepsi somut bir koşula bağlı. Orada ölçüt tablosunu, artı listesini ve kartları bulursunuz. İlgili sayfayı <u>bir kez</u> okuyun. Bu iki dakikalık okuma, yanlış siparişin önüne geçer. Fiyat, yalıtım ve montaj gibi konular satır satır karşılaştırılır; böylece sezgiye değil verilere dayanırsınız.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Yalnızca en düşük fiyat önemliyse: standart ölçülü pencerede stor perde daha ucuzdur. (<a href=\"/plise-perde-vs-stor-perde/\">stor perde</a>)</li><li>En yüksek ısı yalıtımını istiyorsanız: hücreli honeycomb yapısı plisenin önüne geçer. (<a href=\"/plise-perde-vs-honeycomb-perde/\">honeycomb (petek) perde</a>)</li><li>Veranda ya da dış cepheyse: rüzgâra dayanıklı zip veya screen perde gerekir. (<a href=\"/plise-perde-vs-zip-perde/\">zip perde</a>, <a href=\"/plise-perde-vs-screen-perde/\">screen perde</a>)</li><li>Çok geniş camlarda: dikey veya japon perde daha ekonomik ve pratiktir. (<a href=\"/plise-perde-vs-dikey-perde/\">dikey perde</a>, <a href=\"/plise-perde-vs-japon-perde/\">japon (panel) perde</a>)</li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sonraki Adım"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Karşılaştırma bittiğinde sıra ürüne gelir. Fotoğraf ekranda güzel görünür, ama kumaşın dokusunu ve ışık geçirgenliğini elinizde anlarsınız. Bu yüzden sıradaki üç adım, görmeden satın almayı önler. Sırayla ilerlemeniz yeterli. Her adım bir öncekinin cevabını bekler: önce seçenekleri görürsünüz, sonra kumaşı hissedersiniz, en sonda ölçü alınır. Numune, kumaşı kendi odanızın ışığında görmenizi sağlar. Ölçüm randevusu ise camın gerçek boyutunu belirler. Her aşama size yeni bir veri kazandırır. Veri biriktikçe şüpheler azalır. Bu sıra, tahmine dayalı siparişi ortadan kaldırır.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sık Sorulan Sorular"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Plise perde ile zebra perde arasındaki temel fark nedir?",
+              "answer": "<p>Zebra perde şeritli çift katmanıyla ışığı ayarlar; plise perde ise katlanır yapısıyla ölçüye özel üretilir ve şekilli, dar veya eğimli pencerelerde çalışır. Detaylı karşılaştırma ilgili sayfada.</p>"
+            },
+            {
+              "question": "En ekonomik perde sistemi hangisi?",
+              "answer": "<p>Standart stor perde genelde en düşük giriş fiyatını sunar; plise perde orta segmenttedir ancak ölçüye özel üretim ve delmeden montaj gibi ek değerler içerir.</p>"
+            },
+            {
+              "question": "Isı yalıtımı için hangi perde daha iyi?",
+              "answer": "<p>Honeycomb (petek) perde hücreli yapısıyla en yüksek yalıtımı sağlar. Plise perde de blackout ve bal peteği kumaş seçenekleriyle iyi yalıtım sunar ve daha geniş ölçü aralığında üretilir.</p>"
+            },
+            {
+              "question": "İki perdeyi birlikte kullanmak mümkün mü?",
+              "answer": "<p>Evet; tül veya fon perde ile plise perde sık kombinlenir. Tül gündüz mahremiyeti, fon dekoratif çerçeve sağlarken plise ışık kontrolü ve karartma işlevini üstlenir.</p>"
+            },
+            {
+              "question": "Hangi karşılaştırmadan başlamalıyım?",
+              "answer": "<p>Önce matristeki &#34;En Uygun Senaryo&#34; sütununa bakın: senaryonuza uyan rakibi seçip detay sayfasındaki ölçüt tablosunu ve karar kartlarını inceleyin.</p>"
+            }
+          ]
+        }
       ]
-     ]
     },
-    {
-     "type": "paragraph",
-     "text": "<p>Karşılaştırma yaparken üç eksen kararı belirler: <strong>Pencerenizin formu nedir?</strong> Standart dikdörtgen camlarda hemen her sistem çalışır; üçgen, eğimli veya dar doğramalarda plise perde ölçüye özel üretimiyle öne çıkar. <strong>Önceliğiniz ne?</strong> Tam karartma, ısı yalıtımı, dış görüş veya dekora göre doğru rakip değişir. <strong>Kalıcı mı, geçici mi?</strong> Delmeden montaj ve tak-çıkar seçenekleri kiralık evlerde belirleyici olur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Sık Sorulan Sorular"
-    },
-    {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Plise perde ile zebra perde arasındaki temel fark nedir?",
-       "answer": "<p>Zebra perde şeritli çift katmanıyla ışığı ayarlar; plise perde ise katlanır yapısıyla ölçüye özel üretilir ve şekilli, dar veya eğimli pencerelerde çalışır. Detaylı karşılaştırma ilgili sayfada.</p>"
-      },
-      {
-       "question": "En ekonomik perde sistemi hangisi?",
-       "answer": "<p>Standart stor perde genelde en düşük giriş fiyatını sunar; plise perde orta segmenttedir ancak ölçüye özel üretim ve delmeden montaj gibi ek değerler içerir.</p>"
-      },
-      {
-       "question": "Isı yalıtımı için hangi perde daha iyi?",
-       "answer": "<p>Honeycomb (petek) perde hücreli yapısıyla en yüksek yalıtımı sağlar. Plise perde de blackout ve bal peteği kumaş seçenekleriyle iyi yalıtım sunar ve daha geniş ölçü aralığında üretilir.</p>"
-      },
-      {
-       "question": "İki perdeyi birlikte kullanmak mümkün mü?",
-       "answer": "<p>Evet; tül veya fon perde ile plise perde sık kombinlenir. Tül gündüz mahremiyeti, fon dekoratif çerçeve sağlarken plise ışık kontrolü ve karartma işlevini üstlenir.</p>"
-      },
-      {
-       "question": "Hangi karşılaştırmadan başlamalıyım?",
-       "answer": "<p>Önce matristeki \"En Uygun Senaryo\" sütununa bakın: senaryonuza uyan rakibi seçip detay sayfasındaki ölçüt tablosunu ve karar kartlarını inceleyin.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "en": {
-   "title": "Pleated Blind vs Other Blinds: Comparisons",
-   "slug": "comparisons",
-   "summary": "Compare pleated blinds with other blind systems side by side. Review price, installation, blackout and usage differences to make the right decision.",
-   "meta_title": "Pleated Blind vs Other Blinds: Comparisons",
-   "meta_description": "Pleated Blind vs Other Blinds: Comparisons: compare pleated blinds with other blind systems side by side: price, installation, blackout and use.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Before buying a pleated blind, most people compare it with another system: zebra, roller, venetian, honeycomb and more. The comparisons below neutrally summarise each rival system's strengths, where the pleated blind comes out ahead, and which one makes more sense in which scenario.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Each comparison page has a criteria table, pros lists, decision cards and a clear verdict. See the overall picture in the matrix first, then open the detail page of the match you care about.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Summary Matrix"
-    },
-    {
-     "type": "table",
-     "columns": [
-      "Match",
-      "Competitor's Strength",
-      "Pleated Advantage",
-      "Price Comparison",
-      "Best Scenario"
-     ],
-     "rows": [
-      [
-       "Pleated Blind vs Zebra Blind",
-       "Instant light adjustment with striped fabric",
-       "Perfect fit on shaped and narrow windows",
-       "Pleated is usually more economical",
-       "Living room, wide flat glass"
-      ],
-      [
-       "Pleated Blind vs Roller Blind",
-       "Economical and simple classic",
-       "Made to measure + no-drill installation",
-       "Roller is cheaper",
-       "Standard window, budget-focused"
-      ],
-      [
-       "Pleated Blind vs Venetian Blind",
-       "Millimetre-precise slat adjustment",
-       "Quiet, dust-resistant, modern",
-       "Similar price range",
-       "Office, those who like a slatted look"
-      ],
-      [
-       "Pleated Blind vs Sheer Curtain",
-       "Daytime privacy + decor",
-       "Blackout and light control",
-       "Sheer is more economical",
-       "Layered combination"
-      ],
-      [
-       "Pleated Blind vs Honeycomb Blind",
-       "Highest thermal insulation",
-       "More compact and economical",
-       "Honeycomb is more expensive",
-       "Energy saving first"
-      ],
-      [
-       "Pleated Blind vs Duette Blind",
-       "Insulation with cellular fabric",
-       "Economical + flexible sizing",
-       "Duette is more expensive",
-       "Insulation-focused use"
-      ],
-      [
-       "Pleated Blind vs Curtain",
-       "Voluminous decorative look",
-       "Minimal and functional",
-       "Curtain fabric can be expensive",
-       "Classic decoration"
-      ],
-      [
-       "Pleated Blind vs Panel Blind",
-       "Covers wide openings with panels",
-       "Applied separately to each window",
-       "Similar price range",
-       "Sliding door, large surface"
-      ],
-      [
-       "Pleated Blind vs Screen Blind",
-       "Outside view + sun filtering",
-       "Privacy and blackout",
-       "Similar price range",
-       "Office, sun-exposed façade"
-      ],
-      [
-       "Pleated Blind vs Zip Blind",
-       "Outdoor wind resistance",
-       "Indoor aesthetics",
-       "Zip is more expensive",
-       "Veranda, exterior façade"
-      ],
-      [
-       "Pleated Blind vs Blackout Blind",
-       "Total darkness as a single function",
-       "Blackout + functions together",
-       "Similar price range",
-       "Bedroom, total darkness"
-      ],
-      [
-       "Pleated Blind vs Vertical Blind",
-       "Economy on wide surfaces",
-       "Modern, home-friendly look",
-       "Vertical is more economical",
-       "Office, very wide glass"
+    "en": {
+      "title": "Pleated Blind vs Other Blinds: Comparisons",
+      "slug": "comparisons",
+      "summary": "Compare pleated blinds with other blind systems side by side. Review price, installation, blackout and usage differences to make the right decision.",
+      "meta_title": "Pleated Blind vs Other Blinds: Comparisons",
+      "meta_description": "Pleated Blind vs Other Blinds: Comparisons: compare pleated blinds with other blind systems side by side: price, installation, blackout and use.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Which blind system really works for your window? <strong>There is no one-line answer.</strong> Glass shape, the room’s light needs and home ownership decide it. This page weighs seventeen rivals one by one. Zebra, roller, venetian, honeycomb and the rest sit at the same table. Each system’s strength is written down plainly. Where the pleated blind leads, and where it trails, nothing is hidden. A blind is hung once and <em>stays in view for years</em>. A wrong pick shows quickly. The aim is not to push a product. It is to give you what you need to decide by your own criteria.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Seventeen rivals, seventeen separate pages. Each follows the same frame: a criteria table, plus lists, decision cards and a conclusion. The pages read independently, so you need not go in order. Every one ends with a <em>clear verdict</em>. Open two side by side and compare them line by line. The options below take you straight to the right page. Not sure where to begin? Start with the priority list, then the summary matrix. The matrix shows each rival’s strength, the pleated advantage and the price direction in one grid. When you need detail, jump to the page of the matching row.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Choose by Your Priority"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Most choices hinge on one need. One person wants darkness, another insulation, a third wants to spare the wall from drilling. This section gives a quick first filter before the matrix. It is short to read and strong in effect. Match your need to one of the items below. Each item names two or three rivals. The link opens the comparison for that pair. If a need fits several items, that is fine. Read both pages, because the same rival gives different results to different questions. Roller blinds, for instance, appear under both budget and rented homes.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>If you want full darkness: <a href=\"/en/pleated-blind-vs-blackout-blind/\">blackout blind</a>, <a href=\"/en/pleated-blind-vs-zebra-blind/\">zebra blind</a>, <a href=\"/en/pleated-blind-vs-roller-blind/\">roller blind</a></li><li>If heat insulation comes first: <a href=\"/en/pleated-blind-vs-honeycomb-blind/\">honeycomb blind</a>, <a href=\"/en/pleated-blind-vs-duette-blind/\">duette blind</a></li><li>If budget decides: <a href=\"/en/pleated-blind-vs-roller-blind/\">roller blind</a>, <a href=\"/en/pleated-blind-vs-vertical-blind/\">vertical blind</a></li><li>If your window is narrow, slanted or shaped: <a href=\"/en/pleated-blind-vs-zebra-blind/\">zebra blind</a>, <a href=\"/en/pleated-blind-vs-roller-blind/\">roller blind</a></li><li>If you rent (no drilling): <a href=\"/en/pleated-blind-vs-roller-blind/\">roller blind</a>, <a href=\"/en/pleated-blind-vs-venetian-blind/\">venetian blind</a></li><li>For outdoor spaces or sun-facing facades: <a href=\"/en/pleated-blind-vs-zip-blind/\">zip blind</a>, <a href=\"/en/pleated-blind-vs-screen-blind/\">screen blind</a></li><li>If you want a decorative layer: <a href=\"/en/pleated-blind-vs-sheer-curtain/\">sheer curtain</a>, <a href=\"/en/pleated-blind-vs-curtain/\">curtain</a>, <a href=\"/en/pleated-blind-vs-kruvaze-curtain/\">kruvaze curtain</a></li><li>For wide glass or sliding doors: <a href=\"/en/pleated-blind-vs-panel-blind/\">panel blind</a>, <a href=\"/en/pleated-blind-vs-vertical-blind/\">vertical blind</a></li><li>If you want natural fabric texture: <a href=\"/en/pleated-blind-vs-rustic-curtain/\">rustic curtain</a>, <a href=\"/en/pleated-blind-vs-curtain/\">curtain</a></li><li>If you want softly filtered light: <a href=\"/en/pleated-blind-vs-silhouette-shade/\">silhouette shade</a>, <a href=\"/en/pleated-blind-vs-sheer-curtain/\">sheer curtain</a></li><li>To keep flies and mosquitoes out: <a href=\"/en/pleated-blind-vs-insect-screen/\">insect screen</a>, <a href=\"/en/pleated-blind-vs-pleated-insect-screen/\">pleated insect screen</a></li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Summary Matrix"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>The price column is the most misread part of the grid. “Pleated is cheaper” says the pleated blind costs less than that rival. “Pleated costs more” says the opposite. “Similar price range” means both sit in the same band. <strong>Cheapest is not always the best fit.</strong> Do not read this column alone. The strength and advantage columns explain the reason behind each figure. A roller blind stays cheap, yet the pleated blind makes a difference through made-to-measure production. The last column names the room and the use where the pair works best.</p>"
+        },
+        {
+          "type": "table",
+          "caption": "Pleated blinds compared side by side with 17 other systems",
+          "columns": [
+            "Match",
+            "Competitor's Strength",
+            "Pleated Advantage",
+            "Price Comparison",
+            "Best Scenario"
+          ],
+          "rows": [
+            [
+              "Pleated Blind vs Zebra Blind",
+              "Instant light adjustment with striped fabric",
+              "Perfect fit on shaped and narrow windows",
+              "Pleated is cheaper",
+              "Living room, wide flat glass"
+            ],
+            [
+              "Pleated Blind vs Roller Blind",
+              "Economical and simple classic",
+              "Made to measure + no-drill installation",
+              "Pleated costs more",
+              "Standard window, budget-focused"
+            ],
+            [
+              "Pleated Blind vs Venetian Blind",
+              "Millimetre-precise slat adjustment",
+              "Quiet, dust-resistant, modern",
+              "Similar price range",
+              "Office, those who like a slatted look"
+            ],
+            [
+              "Pleated Blind vs Sheer Curtain",
+              "Daytime privacy + decor",
+              "Blackout and light control",
+              "Pleated costs more",
+              "Layered combination"
+            ],
+            [
+              "Pleated Blind vs Honeycomb Blind",
+              "Highest thermal insulation",
+              "More compact and economical",
+              "Pleated is cheaper",
+              "Energy saving first"
+            ],
+            [
+              "Pleated Blind vs Duette Blind",
+              "Insulation with cellular fabric",
+              "Economical + flexible sizing",
+              "Pleated is cheaper",
+              "Insulation-focused use"
+            ],
+            [
+              "Pleated Blind vs Curtain",
+              "Voluminous decorative look",
+              "Minimal and functional",
+              "Pleated is cheaper",
+              "Classic decoration"
+            ],
+            [
+              "Pleated Blind vs Panel Blind",
+              "Covers wide openings with panels",
+              "Applied separately to each window",
+              "Similar price range",
+              "Sliding door, large surface"
+            ],
+            [
+              "Pleated Blind vs Screen Blind",
+              "Outside view + sun filtering",
+              "Privacy and blackout",
+              "Similar price range",
+              "Office, sun-exposed façade"
+            ],
+            [
+              "Pleated Blind vs Zip Blind",
+              "Outdoor wind resistance",
+              "Indoor aesthetics",
+              "Pleated is cheaper",
+              "Veranda, exterior façade"
+            ],
+            [
+              "Pleated Blind vs Blackout Blind",
+              "Total darkness as a single function",
+              "Blackout + functions together",
+              "Similar price range",
+              "Bedroom, total darkness"
+            ],
+            [
+              "Pleated Blind vs Vertical Blind",
+              "Economy on wide surfaces",
+              "Modern, home-friendly look",
+              "Pleated costs more",
+              "Office, very wide glass"
+            ],
+            [
+              "Pleated Blind vs Kruvaze Curtain",
+              "Draped, showy curtain look",
+              "Edge on shaped glass and daytime light",
+              "Varies by size and choices",
+              "Living room, decorative layer"
+            ],
+            [
+              "Pleated Blind vs Rustic Curtain",
+              "Natural fibre texture and mechanism-free simplicity",
+              "Stepped light control, fits shaped glass",
+              "Varies by size and choices",
+              "Plain decor with natural texture"
+            ],
+            [
+              "Pleated Blind vs Silhouette Shade",
+              "Light filtering with vanes and full privacy",
+              "Single layer, no-drill installation",
+              "Varies by size and choices",
+              "Main room, light filtering first"
+            ],
+            [
+              "Pleated Blind vs Insect Screen",
+              "Stops flies and mosquitoes, lets air through",
+              "Light and privacy control",
+              "Varies by size and choices",
+              "Ventilation with the window open"
+            ],
+            [
+              "Pleated Blind vs Pleated Insect Screen",
+              "Perforated mesh blocks insects, folds into a cassette",
+              "Light and privacy control",
+              "Varies by size and choices",
+              "Balcony door, often-opened window"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Three questions settle almost every comparison. First, the shape of the glass. On a rectangular window nearly any system works. On a triangular, sloped or narrow frame, <u>made-to-measure production</u> takes the lead. Second, your priority. Full blackout, heat insulation, a view out or decor each points to a different rival. Third, permanence. In a rented home you would rather not drill. Here, <a href=\"/en/installation/\">no-drill and clip-on options</a> decide the matter. Answering these three before you browse the options saves time. Note your answers, and the shortlist shrinks fast.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "When Not to Choose Pleated Blinds"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>An honest comparison also names the cases a rival wins. A pleated blind is not the best choice for every window. The problem lies in the mismatch, not in the product. In four situations another system suits you better. The link at the end of each item opens the full analysis of that pair. There you will find the criteria table, the plus list and the decision cards. Read the page <u>once</u> before you order. Those two minutes can prevent a wrong order. Price, insulation and installation are compared line by line. You rely on facts, not on a hunch.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Only the lowest price matters? A roller blind costs less on a standard-size window. (<a href=\"/en/pleated-blind-vs-roller-blind/\">roller blind</a>)</li><li>Want the highest heat insulation? The cellular honeycomb build beats a plain pleat. (<a href=\"/en/pleated-blind-vs-honeycomb-blind/\">honeycomb blind</a>)</li><li>A veranda or an outer facade? You need a wind-resistant zip or screen blind. (<a href=\"/en/pleated-blind-vs-zip-blind/\">zip blind</a>, <a href=\"/en/pleated-blind-vs-screen-blind/\">screen blind</a>)</li><li>Very wide glass? A vertical or panel blind is cheaper and more practical. (<a href=\"/en/pleated-blind-vs-vertical-blind/\">vertical blind</a>, <a href=\"/en/pleated-blind-vs-panel-blind/\">panel blind</a>)</li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Next Step"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>When the comparison ends, the product comes next. A photo looks good on screen. A fabric’s texture and light transmission, though, you judge in your hand. That is why three steps follow, so you never buy unseen. Move through them in order. Each step waits on the one before. First you see the options. Then you feel the fabric. Last, the window is measured. A sample lets you see the fabric in the light of your own room. A measurement appointment fixes the real size of the glass. This order removes guesswork from an order.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ol><li>Browse the pleated blinds in the <a href=\"/en/catalog/\">catalogue</a>.</li><li>Order <a href=\"/en/fabric-samples/\">fabric samples</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "What is the main difference between a pleated blind and a zebra blind?",
+              "answer": "<p>A zebra blind adjusts light with its striped double layer; a pleated blind folds, is made to measure and works on shaped, narrow or sloped windows. The detailed comparison is on the relevant page.</p>"
+            },
+            {
+              "question": "Which blind system is the most economical?",
+              "answer": "<p>A standard roller blind usually offers the lowest entry price; a pleated blind sits in the mid-range but includes extras such as made-to-measure production and no-drill installation.</p>"
+            },
+            {
+              "question": "Which blind is better for thermal insulation?",
+              "answer": "<p>A honeycomb blind gives the highest insulation with its cellular structure. A pleated blind also insulates well with blackout and honeycomb fabric options and is made in a wider range of sizes.</p>"
+            },
+            {
+              "question": "Can the two blinds be used together?",
+              "answer": "<p>Yes; sheer or curtain fabrics are often combined with a pleated blind. The sheer gives daytime privacy and the curtain a decorative frame, while the pleated blind takes care of light control and blackout.</p>"
+            },
+            {
+              "question": "Which comparison should I start with?",
+              "answer": "<p>First look at the &#34;Best Scenario&#34; column in the matrix: pick the rival that matches your scenario, then study the criteria table and decision cards on its detail page.</p>"
+            }
+          ]
+        }
       ]
-     ]
     },
-    {
-     "type": "paragraph",
-     "text": "<p>Three axes decide a comparison: <strong>What shape is your window?</strong> On standard rectangular glass almost any system works; on triangular, sloped or narrow frames the pleated blind stands out with its made-to-measure production. <strong>What is your priority?</strong> The right rival changes with total blackout, thermal insulation, outside view or décor. <strong>Permanent or temporary?</strong> No-drill and clip-on options are decisive in rented homes.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Frequently Asked Questions"
-    },
-    {
-     "type": "faq",
-     "items": [
-      {
-       "question": "What is the main difference between a pleated blind and a zebra blind?",
-       "answer": "<p>A zebra blind adjusts light with its striped double layer; a pleated blind folds, is made to measure and works on shaped, narrow or sloped windows. The detailed comparison is on the relevant page.</p>"
-      },
-      {
-       "question": "Which blind system is the most economical?",
-       "answer": "<p>A standard roller blind usually offers the lowest entry price; a pleated blind sits in the mid-range but includes extras such as made-to-measure production and no-drill installation.</p>"
-      },
-      {
-       "question": "Which blind is better for thermal insulation?",
-       "answer": "<p>A honeycomb blind gives the highest insulation with its cellular structure. A pleated blind also insulates well with blackout and honeycomb fabric options and is made in a wider range of sizes.</p>"
-      },
-      {
-       "question": "Can the two blinds be used together?",
-       "answer": "<p>Yes; sheer or curtain fabrics are often combined with a pleated blind. The sheer gives daytime privacy and the curtain a decorative frame, while the pleated blind takes care of light control and blackout.</p>"
-      },
-      {
-       "question": "Which comparison should I start with?",
-       "answer": "<p>First look at the \"Best Scenario\" column in the matrix: pick the rival that matches your scenario, then study the criteria table and decision cards on its detail page.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "de": {
-   "title": "Plissee vs. andere Systeme: Vergleiche",
-   "slug": "vergleiche",
-   "summary": "Vergleichen Sie Plissees mit anderen Sonnenschutzsystemen direkt nebeneinander. Prüfen Sie Preis, Montage, Abdunklung und Nutzungsunterschiede für die richtige Entscheidung.",
-   "meta_title": "Plissee vs. andere Systeme: Vergleiche",
-   "meta_description": "Plissee vs. andere Systeme: Vergleiche: vergleichen Sie Plissees mit anderen Systemen direkt: Preis, Montage, Verdunklung und Nutzung im Überblick.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Bevor die meisten ein Plissee kaufen, vergleichen sie es mit einem anderen System: Zebra-Plissee, Rollo, Jalousie, Wabenplissee und mehr. Die folgenden Vergleiche fassen neutral zusammen, wo die Stärken jedes konkurrierenden Systems liegen, wo das Plissee überlegen ist und in welchem Szenario welches System sinnvoller ist.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Jede Vergleichsseite enthält eine Kriterientabelle, Vorteilslisten, Entscheidungskarten und ein klares Fazit. Verschaffen Sie sich zuerst in der Matrix einen Überblick und öffnen Sie dann die Detailseite des Vergleichs, der Sie interessiert.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Übersichtsmatrix"
-    },
-    {
-     "type": "table",
-     "columns": [
-      "Übereinstimmung",
-      "Stärke des Konkurrenten",
-      "Plissee-Vorteil",
-      "Preisvergleich",
-      "Passendstes Szenario"
-     ],
-     "rows": [
-      [
-       "Plissee vs. Zebra-Plissee",
-       "Sofortige Lichtanpassung durch Streifenstoff",
-       "Perfekte Passform bei Sonderformen und schmalen Fenstern",
-       "Plissee ist meist günstiger",
-       "Wohnzimmer, große glatte Scheiben"
-      ],
-      [
-       "Plissee vs. Rollo",
-       "Günstiger, schlichter Klassiker",
-       "Maßanfertigung + Montage ohne Bohren",
-       "Rollo ist günstiger",
-       "Standardfenster, preisorientiert"
-      ],
-      [
-       "Plissee vs. Jalousie",
-       "Millimetergenaue Lamellenverstellung",
-       "Leise, staubabweisend, modern",
-       "Ähnliche Preisklasse",
-       "Büro, Liebhaber des Lamellenlooks"
-      ],
-      [
-       "Plissee vs. Stores",
-       "Sichtschutz am Tag + Dekor",
-       "Verdunklung und Lichtlenkung",
-       "Stores sind günstiger",
-       "Geschichtete Kombination"
-      ],
-      [
-       "Plissee vs. Wabenplissee",
-       "Höchste Wärmedämmung",
-       "Kompakter und günstiger",
-       "Wabenplissee ist teurer",
-       "Energiesparen als Priorität"
-      ],
-      [
-       "Plissee vs. Duette-Plissee",
-       "Dämmung durch Zellenstoff",
-       "Günstig + flexible Maße",
-       "Duette ist teurer",
-       "Dämmungsorientierte Nutzung"
-      ],
-      [
-       "Plissee vs. Gardine",
-       "Voluminöser dekorativer Look",
-       "Minimalistisch und funktional",
-       "Dekostoff kann teuer sein",
-       "Klassische Einrichtung"
-      ],
-      [
-       "Plissee vs. Panel-Plissee",
-       "Deckt große Öffnungen mit Panels ab",
-       "Separate Anbringung an jedem Fenster",
-       "Ähnliche Preisklasse",
-       "Schiebetür, große Fläche"
-      ],
-      [
-       "Plissee vs. Screen-Plissee",
-       "Ausblick nach draußen + Sonnenschutz",
-       "Sichtschutz und Verdunklung",
-       "Ähnliche Preisklasse",
-       "Büro, sonnenbeschienene Fassade"
-      ],
-      [
-       "Plissee vs. Zip-Plissee",
-       "Windfestigkeit im Außenbereich",
-       "Ästhetik im Innenraum",
-       "Zip ist teurer",
-       "Veranda, Außenfassade"
-      ],
-      [
-       "Plissee vs. Blackout-Plissee",
-       "Völlige Dunkelheit als einzige Funktion",
-       "Verdunklung + Funktion in einem",
-       "Ähnliche Preisklasse",
-       "Schlafzimmer, völlige Dunkelheit"
-      ],
-      [
-       "Plissee vs. Vertikal-Plissee",
-       "Günstig auf großen Flächen",
-       "Moderner, wohnlicher Look",
-       "Vertikal ist günstiger",
-       "Büro, sehr große Scheiben"
+    "de": {
+      "title": "Plissee vs. andere Systeme: Vergleiche",
+      "slug": "vergleiche",
+      "summary": "Vergleichen Sie Plissees mit anderen Sonnenschutzsystemen direkt nebeneinander. Prüfen Sie Preis, Montage, Abdunklung und Nutzungsunterschiede für die richtige Entscheidung.",
+      "meta_title": "Plissee vs. andere Systeme: Vergleiche",
+      "meta_description": "Plissee vs. andere Systeme: Vergleiche: vergleichen Sie Plissees mit anderen Systemen direkt: Preis, Montage, Verdunklung und Nutzung im Überblick.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Welcher Sicht- und Sonnenschutz passt wirklich zu Ihrem Fenster? <strong>Eine Antwort in einem Satz gibt es nicht.</strong> Die Form der Scheibe, der Lichtbedarf des Raums und die Wohnsituation entscheiden. Diese Seite wägt siebzehn Konkurrenten einzeln ab. Zebra, Rollo, Jalousie, Wabe und die übrigen sitzen am selben Tisch. Die Stärke jedes Systems steht offen da. Wo das Plissee führt und wo es zurückliegt, wird nichts verschwiegen. Ein Plissee wird einmal montiert und <em>bleibt jahrelang im Blick</em>. Eine Fehlentscheidung fällt schnell auf. Ziel ist nicht, ein Produkt aufzudrängen. Sie sollen das Wissen erhalten, nach eigenen Maßstäben zu entscheiden.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Siebzehn Konkurrenten, siebzehn eigene Seiten. Jede folgt demselben Gerüst: Kriterientabelle, Pluslisten, Entscheidungskarten und ein Fazit. Die Seiten lassen sich unabhängig lesen, die Reihenfolge ist frei. Am Ende steht jeweils ein <em>klares Ergebnis</em>. Öffnen Sie zwei Seiten nebeneinander und vergleichen Sie Zeile für Zeile. Die Optionen unten führen Sie direkt zur passenden Seite. Unsicher, wo Sie beginnen? Starten Sie mit der Prioritätenliste, dann mit der Übersichtsmatrix. Die Matrix zeigt Stärke des Konkurrenten, Plissee-Vorteil und Preisrichtung in einem Raster. Brauchen Sie Details, springen Sie zur Seite der passenden Zeile.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Nach Ihrer Priorität wählen"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Die meisten Entscheidungen hängen an einem Bedürfnis. Der eine will Dunkelheit, die andere Dämmung, der Dritte eine Wand ohne Bohrlöcher. Dieser Abschnitt liefert vor der Matrix einen schnellen Vorfilter. Er ist kurz zu lesen und stark in der Wirkung. Ordnen Sie Ihr Bedürfnis einem der Punkte unten zu. Jeder Punkt nennt zwei oder drei Konkurrenten. Der Link öffnet den Vergleich dieses Paares. Passt ein Bedürfnis zu mehreren Punkten, ist das in Ordnung. Lesen Sie beide Seiten, denn derselbe Konkurrent schneidet bei anderen Fragen anders ab. Das Rollo erscheint zum Beispiel unter Budget und unter Mietwohnung.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Wenn Sie völlige Dunkelheit wollen: <a href=\"/de/plissee-vs-blackout-plissee/\">Blackout-Plissee</a>, <a href=\"/de/plissee-vs-zebra-plissee/\">Zebra-Plissee</a>, <a href=\"/de/plissee-vs-rollo/\">Rollo</a></li><li>Wenn Wärmedämmung Vorrang hat: <a href=\"/de/plissee-vs-wabenplissee/\">Wabenplissee</a>, <a href=\"/de/plissee-vs-duette-plissee/\">Duette-Plissee</a></li><li>Wenn das Budget entscheidet: <a href=\"/de/plissee-vs-rollo/\">Rollo</a>, <a href=\"/de/plissee-vs-vertikal-plissee/\">Vertikal-Plissee</a></li><li>Bei schmalen, schrägen oder geformten Fenstern: <a href=\"/de/plissee-vs-zebra-plissee/\">Zebra-Plissee</a>, <a href=\"/de/plissee-vs-rollo/\">Rollo</a></li><li>Wenn Sie zur Miete wohnen (ohne Bohren): <a href=\"/de/plissee-vs-rollo/\">Rollo</a>, <a href=\"/de/plissee-vs-jalousie/\">Jalousie</a></li><li>Für draußen oder sonnige Fassaden: <a href=\"/de/plissee-vs-zip-plissee/\">Zip-Plissee</a>, <a href=\"/de/plissee-vs-screen-plissee/\">Screen-Plissee</a></li><li>Wenn Sie eine dekorative Ebene möchten: <a href=\"/de/plissee-vs-stores/\">Stores</a>, <a href=\"/de/plissee-vs-gardine/\">Gardine</a>, <a href=\"/de/plissee-vs-kruvaze-vorhang/\">Kruvaze-Vorhang</a></li><li>Bei breiten Glasflächen oder Schiebetüren: <a href=\"/de/plissee-vs-panel-plissee/\">Panel-Plissee</a>, <a href=\"/de/plissee-vs-vertikal-plissee/\">Vertikal-Plissee</a></li><li>Wenn Sie natürliche Stoffstruktur wünschen: <a href=\"/de/plissee-vs-rustik-vorhang/\">Rustik-Vorhang</a>, <a href=\"/de/plissee-vs-gardine/\">Gardine</a></li><li>Wenn Sie weich gefiltertes Licht wünschen: <a href=\"/de/plissee-vs-silhouette-shade/\">Silhouette-Shade</a>, <a href=\"/de/plissee-vs-stores/\">Stores</a></li><li>Um Fliegen und Mücken fernzuhalten: <a href=\"/de/plissee-vs-insektenschutz/\">Insektenschutz</a>, <a href=\"/de/plissee-vs-insektenschutz-plissee/\">Insektenschutz-Plissee</a></li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Übersichtsmatrix"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Die Preisspalte wird im Raster am häufigsten falsch gelesen. „Plissee ist günstiger“ heißt: Das Plissee kostet weniger als dieser Konkurrent. „Plissee kostet mehr“ meint das Gegenteil. „Ähnliche Preisklasse“ bedeutet, beide liegen im selben Bereich. <strong>Das Billigste ist nicht immer das Passendste.</strong> Lesen Sie die Spalte nicht allein. Stärke und Vorteil erklären den Grund hinter jeder Zahl. Ein Rollo bleibt günstig, doch das Plissee setzt sich durch die Maßanfertigung ab. Die letzte Spalte nennt den Raum und den Einsatz, in dem das Paar am besten arbeitet.</p>"
+        },
+        {
+          "type": "table",
+          "caption": "Plissee im direkten Vergleich mit 17 anderen Systemen",
+          "columns": [
+            "Übereinstimmung",
+            "Stärke des Konkurrenten",
+            "Plissee-Vorteil",
+            "Preisvergleich",
+            "Passendstes Szenario"
+          ],
+          "rows": [
+            [
+              "Plissee vs. Zebra-Plissee",
+              "Sofortige Lichtanpassung durch Streifenstoff",
+              "Perfekte Passform bei Sonderformen und schmalen Fenstern",
+              "Plissee ist günstiger",
+              "Wohnzimmer, große glatte Scheiben"
+            ],
+            [
+              "Plissee vs. Rollo",
+              "Günstiger, schlichter Klassiker",
+              "Maßanfertigung + Montage ohne Bohren",
+              "Plissee kostet mehr",
+              "Standardfenster, preisorientiert"
+            ],
+            [
+              "Plissee vs. Jalousie",
+              "Millimetergenaue Lamellenverstellung",
+              "Leise, staubabweisend, modern",
+              "Ähnliche Preisklasse",
+              "Büro, Liebhaber des Lamellenlooks"
+            ],
+            [
+              "Plissee vs. Stores",
+              "Sichtschutz am Tag + Dekor",
+              "Verdunklung und Lichtlenkung",
+              "Plissee kostet mehr",
+              "Geschichtete Kombination"
+            ],
+            [
+              "Plissee vs. Wabenplissee",
+              "Höchste Wärmedämmung",
+              "Kompakter und günstiger",
+              "Plissee ist günstiger",
+              "Energiesparen als Priorität"
+            ],
+            [
+              "Plissee vs. Duette-Plissee",
+              "Dämmung durch Zellenstoff",
+              "Günstig + flexible Maße",
+              "Plissee ist günstiger",
+              "Dämmungsorientierte Nutzung"
+            ],
+            [
+              "Plissee vs. Gardine",
+              "Voluminöser dekorativer Look",
+              "Minimalistisch und funktional",
+              "Plissee ist günstiger",
+              "Klassische Einrichtung"
+            ],
+            [
+              "Plissee vs. Panel-Plissee",
+              "Deckt große Öffnungen mit Panels ab",
+              "Separate Anbringung an jedem Fenster",
+              "Ähnliche Preisklasse",
+              "Schiebetür, große Fläche"
+            ],
+            [
+              "Plissee vs. Screen-Plissee",
+              "Ausblick nach draußen + Sonnenschutz",
+              "Sichtschutz und Verdunklung",
+              "Ähnliche Preisklasse",
+              "Büro, sonnenbeschienene Fassade"
+            ],
+            [
+              "Plissee vs. Zip-Plissee",
+              "Windfestigkeit im Außenbereich",
+              "Ästhetik im Innenraum",
+              "Plissee ist günstiger",
+              "Veranda, Außenfassade"
+            ],
+            [
+              "Plissee vs. Blackout-Plissee",
+              "Völlige Dunkelheit als einzige Funktion",
+              "Verdunklung + Funktion in einem",
+              "Ähnliche Preisklasse",
+              "Schlafzimmer, völlige Dunkelheit"
+            ],
+            [
+              "Plissee vs. Vertikal-Plissee",
+              "Günstig auf großen Flächen",
+              "Moderner, wohnlicher Look",
+              "Plissee kostet mehr",
+              "Büro, sehr große Scheiben"
+            ],
+            [
+              "Plissee vs. Kruvaze-Vorhang",
+              "Fließender, repräsentativer Vorhanglook",
+              "Vorteil bei Formglas und Tageslicht",
+              "Je nach Maß und Auswahl verschieden",
+              "Wohnzimmer, dekorative Ebene"
+            ],
+            [
+              "Plissee vs. Rustik-Vorhang",
+              "Naturfaser-Struktur und Schlichtheit ohne Mechanik",
+              "Gestufte Lichtsteuerung, passt zu Formfenstern",
+              "Je nach Maß und Auswahl verschieden",
+              "Schlichte Einrichtung mit Naturstruktur"
+            ],
+            [
+              "Plissee vs. Silhouette-Shade",
+              "Lichtfilterung durch Lamellen und volle Privatsphäre",
+              "Einlagig, Montage ohne Bohren",
+              "Je nach Maß und Auswahl verschieden",
+              "Hauptraum, Lichtfilterung zuerst"
+            ],
+            [
+              "Plissee vs. Insektenschutz",
+              "Hält Fliegen und Mücken ab, lässt Luft durch",
+              "Licht- und Sichtschutz",
+              "Je nach Maß und Auswahl verschieden",
+              "Lüften bei offenem Fenster"
+            ],
+            [
+              "Plissee vs. Insektenschutz-Plissee",
+              "Perforiertes Gewebe sperrt Insekten aus, faltet sich in die Kassette",
+              "Licht- und Sichtschutz",
+              "Je nach Maß und Auswahl verschieden",
+              "Balkontür, oft geöffnetes Fenster"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Drei Fragen klären fast jeden Vergleich. Erstens die Form der Scheibe. Im rechteckigen Fenster funktioniert beinahe jedes System. Bei dreieckigen, geneigten oder schmalen Rahmen gewinnt die <u>Maßanfertigung</u>. Zweitens Ihre Priorität. Volle Verdunkelung, Wärmedämmung, Ausblick oder Dekor weisen jeweils auf einen anderen Konkurrenten. Drittens die Dauer. In der Mietwohnung möchten Sie nicht bohren; hier entscheiden <a href=\"/de/plissees-montage/\">Montage ohne Bohren</a>. Wer diese drei Fragen vor der Auswahl beantwortet, spart Zeit. Notieren Sie die Antworten, und die engere Wahl schrumpft schnell.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wann Sie kein Plissee wählen sollten"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Ein ehrlicher Vergleich nennt auch die Fälle, die ein Konkurrent gewinnt. Ein Plissee ist nicht für jedes Fenster die beste Wahl. Das Problem liegt im Missverhältnis, nicht im Produkt. In vier Situationen passt ein anderes System besser. Der Link am Ende jedes Punktes öffnet die vollständige Analyse dieses Paares. Dort finden Sie Kriterientabelle, Plusliste und Entscheidungskarten. Lesen Sie die Seite <u>einmal</u>, bevor Sie bestellen. Diese zwei Minuten können eine Fehlbestellung verhindern. Preis, Dämmung und Montage werden Zeile für Zeile verglichen. So bauen Sie auf Fakten, nicht auf ein Bauchgefühl.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Zählt nur der niedrigste Preis? Dann ist ein Rollo bei Standardmaß günstiger. (<a href=\"/de/plissee-vs-rollo/\">Rollo</a>)</li><li>Wollen Sie die beste Wärmedämmung? Dann liegt die Wabenstruktur vor dem einfachen Plissee. (<a href=\"/de/plissee-vs-wabenplissee/\">Wabenplissee</a>)</li><li>Veranda oder Außenfassade? Hier brauchen Sie ein windfestes Zip- oder Screen-System. (<a href=\"/de/plissee-vs-zip-plissee/\">Zip-Plissee</a>, <a href=\"/de/plissee-vs-screen-plissee/\">Screen-Plissee</a>)</li><li>Sehr breite Glasflächen? Hier sind Vertikal- oder Panelsysteme günstiger und praktischer. (<a href=\"/de/plissee-vs-vertikal-plissee/\">Vertikal-Plissee</a>, <a href=\"/de/plissee-vs-panel-plissee/\">Panel-Plissee</a>)</li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Nächster Schritt"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Ist der Vergleich beendet, kommt das Produkt an die Reihe. Ein Foto wirkt auf dem Bildschirm schön. Struktur und Lichtdurchlass eines Stoffes beurteilen Sie jedoch in der Hand. Darum folgen drei Schritte, damit Sie nie ungesehen kaufen. Gehen Sie sie der Reihe nach. Jeder Schritt wartet auf den vorigen. Erst sehen Sie die Optionen, dann fühlen Sie den Stoff. Zuletzt wird das Fenster vermessen. Ein Muster zeigt den Stoff im Licht Ihres eigenen Raums. Ein Aufmaßtermin legt die echte Größe der Scheibe fest. Diese Reihenfolge nimmt der Bestellung das Rätselraten.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ol><li>Stöbern Sie im <a href=\"/de/katalog/\">Katalog</a>.</li><li>Fordern Sie <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Buchen Sie einen <a href=\"/de/aufmass-termin/\">Aufmaßtermin</a>.</li></ol>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Häufig gestellte Fragen"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Was ist der Hauptunterschied zwischen Plissee und Zebra-Plissee?",
+              "answer": "<p>Das Zebra-Plissee regelt das Licht über seine gestreifte Doppelschicht; das Plissee faltet sich, wird nach Maß gefertigt und funktioniert an Sonderformen, schmalen oder geneigten Fenstern. Den ausführlichen Vergleich finden Sie auf der jeweiligen Seite.</p>"
+            },
+            {
+              "question": "Welches Sonnenschutzsystem ist am günstigsten?",
+              "answer": "<p>Ein Standard-Rollo bietet meist den niedrigsten Einstiegspreis; das Plissee liegt im mittleren Segment, bringt aber Mehrwert wie Maßanfertigung und Montage ohne Bohren mit.</p>"
+            },
+            {
+              "question": "Welches System ist für die Wärmedämmung besser?",
+              "answer": "<p>Das Wabenplissee sorgt mit seiner Zellstruktur für die höchste Dämmung. Auch das Plissee dämmt mit Verdunkelungs- und Wabenstoffen gut und wird in einem größeren Maßbereich gefertigt.</p>"
+            },
+            {
+              "question": "Lassen sich beide Systeme zusammen verwenden?",
+              "answer": "<p>Ja; Stores oder Gardinen werden häufig mit dem Plissee kombiniert. Der Store sorgt tagsüber für Sichtschutz, die Gardine für den dekorativen Rahmen, während das Plissee Lichtlenkung und Verdunklung übernimmt.</p>"
+            },
+            {
+              "question": "Mit welchem Vergleich sollte ich beginnen?",
+              "answer": "<p>Schauen Sie zuerst in die Spalte „Passendstes Szenario“ der Matrix: Wählen Sie den Konkurrenten, der zu Ihrem Szenario passt, und sehen Sie sich auf seiner Detailseite die Kriterientabelle und die Entscheidungskarten an.</p>"
+            }
+          ]
+        }
       ]
-     ]
     },
-    {
-     "type": "paragraph",
-     "text": "<p>Drei Achsen entscheiden über einen Vergleich: <strong>Welche Form hat Ihr Fenster?</strong> Bei rechteckigen Standardscheiben funktioniert nahezu jedes System; bei dreieckigen, geneigten oder schmalen Rahmen überzeugt das Plissee durch seine Maßanfertigung. <strong>Was ist Ihre Priorität?</strong> Je nach vollständiger Verdunklung, Wärmedämmung, Ausblick oder Dekor ändert sich der passende Konkurrent. <strong>Dauerhaft oder vorübergehend?</strong> Montage ohne Bohren und Klemmoptionen sind in Mietwohnungen entscheidend.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Häufig gestellte Fragen"
-    },
-    {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Was ist der Hauptunterschied zwischen Plissee und Zebra-Plissee?",
-       "answer": "<p>Das Zebra-Plissee regelt das Licht über seine gestreifte Doppelschicht; das Plissee faltet sich, wird nach Maß gefertigt und funktioniert an Sonderformen, schmalen oder geneigten Fenstern. Den ausführlichen Vergleich finden Sie auf der jeweiligen Seite.</p>"
-      },
-      {
-       "question": "Welches Sonnenschutzsystem ist am günstigsten?",
-       "answer": "<p>Ein Standard-Rollo bietet meist den niedrigsten Einstiegspreis; das Plissee liegt im mittleren Segment, bringt aber Mehrwert wie Maßanfertigung und Montage ohne Bohren mit.</p>"
-      },
-      {
-       "question": "Welches System ist für die Wärmedämmung besser?",
-       "answer": "<p>Das Wabenplissee sorgt mit seiner Zellstruktur für die höchste Dämmung. Auch das Plissee dämmt mit Verdunkelungs- und Wabenstoffen gut und wird in einem größeren Maßbereich gefertigt.</p>"
-      },
-      {
-       "question": "Lassen sich beide Systeme zusammen verwenden?",
-       "answer": "<p>Ja; Stores oder Gardinen werden häufig mit dem Plissee kombiniert. Der Store sorgt tagsüber für Sichtschutz, die Gardine für den dekorativen Rahmen, während das Plissee Lichtlenkung und Verdunklung übernimmt.</p>"
-      },
-      {
-       "question": "Mit welchem Vergleich sollte ich beginnen?",
-       "answer": "<p>Schauen Sie zuerst in die Spalte „Passendstes Szenario“ der Matrix: Wählen Sie den Konkurrenten, der zu Ihrem Szenario passt, und sehen Sie sich auf seiner Detailseite die Kriterientabelle und die Entscheidungskarten an.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "fr": {
-   "title": "Store plissé vs autres stores : comparatifs",
-   "slug": "comparatifs",
-   "summary": "Comparez les stores plissés avec d'autres systèmes de stores côte à côte. Examinez les différences de prix, de pose, d'occultation et d'utilisation pour prendre la bonne décision.",
-   "meta_title": "Store plissé vs autres stores : comparatifs",
-   "meta_description": "Store plissé vs autres stores : comparatifs : comparez les stores plissés aux autres systèmes côte à côte : prix, pose, occultation et usage.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Avant d'acheter un store plissé, la plupart des gens le comparent à un autre système : store zèbre, enrouleur, store à lamelles, nid d'abeille et bien d'autres. Les comparatifs ci-dessous résument de façon neutre les points forts de chaque système concurrent, les domaines où le plissé l'emporte et le scénario dans lequel chacun est le plus pertinent.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Chaque page de comparatif comprend un tableau de critères, des listes d'avantages, des cartes de décision et une conclusion claire. Commencez par la matrice pour avoir une vue d'ensemble, puis ouvrez la page détaillée du duel qui vous intéresse.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Matrice récapitulative"
-    },
-    {
-     "type": "table",
-     "columns": [
-      "Correspondance",
-      "Point fort du concurrent",
-      "Avantage du plissé",
-      "Comparaison des prix",
-      "Scénario idéal"
-     ],
-     "rows": [
-      [
-       "Store plissé vs Store zèbre",
-       "Réglage instantané de la lumière grâce au tissu rayé",
-       "Adaptation parfaite aux fenêtres étroites et de forme spéciale",
-       "Le plissé est généralement plus économique",
-       "Salon, grandes vitres planes"
-      ],
-      [
-       "Store plissé vs Store enrouleur",
-       "Classique économique et sobre",
-       "Sur mesure + pose sans perçage",
-       "L'enrouleur est moins cher",
-       "Fenêtre standard, budget limité"
-      ],
-      [
-       "Store plissé vs Store à lamelles",
-       "Réglage millimétré des lames",
-       "Silencieux, anti-poussière, moderne",
-       "Gamme de prix similaire",
-       "Bureau, amateurs de l'aspect à lames"
-      ],
-      [
-       "Store plissé vs Store voilage",
-       "Intimité de jour + décoration",
-       "Occultation et contrôle de la lumière",
-       "Le voilage est plus économique",
-       "Combinaison en couches"
-      ],
-      [
-       "Store plissé vs Store plissé nid d'abeille",
-       "Meilleure isolation thermique",
-       "Plus compact et plus économique",
-       "Le nid d'abeille est plus cher",
-       "Économies d'énergie en priorité"
-      ],
-      [
-       "Store plissé vs Store plissé duo",
-       "Isolation grâce au tissu alvéolé",
-       "Économique + dimensions flexibles",
-       "Le duo est plus cher",
-       "Usage axé sur l'isolation"
-      ],
-      [
-       "Store plissé vs Rideau",
-       "Aspect décoratif volumineux",
-       "Minimaliste et fonctionnel",
-       "Le tissu de rideau peut être cher",
-       "Décoration classique"
-      ],
-      [
-       "Store plissé vs Store plissé panneau",
-       "Couvre de larges ouvertures avec des panneaux",
-       "Pose séparée sur chaque fenêtre",
-       "Gamme de prix similaire",
-       "Porte coulissante, grande surface"
-      ],
-      [
-       "Store plissé vs Store screen",
-       "Vue vers l'extérieur + filtrage du soleil",
-       "Intimité et occultation",
-       "Gamme de prix similaire",
-       "Bureau, façade ensoleillée"
-      ],
-      [
-       "Store plissé vs Store zip",
-       "Résistance au vent en extérieur",
-       "Esthétique d'intérieur",
-       "Le zip est plus cher",
-       "Véranda, façade extérieure"
-      ],
-      [
-       "Store plissé vs Store occultant",
-       "Obscurité totale comme seule fonction",
-       "Occultation + fonctions réunies",
-       "Gamme de prix similaire",
-       "Chambre, obscurité totale"
-      ],
-      [
-       "Store plissé vs Store vertical",
-       "Économie sur les grandes surfaces",
-       "Aspect moderne, adapté à la maison",
-       "Le vertical est plus économique",
-       "Bureau, très grande vitre"
+    "fr": {
+      "title": "Store plissé vs autres stores : comparatifs",
+      "slug": "comparatifs",
+      "summary": "Comparez les stores plissés avec d'autres systèmes de stores côte à côte. Examinez les différences de prix, de pose, d'occultation et d'utilisation pour prendre la bonne décision.",
+      "meta_title": "Store plissé vs autres stores : comparatifs",
+      "meta_description": "Store plissé vs autres stores : comparatifs : comparez les stores plissés aux autres systèmes côte à côte : prix, pose, occultation et usage.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Quel store convient vraiment à votre fenêtre ? <strong>Pas de réponse en une phrase.</strong> Forme de la vitre, besoin de lumière et statut du logement tranchent. Cette page pèse dix-sept rivaux un par un. Zèbre, enrouleur, à lamelles, nid d’abeille et les autres s’assoient à la même table. La force de chaque système est écrite sans détour. Là où le plissé domine, comme là où il recule, rien n’est caché. Un store se pose une fois et <em>reste sous vos yeux des années</em>. Un mauvais choix se voit vite. Le but n’est pas de pousser un produit. Il est de vous donner de quoi trancher selon vos critères.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Dix-sept rivaux, dix-sept pages distinctes. Chacune suit le même cadre : tableau de critères, listes d’atouts, cartes de décision et conclusion. Les pages se lisent indépendamment, sans ordre imposé. Chacune se termine par un <em>verdict net</em>. Ouvrez-en deux côte à côte et comparez-les ligne à ligne. Les options ci-dessous mènent droit à la bonne page. Pas sûr de votre point de départ ? Commencez par la liste des priorités, puis par la matrice. La matrice réunit trois repères : point fort du rival, avantage du plissé, sens du prix. Pour le détail, passez à la page de la ligne concernée.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Choisir selon votre priorité"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Beaucoup de choix reposent sur un seul besoin. L’un veut l’obscurité, l’autre l’isolation, un troisième un mur sans perçage. Cette section offre un premier filtre rapide avant la matrice. Elle se lit vite et pèse lourd. Rattachez votre besoin à l’un des points ci-dessous. Chaque point cite deux ou trois rivaux. Le lien ouvre la comparaison de ce duo. Si un besoin correspond à plusieurs points, ce n’est pas un problème. Lisez les deux pages, car un même rival donne des résultats différents selon la question. Le store enrouleur figure par exemple sous le budget et sous la location.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Si vous voulez l’obscurité totale: <a href=\"/fr/store-plisse-vs-store-occultant/\">store occultant</a>, <a href=\"/fr/store-plisse-vs-store-zebre/\">store zèbre</a>, <a href=\"/fr/store-plisse-vs-store-enrouleur/\">store enrouleur</a></li><li>Si l’isolation thermique prime: <a href=\"/fr/store-plisse-vs-store-plisse-nid-d-abeille/\">store plissé nid d’abeille</a>, <a href=\"/fr/store-plisse-vs-store-plisse-duo/\">store plissé duo</a></li><li>Si le budget décide: <a href=\"/fr/store-plisse-vs-store-enrouleur/\">store enrouleur</a>, <a href=\"/fr/store-plisse-vs-store-vertical/\">store vertical</a></li><li>Pour une fenêtre étroite, inclinée ou de forme spéciale: <a href=\"/fr/store-plisse-vs-store-zebre/\">store zèbre</a>, <a href=\"/fr/store-plisse-vs-store-enrouleur/\">store enrouleur</a></li><li>Si vous êtes locataire (sans perçage): <a href=\"/fr/store-plisse-vs-store-enrouleur/\">store enrouleur</a>, <a href=\"/fr/store-plisse-vs-store-a-lamelles/\">store à lamelles</a></li><li>Pour l’extérieur ou une façade ensoleillée: <a href=\"/fr/store-plisse-vs-store-zip/\">store zip</a>, <a href=\"/fr/store-plisse-vs-store-screen/\">store screen</a></li><li>Si vous voulez une couche décorative: <a href=\"/fr/store-plisse-vs-store-voilage/\">store voilage</a>, <a href=\"/fr/store-plisse-vs-rideau/\">rideau</a>, <a href=\"/fr/store-plisse-vs-rideau-kruvaze/\">rideau kruvaze</a></li><li>Pour une grande baie ou une porte coulissante: <a href=\"/fr/store-plisse-vs-store-plisse-panneau/\">store plissé panneau</a>, <a href=\"/fr/store-plisse-vs-store-vertical/\">store vertical</a></li><li>Si vous voulez une texture de tissu naturelle: <a href=\"/fr/store-plisse-vs-rideau-rustique/\">rideau rustique</a>, <a href=\"/fr/store-plisse-vs-rideau/\">rideau</a></li><li>Si vous voulez une lumière douce et filtrée: <a href=\"/fr/store-plisse-vs-store-silhouette/\">store Silhouette</a>, <a href=\"/fr/store-plisse-vs-store-voilage/\">store voilage</a></li><li>Pour tenir mouches et moustiques dehors: <a href=\"/fr/store-plisse-vs-moustiquaire/\">moustiquaire</a>, <a href=\"/fr/store-plisse-vs-moustiquaire-plissee/\">moustiquaire plissée</a></li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Matrice récapitulative"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>La colonne des prix est la partie de la grille que l’on lit le plus mal. « Le plissé est moins cher » dit que le plissé coûte moins que ce rival. « Le plissé coûte plus cher » dit l’inverse. « Fourchette de prix similaire » signale que les deux restent dans la même tranche. <strong>Le moins cher n’est pas toujours le mieux adapté.</strong> Ne lisez pas cette colonne seule. Les colonnes du point fort et de l’avantage expliquent la raison derrière chaque chiffre. Un store enrouleur reste économique, mais le plissé se distingue par sa fabrication sur mesure. La dernière colonne désigne la pièce et l’usage où le duo fonctionne le mieux.</p>"
+        },
+        {
+          "type": "table",
+          "caption": "Le store plissé comparé côte à côte à 17 autres systèmes",
+          "columns": [
+            "Correspondance",
+            "Point fort du concurrent",
+            "Avantage du plissé",
+            "Comparaison des prix",
+            "Scénario idéal"
+          ],
+          "rows": [
+            [
+              "Store plissé vs Store zèbre",
+              "Réglage instantané de la lumière grâce au tissu rayé",
+              "Adaptation parfaite aux fenêtres étroites et de forme spéciale",
+              "Le plissé est moins cher",
+              "Salon, grandes vitres planes"
+            ],
+            [
+              "Store plissé vs Store enrouleur",
+              "Classique économique et sobre",
+              "Sur mesure + pose sans perçage",
+              "Le plissé coûte plus cher",
+              "Fenêtre standard, budget limité"
+            ],
+            [
+              "Store plissé vs Store à lamelles",
+              "Réglage millimétré des lames",
+              "Silencieux, anti-poussière, moderne",
+              "Fourchette de prix similaire",
+              "Bureau, amateurs de l'aspect à lames"
+            ],
+            [
+              "Store plissé vs Store voilage",
+              "Intimité de jour + décoration",
+              "Occultation et contrôle de la lumière",
+              "Le plissé coûte plus cher",
+              "Combinaison en couches"
+            ],
+            [
+              "Store plissé vs Store plissé nid d'abeille",
+              "Meilleure isolation thermique",
+              "Plus compact et plus économique",
+              "Le plissé est moins cher",
+              "Économies d'énergie en priorité"
+            ],
+            [
+              "Store plissé vs Store plissé duo",
+              "Isolation grâce au tissu alvéolé",
+              "Économique + dimensions flexibles",
+              "Le plissé est moins cher",
+              "Usage axé sur l'isolation"
+            ],
+            [
+              "Store plissé vs Rideau",
+              "Aspect décoratif volumineux",
+              "Minimaliste et fonctionnel",
+              "Le plissé est moins cher",
+              "Décoration classique"
+            ],
+            [
+              "Store plissé vs Store plissé panneau",
+              "Couvre de larges ouvertures avec des panneaux",
+              "Pose séparée sur chaque fenêtre",
+              "Fourchette de prix similaire",
+              "Porte coulissante, grande surface"
+            ],
+            [
+              "Store plissé vs Store screen",
+              "Vue vers l'extérieur + filtrage du soleil",
+              "Intimité et occultation",
+              "Fourchette de prix similaire",
+              "Bureau, façade ensoleillée"
+            ],
+            [
+              "Store plissé vs Store zip",
+              "Résistance au vent en extérieur",
+              "Esthétique d'intérieur",
+              "Le plissé est moins cher",
+              "Véranda, façade extérieure"
+            ],
+            [
+              "Store plissé vs Store occultant",
+              "Obscurité totale comme seule fonction",
+              "Occultation + fonctions réunies",
+              "Fourchette de prix similaire",
+              "Chambre, obscurité totale"
+            ],
+            [
+              "Store plissé vs Store vertical",
+              "Économie sur les grandes surfaces",
+              "Aspect moderne, adapté à la maison",
+              "Le plissé coûte plus cher",
+              "Bureau, très grande vitre"
+            ],
+            [
+              "Store plissé vs Rideau kruvaze",
+              "Rendu drapé et décoratif de rideau",
+              "Atout sur vitrage de forme et lumière du jour",
+              "Varie selon la taille et le choix",
+              "Salon, couche décorative"
+            ],
+            [
+              "Store plissé vs Rideau rustique",
+              "Texture de fibres naturelles, sans mécanisme",
+              "Contrôle de la lumière par paliers, adapté aux formes",
+              "Varie selon la taille et le choix",
+              "Décor sobre à texture naturelle"
+            ],
+            [
+              "Store plissé vs Store Silhouette",
+              "Lumière filtrée par les lamelles, intimité totale",
+              "Une seule couche, pose sans perçage",
+              "Varie selon la taille et le choix",
+              "Pièce principale, lumière filtrée avant tout"
+            ],
+            [
+              "Store plissé vs Moustiquaire",
+              "Retient mouches et moustiques, laisse passer l’air",
+              "Contrôle de la lumière et de l’intimité",
+              "Varie selon la taille et le choix",
+              "Aération fenêtre ouverte"
+            ],
+            [
+              "Store plissé vs Moustiquaire plissée",
+              "Toile ajourée contre les insectes, se range en cassette",
+              "Contrôle de la lumière et de l’intimité",
+              "Varie selon la taille et le choix",
+              "Porte de balcon, fenêtre souvent ouverte"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Trois questions règlent presque chaque comparaison. D’abord la forme de la vitre. Sur une fenêtre rectangulaire, presque tous les systèmes conviennent. Sur un cadre triangulaire, incliné ou étroit, la <u>fabrication sur mesure</u> prend l’avantage. Ensuite votre priorité. Obscurité totale, isolation thermique, vue vers l’extérieur ou décor désignent chacun un autre rival. Enfin la durée. En location, on préfère ne pas percer. Ici, <a href=\"/fr/plisses-montage/\">la pose sans perçage et les options à clipser</a> tranchent. Répondre à ces trois questions avant de parcourir les options fait gagner du temps. Notez vos réponses, et la présélection fond vite.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Quand ne pas choisir un store plissé"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Une comparaison honnête nomme aussi les cas où le rival l’emporte. Le store plissé n’est pas le meilleur choix pour chaque fenêtre. Le problème vient de l’inadéquation, pas du produit. Dans quatre situations, un autre système vous convient mieux. Le lien à la fin de chaque point ouvre l’analyse complète de ce duo. Vous y trouverez le tableau de critères, la liste d’atouts et les cartes de décision. Lisez la page <u>une fois</u> avant de commander. Ces deux minutes peuvent éviter une mauvaise commande. Prix, isolation et pose sont comparés ligne à ligne. Vous vous appuyez sur des faits, pas sur une intuition.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Seul le prix compte ? Un store enrouleur coûte moins cher sur une fenêtre standard. (<a href=\"/fr/store-plisse-vs-store-enrouleur/\">store enrouleur</a>)</li><li>Besoin de la meilleure isolation thermique ? La structure en nid d’abeille l’emporte sur le plissé simple. (<a href=\"/fr/store-plisse-vs-store-plisse-nid-d-abeille/\">store plissé nid d’abeille</a>)</li><li>Véranda ou façade extérieure ? Il faut un store zip ou screen résistant au vent. (<a href=\"/fr/store-plisse-vs-store-zip/\">store zip</a>, <a href=\"/fr/store-plisse-vs-store-screen/\">store screen</a>)</li><li>Très grandes surfaces vitrées ? Un store vertical ou à panneaux est moins cher et plus pratique. (<a href=\"/fr/store-plisse-vs-store-vertical/\">store vertical</a>, <a href=\"/fr/store-plisse-vs-store-plisse-panneau/\">store plissé panneau</a>)</li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Étape suivante"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>La comparaison terminée, place au produit. Une photo est belle à l’écran. Texture et transmission de lumière d’un tissu se jugent pourtant en main. Trois étapes suivent donc, pour ne jamais acheter sans avoir vu. Avancez dans l’ordre. Chaque étape attend la précédente. D’abord les options, puis le toucher du tissu, enfin la mesure de la fenêtre. Un échantillon montre le tissu sous la lumière de votre propre pièce. Un rendez-vous de mesure fixe la taille réelle de la vitre. Cet ordre retire toute part de hasard à la commande.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ol><li>Parcourez le <a href=\"/fr/catalogue/\">catalogue</a>.</li><li>Demandez des <a href=\"/fr/echantillons-de-tissu/\">échantillons de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Questions fréquentes"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Quelle est la différence essentielle entre le store plissé et le store zèbre ?",
+              "answer": "<p>Le store zèbre règle la lumière grâce à sa double couche rayée ; le store plissé se plie, est fabriqué sur mesure et convient aux fenêtres de forme spéciale, étroites ou inclinées. Le comparatif détaillé se trouve sur la page correspondante.</p>"
+            },
+            {
+              "question": "Quel est le système de store le plus économique ?",
+              "answer": "<p>Le store enrouleur standard offre généralement le prix d&#039;entrée le plus bas ; le store plissé se situe dans la gamme moyenne mais apporte une valeur ajoutée : fabrication sur mesure et pose sans perçage.</p>"
+            },
+            {
+              "question": "Quel store isole le mieux thermiquement ?",
+              "answer": "<p>Le store plissé nid d&#039;abeille offre la meilleure isolation grâce à sa structure alvéolée. Le store plissé isole aussi bien avec ses tissus occultants et alvéolés, et se fabrique dans une plus large plage de dimensions.</p>"
+            },
+            {
+              "question": "Peut-on utiliser les deux stores ensemble ?",
+              "answer": "<p>Oui ; le voilage ou le rideau se combine souvent avec le store plissé. Le voilage assure l&#039;intimité de jour et le rideau un cadre décoratif, tandis que le store plissé gère le contrôle de la lumière et l&#039;occultation.</p>"
+            },
+            {
+              "question": "Par quel comparatif dois-je commencer ?",
+              "answer": "<p>Regardez d&#039;abord la colonne « Scénario idéal » de la matrice : choisissez le concurrent qui correspond à votre situation, puis étudiez le tableau de critères et les cartes de décision sur sa page détaillée.</p>"
+            }
+          ]
+        }
       ]
-     ]
     },
-    {
-     "type": "paragraph",
-     "text": "<p>Trois axes déterminent une comparaison : <strong>Quelle est la forme de votre fenêtre ?</strong> Sur des vitres rectangulaires standard, presque tous les systèmes conviennent ; sur des cadres triangulaires, inclinés ou étroits, le store plissé se distingue par sa fabrication sur mesure. <strong>Quelle est votre priorité ?</strong> L'occultation totale, l'isolation thermique, la vue vers l'extérieur ou la décoration changent le bon concurrent. <strong>Définitif ou temporaire ?</strong> La pose sans perçage et les options à clipser sont décisives dans les logements en location.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Questions fréquentes"
-    },
-    {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Quelle est la différence essentielle entre le store plissé et le store zèbre ?",
-       "answer": "<p>Le store zèbre règle la lumière grâce à sa double couche rayée ; le store plissé se plie, est fabriqué sur mesure et convient aux fenêtres de forme spéciale, étroites ou inclinées. Le comparatif détaillé se trouve sur la page correspondante.</p>"
-      },
-      {
-       "question": "Quel est le système de store le plus économique ?",
-       "answer": "<p>Le store enrouleur standard offre généralement le prix d'entrée le plus bas ; le store plissé se situe dans la gamme moyenne mais apporte une valeur ajoutée : fabrication sur mesure et pose sans perçage.</p>"
-      },
-      {
-       "question": "Quel store isole le mieux thermiquement ?",
-       "answer": "<p>Le store plissé nid d'abeille offre la meilleure isolation grâce à sa structure alvéolée. Le store plissé isole aussi bien avec ses tissus occultants et alvéolés, et se fabrique dans une plus large plage de dimensions.</p>"
-      },
-      {
-       "question": "Peut-on utiliser les deux stores ensemble ?",
-       "answer": "<p>Oui ; le voilage ou le rideau se combine souvent avec le store plissé. Le voilage assure l'intimité de jour et le rideau un cadre décoratif, tandis que le store plissé gère le contrôle de la lumière et l'occultation.</p>"
-      },
-      {
-       "question": "Par quel comparatif dois-je commencer ?",
-       "answer": "<p>Regardez d'abord la colonne « Scénario idéal » de la matrice : choisissez le concurrent qui correspond à votre situation, puis étudiez le tableau de critères et les cartes de décision sur sa page détaillée.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "nl": {
-   "title": "Plisségordijn vs. andere gordijnen: vergelijkingen",
-   "slug": "vergelijkingen",
-   "summary": "Vergelijk plisségordijnen met andere gordijnsystemen zij aan zij. Bekijk prijs-, montage-, verduisterings- en gebruiksverschillen voor de juiste keuze.",
-   "meta_title": "Plisségordijn vs. andere gordijnen: vergelijkingen",
-   "meta_description": "Plisségordijn vs. andere gordijnen: vergelijkingen: vergelijk plisségordijnen met ander raambekleding: prijs, montage, verduistering en gebruik.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Voordat ze een plisségordijn kopen, vergelijken de meeste mensen het met een ander systeem: zebragordijn, rolgordijn, jaloezie, honingraatplissé en meer. De onderstaande vergelijkingen vatten neutraal samen wat de sterke punten van elk concurrerend systeem zijn, waar het plisségordijn de overhand heeft en in welk scenario welk systeem het meest logisch is.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Elke vergelijkingspagina bevat een criteriatabel, lijsten met voordelen, beslissingskaarten en een duidelijke conclusie. Bekijk eerst in de matrix het totaalbeeld en open daarna de detailpagina van de vergelijking die u interesseert.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Overzichtsmatrix"
-    },
-    {
-     "type": "table",
-     "columns": [
-      "Overeenkomst",
-      "Sterke kant concurrent",
-      "Plissé-voordeel",
-      "Prijsvergelijking",
-      "Beste situatie"
-     ],
-     "rows": [
-      [
-       "Plisségordijn vs. Zebra-gordijn",
-       "Directe lichtregeling met gestreepte stof",
-       "Perfecte pasvorm bij speciale vormen en smalle ramen",
-       "Plissé is doorgaans voordeliger",
-       "Woonkamer, brede vlakke ruiten"
-      ],
-      [
-       "Plisségordijn vs. Rolgordijn",
-       "Voordelige, eenvoudige klassieker",
-       "Op maat + montage zonder boren",
-       "Rolgordijn is goedkoper",
-       "Standaardraam, budgetgericht"
-      ],
-      [
-       "Plisségordijn vs. Jaloezie",
-       "Millimeterprecieze lamelinstelling",
-       "Stil, stofafstotend, modern",
-       "Vergelijkbare prijsklasse",
-       "Kantoor, liefhebbers van de lamellenlook"
-      ],
-      [
-       "Plisségordijn vs. Stores",
-       "Privacy overdag + decoratie",
-       "Verduistering en lichtregeling",
-       "Stores zijn voordeliger",
-       "Gelaagde combinatie"
-      ],
-      [
-       "Plisségordijn vs. honingraat-plissé",
-       "Hoogste warmte-isolatie",
-       "Compacter en voordeliger",
-       "Honingraat is duurder",
-       "Energiebesparing voorop"
-      ],
-      [
-       "Plisségordijn vs. Duette-plissé",
-       "Isolatie door cellenstof",
-       "Voordelig + flexibele maten",
-       "Duette is duurder",
-       "Isolatiegericht gebruik"
-      ],
-      [
-       "Plisségordijn vs. Gordijnen",
-       "Volumineuze decoratieve uitstraling",
-       "Minimalistisch en functioneel",
-       "Gordijnstof kan duur zijn",
-       "Klassieke inrichting"
-      ],
-      [
-       "Plisségordijn vs. Paneel-plissé",
-       "Bedekt brede openingen met panelen",
-       "Afzonderlijk op elk raam aangebracht",
-       "Vergelijkbare prijsklasse",
-       "Schuifdeur, groot oppervlak"
-      ],
-      [
-       "Plisségordijn vs. Screen-plissé",
-       "Uitzicht naar buiten + zonwering",
-       "Privacy en verduistering",
-       "Vergelijkbare prijsklasse",
-       "Kantoor, zonbeschenen gevel"
-      ],
-      [
-       "Plisségordijn vs. Zip-plissé",
-       "Windbestendigheid buiten",
-       "Esthetiek voor binnen",
-       "Zip is duurder",
-       "Veranda, buitengevel"
-      ],
-      [
-       "Plisségordijn vs. Blackout-gordijn",
-       "Volledige duisternis als enige functie",
-       "Verduistering + functies in één",
-       "Vergelijkbare prijsklasse",
-       "Slaapkamer, volledige duisternis"
-      ],
-      [
-       "Plisségordijn vs. Verticaal plissé",
-       "Voordelig op grote vlakken",
-       "Moderne, woonvriendelijke uitstraling",
-       "Verticaal is voordeliger",
-       "Kantoor, zeer brede ruit"
+    "nl": {
+      "title": "Plisségordijn vs. andere gordijnen: vergelijkingen",
+      "slug": "vergelijkingen",
+      "summary": "Vergelijk plisségordijnen met andere gordijnsystemen zij aan zij. Bekijk prijs-, montage-, verduisterings- en gebruiksverschillen voor de juiste keuze.",
+      "meta_title": "Plisségordijn vs. andere gordijnen: vergelijkingen",
+      "meta_description": "Plisségordijn vs. andere gordijnen: vergelijkingen: vergelijk plisségordijnen met ander raambekleding: prijs, montage, verduistering en gebruik.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Welk systeem past echt bij uw raam? <strong>Een antwoord in één zin bestaat niet.</strong> De vorm van het glas, de lichtbehoefte van de kamer en de woonsituatie beslissen. Deze pagina weegt zeventien concurrenten een voor een. Zebra, rol, jaloezie, honingraat en de rest zitten aan dezelfde tafel. De kracht van elk systeem staat er eerlijk. Waar plissé wint en waar het achterblijft, niets blijft verborgen. Een gordijn hangt u één keer op en het <em>blijft jarenlang in beeld</em>. Een verkeerde keuze valt snel op. Het doel is niet een product op te dringen. U krijgt wat nodig is om op eigen criteria te kiezen.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Zeventien concurrenten, zeventien aparte pagina’s. Elke pagina volgt hetzelfde kader: criteriatabel, pluslijsten, beslissingskaarten en een conclusie. De pagina’s zijn los van elkaar te lezen, een vaste volgorde is niet nodig. Elk eindigt met een <em>helder oordeel</em>. Open er twee naast elkaar en vergelijk regel voor regel. De opties hieronder brengen u rechtstreeks bij de juiste pagina. Weet u niet waar te beginnen, start dan bij de prioriteitenlijst en daarna bij de overzichtsmatrix. De matrix toont sterke kant, plissé-voordeel en prijsrichting in één raster. Wilt u details, ga dan naar de pagina van de bijbehorende rij.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Kies op uw prioriteit"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Veel keuzes draaien om één behoefte. De een wil duisternis, de ander isolatie, een derde een muur zonder boorgaten. Deze sectie geeft vóór de matrix een snelle eerste zeef. Ze leest kort en werkt sterk. Koppel uw behoefte aan een van de punten hieronder. Elk punt noemt twee of drie concurrenten. De link opent de vergelijking van dat duo. Past een behoefte bij meerdere punten, dan is dat geen probleem. Lees beide pagina’s, want dezelfde concurrent scoort bij andere vragen anders. Het rolgordijn staat bijvoorbeeld onder budget en onder huurwoning.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Als u volledige duisternis wilt: <a href=\"/nl/plissegordijn-vs-blackout-gordijn/\">blackout-gordijn</a>, <a href=\"/nl/plissegordijn-vs-zebra-gordijn/\">zebra-gordijn</a>, <a href=\"/nl/plissegordijn-vs-rolgordijn/\">rolgordijn</a></li><li>Als warmte-isolatie voorgaat: <a href=\"/nl/plissegordijn-vs-honingraat-plisse/\">honingraat-plissé</a>, <a href=\"/nl/plissegordijn-vs-duette-plisse/\">duette-plissé</a></li><li>Als het budget beslist: <a href=\"/nl/plissegordijn-vs-rolgordijn/\">rolgordijn</a>, <a href=\"/nl/plissegordijn-vs-verticaal-plisse/\">verticaal plissé</a></li><li>Bij een smal, schuin of speciaal gevormd raam: <a href=\"/nl/plissegordijn-vs-zebra-gordijn/\">zebra-gordijn</a>, <a href=\"/nl/plissegordijn-vs-rolgordijn/\">rolgordijn</a></li><li>Als u huurt (zonder boren): <a href=\"/nl/plissegordijn-vs-rolgordijn/\">rolgordijn</a>, <a href=\"/nl/plissegordijn-vs-jaloezie/\">jaloezie</a></li><li>Voor buiten of zonnige gevels: <a href=\"/nl/plissegordijn-vs-zip-plisse/\">zip-plissé</a>, <a href=\"/nl/plissegordijn-vs-screen-plisse/\">screen-plissé</a></li><li>Als u een decoratieve laag wilt: <a href=\"/nl/plissegordijn-vs-stores/\">stores</a>, <a href=\"/nl/plissegordijn-vs-gordijnen/\">gordijnen</a>, <a href=\"/nl/plissegordijn-vs-kruvaze-gordijn/\">kruvaze-gordijn</a></li><li>Bij brede glaspartijen of schuifdeuren: <a href=\"/nl/plissegordijn-vs-paneel-plisse/\">paneel-plissé</a>, <a href=\"/nl/plissegordijn-vs-verticaal-plisse/\">verticaal plissé</a></li><li>Als u een natuurlijke stofstructuur wilt: <a href=\"/nl/plissegordijn-vs-rustiek-gordijn/\">rustiek gordijn</a>, <a href=\"/nl/plissegordijn-vs-gordijnen/\">gordijnen</a></li><li>Als u zacht gefilterd licht wilt: <a href=\"/nl/plissegordijn-vs-silhouette-gordijn/\">silhouette-gordijn</a>, <a href=\"/nl/plissegordijn-vs-stores/\">stores</a></li><li>Om vliegen en muggen buiten te houden: <a href=\"/nl/plissegordijn-vs-hor/\">hor</a>, <a href=\"/nl/plissegordijn-vs-plissehor/\">plisséhor</a></li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Overzichtsmatrix"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>De prijskolom wordt in het raster het vaakst verkeerd gelezen. “Plissé is goedkoper” zegt dat plissé minder kost dan die concurrent. “Plissé kost meer” zegt het omgekeerde. “Vergelijkbaar prijsniveau” betekent dat beide in dezelfde band zitten. <strong>Het goedkoopste is niet altijd het best passende.</strong> Lees deze kolom niet alleen. De kolommen sterke kant en voordeel leggen de reden achter elk bedrag uit. Een rolgordijn blijft goedkoop, maar plissé maakt het verschil met productie op maat. De laatste kolom noemt de kamer en het gebruik waar het duo het best werkt.</p>"
+        },
+        {
+          "type": "table",
+          "caption": "Plissé naast 17 andere systemen vergeleken",
+          "columns": [
+            "Overeenkomst",
+            "Sterke kant concurrent",
+            "Plissé-voordeel",
+            "Prijsvergelijking",
+            "Beste situatie"
+          ],
+          "rows": [
+            [
+              "Plisségordijn vs. Zebra-gordijn",
+              "Directe lichtregeling met gestreepte stof",
+              "Perfecte pasvorm bij speciale vormen en smalle ramen",
+              "Plissé is goedkoper",
+              "Woonkamer, brede vlakke ruiten"
+            ],
+            [
+              "Plisségordijn vs. Rolgordijn",
+              "Voordelige, eenvoudige klassieker",
+              "Op maat + montage zonder boren",
+              "Plissé kost meer",
+              "Standaardraam, budgetgericht"
+            ],
+            [
+              "Plisségordijn vs. Jaloezie",
+              "Millimeterprecieze lamelinstelling",
+              "Stil, stofafstotend, modern",
+              "Vergelijkbaar prijsniveau",
+              "Kantoor, liefhebbers van de lamellenlook"
+            ],
+            [
+              "Plisségordijn vs. Stores",
+              "Privacy overdag + decoratie",
+              "Verduistering en lichtregeling",
+              "Plissé kost meer",
+              "Gelaagde combinatie"
+            ],
+            [
+              "Plisségordijn vs. Honingraat-plissé",
+              "Hoogste warmte-isolatie",
+              "Compacter en voordeliger",
+              "Plissé is goedkoper",
+              "Energiebesparing voorop"
+            ],
+            [
+              "Plisségordijn vs. Duette-plissé",
+              "Isolatie door cellenstof",
+              "Voordelig + flexibele maten",
+              "Plissé is goedkoper",
+              "Isolatiegericht gebruik"
+            ],
+            [
+              "Plisségordijn vs. Gordijnen",
+              "Volumineuze decoratieve uitstraling",
+              "Minimalistisch en functioneel",
+              "Plissé is goedkoper",
+              "Klassieke inrichting"
+            ],
+            [
+              "Plisségordijn vs. Paneel-plissé",
+              "Bedekt brede openingen met panelen",
+              "Afzonderlijk op elk raam aangebracht",
+              "Vergelijkbaar prijsniveau",
+              "Schuifdeur, groot oppervlak"
+            ],
+            [
+              "Plisségordijn vs. Screen-plissé",
+              "Uitzicht naar buiten + zonwering",
+              "Privacy en verduistering",
+              "Vergelijkbaar prijsniveau",
+              "Kantoor, zonbeschenen gevel"
+            ],
+            [
+              "Plisségordijn vs. Zip-plissé",
+              "Windbestendigheid buiten",
+              "Esthetiek voor binnen",
+              "Plissé is goedkoper",
+              "Veranda, buitengevel"
+            ],
+            [
+              "Plisségordijn vs. Blackout-gordijn",
+              "Volledige duisternis als enige functie",
+              "Verduistering + functies in één",
+              "Vergelijkbaar prijsniveau",
+              "Slaapkamer, volledige duisternis"
+            ],
+            [
+              "Plisségordijn vs. Verticaal plissé",
+              "Voordelig op grote vlakken",
+              "Moderne, woonvriendelijke uitstraling",
+              "Plissé kost meer",
+              "Kantoor, zeer brede ruit"
+            ],
+            [
+              "Plisségordijn vs. Kruvaze-gordijn",
+              "Vallende, sprekende gordijnlook",
+              "Voordeel bij vormramen en daglicht",
+              "Wisselt per maat en keuze",
+              "Woonkamer, decoratieve laag"
+            ],
+            [
+              "Plisségordijn vs. Rustiek gordijn",
+              "Natuurlijke vezelstructuur zonder mechanisme",
+              "Getrapte lichtregeling, past bij vormramen",
+              "Wisselt per maat en keuze",
+              "Sobere inrichting met natuurlijke structuur"
+            ],
+            [
+              "Plisségordijn vs. Silhouette-gordijn",
+              "Lichtfiltering met lamellen en volledige privacy",
+              "Eén laag, montage zonder boren",
+              "Wisselt per maat en keuze",
+              "Hoofdkamer, lichtfiltering eerst"
+            ],
+            [
+              "Plisségordijn vs. Hor",
+              "Houdt vliegen en muggen tegen, laat lucht door",
+              "Licht- en privacyregeling",
+              "Wisselt per maat en keuze",
+              "Ventileren bij open raam"
+            ],
+            [
+              "Plisségordijn vs. Plisséhor",
+              "Geperforeerd gaas houdt insecten tegen, vouwt in een cassette",
+              "Licht- en privacyregeling",
+              "Wisselt per maat en keuze",
+              "Balkondeur, vaak geopend raam"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Drie vragen lossen bijna elke vergelijking op. Eerst de vorm van het glas. In een rechthoekig raam werkt bijna elk systeem. Bij driehoekige, hellende of smalle kozijnen wint <u>productie op maat</u>. Dan uw prioriteit. Volledige verduistering, warmte-isolatie, uitzicht of decor wijzen elk naar een andere concurrent. Ten slotte de duur. In een huurwoning wilt u liever niet boren. Hier geven montage zonder boren en klikopties de doorslag. Wie deze drie vragen vóór de keuze beantwoordt, wint tijd. Noteer uw antwoorden, en de shortlist krimpt snel.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wanneer u geen plissé moet kiezen"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Een eerlijke vergelijking noemt ook de gevallen die een concurrent wint. Plissé is niet voor elk raam de beste keuze. Het probleem zit in de mismatch, niet in het product. In vier situaties past een ander systeem beter. De link aan het einde van elk punt opent de volledige analyse van dat duo. Daar vindt u de criteriatabel, de pluslijst en de beslissingskaarten. Lees de pagina <u>één keer</u> voordat u bestelt. Die twee minuten kunnen een verkeerde bestelling voorkomen. Prijs, isolatie en montage worden regel voor regel vergeleken. U bouwt op feiten, niet op een gevoel.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ul><li>Telt alleen de laagste prijs? Dan is een rolgordijn bij standaardmaat goedkoper. (<a href=\"/nl/plissegordijn-vs-rolgordijn/\">rolgordijn</a>)</li><li>Wilt u de beste warmte-isolatie? Dan wint de honingraatstructuur van gewoon plissé. (<a href=\"/nl/plissegordijn-vs-honingraat-plisse/\">honingraat-plissé</a>)</li><li>Veranda of buitengevel? Dan hebt u een windbestendig zip- of screensysteem nodig. (<a href=\"/nl/plissegordijn-vs-zip-plisse/\">zip-plissé</a>, <a href=\"/nl/plissegordijn-vs-screen-plisse/\">screen-plissé</a>)</li><li>Zeer brede glaspartijen? Dan zijn verticale of paneelsystemen goedkoper en praktischer. (<a href=\"/nl/plissegordijn-vs-verticaal-plisse/\">verticaal plissé</a>, <a href=\"/nl/plissegordijn-vs-paneel-plisse/\">paneel-plissé</a>)</li></ul>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Volgende stap"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Na het vergelijken komt het product aan de beurt. Een foto ziet er op het scherm goed uit. Structuur en lichtdoorlating van een stof beoordeelt u echter in de hand. Daarom volgen drie stappen, zodat u nooit ongezien koopt. Doorloop ze op volgorde. Elke stap wacht op de vorige. Eerst ziet u de opties, dan voelt u de stof. Tot slot wordt het raam opgemeten. Een stalen laat de stof zien in het licht van uw eigen kamer. Een opmeetafspraak legt de echte maat van het glas vast. Deze volgorde haalt het giswerk uit een bestelling.</p>"
+        },
+        {
+          "type": "paragraph",
+          "text": "<ol><li>Bekijk de <a href=\"/nl/catalogus/\">catalogus</a>.</li><li>Vraag <a href=\"/nl/stofstalen/\">stofstalen</a> aan.</li><li>Boek een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Veelgestelde vragen"
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "question": "Wat is het belangrijkste verschil tussen een plisségordijn en een zebragordijn?",
+              "answer": "<p>Een zebragordijn regelt het licht met zijn gestreepte dubbele laag; een plisségordijn vouwt op, wordt op maat gemaakt en werkt op speciale, smalle of hellende ramen. De uitgebreide vergelijking staat op de betreffende pagina.</p>"
+            },
+            {
+              "question": "Welk gordijnsysteem is het voordeligst?",
+              "answer": "<p>Een standaard rolgordijn heeft meestal de laagste instapprijs; een plisségordijn zit in het middensegment, maar biedt extra waarde zoals productie op maat en montage zonder boren.</p>"
+            },
+            {
+              "question": "Welk gordijn is beter voor warmte-isolatie?",
+              "answer": "<p>Een honingraatplissé isoleert het best dankzij de cellenstructuur. Ook een plisségordijn isoleert goed met verduisterende stoffen en honingraatstoffen en wordt in een breder maatbereik gemaakt.</p>"
+            },
+            {
+              "question": "Kunnen beide gordijnen samen worden gebruikt?",
+              "answer": "<p>Ja; stores of gordijnen worden vaak met een plisségordijn gecombineerd. De store zorgt overdag voor privacy en het gordijn voor een decoratieve omlijsting, terwijl het plisségordijn de lichtregeling en verduistering voor zijn rekening neemt.</p>"
+            },
+            {
+              "question": "Met welke vergelijking moet ik beginnen?",
+              "answer": "<p>Kijk eerst naar de kolom &#039;Beste situatie&#039; in de matrix: kies het alternatief dat bij uw situatie past en bestudeer daarna de criteriatabel en de beslissingskaarten op de detailpagina.</p>"
+            }
+          ]
+        }
       ]
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Drie assen bepalen een vergelijking: <strong>Welke vorm heeft uw raam?</strong> Op standaard rechthoekige ruiten werkt vrijwel elk systeem; bij driehoekige, hellende of smalle kozijnen valt het plisségordijn op door de productie op maat. <strong>Wat is uw prioriteit?</strong> Volledige verduistering, warmte-isolatie, uitzicht naar buiten of decoratie bepalen welk alternatief het beste past. <strong>Blijvend of tijdelijk?</strong> Montage zonder boren en klemopties zijn doorslaggevend in huurwoningen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Veelgestelde vragen"
-    },
-    {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Wat is het belangrijkste verschil tussen een plisségordijn en een zebragordijn?",
-       "answer": "<p>Een zebragordijn regelt het licht met zijn gestreepte dubbele laag; een plisségordijn vouwt op, wordt op maat gemaakt en werkt op speciale, smalle of hellende ramen. De uitgebreide vergelijking staat op de betreffende pagina.</p>"
-      },
-      {
-       "question": "Welk gordijnsysteem is het voordeligst?",
-       "answer": "<p>Een standaard rolgordijn heeft meestal de laagste instapprijs; een plisségordijn zit in het middensegment, maar biedt extra waarde zoals productie op maat en montage zonder boren.</p>"
-      },
-      {
-       "question": "Welk gordijn is beter voor warmte-isolatie?",
-       "answer": "<p>Een honingraatplissé isoleert het best dankzij de cellenstructuur. Ook een plisségordijn isoleert goed met verduisterende stoffen en honingraatstoffen en wordt in een breder maatbereik gemaakt.</p>"
-      },
-      {
-       "question": "Kunnen beide gordijnen samen worden gebruikt?",
-       "answer": "<p>Ja; stores of gordijnen worden vaak met een plisségordijn gecombineerd. De store zorgt overdag voor privacy en het gordijn voor een decoratieve omlijsting, terwijl het plisségordijn de lichtregeling en verduistering voor zijn rekening neemt.</p>"
-      },
-      {
-       "question": "Met welke vergelijking moet ik beginnen?",
-       "answer": "<p>Kijk eerst naar de kolom 'Beste situatie' in de matrix: kies het alternatief dat bij uw situatie past en bestudeer daarna de criteriatabel en de beslissingskaarten op de detailpagina.</p>"
-      }
-     ]
     }
-   ]
   }
- }
 }

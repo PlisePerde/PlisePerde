@@ -4,550 +4,850 @@
         "tr": {
             "title": "Kancalı Plise Perde",
             "slug": "kancali-plise-perde",
-            "summary": "Kancalı montaj, perdeyi delik açmadan ve yapıştırmadan pencere kanadının üst profiline asar. Kiracılar ve açılır kanatlı pencereler için uygundur.",
-            "meta_title": "Kancalı Plise Perde Montajı: Aletsiz ve İzsiz",
-            "meta_description": "Kancalı Plise Perde delik açmadan, yapıştırmadan pencere kanadına asılır. Uygun pencereler, kurulum adımları ve dikkat edilecek noktaları rehberde bulun.",
+            "summary": "Kancalı tipte ray, yaylı kancalarla cam balkon ya da açılır pencere kanadının profiline asılır. Uygun profiller, takma sırası ve sökme bu sayfada.",
+            "meta_title": "Kancalı Plise Perde: Profil, Adımlar ve Hatalar",
+            "meta_description": "Kancalı Plise Perde: kancanın oturduğu profiller, cam balkon ve açılır pencerede takma adımları, sık hatalar, çözümleri ve delik açmadan sökme.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Kancalı Montaj Nedir?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Kancalı montajda perde rayına özel askı kancaları takılır ve bu kancalar açılır pencere kanadının üst profiline asılır. Ne matkap ne yapıştırıcı gerekir; perde kanadın üzerinde durur.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bu tip, <strong>açılır kanatlı</strong> pencereler için düşünülmüştür. Perde yalnızca kanat genişliğinde üretilir; bu nedenle duvarın tamamını kaplayan bir perde arayanlar için uygun değildir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Perde yalnızca kanadın üstüne asıldığı için doğrama olduğu gibi korunur. Taşındığınızda ya da mevsim değiştiğinde perdeyi söküp başka bir kanada kolayca takabilirsiniz; bu da kiralık evlerde ve geçici düzenlerde rahatlık sağlar.</p>"
+                    "text": "<p>Kancalı plise perdede ray, yaylı kancalarla bir cam balkonun ya da açılır pencerenin açılan bölümüne asılır. <strong>Delik de bant da gerekmez.</strong> Perde kanada bağlı olduğundan, kanat açılırken onunla birlikte gider. Kanca, profilin üstüne ve altına tutunur; bu yüzden biçim belirleyicidir. Düz bir yüzey ister, ayrıca o yüzeyi taşıyacak kalınlık şarttır. Sabit camda asılacak yer olmadığı için bu tip uygulanamaz. Aşağıda uygun çıtalar, takma sırası ve sökme anlatılır. Kiracılar bu yola sıcak bakar; evi teslim ederken iz kalmaması büyük rahatlıktır.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Ne Zaman Tercih Edilir?"
+                    "text": "Kanca Hangi Profile Oturur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kancanın tutunacağı yer düz olmalı ve kancayı taşıyacak genişlikte durmalı. Üstü yuvarlak, çok ince ya da eğimli çıtada kanca oturmayabilir. Sipariş öncesinde kesite bakmak bu nedenle değerlidir. Cam balkon takımları çoğunlukla uygundur; ısıcamlı cam balkonda bazı firmalar vida yerine bu tipi önerir. Açılır PVC pencerede açılan bölüm perdeyi taşır. Perde yalnızca o bölümün boyunca üretilir, duvarı baştan başa kaplayan açıklık için düşünülmez. Hafif ve orta ölçüdeki perdeler bu yolun asıl alanıdır. Üreticinin kancası profilinize uymuyorsa ayrı bir model istenebilir.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Pencere",
+                        "Durum",
+                        "Not"
+                    ],
+                    "rows": [
+                        [
+                            "Cam balkon kanadı",
+                            "Uygun",
+                            "Kanat üstünde düz profil olmalı"
+                        ],
+                        [
+                            "Açılır PVC pencere",
+                            "Uygun",
+                            "Profil yeterince geniş olmalı"
+                        ],
+                        [
+                            "Hareketsiz cam",
+                            "Uygun değil",
+                            "Asılacak kanat bulunmaz"
+                        ],
+                        [
+                            "Yuvarlak, ince ya da eğimli profil",
+                            "Zayıf",
+                            "Kesiti üreticiye gösterin"
+                        ],
+                        [
+                            "Çok geniş ve ağır perde",
+                            "Sınırlı",
+                            "Vida ya da braket daha güvenlidir"
+                        ]
+                    ],
+                    "caption": "Pencere türüne göre uygunluk"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başlamadan Önce Hazırlanacaklar"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Doğramada delik ya da yapışkan izi istemeyen kiracılar ve geçici kullanım",
-                        "Açılır kanatlı PVC pencereler ve cam balkon kanatları",
-                        "Mutfak ve banyo gibi sık havalandırılan odalar",
-                        "Mevsime göre perdeyi takıp çıkarmak isteyenler",
-                        "Taşınırken perdesini yanında götürmek isteyenler"
+                        "Perdeyle gelen yaylı kancalar; gerekirse alt gerdirme parçası.",
+                        "Profil genişliğini ölçmek için metre.",
+                        "Profil yüzeyini silmek için kuru bez.",
+                        "Geniş perdede perdeyi kaldırırken yardım edecek ikinci bir kişi."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Perde kanatla birlikte hareket ettiği için pencereyi açtığınızda yerinde kalır; havalandırmak için perdeyi kaldırmanız gerekmez.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Kancalı Perde Nasıl Takılır?"
+                    "text": "Kancalı Plise Perde Nasıl Takılır?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Pencere kanadının üst profilinde kancanın oturacağı düz bir yüzey olup olmadığını kontrol edin.",
-                        "Askı kancalarını perdenin üst rayındaki kanallara, iki uca simetrik gelecek şekilde yerleştirin.",
-                        "Perdeyi kancalarıyla birlikte kanadın üst profiline asın ve hafifçe bastırarak oturmasını sağlayın.",
-                        "Kumaşın düzgün durduğunu, kanadın rahatça açılıp kapandığını görün; gerekirse kancaları kaydırarak dengeyi ayarlayın."
+                        "Kanat profilinde kancanın oturacağı düz yüzeyi kontrol edin.",
+                        "Kancaları rayın iki ucuna simetrik gelecek biçimde yerleştirin.",
+                        "Perdeyi kancalarıyla birlikte kanadın üst profiline asın.",
+                        "Hafifçe bastırıp kancaların yerine oturduğunu yoklayın.",
+                        "Alt rayı serbest bırakın ya da gerdirme parçasıyla sabitleyin.",
+                        "Kanadı açıp kapatın; perdenin kanatla birlikte gittiğini doğrulayın."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Çalışma, bu tipin asıl sınavıdır. Perde kanatla birlikte döndüğünden, açılırken kumaşın duvara ya da çerçeveye sürtmemesi şarttır. Kol ile perde arasında <em>en az bir santim</em> boşluk bırakmak çoğu zaman yeter. Perdenin ağırlığı menteşeyi zorlayabilir; çok geniş bir perdeyi bu yolla asmak doğru olmaz. Kanca yerinde ama perde yana kayıyorsa, kancaların rayda <u>eşit aralıkta</u> durup durmadığına bakın. Sorun çoğunlukla oradadır. Perde kenarı ile kol arasındaki boşluk bir cetvelle ölçülebilir. Takmadan önce kanadı birkaç kez açıp kapatarak mekanizmanın serbest çalıştığını doğrulayın.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Dikkat Edilecekler"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Pencere ve Profil Uyumu"
+                    "text": "Yaygın Hatalar ve Çözümleri"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Kancalı montaj sabit camlarda uygulanamaz. Kanat profilinin üstü yuvarlak, çok ince ya da eğimliyse kanca oturmayabilir; sipariş öncesinde profili kontrol edin.</p>"
+                    "text": "<p>Kanca oturmuyorsa önce kesite bakın. Yuvarlak ya da dar bir üst kenar, tutunacağı yeri yok eder. Perde yana kayıyorsa kancalar rayda eşit aralıkta değildir. Açılırken sürtünme varsa perde, kolun hizasına fazla yakındır. Tablo üç belirtiyi nedeni ve çözümüyle eşler. Kanca tipi değiştirilirse ölçüler yeniden kontrol edilmelidir. Hiçbirinde matkap ya da yeni malzeme gerekmez; çözümler çoğunlukla kancaları kaydırmaktan ibarettir. Sorun sürerse siparişte seçilen kancanın profilinize uyup uymadığını sorun. Her denemeden sonra perdeyi indirip kancaların yerini yeniden kontrol edin.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Montaj Tipini Seçmek"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Montaj tipi sipariş sırasında belirtilir. Kararsızsanız hizmet bölgelerinde keşif randevusu ya da iletişim kanalları size yardımcı olur.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Belirti",
+                        "Olası neden",
+                        "Çözüm"
+                    ],
+                    "rows": [
+                        [
+                            "Kanca profile oturmuyor",
+                            "Üst kenar yuvarlak ya da dar",
+                            "Kesiti üreticiye gösterip uyumlu kanca isteyin"
+                        ],
+                        [
+                            "Perde yana kayıyor",
+                            "Kancalar rayda asimetrik",
+                            "Kancaları iki uçtan eşit uzaklığa getirin"
+                        ],
+                        [
+                            "Kanat açılırken sürtünüyor",
+                            "Perde ile pencere kolu arası dar",
+                            "Perdeyi biraz öne alın ya da kancaları kaydırın"
+                        ],
+                        [
+                            "Perde sallanıyor",
+                            "Alt ray serbest",
+                            "Gerdirme parçası ekleyin"
+                        ]
+                    ],
+                    "caption": "Belirti, neden ve çözüm"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Kancalı Perdeyi Çıkarmak"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Kancalı montaj pencere kanadına zarar verir mi?",
-                            "answer": "<p>Hayır. Kancalar yalnızca kanat profilinin üstüne asılır; delme, yapıştırma ya da sıkıştırma yapılmaz. Perdeyi söktüğünüzde kanatta iz kalmaz.</p>"
-                        },
-                        {
-                            "question": "Her pencere kanadına uyar mı?",
-                            "answer": "<p>Açılır kanatlı pencerelerin çoğuna uyar. Üst profili yuvarlak, çok ince veya eğimli doğramalarda kanca oturmayabilir; bu yüzden siparişten önce profili kontrol etmenizi öneririz.</p>"
-                        },
-                        {
-                            "question": "Pencere açılırken perde düşer mi?",
-                            "answer": "<p>Hayır. Perde kanada asılı olduğundan pencereyle birlikte hareket eder ve yerinde kalır.</p>"
-                        },
-                        {
-                            "question": "Sabit camlara kancalı perde takılabilir mi?",
-                            "answer": "<p>Hayır, kancalı montaj yalnızca açılır kanatlar içindir. Sabit camlar için yapışkanlı, vidalı veya braketli montaj tiplerine bakabilirsiniz.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Sökmek, takmanın tersidir ve alet istemez. Perdeyi iki elinizle tutup kancaları kaldırın; çerçevede delik ya da bant izi kalmaz. Çıtanın üstünde toz birikmiş olabilir, kuru bezle silin. Mevsim değişince perdeyi başka bir kanada asmak da mümkündür, yeter ki ölçüler tutsun. Taşınırken perdeyi ve kancaları birlikte saklayın; kancalar küçüktür, kolay kaybolur. Kiracılar için bu tip, kolay sökülmesiyle öne çıkar. İndirirken perdeyi tek köşesinden çekmeyin; dengeli tutmak kancayı korur. Kancaları bir poşette perdeye iliştirmek yeniden kurulumu kolaylaştırır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Usta Çağırmalı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pencere çok yüksekteyse perdeyi asmak için ikinci bir kişi şarttır. Perdenin geniş ya da ağır olması da aynı sonucu doğurur. Çıtanın kancaya uyup uymadığından emin değilseniz <a href=\"/montaj/\">montaj hizmeti</a> ekibine danışın. Hizmet bölgesi dışındaysanız çıtanın yakın fotoğrafı yeterli ipucu verir. Kanca tutmuyorsa <a href=\"/yapiskanli-plise-perde/\">yapışkanlı</a> ya da <a href=\"/vidali-plise-perde/\">vidalı</a> tip devreye girer. Sabit camda ise <a href=\"/braketli-plise-perde/\">braketli</a> tip tek yoldur. Kararı çıtayı görmeden vermeyin. Bir fotoğraf, yanlış siparişi önler. Yanlış seçim, hem zaman hem emek kaybettirir. Çıta kesitinin yan fotoğrafı, uygun tipi hızla gösterir.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Kancalı plise perde her pencere kanadına uyar mı?",
+                    "answer": "Açılır kanatlı pencerelerin çoğuna uyar. Üstü yuvarlak, çok ince ya da eğimli profilde kanca oturmayabilir. Sipariş öncesinde çıta kesitini kontrol edin."
+                },
+                {
+                    "question": "Sabit cama kancalı perde takılır mı?",
+                    "answer": "Hayır. Asılacak kanat bulunmaz. Sabit cam için yapışkanlı, vidalı ya da braketli tip uygundur."
+                },
+                {
+                    "question": "Pencere açılırken kancalı perde yerinde kalır mı?",
+                    "answer": "Perde kanada asılı olduğundan kanatla birlikte hareket eder. Perde ile pencere kolu arasında en az bir santim boşluk bırakın."
+                },
+                {
+                    "question": "Kancalı tip ile yapışkanlı tip arasındaki fark nedir?",
+                    "answer": "Kanca asılır, bant yapışır. Kanca delik de iz de bırakmadan çıkar; bant sökülürken bazen iz kalır. Kanca yalnız açılır kanatta çalışır."
                 }
             ]
         },
         "en": {
             "title": "Hook Pleated Blind",
             "slug": "hook-pleated-blind",
-            "summary": "Hook installation hangs the blind from the top profile of the window sash, with no drilling or adhesive. Good for renters and opening sashes.",
-            "meta_title": "Hook Pleated Blind Installation: No Tools, No Marks",
-            "meta_description": "Hook Pleated Blind installation hangs the blind from the window sash without drilling or adhesive. See suitable windows, steps and what to watch out for.",
+            "summary": "In the hook type, the headrail hangs by spring hooks on the profile of a balcony or opening window sash. This page covers suitable profiles, installation order and removal.",
+            "meta_title": "Hook Pleated Blind: Profile, Steps and Mistakes",
+            "meta_description": "Hook Pleated Blind: profiles the hook suits, steps for glazed balconies and opening windows, common mistakes, fixes and removal without drilling.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What Is Hook Installation?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>In hook installation, special hanging hooks are fitted to the blind rail, and these hooks hang from the top profile of an opening window sash. You need neither a drill nor adhesive; the blind rests on the sash.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>This type is designed for windows with an <strong>opening sash</strong>. The blind is made only to the width of the sash, so it is not suitable for anyone looking for a blind that covers the entire wall.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Because the blind hangs only from the top of the sash, the frame is left exactly as it is. When you move or the seasons change, you can easily take the blind down and fit it to another sash, which is convenient in rentals and temporary setups.</p>"
+                    "text": "<p>On a hook pleated blind, the headrail hangs by spring hooks on the opening part of a glazed balcony or an opening window. <strong>No hole and no tape is needed.</strong> Because the blind is tied to the sash, it moves with the sash when it opens. The hook grips the top and bottom of the profile, so shape is decisive. It needs a flat surface, and that surface must be thick enough to carry it. On fixed glass there is nothing to hang from, so this type cannot be used. Below, suitable beads, installation order and removal are explained. Tenants favor this route; leaving no marks at handover is a great relief.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "When Is It Preferred?"
+                    "text": "Which Profile Will the Hook Sit On?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The spot where the hook grips must be flat and wide enough to carry it. On a bead with a rounded, very thin or sloped top, the hook may not sit. Checking the section before ordering is therefore worthwhile. Glazed balcony systems are mostly suitable; on double-glazed balconies, some companies recommend this type instead of screws. On an opening PVC window, the opening part carries the blind. The blind is made only for the length of that part, not for an opening that covers a wall from end to end. Light and medium-sized blinds are the real field of this method. If the manufacturer's hook does not fit your profile, a different model can be requested.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Window",
+                        "Status",
+                        "Note"
+                    ],
+                    "rows": [
+                        [
+                            "Glazed balcony sash",
+                            "Suitable",
+                            "There must be a flat profile on top of the sash"
+                        ],
+                        [
+                            "Opening PVC window",
+                            "Suitable",
+                            "The profile must be wide enough"
+                        ],
+                        [
+                            "Fixed glass",
+                            "Not suitable",
+                            "There is no sash to hang from"
+                        ],
+                        [
+                            "Round, thin or sloped profile",
+                            "Weak",
+                            "Show the section to the manufacturer"
+                        ],
+                        [
+                            "Very wide and heavy blind",
+                            "Limited",
+                            "Screws or brackets are safer"
+                        ]
+                    ],
+                    "caption": "Suitability by window type"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Prepare Before You Start"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Renters and temporary use, when you want no holes or adhesive marks on the frame",
-                        "PVC windows with opening sashes and glass balcony sashes",
-                        "Frequently ventilated rooms such as kitchens and bathrooms",
-                        "For those who want to put the blind up and take it down with the seasons",
-                        "For those who want to take their blind with them when they move"
+                        "The spring hooks supplied with the blind; if needed, the bottom tension part.",
+                        "A tape measure to measure the profile width.",
+                        "A dry cloth to wipe the profile surface.",
+                        "For a wide blind, a second person to help lift it."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Because the blind moves with the sash, it stays in place when you open the window; you do not need to lift the blind to ventilate.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Is a Hook Blind Installed?"
+                    "text": "How to Install a Hook Pleated Blind"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Check whether the top profile of the window sash has a flat surface where the hook can sit.",
-                        "Place the hanging hooks in the channels of the blind's top rail, positioned symmetrically toward the two ends.",
-                        "Hang the blind with its hooks on the top profile of the sash and press gently so it seats.",
-                        "Check that the fabric hangs evenly and that the sash opens and closes easily; slide the hooks to adjust the balance if needed."
+                        "Check the flat surface on the sash profile where the hook will sit.",
+                        "Place the hooks so they sit symmetrically at both ends of the headrail.",
+                        "Hang the blind with its hooks on the top profile of the sash.",
+                        "Press lightly and check that the hooks have seated.",
+                        "Leave the bottom rail free or fix it with the tension part.",
+                        "Open and close the sash; confirm that the blind moves with the sash."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Operation is the real test of this type. Because the blind swings with the sash, the fabric must not rub against the wall or the frame as it opens. Leaving <em>at least 1 cm</em> between the handle and the blind is usually enough. The weight of the blind can strain the hinge; hanging a very wide blind this way would be wrong. If the hook is in place but the blind slides sideways, check whether the hooks are <u>evenly spaced</u> on the headrail. The problem is usually there. The gap between the blind edge and the handle can be measured with a ruler. Before installing, open and close the sash a few times to confirm the mechanism runs freely.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "What to Watch Out For"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Window and Profile Compatibility"
+                    "text": "Common Mistakes and Fixes"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Hook installation cannot be used on fixed glass. If the top of the sash profile is rounded, very thin or slanted, the hook may not seat; check the profile before you order.</p>"
+                    "text": "<p>If the hook does not sit, check the section first. A rounded or narrow top edge removes the place to grip. If the blind slides sideways, the hooks are not evenly spaced on the headrail. If there is friction on opening, the blind is too close to the handle. The table matches three symptoms with cause and fix. If the hook type is changed, the dimensions must be checked again. None of these needs a drill or new material; the fixes are mostly a matter of sliding the hooks. If the problem persists, ask whether the hook chosen in the order suits your profile. After each attempt, take the blind down and recheck the hook positions.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Choosing the Installation Type"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>You specify the installation type when you order. If you are unsure, a survey appointment in our service areas or our contact channels can help you.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Likely cause",
+                        "Fix"
+                    ],
+                    "rows": [
+                        [
+                            "Hook does not sit on the profile",
+                            "Top edge is round or narrow",
+                            "Show the section to the manufacturer and ask for a compatible hook"
+                        ],
+                        [
+                            "Blind slides sideways",
+                            "Hooks are asymmetric on the headrail",
+                            "Bring the hooks to equal distance from both ends"
+                        ],
+                        [
+                            "Sash rubs when opening",
+                            "Gap between blind and window handle is narrow",
+                            "Move the blind slightly forward or slide the hooks"
+                        ],
+                        [
+                            "Blind swings",
+                            "Bottom rail is free",
+                            "Add a tension part"
+                        ]
+                    ],
+                    "caption": "Symptom, cause and fix"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "Removing a Hook Blind"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Does hook installation damage the window sash?",
-                            "answer": "<p>No. The hooks only hang on top of the sash profile; there is no drilling, sticking or clamping. When you remove the blind, no marks are left on the sash.</p>"
-                        },
-                        {
-                            "question": "Does it fit every window sash?",
-                            "answer": "<p>It fits most windows with opening sashes. On frames with a rounded, very thin or slanted top profile, the hook may not seat, so we recommend checking the profile before you order.</p>"
-                        },
-                        {
-                            "question": "Will the blind fall when the window is opened?",
-                            "answer": "<p>No. Because the blind hangs from the sash, it moves with the window and stays in place.</p>"
-                        },
-                        {
-                            "question": "Can a hook blind be fitted to fixed glass?",
-                            "answer": "<p>No, hook installation is only for opening sashes. For fixed glass, you can look at the adhesive, screwed or bracket installation types.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Removal is the reverse of installation and needs no tools. Hold the blind with both hands and lift the hooks off; no hole or tape mark remains on the frame. Dust may have gathered on top of the bead; wipe it with a dry cloth. When the season changes, you can also hang the blind on another sash, as long as the dimensions match. When moving, store the blind and the hooks together; hooks are small and easily lost. For tenants, this type stands out for its easy removal. When taking it down, do not pull the blind by one corner; holding it balanced protects the hook. Attaching the hooks to the blind in a bag makes reinstallation easier.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When to Call a Fitter"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>If the window is very high, a second person is a must for hanging the blind. A wide or heavy blind leads to the same conclusion. If you are unsure whether the bead suits the hook, consult the <a href=\"/en/free-installation/\">installation service</a> team. If you are outside the service area, a close-up photo of the bead gives enough clues. If the hook does not hold, the <a href=\"/en/adhesive-pleated-blind/\">adhesive</a> or <a href=\"/en/screwed-pleated-blind/\">screwed</a> type comes in. On fixed glass, the <a href=\"/en/bracket-pleated-blind/\">bracket</a> type is the only way. Do not decide without seeing the bead. One photo prevents a wrong order. A wrong choice costs both time and effort. A side photo of the bead section quickly shows the suitable type.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Does a hook pleated blind fit every window sash?",
+                    "answer": "It fits most windows with opening sashes. On a profile with a rounded, very thin or sloped top, the hook may not sit. Check the bead section before ordering."
+                },
+                {
+                    "question": "Can a hook blind be fitted to fixed glass?",
+                    "answer": "No. There is no sash to hang from. For fixed glass, the adhesive, screwed or bracket type is suitable."
+                },
+                {
+                    "question": "Does a hook blind stay in place when the window opens?",
+                    "answer": "Because the blind hangs on the sash, it moves with the sash. Leave at least 1 cm between the blind and the window handle."
+                },
+                {
+                    "question": "What is the difference between the hook and adhesive types?",
+                    "answer": "The hook hangs; the tape sticks. The hook comes off leaving no hole and no mark; tape sometimes leaves marks when removed. The hook works only on an opening sash."
                 }
             ]
         },
         "de": {
             "title": "Plissee mit Haken",
             "slug": "plissee-mit-haken",
-            "summary": "Bei der Montage mit Haken wird das Plissee ohne Bohren und Kleben am oberen Profil des Fensterflügels eingehängt. Sie eignet sich für Mieter und zu öffnende Fenster.",
-            "meta_title": "Plissee mit Haken: Montage ohne Werkzeug",
-            "meta_description": "Plissee mit Haken wird ohne Bohren und Kleben am Fensterflügel eingehängt. Geeignete Fenster, Schritte für die Montage und wichtige Hinweise.",
+            "summary": "Beim Typ mit Haken wird die Schiene mit Federhaken in das Profil eines Glasbalkon- oder Fensterflügels eingehängt. Geeignete Profile, Montagereihenfolge und Abbau stehen hier.",
+            "meta_title": "Plissee mit Haken: Profil, Schritte und Fehler",
+            "meta_description": "Plissee mit Haken: Profile, in die der Haken greift, Montage am Glasbalkon und am Fensterflügel, häufige Fehler, Lösungen und Abbau ohne Bohren.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Was ist die Montage mit Haken?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bei der Montage mit Haken werden spezielle Aufhängehaken an der Schiene des Plissees angebracht und am oberen Profil des zu öffnenden Fensterflügels eingehängt. Weder Bohrer noch Kleber sind nötig; das Plissee hängt am Flügel.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Diese Art ist für Fenster mit <strong>zu öffnendem Flügel</strong> gedacht. Das Plissee wird nur in der Breite des Flügels gefertigt; deshalb eignet es sich nicht für alle, die ein Plissee über die gesamte Wandbreite suchen.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Da das Plissee nur oben am Flügel eingehängt wird, bleibt der Rahmen unversehrt. Bei einem Umzug oder einem Wechsel der Jahreszeit können Sie das Plissee abnehmen und problemlos an einem anderen Flügel anbringen; das ist in Mietwohnungen und bei vorübergehenden Lösungen bequem.</p>"
+                    "text": "<p>Beim Plissee mit Haken wird die Schiene mit Federhaken am öffnenden Teil eines Glasbalkons oder Fensters eingehängt. <strong>Weder Bohrloch noch Klebeband sind nötig.</strong> Da das Plissee am Flügel hängt, bewegt es sich beim Öffnen mit. Der Haken greift oben und unten ins Profil; deshalb ist die Form entscheidend. Er braucht eine ebene Fläche, und das Profil muss stark genug sein, um sie zu tragen. An feststehendem Glas gibt es nichts zum Einhängen, daher ist dieser Typ dort nicht anwendbar. Unten folgen geeignete Leisten, Montagereihenfolge und Abbau. Mieter schätzen diesen Weg; bei der Übergabe bleibt keine Spur, das ist eine große Erleichterung.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wann wird sie gewählt?"
+                    "text": "In welches Profil greift der Haken?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Stelle, an der der Haken greift, muss eben und breit genug für ihn sein. An Leisten mit runder Oberseite, sehr dünnen oder schrägen Leisten sitzt der Haken womöglich nicht. Deshalb lohnt sich vor der Bestellung ein Blick auf den Querschnitt. Glasbalkonsysteme passen meist; bei Isolierglas-Glasbalkonen empfehlen manche Firmen diesen Typ statt Schrauben. Bei einem öffnenden PVC-Fenster trägt der Flügel das Plissee. Das Plissee wird nur für die Länge dieses Teils gefertigt; für Öffnungen, die die Wand ganz bedecken, ist es nicht gedacht. Leichte und mittlere Plissees sind das eigentliche Feld dieses Wegs. Passt der Haken des Herstellers nicht zu Ihrem Profil, lässt sich ein anderes Modell anfragen.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Fenster",
+                        "Eignung",
+                        "Hinweis"
+                    ],
+                    "rows": [
+                        [
+                            "Glasbalkonflügel",
+                            "Geeignet",
+                            "Auf dem Flügel muss ein ebenes Profil liegen"
+                        ],
+                        [
+                            "Öffnendes PVC-Fenster",
+                            "Geeignet",
+                            "Das Profil muss breit genug sein"
+                        ],
+                        [
+                            "Feststehendes Glas",
+                            "Nicht geeignet",
+                            "Es gibt keinen Flügel zum Einhängen"
+                        ],
+                        [
+                            "Rundes, dünnes oder schräges Profil",
+                            "Schwach",
+                            "Zeigen Sie dem Hersteller den Querschnitt"
+                        ],
+                        [
+                            "Sehr breites und schweres Plissee",
+                            "Eingeschränkt",
+                            "Schrauben oder Winkel sind sicherer"
+                        ]
+                    ],
+                    "caption": "Eignung nach Fensterart"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Das sollten Sie vorbereiten"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Mieter und vorübergehende Nutzung, wenn weder Bohrlöcher noch Klebespuren im Rahmen gewünscht sind",
-                        "PVC-Fenster mit zu öffnendem Flügel und Flügel von Glasbalkonen",
-                        "Häufig gelüftete Räume wie Küche und Bad",
-                        "Wenn das Plissee je nach Jahreszeit an- und abgebracht werden soll",
-                        "Wenn Sie das Plissee beim Umzug mitnehmen möchten"
+                        "Die mitgelieferten Federhaken; bei Bedarf das untere Spannteil.",
+                        "Maßband, um die Profilbreite zu messen.",
+                        "Trockenes Tuch, um die Profilfläche abzuwischen.",
+                        "Bei breitem Plissee eine zweite Person, die beim Anheben hilft."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Da sich das Plissee mit dem Flügel bewegt, bleibt es beim Öffnen des Fensters an seinem Platz; zum Lüften müssen Sie das Plissee nicht abnehmen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "So hängen Sie das Plissee mit Haken ein"
+                    "text": "So montieren Sie ein Plissee mit Haken"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Prüfen Sie, ob das obere Profil des Fensterflügels eine ebene Fläche hat, auf der der Haken aufliegen kann.",
-                        "Setzen Sie die Aufhängehaken symmetrisch zu beiden Enden in die Kanäle der oberen Schiene des Plissees ein.",
-                        "Hängen Sie das Plissee mit den Haken am oberen Profil des Flügels ein und drücken Sie leicht, bis es richtig sitzt.",
-                        "Prüfen Sie, ob der Stoff gerade hängt und der Flügel sich leicht öffnen und schließen lässt; bei Bedarf gleichen Sie das Gewicht aus, indem Sie die Haken verschieben."
+                        "Prüfen Sie am Flügelprofil die ebene Fläche, auf der der Haken sitzen soll.",
+                        "Setzen Sie die Haken symmetrisch an die beiden Enden der Schiene.",
+                        "Hängen Sie das Plissee samt Haken in das obere Profil des Flügels ein.",
+                        "Drücken Sie leicht an und prüfen Sie, ob die Haken eingerastet sind.",
+                        "Lassen Sie die untere Schiene frei oder fixieren Sie sie mit dem Spannteil.",
+                        "Öffnen und schließen Sie den Flügel; prüfen Sie, ob das Plissee mit dem Flügel mitgeht."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der Betrieb ist die eigentliche Prüfung dieses Typs. Weil das Plissee mit dem Flügel mitschwenkt, darf der Stoff beim Öffnen nicht an Wand oder Rahmen streifen. Zwischen Griff und Plissee genügt meist <em>mindestens 1 cm</em> Abstand. Das Gewicht kann das Scharnier belasten; ein sehr breites Plissee auf diese Weise aufzuhängen ist nicht richtig. Sitzt der Haken, doch das Plissee rutscht zur Seite, prüfen Sie, ob die Haken auf der Schiene <u>gleichmäßig verteilt</u> sind. Dort liegt meist das Problem. Der Abstand zwischen Plisseekante und Griff lässt sich mit einem Lineal messen. Öffnen und schließen Sie den Flügel vor dem Einhängen mehrmals und prüfen Sie, dass der Mechanismus frei läuft.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Was zu beachten ist"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Passende Fenster und Profile"
+                    "text": "Häufige Fehler und Lösungen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Die Montage mit Haken ist an Festverglasungen nicht möglich. Ist das Flügelprofil oben abgerundet, sehr schmal oder geneigt, sitzt der Haken möglicherweise nicht; prüfen Sie das Profil vor der Bestellung.</p>"
+                    "text": "<p>Sitzt der Haken nicht, prüfen Sie zuerst den Querschnitt. Eine runde oder schmale Oberkante nimmt ihm den Halt. Rutscht das Plissee zur Seite, sind die Haken auf der Schiene nicht gleichmäßig verteilt. Schleift es beim Öffnen, sitzt das Plissee zu nah am Griff. Die Tabelle ordnet drei Symptome ihrer Ursache und Lösung zu. Wird der Haken-Typ gewechselt, müssen die Maße neu geprüft werden. In keinem Fall braucht es Bohrmaschine oder neues Material; meist genügt es, die Haken zu verschieben. Besteht das Problem weiter, fragen Sie, ob der bestellte Haken zu Ihrem Profil passt. Nehmen Sie das Plissee nach jedem Versuch ab und prüfen Sie die Hakenposition neu.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Montageart auswählen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die Montageart wird bei der Bestellung angegeben. Wenn Sie unsicher sind, helfen Ihnen ein Besichtigungstermin in den Servicegebieten oder unsere Kontaktkanäle.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Mögliche Ursache",
+                        "Lösung"
+                    ],
+                    "rows": [
+                        [
+                            "Der Haken sitzt nicht im Profil",
+                            "Die Oberkante ist rund oder schmal",
+                            "Querschnitt dem Hersteller zeigen und einen passenden Haken anfragen"
+                        ],
+                        [
+                            "Das Plissee rutscht zur Seite",
+                            "Die Haken sitzen unsymmetrisch auf der Schiene",
+                            "Haken von beiden Enden gleich weit setzen"
+                        ],
+                        [
+                            "Der Flügel schleift beim Öffnen",
+                            "Zwischen Plissee und Fenstergriff ist es zu eng",
+                            "Das Plissee etwas nach vorn nehmen oder die Haken verschieben"
+                        ],
+                        [
+                            "Das Plissee schwingt",
+                            "Die untere Schiene ist frei",
+                            "Spannteil ergänzen"
+                        ]
+                    ],
+                    "caption": "Symptom, Ursache und Lösung"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Plissee mit Haken abnehmen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Beschädigt die Montage mit Haken den Fensterflügel?",
-                            "answer": "<p>Nein. Die Haken werden nur oben am Flügelprofil eingehängt; es wird weder gebohrt noch geklebt oder geklemmt. Wenn Sie das Plissee abnehmen, bleibt am Flügel keine Spur.</p>"
-                        },
-                        {
-                            "question": "Passt sie an jeden Fensterflügel?",
-                            "answer": "<p>Sie passt an die meisten Fenster mit zu öffnendem Flügel. Bei Rahmen mit oben abgerundetem, sehr schmalem oder geneigtem Profil sitzt der Haken möglicherweise nicht; deshalb empfehlen wir, das Profil vor der Bestellung zu prüfen.</p>"
-                        },
-                        {
-                            "question": "Fällt das Plissee herunter, wenn das Fenster geöffnet wird?",
-                            "answer": "<p>Nein. Da das Plissee am Flügel hängt, bewegt es sich mit dem Fenster und bleibt an seinem Platz.</p>"
-                        },
-                        {
-                            "question": "Kann man ein Plissee mit Haken an Festverglasungen anbringen?",
-                            "answer": "<p>Nein, die Montage mit Haken ist nur für zu öffnende Flügel gedacht. Für Festverglasungen sehen Sie sich die Montage mit Klebeband, mit Schrauben oder mit Winkeln an.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Der Abbau ist die Umkehrung der Montage und braucht kein Werkzeug. Halten Sie das Plissee mit beiden Händen und heben Sie die Haken aus; am Rahmen bleiben weder Loch noch Klebespur. Auf der Leiste kann sich Staub sammeln, wischen Sie ihn mit einem trockenen Tuch ab. Zum Wechsel der Jahreszeit lässt sich das Plissee auch an einen anderen Flügel hängen, sofern die Maße passen. Bewahren Sie beim Umzug Plissee und Haken zusammen auf; Haken sind klein und gehen leicht verloren. Für Mieter zeichnet sich dieser Typ durch leichtes Abnehmen aus. Ziehen Sie beim Abnehmen nicht an einer Ecke; ausgewogenes Halten schont die Haken. Die Haken in einem Beutel am Plissee zu befestigen erleichtert den Wiederaufbau.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann eine Fachkraft sinnvoll ist"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Liegt das Fenster sehr hoch, braucht es zum Einhängen eine zweite Person. Ein breites oder schweres Plissee führt zum selben Ergebnis. Sind Sie nicht sicher, ob die Leiste zum Haken passt, fragen Sie das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a>. Außerhalb des Servicegebiets reicht ein Nahfoto der Leiste als Hinweis. Hält der Haken nicht, kommt der Typ <a href=\"/de/plissee-mit-klebeband/\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-schrauben/\">mit Schrauben</a> infrage. An feststehendem Glas ist der Typ <a href=\"/de/plissee-mit-winkel/\">mit Winkel</a> der einzige Weg. Entscheiden Sie nicht, ohne die Leiste gesehen zu haben. Ein Foto verhindert eine falsche Bestellung. Eine falsche Wahl kostet Zeit und Mühe. Ein seitliches Foto des Leistenquerschnitts zeigt rasch den passenden Typ.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Passt ein Plissee mit Haken an jeden Fensterflügel?",
+                    "answer": "Es passt an die meisten öffnenden Fenster. An Profilen mit runder Oberseite, sehr dünnen oder schrägen Profilen sitzt der Haken womöglich nicht. Prüfen Sie vor der Bestellung den Leistenquerschnitt."
+                },
+                {
+                    "question": "Lässt sich ein Plissee mit Haken an feststehendes Glas montieren?",
+                    "answer": "Nein. Es gibt keinen Flügel zum Einhängen. Für feststehendes Glas passen die Typen mit Klebeband, Schrauben oder Winkel."
+                },
+                {
+                    "question": "Bleibt das Plissee mit Haken beim Öffnen des Fensters an Ort und Stelle?",
+                    "answer": "Da das Plissee am Flügel hängt, bewegt es sich mit ihm. Lassen Sie zwischen Plissee und Fenstergriff mindestens 1 cm Abstand."
+                },
+                {
+                    "question": "Worin unterscheiden sich Haken und Klebeband?",
+                    "answer": "Der Haken wird eingehängt, das Band geklebt. Der Haken lässt sich ohne Loch und ohne Spur entfernen; beim Abziehen von Band bleiben manchmal Spuren. Der Haken funktioniert nur an öffnenden Flügeln."
                 }
             ]
         },
         "nl": {
             "title": "Plisségordijn met haken",
             "slug": "plissegordijn-met-haken",
-            "summary": "Bij montage met haken hangt het gordijn zonder boren of plakken aan het bovenprofiel van de raamvleugel. Geschikt voor huurders en openslaande ramen.",
-            "meta_title": "Plisségordijn met haken: zonder gereedschap en sporen",
-            "meta_description": "Plisségordijn met haken hangt zonder boren of plakken aan de raamvleugel. Lees welke ramen geschikt zijn, welke stappen u volgt en waar u op let.",
+            "summary": "Bij het type met haken hangt het profiel met veerhaken aan het profiel van een glazen balkon of draaiende raamvleugel. Geschikte profielen, volgorde en verwijderen.",
+            "meta_title": "Plisségordijn met haken: profiel, stappen en fouten",
+            "meta_description": "Plisségordijn met haken: profielen waarop de haak past, montage bij glazen balkon en draairaam, veelgemaakte fouten en verwijderen zonder boren.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wat is montage met haken?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bij montage met haken worden speciale ophanghaken in de gordijnrail geplaatst en aan het bovenprofiel van de openslaande raamvleugel gehangen. Er is geen boor en geen lijm nodig; het gordijn hangt aan de vleugel.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Dit type is bedoeld voor ramen met een <strong>openslaande vleugel</strong>. Het gordijn wordt alleen op de breedte van de vleugel gemaakt en is daarom niet geschikt voor wie een gordijn over de volledige muur zoekt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Doordat het gordijn alleen aan de bovenkant van de vleugel hangt, blijft het kozijn ongeschonden. Bij een verhuizing of een wisseling van seizoen kunt u het gordijn eenvoudig verwijderen en aan een andere vleugel hangen; dat is handig in huurwoningen en bij tijdelijke opstellingen.</p>"
+                    "text": "<p>Bij een plisségordijn met haken hangt het profiel met veerhaken aan het draaiende deel van een glazen balkon of draairaam. <strong>Boren of tape is niet nodig.</strong> Omdat het gordijn aan de vleugel hangt, beweegt het mee wanneer de vleugel opengaat. De haak grijpt boven en onder het profiel; daarom is de vorm bepalend. Hij vraagt een vlak oppervlak met genoeg dikte om de haak te dragen. Bij vast glas is er niets om aan op te hangen, dus dit type is daar niet toepasbaar. Hieronder staan geschikte glaslatten, de montagevolgorde en het verwijderen. Huurders zien deze weg graag; bij de oplevering geen sporen is een grote opluchting.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wanneer kiest u dit type?"
+                    "text": "Op welk profiel past de haak?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De plek waar de haak grijpt, moet vlak zijn en breed genoeg om de haak te dragen. Op een ronde, zeer smalle of schuin aflopende lat blijft de haak mogelijk niet zitten. Daarom is het zinvol vóór de bestelling naar de doorsnede te kijken. Systemen van glazen balkons zijn meestal geschikt; bij een glazen balkon met dubbel glas raden sommige fabrikanten dit type aan in plaats van schroeven. Bij een draaiend pvc-raam draagt het openslaande deel het gordijn. Het gordijn wordt alleen over de lengte van dat deel gemaakt en is niet bedoeld voor een opening die de muur van begin tot eind beslaat. Lichte en middelzware gordijnen zijn het eigenlijke terrein van deze methode. Past de haak van de fabrikant niet op uw profiel, dan kan een ander model worden gevraagd.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Raam",
+                        "Situatie",
+                        "Opmerking"
+                    ],
+                    "rows": [
+                        [
+                            "Vleugel van een glazen balkon",
+                            "Geschikt",
+                            "Op de vleugel moet een vlak profiel zitten"
+                        ],
+                        [
+                            "Draaiend pvc-raam",
+                            "Geschikt",
+                            "Het profiel moet breed genoeg zijn"
+                        ],
+                        [
+                            "Vast glas",
+                            "Niet geschikt",
+                            "Er is geen vleugel om aan op te hangen"
+                        ],
+                        [
+                            "Rond, smal of schuin profiel",
+                            "Zwak",
+                            "Laat de doorsnede aan de fabrikant zien"
+                        ],
+                        [
+                            "Zeer breed en zwaar gordijn",
+                            "Beperkt",
+                            "Schroeven of beugels zijn veiliger"
+                        ]
+                    ],
+                    "caption": "Geschiktheid per raamtype"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat u vooraf klaarlegt"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Huurders en tijdelijk gebruik, wanneer u geen gaten of lijmsporen in het kozijn wilt",
-                        "Openslaande pvc-ramen en glazen balkonvleugels",
-                        "Vaak geventileerde ruimtes zoals keuken en badkamer",
-                        "Wie het gordijn per seizoen wil ophangen en weghalen",
-                        "Wie het gordijn bij een verhuizing mee wil nemen"
+                        "De veerhaken uit de verpakking en zo nodig een spanonderdeel voor onderaan.",
+                        "Een meetlint om de breedte van het profiel te meten.",
+                        "Een droge doek om het profieloppervlak schoon te vegen.",
+                        "Bij een breed gordijn een tweede persoon die helpt bij het optillen."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Omdat het gordijn met de vleugel meebeweegt, blijft het op zijn plaats als u het raam opent; u hoeft het gordijn niet op te tillen om te ventileren.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Zo hangt u een gordijn met haken op"
+                    "text": "Een plisségordijn met haken monteren"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Controleer of het bovenprofiel van de raamvleugel een vlak oppervlak heeft waarop de haak kan rusten.",
-                        "Plaats de ophanghaken in de kanalen van de bovenrail, symmetrisch ten opzichte van beide uiteinden.",
-                        "Hang het gordijn met de haken aan het bovenprofiel van de vleugel en druk lichtjes aan, zodat het goed zit.",
-                        "Controleer of de stof recht hangt en de vleugel soepel opent en sluit; schuif zo nodig de haken om de balans bij te stellen."
+                        "Controleer op het vleugelprofiel het vlakke oppervlak waarop de haak komt.",
+                        "Plaats de haken symmetrisch aan beide uiteinden van het profiel.",
+                        "Hang het gordijn met de haken aan het bovenprofiel van de vleugel.",
+                        "Druk licht aan en voel of de haken goed vastzitten.",
+                        "Laat het onderprofiel vrij of zet het vast met het spanonderdeel.",
+                        "Open en sluit de vleugel en controleer dat het gordijn met de vleugel meebeweegt."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De werking is de echte proef voor dit type. Omdat het gordijn met de vleugel meedraait, mag de stof bij het openen niet langs de muur of het kozijn schuren. Een ruimte van <em>minimaal 1 cm</em> tussen de raamgreep en het gordijn is meestal genoeg. Het gewicht van het gordijn kan het scharnier belasten; een zeer breed gordijn op deze manier ophangen is niet verstandig. Zit de haak goed maar schuift het gordijn opzij, kijk dan of de haken <u>op gelijke afstand</u> op het profiel zitten. Daar ligt het probleem meestal. De ruimte tussen gordijnrand en greep meet u met een liniaal. Open en sluit de vleugel vóór het ophangen enkele keren om te controleren dat het mechanisme vrij loopt.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Waar u op moet letten"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Geschiktheid van raam en profiel"
+                    "text": "Veelgemaakte fouten en oplossingen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Montage met haken is niet mogelijk bij vaste ramen. Is de bovenkant van het vleugelprofiel rond, erg smal of schuin, dan zit de haak mogelijk niet goed; controleer het profiel vóór het bestellen.</p>"
+                    "text": "<p>Blijft de haak niet zitten, kijk dan eerst naar de doorsnede. Een ronde of smalle bovenrand biedt geen houvast. Schuift het gordijn opzij, dan staan de haken niet op gelijke afstand op het profiel. Is er schuring bij het openen, dan zit het gordijn te dicht bij de greep. De tabel koppelt drie klachten aan oorzaak en oplossing. Wordt het type haak gewijzigd, dan moeten de maten opnieuw worden gecontroleerd. Voor geen van de gevallen is een boormachine of nieuw materiaal nodig; de oplossing is meestal het verschuiven van de haken. Houdt het probleem aan, vraag dan of de bij de bestelling gekozen haak bij uw profiel past. Haal het gordijn na elke poging naar beneden en controleer de plek van de haken opnieuw.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Het montagetype kiezen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het montagetype geeft u aan tijdens het bestellen. Bent u er niet zeker van, dan helpen een afspraak voor opmeten in de servicegebieden of onze contactkanalen u verder.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Klacht",
+                        "Mogelijke oorzaak",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "De haak blijft niet op het profiel zitten",
+                            "De bovenrand is rond of smal",
+                            "Laat de doorsnede aan de fabrikant zien en vraag een passende haak"
+                        ],
+                        [
+                            "Het gordijn schuift opzij",
+                            "De haken zitten asymmetrisch op het profiel",
+                            "Breng de haken op gelijke afstand van beide uiteinden"
+                        ],
+                        [
+                            "De vleugel schuurt bij het openen",
+                            "De ruimte tussen gordijn en raamgreep is krap",
+                            "Zet het gordijn iets naar voren of verschuif de haken"
+                        ],
+                        [
+                            "Het gordijn zwaait",
+                            "Het onderprofiel is vrij",
+                            "Voeg een spanonderdeel toe"
+                        ]
+                    ],
+                    "caption": "Klacht, oorzaak en oplossing"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Het gordijn met haken verwijderen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Beschadigt montage met haken de raamvleugel?",
-                            "answer": "<p>Nee. De haken hangen alleen aan de bovenkant van het vleugelprofiel; er wordt niet geboord, geplakt of geklemd. Na het verwijderen van het gordijn blijft er geen spoor op de vleugel achter.</p>"
-                        },
-                        {
-                            "question": "Past het op elke raamvleugel?",
-                            "answer": "<p>Het past op de meeste openslaande ramen. Bij kozijnen met een ronde, erg smalle of schuine bovenkant zit de haak mogelijk niet goed; daarom raden wij u aan het profiel vóór het bestellen te controleren.</p>"
-                        },
-                        {
-                            "question": "Valt het gordijn naar beneden als het raam opengaat?",
-                            "answer": "<p>Nee. Het gordijn hangt aan de vleugel, beweegt met het raam mee en blijft op zijn plaats.</p>"
-                        },
-                        {
-                            "question": "Kan ik een gordijn met haken aan een vast raam hangen?",
-                            "answer": "<p>Nee, montage met haken is alleen voor openslaande vleugels. Voor vaste ramen kunt u kijken naar montage met tape, schroeven of beugels.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Verwijderen is het omgekeerde van monteren en vraagt geen gereedschap. Pak het gordijn met beide handen vast en til de haken los; er blijven geen gaten of tapesporen in het kozijn achter. Er kan stof op de lat liggen; veeg het af met een droge doek. Als de seizoenen wisselen, kunt u het gordijn ook aan een andere vleugel hangen, als de maten kloppen. Bewaar bij een verhuizing het gordijn en de haken samen; haken zijn klein en raken snel kwijt. Voor huurders valt dit type op door het gemak van verwijderen. Trek het gordijn bij het afnemen niet aan één hoek; houd het in balans om de haak te sparen. Hang de haken in een zakje aan het gordijn; dat versnelt de volgende montage.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer schakelt u een vakman in?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zit het raam erg hoog, dan is een tweede persoon nodig om het gordijn op te hangen. Hetzelfde geldt voor een breed of zwaar gordijn. Weet u niet zeker of de lat bij de haak past, vraag dan advies aan het team van de <a href=\"/nl/gratis-montage/\">montageservice</a>. Woont u buiten het servicegebied, dan geeft een close-upfoto van de lat genoeg aanwijzingen. Houdt de haak niet, dan komt het type <a href=\"/nl/plissegordijn-met-tape/\">met tape</a> of <a href=\"/nl/plissegordijn-met-schroeven/\">met schroeven</a> in beeld. Bij vast glas is het type <a href=\"/nl/plissegordijn-met-beugels/\">met beugels</a> de enige weg. Beslis niet zonder de lat te hebben gezien. Een foto voorkomt een verkeerde bestelling. Een verkeerde keuze kost zowel tijd als moeite. Een zijaanzicht van de doorsnede van de lat toont snel het passende type.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Past een plisségordijn met haken op elke raamvleugel?",
+                    "answer": "Het past op de meeste ramen met een draaiende vleugel. Op een ronde, zeer smalle of schuine rand blijft de haak mogelijk niet zitten. Controleer vóór de bestelling de doorsnede van de lat."
+                },
+                {
+                    "question": "Kan een gordijn met haken op vast glas worden gehangen?",
+                    "answer": "Nee. Er is geen vleugel om aan op te hangen. Voor vast glas zijn de types met tape, schroeven of beugels geschikt."
+                },
+                {
+                    "question": "Blijft het gordijn met haken op zijn plek als het raam opengaat?",
+                    "answer": "Omdat het gordijn aan de vleugel hangt, beweegt het met de vleugel mee. Laat minimaal 1 cm ruimte tussen het gordijn en de raamgreep."
+                },
+                {
+                    "question": "Wat is het verschil tussen het type met haken en het type met tape?",
+                    "answer": "Een haak hangt, tape plakt. De haak komt zonder gat of spoor los; bij tape blijft soms een spoor achter. De haak werkt alleen op een draaiende vleugel."
                 }
             ]
         },
         "fr": {
             "title": "Store plissé à crochets",
             "slug": "store-plisse-a-crochets",
-            "summary": "Le montage à crochets suspend le store au profilé supérieur de l’ouvrant, sans percer ni coller. Il convient aux locataires et aux fenêtres ouvrantes.",
-            "meta_title": "Store plissé à crochets : sans outils ni traces",
-            "meta_description": "Store plissé à crochets : il se suspend à l’ouvrant sans percer ni coller. Fenêtres adaptées, étapes de pose et points d’attention à respecter.",
+            "summary": "Dans le type à crochets, le rail s'accroche par des crochets à ressort au profilé de l'ouvrant d'un balcon vitré ou d'une fenêtre. Profilés adaptés, ordre de pose et dépose sont détaillés ici.",
+            "meta_title": "Store plissé à crochets : profil, étapes et erreurs",
+            "meta_description": "Store plissé à crochets : profilés adaptés au crochet, étapes de pose sur balcon vitré et fenêtre ouvrante, erreurs fréquentes, solutions, dépose sans trou",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Qu’est-ce que le montage à crochets ?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Avec le montage à crochets, des crochets de suspension spéciaux se fixent sur le rail du store et s’accrochent au profilé supérieur de l’ouvrant de la fenêtre. Il ne faut ni perceuse ni colle : le store repose sur l’ouvrant.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Ce type est conçu pour les fenêtres à <strong>ouvrant mobile</strong>. Le store n’étant fabriqué qu’à la largeur de l’ouvrant, il ne convient pas à qui cherche un store couvrant tout le mur.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le store n’étant suspendu qu’à l’ouvrant, le dormant reste intact. En cas de déménagement ou de changement de saison, vous pouvez facilement le déposer et le poser sur un autre ouvrant, ce qui est pratique dans un logement loué et pour les installations temporaires.</p>"
+                    "text": "<p>Sur un store plissé à crochets, le rail s'accroche par des crochets à ressort à la partie ouvrante d'un balcon vitré ou d'une fenêtre. <strong>Ni trou ni ruban adhésif ne sont nécessaires.</strong> Le store tient à l'ouvrant ; il suit donc son mouvement à l'ouverture. Le crochet s'appuie sur le haut et le bas du profilé ; la forme est donc déterminante. Il demande une surface plate et une épaisseur suffisante pour la porter. Sur un vitrage fixe, il n'y a rien où accrocher ; ce type est donc inapplicable. Vous trouverez ci-dessous les parcloses adaptées, l'ordre de pose et la dépose. Les locataires apprécient cette voie : rendre le logement sans trace est un grand soulagement.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Quand le choisir ?"
+                    "text": "Sur quel profilé le crochet se pose-t-il ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>L'endroit où le crochet s'accroche doit être plat et assez large pour le porter. Sur une parclose arrondie, très fine ou inclinée, le crochet peut ne pas tenir. Regarder la section avant la commande est donc utile. Les ensembles de balcon vitré conviennent le plus souvent ; sur un balcon à double vitrage, certains fabricants recommandent ce type plutôt que la vis. Sur une fenêtre PVC ouvrante, la partie ouvrante porte le store. Le store n'est fabriqué que pour la longueur de cette partie ; il n'est pas prévu pour une ouverture couvrant tout le mur. Les stores légers et moyens sont le domaine propre de cette voie. Si le crochet du fabricant ne convient pas à votre profilé, un autre modèle peut être demandé.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Fenêtre",
+                        "État",
+                        "Remarque"
+                    ],
+                    "rows": [
+                        [
+                            "Ouvrant de balcon vitré",
+                            "Adapté",
+                            "Le profilé de l'ouvrant doit être plat"
+                        ],
+                        [
+                            "Fenêtre PVC ouvrante",
+                            "Adapté",
+                            "Le profilé doit être assez large"
+                        ],
+                        [
+                            "Vitrage fixe",
+                            "Inadapté",
+                            "Il n'y a pas d'ouvrant où accrocher"
+                        ],
+                        [
+                            "Profilé rond, fin ou incliné",
+                            "Médiocre",
+                            "Montrez la section au fabricant"
+                        ],
+                        [
+                            "Store très large et lourd",
+                            "Limité",
+                            "La vis ou la console est plus sûre"
+                        ]
+                    ],
+                    "caption": "Adéquation selon le type de fenêtre"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "À préparer avant de commencer"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Pour les locataires et les usages temporaires qui ne veulent ni trou ni trace d’adhésif sur le dormant",
-                        "Pour les fenêtres ouvrantes en PVC et les ouvrants de balcon vitré",
-                        "Pour les pièces souvent aérées comme la cuisine et la salle de bains",
-                        "Pour ceux qui veulent poser et retirer le store selon la saison",
-                        "Pour ceux qui veulent emporter leur store en déménageant"
+                        "Les crochets à ressort fournis avec le store, et la pièce de tension basse si nécessaire.",
+                        "Un mètre pour mesurer la largeur du profilé.",
+                        "Un chiffon sec pour essuyer la surface du profilé.",
+                        "Pour un store large, une seconde personne pour aider à le soulever."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le store suivant le mouvement de l’ouvrant, il reste en place quand vous ouvrez la fenêtre : inutile de le relever pour aérer.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment poser un store à crochets ?"
+                    "text": "Comment poser un store plissé à crochets ?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Vérifiez que le profilé supérieur de l’ouvrant présente une surface plane où le crochet pourra s’appuyer.",
-                        "Placez les crochets de suspension dans les canaux du rail supérieur du store, de façon symétrique par rapport aux deux extrémités.",
-                        "Accrochez le store avec ses crochets au profilé supérieur de l’ouvrant et appuyez doucement pour qu’il se cale.",
-                        "Vérifiez que le tissu tombe bien et que l’ouvrant s’ouvre et se ferme sans gêne, puis faites glisser les crochets pour régler l’équilibre si nécessaire."
+                        "Contrôlez la surface plate du profilé de l'ouvrant où le crochet se posera.",
+                        "Placez les crochets de façon symétrique aux deux extrémités du rail.",
+                        "Accrochez le store avec ses crochets au profilé supérieur de l'ouvrant.",
+                        "Appuyez légèrement et vérifiez que les crochets sont bien en place.",
+                        "Laissez le rail bas libre ou fixez-le avec la pièce de tension.",
+                        "Ouvrez et fermez l'ouvrant ; vérifiez que le store suit l'ouvrant."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le fonctionnement est l'épreuve décisive de ce type. Le store pivotant avec l'ouvrant, le tissu ne doit pas frotter contre le mur ou le cadre à l'ouverture. Laisser <em>au moins 1 cm</em> entre la poignée et le store suffit souvent. Le poids du store peut solliciter la charnière ; accrocher ainsi un store très large serait une erreur. Si le crochet reste en place mais que le store glisse sur le côté, vérifiez que les crochets sont <u>à intervalles égaux</u> sur le rail. Le problème vient le plus souvent de là. Le jeu entre le bord du store et la poignée se mesure avec une règle. Avant la pose, ouvrez et fermez l'ouvrant plusieurs fois pour confirmer que le mécanisme tourne librement.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Points d’attention"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Compatibilité de la fenêtre et du profilé"
+                    "text": "Erreurs fréquentes et solutions"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le montage à crochets ne s’applique pas aux vitrages fixes. Si le dessus du profilé de l’ouvrant est arrondi, très fin ou incliné, le crochet peut ne pas se caler : vérifiez le profilé avant de commander.</p>"
+                    "text": "<p>Si le crochet ne se pose pas, regardez d'abord la section. Un bord supérieur arrondi ou étroit supprime l'appui. Si le store glisse sur le côté, les crochets ne sont pas à intervalles égaux sur le rail. S'il frotte à l'ouverture, il est trop proche de la poignée. Le tableau associe trois symptômes à leur cause et à leur solution. Si le type de crochet change, il faut contrôler de nouveau les cotes. Aucun cas ne demande de perceuse ni de matériel neuf ; la solution consiste le plus souvent à déplacer les crochets. Si le problème persiste, demandez si le crochet choisi à la commande convient à votre profilé. Après chaque essai, descendez le store et revérifiez la position des crochets.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Choisir le type de montage"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le type de montage s’indique lors de la commande. Si vous hésitez, le rendez-vous de visite dans nos zones de service ou nos moyens de contact vous aident.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptôme",
+                        "Cause probable",
+                        "Solution"
+                    ],
+                    "rows": [
+                        [
+                            "Le crochet ne se pose pas sur le profilé",
+                            "Bord supérieur arrondi ou étroit",
+                            "Montrez la section au fabricant et demandez un crochet compatible"
+                        ],
+                        [
+                            "Le store glisse sur le côté",
+                            "Crochets asymétriques sur le rail",
+                            "Placez les crochets à égale distance des deux extrémités"
+                        ],
+                        [
+                            "L'ouvrant frotte à l'ouverture",
+                            "Espace étroit entre le store et la poignée",
+                            "Avancez un peu le store ou déplacez les crochets"
+                        ],
+                        [
+                            "Le store balance",
+                            "Rail bas libre",
+                            "Ajoutez la pièce de tension"
+                        ]
+                    ],
+                    "caption": "Symptôme, cause et solution"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Retirer un store à crochets"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Le montage à crochets abîme-t-il l’ouvrant de la fenêtre ?",
-                            "answer": "<p>Non. Les crochets sont seulement suspendus au dessus du profilé de l’ouvrant, sans perçage, collage ni serrage. Une fois le store déposé, l’ouvrant ne garde aucune trace.</p>"
-                        },
-                        {
-                            "question": "Convient-il à tous les ouvrants ?",
-                            "answer": "<p>Il convient à la plupart des fenêtres ouvrantes. Sur les dormants dont le profilé supérieur est arrondi, très fin ou incliné, le crochet peut ne pas se caler : nous vous recommandons donc de vérifier le profilé avant de commander.</p>"
-                        },
-                        {
-                            "question": "Le store tombe-t-il quand on ouvre la fenêtre ?",
-                            "answer": "<p>Non. Le store étant suspendu à l’ouvrant, il suit le mouvement de la fenêtre et reste en place.</p>"
-                        },
-                        {
-                            "question": "Peut-on poser un store à crochets sur un vitrage fixe ?",
-                            "answer": "<p>Non, le montage à crochets est réservé aux ouvrants. Pour les vitrages fixes, vous pouvez regarder les montages adhésif, vissé ou à consoles.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>La dépose suit l'ordre inverse de la pose et n'exige aucun outil. Tenez le store à deux mains et soulevez les crochets ; le cadre ne garde ni trou ni trace de ruban. De la poussière peut s'être accumulée sur la parclose ; essuyez-la avec un chiffon sec. Au changement de saison, on peut aussi accrocher le store à un autre ouvrant, pourvu que les cotes concordent. Lors d'un déménagement, rangez ensemble le store et les crochets ; les crochets sont petits et se perdent facilement. Pour les locataires, ce type se distingue par sa dépose facile. En descendant le store, ne le tirez pas par un seul angle ; le tenir en équilibre protège le crochet. Fixer les crochets au store dans un sachet facilite la repose.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand faire appel à un professionnel ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Si la fenêtre est très haute, une seconde personne est nécessaire pour accrocher le store. Un store large ou lourd produit le même effet. Si vous doutez que la parclose convienne au crochet, consultez l'équipe de <a href=\"/fr/pose-gratuite/\">pose gratuite</a>. Hors de la zone de service, une photo rapprochée de la parclose donne assez d'indications. Si le crochet ne tient pas, le type <a href=\"/fr/store-plisse-adhesif/\">adhésif</a> ou <a href=\"/fr/store-plisse-visse/\">vissé</a> prend le relais. Sur un vitrage fixe, le type <a href=\"/fr/store-plisse-a-consoles/\">à consoles</a> est la seule voie. Ne décidez pas sans avoir vu la parclose. Une photo évite une commande erronée. Un mauvais choix fait perdre du temps et de l'effort. Une photo latérale de la section de parclose indique vite le type adapté.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Un store plissé à crochets convient-il à tous les ouvrants de fenêtre ?",
+                    "answer": "Il convient à la plupart des fenêtres à ouvrant. Sur un profilé arrondi, très fin ou incliné, le crochet peut ne pas se poser. Contrôlez la section de la parclose avant la commande."
+                },
+                {
+                    "question": "Peut-on poser un store à crochets sur un vitrage fixe ?",
+                    "answer": "Non. Il n'y a pas d'ouvrant où accrocher. Pour un vitrage fixe, le type adhésif, vissé ou à consoles convient."
+                },
+                {
+                    "question": "Le store à crochets reste-t-il en place quand la fenêtre s'ouvre ?",
+                    "answer": "Le store étant accroché à l'ouvrant, il bouge avec lui. Laissez au moins 1 cm entre le store et la poignée de la fenêtre."
+                },
+                {
+                    "question": "Quelle différence entre le type à crochets et le type adhésif ?",
+                    "answer": "Le crochet s'accroche, le ruban colle. Le crochet se retire sans trou ni trace ; le ruban laisse parfois des traces à la dépose. Le crochet ne fonctionne que sur un ouvrant."
                 }
             ]
         }

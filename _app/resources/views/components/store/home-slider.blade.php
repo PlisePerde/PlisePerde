@@ -48,9 +48,9 @@
                         @else
                             <picture>
                                 @if ($slide['mobile'] !== null)
-                                    <source media="(max-width: 47.999rem)" srcset="{{ $slide['mobile']->srcset }}" sizes="100vw" width="{{ $slide['mobile']->width }}" height="{{ $slide['mobile']->height }}">
+                                    <source media="(max-width: 47.999rem)" srcset="{{ $slide['mobile']->url }}" width="{{ $slide['mobile']->width }}" height="{{ $slide['mobile']->height }}">
                                 @endif
-                                <img src="{{ $slide['image']->url }}" srcset="{{ $slide['image']->srcset }}" sizes="100vw" alt="{{ $slide['alt'] }}" width="{{ $slide['image']->width }}" height="{{ $slide['image']->height }}" @if ($index === 0) fetchpriority="high" @else loading="lazy" @endif decoding="async" class="absolute inset-0 size-full object-cover">
+                                <img src="{{ $slide['image']->url }}" alt="{{ $slide['alt'] }}" width="{{ $slide['image']->width }}" height="{{ $slide['image']->height }}" @if ($index === 0) fetchpriority="high" @else loading="lazy" @endif decoding="async" class="absolute inset-0 size-full object-cover">
                             </picture>
                         @endif
                     </div>

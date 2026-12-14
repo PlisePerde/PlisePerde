@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('privacy_request.form.title')" :description="__('privacy_request.form.intro')" />
+    <x-store.page-header :title="__('privacy_request.form.title')" :description="__('privacy_request.form.intro')" />
 
     <section class="container-page section-space">
         <livewire:store.privacy-request-form />

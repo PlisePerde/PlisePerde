@@ -8,11 +8,12 @@ use App\Data\Pricing\PriceBreakdown;
 use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Slug;
+use App\Services\Catalog\CategoryAncestors;
 use App\Services\Pricing\StartingPrice;
+use App\Services\Routing\ContentUrl;
 use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\RelatedLinks;
 use App\Services\Seo\SeoMetaResolver;
-use App\Services\Store\CategoryHeaderFacts;
 use App\Services\Store\ProductText;
 use App\Settings\AppearanceSettings;
 use App\Settings\GeneralSettings;
@@ -32,10 +33,10 @@ final readonly class CategoryMirror
         private StartingPrice $prices,
         private ProductMirror $productMirror,
         private ProductText $text,
-        private CategoryHeaderFacts $headerFacts,
         private RelatedLinks $related,
         private RichTextMarkdown $markdown,
         private GeneralSettings $general,
+        private ContentUrl $urls,
     ) {}
 
     /**
@@ -74,12 +75,29 @@ final readonly class CategoryMirror
             'name' => (string) $category->translated('name', $locale),
             'description' => $this->text->plain($category->translated('description', $locale)),
             'canonical' => $canonical,
-            'facts' => $this->headerFacts->chips($category, $products->count(), $locale),
+            'trail' => $this->trail($category, $locale),
+            'facts' => [],
             'products' => $listed,
             'body' => $this->markdown->convert($category->translated('lower_text', $locale), $this->general->site_url),
             'others' => array_values(array_filter(array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $linkTo($link['slug'], true)], $this->related->categories($locale)), static fn (array $link): bool => $link['url'] !== $canonical && $link['name'] !== (string) $category->translated('name', $locale))),
             'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($category), $locale)),
             'contextual' => $contextual,
         ]);
+    }
+
+    /**
+     * The path above the category title: the home page, the parent categories, the category.
+     */
+    private function trail(Category $category, string $locale): string
+    {
+        $steps = ['['.$this->general->brand_name.']('.$this->urls->absolute('', $locale).')'];
+
+        foreach (app(CategoryAncestors::class)->of($category, $locale) as $parent) {
+            $steps[] = '['.$parent['name'].']('.$parent['url'].')';
+        }
+
+        $steps[] = (string) $category->translated('name', $locale);
+
+        return implode(' › ', $steps);
     }
 }

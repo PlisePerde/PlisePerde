@@ -1,0 +1,121 @@
+{
+    "hub": {
+        "tr": [
+            "b2a03062f70528b6b92e2ea48044029e32564bdd"
+        ],
+        "en": [
+            "11e61c7764f9ee1eb1c142ffcb8f83eec13c43b7"
+        ],
+        "de": [
+            "47a1aaa1c282521b089a4c3b9b27bbdc3f8a6cee"
+        ],
+        "nl": [
+            "9f201ee02229975f727d9f8ae155e60ad3904941"
+        ],
+        "fr": [
+            "b22ab1a3a23d725fdb543617b4b99c6d933faf5d"
+        ]
+    },
+    "screw": {
+        "tr": [
+            "225889fde6d93c9fde68f6ffbe6436946403c69c"
+        ],
+        "en": [
+            "c3971009cd401789d09c908d99180a02314b3d51"
+        ],
+        "de": [
+            "cd813faf7af1fe77358b8dbd6a10cc309c08edf7"
+        ],
+        "nl": [
+            "4229a20d304dd37df64268f19b86ce51f4bf87fc"
+        ],
+        "fr": [
+            "3e9ccc2733ce8d8189553d72bf0c5912b1b8e0ea"
+        ]
+    },
+    "adhesive": {
+        "tr": [
+            "75c01918f995deedf309591273184bbabe6b8d92"
+        ],
+        "en": [
+            "d03c267d4dcc95dcfbe745642f12fe1ee6195dec"
+        ],
+        "de": [
+            "6aedbbf9df9ff646aa1a07c038135f13d185f969"
+        ],
+        "nl": [
+            "f8e8971b6ff03d99946421c554c25795d29ffa77"
+        ],
+        "fr": [
+            "20aa5506a44cb2d1fcdc74fe39905f185f840684"
+        ]
+    },
+    "hook": {
+        "tr": [
+            "0dfbc27cc9f682d9626441df36d4d52836cbfc53"
+        ],
+        "en": [
+            "22b0d43168b38a5d75c16e4ae43c5f8011467100"
+        ],
+        "de": [
+            "194e1472b41aaf0a64ff19f3a91ed7858e6230be"
+        ],
+        "nl": [
+            "e2fb4a4c36f142d765dd83c923d9481b71aa3fed"
+        ],
+        "fr": [
+            "030844c614b572c50cd12bfc4394a5548684dc4f"
+        ]
+    },
+    "portray": {
+        "tr": [
+            "99b7d14ee114cce0eeefef9ce4074350d5c79457"
+        ],
+        "en": [
+            "64bdbd1b0ba11661b2128c7b52ad3d426e4c69f0"
+        ],
+        "de": [
+            "7fed58c5b47554e77aeeb2ed1e4cc284353aa7ce"
+        ],
+        "nl": [
+            "ae5423621643648e41a21118065666b6ac5298a4"
+        ],
+        "fr": [
+            "840ce1069434115d700cca4185ea9eae0f613704"
+        ]
+    },
+    "bracket": {
+        "tr": [
+            "2b1f167b5f83f20be6652b94de9389a8271f95f3"
+        ],
+        "en": [
+            "1c7ca4dbd2e9d7797a00c851771f0aa29dd062a4"
+        ],
+        "de": [
+            "c33a370e2b62725600f3df92d0dcd6982fb272f6"
+        ],
+        "nl": [
+            "d7ecda292bb994d1a493e994a6ecb00eb773521f"
+        ],
+        "fr": [
+            "5e1bd01bc48ab899584463d301d34db72902e89d"
+        ]
+    },
+    "motor": {
+        "tr": [
+            "d48720bf0f9024f89aba6984e805d9b8eb319f6b"
+        ],
+        "en": [
+            "d8f0deadb00e759b664994b300ec8e552698106c"
+        ],
+        "de": [
+            "37ca51ef9938675c9567308d65cb031012fb9c48"
+        ],
+        "nl": [
+            "5fb1357e53e95cb2ec3474f704d9ac48f0b46a50"
+        ],
+        "fr": [
+            "0300ba46a925437597ff256ab071f1b6a85b102d"
+        ]
+    }
+}

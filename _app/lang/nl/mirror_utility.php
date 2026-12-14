@@ -97,6 +97,12 @@ return [
             'Vul uw bezorggegevens in en verstuur de aanvraag.',
         ],
     ],
+    'version_history' => [
+        'title' => 'Versiegeschiedenis',
+        'lines' => [
+            'Deze pagina toont de versiewijzigingen van de site.',
+        ],
+    ],
     'auth_login' => [
         'title' => 'Inloggen',
         'lines' => [

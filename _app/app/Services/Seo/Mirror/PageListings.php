@@ -95,6 +95,12 @@ final class PageListings
         $sections[] = $this->section($trans('store.mountings.heading'), (array) ($view['mountingCards'] ?? []));
         $sections[] = $this->section($trans('store.brands.heading'), (array) ($view['brandCards'] ?? []));
         $sections[] = $this->section($trans('store.corporate.heading'), (array) ($view['corporateCards'] ?? []));
+        $corporate = is_array($view['corporate'] ?? null) ? $view['corporate'] : null;
+
+        if (($corporate['dealer'] ?? false) === true) {
+            $sections[] = $this->section($trans('store.corporate.dealer.title'), [], [$trans('store.corporate.dealer.text'), $trans('mirror_pages.dealer_form_on_page')]);
+        }
+
         $sections[] = $this->section($trans('store.service_offerings.heading'), (array) ($view['offeringCards'] ?? []));
 
         foreach ((array) ($view['usageCatalogue'] ?? []) as $group) {

@@ -41,6 +41,7 @@ return [
         'Votre candidature est examinée et nous vous répondons dans les meilleurs délais.',
     ],
     'form_page' => 'Page du formulaire',
+    'dealer_form_on_page' => 'Le formulaire de candidature se trouve en bas de cette page ; il ne se remplit que sur la page web.',
     'form_page_text' => 'Le formulaire se remplit uniquement sur la page web : :url',
     'other_brands' => 'Autres marques',
     'sitemap_note' => 'Chaque lien mène au miroir Markdown de la page lorsqu’il existe, sinon à la page web.',

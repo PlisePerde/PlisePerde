@@ -16,22 +16,23 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Publishes the pleated blind installation hub and its six mounting type pages in every active language (spec 084). The topics and the way
- * each type works were taken from the live site and rewritten around the headings; they live in `database/seeders/data/mountings/`
- * and carry no brand, price, warranty, duration or contact data. The addresses are the ones the live site already had in every
- * language. An address or a language that already exists is left alone, so an editor's changes are never overwritten and the
- * seeder can be repeated. The hub comes first.
+ * Publishes the pleated blind installation hub and its seven mounting type pages in every active language (spec 084). The text was written to
+ * the owner's writing rules (docs/01-rules/content-writing.md) from the research in `docs/research/mounting-pages.md`: each page tells
+ * about its own mounting type, and the questions are the FAQ list of the SEO panel, the one place that list is edited and drawn. The
+ * texts live in `database/seeders/data/mountings/` and carry no brand, price, warranty, installation time or contact data. The addresses
+ * are the ones the live site already had in every language. An address or a language that already exists is left alone, so an editor's
+ * changes are never overwritten and the seeder can be repeated. The hub comes first.
  */
 final class MountingPagesSeeder extends Seeder
 {
-    private const array FILES = ['hub', 'screw', 'adhesive', 'hook', 'portray', 'bracket', 'motor'];
+    private const array FILES = ['hub', 'screw', 'adhesive', 'hook', 'portray', 'bracket', 'magnet', 'motor'];
 
     public function run(): void
     {
         $active = app(Locales::class)->codes();
 
         foreach (self::FILES as $order => $file) {
-            /** @var array{kind: string, mounting?: string, locales: array<string, array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>}>} $definition */
+            /** @var array{kind: string, mounting?: string, locales: array<string, array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>, faq?: list<array{question: string, answer: string}>}>} $definition */
             $definition = json_decode((string) file_get_contents(database_path('seeders/data/mountings/'.$file.'.json')), true, flags: JSON_THROW_ON_ERROR);
             $rows = array_intersect_key($definition['locales'], array_flip($active));
 
@@ -70,7 +71,7 @@ final class MountingPagesSeeder extends Seeder
     }
 
     /**
-     * @param  array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>}  $row
+     * @param  array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>, faq?: list<array{question: string, answer: string}>}  $row
      */
     private function translate(Page $page, string $locale, array $row): void
     {
@@ -87,7 +88,7 @@ final class MountingPagesSeeder extends Seeder
         Slug::query()->create(['locale' => $locale, 'slug' => $row['slug'], 'page_id' => $page->id, 'is_reserved' => false]);
 
         if ($row['meta_title'] !== null || $row['meta_description'] !== null) {
-            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description']]);
+            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description'], 'faq' => $row['faq'] ?? []]);
         }
     }
 }

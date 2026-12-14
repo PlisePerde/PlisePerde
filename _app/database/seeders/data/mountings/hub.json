@@ -1,360 +1,815 @@
 {
-    "kind": "mounting_hub",
-    "locales": {
-        "tr": {
-            "title": "Plise Perde Montajı",
-            "slug": "plise-perde-montaji",
-            "summary": "Altı montaj tipinin farkını ve doğru tipi üç soruyla nasıl seçeceğinizi anlatan rehber.",
-            "meta_title": "Plise Perde Montajı: Tipler ve Seçim Rehberi",
-            "meta_description": "Plise Perde Montajı rehberi: vidalı, yapışkanlı, kancalı, portraylı, braketli ve motorlu tiplerin farkını öğrenin; üç soruyla size uygun olanı seçin.",
-            "blocks": [
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Montaj Tipleri Neden Farklıdır?"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Plise perde tek bir yöntemle takılmaz. Doğramaya vidalanan sistemler de vardır, delik açmadan tutunan ya da pencere kanadına asılan sistemler de. Doğru tip; doğramanın yapısına, perdenin çalışacağı yüzeye ve mekânın size ait olup olmamasına göre değişir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Her montaj tipinin kendi sayfası vardır. Orada tipin nasıl çalıştığını, hangi yüzeye uyduğunu ve kurulum adımlarını bulabilirsiniz. Bu sayfa ise seçim yapmanıza yardımcı olur.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Üç Soruyla Doğru Tipi Seçin"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Delik açabilir misiniz? Kiralık evlerde ve delinmesi istenmeyen doğramalarda yapışkanlı ya da kancalı tip öne çıkar. Kalıcı bir bağlantı istiyorsanız vidalı tip uygundur.",
-                        "Yüzey neresi? Standart pencere doğramasına birçok tip uyar. Duvar ve tavana braketli tip, eğimli cam ve çatı penceresine portraylı tip gerekir.",
-                        "Konfor beklentiniz nedir? Uzaktan kumanda ve kolay kullanım istiyorsanız motorlu mekanizmayı değerlendirin; kumanda seçenekleri sipariş sırasında belirlenir."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Siparişte Montaj Tipi"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Montaj tipi sipariş sırasında seçilir ya da belirtilir. Kararsızsanız hizmet bölgelerinde ücretsiz keşif randevusu alabilirsiniz; ekip adresinize gelir ve yüzeye bakarak uygun tipi birlikte belirleriz. Hizmet bölgesi dışındaysanız iletişim kanallarımızdan yardım isteyebilir, sitedeki ölçü rehberini kullanabilirsiniz.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Sık Sorulan Sorular"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Delik açmadan hangi montaj tipleri kullanılabilir?",
-                            "answer": "<p>Yapışkanlı tip doğramaya tutunur, kancalı tip açılır pencere kanadına asılır. İkisi de delik açmadan kurulur.</p>"
-                        },
-                        {
-                            "question": "Kiralık evde hangi montaj tipi uygundur?",
-                            "answer": "<p>Delik açmak istemiyorsanız yapışkanlı ya da kancalı tip uygundur. Yüzeyinize hangisinin uyduğunu ilgili tip sayfasından kontrol edebilirsiniz.</p>"
-                        },
-                        {
-                            "question": "Çatı penceresi ve eğimli camlar için hangi tip gerekir?",
-                            "answer": "<p>Bu camlar için portraylı tip kullanılır. Çerçeveli sistem kumaşı eğimli yüzeyde de yerinde tutar.</p>"
-                        },
-                        {
-                            "question": "Montajı siz mi yapıyorsunuz?",
-                            "answer": "<p>Hizmet bölgelerinde montaj hizmetini siparişte seçebilirsiniz. Diğer illerde ürün kargoyla gelir ve kendiniz takarsınız; ölçü rehberi ve tip sayfalarındaki adımlar size yol gösterir.</p>"
-                        }
-                    ]
-                }
-            ]
+  "kind": "mounting_hub",
+  "locales": {
+    "tr": {
+      "title": "Plise Perde Montajı",
+      "slug": "plise-perde-montaji",
+      "summary": "Yedi montaj yolunun farkını, yüzeye göre seçimi ve ortak kontrolleri anlatan rehber: vidalı, yapışkanlı, kancalı, portraylı, braketli, mıknatıslı, motorlu.",
+      "meta_title": "Plise Perde Montajı: Yedi Yöntem ve Seçim",
+      "meta_description": "Plise Perde Montajı: vidalı, yapışkanlı, kancalı, portraylı, braketli, mıknatıslı ve motorlu yolların farkı, yüzeye göre seçim, ortak kontroller.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Plise perde yedi yolla tutturulur: vida, bant, kanca, portray, braket, mıknatıs ve motor. Her yolun kendine ait bir zemini, bir de sınırı vardır. Vida <strong>kalıcı bir bağ</strong> kurar. Bant yapışır, kanca asılır, çekim tutar; üçü de delik açtırmaz. Portray, doğramaya bağlanan küçük tutucularla çalışır. Braket ise rayı duvara, tavana ya da hareketsiz cama taşır. Motor bağımsız bir yol sayılmaz; öbürlerinden birine <strong>güç ve kumanda</strong> ekler. Bu sayfa seçimi sadeleştirir. Ayrıntı her tipin kendi adresinde durur; burada yalnızca fark ile ölçüt yer alır.</p>"
         },
-        "en": {
-            "title": "Pleated Blind Installation",
-            "slug": "installation",
-            "summary": "A guide to the differences between the six installation types and how to choose the right one with three questions.",
-            "meta_title": "Pleated Blind Installation Types and How to Choose",
-            "meta_description": "Pleated Blind Installation made clear: compare screwed, adhesive, hook, portrait frame, bracket and motorized types, then pick yours with three questions.",
-            "blocks": [
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Why Do Installation Types Differ?"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Pleated blinds are not mounted just one way. Some systems are screwed into the window frame, while others hold on without drilling or hang from the window sash. The right type depends on the structure of your frame, the surface the blind will work on, and whether you own the space.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Each installation type has its own page, where you can find how it works, which surfaces it suits, and the installation steps. This page helps you make the choice.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Choose the Right Type with Three Questions"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Can you drill? For rentals and frames you would rather not drill, the adhesive or hook type stands out. If you want a permanent fixing, the screwed type is the right fit.",
-                        "What is the surface? Many types fit a standard window frame. You need the bracket type for walls and ceilings, and the portrait frame type for slanted glass and roof windows.",
-                        "What do you expect in terms of comfort? If you want a remote control and easy operation, consider the motorized mechanism; control options are chosen when you order."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Installation Type When Ordering"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>You choose or specify the installation type when you order. If you are unsure, you can book a free survey appointment in our service areas; our team comes to your address, looks at the surface, and we decide on the right type together. If you are outside our service areas, you can ask for help through our contact channels or use the measuring guide on the site.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Frequently Asked Questions"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Which installation types can be used without drilling?",
-                            "answer": "<p>The adhesive type sticks to the frame, and the hook type hangs from an opening window sash. Both are installed without drilling.</p>"
-                        },
-                        {
-                            "question": "Which installation type is suitable for a rental home?",
-                            "answer": "<p>If you do not want to drill, the adhesive or hook type is suitable. You can check which one fits your surface on the page for that type.</p>"
-                        },
-                        {
-                            "question": "Which type do I need for roof windows and slanted glass?",
-                            "answer": "<p>The portrait frame type is used for these windows. The framed system keeps the fabric in place on a slanted surface too.</p>"
-                        },
-                        {
-                            "question": "Do you do the installation yourselves?",
-                            "answer": "<p>In our service areas, you can choose the installation service when you order. In other provinces, the product arrives by cargo and you install it yourself; the measuring guide and the steps on the type pages will guide you.</p>"
-                        }
-                    ]
-                }
-            ]
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Yedi Yöntem Bir Bakışta"
         },
-        "de": {
-            "title": "Plissee-Montage",
-            "slug": "plissees-montage",
-            "summary": "Ratgeber zu den sechs Montagearten und dazu, wie Sie mit drei Fragen die passende auswählen.",
-            "meta_title": "Plissee-Montage: Montagearten und Auswahlhilfe",
-            "meta_description": "Plissee-Montage im Überblick: Schrauben, Klebeband, Haken, Portrait-Rahmen, Winkel oder Motor. Mit drei Fragen finden Sie die passende Montageart.",
-            "blocks": [
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Warum unterscheiden sich die Montagearten?"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Ein Plissee wird nicht nur auf eine Weise angebracht. Es gibt Systeme, die in den Fensterrahmen geschraubt werden, und solche, die ohne Bohren halten oder am Fensterflügel eingehängt werden. Die richtige Art hängt von der Beschaffenheit des Rahmens, der Fläche, an der das Plissee arbeiten soll, und davon ab, ob die Räume Ihnen gehören.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Jede Montageart hat eine eigene Seite. Dort finden Sie, wie die Art funktioniert, für welche Flächen sie geeignet ist und wie die Montage abläuft. Diese Seite hilft Ihnen bei der Auswahl.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Die richtige Art mit drei Fragen auswählen"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Können Sie bohren? In Mietwohnungen und bei Rahmen, die nicht angebohrt werden sollen, bieten sich die Montage mit Klebeband oder mit Haken an. Wenn Sie eine dauerhafte Befestigung wünschen, ist die Montage mit Schrauben geeignet.",
-                        "Um welche Fläche geht es? Zu einem Standard-Fensterrahmen passen viele Arten. Für Wand und Decke brauchen Sie die Montage mit Winkeln, für geneigte Scheiben und Dachfenster den Portrait-Rahmen.",
-                        "Welchen Komfort erwarten Sie? Wenn Sie Fernbedienung und einfache Bedienung möchten, ziehen Sie den Motorantrieb in Betracht; die Optionen für die Bedienung legen Sie bei der Bestellung fest."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Montageart bei der Bestellung"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die Montageart wird bei der Bestellung ausgewählt oder angegeben. Wenn Sie unsicher sind, können Sie in den Servicegebieten einen kostenlosen Besichtigungstermin vereinbaren; unser Team kommt zu Ihnen, und wir bestimmen gemeinsam anhand der Fläche die passende Art. Wohnen Sie außerhalb der Servicegebiete, können Sie sich über unsere Kontaktkanäle beraten lassen und die Anleitung zum Aufmaß auf der Website nutzen.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Häufige Fragen"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Welche Montagearten sind ohne Bohren möglich?",
-                            "answer": "<p>Die Montage mit Klebeband haftet am Rahmen, die Montage mit Haken wird am Flügel eines zu öffnenden Fensters eingehängt. Beide kommen ohne Bohren aus.</p>"
-                        },
-                        {
-                            "question": "Welche Montageart eignet sich für eine Mietwohnung?",
-                            "answer": "<p>Wenn Sie nicht bohren möchten, eignet sich die Montage mit Klebeband oder mit Haken. Auf der jeweiligen Seite der Montageart können Sie prüfen, welche zu Ihrer Fläche passt.</p>"
-                        },
-                        {
-                            "question": "Welche Art brauche ich für Dachfenster und geneigte Scheiben?",
-                            "answer": "<p>Für diese Scheiben wird der Portrait-Rahmen verwendet. Das System mit Rahmen hält den Stoff auch auf geneigten Flächen an seinem Platz.</p>"
-                        },
-                        {
-                            "question": "Übernehmen Sie die Montage?",
-                            "answer": "<p>In den Servicegebieten können Sie die Montage bei der Bestellung dazubuchen. In anderen Provinzen wird das Produkt per Fracht geliefert und Sie montieren es selbst; die Anleitung zum Aufmaß und die Schritte auf den Seiten der Montagearten helfen Ihnen dabei.</p>"
-                        }
-                    ]
-                }
-            ]
+        {
+          "type": "paragraph",
+          "text": "<p>Tablo yedi yolu aynı sorulara göre dizer: neyin tuttuğu, hangi zemine uyduğu, delik açılıp açılmadığı. Satırlar karşılaştırma içindir; fiyat ya da üstünlük sıralaması taşımaz. Kendi açıklığınızı bir satırla eşleştirin, ardından o tipe geçin. Bir doğrama çoğu kez birden fazla satıra uyar. Seçimi belirleyen şey, deliğe izin verip vermediğiniz ile perdenin genişliğidir. Cam balkon kanadı, PVC çerçeve ve duvar nişi ayrı alışkanlıklar ister. Birinin kuralını ötekine uygulamak, sonradan sorun doğurur. Delik sütunu, vidalı ve braketli tipte kalıcı iz anlamına gelir.</p>"
         },
-        "nl": {
-            "title": "Montage van plisségordijnen",
-            "slug": "plisse-montage",
-            "summary": "Gids over de zes montagetypen en over hoe u met drie vragen het juiste type kiest.",
-            "meta_title": "Montage van plisségordijnen: typen en keuzehulp",
-            "meta_description": "Montage van plisségordijnen: met schroeven, tape, haken, portrait-kader, beugels of motor. Leer de verschillen en kies met drie vragen het juiste type.",
-            "blocks": [
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Waarom montagetypen verschillen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Een plisségordijn wordt niet op één manier opgehangen. Sommige systemen worden in het raamkozijn geschroefd, andere houden zonder boren vast of hangen aan de raamvleugel. Het juiste type hangt af van de opbouw van het kozijn, het oppervlak waarop het gordijn komt en de vraag of u de ruimte zelf bezit.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Elk montagetype heeft een eigen pagina. Daar leest u hoe het type werkt, bij welk oppervlak het past en welke stappen de montage kent. Deze pagina helpt u vooral bij het kiezen.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Kies het juiste type met drie vragen"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Mag u boren? In huurwoningen en bij kozijnen waarin niet geboord mag worden, komt het type met tape of haken het best uit de verf. Wilt u een permanente bevestiging, dan past montage met schroeven.",
-                        "Welk oppervlak is het? Voor een standaard raamkozijn zijn er veel geschikte typen. Voor muur en plafond hebt u het type met beugels nodig, voor schuine ramen en dakramen het type met portrait-kader.",
-                        "Wat verwacht u qua comfort? Wilt u bediening op afstand en gebruiksgemak, overweeg dan het gemotoriseerde mechanisme; de bedieningsopties bepaalt u tijdens het bestellen."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Montagetype bij de bestelling"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het montagetype kiest of vermeldt u tijdens het bestellen. Bent u er niet zeker van, dan kunt u in onze servicegebieden een gratis afspraak voor opmeten maken. Het team komt dan bij u langs, bekijkt het oppervlak en bepaalt samen met u het geschikte type. Woont u buiten het servicegebied, dan kunt u via onze contactkanalen hulp vragen en de meetgids op de site gebruiken.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Veelgestelde vragen"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Welke montagetypen kunnen zonder boren worden gebruikt?",
-                            "answer": "<p>Het type met tape hecht aan het kozijn en het type met haken hangt aan de openslaande raamvleugel. Beide worden zonder boren geplaatst.</p>"
-                        },
-                        {
-                            "question": "Welk montagetype past bij een huurwoning?",
-                            "answer": "<p>Wilt u niet boren, dan zijn het type met tape en het type met haken geschikt. Op de pagina van het betreffende type kunt u nagaan welke bij uw oppervlak past.</p>"
-                        },
-                        {
-                            "question": "Welk type is nodig voor dakramen en schuine ramen?",
-                            "answer": "<p>Voor deze ramen wordt het type met portrait-kader gebruikt. Het systeem met kader houdt de stof ook op een schuin oppervlak op zijn plaats.</p>"
-                        },
-                        {
-                            "question": "Verzorgt u de montage zelf?",
-                            "answer": "<p>In de servicegebieden kunt u de montageservice bij het bestellen kiezen. In andere provincies wordt het product per koerier bezorgd en monteert u het zelf; de meetgids en de stappen op de typepagina’s helpen u daarbij.</p>"
-                        }
-                    ]
-                }
+        {
+          "type": "table",
+          "columns": [
+            "Yöntem",
+            "Perdeyi nasıl tutar",
+            "Uygun yüzey",
+            "Delik gerekir mi"
+          ],
+          "rows": [
+            [
+              "Vidalı",
+              "Aparatlar vidayla sabitlenir, ray aparatlara oturur",
+              "PVC, alüminyum ve ahşap doğrama; duvar; tavan",
+              "Evet"
+            ],
+            [
+              "Yapışkanlı",
+              "Ray profilleri çift taraflı bantla yapışır",
+              "Düz, temiz ve kuru çıta ya da cam yüzeyi",
+              "Hayır"
+            ],
+            [
+              "Kancalı",
+              "Kancalar pencere kanadının profiline takılır",
+              "Açılır pencere ve cam balkon kanatları",
+              "Hayır"
+            ],
+            [
+              "Portraylı",
+              "Portray tutucular doğramaya bağlanır, ray tırnaklara oturur",
+              "PVC doğrama",
+              "Tutucular için evet"
+            ],
+            [
+              "Braketli",
+              "Braketler duvara, tavana ya da doğramaya vidalanır",
+              "Duvar, tavan, sabit cam ve nişsiz alan",
+              "Evet"
+            ],
+            [
+              "Mıknatıslı",
+              "Çekim, çıtadaki eşe ya da demir yüzeye tutunur",
+              "PVC, alüminyum ve ahşap doğrama; demir kapı",
+              "Hayır"
+            ],
+            [
+              "Motorlu",
+              "Motor rayın içindedir; ray diğer yollardan biriyle bağlanır",
+              "Güç kaynağına ulaşılan açıklık",
+              "Seçilen yola bağlı"
             ]
+          ],
+          "caption": "Yedi montaj yönteminin karşılaştırması"
         },
-        "fr": {
-            "title": "Montage de stores plissés",
-            "slug": "plisses-montage",
-            "summary": "Guide des six types de montage et des trois questions qui permettent de choisir celui qui convient à votre fenêtre.",
-            "meta_title": "Montage de stores plissés : types et choix",
-            "meta_description": "Montage de stores plissés : vissé, adhésif, à crochets, portrait, à consoles ou motorisé. Découvrez les différences et choisissez en trois questions.",
-            "blocks": [
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Pourquoi les types de montage diffèrent"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Un store plissé ne se pose pas d’une seule manière. Certains systèmes se vissent sur le dormant, d’autres tiennent sans percer ou s’accrochent à l’ouvrant de la fenêtre. Le bon type dépend de la structure du dormant, de la surface sur laquelle le store fonctionnera et du fait que vous soyez propriétaire ou non du logement.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Chaque type de montage a sa propre page, où vous trouverez son fonctionnement, les surfaces adaptées et les étapes de pose. Cette page-ci vous aide à faire votre choix.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Choisissez le bon type en trois questions"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Pouvez-vous percer ? Dans un logement loué ou sur un dormant que l’on préfère ne pas percer, le type adhésif ou à crochets s’impose. Si vous souhaitez une fixation durable, le type vissé convient.",
-                        "Quelle est la surface ? De nombreux types conviennent à un dormant de fenêtre standard. Pour un mur ou un plafond, il faut le type à consoles, et pour les vitrages inclinés et les fenêtres de toit, le type portrait.",
-                        "Quel niveau de confort attendez-vous ? Si vous souhaitez une télécommande et une utilisation facile, envisagez le mécanisme motorisé. Les options de commande se définissent lors de la commande."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Le type de montage dans la commande"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le type de montage se choisit ou s’indique lors de la commande. Si vous hésitez, vous pouvez prendre rendez-vous pour une visite gratuite dans nos zones de service : l’équipe se déplace chez vous, observe la surface et détermine avec vous le type adapté. Hors zone de service, vous pouvez demander de l’aide par nos moyens de contact et utiliser le guide de mesure du site.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Questions fréquentes"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Quels types de montage permettent de ne pas percer ?",
-                            "answer": "<p>Le type adhésif tient sur le dormant, et le type à crochets s’accroche à l’ouvrant d’une fenêtre ouvrante. Les deux se posent sans percer.</p>"
-                        },
-                        {
-                            "question": "Quel montage convient dans un logement loué ?",
-                            "answer": "<p>Si vous ne souhaitez pas percer, le type adhésif ou à crochets convient. Vous pouvez vérifier lequel s’adapte à votre surface sur la page du type concerné.</p>"
-                        },
-                        {
-                            "question": "Quel type faut-il pour une fenêtre de toit et des vitrages inclinés ?",
-                            "answer": "<p>Le type portrait est utilisé pour ces vitrages. Le système à cadre maintient aussi le tissu en place sur une surface inclinée.</p>"
-                        },
-                        {
-                            "question": "Assurez-vous la pose ?",
-                            "answer": "<p>Dans nos zones de service, vous pouvez choisir le service de pose lors de la commande. Dans les autres départements, le produit arrive par transporteur et vous le posez vous-même : le guide de mesure et les étapes des pages de chaque type vous accompagnent.</p>"
-                        }
-                    ]
-                }
-            ]
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Dört Soruda Yöntemi Seçin"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Delik açmanıza izin var mı? Kiracıysanız ya da profile dokunmak istemiyorsanız bant, kanca ya da mıknatıs öne çıkar.",
+            "Perde nereye tutunacak? Kanat, cam çıtası, duvar ve tavan ayrı yöntemler ister.",
+            "Perde geniş mi, ağır mı? Geniş açıklıkta genellikle vida ya da braket daha güvenlidir.",
+            "Elle mi, uzaktan mı çalışsın? Motor istiyorsanız güç yolunu en baştan planlayın."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Isıcamlı cam balkon profilinde vidalamayı bazı üreticiler önermez. Orada yapışkanlı ya da kancalı tip öne çıkar. Kanatsız camda askı hiç uygulanamaz. Duvarda ve tavanda braket gerekir; alçıpan ile gazbeton gibi zayıf zeminlerde bağlantı elemanı malzemeye göre seçilir. Karar verirken yalnız camın değil, çerçevenin durumuna da bakın. Çerçevenin fotoğrafı bu seçimi hızlandırır. Eğimli çatı camı bu yedi tipin konusu değildir; o iş için <a href=\"/egimli-plise-perde/\">eğimli plise perde</a> sistemine bakın. Kanatla birlikte gezen bir gövde arıyorsanız <a href=\"/kasali-plise-perde/\">kasalı sistem</a> ayrı anlatılıyor.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Her Yöntemin Sınırı"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Vidalı: profile kalıcı delik açar; söküldüğünde vida izi kalır.",
+            "Yapışkanlı: yüzey tozlu, nemli ya da çok sıcaksa bant tutmaz; söküm iz bırakabilir.",
+            "Kancalı: yalnız açılır kanatlarda çalışır; kancanın oturacağı düz bir profil ister.",
+            "Portraylı: tutucuya uygun doğrama gerekir; terim üreticiden üreticiye değişir.",
+            "Braketli: duvar malzemesine uygun dübel ister; alçıpanın taşıma gücü sınırlıdır.",
+            "Mıknatıslı: yalnız uygun zeminde tutar; alüminyum, ahşap ve paslanmaz çelik kapı mıknatısı kavramaz.",
+            "Motorlu: güç kaynağı gerektirir; sabit 230 V bağlantıyı yetkili elektrikçi yapar."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Montajdan Önce Ortak Üç Kontrol"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Üç kontrol her tipte aynıdır. Önce ölçüyü doğrulayın; <a href=\"/olcu-rehberi/\">ölçü rehberi</a> en, boy ve derinliği gösterir. Sonra zemine bakın: <u>çıta derinliği</u>, kanat kalınlığı, duvarın cinsi. Son olarak kumaşın cama değmeyeceğinden emin olun. Kumaşla cam arasında pay bırakılması istenir, çünkü sıkışan sıcaklık camı zorlar. Bir Alman üreticide bu pay karartmada beş, petek yapıda yirmi milimetredir; <em>kendi ürününüzün talimatı esastır</em>. Genel adımlar <a href=\"/montaj-rehberi/\">montaj rehberinde</a> toplanıyor. Bu üç bakış, sipariş sonrası çıkacak yanlış parçayı önler. Üreticinin ayrı bir uyarısı varsa o önceliklidir.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Çocuk Güvenliği"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Montaj, çocuğun korunmasının ilk halkasıdır. İç perdelerin güvenlik dâhil performans standardı TS EN 13120'dir. Türkiye'de Bazı Tüketici Ürünlerinde Uygunluk Denetimi Tebliği'nin ekinde bu standart yer alır. Standart, erişilebilen kordonun doğurduğu boğulma riskini ele alır. Avrupa Komisyonu'nun 2011/477/AB kararı, koruma düzeneğinin ürünle bütünleşik olmasını ister. Kordonsuz ya da motorlu çalışan ürün, tehlikeyi kaynağında azaltır. Kordonlu model kuruyorsanız ipi, çocuğun uzanamayacağı yüksekliğe tutturun. Yatağı ve mobilyayı camdan uzak tutun. Çocuk odasında bu ayrım daha da önem kazanır. Ayrıntılar <a href=\"/cocuk-guvenligi/\">çocuk güvenliği sayfasında</a> bulunuyor.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Kendiniz mi, Usta mı?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Alçak ve küçük bir açıklıkta kendi başınıza kurulum mümkündür. Yüksek, zor ulaşılan ya da çok geniş bir camda ikinci bir kişi gerekir. Şebeke 230 V bağlantı isteyen elektrikli hat, <strong>yetkili elektrikçinin işidir</strong>. Hizmet bölgenizdeyseniz <a href=\"/montaj/\">montaj hizmeti</a> ekibi perdeyi camınıza takar; diğer illerde ürün kargoyla gelir. Karar veremiyorsanız <strong>çıta kesitinin ve camın fotoğrafını</strong> iletin. Uygun tip bu fotoğraflara bakılarak belirlenir. Merdiven kullanacaksanız sağlam, kaymaz bir zemin seçin. Su terazisi ile matkap çoğu işe yeter. Böylece yanlış sipariş de önlenir.</p>"
         }
+      ],
+      "faq": [
+        {
+          "question": "Delik açmadan hangi montaj tipleri kullanılabilir?",
+          "answer": "Yapışkanlı tip bantla zemine tutunur, kancalı tip açılır kanadın profiline asılır, mıknatıslı tip çıtadaki eşe ya da demir yüzeye kenetlenir. Üçü de matkap istemez. Yapışkanlıda zemin temiz, kuru ve düz olmalıdır; kancalıda profil kancayı taşımalıdır; mıknatıslıda zemin çekimi tutmalıdır."
+        },
+        {
+          "question": "Kiralık evde hangi montaj tipi uygundur?",
+          "answer": "Delik açmak istemiyorsanız yapışkanlı, kancalı ya da mıknatıslı tip uygundur. Kancalı tip kolay çıkar. Yapışkanlıda bant sökülürken iz kalabilir; bunu baştan bilmek gerekir."
+        },
+        {
+          "question": "Çatı penceresi ve eğimli camlar için hangi tip gerekir?",
+          "answer": "Bu yedi tip eğimli çatı penceresinin konusu değildir. Bu açıklıklar için eğimli plise perde sistemi ayrı bir sayfada anlatılır."
+        },
+        {
+          "question": "Montajı siz mi yapıyorsunuz?",
+          "answer": "Hizmet bölgelerinde montaj hizmetini siparişte seçebilirsiniz. Diğer illerde ürün kargoyla gelir; tip sayfalarındaki adımlar ve ölçü rehberi yol gösterir."
+        },
+        {
+          "question": "Motorlu perde hangi montaj tipiyle takılır?",
+          "answer": "Motor bağımsız bir tip değildir. Ray vidalı ya da braketli yöntemle takılır, motor bunun üzerine eklenir. Güç yolu ayrıca seçilir."
+        }
+      ]
+    },
+    "en": {
+      "title": "Pleated Blind Installation",
+      "slug": "installation",
+      "summary": "A guide to the seven mounting methods, how to choose by surface, and the checks that apply to all: screwed, adhesive, hook, portray, bracket, magnetic and motorized.",
+      "meta_title": "Pleated Blind Installation: Seven Methods Compared",
+      "meta_description": "Pleated Blind Installation: screwed, adhesive, hook, portray, bracket, magnetic and motorized methods compared, choosing by surface, shared checks, safety.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>A pleated blind can be mounted seven ways: screws, tape, hooks, portray holders, brackets, magnets and a motor. Each method has its own surface and its own limit. Screws create a <strong>permanent fixing</strong>. Tape sticks, hooks hang and magnets pull; none needs drilling. Portray works with small holders fixed to the frame. Brackets carry the headrail to a wall, a ceiling or a fixed pane. A motor is not a separate method; it adds <strong>power and control</strong> to one of the others. This page simplifies the choice. Details sit on each type's own page; here you will find only the differences and the criteria.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Seven Methods at a Glance"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>The table lists the seven methods against the same questions: what holds the blind, which surface it suits, and whether it needs holes. The rows are for comparison. They carry no prices and no ranking. Match your own opening to a row, then go to that type. One frame often fits several rows. What decides the choice is whether drilling is allowed and how wide the blind is. A glazed balcony sash, a PVC frame and a wall recess each call for different habits. Applying one's rules to another causes trouble later. The holes column means permanent marks for the screwed and bracket types.</p>"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How it holds the blind",
+            "Suitable surface",
+            "Holes needed?"
+          ],
+          "rows": [
+            [
+              "Screwed",
+              "Holders are fixed with screws, and the headrail sits on the holders",
+              "PVC, aluminum and wood frames; wall; ceiling",
+              "Yes"
+            ],
+            [
+              "Adhesive",
+              "Headrail profiles stick on with double-sided tape",
+              "Flat, clean and dry glazing bead or glass surface",
+              "No"
+            ],
+            [
+              "Hook",
+              "Hooks attach to the profile of the window sash",
+              "Opening windows and glazed balcony sashes",
+              "No"
+            ],
+            [
+              "Portray",
+              "Portray holders are fixed to the frame, and the headrail snaps onto the latch tabs",
+              "PVC frame",
+              "Yes, for the holders"
+            ],
+            [
+              "Bracket",
+              "Brackets are screwed to the wall, the ceiling or the frame",
+              "Wall, ceiling, fixed glass and areas without a recess",
+              "Yes"
+            ],
+            [
+              "Magnetic",
+              "A magnet pulls to a counterpart on the bead or to an iron surface",
+              "PVC, aluminum and wood frames; steel door",
+              "No"
+            ],
+            [
+              "Motorized",
+              "The motor sits inside the headrail; the headrail is fixed by one of the other methods",
+              "Opening with access to a power source",
+              "Depends on the chosen method"
+            ]
+          ],
+          "caption": "Comparison of the seven mounting methods"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Choose the Method With Four Questions"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Are you allowed to drill? If you rent or do not want to touch the profile, tape, hooks or magnets come first.",
+            "What will the blind attach to? A sash, a glazing bead, a wall and a ceiling each call for a different method.",
+            "Is the blind wide or heavy? On a wide opening, screws or brackets are usually safer.",
+            "Should it work by hand or by remote? If you want a motor, plan the power route from the start."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Some manufacturers do not recommend screwing into a double-glazed balcony profile. There, the adhesive or hook type comes first. On glass without a sash, hanging is not possible at all. Walls and ceilings need brackets; on weak substrates such as drywall and aerated concrete, the fixing is chosen to suit the material. When deciding, look at the frame as well as the glass. A photo of the frame speeds up the choice. A sloped roof window is outside the scope of these seven types; for that job, see the <a href=\"/en/sloped-pleated-blind/\">sloped pleated blind</a> system. If you want a body that travels with the sash, the <a href=\"/en/cased-pleated-blind/\">cased system</a> is covered separately.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "The Limit of Each Method"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Screwed: drills permanent holes in the profile; screw marks remain after removal.",
+            "Adhesive: tape does not hold if the surface is dusty, damp or very hot; removal may leave marks.",
+            "Hook: works only on opening sashes; needs a flat profile for the hook to sit on.",
+            "Portray: needs a frame that suits the holder; the term varies from maker to maker.",
+            "Bracket: needs a wall plug suited to the wall material; drywall has limited load capacity.",
+            "Magnetic: holds only on a suitable surface; aluminum, wood and stainless steel doors do not grip a magnet.",
+            "Motorized: needs a power source; a qualified electrician makes the fixed 230 V connection."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Three Shared Checks Before Installation"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Three checks are the same for every type. First, verify the measurements; the <a href=\"/en/measuring-guide/\">measuring guide</a> shows width, height and depth. Then look at the substrate: the <u>glazing bead depth</u>, the sash thickness, the wall type. Finally, make sure the fabric will not touch the glass. A gap between fabric and glass is required, because trapped heat stresses the glass. For one German manufacturer, this gap is 5 mm for blackout and 20 mm for honeycomb; <em>your own product's instructions take precedence</em>. General steps are collected in the <a href=\"/en/installation-guide/\">installation guide</a>. These three checks prevent a wrong part after the order. If the manufacturer gives a separate warning, it comes first.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Child Safety"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Installation is the first link in protecting a child. The performance standard for interior blinds, including safety, is TS EN 13120. In Turkey, this standard appears in the annex of the Conformity Inspection Communiqué on Certain Consumer Products. The standard addresses the strangulation risk of an accessible cord. European Commission Decision 2011/477/EU requires the safety device to be integrated into the product. A cordless or motorized product reduces the hazard at its source. If you install a corded model, fix the cord at a height a child cannot reach. Keep beds and furniture away from the window. In a child's room, this distinction matters even more. Details are on the <a href=\"/en/child-safety/\">child safety page</a>.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Do It Yourself or Hire a Fitter?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>On a low, small opening, you can install the blind yourself. A tall, hard-to-reach or very wide window needs a second person. A powered line that requires a 230 V mains connection is <strong>a job for a qualified electrician</strong>. If you are in the service area, the <a href=\"/en/free-installation/\">installation service</a> team fits the blind to your window; in other provinces, the product arrives by cargo. If you cannot decide, send <strong>a photo of the bead section and the glass</strong>. The suitable type is determined from those photos. If you use a ladder, choose a firm, non-slip floor. A spirit level and a drill cover most jobs. This also prevents a wrong order.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Which mounting types can be used without drilling?",
+          "answer": "The adhesive type holds to the surface with tape, the hook type hangs on the profile of an opening sash, and the magnetic type locks onto a counterpart on the bead or an iron surface. None needs a drill. With adhesive, the surface must be clean, dry and flat; with hooks, the profile must be able to carry the hook; with magnets, the surface must hold the pull."
+        },
+        {
+          "question": "Which mounting type suits a rented home?",
+          "answer": "If you do not want to drill, the adhesive, hook or magnetic type is suitable. The hook type comes off easily. With adhesive, marks may remain when the tape is removed; it is best to know this in advance."
+        },
+        {
+          "question": "Which type is needed for roof windows and sloped glass?",
+          "answer": "These seven types do not cover sloped roof windows. The sloped pleated blind system for those openings is described on a separate page."
+        },
+        {
+          "question": "Do you do the installation?",
+          "answer": "In service areas, you can choose the installation service when ordering. In other provinces, the product arrives by cargo; the steps on the type pages and the measuring guide will guide you."
+        },
+        {
+          "question": "Which mounting type is used for a motorized blind?",
+          "answer": "A motor is not a separate type. The headrail is fixed with the screwed or bracket method, and the motor is added on top. The power route is chosen separately."
+        }
+      ]
+    },
+    "de": {
+      "title": "Plissee-Montage",
+      "slug": "plissees-montage",
+      "summary": "Der Leitfaden erklärt die sieben Montagearten, die Wahl nach Untergrund und die gemeinsamen Kontrollen: Schrauben, Klebeband, Haken, Portray, Winkel, Magnet und Motor.",
+      "meta_title": "Plissee-Montage: Sieben Methoden und Auswahl",
+      "meta_description": "Plissee-Montage: Schrauben, Klebeband, Haken, Portray, Winkel, Magnet und Motor im Vergleich, Wahl nach Untergrund, Kontrollen und Kindersicherheit.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Ein Plissee wird auf sieben Wegen befestigt: mit Schrauben, Klebeband, Haken, Portray, Winkeln, Magnet und Motor. Jeder Weg hat einen passenden Untergrund und eine Grenze. Schrauben schaffen <strong>eine dauerhafte Verbindung</strong>. Klebeband haftet, Haken werden eingehängt, der Magnet zieht an; alle drei kommen ohne Bohrloch aus. Portray arbeitet mit kleinen Haltern, die am Rahmen befestigt werden. Winkel tragen die Schiene an Wand, Decke oder feststehendes Glas. Der Motor ist kein eigener Weg; er ergänzt einen der anderen um <strong>Antrieb und Steuerung</strong>. Diese Seite vereinfacht die Wahl. Details stehen auf der Seite des jeweiligen Typs; hier folgen nur Unterschiede und Kriterien.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Die sieben Methoden im Überblick"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Die Tabelle ordnet die sieben Wege nach denselben Fragen: Was hält das Plissee, welcher Untergrund passt, wird gebohrt? Die Zeilen dienen dem Vergleich. Sie enthalten weder Preise noch eine Rangfolge. Ordnen Sie Ihre Öffnung einer Zeile zu und wechseln Sie dann zu diesem Typ. Ein Fensterrahmen passt oft zu mehreren Zeilen. Entscheidend sind die Bohrerlaubnis und die Breite des Plissees. Glasbalkonflügel, PVC-Rahmen und Wandnische verlangen jeweils eigene Vorgehensweisen. Die Regel für den einen auf den anderen zu übertragen, führt später zu Problemen. Die Spalte zur Bohrung bedeutet bei Schrauben und Winkeln eine bleibende Spur.</p>"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Methode",
+            "Halt",
+            "Geeigneter Untergrund",
+            "Bohrung nötig"
+          ],
+          "rows": [
+            [
+              "Schrauben",
+              "Halter werden verschraubt, die Schiene rastet in die Halter ein",
+              "PVC-, Aluminium- und Holzrahmen; Wand; Decke",
+              "Ja"
+            ],
+            [
+              "Klebeband",
+              "Die Profile haften mit doppelseitigem Klebeband",
+              "Ebene, saubere, trockene Glasleiste oder Glasfläche",
+              "Nein"
+            ],
+            [
+              "Haken",
+              "Die Haken werden in das Profil des Fensterflügels eingehängt",
+              "Öffnende Fenster- und Glasbalkonflügel",
+              "Nein"
+            ],
+            [
+              "Portray",
+              "Portray-Halter werden am Rahmen befestigt, die Schiene rastet an den Laschen ein",
+              "PVC-Rahmen",
+              "Für die Halter ja"
+            ],
+            [
+              "Winkel",
+              "Winkel werden an Wand, Decke oder Rahmen geschraubt",
+              "Wand, Decke, feststehendes Glas und Flächen ohne Nische",
+              "Ja"
+            ],
+            [
+              "Magnet",
+              "Ein Magnet zieht an ein Gegenstück an der Leiste oder an eine Eisenfläche",
+              "Kunststoff-, Aluminium- und Holzfenster; Stahltür",
+              "Nein"
+            ],
+            [
+              "Motor",
+              "Der Motor sitzt in der Schiene; die Schiene wird mit einem der anderen Wege befestigt",
+              "Öffnung mit Zugang zur Stromquelle",
+              "Je nach gewähltem Weg"
+            ]
+          ],
+          "caption": "Vergleich der sieben Montagearten"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Die Methode in vier Fragen wählen"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Dürfen Sie bohren? Als Mieter oder bei Rahmen, die Sie nicht anfassen möchten, bieten sich Klebeband, Haken oder Magnet an.",
+            "Woran soll das Plissee halten? Flügel, Glasleiste, Wand und Decke verlangen unterschiedliche Methoden.",
+            "Ist das Plissee breit oder schwer? Bei großen Öffnungen sind Schrauben oder Winkel meist sicherer.",
+            "Manuell oder per Fernbedienung? Wer einen Motor möchte, plant den Stromweg von Anfang an."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Bei Isolierglas-Profilen von Glasbalkonen raten manche Hersteller vom Verschrauben ab. Dort kommt der Typ mit Klebeband oder mit Haken infrage. Bei Glas ohne Flügel lässt sich nichts einhängen. An Wand und Decke sind Winkel nötig; bei schwachen Untergründen wie Gipskarton und Porenbeton richtet sich das Befestigungsmittel nach dem Material. Prüfen Sie bei der Entscheidung nicht nur das Glas, sondern auch den Zustand des Rahmens. Ein Foto des Rahmens beschleunigt die Wahl. Schräge Dachfenster gehören nicht zu diesen sieben Typen; dafür finden Sie das <a href=\"/de/schraegplissee/\">Schrägplissee</a>. Ein Gehäuse, das mit dem Flügel mitwandert, wird beim <a href=\"/de/kassettenplissee/\">Kassettenplissee</a> beschrieben.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Die Grenzen jeder Methode"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Schrauben: Sie hinterlassen dauerhafte Löcher im Profil; nach dem Ausbau bleiben Schraubspuren.",
+            "Klebeband: Bei staubigem, feuchtem oder sehr heißem Untergrund haftet das Band nicht; beim Entfernen können Spuren bleiben.",
+            "Haken: Sie funktionieren nur an öffnenden Flügeln und brauchen ein ebenes Profil für den Haken.",
+            "Portray: Der Rahmen muss zu den Haltern passen; der Begriff wechselt von Hersteller zu Hersteller.",
+            "Winkel: Sie brauchen Dübel passend zum Wandmaterial; die Tragkraft von Gipskarton ist begrenzt.",
+            "Magnet: Er hält nur auf geeignetem Untergrund; Aluminium, Holz und Edelstahl halten keinen Magneten.",
+            "Motor: Er braucht eine Stromquelle; den festen 230-V-Anschluss führt ein qualifizierter Elektriker aus."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Drei gemeinsame Kontrollen vor der Montage"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Drei Kontrollen gelten für jeden Typ gleich. Prüfen Sie zuerst das Maß; die <a href=\"/de/messanleitung/\">Messanleitung</a> zeigt Breite, Höhe und Tiefe. Dann betrachten Sie den Untergrund: <u>Glasleistentiefe</u>, Flügelstärke, Wandart. Zuletzt stellen Sie sicher, dass der Stoff das Glas nicht berührt. Zwischen Stoff und Glas soll ein Abstand bleiben, weil gestaute Wärme das Glas belastet. Bei einem deutschen Hersteller beträgt dieser Abstand 5 mm bei Verdunkelung und 20 mm bei Wabenstruktur; <em>maßgeblich ist die Anleitung Ihres Produkts</em>. Die allgemeinen Schritte stehen in der <a href=\"/de/montageanleitung/\">Montageanleitung</a>. Diese drei Blicke verhindern ein falsches Teil nach der Bestellung. Eine abweichende Warnung des Herstellers hat Vorrang.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Kindersicherheit"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Die Montage ist das erste Glied im Kinderschutz. Die Leistungs- und Sicherheitsnorm für innen liegende Abschlüsse ist TS EN 13120. In der Türkei steht diese Norm im Anhang der Mitteilung (Tebliğ) zur Konformitätskontrolle bestimmter Verbraucherprodukte. Die Norm behandelt die Strangulationsgefahr durch zugängliche Schnüre. Der Beschluss 2011/477/EU der Europäischen Kommission verlangt, dass die Schutzvorrichtung fest in das Produkt integriert ist. Schnurlose oder motorisierte Produkte mindern die Gefahr an der Quelle. Bei Modellen mit Schnur befestigen Sie die Schnur so hoch, dass Kinder sie nicht erreichen. Halten Sie Bett und Möbel vom Fenster fern. Im Kinderzimmer ist dieser Unterschied noch wichtiger. Einzelheiten finden Sie auf der Seite <a href=\"/de/kindersicherheit/\">Kindersicherheit</a>.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Selbst montieren oder Fachkraft?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>An einer niedrigen, kleinen Öffnung ist der Einbau in Eigenarbeit möglich. Bei hohen, schwer erreichbaren oder sehr breiten Fenstern ist eine zweite Person nötig. Eine Elektroleitung mit Netzanschluss von 230 V ist <strong>Sache eines qualifizierten Elektrikers</strong>. Liegen Sie im Servicegebiet, bringt das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a> das Plissee an Ihrem Fenster an; in anderen Regionen kommt das Produkt per Paket. Sind Sie unsicher, senden Sie <strong>ein Foto des Leistenprofils und des Glases</strong>. Der passende Typ wird anhand dieser Fotos bestimmt. Wer eine Leiter benutzt, wählt einen festen, rutschsicheren Stand. Wasserwaage und Bohrmaschine genügen für die meisten Arbeiten. So lässt sich auch eine falsche Bestellung vermeiden.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Welche Montagearten funktionieren ohne Bohren?",
+          "answer": "Der Typ mit Klebeband haftet per Band am Untergrund, der Typ mit Haken hängt im Profil des Flügels, der Typ mit Magnet rastet an einem Gegenstück an der Leiste oder an einer Eisenfläche ein. Keiner braucht eine Bohrmaschine. Beim Klebeband muss der Untergrund sauber, trocken und eben sein; beim Haken muss das Profil den Haken tragen; beim Magnet muss der Untergrund die Anziehung halten."
+        },
+        {
+          "question": "Welche Montageart passt für eine Mietwohnung?",
+          "answer": "Wer nicht bohren möchte, wählt Klebeband, Haken oder Magnet. Der Typ mit Haken lässt sich leicht entfernen. Beim Klebeband können nach dem Abziehen Spuren bleiben; das sollten Sie vorher wissen."
+        },
+        {
+          "question": "Welcher Typ passt für Dachfenster und schräge Gläser?",
+          "answer": "Diese sieben Typen sind nicht für schräge Dachfenster gedacht. Für solche Öffnungen wird das Schrägplissee auf einer eigenen Seite beschrieben."
+        },
+        {
+          "question": "Übernehmen Sie die Montage?",
+          "answer": "In den Servicegebieten können Sie die Montage bei der Bestellung wählen. In anderen Regionen kommt das Produkt per Paket; die Schritte auf den Typ-Seiten und die Messanleitung helfen weiter."
+        },
+        {
+          "question": "Mit welcher Montageart wird ein motorisiertes Plissee befestigt?",
+          "answer": "Der Motor ist kein eigener Typ. Die Schiene wird verschraubt oder mit Winkeln befestigt, der Motor kommt dazu. Der Stromweg wird separat gewählt."
+        }
+      ]
+    },
+    "nl": {
+      "title": "Montage van plisségordijnen",
+      "slug": "plisse-montage",
+      "summary": "Gids over de zeven montagemethoden, de keuze per ondergrond en de gemeenschappelijke controles: schroeven, tape, haken, portray, beugels, magneet en motor.",
+      "meta_title": "Montage van plisségordijnen: zeven methoden en keuze",
+      "meta_description": "Montage van plisségordijnen: verschil tussen schroeven, tape, haken, portray, beugels, magneet en motor, keuze per ondergrond, controles en veiligheid.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Een plisségordijn wordt op zeven manieren bevestigd: met schroeven, tape, haken, portray, beugels, een magneet of een motor. Elke methode heeft een eigen ondergrond en een eigen grens. Schroeven zorgen voor <strong>een blijvende bevestiging</strong>. Tape plakt, haken hangen, een magneet trekt aan; geen van de drie vraagt boorgaten. Portray werkt met kleine houders die aan het kozijn worden vastgezet. Beugels brengen het profiel naar de muur, het plafond of vast glas. De motor is geen aparte methode; hij voegt aan een van de andere <strong>voeding en bediening</strong> toe. Deze pagina maakt de keuze eenvoudiger. De details staan bij elk type zelf; hier staan alleen het verschil en het criterium.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "De zeven methoden in één oogopslag"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>De tabel zet de zeven methoden langs dezelfde vragen: wat houdt het gordijn vast, welke ondergrond past erbij en moet er geboord worden. De rijen dienen om te vergelijken. Ze bevatten geen prijs of rangorde. Zoek de rij die bij uw raam past en ga dan naar dat type. Een kozijn past vaak bij meerdere rijen. De keuze hangt af van de vraag of u mag boren en van de breedte van het gordijn. Een glazen balkon, een pvc-kozijn en een muurnis vragen elk een eigen aanpak. Wie de regel van het ene toepast op het andere, krijgt later problemen. Bij schroeven en beugels betekent de kolom over boren een blijvend spoor.</p>"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Methode",
+            "Hoe het gordijn blijft zitten",
+            "Geschikte ondergrond",
+            "Boren nodig"
+          ],
+          "rows": [
+            [
+              "Schroeven",
+              "De houders worden vastgeschroefd, het profiel klikt erop",
+              "Pvc-, aluminium en houten kozijnen; muur; plafond",
+              "Ja"
+            ],
+            [
+              "Tape",
+              "De profielen plakken met dubbelzijdige tape",
+              "Vlakke, schone en droge glaslat of glasvlak",
+              "Nee"
+            ],
+            [
+              "Haken",
+              "De haken worden aan het profiel van de raamvleugel gehangen",
+              "Draaiende raam- en glazen-balkonvleugels",
+              "Nee"
+            ],
+            [
+              "Portray",
+              "Portrayhouders worden aan het kozijn bevestigd, het profiel klikt op de tabs",
+              "Pvc-kozijn",
+              "Ja, voor de houders"
+            ],
+            [
+              "Beugels",
+              "Beugels worden aan muur, plafond of kozijn geschroefd",
+              "Muur, plafond, vast glas en ruimtes zonder nis",
+              "Ja"
+            ],
+            [
+              "Magneet",
+              "Een magneet trekt aan een tegenstuk op de glaslat of aan een ijzeren oppervlak",
+              "Pvc-, aluminium en houten kozijnen; stalen deur",
+              "Nee"
+            ],
+            [
+              "Motor",
+              "De motor zit in het profiel; het profiel wordt met een van de andere methoden bevestigd",
+              "Raam met toegang tot een stroombron",
+              "Afhankelijk van de gekozen methode"
+            ]
+          ],
+          "caption": "Vergelijking van de zeven montagemethoden"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Kies de methode met vier vragen"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Mag u boren? Huurt u, of wilt u het profiel niet aanraken? Dan komen tape, haken of een magneet naar voren.",
+            "Waaraan komt het gordijn te hangen? Raamvleugel, glaslat, muur en plafond vragen elk een andere methode.",
+            "Is het gordijn breed of zwaar? Bij een brede opening zijn schroeven of beugels meestal veiliger.",
+            "Moet het met de hand of op afstand werken? Wilt u een motor, plan dan de voeding vooraf."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Bij een glazen balkon met dubbel glas raden sommige fabrikanten schroeven af. Daar komt het type met tape of haken naar voren. Bij vast glas zonder vleugel is ophangen niet mogelijk. Op muur en plafond zijn beugels nodig; bij zwakke ondergronden zoals gipsplaat en cellenbeton kiest u het bevestigingsmateriaal op basis van het materiaal. Kijk bij de keuze niet alleen naar het glas, maar ook naar de staat van het kozijn. Een foto van het kozijn maakt die keuze sneller. Een schuin dakraam valt buiten deze zeven types; kijk daarvoor bij <a href=\"/nl/schuinplissegordijn/\">het schuine plisségordijn</a>. Zoekt u een kast die met de vleugel meebeweegt, dan staat het <a href=\"/nl/kasplissegordijn/\">kasplissegordijn</a> apart beschreven.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "De grens van elke methode"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Schroeven: er komen blijvende gaten in het profiel; na demontage blijven schroefsporen achter.",
+            "Tape: bij een stoffige, vochtige of erg warme ondergrond blijft de tape niet zitten; bij demontage kan een spoor achterblijven.",
+            "Haken: werkt alleen op draaiende vleugels en vraagt een vlak profiel waarop de haak kan rusten.",
+            "Portray: vraagt een kozijn dat bij de houder past; de term verschilt per fabrikant.",
+            "Beugels: vragen een plug die bij het muurmateriaal past; het draagvermogen van gipsplaat is beperkt.",
+            "Magneet: houdt alleen op een geschikt oppervlak; aluminium, hout en roestvrij staal houden geen magneet vast.",
+            "Motor: vraagt een stroombron; een vaste 230 V-aansluiting hoort bij een erkende elektricien."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Drie controles vóór de montage"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Drie controles gelden voor elk type. Controleer eerst de maat; de <a href=\"/nl/meetgids/\">meetgids</a> toont breedte, hoogte en diepte. Kijk daarna naar de ondergrond: <u>diepte van de glaslat</u>, dikte van de vleugel en soort muur. Zorg ten slotte dat de stof het glas niet raakt. Tussen stof en glas hoort ruimte te zitten, omdat opgesloten warmte het glas belast. Bij een Duitse fabrikant is die ruimte 5 mm bij verduisterend en 20 mm bij een honingraatstructuur; <em>de instructie van uw eigen product geldt als maatstaf</em>. De algemene stappen staan in de <a href=\"/nl/montagehandleiding/\">montagehandleiding</a>. Deze drie blikken voorkomen een verkeerd onderdeel na de bestelling. Heeft de fabrikant een aparte waarschuwing, dan gaat die voor.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Kindveiligheid"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>De montage is de eerste schakel in de bescherming van het kind. De prestatienorm voor binnenzonwering, inclusief veiligheid, is TS EN 13120. In Turkije staat deze norm in de bijlage van de Mededeling over conformiteitscontrole van bepaalde consumentenproducten. De norm behandelt het verstikkingsrisico van een bereikbaar koord. Besluit 2011/477/EU van de Europese Commissie vraagt dat de beveiliging een geïntegreerd onderdeel van het product is. Een koordloos of gemotoriseerd product beperkt het gevaar bij de bron. Monteert u een model met koord, bevestig het koord dan op een hoogte die een kind niet kan bereiken. Houd bedden en meubels uit de buurt van het glas. In de kinderkamer is dit onderscheid nog belangrijker. Details staan op de <a href=\"/nl/kindveiligheid/\">pagina over kindveiligheid</a>.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Zelf doen of een vakman?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Bij een lage, kleine opening kunt u zelf monteren. Bij een hoog, moeilijk bereikbaar of zeer breed raam is een tweede persoon nodig. Een elektrische aansluiting op het lichtnet van 230 V is <strong>werk voor een erkende elektricien</strong>. Woont u in ons servicegebied, dan hangt het team van de <a href=\"/nl/gratis-montage/\">montageservice</a> het gordijn voor u op; in andere provincies komt het product per post. Weet u het niet zeker, stuur dan <strong>een foto van de doorsnede van de glaslat en van het glas</strong>. Aan de hand van die foto's wordt het passende type bepaald. Gebruikt u een ladder, kies dan een stevige, stroeve ondergrond. Een waterpas en een boormachine volstaan voor de meeste klussen. Zo voorkomt u ook een verkeerde bestelling.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Welke montagetypes kunnen zonder te boren?",
+          "answer": "Het type met tape plakt aan de ondergrond, het type met haken hangt aan het profiel van een draaiende vleugel en het type met magneet klikt vast op een tegenstuk op de glaslat of op een ijzeren oppervlak. Geen van drieën heeft een boormachine nodig. Bij tape moet de ondergrond schoon, droog en vlak zijn; bij haken moet het profiel de haak kunnen dragen; bij een magneet moet de ondergrond de aantrekking vasthouden."
+        },
+        {
+          "question": "Welk montagetype past bij een huurwoning?",
+          "answer": "Wilt u niet boren, dan zijn de types met tape, haken of magneet geschikt. Het type met haken is eenvoudig te verwijderen. Bij tape kan er bij het losmaken een spoor achterblijven; dat is goed om vooraf te weten."
+        },
+        {
+          "question": "Welk type is nodig voor dakramen en schuine ruiten?",
+          "answer": "Deze zeven types zijn niet bedoeld voor schuine dakramen. Voor die openingen wordt het schuine plisségordijn op een aparte pagina beschreven."
+        },
+        {
+          "question": "Monteert u het gordijn ook zelf?",
+          "answer": "In de servicegebieden kunt u de montageservice bij de bestelling kiezen. In andere provincies komt het product per post; de stappen op de typepagina's en de meetgids helpen u op weg."
+        },
+        {
+          "question": "Met welk montagetype wordt een gemotoriseerd gordijn bevestigd?",
+          "answer": "De motor is geen apart type. Het profiel wordt met schroeven of beugels bevestigd en de motor komt daar bovenop. De voeding kiest u apart."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Montage de stores plissés",
+      "slug": "plisses-montage",
+      "summary": "Guide qui présente les différences entre les sept modes de pose, le choix selon le support et les contrôles communs : vissé, adhésif, à crochets, portray, à consoles, magnétique, motorisé.",
+      "meta_title": "Montage de stores plissés : sept méthodes, un choix",
+      "meta_description": "Montage de stores plissés : modes vissé, adhésif, à crochets, portray, à consoles, magnétique et motorisé, choix selon le support, contrôles et sécurité.",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "<p>Un store plissé se fixe de sept manières : vis, ruban adhésif, crochets, portray, consoles, aimants et moteur. Chaque mode a son support et sa limite. La vis crée <strong>une fixation durable</strong>. Le ruban adhésif colle, le crochet s'accroche, l'aimant attire ; aucun ne demande de perçage. Le portray repose sur de petits supports fixés au dormant. La console déporte le rail vers le mur, le plafond ou un vitrage fixe. Le moteur n'est pas un mode à part ; il ajoute <strong>l'alimentation et la commande</strong> à l'un des autres. Cette page simplifie le choix. Le détail se trouve sur la page de chaque type ; ici figurent seulement les différences et les critères.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Les sept méthodes en un coup d'œil"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Le tableau classe les sept modes selon les mêmes questions : ce qui retient le store, le support adapté, la nécessité de percer. Les lignes servent à comparer ; elles ne contiennent ni prix ni classement. Associez votre ouverture à une ligne, puis passez à la page du type concerné. Un même châssis correspond souvent à plusieurs lignes. Le choix dépend de l'autorisation de percer et de la largeur du store. Un ouvrant de balcon vitré, un cadre en PVC et une niche murale demandent des habitudes différentes. Appliquer la règle de l'un à l'autre cause des problèmes plus tard. La colonne du perçage signifie, pour les types vissé et à consoles, une trace durable.</p>"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Méthode",
+            "Mode de fixation du store",
+            "Support adapté",
+            "Perçage nécessaire"
+          ],
+          "rows": [
+            [
+              "Vissé",
+              "Les supports sont vissés, le rail s'y emboîte",
+              "Châssis en PVC, aluminium et bois ; mur ; plafond",
+              "Oui"
+            ],
+            [
+              "Adhésif",
+              "Les profilés du rail sont collés avec un ruban double face",
+              "Parclose ou vitrage plat, propre et sec",
+              "Non"
+            ],
+            [
+              "À crochets",
+              "Les crochets s'accrochent au profilé de l'ouvrant",
+              "Ouvrants de fenêtre et de balcon vitré",
+              "Non"
+            ],
+            [
+              "Portray",
+              "Les supports portray sont fixés au dormant, le rail se pose sur les languettes",
+              "Châssis en PVC",
+              "Oui, pour les supports"
+            ],
+            [
+              "À consoles",
+              "Les consoles sont vissées au mur, au plafond ou au dormant",
+              "Mur, plafond, vitrage fixe et ouverture sans niche",
+              "Oui"
+            ],
+            [
+              "Magnétique",
+              "Un aimant attire une contre-pièce sur la parclose ou une surface en fer",
+              "Fenêtres en PVC, aluminium et bois ; porte en acier",
+              "Non"
+            ],
+            [
+              "Motorisé",
+              "Le moteur se trouve dans le rail ; le rail est fixé par l'un des autres modes",
+              "Ouverture proche d'une source d'alimentation",
+              "Selon le mode choisi"
+            ]
+          ],
+          "caption": "Comparaison des sept modes de pose"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Choisir la méthode en quatre questions"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Avez-vous le droit de percer ? Si vous êtes locataire ou ne voulez pas toucher au profilé, le ruban adhésif, les crochets ou l'aimant s'imposent.",
+            "Où le store va-t-il se fixer ? L'ouvrant, la parclose, le mur et le plafond demandent chacun une méthode différente.",
+            "Le store est-il large ou lourd ? Sur une grande ouverture, la vis ou la console est généralement plus sûre.",
+            "Faut-il une manœuvre manuelle ou à distance ? Si vous voulez un moteur, prévoyez l'alimentation dès le départ."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Sur le profilé d'un balcon vitré à double vitrage, certains fabricants déconseillent le vissage. Le type adhésif ou à crochets s'impose alors. Sur un vitrage sans ouvrant, la suspension est impossible. Au mur et au plafond, il faut des consoles ; sur une plaque de plâtre ou du béton cellulaire, la fixation se choisit selon le matériau. Examinez l'état du cadre, pas seulement celui du verre. Une photo du cadre accélère ce choix. Le vitrage de toit incliné ne relève pas de ces sept types ; pour cet usage, consultez le <a href=\"/fr/store-plisse-incline/\">store plissé incliné</a>. Si vous cherchez un caisson qui suit l'ouvrant, le <a href=\"/fr/store-plisse-en-caisson/\">système en caisson</a> est présenté à part.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "La limite de chaque méthode"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Vissé : perce le profilé de façon permanente ; les trous de vis restent visibles après la dépose.",
+            "Adhésif : le ruban ne tient pas si le support est poussiéreux, humide ou très chaud ; la dépose peut laisser des traces.",
+            "À crochets : ne fonctionne que sur les ouvrants ; exige un profilé plat pour poser le crochet.",
+            "Portray : exige un châssis compatible avec le support ; le terme varie d'un fabricant à l'autre.",
+            "À consoles : exige une cheville adaptée au mur ; la plaque de plâtre porte peu de charge.",
+            "Magnétique : ne tient que sur un support adapté ; l'aluminium, le bois et l'inox ne retiennent pas l'aimant.",
+            "Motorisé : exige une source d'alimentation ; le raccordement fixe de 230 V revient à un électricien qualifié."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Trois contrôles communs avant la pose"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Les trois contrôles sont les mêmes pour tous les types. Vérifiez d'abord la mesure ; le <a href=\"/fr/guide-de-mesure/\">guide de mesure</a> indique la largeur, la hauteur et la profondeur. Examinez ensuite le support : la <u>profondeur de la parclose</u>, l'épaisseur de l'ouvrant, la nature du mur. Assurez-vous enfin que le tissu ne touchera pas le verre. Un jeu entre le tissu et le verre est demandé, car la chaleur emprisonnée sollicite la vitre. Chez un fabricant allemand, ce jeu est de 5 mm pour l'occultant et de 20 mm pour la structure en nid d'abeille ; <em>la notice de votre produit fait foi</em>. Les étapes générales sont réunies dans le <a href=\"/fr/guide-de-pose/\">guide de pose</a>. Ces trois vérifications évitent une pièce erronée après la commande. Un avertissement distinct du fabricant est prioritaire.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Sécurité des enfants"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>La pose est le premier maillon de la protection de l'enfant. La norme de performance des stores intérieurs, sécurité comprise, est la TS EN 13120. En Turquie, elle figure en annexe du communiqué sur le contrôle de conformité de certains produits de consommation. La norme traite du risque d'étranglement lié au cordon accessible. La décision 2011/477/UE de la Commission européenne exige que le dispositif de protection soit intégré au produit. Un produit sans cordon ou motorisé réduit le danger à la source. Si vous posez un modèle à cordon, fixez le cordon hors de portée de l'enfant. Éloignez le lit et les meubles de la vitre. Dans une chambre d'enfant, cette distinction compte davantage. Les détails figurent sur la page <a href=\"/fr/securite-des-enfants/\">sécurité des enfants</a>.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Seul ou avec un professionnel ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Sur une ouverture basse et petite, la pose en autonomie est possible. Sur une vitre haute, difficile d'accès ou très large, une seconde personne est nécessaire. La ligne électrique qui exige un raccordement secteur de 230 V <strong>relève d'un électricien qualifié</strong>. Dans votre zone de service, l'équipe de <a href=\"/fr/pose-gratuite/\">pose gratuite</a> installe le store à votre fenêtre ; dans les autres départements, le produit arrive par transporteur. Si vous hésitez, envoyez <strong>une photo de la section de parclose et du vitrage</strong>. Le type adapté se détermine à partir de ces photos. Si vous utilisez un escabeau, choisissez un sol stable et antidérapant. Un niveau à bulle et une perceuse suffisent pour la plupart des poses. Cela évite aussi une commande erronée.</p>"
+        }
+      ],
+      "faq": [
+        {
+          "question": "Quels types de pose évitent le perçage ?",
+          "answer": "Le type adhésif se fixe au support par ruban, le type à crochets s'accroche au profilé de l'ouvrant, le type magnétique s'enclenche sur une contre-pièce de la parclose ou sur une surface en fer. Aucun ne demande de perceuse. Avec l'adhésif, le support doit être propre, sec et plat ; avec les crochets, le profilé doit pouvoir les porter ; avec l'aimant, le support doit retenir l'attraction."
+        },
+        {
+          "question": "Quel type de pose convient à un logement en location ?",
+          "answer": "Si vous ne voulez pas percer, le type adhésif, à crochets ou magnétique convient. Le type à crochets se retire facilement. Avec l'adhésif, des traces peuvent rester à la dépose ; mieux vaut le savoir dès le départ."
+        },
+        {
+          "question": "Quel type faut-il pour une fenêtre de toit ou un vitrage incliné ?",
+          "answer": "Ces sept types ne concernent pas les fenêtres de toit inclinées. Le système de store plissé incliné destiné à ces ouvertures est présenté sur une page distincte."
+        },
+        {
+          "question": "Réalisez-vous la pose ?",
+          "answer": "Dans les zones de service, vous pouvez choisir la pose à la commande. Dans les autres départements, le produit arrive par transporteur ; les étapes des pages de chaque type et le guide de mesure vous guident."
+        },
+        {
+          "question": "Avec quel type de pose installe-t-on un store motorisé ?",
+          "answer": "Le moteur n'est pas un type indépendant. Le rail se fixe par la méthode vissée ou à consoles, le moteur s'y ajoute. L'alimentation se choisit séparément."
+        }
+      ]
     }
+  }
 }

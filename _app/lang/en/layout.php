@@ -42,6 +42,7 @@ return [
         'categories' => 'Categories',
         'products' => 'Products',
         'blog' => 'Blog Posts',
+        'blog-categories' => 'Blog Categories',
         'systems' => 'Systems',
         'comparisons' => 'Comparisons',
         'service-regions' => 'Service Regions',

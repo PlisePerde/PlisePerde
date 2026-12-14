@@ -17,7 +17,6 @@ use Illuminate\Support\Carbon;
  * @property int $post_id
  * @property string $locale
  * @property string $title
- * @property string|null $category_label
  * @property string|null $excerpt
  * @property array<string, mixed> $content_blocks
  * @property int $content_version
@@ -28,7 +27,7 @@ use Illuminate\Support\Carbon;
  * @property Carbon|null $ai_drafted_at
  */
 #[ObservedBy(PageCacheObserver::class)]
-#[Fillable(['post_id', 'locale', 'title', 'excerpt', 'category_label', 'content_blocks', 'content_version', 'reading_minutes', 'is_ready', 'source_changed_at', 'reviewed_at', 'ai_drafted_at'])]
+#[Fillable(['post_id', 'locale', 'title', 'excerpt', 'content_blocks', 'content_version', 'reading_minutes', 'is_ready', 'source_changed_at', 'reviewed_at', 'ai_drafted_at'])]
 final class PostTranslation extends Model
 {
     protected function casts(): array

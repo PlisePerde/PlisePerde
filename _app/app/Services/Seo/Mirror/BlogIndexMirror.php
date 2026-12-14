@@ -4,35 +4,37 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Mirror;
 
+use App\Services\Content\BlogCategoryPages;
+use App\Services\Content\BlogPageTexts;
 use App\Services\Content\PublishedPosts;
 use App\Services\Localization\ShopClock;
-use App\Services\Seo\SeoMetaResolver;
 use App\Services\Store\ProductText;
-use App\ValueObjects\SeoTarget;
 
 /**
- * The mirror of the blog index (AI-01): the introduction, the topics and every published post of the language, newest first, each
- * with its date, reading time, topic and excerpt, linking its own mirror when it answers.
+ * The mirror of the blog index (AI-01): the introduction, the categories, every published post of the language, newest first, each
+ * with its date, reading time, category and excerpt, linking its own mirror when it answers, and the trust block and next step the page shows.
  */
 final readonly class BlogIndexMirror
 {
-    public function __construct(private MirrorRenderer $renderer, private PublishedPosts $posts, private SeoMetaResolver $seo, private ShopClock $clock, private ProductText $text) {}
+    public function __construct(private MirrorRenderer $renderer, private PublishedPosts $posts, private ShopClock $clock, private ProductText $text, private BlogCategoryPages $categories, private BlogPageTexts $texts) {}
 
     /**
      * @param  \Closure(string): string  $linkTo  the address of a post by its slug: its mirror when it answers, its page otherwise
+     * @param  \Closure(string): string  $categoryLinkTo  the same for a category page
      */
-    public function render(string $locale, string $canonical, \Closure $linkTo): string
+    public function render(string $locale, string $canonical, \Closure $linkTo, \Closure $categoryLinkTo): string
     {
-        return $this->renderer->inLocale($locale, function () use ($locale, $canonical, $linkTo): string {
-            $row = $this->seo->row(SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX), $locale);
-            $summary = trim((string) $row?->meta_description) !== '' ? trim((string) $row?->meta_description) : (string) __('store.blog.intro');
-            $topics = array_values($this->posts->topics($locale));
+        return $this->renderer->inLocale($locale, function () use ($locale, $canonical, $linkTo, $categoryLinkTo): string {
+            $texts = $this->texts->for($locale);
+            $summary = $texts['intro'] ?? (string) __('store.blog.intro');
+            $categories = $this->categories->cards($locale);
             $lines = [];
 
             foreach ($this->posts->latest($locale, config()->integer('seo.mirror.list_limit')) as $post) {
                 $slug = basename(rtrim($post['url'], '/'));
                 $meta = array_filter([
                     $post['date'] === null ? '' : $this->clock->displayDate($post['date']),
+                    $post['updated'] === null ? '' : (string) __('blog.updated', ['date' => $this->clock->displayDate($post['updated'])]),
                     $post['minutes'] === null ? '' : (string) __('store.blog.minutes', ['count' => $post['minutes']]),
                     $post['category'] ?? '',
                 ], static fn (string $part): bool => $part !== '');
@@ -46,9 +48,13 @@ final readonly class BlogIndexMirror
                 'canonical' => $canonical,
                 'facts' => array_filter([
                     (string) __('mirror_pages.post_count') => (string) count($lines),
-                    (string) __('mirror_pages.topics') => implode(', ', $topics),
+                    (string) __('mirror_pages.topics') => implode(', ', array_column($categories, 'name')),
                 ], static fn (string $value): bool => $value !== '' && $value !== '0'),
-                'sections' => SectionList::of([[(string) __('mirror_pages.blog_posts'), $lines === [] ? (string) __('store.blog.empty') : null, $lines]]),
+                'sections' => SectionList::of(array_values(array_filter([
+                    $categories === [] ? null : [(string) __('blog.topics'), null, array_map(fn (array $card): string => '['.$card['title'].']('.$categoryLinkTo(basename(rtrim($card['path'], '/'))).')'.($card['summary'] === null || trim($card['summary']) === '' ? '' : ' — '.trim($card['summary'])), $categories)],
+                    [(string) __('mirror_pages.blog_posts'), $lines === [] ? (string) __('store.blog.empty') : null, $lines],
+                    $texts['trust_text'] === null ? null : [$texts['trust_title'] ?? (string) __('blog.trust'), $texts['trust_text'], []],
+                ]))),
                 'withContact' => true,
             ]);
         });

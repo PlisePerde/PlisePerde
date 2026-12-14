@@ -1,0 +1,865 @@
+{
+ "kind": "mounting",
+ "locales": {
+  "tr": {
+   "title": "Mıknatıslı Plise Perde",
+   "slug": "miknatisli-plise-perde",
+   "summary": "Mıknatıslı tipte perde, delik açılmadan mıknatısın çekimiyle çıtaya ya da metal yüzeye tutunur. Hangi zemine uyduğu, takma adımları ve sınırları bu sayfada.",
+   "meta_title": "Mıknatıslı Plise Perde: Delmeden Takma ve Sınırlar",
+   "meta_description": "Mıknatıslı Plise Perde: çerçeveli ve metal yüzeyli iki düzen, hangi doğramaya uyduğu, takma adımları, sık hatalar, sökme ve mıknatıs güvenliği.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Mıknatıslı plise perde, delik açmadan yerine oturur; tutan güç mıknatıstır. Düzen iki biçimde görülür. Birincisinde perde, ince bir alüminyum çerçeveyle birlikte gelir. Çerçeve, pencereye tutturulan bantlara kenetlenir. İkincisinde mıknatıs, çelik kapı gibi demir içeren bir satha doğrudan tutunur. İki yolda da matkap, dübel ve vida devre dışı kalır. Kiracılar ile doğramaya dokunmak istemeyenler için bu yol cazip olur. Karşılığında bir koşul vardır: <strong>çekim yalnız uygun zeminde işler</strong>. Cam arası mıknatıslı sistem ise ayrı bir üründür; fark aşağıda açıklanıyor.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mıknatıs Perdeyi Nasıl Tutar?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İki parça birlikte çalışır. Perde gövdesinin arka yüzünde mıknatıslı şeritler uzanır. Çıtada bunların eşi bulunur; eş, mıknatıslı olabileceği gibi çelik bir bant da olabilir. Hangisinin kullanıldığını ürünün talimatı söyler. Çıtanın genişliği, şeritlerin sığacağı yeri belirler. Bu ikili, delik açmadan sabit bir tutuş sağlar. Gövde yaklaştırılınca iki yüz birbirini çeker. Cam silinecekse birim elle çekilip çıkarılır, sonra aynı yere döner. Çelik kapıda eşe gerek kalmaz; kapının kendisi mıknatısı çeker. Çekim gücü mıknatısın boyutuna ve cinsine bağlıdır. <em>Üreticinin belgesindeki taşıma değeri</em> esastır.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Düzen",
+      "Mıknatıs nerede",
+      "Uyduğu malzeme",
+      "Dikkat"
+     ],
+     "rows": [
+      [
+       "Çerçeveli birim",
+       "Gövdenin arkasında; eşi çıtada",
+       "PVC, alüminyum ve ahşap doğrama",
+       "Eşin oturduğu çıta temiz ve düz olmalı"
+      ],
+      [
+       "Doğrudan metal",
+       "Rayın üzerinde",
+       "Demir ya da çelik içeren kapı",
+       "Alüminyum, ahşap ve paslanmaz çelik mıknatısı tutmaz"
+      ]
+     ],
+     "caption": "Mıknatıslı iki düzenin karşılaştırması"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Başlamadan Önce Hazırlanacaklar"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Perde, mıknatıslı şeritler ve varsa ek parçalar; kutudaki talimat.",
+      "Alkollü bez; yağ ve toz kalmamalı.",
+      "Cetvel; çıtanın ve kapının düzlüğünü yoklamak için.",
+      "Metre; çıta genişliği ile derinliği için.",
+      "Buzdolabı mıknatısı; demir kapıda ön deneme için."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mıknatıslı Plise Perde Nasıl Takılır?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Çıtayı ya da kapıyı alkollü bezle silin; kuruyana dek bekleyin.",
+      "Demir kapıda, buzdolabı mıknatısını dört kenara tutup kavramasını deneyin.",
+      "Çıtaya oturan birimde eşleri, perdedekilerle hizalayarak yerleştirin.",
+      "Bandın tutunması için talimatta yazılan süreyi bekleyin.",
+      "Perdeyi yaklaştırın; iki yüzün birbirini çekip kenetlendiğini yoklayın.",
+      "Perdeyi açıp kapatın; gövdenin kaymadığını doğrulayın."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ölçü, perdenin oturacağı çıtaya göre alınır; <a href=\"/olcu-rehberi/\">ölçü rehberi</a> ayrıntıyı verir. Birimde en, boy ve alan için üst sınır bulunur; sipariş ekranındaki sınırlar bağlayıcıdır. Bu değerler üründen ürüne farklıdır. Bir üretici, ahşap pencerede bandın ince çivilerle de tutturulmasını öğütler. Çok sıcak ya da nemli çıtada bant tutmayabilir. <u>Bandın oturduğu yer</u> bu yüzden ilk günden temiz tutulur. Yanlardaki ışık aralığı rahatsız ediyorsa yan kılavuzlu modeller bunu azaltır. Dokulu ya da kaplamalı malzemede bağ zayıflar; önce görünmeyen bir köşede deneyin.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Yaygın Hatalar ve Çözümleri"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Çerçeve neden kalkar? Çoğu zaman eşin oturduğu yer yüzünden olur. Yağlı ya da tozlu çıta, bandı bırakır. Soğuk, nemli ortamda bağ da zayıflar; ılık, kuru bir gün seçin. Demir kapıda perde kayıyorsa çekim yetmiyor demektir. Ağır kumaş ve geniş perde bunu artırır. Üçüncü sık şikâyet kenardaki ince ışık çizgisidir. Tablo üç belirtiyi nedenleriyle yan yana eşler. Hiçbir çözüm yeni parça istemez; silip yeniden denemek çoğu zaman yeter. Sorun sürerse <a href=\"/yapiskanli-plise-perde/\">yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\">kancalı</a> tipe bakın.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Belirti",
+      "Olası neden",
+      "Çözüm"
+     ],
+     "rows": [
+      [
+       "Birim zamanla kalkıyor",
+       "Eş yağlı ya da tozlu çıtaya oturmuş",
+       "Eşi sökün, çıtayı alkolle temizleyin, yenisini takın"
+      ],
+      [
+       "Demir kapıda perde kayıyor",
+       "Çekim gücü yetmiyor",
+       "Buzdolabı mıknatısıyla deneyin; tutmuyorsa başka tip seçin"
+      ],
+      [
+       "Kenarlarda ışık çizgisi",
+       "Perde ile çıta aralığında boşluk var",
+       "Yan kılavuzlu model ya da karartma kumaşı seçin"
+      ]
+     ],
+     "caption": "Belirti, neden ve çözüm"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mıknatıslı Perdeyi Sökmek"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sökmek, birimi çekip çıkarmaktan ibarettir. Cam silmek ya da perdeyi yıkamak için bu yeter. Çıtadaki eşler yerinde kalır. Onları da almak isterseniz yapışkanlı tipin kuralları işler: bant ısıtılır, yavaşça sıyrılır, kalan iz çözücüyle silinir. Boyalı çıtada boya kalkabilir. Kiracıysanız bunu önceden hesaba katın. Demir kapıda iş daha basittir; perde çekilir, iz kalmaz. Yalnız mıknatısla kapı yüzü aralığına kum girerse çizik oluşabilir. Perdeyi geri takmadan önce her iki yüzü de bir bezle silmek, bu sorunu önler. Boya konusunda tereddüt varsa gizli bir noktada deneme yapın.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Küçük Mıknatıslar ve Çocuklar"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Minik bir mıknatıs, çocuk için ciddi risk demektir. İki ya da daha fazla mıknatıs yutulursa bağırsak duvarından birbirini çekebilir. Bu durum çoğu kez ameliyat gerektirir. Yaralanma saatler içinde başlayabilir. <strong>Yutma şüphesi varsa belirti beklemeden</strong> bir sağlık kuruluşuna gidin. Montaj sırasında artıkları ve yedekleri çocuğun erişemeyeceği yere koyun. Düşen mıknatısı bulmadan işe devam etmeyin. Tüketici güvenliği kurumları aynı uyarıyı yapar. Uyarı yalnız bebekler için değil, nesneleri ağza götüren herkes için geçerlidir. Kordonsuz modellerde de aynı dikkat gösterilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Cam Arası Mıknatıslı Sistemden Farkı"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Satışta \"mıknatıslı sistem\" adı başka bir ürün için de geçer: çift camın iç boşluğuna yerleşen perde. Orada dışarıdaki mekanizma, camın içindeki perdeyi mıknatısla hareket ettirir; cam delinmez. Kumaş camın içinde kaldığından toz ve dokunuştan uzak durur. Bu ürün çıtaya takılmaz, ısıcam ünitesinin bir bileşenidir. Bu sayfa ise oda tarafında duran plise perdeyi anlatır. İkisinin ortak noktası yalnızca mıknatıstır. Cam arası çözüm arıyorsanız ısıcam üreticisinden bilgi alın. Boy ve montaj orada camla birlikte kararlaştırılır, siparişi de bu doğrultuda verirsiniz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ne Zaman Usta Çağırmalı?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hangi durumda dışarıdan yardım gerekir? Geniş ya da yüksek bir açıklıkta mıknatıs tek başına yetmeyebilir. Ağırlık arttıkça bağ zorlaşır. Doğrama türünden emin değilseniz de aynı yolu izleyin. Kapının hangi alaşımdan yapıldığını bilmiyorsanız deneme yapmak güvenlidir; yine de emin olamazsanız yardım alın. Sabit camda ve kapı kanadında çıta ölçüsü farklıdır. Böyle durumlarda <a href=\"/montaj/\">montaj hizmeti</a> ekibine danışmak yanlış siparişi önler. Hizmet bölgesi dışındaysanız çıtanın ve kapının fotoğrafını göndermeniz yeter. Delik açabiliyorsanız <a href=\"/vidali-plise-perde/\">vidalı</a> tip daha sağlam bir bağ kurar; seçim kalıcılıkla kolay söküm arasındadır.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Mıknatıslı plise perde her doğramaya takılır mı?",
+     "answer": "Çerçeveli birim PVC, alüminyum ve ahşap doğramada çalışır; eşi çıtaya oturur. Doğrudan metal düzeni yalnızca demir ya da çelik içeren kapıda tutar."
+    },
+    {
+     "question": "Kapımın mıknatısı tutup tutmadığını nasıl anlarım?",
+     "answer": "Buzdolabı mıknatısını perdenin oturacağı yere tutun. Dört kenarı da deneyin. Alüminyum, ahşap ve paslanmaz çelik çoğu kez mıknatısı tutmaz."
+    },
+    {
+     "question": "Mıknatıslı tip vidalı kadar sağlam mıdır?",
+     "answer": "Genellikle değildir. Vidalı tip kalıcı bir bağ kurar. Mıknatıslı tip, deliksiz takma ve kolay söküm için seçilir."
+    },
+    {
+     "question": "Kiralık evde mıknatıslı tip uygun mudur?",
+     "answer": "Delik açmadığı için uygundur. Çerçeveli birimde eş yapışkanla tutunur; sökerken boyalı çıtada iz kalabilir."
+    }
+   ]
+  },
+  "en": {
+   "title": "Magnetic Pleated Blind",
+   "slug": "magnetic-pleated-blind",
+   "summary": "On a magnetic pleated blind, magnets hold the blind to the glazing bead or a steel surface without drilling. Which surfaces suit it, the fitting steps and its limits are on this page.",
+   "meta_title": "Magnetic Pleated Blind: No-Drill Fitting and Limits",
+   "meta_description": "Magnetic Pleated Blind: the framed and steel-surface layouts, which frames suit them, fitting steps, common faults, removal and magnet safety for you.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>A magnetic pleated blind sits in place without drilling; magnets hold it. The layout comes in two forms. In the first, the blind arrives with a slim aluminium frame. The frame locks onto strips attached to the window. In the second, the magnet clings directly to a surface that contains iron, such as a steel door. Both ways leave the drill, plugs and screws out of the job. Tenants and anyone who would rather not touch the frame find this route attractive. One condition applies: <strong>the pull works only on a suitable surface</strong>. A between-the-glass magnetic system is a different product; the difference is explained below.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How Does the Magnet Hold the Blind?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Two parts work together. Magnetic strips run along the back of the blind body. The glazing bead carries their counterpart; it may be magnetic, or it may be a steel strip. The product instructions say which one is used. The width of the bead decides where the strips fit. Once the body is brought close, the two faces pull together. Together they give a firm hold without a single hole. To clean the glass, the unit is drawn off by hand and returns to the same place. On a steel door no counterpart is needed; the door itself attracts the magnet. Pull depends on the size and grade of the magnet. <em>The load value in the manufacturer's document</em> is what counts.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Layout",
+      "Where the magnet is",
+      "Suitable material",
+      "Watch out"
+     ],
+     "rows": [
+      [
+       "Framed unit",
+       "On the back of the body; counterpart on the bead",
+       "PVC, aluminium and wooden window frames",
+       "The bead under the counterpart must be clean and flat"
+      ],
+      [
+       "Directly on metal",
+       "Along the headrail",
+       "Doors or frames containing iron or steel",
+       "Aluminium, wood and stainless steel do not hold the magnet"
+      ]
+     ],
+     "caption": "Comparison of the two magnetic layouts"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What to Prepare Before You Start"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "The blind, the magnetic strips and any extra parts; the instructions in the box.",
+      "A cloth with alcohol; no grease or dust may remain.",
+      "A ruler; to check that the bead and the door face are flat.",
+      "A tape measure; for the width and depth of the bead.",
+      "A fridge magnet; for a trial on a steel door."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How to Fit a Magnetic Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Wipe the bead or the door with the alcohol cloth; wait until it is dry.",
+      "On a steel door, hold a fridge magnet to all four edges and test its grip.",
+      "On a framed unit, place the counterparts on the bead, aligned with those on the blind.",
+      "Wait for the time the instructions give so the tape can set.",
+      "Bring the blind close; feel the two faces pull together and lock.",
+      "Open and close the blind; check that the body does not shift."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Measure to the bead where the blind will sit; the <a href=\"/en/measuring-guide/\">measuring guide</a> gives the detail. A framed unit has an upper limit for width, height and area; the limits on the order screen are therefore binding. These values differ from product to product. One manufacturer advises fixing the tape with thin nails as well on a wooden window. On a very hot or damp bead the tape may not hold. Keep <u>the spot under the tape</u> clean from day one. If the gap at the sides bothers you, models with side guides reduce it. On a textured or coated material the bond weakens; test a hidden corner first.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Common Faults and How to Fix Them"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Why does the frame come loose? Mostly because of the spot under the counterpart. A greasy or dusty bead lets the tape go. In a cold, damp room the bond weakens too; pick a mild, dry day. If the blind slides on a steel door, the pull is not enough. A heavy fabric and a wide blind make it worse. The third common complaint is the thin line of light at the edge. The table pairs three symptoms with their causes. No remedy needs a new part; wiping and trying again is usually enough. If the problem persists, look at the <a href=\"/en/adhesive-pleated-blind/\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\">hook</a> type.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Symptom",
+      "Likely cause",
+      "Remedy"
+     ],
+     "rows": [
+      [
+       "The unit slowly comes loose",
+       "The counterpart sits on a greasy or dusty bead",
+       "Remove it, clean the bead with alcohol, fit a new one"
+      ],
+      [
+       "The blind slides on a steel door",
+       "The pull is not strong enough",
+       "Test with a fridge magnet; if it does not hold, choose another type"
+      ],
+      [
+       "A line of light at the edges",
+       "A gap remains between the blind and the bead",
+       "Choose a model with side guides or a blackout fabric"
+      ]
+     ],
+     "caption": "Symptom, cause and remedy"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Removing a Magnetic Blind"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Removing it means drawing the unit off. That is enough to clean the glass or wash the blind. The counterparts on the bead stay where they are. To take them off as well, the rules of the adhesive type apply: the tape is warmed, peeled slowly, and the residue wiped away with a solvent. Paint on the bead may lift. Tenants should allow for this beforehand. On a steel door the job is simpler; the blind is drawn off and no mark remains. Grit between the magnet and the door face can scratch, though. Wipe both faces with a cloth before refitting the blind. If you doubt the paint, test a hidden spot.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Small Magnets and Children"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A tiny magnet is a serious risk for a child. If two or more magnets are swallowed, they can pull towards each other through the intestinal wall. This often calls for surgery. The injury can start within hours. <strong>If you suspect swallowing, do not wait for symptoms</strong> and go to a health facility. During fitting, keep offcuts and spares out of a child's reach. Do not carry on until you have found a magnet that has dropped. Consumer safety bodies give the same warning. It applies not only to babies, but to anyone who puts objects in the mouth. The same care applies to cordless models.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "How It Differs from the Between-the-Glass Magnetic System"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In shops the name “magnetic system” also belongs to another product: a blind that sits inside the cavity of a double-glazed unit. There a mechanism on the outside moves the blind in the glass by magnet; the glass is never drilled. The fabric stays inside the glass, away from dust and touch. This product is not fitted to the bead; it is a component of the glazed unit. This page, by contrast, covers the pleated blind that stands on the room side. The two share only the magnet. If you want a between-the-glass solution, ask the glazing manufacturer. Height and fitting are agreed there together with the glass, and you place the order accordingly.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When to Call a Fitter"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>When does it call for outside help? On a wide or tall opening, a magnet may not be enough on its own. As weight grows, the bond struggles. If you do not know which alloy the door is made of, a trial is safe; if you still cannot be sure, ask for help. On fixed glass and on a door leaf, the bead measures differently. In such cases the <a href=\"/en/free-installation/\">installation service</a> team can prevent a wrong order. Outside the service area, a photo of the bead and the door is enough. If you can drill, the <a href=\"/en/screwed-pleated-blind/\">screwed</a> type makes a firmer bond; the choice lies between permanence and easy removal.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Does a magnetic pleated blind fit every window?",
+     "answer": "The framed unit works on PVC, aluminium and wooden windows; the counterpart sits on the bead. The steel-surface layout holds only on doors containing iron or steel."
+    },
+    {
+     "question": "How do I know whether my door holds a magnet?",
+     "answer": "Hold a fridge magnet where the blind will sit. Test all four edges. Aluminium, wood and stainless steel often do not hold a magnet."
+    },
+    {
+     "question": "Is the magnetic type as firm as the screwed type?",
+     "answer": "Usually not. The screwed type makes a lasting bond. The magnetic type is chosen for drill-free fitting and easy removal."
+    },
+    {
+     "question": "Is the magnetic type suitable for a rented home?",
+     "answer": "It is, because it needs no drilling. On a framed unit the counterpart holds with adhesive; removal can leave a mark on painted beads."
+    }
+   ]
+  },
+  "de": {
+   "title": "Plissee mit Magnet",
+   "slug": "plissee-mit-magnet",
+   "summary": "Beim Typ mit Magnet halten Magnete das Plissee ohne Bohren an der Glasleiste oder einer Stahlfläche. Welcher Untergrund passt, die Montageschritte und die Grenzen stehen auf dieser Seite.",
+   "meta_title": "Plissee mit Magnet: Montage ohne Bohren und Grenzen",
+   "meta_description": "Plissee mit Magnet: Rahmeneinheit und Stahlfläche, passende Fenster, Montageschritte, häufige Fehler, Abnehmen und Sicherheit im Umgang mit Magneten.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Plissee mit Magnet sitzt ohne Bohren an seinem Platz; ein Magnet hält es. Die Bauweise gibt es in zwei Formen. In der ersten kommt das Plissee mit einem schlanken Aluminiumrahmen. Der Rahmen rastet an Streifen ein, die am Fenster haften. In der zweiten haftet der Magnet direkt an einer eisenhaltigen Fläche, etwa einer Stahltür. Bohrer, Dübel und Schrauben bleiben in beiden Fällen unbenutzt. Mieter und alle, die den Rahmen nicht anfassen möchten, finden diesen Weg reizvoll. Eine Bedingung gilt: <strong>Der Magnet hält nur auf geeignetem Untergrund</strong>. Ein Magnetsystem zwischen den Scheiben ist ein anderes Produkt; der Unterschied folgt weiter unten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wie hält der Magnet das Plissee?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Zwei Teile arbeiten zusammen. Auf der Rückseite des Plisseekörpers verlaufen Magnetstreifen. Die Glasleiste trägt das Gegenstück; es kann magnetisch sein oder ein Stahlband. Welches verwendet wird, steht in der Anleitung des Produkts. Die Breite der Leiste bestimmt, wo die Streifen Platz finden. Nähert man den Körper, ziehen sich beide Seiten an. Zusammen ergeben sie einen festen Halt ohne ein einziges Loch. Zum Reinigen der Scheibe zieht man die Einheit von Hand ab; sie kehrt an dieselbe Stelle zurück. An einer Stahltür entfällt das Gegenstück; die Tür selbst zieht den Magneten an. Die Haftkraft hängt von Größe und Güte des Magneten ab. <em>Der Tragwert im Herstellerdokument</em> ist maßgeblich.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bauweise",
+      "Wo sitzt der Magnet",
+      "Geeignetes Material",
+      "Achtung"
+     ],
+     "rows": [
+      [
+       "Rahmeneinheit",
+       "Auf der Rückseite des Körpers; Gegenstück an der Leiste",
+       "Fenster aus Kunststoff, Aluminium und Holz",
+       "Die Leiste unter dem Gegenstück muss sauber und eben sein"
+      ],
+      [
+       "Direkt auf Metall",
+       "Entlang der Schiene",
+       "Türen oder Rahmen mit Eisen oder Stahl",
+       "Aluminium, Holz und Edelstahl halten den Magneten nicht"
+      ]
+     ],
+     "caption": "Vergleich der beiden Magnet-Bauweisen"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Das sollten Sie vor dem Start bereitlegen"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Plissee, Magnetstreifen und eventuelle Zusatzteile; die Anleitung aus dem Karton.",
+      "Ein Tuch mit Alkohol; Fett und Staub dürfen nicht bleiben.",
+      "Ein Lineal; zum Prüfen der Ebenheit von Leiste und Türfläche.",
+      "Ein Maßband; für Breite und Tiefe der Leiste.",
+      "Ein Kühlschrankmagnet; für den Test an einer Stahltür."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "So montieren Sie ein Plissee mit Magnet"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Leiste oder Tür mit dem Alkoholtuch abwischen; trocknen lassen.",
+      "Bei einer Stahltür den Kühlschrankmagneten an alle vier Kanten halten und die Haftung prüfen.",
+      "Bei einer Rahmeneinheit die Gegenstücke deckungsgleich zu denen am Plissee auf die Leiste setzen.",
+      "Die in der Anleitung genannte Zeit abwarten, damit das Band haftet.",
+      "Das Plissee annähern; spüren, wie sich beide Seiten anziehen und einrasten.",
+      "Das Plissee öffnen und schließen; prüfen, dass der Körper nicht verrutscht."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gemessen wird bis zur Leiste, auf der das Plissee sitzt; die <a href=\"/de/messanleitung/\">Messanleitung</a> nennt die Einzelheiten. Eine Rahmeneinheit hat Obergrenzen für Breite, Höhe und Fläche; die Grenzen im Bestellbildschirm sind daher verbindlich. Diese Werte unterscheiden sich von Produkt zu Produkt. Ein Hersteller rät bei Holzfenstern, das Band zusätzlich mit dünnen Nägeln zu sichern. Auf einer sehr heißen oder feuchten Leiste kann das Band nicht halten. Halten Sie <u>die Stelle unter dem Band</u> ab dem ersten Tag sauber. Stört der seitliche Lichtspalt, verringern Modelle mit Seitenführung ihn. Auf strukturierten oder beschichteten Flächen lässt die Haftung nach; testen Sie zuerst eine verdeckte Ecke.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Häufige Fehler und ihre Lösung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Warum löst sich der Rahmen? Meist liegt es an der Stelle unter dem Gegenstück. Eine fettige oder staubige Leiste lässt das Band los. Auch in kalten, feuchten Räumen lässt der Halt nach; wählen Sie einen milden, trockenen Tag. Rutscht das Plissee an einer Stahltür, reicht die Haftkraft nicht. Schwerer Stoff und große Breite verschärfen das. Die dritte häufige Klage ist die dünne Lichtlinie am Rand. Die Tabelle ordnet drei Anzeichen ihren Ursachen zu. Keine Lösung braucht ein neues Teil; Abwischen und erneut Versuchen genügt meist. Bleibt das Problem, schauen Sie sich den Typ <a href=\"/de/plissee-mit-klebeband/\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\">mit Haken</a> an.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Anzeichen",
+      "Mögliche Ursache",
+      "Lösung"
+     ],
+     "rows": [
+      [
+       "Die Einheit löst sich nach und nach",
+       "Das Gegenstück sitzt auf fettiger oder staubiger Leiste",
+       "Abnehmen, die Leiste mit Alkohol reinigen, ein neues anbringen"
+      ],
+      [
+       "Das Plissee rutscht an der Stahltür",
+       "Die Haftkraft reicht nicht",
+       "Mit dem Kühlschrankmagneten testen; hält er nicht, einen anderen Typ wählen"
+      ],
+      [
+       "Lichtlinie an den Rändern",
+       "Zwischen Plissee und Leiste bleibt ein Spalt",
+       "Modell mit Seitenführung oder Verdunklungsstoff wählen"
+      ]
+     ],
+     "caption": "Anzeichen, Ursache und Lösung"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Das Plissee mit Magnet abnehmen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Abnehmen heißt, die Einheit abzuziehen. Das genügt, um die Scheibe zu reinigen oder das Plissee zu waschen. Die Gegenstücke an der Leiste bleiben sitzen. Soll auch das weg, gelten die Regeln des Typs mit Klebeband: Das Band wird erwärmt, langsam abgezogen, der Rest mit Lösungsmittel abgewischt. Farbe an der Leiste kann abgehen. Mieter sollten das vorher einplanen. An einer Stahltür ist es einfacher; das Plissee wird abgezogen, es bleibt keine Spur. Sand zwischen Magnet und Türfläche kann allerdings kratzen. Wischen Sie vor dem erneuten Anbringen beide Flächen mit einem Tuch ab. Bei Zweifeln an der Farbe testen Sie eine verdeckte Stelle.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kleine Magnete und Kinder"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein winziger Magnet ist für ein Kind ein ernstes Risiko. Werden zwei oder mehr Magnete verschluckt, können sie sich durch die Darmwand anziehen. Das erfordert oft eine Operation. Die Verletzung kann binnen Stunden beginnen. <strong>Bei Verdacht auf Verschlucken warten Sie keine Beschwerden ab</strong> und gehen in eine medizinische Einrichtung. Bewahren Sie Reste und Ersatzteile bei der Montage außerhalb der Reichweite von Kindern auf. Arbeiten Sie nicht weiter, bevor ein heruntergefallener Magnet gefunden ist. Verbraucherschutzstellen geben dieselbe Warnung. Sie gilt nicht nur für Babys, sondern für jeden, der Gegenstände in den Mund nimmt. Auch bei schnurlosen Modellen gilt dieselbe Sorgfalt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Unterschied zum Magnetsystem zwischen den Scheiben"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Im Handel steht der Name „Magnetsystem“ auch für ein anderes Produkt: ein Plissee im Scheibenzwischenraum einer Isolierglaseinheit. Dort bewegt ein Mechanismus außen das Plissee im Glas per Magnet; das Glas wird nicht gebohrt. Der Stoff bleibt im Glas, fern von Staub und Berührung. Dieses Produkt wird nicht an der Leiste befestigt, sondern ist Teil der Glaseinheit. Diese Seite behandelt dagegen das Plissee auf der Raumseite. Beide verbindet nur der Magnet. Wer eine Lösung zwischen den Scheiben sucht, fragt den Isolierglashersteller. Höhe und Einbau werden dort gemeinsam mit dem Glas festgelegt, und Sie bestellen entsprechend.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann sollte ein Monteur kommen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wann braucht es fremde Hilfe? Bei einer breiten oder hohen Öffnung genügt ein Magnet womöglich nicht allein. Mit steigendem Gewicht fällt dem Halt die Arbeit schwerer. Wissen Sie nicht, aus welcher Legierung die Tür besteht, ist ein Test sicher; bleiben Zweifel, holen Sie Hilfe. An feststehendem Glas und am Türflügel misst die Leiste anders. Hier hilft das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a>, eine falsche Bestellung zu vermeiden. Außerhalb des Servicegebiets genügt ein Foto von Leiste und Tür. Wenn Sie bohren dürfen, bietet der Typ <a href=\"/de/plissee-mit-schrauben/\">mit Schrauben</a> eine festere Verbindung; die Wahl liegt zwischen Dauerhaftigkeit und leichtem Abbau.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Passt das Plissee mit Magnet an jedes Fenster?",
+     "answer": "Die Rahmeneinheit funktioniert an Fenstern aus Kunststoff, Aluminium und Holz; das Gegenstück sitzt an der Leiste. Die Bauweise auf Stahl hält nur an Türen mit Eisen oder Stahl."
+    },
+    {
+     "question": "Wie erkenne ich, ob meine Tür einen Magneten hält?",
+     "answer": "Halten Sie einen Kühlschrankmagneten dorthin, wo das Plissee sitzen soll. Prüfen Sie alle vier Kanten. Aluminium, Holz und Edelstahl halten Magnete oft nicht."
+    },
+    {
+     "question": "Ist der Typ mit Magnet so fest wie der mit Schrauben?",
+     "answer": "Meist nicht. Der Typ mit Schrauben schafft eine dauerhafte Verbindung. Den Typ mit Magnet wählt man für das Anbringen ohne Bohren und leichtes Abnehmen."
+    },
+    {
+     "question": "Eignet sich der Typ mit Magnet für eine Mietwohnung?",
+     "answer": "Ja, denn er braucht kein Bohren. Bei einer Rahmeneinheit haftet das Gegenstück per Klebestoff; beim Abnehmen kann auf lackierten Leisten eine Spur bleiben."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Store plissé magnétique",
+   "slug": "store-plisse-magnetique",
+   "summary": "Sur le type magnétique, des aimants tiennent le store à la parclose ou à une surface en acier, sans perçage. Surfaces adaptées, étapes de pose et limites sont décrites sur cette page.",
+   "meta_title": "Store plissé magnétique : pose sans perçage, limites",
+   "meta_description": "Store plissé magnétique : cadre ou surface en acier, fenêtres adaptées, étapes de pose, défauts fréquents, dépose et sécurité liée aux aimants.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Un store plissé magnétique se met en place sans perçage ; ce sont des aimants qui le tiennent. Le montage existe sous deux formes. Dans la première, le store arrive avec un cadre fin en aluminium. Le cadre s’enclenche sur des bandes collées à la fenêtre. Dans la seconde, l’aimant adhère directement à une surface contenant du fer, comme une porte en acier. Dans les deux cas, perceuse, chevilles et vis restent au placard. Locataires et personnes qui préfèrent ne pas toucher au cadre y trouvent leur compte. Une condition s’impose : <strong>l’attraction ne joue que sur une surface adaptée</strong>. Un système magnétique entre les vitres est un autre produit ; la différence est expliquée plus bas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment l’aimant tient-il le store ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Deux pièces travaillent ensemble. Des bandes aimantées courent au dos du corps du store. La parclose porte leur contre-pièce ; elle peut être aimantée ou constituée d’une bande d’acier. La notice du produit précise laquelle. La largeur de la parclose décide de la place des bandes. Quand on approche le corps, les deux faces s’attirent. Ensemble, elles offrent une tenue ferme sans le moindre trou. Pour nettoyer la vitre, on retire l’unité à la main, puis elle revient au même endroit. Sur une porte en acier, aucune contre-pièce : la porte attire l’aimant d’elle-même. La force d’attraction dépend de la taille et de la qualité de l’aimant. <em>La valeur de charge du document du fabricant</em> fait foi.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Montage",
+      "Où se trouve l’aimant",
+      "Matériau adapté",
+      "Attention"
+     ],
+     "rows": [
+      [
+       "Unité à cadre",
+       "Au dos du corps ; contre-pièce sur la parclose",
+       "Fenêtres en PVC, aluminium et bois",
+       "La parclose sous la contre-pièce doit être propre et plane"
+      ],
+      [
+       "Directement sur le métal",
+       "Le long du rail supérieur",
+       "Portes ou cadres contenant du fer ou de l’acier",
+       "L’aluminium, le bois et l’inox ne retiennent pas l’aimant"
+      ]
+     ],
+     "caption": "Comparaison des deux montages magnétiques"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "À préparer avant de commencer"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Le store, les bandes aimantées et d’éventuelles pièces en plus ; la notice du carton.",
+      "Un chiffon imbibé d’alcool ; ni graisse ni poussière ne doivent rester.",
+      "Une règle ; pour vérifier la planéité de la parclose et de la porte.",
+      "Un mètre ; pour la largeur et la profondeur de la parclose.",
+      "Un aimant de frigo ; pour un essai sur une porte en acier."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Comment poser un store plissé magnétique ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Essuyez la parclose ou la porte avec le chiffon alcoolisé ; laissez sécher.",
+      "Sur une porte en acier, appliquez l’aimant de frigo sur les quatre bords et testez l’adhérence.",
+      "Sur une unité à cadre, placez les contre-pièces sur la parclose, alignées avec celles du store.",
+      "Attendez le temps indiqué dans la notice pour que l’adhésif prenne.",
+      "Approchez le store ; sentez les deux faces s’attirer et s’enclencher.",
+      "Ouvrez et fermez le store ; vérifiez que le corps ne bouge pas."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La mesure se prend jusqu’à la parclose qui recevra le store ; le <a href=\"/fr/guide-de-mesure/\">guide de mesure</a> donne le détail. Une unité à cadre a des plafonds pour la largeur, la hauteur et la surface ; les limites de l’écran de commande s’imposent donc. Ces valeurs varient d’un produit à l’autre. Un fabricant conseille, sur une fenêtre en bois, de fixer aussi la bande avec de fins clous. Sur une parclose très chaude ou humide, la bande peut ne pas tenir. Gardez <u>l’endroit sous la bande</u> propre dès le premier jour. Si l’interstice latéral gêne, les modèles à guidage latéral le réduisent. Sur un matériau texturé ou revêtu, l’adhérence faiblit ; testez d’abord un coin caché.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Défauts fréquents et solutions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pourquoi le cadre se décolle-t-il ? Le plus souvent à cause de l’endroit sous la contre-pièce. Une parclose grasse ou poussiéreuse fait lâcher la bande. Dans une pièce froide et humide, la tenue faiblit aussi ; choisissez un jour doux et sec. Si le store glisse sur une porte en acier, l’attraction ne suffit pas. Un tissu lourd et une grande largeur aggravent le cas. La troisième plainte courante est le mince filet de lumière au bord. Le tableau associe trois symptômes à leurs causes. Aucune solution n’exige une nouvelle pièce ; essuyer et réessayer suffit souvent. Si le problème persiste, regardez le type <a href=\"/fr/store-plisse-adhesif/\">adhésif</a> ou <a href=\"/fr/store-plisse-a-crochets/\">à crochets</a>.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Symptôme",
+      "Cause probable",
+      "Solution"
+     ],
+     "rows": [
+      [
+       "L’unité se décolle peu à peu",
+       "La contre-pièce est posée sur une parclose grasse ou poussiéreuse",
+       "La retirer, nettoyer la parclose à l’alcool, en poser une neuve"
+      ],
+      [
+       "Le store glisse sur la porte en acier",
+       "L’attraction ne suffit pas",
+       "Tester avec l’aimant de frigo ; s’il ne tient pas, choisir un autre type"
+      ],
+      [
+       "Filet de lumière sur les bords",
+       "Un jeu subsiste entre le store et la parclose",
+       "Choisir un modèle à guidage latéral ou un tissu occultant"
+      ]
+     ],
+     "caption": "Symptôme, cause et solution"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Déposer un store magnétique"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Déposer, c’est retirer l’unité. Cela suffit pour nettoyer la vitre ou laver le store. Les contre-pièces restent sur la parclose. Pour les enlever aussi, les règles du type adhésif s’appliquent : la bande est chauffée, décollée lentement, le résidu essuyé au solvant. La peinture de la parclose peut s’enlever. Les locataires doivent le prévoir. Sur une porte en acier, c’est plus simple ; le store se retire sans laisser de trace. Du sable entre l’aimant et la porte peut toutefois rayer. Essuyez les deux faces avec un chiffon avant de reposer le store. En cas de doute sur la peinture, testez un endroit caché.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Petits aimants et enfants"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un minuscule aimant est un risque sérieux pour un enfant. Si deux aimants ou plus sont avalés, ils peuvent s’attirer à travers la paroi intestinale. Cela exige souvent une opération. La lésion peut débuter en quelques heures. <strong>En cas de doute sur une ingestion, n’attendez pas les symptômes</strong> et rendez-vous dans un établissement de santé. Pendant la pose, gardez chutes et pièces de rechange hors de portée des enfants. Ne poursuivez pas avant d’avoir retrouvé un aimant tombé. Les organismes de sécurité des consommateurs lancent le même avertissement. Il vaut pour les bébés, mais aussi pour quiconque porte des objets à la bouche. La même vigilance s’applique aux modèles sans cordon.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Différence avec le système magnétique entre les vitres"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>En magasin, le nom « système magnétique » désigne aussi un autre produit : un store placé dans la lame d’air d’un double vitrage. Là, un mécanisme extérieur déplace le store dans le verre par aimant ; la vitre n’est pas percée. Le tissu reste dans le verre, à l’abri de la poussière et des doigts. Ce produit ne se fixe pas à la parclose ; il fait partie de l’unité vitrée. Cette page traite au contraire du store plissé côté pièce. Seul l’aimant les relie. Pour une solution entre les vitres, interrogez le fabricant du vitrage. La hauteur et la pose s’y décident avec le verre, et vous commandez en conséquence.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand faire appel à un poseur ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Quand faut-il une aide extérieure ? Sur une ouverture large ou haute, un aimant peut ne pas suffire seul. Plus le poids augmente, plus la tenue peine. Si vous ignorez l’alliage de la porte, un essai est sûr ; en cas de doute, demandez de l’aide. Sur un vitrage fixe et sur un vantail de porte, la parclose se mesure autrement. Dans ces cas, l’équipe de la <a href=\"/fr/pose-gratuite/\">pose gratuite</a> évite une mauvaise commande. Hors zone de service, une photo de la parclose et de la porte suffit. Si vous pouvez percer, le type <a href=\"/fr/store-plisse-visse/\">vissé</a> crée un lien plus ferme ; le choix se joue entre durabilité et dépose facile.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Un store plissé magnétique convient-il à toutes les fenêtres ?",
+     "answer": "L’unité à cadre fonctionne sur les fenêtres en PVC, aluminium et bois ; la contre-pièce se place sur la parclose. Le montage sur acier ne tient que sur les portes contenant du fer ou de l’acier."
+    },
+    {
+     "question": "Comment savoir si ma porte retient un aimant ?",
+     "answer": "Appliquez un aimant de frigo à l’endroit prévu pour le store. Testez les quatre bords. L’aluminium, le bois et l’inox ne retiennent souvent pas l’aimant."
+    },
+    {
+     "question": "Le type magnétique est-il aussi solide que le type vissé ?",
+     "answer": "En général, non. Le type vissé crée un lien durable. Le type magnétique se choisit pour la pose sans perçage et la dépose facile."
+    },
+    {
+     "question": "Le type magnétique convient-il à un logement loué ?",
+     "answer": "Oui, car il n’exige aucun perçage. Sur une unité à cadre, la contre-pièce tient par adhésif ; à la dépose, une trace peut rester sur une parclose peinte."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Plisségordijn met magneet",
+   "slug": "plissegordijn-met-magneet",
+   "summary": "Bij het type met magneet houden magneten het plisségordijn zonder boren vast aan de glaslat of een stalen oppervlak. Welk oppervlak past, de montagestappen en de grenzen staan op deze pagina.",
+   "meta_title": "Plisségordijn met magneet: montage zonder boren",
+   "meta_description": "Plisségordijn met magneet: frame en stalen oppervlak, geschikte ramen, montagestappen, veelvoorkomende fouten, verwijderen en veiligheid bij magneten.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn met magneet blijft zonder boren op zijn plek; een magneet houdt het vast. De opbouw bestaat in twee vormen. In de eerste komt het gordijn met een slank aluminium frame. Het frame klikt vast op stroken die op het raam zijn geplakt. In de tweede hecht de magneet rechtstreeks aan een oppervlak met ijzer, zoals een stalen deur. Boor, pluggen en schroeven blijven in beide gevallen onaangeroerd. Huurders en iedereen die het kozijn liever niet aanraakt, vinden deze weg aantrekkelijk. Eén voorwaarde geldt: <strong>de aantrekking werkt alleen op een geschikt oppervlak</strong>. Een magneetsysteem tussen het glas is een ander product; het verschil volgt hieronder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Hoe houdt de magneet het gordijn vast?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Twee delen werken samen. Aan de achterkant van het gordijnlichaam lopen magneetstroken. De glaslat draagt het tegenstuk; dat kan magnetisch zijn of een staalband. De gebruiksaanwijzing van het product zegt welke wordt gebruikt. De breedte van de lat bepaalt waar de stroken passen. Brengt u het lichaam dichterbij, dan trekken de twee vlakken elkaar aan. Samen geven ze een stevige houvast zonder één gat. Om het glas te reinigen trekt u de eenheid met de hand los; ze keert op dezelfde plek terug. Op een stalen deur is geen tegenstuk nodig; de deur zelf trekt de magneet aan. De trekkracht hangt af van de grootte en kwaliteit van de magneet. <em>De draagwaarde uit het document van de fabrikant</em> is bepalend.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Opbouw",
+      "Waar zit de magneet",
+      "Geschikt materiaal",
+      "Let op"
+     ],
+     "rows": [
+      [
+       "Frame-eenheid",
+       "Achter het lichaam; tegenstuk op de lat",
+       "Ramen van pvc, aluminium en hout",
+       "De lat onder het tegenstuk moet schoon en vlak zijn"
+      ],
+      [
+       "Direct op metaal",
+       "Langs het bovenprofiel",
+       "Deuren of kozijnen met ijzer of staal",
+       "Aluminium, hout en roestvrij staal houden de magneet niet vast"
+      ]
+     ],
+     "caption": "Vergelijking van de twee magneetopbouwen"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat u vooraf klaarlegt"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het gordijn, de magneetstroken en eventuele extra onderdelen; de handleiding uit de doos.",
+      "Een doek met alcohol; er mogen geen vet en stof achterblijven.",
+      "Een liniaal; om te controleren of lat en deurvlak vlak zijn.",
+      "Een meetlint; voor breedte en diepte van de lat.",
+      "Een koelkastmagneet; voor een proef op een stalen deur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Zo monteert u een plisségordijn met magneet"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Veeg de lat of de deur af met de alcoholdoek; laat alles drogen.",
+      "Houd bij een stalen deur de koelkastmagneet tegen alle vier de randen en test de grip.",
+      "Plaats bij een frame-eenheid de tegenstukken op de lat, in lijn met die aan het gordijn.",
+      "Wacht de tijd af die de handleiding noemt, zodat de lijm hecht.",
+      "Breng het gordijn dichterbij; voel hoe de twee vlakken elkaar aantrekken en vastklikken.",
+      "Open en sluit het gordijn; controleer dat het lichaam niet verschuift."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gemeten wordt tot de lat waarop het gordijn komt; de <a href=\"/nl/meetgids/\">meetgids</a> geeft de details. Een frame-eenheid heeft bovengrenzen voor breedte, hoogte en oppervlak; de grenzen in het bestelscherm zijn dus bindend. Deze waarden verschillen per product. Een fabrikant raadt bij houten ramen aan de band extra met dunne spijkers vast te zetten. Op een zeer hete of vochtige lat kan de band niet hechten. Houd <u>de plek onder de band</u> vanaf de eerste dag schoon. Hindert de zijspleet u, dan verkleinen modellen met zijgeleiding die. Op een gestructureerd of gecoat oppervlak neemt de hechting af; test eerst een verborgen hoek.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Veelvoorkomende fouten en oplossingen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Waarom komt het frame los? Meestal door de plek onder het tegenstuk. Een vette of stoffige lat laat de band los. Ook in een koude, vochtige ruimte neemt de hechting af; kies een zachte, droge dag. Glijdt het gordijn op een stalen deur, dan is de trekkracht onvoldoende. Zware stof en grote breedte maken dat erger. De derde veelgehoorde klacht is de dunne lichtstreep aan de rand. De tabel koppelt drie verschijnselen aan hun oorzaken. Geen enkele oplossing vraagt een nieuw onderdeel; afvegen en opnieuw proberen volstaat vaak. Blijft het probleem, kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\">met haken</a>.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Verschijnsel",
+      "Waarschijnlijke oorzaak",
+      "Oplossing"
+     ],
+     "rows": [
+      [
+       "De eenheid komt langzaam los",
+       "Het tegenstuk zit op een vette of stoffige lat",
+       "Verwijderen, de lat met alcohol reinigen, een nieuw tegenstuk plaatsen"
+      ],
+      [
+       "Het gordijn glijdt op de stalen deur",
+       "De trekkracht is niet genoeg",
+       "Test met een koelkastmagneet; houdt die niet, kies een ander type"
+      ],
+      [
+       "Lichtstreep aan de randen",
+       "Tussen gordijn en lat blijft ruimte",
+       "Kies een model met zijgeleiding of een verduisterende stof"
+      ]
+     ],
+     "caption": "Verschijnsel, oorzaak en oplossing"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Een gordijn met magneet verwijderen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Verwijderen betekent de eenheid lostrekken. Dat volstaat om het glas te reinigen of het gordijn te wassen. De tegenstukken op de lat blijven zitten. Wilt u ook die weghalen, dan gelden de regels van het type met tape: de band wordt verwarmd, langzaam losgetrokken en het residu met oplosmiddel weggeveegd. Verf op de lat kan loslaten. Huurders moeten dat vooraf inplannen. Op een stalen deur is het eenvoudiger; het gordijn wordt losgetrokken en er blijft geen spoor. Zand tussen magneet en deurvlak kan wel krassen. Veeg beide vlakken af met een doek voordat u het gordijn terugplaatst. Twijfelt u aan de verf, test dan een verborgen plek.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kleine magneten en kinderen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een piepkleine magneet is voor een kind een serieus risico. Worden twee of meer magneten ingeslikt, dan kunnen ze elkaar door de darmwand aantrekken. Dat vraagt vaak een operatie. Het letsel kan binnen enkele uren beginnen. <strong>Vermoedt u inslikken, wacht dan niet op klachten</strong> en ga naar een zorginstelling. Bewaar tijdens de montage resten en reserveonderdelen buiten het bereik van kinderen. Werk niet door voordat u een gevallen magneet hebt teruggevonden. Consumentenveiligheidsinstanties geven dezelfde waarschuwing. Ze geldt niet alleen voor baby’s, maar voor iedereen die voorwerpen in de mond stopt. Ook bij modellen zonder koord is dezelfde zorg nodig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Verschil met het magneetsysteem tussen het glas"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In de winkel hoort de naam “magneetsysteem” ook bij een ander product: een gordijn in de spouw van dubbel glas. Daar beweegt een mechanisme aan de buitenkant het gordijn in het glas met een magneet; het glas wordt niet geboord. De stof blijft in het glas, ver van stof en aanraking. Dit product wordt niet aan de lat bevestigd, maar is een onderdeel van de glaseenheid. Deze pagina behandelt daarentegen het plisségordijn aan de kamerzijde. Alleen de magneet verbindt beide. Wilt u een oplossing tussen het glas, vraag het dan aan de glasfabrikant. Hoogte en montage worden daar samen met het glas vastgelegd en u bestelt dienovereenkomstig.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer moet een monteur komen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wanneer is hulp van buiten nodig? Bij een brede of hoge opening volstaat een magneet misschien niet alleen. Naarmate het gewicht toeneemt, heeft de hechting het zwaarder. Weet u niet uit welke legering de deur bestaat, dan is een proef veilig; blijft u twijfelen, vraag dan hulp. Bij vast glas en bij een deurblad wordt de lat anders gemeten. In zulke gevallen voorkomt het team van de <a href=\"/nl/gratis-montage/\">gratis montage</a> een verkeerde bestelling. Buiten het servicegebied volstaat een foto van lat en deur. Mag u boren, dan zorgt het type <a href=\"/nl/plissegordijn-met-schroeven/\">met schroeven</a> voor een stevigere verbinding; de keuze ligt tussen duurzaamheid en eenvoudig verwijderen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Past een plisségordijn met magneet op elk raam?",
+     "answer": "De frame-eenheid werkt op ramen van pvc, aluminium en hout; het tegenstuk komt op de lat. De opbouw op staal houdt alleen op deuren met ijzer of staal."
+    },
+    {
+     "question": "Hoe weet ik of mijn deur een magneet vasthoudt?",
+     "answer": "Houd een koelkastmagneet op de plek waar het gordijn komt. Test alle vier de randen. Aluminium, hout en roestvrij staal houden een magneet vaak niet vast."
+    },
+    {
+     "question": "Is het type met magneet even stevig als het type met schroeven?",
+     "answer": "Meestal niet. Het type met schroeven maakt een blijvende verbinding. Het type met magneet kiest u voor montage zonder boren en eenvoudig verwijderen."
+    },
+    {
+     "question": "Is het type met magneet geschikt voor een huurwoning?",
+     "answer": "Ja, want het vraagt geen boorgat. Bij een frame-eenheid hecht het tegenstuk met lijm; bij het verwijderen kan op een geschilderde lat een spoor achterblijven."
+    }
+   ]
+  }
+ }
+}

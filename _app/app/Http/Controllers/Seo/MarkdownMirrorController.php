@@ -14,7 +14,7 @@ use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 
 /**
- * /{slug}.md, /{locale}/{slug}.md and a brand page's /{segment}/{slug}.md (AI-01…AI-10). A real 404 unless the public page exists and mirrors are on; the
+ * /{slug}.md, /{locale}/{slug}.md and the /{segment}/{slug}.md of a brand page or a blog category page (AI-01…AI-10). A real 404 unless the public page exists and mirrors are on; the
  * answer carries the canonical page in a Link header and is never marked noindex (AI-10).
  */
 final readonly class MarkdownMirrorController
@@ -29,14 +29,16 @@ final readonly class MarkdownMirrorController
         abort_if(is_string($locale) && ($locale !== $current || $locale === $locales->default()->code), 404);
 
         $brand = $request->routeIs('mirror.brand', 'mirror.brand.*');
+        $category = $request->routeIs('mirror.category', 'mirror.category.*');
         $author = $request->routeIs('mirror.author', 'mirror.author.*');
         $result = match (true) {
             $brand => $mirror->forBrand($slug, $current),
+            $category => $mirror->forBlogCategory($slug, $current),
             $author => $mirror->forAuthor((string) $request->route('publicId'), $current),
             default => $mirror->for($slug, $current),
         };
 
-        if ($result === null && ($brand || $author)) {
+        if ($result === null && ($brand || $category || $author)) {
             abort(404);
         }
 

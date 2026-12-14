@@ -4,340 +4,755 @@
   "tr": {
    "title": "Plise Perde Kullanım Alanları",
    "slug": "plise-perde-kullanim-alanlari",
-   "summary": "Plise perde her mekâna uyar: konut, ticari yapılar, sağlık ve eğitim kurumları, araçlar ve şekilli camlar. Mekânınıza uygun çözümü keşfedin.",
-   "meta_title": "Plise Perde Kullanım Alanları: Ev, Ofis, Araç, Cam",
-   "meta_description": "Plise Perde Kullanım Alanları: plise perdenin kullanıldığı mekânlar: konut, ofis ve mağaza, hastane ve anaokulu, karavan ve tekne. Mekânınızı seçin.",
+   "summary": "Plise perde evde, işyerinde, araçta ve özel biçimli camlarda kullanılır. Sayfa, mekânların ışık, mahremiyet, nem ve biçim ihtiyacına göre yönlendirir.",
+   "meta_title": "Plise Perde Kullanım Alanları: Ev, Ofis, Araç",
+   "meta_description": "Plise Perde Kullanım Alanları: salon, yatak odası, ofis, otel, karavan ve özel biçimli camlar. Işık, mahremiyet ve nem ihtiyacına göre mekânınızı bulun.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Hangi Mekânlarda Kullanılır?"
+     "type": "paragraph",
+     "text": "<p>Plise perde, evde, işyerinde, araçta ve alışılmadık camlarda kullanılan, ölçüye üretilen perdedir. Yer değişince sorun da değişir. Yatak odasında sabah güneşi, mutfakta buhar, ofiste ekran parlaması, teknede yamuk cam öne çıkar. Seçimi model adından önce bu dert belirler. <strong>Tül</strong> gün ışığını süzer, <strong>yarı karartma</strong> parlamayı keser, <strong>tam karartma</strong> odayı kapatır; kenarlardan <u>ışık sızabilir</u>. Aşağıdaki kartlar tüm alanları gruplar hâlinde dizer. Her kartın ardında, o cama özgü soruları ayrıntılı yanıtlayan ayrı bir yazı durur. Kartlardan sonra seçim ölçütleri ile bir yönlendirme tablosu gelir.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Plise perde, akordeon gibi katlanan ve cam kanadına delmeden takılabilen bir perde sistemidir. Ölçüye özel üretildiği için standart perdenin zorlandığı yerlerde, yani dar, eğimli, tavandaki veya üçgen camlarda da çalışır. Bu yüzden kullanım alanı bir odayla sınırlı değildir: salondan ofise, karavandan hastaneye kadar her mekânın camı kendi ihtiyacını getirir.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Aşağıda mekânları yedi grupta topladık. Her sayfada o mekâna özgü ışık, mahremiyet, temizlik ve montaj konularını ve en çok sorulan soruları bulabilirsiniz.</p>"
+     "text": "<p>Aynı cam iki odada iki ayrı iş görür. Güneye bakan salonda asıl sorun parlamadır; aynı yöndeki yatak odasında uykudur. Banyoda buhar ile silüet, çocuk odasında sarkan ip öne geçer. Karşı binadan görünen cam, <em>alt bölümü kapalı tutan</em> düzeni öne çıkarır. Geniş cephede <strong>dikey düzen</strong> bezi yana toplar. Cam yuvarlak, eğimli ya da üçgense sistem baştan değişir. Kendi pencerenize en yakın kartı açın; orada yalnız o cama ait seçim mantığını bulursunuz. Başka odanın kuralı sizi yanıltmasın, çünkü yön, kullanıcı ve çerçeve her yerde farklıdır.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Mekânınıza Uygun Plise Perde Nasıl Seçilir?"
+     "text": "Neye Bakarak Seçilir"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Işık ihtiyacını belirleyin: gün ışığı kumaşı yumuşak aydınlık, blackout kumaş tam karanlık verir.",
-      "Camın konumuna bakın: sokağa bakan camlarda alttan kapanıp üstten ışık alan top-down model mahremiyet ve aydınlığı birlikte sağlar.",
-      "Temizlik ve kullanım yoğunluğunu düşünün: mutfak, banyo ve ortak kullanım alanlarında silinebilir kumaş seçin.",
-      "Çocuk, yaşlı veya engelli kullanıcı varsa sarkan ipi olmayan kablosuz sistemi tercih edin.",
-      "Cam şekillidir veya ulaşılması zordur: eğimli, tavan ve üçgen camlar için ölçüye özel üretim ve gerekirse motorlu sistem düşünün."
+      "Işık: uykuda tam karartma gerekir, masa başında yarı karartma yeter. Örnekler: <a href=\"/yatak-odasi-plise-perde/\">yatak odası</a> ve <a href=\"/calisma-odasi-plise-perde/\">çalışma odası</a>.",
+      "Mahremiyet: sokağa bakan camda alt bölümü kapalı tutan, üstü açan düzen işe yarar. Bazı modellerde iki bölüm bağımsız açılır; bkz. <a href=\"/otel-plise-perde/\">otel</a>.",
+      "Nem ve buhar: sıcak duştan çıkan buhar soğuk cama değer. Üreticiden nem bilgisini isteyin; bkz. <a href=\"/banyo-ve-wc-plise-perde/\">banyo ve WC</a> ile <a href=\"/mutfak-plise-perde/\">mutfak</a>.",
+      "Güneş ve parlama: güneş alan cam ısınır, parlama ekranı bozar. Yalıtımın yerini almaz; bkz. <a href=\"/isi-yalitimli-plise-perde/\">ısı yalıtımlı</a> ve <a href=\"/spor-salonu-plise-perde/\">spor salonu</a>.",
+      "Çocuk güvenliği: sarkan kordon küçük çocuk için boğulma tehlikesi taşır. Alt uca dokunulan ya da motorlu seçenek vardır; bkz. <a href=\"/cocuk-odasi-plise-perde/\">çocuk odası</a> ve <a href=\"/anaokulu-plise-perde/\">anaokulu</a>.",
+      "Cam şekli: dikdörtgen olmayan camlar özel düzen ister. Bkz. <a href=\"/ucgen-ve-trapez-pencere-plise-perde/\">üçgen ve trapez</a>, <a href=\"/egimli-pencere-plise-perde/\">eğimli</a> ve <a href=\"/tekne-ve-yat-plise-perde/\">tekne</a> sayfaları."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Her yerin yanıtı tek cümleye sığmaz, yine de ana hat çıkarılabilir. Aşağıdaki tablo on iki örneği ihtiyacıyla eşleştirir. <em>Uygun sistem</em> sütunu, dokuz seçenekten hangisinin o açıklığa yakın durduğunu gösterir. Kesin karar, açıklığın şekline ve yönüne bağlıdır. Ayrıntıyı alanın kendi yazısı verir; seçenek bölümü ise çalışma mantığını anlatır. İkisini birlikte okumak, yanlış düzenle yola çıkmanızı önler. Satırlar yönlendirir, hüküm vermez. Tabloda olmayan bir alan için pencere durumuna en yakın satırı örnek alın. Her satırdaki bağlantı, o alanın ayrıntılı yazısına götürür.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Alan",
+      "Ana ihtiyaç",
+      "Uygun sistem"
+     ],
+     "caption": "Alana göre plise perde yönlendirmesi",
+     "rows": [
+      [
+       "<a href=\"/salon-plise-perde/\">Salon</a>",
+       "Gün boyu ışık, ekran parlaması",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>; geniş camda <a href=\"/dikey-plise-perde/\">dikey</a>"
+      ],
+      [
+       "<a href=\"/yatak-odasi-plise-perde/\">Yatak odası</a>",
+       "Uykuyu bölen ışığı kesmek",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>, tam karartma kumaş"
+      ],
+      [
+       "<a href=\"/cocuk-odasi-plise-perde/\">Çocuk odası</a>",
+       "Kordonsuz çalışma, gündüz uykusu",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>, kordonsuz ya da motorlu"
+      ],
+      [
+       "<a href=\"/banyo-ve-wc-plise-perde/\">Banyo ve WC</a>",
+       "Buhar, silüet, küçük cam",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>; vasistas varsa <a href=\"/kasali-plise-perde/\">kasalı</a>"
+      ],
+      [
+       "<a href=\"/ofis-plise-perde/\">Ofis</a>",
+       "Ekran parlaması, koridordan görülme",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>; geniş cephede <a href=\"/dikey-plise-perde/\">dikey</a>"
+      ],
+      [
+       "<a href=\"/otel-plise-perde/\">Otel</a>",
+       "Misafir uykusu, lobi aydınlığı",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>; geniş açıklıkta <a href=\"/dikey-plise-perde/\">dikey</a>"
+      ],
+      [
+       "<a href=\"/hastane-plise-perde/\">Hastane</a>",
+       "Dinlenme ile aydınlık dengesi",
+       "<a href=\"/yatay-plise-perde/\">Yatay</a>; bekleme camında <a href=\"/dikey-plise-perde/\">dikey</a>"
+      ],
+      [
+       "<a href=\"/kis-bahcesi-plise-perde/\">Kış bahçesi</a>",
+       "Tepeden ve yandan gelen güneş",
+       "<a href=\"/tavan-plise-perde/\">Tavan</a>; eğimle yükselen yan yüzde <a href=\"/egimli-plise-perde/\">eğimli</a>"
+      ],
+      [
+       "<a href=\"/cati-kati-plise-perde/\">Çatı katı</a>",
+       "Eğik tavanda parlama",
+       "<a href=\"/egimli-plise-perde/\">Eğimli</a>; yataya yakın camda <a href=\"/tavan-plise-perde/\">tavan</a>"
+      ],
+      [
+       "<a href=\"/karavan-plise-perde/\">Karavan</a>",
+       "Küçük ve farklı biçimli camlar",
+       "Cam biçimine göre seçilir; ayrıntı karavan sayfasında"
+      ],
+      [
+       "<a href=\"/cam-balkon-icin-plise-perde/\">Cam balkon</a>",
+       "Kanatla birlikte hareket eden cam",
+       "Çerçeveliyse <a href=\"/kasali-plise-perde/\">kasalı</a>, sabit camda <a href=\"/yatay-plise-perde/\">yatay</a>"
+      ],
+      [
+       "<a href=\"/ucgen-ve-trapez-pencere-plise-perde/\">Üçgen ve trapez pencere</a>",
+       "Köşe sayısı ve eğim",
+       "<a href=\"/ucgen-plise-perde/\">Üçgen</a>"
+      ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "text": "Mekânınızı Netleştirmek İçin"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Plise perde hangi mekânlarda kullanılır?",
-       "answer": "<p>Konutlarda, ofis ve mağaza gibi ticari yapılarda, hastane ve anaokulu gibi kurumlarda, karavan ve tekne gibi araçlarda ve eğimli, tavan veya üçgen gibi şekilli camlarda kullanılır. Tüm mekânları bu sayfadaki gruplarda bulabilirsiniz.</p>"
-      },
-      {
-       "question": "Her odaya aynı plise perde kumaşı mı seçilmeli?",
-       "answer": "<p>Hayır. Yatak odasında karartma, salonda yumuşak gün ışığı, mutfak ve banyoda silinebilir kumaş gibi her odanın ihtiyacı farklıdır. Bunu mekân sayfalarında ayrıntılı anlatıyoruz.</p>"
-      },
-      {
-       "question": "Şekilli ve eğimli camlara plise perde takılır mı?",
-       "answer": "<p>Evet. Plise perde ölçüye özel üretildiği için eğimli, tavan, üçgen ve trapez camlara uyarlanabilir. İlgili sayfalarda cam tipine göre ölçü ve montaj notlarını bulabilirsiniz.</p>"
-      },
-      {
-       "question": "Mekânım listede yoksa ne yapmalıyım?",
-       "answer": "<p>Liste her mekânı kapsamayabilir; plise perde ölçüye özel üretildiği için listede olmayan camlara da uygulanabilir. Bize ulaşın, mekânınıza ve camınıza uygun sistemi birlikte belirleyelim.</p>"
-      },
-      {
-       "question": "Perdeler hazır ölçüde mi üretiliyor?",
-       "answer": "<p>Hayır, perdeler camınızın ölçüsüne göre üretilir. Hizmet verdiğimiz bölgelerde keşif ve montajı ekibimiz yapar, diğer illere kargoyla gönderiyoruz ve ölçü ile montaj rehberi eşlik ediyor.</p>"
-      }
+      "Pencereniz hangi yöne bakıyor? Sabah güneşi yatak odasında, öğleden sonra güneşi salonda sorun çıkarır.",
+      "Pencereniz dışarıdan görünüyor mu? Görünüyorsa alt bölümü kapalı tutan düzen mahremiyet sağlar.",
+      "Pencerenizin yakınında nem ya da çocuk var mı? Buhar ve sarkan kordon ayrı ayrı sorulur.",
+      "Pencereniz dikdörtgen mi? Daire, eğim ya da üçgen varsa sistem ona göre aranır.",
+      "Pencereye elinizle ulaşabiliyor musunuz? Yüksek ve çok camlı yerde motorlu seçenek akla gelir."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Alan sorusu ile işleyiş sorusu aynı değildir. Alan, camın derdini tarif eder. İşleyiş ise perdenin cama nasıl oturduğunu belirler; <a href=\"/plise-perde-sistemleri/\">plise perde sistemleri</a> rehberi dokuz seçeneği karşılaştırır. Tonu odanın kendi ışığında görmek için <a href=\"/kumas-numuneleri/\">kumaş numunesi</a> istenebilir. Ölçü almayı <a href=\"/olcu-rehberi/\">ölçü rehberi</a> adım adım gösterir. Ürünleri yan yana görmek isterseniz <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> listesi yardımcı olur. Seçimde ışık sınıfını ve açılış yönünü bu sayfadaki sorularla eşleştirebilirsiniz; her yanıt bir sonraki adımı daraltır. Bulunduğunuz yerin kendi kuralları olabilir; belge gerekiyorsa kurumunuza ve üreticiye danışın.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perde hangi mekânlarda kullanılır?",
+     "answer": "Ev odalarında, ofis ve mağaza gibi ticari alanlarda, karavan ve tekne gibi taşıtlarda, hastane ve anaokulu gibi kurumlarda kullanılır. Üçgen, eğimli ya da yuvarlak camlarda da ölçüye özel üretilir."
+    },
+    {
+     "question": "Odaya göre ışık sınıfı nasıl seçilir?",
+     "answer": "Uyku odasında tam karartma, çalışma masasında yarı karartma, gün ışığını korumak istenen yerde tül öne çıkar. Tam karartmada kenarlardan ışık sızabilir. Pencerenin yönü kararı değiştirir."
+    },
+    {
+     "question": "Çocuk odasında nelere dikkat edilmeli?",
+     "answer": "Sarkan kordon küçük çocuk için boğulma tehlikesi taşır. Alt uca dokunarak çalışan kordonsuz ya da motorlu seçenekler bulunabilir. Kumandayı çocuğun erişemeyeceği yerde saklamak gerekir."
+    },
+    {
+     "question": "Özel biçimli camlara plise perde yapılır mı?",
+     "answer": "Evet, plise perde cam biçimine göre ölçüye üretilir. Üçgen, yuvarlak, oval, eğimli ve tavandaki camlar için ayrı sistemler vardır. Biçime göre doğru sistem seçilir."
+    },
+    {
+     "question": "Mekân sorusu ile sistem sorusu aynı mı?",
+     "answer": "Hayır. Mekân sorusu camın derdini, yani ışığı, mahremiyeti ve nemi anlatır. Sistem sorusu perdenin cama nasıl oturduğunu belirler; yatay, dikey, tavan ve kasalı gibi dokuz seçenek vardır."
     }
    ]
   },
   "en": {
    "title": "Pleated Blind Use Cases",
    "slug": "use-cases",
-   "summary": "Pleated blinds suit every space: homes, commercial buildings, healthcare and education facilities, vehicles and shaped windows. Find the right fit.",
+   "summary": "Pleated blinds are used at home, at work, in vehicles and on specially shaped windows. This page guides you by each space's need for light, privacy, moisture and shape.",
    "meta_title": "Pleated Blind Use Cases: Home, Office, Vehicle",
-   "meta_description": "Pleated Blind Use Cases: where pleated blinds work: homes, offices and shops, hospitals and kindergartens, caravans and boats. Pick your space.",
+   "meta_description": "Pleated Blind Use Cases: living room, bedroom, office, hotel, caravan and special-shaped windows. Find your space by light, privacy and moisture needs.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Where Are Pleated Blinds Used?"
+     "type": "paragraph",
+     "text": "<p>A pleated blind is a made-to-measure blind used at home, at work, in vehicles and on unusual windows. When the place changes, so does the problem. In a bedroom morning sun stands out, in a kitchen steam, in an office screen glare, on a boat a trapezoid window. That problem decides the choice before the model name does. A <strong>sheer</strong> filters daylight, <strong>room-darkening</strong> cuts glare, and <strong>blackout</strong> shuts the room off; <u>light can leak in</u> at the edges. The cards below set out all the areas in groups. Behind each card stands a separate article that answers the questions specific to that window in detail. After the cards come the selection criteria and a guidance table.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>A pleated blind folds like an accordion and mounts on the window sash without drilling. Because it is made to measure, it also works where standard blinds struggle: narrow, sloped, overhead and triangular windows. That is why its uses are not limited to one room. From the living room to the office, from the caravan to the hospital, every window brings its own needs.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Below, we have grouped the spaces into seven categories. Each page covers the light, privacy, cleaning and installation questions specific to that space, along with the questions people ask most.</p>"
+     "text": "<p>The same window does two different jobs in two rooms. In a south-facing living room the main problem is glare; in a bedroom facing the same way it is sleep. In a bathroom steam and silhouette come first, in a child's room the hanging cord. A window seen from the building opposite brings forward an arrangement that <em>keeps the lower section closed</em>. On a wide facade a <strong>vertical arrangement</strong> gathers the fabric to the side. If the window is round, sloped or triangular, the system changes from the start. Open the card closest to your own window; there you will find only the logic of choice for that window. Do not let another room's rule mislead you, because direction, user and frame differ everywhere.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "How to Choose the Right Pleated Blind for Your Space"
+     "text": "What the Choice Is Based On"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Decide how much light you need: light-filtering fabric gives soft brightness, while blackout fabric gives full darkness.",
-      "Look at where the window sits: on street-facing windows, a top-down model that closes from the bottom and lets light in from the top gives privacy and brightness together.",
-      "Think about cleaning and how heavily the space is used: in kitchens, bathrooms and shared areas, choose a wipeable fabric.",
-      "If children, older adults or people with disabilities use the space, prefer a cordless system with no hanging cord.",
-      "If the window is shaped or hard to reach, choose made-to-measure production for sloped, overhead and triangular windows, and consider a motorized system if needed."
+      "Light: sleep needs blackout, a desk is fine with room-darkening. Examples: <a href=\"/yatak-odasi-plise-perde/\">bedroom</a> and <a href=\"/calisma-odasi-plise-perde/\">study</a>.",
+      "Privacy: on a window facing the street, an arrangement that keeps the lower section closed and opens the top works. On some models the two sections open independently; see <a href=\"/otel-plise-perde/\">hotel</a>.",
+      "Moisture and steam: steam from a hot shower hits the cold glass. Ask the manufacturer for moisture information; see <a href=\"/banyo-ve-wc-plise-perde/\">bathroom and WC</a> and <a href=\"/mutfak-plise-perde/\">kitchen</a>.",
+      "Sun and glare: glass that takes sun heats up, and glare spoils a screen. It does not replace insulation; see <a href=\"/isi-yalitimli-plise-perde/\">heat-insulated</a> and <a href=\"/spor-salonu-plise-perde/\">gym</a>.",
+      "Child safety: a hanging cord carries a strangulation hazard for a small child. There are options touched at the bottom end, and motorized ones; see <a href=\"/cocuk-odasi-plise-perde/\">children's room</a> and <a href=\"/anaokulu-plise-perde/\">kindergarten</a>.",
+      "Window shape: non-rectangular windows need a special arrangement. See the <a href=\"/ucgen-ve-trapez-pencere-plise-perde/\">triangular and trapezoid</a>, <a href=\"/egimli-pencere-plise-perde/\">sloped</a> and <a href=\"/tekne-ve-yat-plise-perde/\">boat</a> pages."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The answer for each place does not fit in one sentence, yet the main outline can be drawn. The table below pairs twelve examples with their needs. The <em>suitable system</em> column shows which of the nine options sits closest to that opening. The final decision depends on the shape and direction of the opening. The detail is given by the area's own article, while the options section explains how each works. Reading the two together keeps you from starting out with the wrong arrangement. The rows guide; they do not pass judgment. For an area not in the table, take the row closest to your window's situation as an example. The link in each row leads to the detailed article for that area.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Area",
+      "Main need",
+      "Suitable system"
+     ],
+     "rows": [
+      [
+       "<a href=\"/salon-plise-perde/\">Living room</a>",
+       "Light all day, screen glare",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>; <a href=\"/dikey-plise-perde/\">vertical</a> on wide glass"
+      ],
+      [
+       "<a href=\"/yatak-odasi-plise-perde/\">Bedroom</a>",
+       "Cutting the light that breaks sleep",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>, blackout fabric"
+      ],
+      [
+       "<a href=\"/cocuk-odasi-plise-perde/\">Children's room</a>",
+       "Cordless operation, daytime sleep",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>, cordless or motorized"
+      ],
+      [
+       "<a href=\"/banyo-ve-wc-plise-perde/\">Bathroom and WC</a>",
+       "Steam, silhouette, small window",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>; <a href=\"/kasali-plise-perde/\">cased</a> if there is a tilt window"
+      ],
+      [
+       "<a href=\"/ofis-plise-perde/\">Office</a>",
+       "Screen glare, being seen from the corridor",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>; <a href=\"/dikey-plise-perde/\">vertical</a> on a wide facade"
+      ],
+      [
+       "<a href=\"/otel-plise-perde/\">Hotel</a>",
+       "Guest sleep, lobby brightness",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>; <a href=\"/dikey-plise-perde/\">vertical</a> on a wide opening"
+      ],
+      [
+       "<a href=\"/hastane-plise-perde/\">Hospital</a>",
+       "Balance of rest and light",
+       "<a href=\"/yatay-plise-perde/\">Horizontal</a>; <a href=\"/dikey-plise-perde/\">vertical</a> on waiting room glass"
+      ],
+      [
+       "<a href=\"/kis-bahcesi-plise-perde/\">Winter garden</a>",
+       "Sun from above and from the side",
+       "<a href=\"/tavan-plise-perde/\">Ceiling</a>; <a href=\"/egimli-plise-perde/\">sloped</a> on a side face that rises with a slope"
+      ],
+      [
+       "<a href=\"/cati-kati-plise-perde/\">Attic</a>",
+       "Glare under a sloped ceiling",
+       "<a href=\"/egimli-plise-perde/\">Sloped</a>; <a href=\"/tavan-plise-perde/\">ceiling</a> on glass close to flat"
+      ],
+      [
+       "<a href=\"/karavan-plise-perde/\">Caravan</a>",
+       "Small windows of different shapes",
+       "Chosen by window shape; details on the caravan page"
+      ],
+      [
+       "<a href=\"/cam-balkon-icin-plise-perde/\">Glass balcony</a>",
+       "Glass that moves with the panel",
+       "<a href=\"/kasali-plise-perde/\">Cased</a> if framed, <a href=\"/yatay-plise-perde/\">horizontal</a> on fixed glass"
+      ],
+      [
+       "<a href=\"/ucgen-ve-trapez-pencere-plise-perde/\">Triangular and trapezoid window</a>",
+       "Number of corners and slope",
+       "<a href=\"/ucgen-plise-perde/\">Triangular</a>"
+      ]
+     ],
+     "caption": "Pleated blind guidance by area"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Frequently Asked Questions"
+     "text": "To Pin Down Your Space"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Where are pleated blinds used?",
-       "answer": "<p>They are used in homes, in commercial buildings such as offices and shops, in institutions such as hospitals and kindergartens, in vehicles such as caravans and boats, and on shaped windows such as sloped, overhead or triangular ones. You can find all of these spaces in the groups on this page.</p>"
-      },
-      {
-       "question": "Should every room get the same pleated blind fabric?",
-       "answer": "<p>No. Each room has different needs: blackout in the bedroom, soft daylight in the living room, wipeable fabric in the kitchen and bathroom. We explain this in detail on the individual space pages.</p>"
-      },
-      {
-       "question": "Can pleated blinds be fitted to shaped and sloped windows?",
-       "answer": "<p>Yes. Because pleated blinds are made to measure, they can be adapted to sloped, overhead, triangular and trapezoid windows. The relevant pages include measuring and installation notes for each window type.</p>"
-      },
-      {
-       "question": "What should I do if my space is not on the list?",
-       "answer": "<p>The list may not cover every space. Since pleated blinds are made to measure, they can also be fitted to windows that are not listed. Get in touch, and we will work out the right system for your space and window together.</p>"
-      },
-      {
-       "question": "Are the blinds made in ready-made sizes?",
-       "answer": "<p>No, the blinds are made to the size of your window. In the areas we serve, our team handles the survey and installation. For other provinces we ship by cargo, with a measuring and installation guide included.</p>"
-      }
+      "Which way does your window face? Morning sun causes problems in a bedroom, afternoon sun in a living room.",
+      "Is your window visible from outside? If so, an arrangement that keeps the lower section closed provides privacy.",
+      "Are there moisture or children near your window? Steam and a hanging cord are asked about separately.",
+      "Is your window rectangular? If there is a circle, a slope or a triangle, the system is chosen accordingly.",
+      "Can you reach the window by hand? On a high window or one with many panes, a motorized option comes to mind."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The question of area is not the same as the question of operation. The area describes the window's problem. The operation determines how the blind sits on the glass; the <a href=\"/plise-perde-sistemleri/\">pleated blind systems</a> guide compares the nine options. To see the tone in the room's own light, you can request a <a href=\"/kumas-numuneleri/\">fabric sample</a>. The <a href=\"/olcu-rehberi/\">measuring guide</a> shows how to take measurements step by step. If you want to see the products side by side, the <a href=\"/plise-perde-modelleri/\">pleated blind models</a> list helps. In choosing, you can match the light class and opening direction to the questions on this page; each answer narrows the next step. Your location may have its own rules; if you need a document, ask your institution and the manufacturer.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Where are pleated blinds used?",
+     "answer": "They are used in rooms at home, in commercial areas such as offices and shops, in vehicles such as caravans and boats, and in institutions such as hospitals and kindergartens. They are also made to measure for triangular, sloped or round windows."
+    },
+    {
+     "question": "How do you choose the light class for a room?",
+     "answer": "Blackout stands out for a bedroom, room-darkening for a desk, and a sheer where daylight should be kept. With blackout, light can leak in at the edges. The direction of the window changes the decision."
+    },
+    {
+     "question": "What should you watch for in a children's room?",
+     "answer": "A hanging cord carries a strangulation hazard for a small child. Cordless options touched at the bottom end, or motorized ones, may be available. The remote must be kept out of the child's reach."
+    },
+    {
+     "question": "Can pleated blinds be made for specially shaped windows?",
+     "answer": "Yes, a pleated blind is made to measure for the shape of the window. There are separate systems for triangular, round, oval, sloped and ceiling windows. The right system is chosen by shape."
+    },
+    {
+     "question": "Is the question of space the same as the question of system?",
+     "answer": "No. The question of space describes the window's problem, that is, light, privacy and moisture. The question of system determines how the blind sits on the glass; there are nine options, such as horizontal, vertical, ceiling and cased."
     }
    ]
   },
   "de": {
    "title": "Einsatzbereiche für Plissees",
    "slug": "plissees-einsatzbereiche",
-   "summary": "Plissees passen in jeden Raum: Wohnungen, Gewerbe, Gesundheits- und Bildungseinrichtungen, Fahrzeuge und Sonderfenster. Finden Sie die passende Lösung.",
-   "meta_title": "Einsatzbereiche für Plissees: Wohnen, Büro, Fahrzeug",
-   "meta_description": "Einsatzbereiche für Plissees: wo Plissees zum Einsatz kommen: Wohnräume, Büro und Laden, Klinik und Kindergarten, Wohnmobil und Boot. Ihr Raum.",
+   "summary": "Plissees werden zu Hause, im Büro, im Fahrzeug und an ungewöhnlichen Fenstern eingesetzt. Die Seite führt nach Licht, Privatsphäre, Feuchtigkeit und Form zum passenden Raum.",
+   "meta_title": "Einsatzbereiche für Plissees: Haus, Büro, Fahrzeug",
+   "meta_description": "Einsatzbereiche für Plissees: Wohnzimmer, Schlafzimmer, Büro, Hotel, Wohnmobil und Sonderformen. Finden Sie Ihren Raum nach Licht und Feuchtigkeit.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "In welchen Räumen werden Plissees eingesetzt?"
+     "type": "paragraph",
+     "text": "<p>Plissees werden zu Hause, im Büro, im Fahrzeug und an ungewöhnlichen Fenstern eingesetzt und nach Maß gefertigt. Wechselt der Ort, wechselt das Problem. Im Schlafzimmer fallen die Morgensonne, in der Küche der Dampf, im Büro die Bildschirmblendung und auf dem Boot das schiefe Fenster ins Gewicht. Dieses Problem bestimmt die Wahl vor dem Modellnamen. <strong>Transparent</strong> filtert das Tageslicht, <strong>abdunkelnd</strong> nimmt die Blendung, <strong>Verdunkelung</strong> schließt den Raum ab; an den Rändern <u>kann Licht durchdringen</u>. Die folgenden Karten ordnen alle Einsatzbereiche in Gruppen. Hinter jeder Karte steht ein eigener Beitrag, der die Fragen zu genau diesem Fenster ausführlich beantwortet. Nach den Karten folgen Auswahlkriterien und eine Orientierungstabelle.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Plissee ist ein Faltrollo, das sich wie eine Ziehharmonika zusammenlegt und sich ohne Bohren am Fensterflügel befestigen lässt. Weil es nach Maß gefertigt wird, funktioniert es auch dort, wo ein Standardvorhang an seine Grenzen stößt: an schmalen, schrägen, Dach- oder Dreiecksfenstern. Der Einsatzbereich ist deshalb nicht auf einen Raum beschränkt: Vom Wohnzimmer bis zum Büro, vom Wohnmobil bis zur Klinik bringt jedes Fenster seine eigenen Anforderungen mit.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Unten haben wir die Räume in sieben Gruppen zusammengefasst. Auf jeder Seite finden Sie die raumspezifischen Themen Licht, Sichtschutz, Reinigung und Montage sowie die am häufigsten gestellten Fragen.</p>"
+     "text": "<p>Dasselbe Fenster erfüllt in zwei Räumen zwei verschiedene Aufgaben. Im Wohnzimmer nach Süden ist die Blendung das Hauptproblem, im Schlafzimmer in derselben Richtung der Schlaf. Im Bad stehen Dampf und Silhouette im Vordergrund, im Kinderzimmer die herabhängende Schnur. Bei einem Fenster, das vom gegenüberliegenden Gebäude aus einsehbar ist, rückt eine Anordnung in den Vordergrund, die <em>den unteren Teil geschlossen hält</em>. An einer breiten Fassade schiebt die <strong>vertikale Anordnung</strong> den Stoff zur Seite. Ist das Fenster rund, schräg oder dreieckig, ändert sich das System von Grund auf. Öffnen Sie die Karte, die Ihrem eigenen Fenster am nächsten kommt; dort finden Sie die Auswahllogik nur für dieses Fenster. Die Regel eines anderen Raums soll Sie nicht in die Irre führen, denn Richtung, Nutzer und Rahmen sind überall verschieden.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "So wählen Sie das passende Plissee für Ihren Raum"
+     "text": "Worauf sich die Wahl stützt"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Lichtbedarf klären: Ein lichtfilterndes Tageslichtgewebe sorgt für weiche Helligkeit, ein Blackout-Gewebe für völlige Dunkelheit.",
-      "Lage des Fensters beachten: Bei Fenstern zur Straße bietet das Top-down-Modell, das von unten schließt und oben Licht hereinlässt, Sichtschutz und Helligkeit zugleich.",
-      "Reinigung und Nutzungsintensität bedenken: In Küche, Bad und gemeinsam genutzten Bereichen empfiehlt sich ein abwischbares Gewebe.",
-      "Bei Kindern, älteren oder eingeschränkten Nutzern ist ein kabelloses System ohne herabhängende Schnur die bessere Wahl.",
-      "Bei Sonderfenstern oder schwer erreichbaren Fenstern: Für Schräg-, Dach- und Dreiecksfenster ist die Maßanfertigung ideal, bei Bedarf ergänzt durch ein motorisiertes System."
+      "Licht: Zum Schlafen braucht es Verdunkelung, am Schreibtisch genügt abdunkelnd. Beispiele: <a href=\"/de/plissee-fuer-schlafzimmer/\">Schlafzimmer</a> und <a href=\"/de/plissee-fuer-arbeitszimmer/\">Arbeitszimmer</a>.",
+      "Privatsphäre: An einem Fenster zur Straße hilft eine Anordnung, die den unteren Teil geschlossen hält und den oberen öffnet. Bei manchen Modellen öffnen sich beide Teile unabhängig; siehe <a href=\"/de/plissee-fuer-hotel/\">Hotel</a>.",
+      "Feuchtigkeit und Dampf: Der Dampf der heißen Dusche trifft das kalte Glas. Fragen Sie den Hersteller nach Feuchtigkeitsangaben; siehe <a href=\"/de/plissee-fuer-bad-und-wc/\">Bad und WC</a> und <a href=\"/de/plissee-fuer-kueche/\">Küche</a>.",
+      "Sonne und Blendung: Ein Fenster in der Sonne heizt sich auf, Blendung stört den Bildschirm. Das ersetzt keine Dämmung; siehe <a href=\"/de/waermedaemmendes-plissee/\">wärmedämmend</a> und <a href=\"/de/plissee-fuer-fitnessstudio/\">Fitnessstudio</a>.",
+      "Sicherheit von Kindern: Eine herabhängende Kordel birgt für kleine Kinder Erstickungsgefahr. Es gibt Optionen, die durch Berühren der Unterschiene bedient werden, und motorisierte; siehe <a href=\"/de/plissee-fuer-kinderzimmer/\">Kinderzimmer</a> und <a href=\"/de/plissee-fuer-kindergarten/\">Kindergarten</a>.",
+      "Fensterform: Nicht rechteckige Fenster verlangen eine besondere Anordnung. Siehe die Seiten <a href=\"/de/plissee-fuer-dreieck-und-trapezfenster/\">Dreieck- und Trapezfenster</a>, <a href=\"/de/plissee-fuer-schraegfenster/\">Schrägfenster</a> und <a href=\"/de/plissee-fuer-boot-und-yacht/\">Boot</a>."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Antwort für jeden Ort passt nicht in einen Satz, doch die Grundlinie lässt sich ziehen. Die folgende Tabelle ordnet zwölf Beispiele ihrem Bedarf zu. Die Spalte <em>Passendes System</em> zeigt, welche der neun Möglichkeiten der jeweiligen Öffnung am nächsten kommt. Die endgültige Entscheidung hängt von Form und Ausrichtung der Öffnung ab. Die Einzelheiten liefert der Beitrag zum jeweiligen Bereich; der Abschnitt zu den Systemen erklärt die Funktionsweise. Beides zusammen zu lesen, bewahrt Sie davor, mit der falschen Anordnung loszulegen. Die Zeilen geben Orientierung, sie urteilen nicht. Für einen Bereich, der nicht in der Tabelle steht, nehmen Sie die Zeile, die Ihrer Fenstersituation am nächsten kommt. Der Link in jeder Zeile führt zum ausführlichen Beitrag über diesen Bereich.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bereich",
+      "Hauptbedarf",
+      "Passendes System"
+     ],
+     "caption": "Orientierung zum Plissee nach Einsatzbereich",
+     "rows": [
+      [
+       "<a href=\"/de/plissee-fuer-wohnzimmer/\">Wohnzimmer</a>",
+       "Tageslicht den ganzen Tag, Bildschirmblendung",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>; bei breitem Fenster <a href=\"/de/vertikales-plissee/\">vertikal</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-schlafzimmer/\">Schlafzimmer</a>",
+       "Licht abhalten, das den Schlaf stört",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>, verdunkelnder Stoff"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-kinderzimmer/\">Kinderzimmer</a>",
+       "Bedienung ohne Kordel, Tagesschlaf",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>, ohne Kordel oder motorisiert"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-bad-und-wc/\">Bad und WC</a>",
+       "Dampf, Silhouette, kleines Fenster",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>; bei Kippfenster <a href=\"/de/kassettenplissee/\">Kassette</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-buero/\">Büro</a>",
+       "Bildschirmblendung, Einblick vom Flur",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>; bei breiter Fassade <a href=\"/de/vertikales-plissee/\">vertikal</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-hotel/\">Hotel</a>",
+       "Schlaf der Gäste, Helligkeit in der Lobby",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>; bei breiter Öffnung <a href=\"/de/vertikales-plissee/\">vertikal</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-krankenhaus/\">Krankenhaus</a>",
+       "Gleichgewicht zwischen Ruhe und Helligkeit",
+       "<a href=\"/de/horizontales-plissee/\">Horizontal</a>; am Wartebereichsfenster <a href=\"/de/vertikales-plissee/\">vertikal</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-wintergarten/\">Wintergarten</a>",
+       "Sonne von oben und von der Seite",
+       "<a href=\"/de/deckenplissee/\">Decke</a>; an der ansteigenden Seitenfläche <a href=\"/de/schraegplissee/\">Schräg</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-dachgeschoss/\">Dachgeschoss</a>",
+       "Blendung unter der Dachschräge",
+       "<a href=\"/de/schraegplissee/\">Schräg</a>; bei Fenster nahe der Waagerechten <a href=\"/de/deckenplissee/\">Decke</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-wohnmobil/\">Wohnmobil</a>",
+       "Kleine Fenster in unterschiedlichen Formen",
+       "Wird nach der Fensterform gewählt; Einzelheiten auf der Seite zum Wohnmobil"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-glasbalkon/\">Glasbalkon</a>",
+       "Glas, das sich mit dem Flügel bewegt",
+       "Bei Rahmen <a href=\"/de/kassettenplissee/\">Kassette</a>, bei Festverglasung <a href=\"/de/horizontales-plissee/\">Horizontal</a>"
+      ],
+      [
+       "<a href=\"/de/plissee-fuer-dreieck-und-trapezfenster/\">Dreieck- und Trapezfenster</a>",
+       "Zahl der Ecken und Neigung",
+       "<a href=\"/de/dreiecksplissee/\">Dreieck</a>"
+      ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Häufige Fragen"
+     "text": "Um Ihren Raum zu klären"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "In welchen Räumen werden Plissees eingesetzt?",
-       "answer": "<p>In Wohnungen, in gewerblichen Gebäuden wie Büros und Läden, in Einrichtungen wie Kliniken und Kindergärten, in Fahrzeugen wie Wohnmobilen und Booten sowie an Sonderfenstern wie Schräg-, Dach- oder Dreiecksfenstern. Alle Räume finden Sie in den Gruppen auf dieser Seite.</p>"
-      },
-      {
-       "question": "Sollte in jedem Raum dasselbe Plisseegewebe verwendet werden?",
-       "answer": "<p>Nein. Jeder Raum hat andere Anforderungen: Verdunkelung im Schlafzimmer, weiches Tageslicht im Wohnzimmer, abwischbares Gewebe in Küche und Bad. Das erläutern wir ausführlich auf den Raumseiten.</p>"
-      },
-      {
-       "question": "Lassen sich Plissees auch an Sonderformen und Schrägfenstern anbringen?",
-       "answer": "<p>Ja. Da Plissees nach Maß gefertigt werden, lassen sie sich an Schräg-, Dach-, Dreiecks- und Trapezfenster anpassen. Auf den jeweiligen Seiten finden Sie Hinweise zu Aufmaß und Montage je nach Fenstertyp.</p>"
-      },
-      {
-       "question": "Was kann ich tun, wenn mein Raum nicht in der Liste steht?",
-       "answer": "<p>Die Liste deckt vielleicht nicht jeden Raum ab. Da Plissees nach Maß gefertigt werden, lassen sie sich auch an Fenstern einsetzen, die hier nicht aufgeführt sind. Nehmen Sie Kontakt mit uns auf, dann bestimmen wir gemeinsam das passende System für Ihren Raum und Ihr Fenster.</p>"
-      },
-      {
-       "question": "Werden die Plissees in Standardgrößen hergestellt?",
-       "answer": "<p>Nein, die Plissees werden nach den Maßen Ihres Fensters gefertigt. In unseren Servicegebieten übernimmt unser Team Aufmaß und Montage, in andere Regionen versenden wir per Paket, begleitet von einer Anleitung zu Aufmaß und Montage.</p>"
-      }
+      "Wohin blickt Ihr Fenster? Die Morgensonne macht im Schlafzimmer Probleme, die Nachmittagssonne im Wohnzimmer.",
+      "Ist Ihr Fenster von außen einsehbar? Wenn ja, sorgt eine Anordnung, die den unteren Teil geschlossen hält, für Privatsphäre.",
+      "Gibt es in der Nähe Ihres Fensters Feuchtigkeit oder Kinder? Dampf und herabhängende Kordel werden getrennt erfragt.",
+      "Ist Ihr Fenster rechteckig? Bei Kreis, Schräge oder Dreieck sucht man das passende System.",
+      "Erreichen Sie das Fenster mit der Hand? An hohen Fenstern und bei vielen Fenstern kommt die motorisierte Option in Frage."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Frage nach dem Bereich ist nicht dieselbe wie die Frage nach der Funktionsweise. Der Bereich beschreibt das Problem des Fensters. Die Funktionsweise bestimmt, wie das Plissee am Fenster sitzt; der Ratgeber zu den <a href=\"/de/plissees-systeme/\">Plissee-Systemen</a> vergleicht die neun Möglichkeiten. Um den Ton im eigenen Licht des Raums zu sehen, kann man <a href=\"/de/stoffmuster/\">Stoffmuster</a> anfordern. Das Messen zeigt die <a href=\"/de/messanleitung/\">Messanleitung</a> Schritt für Schritt. Wer die Produkte nebeneinander sehen möchte, nutzt die Liste der <a href=\"/de/plissee-modelle/\">Plissee-Modelle</a>. Lichtklasse und Öffnungsrichtung können Sie mit den Fragen dieser Seite abgleichen; jede Antwort grenzt den nächsten Schritt ein. Am Ort, an dem Sie sich befinden, können eigene Regeln gelten; wird ein Nachweis verlangt, wenden Sie sich an Ihre Einrichtung und den Hersteller.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Wo werden Plissees eingesetzt?",
+     "answer": "Sie werden in Wohnräumen, in gewerblichen Bereichen wie Büro und Geschäft, in Fahrzeugen wie Wohnmobil und Boot sowie in Einrichtungen wie Krankenhaus und Kindergarten eingesetzt. Auch für dreieckige, schräge oder runde Fenster werden sie nach Maß gefertigt."
+    },
+    {
+     "question": "Wie wählt man die Lichtklasse je nach Raum?",
+     "answer": "Im Schlafzimmer steht Verdunkelung im Vordergrund, am Schreibtisch abdunkelnd, dort, wo das Tageslicht erhalten bleiben soll, transparent. Bei Verdunkelung kann an den Rändern Licht durchdringen. Die Ausrichtung des Fensters verändert die Entscheidung."
+    },
+    {
+     "question": "Worauf sollte man im Kinderzimmer achten?",
+     "answer": "Eine herabhängende Kordel birgt für kleine Kinder Erstickungsgefahr. Es kann Optionen ohne Kordel, die durch Berühren der Unterschiene bedient werden, oder motorisierte geben. Die Fernbedienung sollte man außer Reichweite des Kindes aufbewahren."
+    },
+    {
+     "question": "Gibt es Plissees für Fenster mit besonderer Form?",
+     "answer": "Ja, das Plissee wird nach der Fensterform nach Maß gefertigt. Für dreieckige, runde, ovale, schräge und Deckenfenster gibt es eigene Systeme. Je nach Form wählt man das richtige System."
+    },
+    {
+     "question": "Ist die Frage nach dem Bereich dieselbe wie die Frage nach dem System?",
+     "answer": "Nein. Die Frage nach dem Bereich beschreibt das Problem des Fensters, also Licht, Privatsphäre und Feuchtigkeit. Die Frage nach dem System bestimmt, wie das Plissee am Fenster sitzt; es gibt neun Möglichkeiten, darunter horizontal, vertikal, Decke und Kassette."
     }
    ]
   },
   "fr": {
    "title": "Domaines d'utilisation des plissés",
    "slug": "plisses-usages",
-   "summary": "Le store plissé convient à tous les espaces : habitat, commerces, santé, enseignement, véhicules et vitrages de forme. Trouvez la solution adaptée.",
-   "meta_title": "Domaines d'utilisation des plissés : maison, bureau",
-   "meta_description": "Domaines d'utilisation des plissés : les espaces où se pose le store plissé : habitat, bureaux et commerces, hôpitaux, maternelles, caravanes et bateaux.",
+   "summary": "Le store plissé s’utilise à la maison, au travail, en véhicule et sur les vitres de forme particulière. Cette page oriente selon les besoins de chaque pièce : lumière, intimité, humidité et forme.",
+   "meta_title": "Domaines d'utilisation des plissés | Maison, bureau",
+   "meta_description": "Domaines d'utilisation des plissés : salon, chambre, bureau, hôtel, camping-car, vitres spéciales. Trouvez votre pièce selon lumière, intimité, humidité.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Dans quels espaces utilise-t-on un store plissé ?"
+     "type": "paragraph",
+     "text": "<p>Le store plissé est un store fabriqué sur mesure, utilisé à la maison, au travail, en véhicule et sur des vitres inhabituelles. Quand le lieu change, le problème change aussi. Dans la chambre, c’est le soleil du matin ; dans la cuisine, la vapeur ; au bureau, l’éblouissement sur l’écran ; sur un bateau, la vitre trapézoïdale. C’est ce souci qui décide du choix avant le nom du modèle. Le <strong>transparent</strong> filtre la lumière du jour, le <strong>tamisant</strong> coupe l’éblouissement, l’<strong>occultant</strong> ferme la pièce ; de la <u>lumière peut filtrer</u> par les bords. Les cartes ci-dessous présentent tous les domaines par groupes. Derrière chaque carte se trouve un article distinct qui répond en détail aux questions propres à cette vitre. Après les cartes viennent les critères de choix et un tableau d’orientation.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé est un système qui se replie comme un accordéon et se fixe sur l’ouvrant sans perçage. Fabriqué sur mesure, il fonctionne aussi là où un store standard peine : vitres étroites, inclinées, en plafond ou triangulaires. Son usage ne se limite donc pas à une pièce : du salon au bureau, du camping-car à l’hôpital, la vitre de chaque espace a ses propres besoins.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Nous avons regroupé les espaces en sept catégories ci-dessous. Chaque page aborde la lumière, l’intimité, l’entretien et la pose propres à l’espace concerné, ainsi que les questions les plus fréquentes.</p>"
+     "text": "<p>La même vitre fait deux métiers dans deux pièces. Dans un salon orienté au sud, le souci principal est l’éblouissement ; dans une chambre de même orientation, le sommeil. Dans la salle de bain, vapeur et silhouette passent en premier, dans la chambre d’enfant le cordon qui pend. La vitre visible depuis l’immeuble d’en face met en avant la disposition qui <em>garde la partie basse fermée</em>. Sur une large façade, la <strong>disposition verticale</strong> rassemble le tissu sur le côté. Si la vitre est ronde, inclinée ou triangulaire, le système change dès le départ. Ouvrez la carte la plus proche de votre fenêtre ; vous y trouverez la logique de choix propre à cette seule vitre. Que la règle d’une autre pièce ne vous trompe pas, car l’orientation, l’utilisateur et le cadre sont différents partout.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Comment choisir le store plissé adapté à votre espace ?"
+     "text": "Sur quoi se fonde le choix"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Définissez votre besoin en lumière : un tissu tamisant donne une clarté douce, un tissu blackout une obscurité totale.",
-      "Observez la position de la vitre : sur une vitre donnant sur la rue, le modèle top-down/bottom-up, qui se ferme par le bas tout en laissant entrer la lumière par le haut, concilie intimité et clarté.",
-      "Pensez à l’entretien et à l’intensité d’usage : en cuisine, en salle de bain et dans les espaces collectifs, choisissez un tissu lavable d’un coup d’éponge.",
-      "S’il y a des enfants, des personnes âgées ou à mobilité réduite, préférez le système sans fil, sans cordon pendant.",
-      "Si la vitre est de forme particulière ou difficile d’accès : pour les vitres inclinées, de plafond et triangulaires, optez pour une fabrication sur mesure et, si besoin, pour un système motorisé."
+      "Lumière : le sommeil demande un occultant, le bureau se contente d’un tamisant. Exemples : <a href=\"/fr/store-plisse-pour-chambre/\">chambre</a> et <a href=\"/fr/store-plisse-pour-bureau/\">bureau</a>.",
+      "Intimité : sur une vitre côté rue, la disposition qui garde la partie basse fermée et ouvre le haut est utile. Sur certains modèles, les deux parties s’ouvrent indépendamment ; voir <a href=\"/fr/store-plisse-pour-hotel/\">hôtel</a>.",
+      "Humidité et vapeur : la vapeur d’une douche chaude touche la vitre froide. Demandez au fabricant l’information sur l’humidité ; voir <a href=\"/fr/store-plisse-pour-salle-de-bain-et-wc/\">salle de bain et WC</a> et <a href=\"/fr/store-plisse-pour-cuisine/\">cuisine</a>.",
+      "Soleil et éblouissement : la vitre exposée au soleil chauffe, l’éblouissement gêne l’écran. Le store ne remplace pas l’isolation ; voir <a href=\"/fr/store-plisse-isolant-thermique/\">isolant thermique</a> et <a href=\"/fr/store-plisse-pour-salle-de-sport/\">salle de sport</a>.",
+      "Sécurité des enfants : la cordelette qui pend présente un danger d’étranglement pour un jeune enfant. Il existe des options à toucher la barre du bas ou motorisées ; voir <a href=\"/fr/store-plisse-pour-chambre-d-enfant/\">chambre d’enfant</a> et <a href=\"/fr/store-plisse-pour-maternelle/\">maternelle</a>.",
+      "Forme de la vitre : les vitres non rectangulaires demandent une disposition particulière. Voir les pages <a href=\"/fr/store-plisse-pour-fenetre-triangulaire-et-trapeze/\">triangulaire et trapèze</a>, <a href=\"/fr/store-plisse-pour-fenetre-inclinee/\">inclinée</a> et <a href=\"/fr/store-plisse-pour-bateau-et-yacht/\">bateau</a>."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La réponse de chaque lieu ne tient pas en une phrase, mais on peut en tracer les grandes lignes. Le tableau ci-dessous associe douze exemples à leur besoin. La colonne <em>Système adapté</em> montre lequel des neuf choix s’approche de l’ouverture. La décision précise dépend de la forme et de l’orientation de l’ouverture. Le détail est donné par l’article du domaine lui-même ; la section des systèmes explique la logique de fonctionnement. Lire les deux ensemble vous évite de partir avec une mauvaise disposition. Les lignes orientent, elles ne tranchent pas. Pour un domaine absent du tableau, prenez pour exemple la ligne la plus proche de la situation de votre fenêtre. Le lien de chaque ligne mène à l’article détaillé de ce domaine.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Domaine",
+      "Besoin principal",
+      "Système adapté"
+     ],
+     "rows": [
+      [
+       "<a href=\"/fr/store-plisse-pour-salon/\">Salon</a>",
+       "Lumière toute la journée, éblouissement sur l’écran",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a> ; sur une grande vitre, <a href=\"/fr/store-plisse-vertical/\">vertical</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-chambre/\">Chambre</a>",
+       "Couper la lumière qui interrompt le sommeil",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a>, tissu occultant"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-chambre-d-enfant/\">Chambre d’enfant</a>",
+       "Fonctionnement sans cordon, sieste",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a>, sans cordon ou motorisé"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-salle-de-bain-et-wc/\">Salle de bain et WC</a>",
+       "Vapeur, silhouette, petite vitre",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a> ; avec vasistas, <a href=\"/fr/store-plisse-en-caisson/\">en caisson</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-bureau-professionnel/\">Bureau professionnel</a>",
+       "Éblouissement sur l’écran, vue depuis le couloir",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a> ; sur une grande façade, <a href=\"/fr/store-plisse-vertical/\">vertical</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-hotel/\">Hôtel</a>",
+       "Sommeil des clients, clarté du hall",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a> ; sur une grande ouverture, <a href=\"/fr/store-plisse-vertical/\">vertical</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-hopital/\">Hôpital</a>",
+       "Équilibre entre repos et clarté",
+       "<a href=\"/fr/store-plisse-horizontal/\">Horizontal</a> ; sur la vitre d’attente, <a href=\"/fr/store-plisse-vertical/\">vertical</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-veranda/\">Véranda</a>",
+       "Soleil venant du haut et du côté",
+       "<a href=\"/fr/store-plisse-de-plafond/\">De plafond</a> ; sur la face latérale qui monte en pente, <a href=\"/fr/store-plisse-incline/\">incliné</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-combles/\">Combles</a>",
+       "Éblouissement sous un plafond incliné",
+       "<a href=\"/fr/store-plisse-incline/\">Incliné</a> ; sur une vitre proche de l’horizontale, <a href=\"/fr/store-plisse-de-plafond/\">de plafond</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-camping-car/\">Camping-car</a>",
+       "Vitres petites et de formes variées",
+       "Choix selon la forme de la vitre ; détail sur la page camping-car"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-balcon-vitre/\">Balcon vitré</a>",
+       "Vitre qui bouge avec le panneau",
+       "À cadre, <a href=\"/fr/store-plisse-en-caisson/\">en caisson</a> ; sur vitre fixe, <a href=\"/fr/store-plisse-horizontal/\">horizontal</a>"
+      ],
+      [
+       "<a href=\"/fr/store-plisse-pour-fenetre-triangulaire-et-trapeze/\">Fenêtre triangulaire et trapèze</a>",
+       "Nombre de coins et inclinaison",
+       "<a href=\"/fr/store-plisse-triangulaire/\">Triangulaire</a>"
+      ]
+     ],
+     "caption": "Orientation du store plissé selon le domaine"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Questions fréquentes"
+     "text": "Pour préciser votre pièce"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Dans quels espaces utilise-t-on un store plissé ?",
-       "answer": "<p>Dans les logements, les bâtiments commerciaux comme les bureaux et les boutiques, les établissements comme les hôpitaux et les écoles maternelles, les véhicules comme les camping-cars et les bateaux, ainsi que sur les vitrages de forme : inclinés, de plafond ou triangulaires. Vous retrouvez tous les espaces dans les catégories de cette page.</p>"
-      },
-      {
-       "question": "Faut-il choisir le même tissu de store plissé pour toutes les pièces ?",
-       "answer": "<p>Non. Chaque pièce a ses besoins : occultation en chambre, lumière du jour douce au salon, tissu lavable en cuisine et en salle de bain. Nous le détaillons dans les pages consacrées à chaque espace.</p>"
-      },
-      {
-       "question": "Peut-on poser un store plissé sur des vitres de forme ou inclinées ?",
-       "answer": "<p>Oui. Le store plissé étant fabriqué sur mesure, il s’adapte aux vitres inclinées, de plafond, triangulaires et trapézoïdales. Vous trouverez dans les pages concernées des conseils de mesure et de pose selon le type de vitre.</p>"
-      },
-      {
-       "question": "Que faire si mon espace ne figure pas dans la liste ?",
-       "answer": "<p>La liste ne couvre pas forcément tous les espaces. Le store plissé étant fabriqué sur mesure, il peut aussi équiper des vitres qui n’y figurent pas. Contactez-nous et nous déterminerons ensemble le système adapté à votre espace et à votre vitre.</p>"
-      },
-      {
-       "question": "Les stores sont-ils fabriqués dans des dimensions standard ?",
-       "answer": "<p>Non, les stores sont fabriqués aux dimensions de votre vitre. Dans les zones où nous intervenons, notre équipe réalise le relevé de mesures et la pose. Dans les autres départements, nous expédions par transporteur, avec un guide de mesure et de pose.</p>"
-      }
+      "Dans quelle direction votre fenêtre est-elle orientée ? Le soleil du matin gêne dans la chambre, celui de l’après-midi dans le salon.",
+      "Votre fenêtre est-elle visible de l’extérieur ? Si oui, la disposition qui garde la partie basse fermée assure l’intimité.",
+      "Y a-t-il de l’humidité ou un enfant près de votre fenêtre ? On interroge séparément la vapeur et le cordon qui pend.",
+      "Votre fenêtre est-elle rectangulaire ? Si elle est ronde, inclinée ou triangulaire, on cherche le système en conséquence.",
+      "Pouvez-vous atteindre la fenêtre de la main ? Dans un lieu haut ou à nombreuses vitres, l’option motorisée vient à l’esprit."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La question du domaine n’est pas celle du fonctionnement. Le domaine décrit le souci de la vitre. Le fonctionnement détermine comment le store se pose sur la vitre ; le guide des <a href=\"/fr/plisses-systemes/\">systèmes de stores plissés</a> compare les neuf choix. Pour voir la teinte dans la lumière de la pièce, on peut demander un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>. Le <a href=\"/fr/guide-de-mesure/\">guide de mesure</a> montre la prise de mesures pas à pas. Pour voir les produits côte à côte, la liste des <a href=\"/fr/modeles-de-stores-plisses/\">modèles de stores plissés</a> aide. Pour le choix, vous pouvez associer la classe de lumière et le sens d’ouverture aux questions de cette page ; chaque réponse resserre l’étape suivante. Le lieu où vous vous trouvez peut avoir ses propres règles ; si un justificatif est nécessaire, adressez-vous à votre établissement et au fabricant.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Dans quels lieux utilise-t-on un store plissé ?",
+     "answer": "Dans les pièces d’une maison, dans les locaux professionnels comme le bureau et le magasin, dans les véhicules comme le camping-car et le bateau, dans les établissements comme l’hôpital et la maternelle. Il est aussi fabriqué sur mesure pour les vitres triangulaires, inclinées ou rondes."
+    },
+    {
+     "question": "Comment choisir la classe de lumière selon la pièce ?",
+     "answer": "Dans la chambre, l’occultant ; au bureau, le tamisant ; là où l’on veut garder la lumière du jour, le transparent. Avec l’occultant, de la lumière peut filtrer par les bords. L’orientation de la fenêtre change la décision."
+    },
+    {
+     "question": "À quoi faut-il faire attention dans une chambre d’enfant ?",
+     "answer": "La cordelette qui pend présente un danger d’étranglement pour un jeune enfant. Il peut exister des options sans cordon, qui se manœuvrent en touchant la barre du bas, ou motorisées. La télécommande doit être rangée hors de portée de l’enfant."
+    },
+    {
+     "question": "Peut-on faire un store plissé pour des vitres de forme particulière ?",
+     "answer": "Oui, le store plissé est fabriqué sur mesure selon la forme de la vitre. Il existe des systèmes distincts pour les vitres triangulaires, rondes, ovales, inclinées et de plafond. On choisit le bon système selon la forme."
+    },
+    {
+     "question": "La question du lieu et celle du système sont-elles les mêmes ?",
+     "answer": "Non. La question du lieu décrit le souci de la vitre, c’est-à-dire la lumière, l’intimité et l’humidité. La question du système détermine comment le store se pose sur la vitre ; il y en a neuf, dont horizontal, vertical, de plafond et en caisson."
     }
    ]
   },
   "nl": {
    "title": "Toepassingsgebieden voor plisségordijnen",
    "slug": "plisse-toepassingen",
-   "summary": "Plisségordijnen passen in vrijwel elke ruimte: woningen, bedrijfspanden, zorg- en onderwijsinstellingen, voertuigen en ramen met een bijzondere vorm.",
-   "meta_title": "Toepassingsgebieden voor plisségordijnen: wonen, werk",
-   "meta_description": "Toepassingsgebieden voor plisségordijnen: waar plisségordijnen werken: woningen, kantoren, winkels, ziekenhuizen, caravans en boten. Kies uw ruimte.",
+   "summary": "Een plisségordijn wordt gebruikt in huis, op het werk, in voertuigen en bij ramen met een bijzondere vorm. Deze pagina verwijst naar de ruimte die past bij uw behoefte aan licht, privacy, vocht en vorm.",
+   "meta_title": "Toepassingsgebieden voor plisségordijnen: thuis, werk",
+   "meta_description": "Toepassingsgebieden voor plisségordijnen: woonkamer, slaapkamer, kantoor, hotel, caravan en bijzondere ramen. Vind uw ruimte naar licht, privacy en vocht.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Waar worden plisségordijnen gebruikt?"
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn is een gordijn op maat dat wordt gebruikt in huis, op het werk, in voertuigen en bij ongebruikelijke ramen. Verandert de plek, dan verandert het probleem. In de slaapkamer vallen de ochtendzon op, in de keuken stoom, op kantoor de weerkaatsing op het scherm en op een boot het scheve raam. Dit probleem bepaalt de keuze, nog voor de modelnaam. <strong>Transparant</strong> filtert daglicht, <strong>semi-verduisterend</strong> neemt weerkaatsing weg, <strong>volledig verduisterend</strong> sluit de kamer af; langs de randen kan <u>licht doorkomen</u>. De kaarten hieronder rangschikken alle toepassingen in groepen. Achter elke kaart staat een aparte tekst die de vragen van dat specifieke raam uitvoerig beantwoordt. Na de kaarten volgen de keuzecriteria en een verwijstabel.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een plisségordijn is een harmonicavormig gordijn dat zonder boren op het raamkozijn of de raamvleugel kan worden gemonteerd. Omdat het op maat wordt gemaakt, werkt het ook waar een standaardgordijn tekortschiet: bij smalle, schuine, plafondramen en driehoekige ramen. Het gebruik is dus niet beperkt tot één kamer: van woonkamer tot kantoor, van caravan tot ziekenhuis, elk raam stelt zijn eigen eisen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Hieronder hebben we de ruimtes in zeven groepen ondergebracht. Op elke pagina vindt u de punten die voor die ruimte van belang zijn: licht, privacy, schoonmaken en montage, plus de meest gestelde vragen.</p>"
+     "text": "<p>Hetzelfde raam doet in twee kamers twee verschillende dingen. In een woonkamer op het zuiden is weerkaatsing het eigenlijke probleem; in een slaapkamer op dezelfde kant is dat de slaap. In de badkamer gaan stoom en silhouet voor, in de kinderkamer het hangende koord. Een raam dat vanaf het gebouw aan de overkant te zien is, brengt <em>de opstelling met gesloten onderdeel</em> naar voren. Op een brede gevel schuift de <strong>verticale opstelling</strong> de stof opzij. Is het raam rond, schuin of driehoekig, dan verandert het systeem meteen. Open de kaart die het dichtst bij uw raam ligt; daar vindt u de keuzelogica die alleen voor dat raam geldt. Laat de regel van een andere kamer u niet misleiden, want richting, gebruiker en kozijn verschillen overal.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hoe kiest u het juiste plisségordijn voor uw ruimte?"
+     "text": "Waarop kiest u?"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Bepaal hoeveel licht u nodig hebt: lichtfilterende stof geeft zacht daglicht, blackout-stof zorgt voor volledige duisternis.",
-      "Kijk naar de ligging van het raam: bij ramen aan de straatkant geeft een top-down-model, dat van onderen sluit en bovenin licht binnenlaat, privacy en helderheid tegelijk.",
-      "Denk aan schoonmaken en intensief gebruik: kies in keuken, badkamer en gemeenschappelijke ruimtes een afneembare stof.",
-      "Zijn er kinderen, ouderen of gebruikers met een beperking? Kies dan een koordloos systeem zonder hangend koord.",
-      "Is het raam bijzonder gevormd of moeilijk bereikbaar? Voor schuine, plafond- en driehoekige ramen is productie op maat nodig, en eventueel een gemotoriseerd systeem."
+      "Licht: voor slaap is volledig verduisterend nodig, aan het bureau volstaat semi-verduisterend. Voorbeelden: <a href=\"/nl/plissegordijn-voor-slaapkamer/\">slaapkamer</a> en <a href=\"/nl/plissegordijn-voor-werkkamer/\">studeerkamer</a>.",
+      "Privacy: aan een raam naar de straat helpt een opstelling die het onderste deel sluit en het bovenste opent. Bij sommige modellen gaan twee delen onafhankelijk open; zie <a href=\"/nl/plissegordijn-voor-hotel/\">hotel</a>.",
+      "Vocht en stoom: stoom van een warme douche slaat neer op koud glas. Vraag de fabrikant om informatie over vocht; zie <a href=\"/nl/plissegordijn-voor-badkamer-en-wc/\">badkamer en wc</a> en <a href=\"/nl/plissegordijn-voor-keuken/\">keuken</a>.",
+      "Zon en weerkaatsing: glas dat zon krijgt warmt op, weerkaatsing verstoort het scherm. Het vervangt isolatie niet; zie <a href=\"/nl/warmte-isolerend-plissegordijn/\">thermisch geïsoleerd</a> en <a href=\"/nl/plissegordijn-voor-sportschool/\">sportschool</a>.",
+      "Veiligheid van kinderen: een hangend koord houdt voor jonge kinderen een verstikkingsgevaar in. Er is een optie die u aan de onderkant aanraakt of een gemotoriseerde; zie <a href=\"/nl/plissegordijn-voor-kinderkamer/\">kinderkamer</a> en <a href=\"/nl/plissegordijn-voor-kleuterschool/\">kleuterschool</a>.",
+      "Vorm van het raam: ramen die niet rechthoekig zijn, vragen een bijzondere opstelling. Zie de pagina's <a href=\"/nl/plissegordijn-voor-driehoek-en-trapeziumraam/\">driehoek en trapezium</a>, <a href=\"/nl/plissegordijn-voor-schuin-raam/\">schuin</a> en <a href=\"/nl/plissegordijn-voor-boot-en-jacht/\">boot</a>."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Het antwoord voor elke plek past niet in één zin, maar de hoofdlijn is te trekken. De tabel hieronder koppelt twaalf voorbeelden aan hun behoefte. De kolom <em>passend systeem</em> laat zien welke van de negen opties het dichtst bij die opening ligt. De definitieve keuze hangt af van de vorm en de richting van de opening. De details geeft de tekst van de ruimte zelf; het gedeelte over de opties beschrijft de werking. Beide samen lezen voorkomt dat u met een verkeerde opstelling begint. De rijen wijzen de richting, ze doen geen uitspraak. Voor een ruimte die niet in de tabel staat, neemt u de rij die het dichtst bij de situatie van uw raam ligt. De verwijzing in elke rij leidt naar de uitvoerige tekst van die ruimte.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ruimte",
+      "Hoofdbehoefte",
+      "Passend systeem"
+     ],
+     "rows": [
+      [
+       "<a href=\"/nl/plissegordijn-voor-woonkamer/\">Woonkamer</a>",
+       "Licht de hele dag, weerkaatsing op schermen",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>; bij een breed raam <a href=\"/nl/verticaal-plissegordijn/\">verticaal</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-slaapkamer/\">Slaapkamer</a>",
+       "Het licht dat de slaap verstoort tegenhouden",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>, volledig verduisterende stof"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-kinderkamer/\">Kinderkamer</a>",
+       "Koordloze bediening, slaap overdag",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>, koordloos of gemotoriseerd"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-badkamer-en-wc/\">Badkamer en wc</a>",
+       "Stoom, silhouet, klein raam",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>; bij een kiepraam <a href=\"/nl/kasplissegordijn/\">kas</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-kantoor/\">Kantoor</a>",
+       "Weerkaatsing op het scherm, inkijk vanaf de gang",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>; bij een brede gevel <a href=\"/nl/verticaal-plissegordijn/\">verticaal</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-hotel/\">Hotel</a>",
+       "Slaap van de gast, licht in de lobby",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>; bij een brede opening <a href=\"/nl/verticaal-plissegordijn/\">verticaal</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-ziekenhuis/\">Ziekenhuis</a>",
+       "Evenwicht tussen rust en daglicht",
+       "<a href=\"/nl/horizontaal-plissegordijn/\">Horizontaal</a>; bij een raam in de wachtruimte <a href=\"/nl/verticaal-plissegordijn/\">verticaal</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-wintertuin/\">Wintertuin</a>",
+       "Zon van boven en van de zijkant",
+       "<a href=\"/nl/plafondplissegordijn/\">Plafond</a>; bij een zijvlak dat schuin oploopt <a href=\"/nl/schuinplissegordijn/\">schuin</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-zolder/\">Zolder</a>",
+       "Weerkaatsing onder het schuine dak",
+       "<a href=\"/nl/schuinplissegordijn/\">Schuin</a>; bij bijna horizontaal glas <a href=\"/nl/plafondplissegordijn/\">plafond</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-caravan/\">Caravan</a>",
+       "Kleine en ongelijk gevormde ramen",
+       "Gekozen naar de vorm van het raam; details op de pagina caravan"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-glazen-balkon/\">Glazen balkon</a>",
+       "Glas dat met de vleugel meebeweegt",
+       "Met kader <a href=\"/nl/kasplissegordijn/\">kas</a>, bij vast glas <a href=\"/nl/horizontaal-plissegordijn/\">horizontaal</a>"
+      ],
+      [
+       "<a href=\"/nl/plissegordijn-voor-driehoek-en-trapeziumraam/\">Driehoekig en trapeziumvormig raam</a>",
+       "Aantal hoeken en helling",
+       "<a href=\"/nl/driehoekplissegordijn/\">Driehoek</a>"
+      ]
+     ],
+     "caption": "Doorverwijzing naar een plisségordijn per toepassingsgebied"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Veelgestelde vragen"
+     "text": "Om uw ruimte duidelijk te krijgen"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Waar worden plisségordijnen gebruikt?",
-       "answer": "<p>In woningen, in bedrijfspanden zoals kantoren en winkels, in instellingen zoals ziekenhuizen en kleuterscholen, in voertuigen zoals caravans en boten en bij ramen met een bijzondere vorm, zoals schuine, plafond- of driehoekige ramen. Alle ruimtes vindt u in de groepen op deze pagina.</p>"
-      },
-      {
-       "question": "Moet voor elke kamer dezelfde plisségordijnstof worden gekozen?",
-       "answer": "<p>Nee. Elke kamer heeft andere wensen: verduistering in de slaapkamer, zacht daglicht in de woonkamer, een afneembare stof in keuken en badkamer. Dat leggen we per ruimte uitgebreid uit op de ruimtepagina's.</p>"
-      },
-      {
-       "question": "Kunnen plisségordijnen ook op ramen met een bijzondere vorm of een schuin raam?",
-       "answer": "<p>Ja. Omdat plisségordijnen op maat worden gemaakt, zijn ze aan te passen aan schuine, plafond-, driehoekige en trapeziumvormige ramen. Op de betreffende pagina's vindt u maat- en montagetips per raamtype.</p>"
-      },
-      {
-       "question": "Wat moet ik doen als mijn ruimte niet in de lijst staat?",
-       "answer": "<p>De lijst omvat misschien niet elke ruimte, maar omdat plisségordijnen op maat worden gemaakt, kunnen ze ook op ramen worden toegepast die er niet in staan. Neem contact met ons op, dan bepalen we samen het systeem dat bij uw ruimte en raam past.</p>"
-      },
-      {
-       "question": "Worden de gordijnen in standaardmaten gemaakt?",
-       "answer": "<p>Nee, de gordijnen worden op de maat van uw raam gemaakt. In de regio's waar wij werken, nemen onze medewerkers de opmeting en montage voor hun rekening; naar andere regio's sturen we ze per koerier, met een meet- en montagehandleiding erbij.</p>"
-      }
+      "Op welke richting kijkt uw raam? De ochtendzon is het probleem in de slaapkamer, de namiddagzon in de woonkamer.",
+      "Is uw raam van buiten te zien? Zo ja, dan geeft een opstelling die het onderste deel sluit privacy.",
+      "Zijn er vocht of kinderen in de buurt van uw raam? Stoom en een hangend koord worden apart gevraagd.",
+      "Is uw raam rechthoekig? Bij een cirkel, een helling of een driehoek wordt het systeem daarop gezocht.",
+      "Kunt u het raam met de hand bereiken? Bij een hoge ruimte met veel ramen komt een gemotoriseerde optie in beeld."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De vraag naar de ruimte is niet dezelfde als de vraag naar de werking. De ruimte beschrijft het probleem van het raam. De werking bepaalt hoe het gordijn op het raam zit; de gids over <a href=\"/nl/plisse-systemen/\">plisségordijn-systemen</a> vergelijkt de negen opties. Om de tint in het eigen licht van de kamer te zien, kunt u <a href=\"/nl/stofstalen/\">stofstalen</a> aanvragen. Het opmeten wordt stap voor stap getoond in de <a href=\"/nl/meetgids/\">meetgids</a>. Wilt u de producten naast elkaar zien, dan helpt de lijst met <a href=\"/nl/plissegordijn-modellen/\">plisségordijnmodellen</a>. Bij de keuze kunt u lichtklasse en openingsrichting koppelen aan de vragen op deze pagina; elk antwoord beperkt de volgende stap. Uw locatie kan eigen regels hebben; is er een document nodig, vraag het dan aan uw instelling en aan de fabrikant.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "In welke ruimtes wordt een plisségordijn gebruikt?",
+     "answer": "In woonkamers, in commerciële ruimtes zoals kantoren en winkels, in voertuigen zoals caravans en boten en in instellingen zoals ziekenhuizen en kleuterscholen. Ook voor driehoekige, schuine of ronde ramen wordt het op maat gemaakt."
+    },
+    {
+     "question": "Hoe kies ik de lichtklasse per ruimte?",
+     "answer": "In de slaapkamer valt volledig verduisterend op, aan het bureau semi-verduisterend, en waar daglicht moet blijven transparant. Bij volledig verduisterend kan licht langs de randen komen. De richting van het raam verandert de keuze."
+    },
+    {
+     "question": "Waar let ik op in een kinderkamer?",
+     "answer": "Een hangend koord houdt voor jonge kinderen een verstikkingsgevaar in. Er kunnen koordloze of gemotoriseerde opties zijn die door aanraking van de onderkant werken. De afstandsbediening moet op een plek buiten bereik van het kind worden bewaard."
+    },
+    {
+     "question": "Kan er een plisségordijn voor ramen met een bijzondere vorm worden gemaakt?",
+     "answer": "Ja, een plisségordijn wordt op maat van de vorm van het raam gemaakt. Voor driehoekige, ronde, ovale, schuine en plafondramen zijn er aparte systemen. Naar de vorm wordt het juiste systeem gekozen."
+    },
+    {
+     "question": "Is de vraag naar de ruimte dezelfde als de vraag naar het systeem?",
+     "answer": "Nee. De vraag naar de ruimte beschrijft het probleem van het raam, namelijk licht, privacy en vocht. De vraag naar het systeem bepaalt hoe het gordijn op het raam zit; er zijn negen opties, zoals horizontaal, verticaal, plafond en kas."
     }
    ]
   }

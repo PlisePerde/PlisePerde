@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use App\Models\Category;
+use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
 
@@ -103,6 +104,7 @@ return [
     'readable_folders' => [
         Category::class => ['collection' => Category::COVER_COLLECTION, 'folder' => 'categories', 'library_folder' => 'Kategoriler', 'max_edge' => 1000, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
         Post::class => ['collection' => Post::COVER_COLLECTION, 'folder' => 'blog', 'library_folder' => 'Blog', 'max_edge' => 1200, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
+        Page::class => ['collection' => Page::COVER_COLLECTION, 'folder' => 'comparisons', 'library_folder' => 'Karşılaştırmalar', 'max_edge' => 1200, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
         Product::class => ['collection' => Product::GALLERY_COLLECTION, 'folder' => 'products', 'library_folder' => 'Ürünler', 'max_edge' => 1920, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
     ],
 ];

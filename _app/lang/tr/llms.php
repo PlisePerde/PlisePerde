@@ -14,5 +14,7 @@ return [
         'address' => 'Adres',
         'coordinates' => 'Koordinat',
         'hours' => 'Çalışma Saatleri',
+        'owner' => 'Sahip ve Üretici',
+        'developer' => 'Geliştirici',
     ],
 ];

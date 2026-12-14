@@ -4,8 +4,13 @@ declare(strict_types=1);
 
 namespace App\Filament\Schemas;
 
+use App\Enums\LightTransmission;
+use App\Enums\PublicationStatus;
+use App\Models\Category;
+use App\Services\Content\HomeFabricFinder;
 use App\Services\Content\HomeSectionBlocks;
 use App\Services\Content\LinkTarget;
+use App\Services\Content\TranslatedChoices;
 use App\Services\Media\MediaPicker;
 use App\Services\Store\FreeShippingToken;
 use Closure;
@@ -14,6 +19,7 @@ use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Toggle;
 
 /**
  * Builder blocks of the home page sections of HomeSectionBlocks (A-01).
@@ -56,6 +62,7 @@ final class HomeSectionFields
                     self::link('url'),
                 ])->columns(3)->defaultItems(2)->minItems(1)->maxItems(HomeSectionBlocks::MAX_TILES)->columnSpanFull(),
             ]),
+            self::fabricFinder(),
             self::block('cta')->schema([
                 TextInput::make('eyebrow')->label(__('home_content.admin.home_page.sections.eyebrow'))->maxLength(HomeSectionBlocks::MAX_SHORT_LABEL),
                 TextInput::make('title')->label(__('home_content.admin.home_page.sections.title'))->required()->maxLength(HomeSectionBlocks::MAX_CTA_TITLE),
@@ -63,6 +70,59 @@ final class HomeSectionFields
                 self::link('button_url', __('home_content.admin.home_page.sections.button_url')),
             ])->columns(2),
         ];
+    }
+
+    /**
+     * The fabric finder (spec 094): needs, each with one or two categories that answer it. Names, addresses and pictures come from the
+     * categories; the editor writes only the words of the choice.
+     */
+    private static function fabricFinder(): Block
+    {
+        $categories = static fn (): TranslatedChoices => app(TranslatedChoices::class);
+
+        return self::block(HomeFabricFinder::TYPE)->schema([
+            TextInput::make('title')->label(__('home_content.admin.home_page.block_title'))->helperText(__('home_content.admin.home_page.finder.title_help'))->maxLength(HomeFabricFinder::MAX_TITLE),
+            Textarea::make('intro')->label(__('home_content.admin.home_page.finder.intro'))->rows(2)->maxLength(HomeFabricFinder::MAX_INTRO),
+            TextInput::make('sample_url')->label(__('home_content.admin.home_page.finder.sample_url'))->helperText(__('home_content.admin.home_page.finder.sample_help'))->maxLength(LinkTarget::MAX_LENGTH)
+                ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {
+                    if (is_string($value) && trim($value) !== '' && ! LinkTarget::isValid(LinkTarget::normalise(trim($value)))) {
+                        $fail(__('home_content.admin.home_page.sections.bad_link'));
+                    }
+                }),
+            Repeater::make('needs')->label(__('home_content.admin.home_page.finder.needs'))->schema([
+                Select::make('icon')->label(__('home_content.admin.home_page.sections.icon'))->required()->default(HomeFabricFinder::ICONS[0])
+                    ->options(collect(HomeFabricFinder::ICONS)->mapWithKeys(static fn (string $icon): array => [$icon => (string) __('home_content.admin.home_page.finder.icons.'.$icon)])->all()),
+                TextInput::make('title')->label(__('home_content.admin.home_page.sections.title'))->required()->maxLength(HomeFabricFinder::MAX_NEED_TITLE),
+                TextInput::make('text')->label(__('home_content.admin.home_page.sections.item_text'))->maxLength(HomeFabricFinder::MAX_NEED_TEXT),
+                Toggle::make('popular')->label(__('home_content.admin.home_page.finder.popular')),
+                Repeater::make('picks')->label(__('home_content.admin.home_page.finder.picks'))->helperText(__('home_content.admin.home_page.finder.picks_help'))->schema([
+                    Select::make('category_id')->label(__('home_content.admin.home_page.category'))->required()->searchable()
+                        ->getSearchResultsUsing(static fn (string $search): array => $categories()->categories($search))
+                        ->getOptionLabelUsing(static fn (mixed $value): ?string => $categories()->categories(null, [(string) $value])[(string) $value] ?? null)
+                        ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {
+                            if (is_string($value) && $value !== '' && ! Category::query()->where('public_id', $value)->where('status', PublicationStatus::Published)->exists()) {
+                                $fail(__('home_content.admin.home_page.finder.category_unpublished'));
+                            }
+                        }),
+                    Select::make('light')->label(__('home_content.admin.home_page.finder.light'))->helperText(__('home_content.admin.home_page.finder.light_help'))->options(LightTransmission::class)
+                        ->placeholder(__('home_content.admin.home_page.finder.light_none')),
+                    Textarea::make('reason')->label(__('home_content.admin.home_page.finder.reason'))->required()->rows(3)->maxLength(HomeFabricFinder::MAX_REASON)->columnSpanFull(),
+                    Repeater::make('facts')->label(__('home_content.admin.home_page.finder.facts'))->helperText(__('home_content.admin.home_page.finder.facts_help'))->schema([
+                        TextInput::make('label')->label(__('home_content.admin.home_page.finder.fact_label'))->required()->maxLength(HomeFabricFinder::MAX_FACT_LABEL),
+                        TextInput::make('value')->label(__('home_content.admin.home_page.finder.fact_value'))->required()->maxLength(HomeFabricFinder::MAX_FACT_VALUE),
+                    ])->columns(2)->defaultItems(0)->maxItems(HomeFabricFinder::MAX_FACTS)->collapsed()->columnSpanFull(),
+                ])->columns(2)->defaultItems(1)->minItems(1)->maxItems(HomeFabricFinder::MAX_PICKS)->reorderableWithButtons()->columnSpanFull(),
+            ])->columns(2)->defaultItems(HomeFabricFinder::MIN_NEEDS)->minItems(HomeFabricFinder::MIN_NEEDS)->maxItems(HomeFabricFinder::MAX_NEEDS)
+                ->itemLabel(static fn (array $state): ?string => is_string($state['title'] ?? null) && $state['title'] !== '' ? $state['title'] : null)
+                ->collapsible()->collapsed()->reorderableWithButtons()->columnSpanFull()
+                ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {
+                    $popular = count(array_filter(is_array($value) ? $value : [], static fn (mixed $need): bool => is_array($need) && ($need['popular'] ?? false) === true));
+
+                    if ($popular > 1) {
+                        $fail(__('home_content.admin.home_page.finder.one_popular'));
+                    }
+                }),
+        ])->columns(1);
     }
 
     private static function icon(): Select

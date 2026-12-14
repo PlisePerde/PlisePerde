@@ -3,15 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'steps_label' => 'Bestellschritte',
-    'steps' => ['cart' => 'Warenkorb', 'checkout' => 'Kasse', 'confirmation' => 'Bestätigung'],
     'measure_guide' => 'Wie messe ich?',
     'results_for' => 'Ergebnisse für „:query“',
-    'edit_search' => 'Suche ändern',
-    'chip_products' => ':count Produkt|:count Produkte',
-    'chip_production' => ':days Werktage Fertigung',
-    'chip_sample_free' => 'Kostenloses Muster',
-    'chip_sample_shipping' => 'Muster: nur Versandkosten',
     'descriptions' => [
         'cart' => 'Prüfen Sie Ihre Plissees, deren Maße und Preise ein letztes Mal und gehen Sie dann zur Zahlung über.',
         'checkout' => 'Geben Sie Liefer- und Rechnungsdaten ein und wählen Sie die Zahlungsart; Ihr Plissee wird dann nach Maß gefertigt.',

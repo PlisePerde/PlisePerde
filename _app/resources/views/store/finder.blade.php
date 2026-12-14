@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="content" :title="__('finder.title')" :description="__('finder.intro')" />
+    <x-store.page-header :title="__('finder.title')" :description="__('finder.intro')" />
 
     <section class="container-page section-space">
         <livewire:store.product-finder-page />

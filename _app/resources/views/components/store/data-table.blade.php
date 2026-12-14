@@ -30,7 +30,7 @@
     $captionStart = new \Illuminate\Support\HtmlString($hideCaption ? '<caption class="sr-only">' : '<caption>');
 @endphp
 
-{{-- The one data table (design-system.md §8.6): a caption, column headers with scope, the first cell a row header, numbers aligned to the end, sideways scroll on a narrow screen. With sticky the row headers stay put while it scrolls sideways; with selectable every row carries one radio of the group name. The look is the data-table class in app.css and store/ds2-commerce.css. --}}
+{{-- The one data table (design-system.md §8.6): a caption, column headers with scope, the first cell a row header, numbers aligned to the end, sideways scroll on a narrow screen. Every table is boxed by a hairline, a hairline separates the columns and the header row sits on the muted surface; with sticky the row headers stay put while it scrolls sideways; with selectable every row carries one radio of the group name. The look is the data-table class in app.css and store/ds2-commerce.css. --}}
 @if ($rows !== [])
 <div {{ $attributes->class('relative overflow-x-auto') }} tabindex="0" role="group" aria-label="{{ $caption }}"><table @class(['data-table', 'data-table-sticky' => $sticky])>{{ $captionStart }}{{ $caption }}</caption><thead><tr>{{ $headerCells }}</tr></thead><tbody>@foreach ($rows as $row){{ $rowStart($row) }}{{ $rowCells($row) }}</tr>@endforeach</tbody></table></div>
 @elseif ($emptyMessage !== null)

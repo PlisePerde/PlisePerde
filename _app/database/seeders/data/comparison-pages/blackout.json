@@ -4,163 +4,195 @@
   "tr": {
    "title": "Plise Perde vs Karartma Perde",
    "slug": "plise-perde-vs-karartma-perde",
-   "summary": "Karartma (blackout) stor tek işlevi tam karanlık olan sistem. Plise aynı karartmayı blackout kumaşla sunar ve üzerine fonksiyon ekler.",
-   "meta_title": "Plise Perde vs Karartma Perde: Gerçek Karanlık",
-   "meta_description": "Plise Perde vs Karartma Perde: kenar sızdırmazlığı, gündüz kullanımı, çatı penceresi uyumu ve fiyat farkları. Hangisi gerçekten karanlık yapar? İnceleyin.",
+   "summary": "Karartma perde bir kumaş ve dikiş tipidir, plise perde ise bir mekanizma tipidir. Sekiz ölçütlü tablo, üç soruluk rehber ve dürüst bir karar bölümü.",
+   "meta_title": "Plise Perde vs Karartma Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Karartma Perde: Karartma bir kumaş ve dikiş tipidir, plise bir mekanizma tipi. Sekiz ölçütlü tablo ve üç soruluk rehber ayrımı açıklar.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Karartma perde bir kumaş ve dikiş tipidir; plise perde ise bir mekanizma tipidir. İki kavram aynı kategoride durmaz, bu yüzden karşılaştırma ikili bir seçim sayılmaz. Karartma perde, yoğun dokunmuş ya da arkası kaplanmış bir yapıyla ışığı engeller. Plise harmonika gibi katlanan bir sistemdir; istenirse blackout dokuyla üretilir. Asıl soru şudur: karanlık mı önemli, yoksa perdenin cam üzerindeki işleyişi mi? Altta, sekiz satırlık bir tablo iki tarafı ölçüt ölçüt dizer. Seçimi bir sonraki bölümdeki liste yönlendirir, hiçbir madde teknik bilgi istemez.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile karartma perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Karartma Perde"
+      "Karartma Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
-       "Karartma gücü",
-       "Tam (cam üzeri)",
-       "Tam (kenar sızdırır)"
+       "Ne olduğu",
+       "Mekanizma tipi: katlanan tek katmanlı kumaş",
+       "Kumaş ve dikiş tipi",
+       "Berabere"
       ],
       [
-       "Kenar sızdırmazlığı",
-       "Evet",
-       "Kısmen"
+       "Işığı kesme",
+       "Blackout kumaş seçeneğiyle büyük ölçüde keser",
+       "Sıkı dokuma ya da kaplı arka katmanla engeller",
+       "Karartma"
       ],
       [
-       "Gündüz kısmi kullanım",
-       "Evet",
-       "Hayır"
+       "Işık ayarı",
+       "Üst-alt çift yönlü; yalnız istenen bölüm açılır",
+       "Kumaş bir bütün olarak açılıp kapanır",
+       "Plise"
       ],
       [
-       "Şekilli pencere",
-       "Evet",
-       "Hayır"
-      ],
-      [
-       "Çatı/eğimli pencere",
-       "Evet",
-       "Hayır"
+       "Renk seçimi",
+       "Tül, güneşlik, yarı karartma, blackout kumaş",
+       "Geniş renk yelpazesi; açık tonlar da karartabilir",
+       "Karartma"
       ],
       [
        "Montaj",
-       "Delmeden mümkün",
-       "Vidalı"
+       "Kancalı, vidalı, yapışkanlı ya da klemmfix",
+       "Korniş ya da askı düzenine bağlı",
+       "Plise"
       ],
       [
-       "Fiyat",
-       "Orta",
-       "Ekonomik-orta"
+       "Temizlik",
+       "Nemli bezle silinir",
+       "Standart üç katlı dokular genellikle makinede yıkanır",
+       "Karartma"
       ],
       [
-       "Görünüm",
-       "Kompakt, kasasız",
-       "Rulo kasası görünür"
+       "Görünüm tipi",
+       "Harmonika gibi katlanır",
+       "Pileli ya da pilesiz",
+       "Berabere"
+      ],
+      [
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, kumaş, dikiş tipi",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Karartma Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Aynı Hedefe İki Yol"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Karartma perde (blackout stor), ışığı %100 kesen özel kaplamalı kumaşı ruloya sararak çalışır. Yatak odaları ve projeksiyon odalarının standart çözümü. Plise perde ise blackout kumaş seçeneğiyle aynı tam kararmayı sağlar —. Üstelik katlanır mekanizmasıyla ek fonksiyonlar sunar.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Kritik fark kenar sızdırmazlığında: stor rulo kumaşı camdan önde asılı olduğu için yanlardan ve üstten ışık sızar. Bu sızıntı \"tam karanlık\" beklentisini bozar. Plise perde cam üzerinde çalıştığı için yan boşluk minimum.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ek Fonksiyonlar"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise blackoutla sadece karartma değil, gündüz de seçici mahremiyet elde edilir: perde alt kısımda kapalı kalırken üstten gün ışığı alınır (top-down). Karartma storu ise ya tam açık ya tam kapalı — gündüz ışık istediğinizde mahremiyetten tamamen vazgeçersiniz.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Uygulama Sınırları"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Karartma stor sadece dikdörtgen ve vidalı montajlı yüzeylerde çalışır. Plise blackout eğimli çatı pencereleri, üçgen camlar ve çift cam arası gibi karartma ihtiyacının en kritik olduğu yerlerde de uygulanır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Cam üzeri montajla kenar ışık sızıntısı minimum",
-      "Top-down ile gündüz kısmi kullanım",
-      "Çatı ve şekilli pencerelerde karartma mümkün",
-      "Delmeden montaj",
-      "Kasasız kompakt görünüm"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Karartma Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Karar vermeden önce iki ayrımı netleştirin. Birincisi aydınlık düzeyi, ikincisi cam çevresindeki uygulamadır. Notlarınız sipariş ekranında zaman kazandırır. Üç soru bu iki başlığı birkaç dakikada ele alır. Plise ile karartmayı rakip görmek yanıltabilir; ikisi çoğu zaman birleşir. Karartma dokulu bir plise hem mekanizmayı hem karartmayı verir. Sırayla yanıtlayın, cevapları kâğıda yazın. Ebat ve renk konuşmasına cevaplar belli olunca geçin. Sonuncu madde çoğunlukla işi bitirir, çünkü yıkama alışkanlığı iki ürünü net biçimde ayırır. Her madde <u>bir öncekini daraltır</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "En bilinen karartma çözümü",
-      "Hazır ölçülerde hızlı ve uygun temin",
-      "Basit mekanizma — az arıza",
-      "Tamamen açıldığında cam %100 serbest"
+      "<strong>Oda tam karanlık mı olmalı?</strong> Evetse karartma perdeye ya da karartmalı plise bakın.",
+      "<strong>Cam şekilli mi?</strong> Öyleyse plise, ölçünüze göre hazırlanır; karartma perde bu işe göre anlatılmıyor.",
+      "<strong>Makinede yıkama şart mı?</strong> Şartsa standart üç katlı karartma dokular genellikle uygundur."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Gerçekten \"tam\" karanlık istiyorsanız"
+     "text": "Dikiş Tipi ile Mekanizma Tipi"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Stor kenarlarından sızan ışık karartmayı bozar; plise cam üzerinde sızdırmazlığı iyidir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Gündüz de kısmi mahremiyet gerekiyorsa"
+     "text": "<p>Karartma perdenin ön yüzü dekoratif bir malzemeden, arka yüzü karartma katmanından oluşur. Işığı tutan bu katman sıkı dokumadan ya da kaplamadan gelir. Pileli ve pilesiz olmak üzere iki tipi vardır. Renk seçenekleri geniştir; açık tonlu karartma perdeler özel dokuma teknikleriyle yeterli karartma sağlayabilir. Standart üç katlı dokular genellikle makinede yıkanabilir. Bu yüzden karartma perde bir kumaş ve dikiş tarifidir. Örtünün nasıl açılıp kapandığını söylemez; bunu kurgu belirler. Yani aynı karartma, farklı kurgularla kullanılabilir. Bu ayrımı bilmek, sık yapılan karışıklığı önler.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Top-down plise üstten ışık alırken alttan mahremiyet sağlar; stor sadece açık/kapalıdır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Standart dikdörtgen pencere + düşük bütçe"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Karartma Perde seçin eğer…</strong> Hazır ölçü karartma stor en hızlı ve ekonomik tam karanlık çözümüdür.</p>"
+     "text": "<p>Plise ise dokunun ışık özelliğini değil, hareketini tarif eder. Kumaş tek katta kalır, körük gibi büklenir; toplanınca az yer tutar. Üst-alt çift yönlü kontrol, yukarıdan ya da aşağıdan açılmaya izin verir. Gizlilik korunurken gün ışığı alınabilir. Dokular tüllük, güneşlik, yarı karartma, blackout ya da petek hücreli honeycomb olarak seçilir. Zincirle, ipsiz düzenekle ya da motorla yönetilebilir. Dolayısıyla plise de bir karartma perde olabilir; bunun için karartmalı seçenek işaretlenir. İki ürünü tek tek okumak, yanlış beklentiyi önler. Karartma düzeyi dokuyla belirlenir, kontrol türü bundan bağımsızdır.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Işık ve Mahremiyet"
     },
     {
      "type": "paragraph",
-     "text": "<p>Her ikisi de karartır; fark kalite ve fonksiyonda: kenar sızıntısız gerçek karanlık, gündüz kısmi kullanım ve şekilli pencere desteği için plise blackout; sadece ekonomik temel çözüm için karartma stor.</p>"
+     "text": "<p>Yatak odasında hedef çoğunlukla karanlıktır. Karartma perde bu hedefe doğrudan katkı sağlar: yoğun dokuma ya da kaplama parlaklığı tutar. Karartmalı plise de gün içindeki parlaklığı büyük ölçüde keser. Kenarlardan sızan ışık için ölçülmüş bir karşılaştırma yok. Gündüz salonda tablo değişir. Plise üst bölümü açık tutup alt bölümü kapatabilir; sokağa bakan oda aydınlanır, içerisi görünmez. Karartma perdede böyle bir bölme yoktur, örtü tek parça toplanır. Bu nedenle mahremiyet isteyen ama odayı loş yapmak istemeyen biri plisede daha rahat eder.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Kornişe asılan karartma perde için duvarda düzen gerekir. Kiralık evde bu fark belirleyicidir. Plise cam kanadına delmeden takılabilir. Kanca ile asılan çeşit, açılır camlarda sökülüp yeniden takılabilir. Vidalı model PVC pencereye ve açılmayan cam balkon camına gider. Bir de yapışkanlı seçenek bulunur; kablosuz yay gergili klemmfix sistemleri delik açmayı gerektirmez. Rakamlar camın iç yüzünden alınır; açılan her kanat kendi eni ile boyunu taşır. Karartma perdede bolluk ve pile düzeni boyutu etkiler; bunu perdeyi diken firmaya sorun. Hizmet verilen bölgelerde keşif ziyareti için ücret alınmaz.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bakım ve Temizlik"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Yıkanabilirlik, karartma perdenin elindeki en pratik kozdur. Standart üç katlı dokular makinede yıkanabilir; etiketteki talimata yine de bakın. Plisede yıkama yoktur. Plisede temizlik, nemli bezle yüzeyi geçmekten ibarettir; konum fark etmez. Aşındırıcı temizleyiciler dokuyu bozabilir. Toz için hafif bir silme çoğunlukla yeterlidir. Her iki yöntem de evin alışkanlıklarına bağlıdır. Mutfağa yakın bir pencerede lekeyi hemen silmek plisede hızlıdır. Çocuk odasında perdeyi söküp yıkamak daha rahat gelebilir. Bakım yöntemini asıl yönlendiren, evdeki kirlenme sıklığıdır. Seçim, kirlenmenin nasıl geliştiğine göre değişir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Blackout kumaş seçeneğiyle ışığı büyük ölçüde keser.",
+      "Perde iki yönden çalıştığı için yalnızca ihtiyaç duyulan kısım açık kalır.",
+      "Eğimli, trapez ve yuvarlak camlar için ölçüye göre imalat yapılır.",
+      "Delmeden asılabilen kanca, yapışkan ve klemmfix tipleri bulunur.",
+      "Honeycomb yapı, ısı ve ses konusunda ek destek verebilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Karartma Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Işığı sıkı dokuma ya da kaplı arka katmanla engeller.",
+      "Pileli ve pilesiz olmak üzere iki tipi vardır.",
+      "Renk seçenekleri geniştir.",
+      "Açık tonlu karartma perdeler özel dokumayla yeterli karartma sağlayabilir.",
+      "Standart üç katlı dokumalar genellikle makinede yıkanabilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Karartma Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bazı odalarda karartma perde daha mantıklıdır. Desen ve ton seçiminin geniş olmasını istiyorsanız, bu alanda zengin bir seçki bulursunuz. Perdeyi sık sık temizlemek istiyorsanız kolay silinen bir doku işinizi görür. Cam standart ve düz bir çerçevedeyse plisenin şekilli cam avantajı devreye girmez. Pileli klasik görünüm de bazı iç mekânlarda tercih sebebidir. Sokak lambası ya da gün doğumu uykunuzu bölüyorsa yoğun dokunmuş arka katman yardımcı olur. Aranan şey tam karanlık, çeşit zenginliği ile kolay yıkamaysa <em>karartma perde yeterlidir</em>. İki tipin fiyatı da ebada, kumaşa, dikim tarzına göre değişir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Satın alma öncesinde üç yanılgı öne çıkar. İlki, karartma perdeyi plisenin rakibi saymaktır; ikisi farklı düzeylerde durur. İkincisi, pastel, beyaz tonlu bir malzemenin karartmadığını varsaymaktır. Özel dokuma teknikleri bu tonlarda da tatmin edici karartma sağlayabilir. Üçüncüsü, her karartma perdeyi doğrudan yıkamaktır. Bu ifade etiketin yerini tutmaz. Plisede ise ölçü sorun çıkarır: kanatları tek tek, iç taraftan ölçün. Numune, tonun gerçekte nasıl göründüğünü odanızda gösterir ve sipariş şartı koşmaz. Üç hatanın ortak noktası, tek bir ifadeye güvenmektir; ürün sayfasını ve etiketi birlikte okuyun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Hangi tarafa yöneldiğinizi bildiğiniz noktada ürüne geçin. Katalogda blackout dokulu plise çeşitleri yan yana durur. Numunede ton, odanızdaki parlaklıkla okunur. Ölçüm görüşmesi hata payını küçültür; hizmet verilen adreslerde keşif için ücret istenmez. Başka bir çözümü tartmak gerekirse <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasına</a> uğrayın. Doku için katalog, ton için numune, ebat için randevu işe yarar. Bu üç aşama birbirini tamamlar, sırayı bozmayın. Fotoğrafta görülen ton ile gerçek doku arasındaki fark ışığa bağlıdır. Hizmet alanı dışındaysanız ölçü işinde sitedeki yönerge rehberiniz olur. Numune için sipariş şartı yoktur.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +203,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Karartma stor gerçekten %100 karartır mı?",
-       "answer": "<p>Kumaş %100 karartır ama yan ve üst boşluklardan ışık sızar; pratikte tam karanlık elde etmek zordur. Cam üzeri blackout plise bu sızıntıyı minimize eder.</p>"
+       "question": "Karartma perde ile plise perde aynı şey midir?",
+       "answer": "<p>Hayır. Karartma perde ışığı engelleyen bir kumaş ve dikiş tipidir. Plise ise bir mekanizma tipidir: kumaşı akordeon gibi büker, blackout dokuyla da yapılabilir.</p>"
       },
       {
-       "question": "Plise blackout gündüz kullanılabilir mi?",
-       "answer": "<p>Evet, pliseyi kısmen açarak veya top-down konumda kullanarak gündüz mahremiyeti + ışık dengesi kurulur. Karartma storu kısmen açmak alt kısmı açık bırakır — mahremiyet bozulur.</p>"
+       "question": "Plise perde tam karartma sağlar mı?",
+       "answer": "<p>Blackout kumaş seçeneğiyle ışığı büyük ölçüde keser. Karartmasız, yarı karartmalı ve tam karartmalı seçenekler arasından kumaş sipariş sırasında seçilir.</p>"
       },
       {
-       "question": "Çatı penceresine hangisi olur?",
-       "answer": "<p>Sadece plise. Karartma storu rulo mekanizması nedeniyle eğimli yüzeyde çalışamaz; plise yay gergili sistemiyle her açıda durur.</p>"
+       "question": "Açık renkli karartma perde ışığı keser mi?",
+       "answer": "<p>Keser. Renk seçenekleri geniştir ve açık tonlu karartma perdeler de özel dokuma tekniklerle yeterli karartma sağlayabilir. Ton ile karartma düzeyi ayrı özelliklerdir.</p>"
       },
       {
-       "question": "Fiyat olarak ne kadar fark var?",
-       "answer": "<p>Standart ölçülerde karartma stor daha ekonomiktir; plise blackout ölçüye özel üretilir. Ancak gerçek tam karartma ve ek fonksiyonlar düşünüldüğünde plise fiyat/performans sunar.</p>"
+       "question": "Karartma perde makinede yıkanır mı?",
+       "answer": "<p>Standart üç katlı dokumalar genellikle makinede yıkanabilir. Yine de etiketteki talimata bakın. Plise perde ise yıkanmaz; nemli bez ya da sünger ile silinir.</p>"
+      },
+      {
+       "question": "Pileli ve pilesiz karartma perde ne demek?",
+       "answer": "<p>Karartma perdenin iki tipidir: pileli ve pilesiz. Bu ayrım kumaşın dikiş ve diziliş biçimini anlatır. Plise ise kumaşı katlayarak çalışan bir mekanizmadır.</p>"
+      },
+      {
+       "question": "Kiralık evde hangisi daha uygun?",
+       "answer": "<p>Evde delik açılmayacaksa plise, asılan ve yapıştırılan çeşitleriyle kolay bir yoldur. Karartma perde genellikle kornişe asılır; bunun için duvar ya da tavan düzeni gerekir.</p>"
       }
      ]
     }
@@ -193,163 +233,195 @@
   "en": {
    "title": "Pleated Blind vs Blackout Blind",
    "slug": "pleated-blind-vs-blackout-blind",
-   "summary": "Blackout roller is the system whose single function is full darkness. Pleated offers the same blackout with blackout fabric and adds functions on top.",
-   "meta_title": "Pleated Blind vs Blackout Blind: Which Is Really Dark?",
-   "meta_description": "Pleated Blind vs Blackout Blind: edge sealing, daytime use, roof window fit and price differences. See which blind gives you real darkness at night.",
+   "summary": "A blackout curtain is a fabric and sewing type, while a pleated blind is a mechanism type. Eight criteria, three questions, an honest verdict.",
+   "meta_title": "Pleated Blind vs Blackout Blind: Differences and Choice",
+   "meta_description": "Pleated Blind vs Blackout Blind: Blackout is a fabric and sewing type, pleated a mechanism type. Eight criteria, three questions, a verdict.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>A blackout curtain is a fabric and sewing type; a pleated blind is a mechanism type. The two ideas do not sit in the same category, so the comparison is not a simple either-or. A blackout curtain blocks light with a densely woven or backed construction. A pleated blind is a system that folds like an accordion, and it can be made with blackout fabric if you wish. The real question is this: does darkness matter most, or how the blind works on the glass? Below, an eight-row table sets the two sides against each other, criterion by criterion. The list in the next section guides the choice, and no item needs technical knowledge.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Pleated blind and blackout curtain compared on eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Blackout Blind"
+      "Blackout Curtain",
+      "Edge"
      ],
      "rows": [
       [
-       "Blackout strength",
-       "Full (on glass)",
-       "Full (leaks at edges)"
+       "What it is",
+       "A mechanism type: single-layer fabric that folds",
+       "A fabric and sewing type",
+       "Tie"
       ],
       [
-       "Edge sealing",
-       "Yes",
-       "Partly"
+       "Light blocking",
+       "Blocks most light with a blackout fabric option",
+       "Blocks it with tight weave or a coated back layer",
+       "Blackout"
       ],
       [
-       "Daytime partial use",
-       "Yes",
-       "No"
+       "Light control",
+       "Top-down bottom-up; only the part you want opens",
+       "The fabric opens and closes as one piece",
+       "Pleated"
       ],
       [
-       "Shaped window",
-       "Yes",
-       "No"
+       "Color choice",
+       "Sheer, sunscreen, semi-blackout, blackout fabrics",
+       "Wide color range; light shades can darken too",
+       "Blackout"
       ],
       [
-       "Roof/sloped window",
-       "Yes",
-       "No"
+       "Installation",
+       "Hook-on, screw-mounted, adhesive or klemmfix",
+       "Depends on a rod or hanging system",
+       "Pleated"
       ],
       [
-       "Mounting",
-       "Drill-free possible",
-       "Screwed"
+       "Cleaning",
+       "Wiped with a damp cloth",
+       "Standard three-layer weaves are usually machine washable",
+       "Blackout"
       ],
       [
-       "Price",
-       "Partly",
-       "Economy-mid"
+       "Look",
+       "Folds like an accordion",
+       "With pleats or without",
+       "Tie"
       ],
       [
-       "Appearance",
-       "Compact, caseless",
-       "Roller casing visible"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, fabric, sewing style",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Blackout Blind comparison table"
+     ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Two Paths to the Same Goal"
+     "text": "Choosing in Three Questions"
     },
     {
      "type": "paragraph",
-     "text": "<p>The blackout blind works by winding a specially coated fabric that cuts 100% of light onto a roller. It is the standard solution for bedrooms and home cinemas. The pleated blind provides the same full blackout with its blackout fabric option — plus offers additional functions with its folding mechanism.</p>"
+     "text": "<p>Before you decide, sort out two things. The first is the light level, the second is the setup around the glass. Your notes will save time on the order screen. Three questions cover both topics in a few minutes. Seeing pleated and blackout as rivals can mislead; the two often combine. A pleated blind in blackout fabric gives you both the mechanism and the darkness. Answer in order and write your answers on paper. Move on to size and color once the answers are clear. The last item usually settles it, because washing habits separate the two products sharply. Each item <u>narrows the one before</u>.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>The critical difference is in edge sealing: since the roller blind's fabric hangs in front of the glass, light leaks from the sides and top. This leakage spoils the \"full darkness\" expectation. Since the pleated blind works on the glass, side gaps are minimal.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Additional Functions"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>With pleated blackout, not only blackout but also selective privacy is achieved during the day: while the blind stays closed at the bottom, daylight enters from above (top-down). The blackout roller blind, on the other hand, is either fully open or fully closed — when you want daylight during the day, you give up privacy completely.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Application Limits"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The blackout roller blind only works on rectangular and screwed-mount surfaces. Pleated blackout is also applied in places where blackout need is most critical like sloped roof windows, triangular glass and between-glass.</p>"
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "<strong>Must the room be fully dark?</strong> If so, look at a blackout curtain or a pleated blind in blackout fabric.",
+      "<strong>Is the glass shaped?</strong> Then a pleated blind is made to your measurements; a blackout curtain is not described as suited to this job.",
+      "<strong>Is machine washing a must?</strong> If it is, standard three-layer blackout weaves are generally the fit."
+     ]
     },
     {
      "type": "heading",
      "level": 2,
+     "text": "Sewing Type vs Mechanism Type"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A blackout curtain has a decorative face fabric and a blackout layer on the back. The layer that holds the light comes from a tight weave or a coating. It comes in two types, with pleats and without. The color range is wide; light-toned blackout curtains can give enough darkness through special weaving techniques. Standard three-layer weaves are generally machine washable. That is why a blackout curtain is a fabric and sewing recipe. It does not say how the cover opens and closes; the setup decides that. In other words, the same blackout can be used in different setups. Knowing this prevents a common mix-up.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind describes the movement of the fabric, not its light properties. The fabric stays in a single layer and folds like a bellows; gathered, it takes little space. Top-down bottom-up control lets it open from above or below. You can keep privacy and still take in daylight. The fabrics come as sheer, sunscreen, semi-blackout, blackout or honeycomb with its cells. It can be run with a chain, a cordless mechanism or a motor. So a pleated blind can also be a blackout blind; you tick the blackout option for that. Reading the two products one by one prevents wrong expectations. The level of darkness comes from the fabric, and the type of control is independent of it.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Light and Privacy"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In a bedroom the goal is usually darkness. A blackout curtain contributes directly: dense weaving or a coating holds back the brightness. A pleated blind in blackout fabric also cuts most of the daytime brightness. There is no measured comparison for light leaking in at the edges. In a living room by day the picture changes. A pleated blind can keep the upper section open and the lower section closed; the street-facing room gets light and the inside stays out of view. A blackout curtain has no such split; the cover gathers as one piece. So someone who wants privacy but not a dim room will be more comfortable with pleated.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Installation and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A blackout curtain hung on a rod needs a fitting on the wall. In a rented home, this difference decides. A pleated blind can go up without drilling into the sash. The hook-on type can be taken down and put back on tilt-and-turn windows. The screw-mounted model suits PVC windows and fixed glazed balcony glass. An adhesive option exists too; cordless spring-tension klemmfix systems need no drilling. You measure from the inside of the glass; each opening sash has its own width and height. With a blackout curtain, fullness and pleat style affect the size; ask the company that sews it. In our service areas the survey visit is free of charge.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Care and Cleaning"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Washability is the blackout curtain’s most practical card. Standard three-layer weaves can be machine washed; still, check the label instruction. A pleated blind is not washed. Cleaning a pleated blind means going over the surface with a damp cloth, wherever it hangs. Abrasive cleaners can damage the fabric. For dust, a light wipe is usually enough. Either method depends on the habits of the household. By a kitchen window, wiping a stain at once is quick with pleated. In a child’s room, taking the curtain down and washing it may feel easier. What really steers care is how often things get dirty. The choice depends on how the dirt builds up.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
      "text": "Pleated Blind Pros"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Minimum edge light leakage with glass mounting",
-      "Daytime partial use with top-down",
-      "Blackout possible on roof and shaped windows",
-      "Drill-free mounting",
-      "Compact caseless appearance"
+      "Blocks most light with a blackout fabric option.",
+      "Works from two directions, so only the part you need stays open.",
+      "Made to measure for slanted, trapezoid and round glass.",
+      "Hook-on, adhesive and klemmfix types go up without drilling.",
+      "Honeycomb construction can add support for heat and sound."
      ]
     },
     {
      "type": "heading",
-     "level": 2,
-     "text": "Blackout Blind Pros"
+     "level": 3,
+     "text": "Blackout Curtain Pros"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "The most known blackout solution",
-      "Quick and affordable supply in ready sizes",
-      "Simple mechanism — few failures",
-      "Glass 100% free when fully open"
+      "Blocks light with a tight weave or a coated back layer.",
+      "Comes in two types, with pleats and without.",
+      "The color range is wide.",
+      "Light-toned blackout curtains can give enough darkness through special weaving.",
+      "Standard three-layer weaves are generally machine washable."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you need full darkness"
+     "text": "When Is a Blackout Curtain the Better Choice?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> For real darkness without edge leakage, pleated blackout is superior.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have standard rectangular windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Blackout Blind if…</strong> Blackout roller blind is the standard, economical solution for bedrooms.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have special windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated blackout works on roof windows and shaped glass where roller cannot.</p>"
+     "text": "<p>In some rooms a blackout curtain makes more sense. If you want a wide choice of patterns and shades, you will find a rich selection here. If you want to clean the curtain often, an easy-wipe fabric does the job. When the glass sits in a standard, flat frame, the pleated blind’s advantage with shaped glass does not come into play. The classic pleated look is also a reason to choose it in some interiors. If a street lamp or the sunrise disturbs your sleep, a densely woven back layer helps. If what you want is full darkness, plenty of choice and easy washing, <em>a blackout curtain is enough</em>. The price of both depends on size, fabric and sewing style.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Three Common Mistakes"
     },
     {
      "type": "paragraph",
-     "text": "<p>Both blackout; the difference is in quality and function: real darkness without edge leakage, daytime partial use and shape compatibility give pleated the edge.</p>"
+     "text": "<p>Three misunderstandings stand out before a purchase. The first is treating a blackout curtain as a rival to a pleated blind; the two sit on different levels. The second is assuming a pastel or white-toned material cannot black out light. Special weaving techniques can give satisfying darkness in these tones too. The third is machine washing every blackout curtain as a matter of course. This statement is no substitute for the label. With pleated, measuring causes trouble: measure each sash separately, from the inside. A sample shows how the shade really looks in your room, and no order is required. What the three mistakes share is trusting a single statement; read the product page and the label together.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Once you know which way you lean, move on to the product. In the catalog, pleated options in blackout fabric sit side by side. On the sample, the shade is read against the brightness in your room. A measurement visit reduces the margin of error; at addresses within the service area there is no charge for the survey. If you want to weigh another solution, stop by the <a href=\"/en/comparisons/\">comparisons page</a>. The catalog helps with texture, the sample with shade, the appointment with size. These three stages complement each other, so keep the order. The difference between the shade in a photo and the real fabric depends on the light. If you are outside the service area, the guide on the site will help with measuring. No order is needed for a sample.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +432,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Does blackout roller blind really blackout 100%?",
-       "answer": "<p>The fabric blackouts 100% but light leaks from side and top gaps; in practice, getting full darkness is difficult. On-glass blackout pleated minimises this leakage.</p>"
+       "question": "Is a blackout curtain the same thing as a pleated blind?",
+       "answer": "<p>No. A blackout curtain is a fabric and sewing type that blocks light. A pleated blind is a mechanism type: it folds the fabric like an accordion and can also be made in blackout fabric.</p>"
       },
       {
-       "question": "Can pleated blackout be used during the day?",
-       "answer": "<p>Yes, by partially opening pleated or using top-down position, daytime privacy + light balance is achieved. Opening blackout roller partially leaves the bottom open — privacy is spoiled.</p>"
+       "question": "Does a pleated blind give full blackout?",
+       "answer": "<p>With the blackout fabric option it blocks most light. You choose the fabric when you order, from non-blackout, semi-blackout and full blackout options.</p>"
       },
       {
-       "question": "Which one works on roof windows?",
-       "answer": "<p>Only pleated. The blackout roller cannot work on sloped surfaces due to its roller mechanism; pleated stays at every angle with its spring-tensioned system.</p>"
+       "question": "Does a light-colored blackout curtain block light?",
+       "answer": "<p>Yes. The color range is wide, and light-toned blackout curtains can give enough darkness through special weaving techniques. Shade and level of darkness are separate properties.</p>"
       },
       {
-       "question": "How much is the price difference?",
-       "answer": "<p>In standard sizes, blackout roller is more economical; pleated blackout is produced custom-size. However, considering real full blackout and additional functions, pleated offers price/performance.</p>"
+       "question": "Can a blackout curtain be machine washed?",
+       "answer": "<p>Standard three-layer weaves are generally machine washable. Still, check the label instruction. A pleated blind is not washed; it is wiped with a damp cloth or sponge.</p>"
+      },
+      {
+       "question": "What do pleated and flat blackout curtains mean?",
+       "answer": "<p>They are the two types of blackout curtain: with pleats and without. The difference describes how the fabric is sewn and arranged. A pleated blind, by contrast, is a mechanism that works by folding the fabric.</p>"
+      },
+      {
+       "question": "Which is better for a rented home?",
+       "answer": "<p>If you will not drill holes, a pleated blind with its hook-on and adhesive types is an easy route. A blackout curtain usually hangs on a rod, which needs a wall or ceiling fitting.</p>"
       }
      ]
     }
@@ -382,163 +462,195 @@
   "de": {
    "title": "Plissee vs. Blackout-Plissee",
    "slug": "plissee-vs-blackout-plissee",
-   "summary": "Blackout-Rollo ist das System, dessen einzige Funktion volle Dunkelheit ist. Plissee bietet dasselbe Blackout mit Blackout-Stoff und fügt Funktionen hinzu.",
-   "meta_title": "Plissee vs. Blackout-Plissee: echte Dunkelheit",
-   "meta_description": "Plissee vs. Blackout-Plissee: Kantenabdichtung, Tagnutzung, Dachfenster-Eignung und Preisunterschiede. Sehen Sie, welches System wirklich verdunkelt.",
+   "summary": "Ein Verdunkelungsvorhang ist eine Stoff- und Nähart, ein Plissee eine Mechanikart. Acht Kriterien, drei Fragen, ein ehrliches Fazit.",
+   "meta_title": "Plissee vs. Blackout-Plissee: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Blackout-Plissee: Verdunkelung ist eine Stoff- und Nähart, ein Plissee eine Mechanikart. Acht Kriterien, drei Fragen, ehrliches Fazit.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Ein Verdunkelungsvorhang ist eine Stoff- und Nähart; ein Plissee ist eine Mechanikart. Die beiden Begriffe gehören nicht in dieselbe Kategorie, deshalb ist der Vergleich keine einfache Entweder-oder-Wahl. Ein Verdunkelungsvorhang hält Licht mit einem dicht gewebten oder rückseitig beschichteten Aufbau ab. Das Plissee ist ein System, das sich wie eine Ziehharmonika faltet; auf Wunsch wird es mit Blackout-Stoff gefertigt. Die eigentliche Frage lautet: Ist Dunkelheit wichtiger oder die Funktionsweise am Fenster? Unten stellt eine Tabelle mit acht Zeilen beide Seiten Kriterium für Kriterium gegenüber. Die Liste im nächsten Abschnitt führt durch die Wahl; kein Punkt verlangt Fachwissen.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plissee und Verdunkelungsvorhang im Vergleich nach acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Blackout-Plissee"
+      "Verdunkelungsvorhang",
+      "Vorteil"
      ],
      "rows": [
       [
-       "Abdunklungsstärke",
-       "Voll (auf Glas)",
-       "Voll (tritt an Rändern aus)"
+       "Was es ist",
+       "Eine Mechanikart: einlagiger Stoff, der sich faltet",
+       "Eine Stoff- und Nähart",
+       "Unentschieden"
       ],
       [
-       "Kantendichtung",
-       "Ja",
-       "Teilweise"
+       "Lichtabschirmung",
+       "Hält mit Blackout-Stoff den Großteil des Lichts ab",
+       "Hält es mit dichtem Gewebe oder beschichteter Rückseite ab",
+       "Verdunkelung"
       ],
       [
-       "Tag-Teilnutzung",
-       "Ja",
-       "Nein"
+       "Lichtsteuerung",
+       "Von oben und unten; nur der gewünschte Teil öffnet sich",
+       "Der Stoff öffnet und schließt als Ganzes",
+       "Plissee"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Nein"
-      ],
-      [
-       "Dach-/schräges Fenster",
-       "Ja",
-       "Nein"
+       "Farbwahl",
+       "Transparente, Sonnenschutz-, halb abdunkelnde und Blackout-Stoffe",
+       "Große Farbauswahl; auch helle Töne können abdunkeln",
+       "Verdunkelung"
       ],
       [
        "Montage",
-       "Bohren-frei möglich",
-       "Geschraubt"
+       "Mit Haken, verschraubt, selbstklebend oder Klemmfix",
+       "Abhängig von Gardinenstange oder Aufhängung",
+       "Plissee"
       ],
       [
-       "Preis",
-       "Mittel",
-       "Economy-mittel"
+       "Reinigung",
+       "Mit feuchtem Tuch abwischen",
+       "Übliche dreilagige Gewebe sind meist maschinenwaschbar",
+       "Verdunkelung"
       ],
       [
        "Erscheinungsbild",
-       "Kompakt, kassettenlos",
-       "Rollokassette sichtbar"
+       "Faltet sich wie eine Ziehharmonika",
+       "Mit oder ohne Falten",
+       "Unentschieden"
+      ],
+      [
+       "Preisfaktoren",
+       "Maße, Stoff, Bedienungsart",
+       "Maße, Stoff, Nähart",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Blackout-Plissee Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Zwei Wege zum selben Ziel"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Blackout-Plissee arbeitet, indem es einen speziell beschichteten Stoff, der 100% des Lichts abschneidet, auf eine Rolle aufwickelt. Es ist die Standardlösung für Schlafzimmer und Heimkinos. Das Plissee bietet mit seiner Blackout-Stoff-Option dieselbe volle Abdunklung — und bietet mit seinem Faltmechanismus zusätzliche Funktionen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Der kritische Unterschied liegt in der Kantendichtung: Da der Stoff des Rollos vor dem Glas hängt, tritt Licht von den Seiten und oben aus. Dieser Austritt stört die „volle Dunkelheit“-Erwartung. Da das Plissee auf dem Glas arbeitet, sind die Seitenlücken minimal.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Zusätzliche Funktionen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Mit Plissee-Blackout wird nicht nur Abdunklung, sondern auch selektive Privatsphäre am Tag erreicht: Während das Plissee unten geschlossen bleibt, fällt Tageslicht von oben ein (Top-down). Der Blackout-Rollo dagegen ist entweder vollständig offen oder geschlossen — wenn Sie am Tag Tageslicht wollen, verzichten Sie vollständig auf Privatsphäre.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Anwendungsgrenzen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Der Blackout-Rollo funktioniert nur auf rechteckigen und geschraubten Flächen. Plissee-Blackout wird auch an Stellen angewendet, wo der Abdunklungsbedarf am kritischsten ist, wie schräge Dachfenster, dreieckige Gläser und Zwischenverglasung.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Minimaler Kantenaustritt mit Glas-Montage",
-      "Tag-Teilnutzung mit Top-down",
-      "Abdunklung auf Dach- und Formfenstern möglich",
-      "Bohren-freie Montage",
-      "Kompaktes kassettenloses Erscheinungsbild"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Blackout-Plissee Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Klären Sie vor der Entscheidung zwei Dinge. Das erste ist die Helligkeit, das zweite die Situation rund um die Scheibe. Ihre Notizen sparen am Bestellbildschirm Zeit. Drei Fragen behandeln beide Punkte in wenigen Minuten. Plissee und Verdunkelung als Konkurrenten zu sehen, kann in die Irre führen; oft ergänzen sie sich. Ein Plissee aus Blackout-Stoff liefert Mechanik und Verdunkelung zugleich. Beantworten Sie die Fragen der Reihe nach und schreiben Sie die Antworten auf Papier. Zu Maßen und Farbe gehen Sie erst über, wenn die Antworten feststehen. Der letzte Punkt entscheidet meist, denn die Waschgewohnheit trennt die beiden Produkte deutlich. Jeder Punkt <u>grenzt den vorigen weiter ein</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Die bekannteste Abdunklungslösung",
-      "Schnelle und erschwingliche Lieferung in Standardgrößen",
-      "Einfacher Mechanismus — wenige Ausfälle",
-      "Glas zu 100% frei bei vollständig geöffnetem Zustand"
+      "<strong>Muss der Raum völlig dunkel sein?</strong> Wenn ja, schauen Sie auf einen Verdunkelungsvorhang oder ein Plissee mit Blackout-Stoff.",
+      "<strong>Hat die Scheibe eine besondere Form?</strong> Dann wird das Plissee nach Ihren Maßen gefertigt; für diese Aufgabe wird der Verdunkelungsvorhang nicht beschrieben.",
+      "<strong>Muss man in der Maschine waschen können?</strong> Falls ja, passen übliche dreilagige Verdunkelungsgewebe in der Regel."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie volle Dunkelheit brauchen"
+     "text": "Nähart und Mechanikart"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Für echte Dunkelheit ohne Kantenaustritt ist Plissee-Blackout überlegen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Standard-Rechteckfenster haben"
+     "text": "<p>Ein Verdunkelungsvorhang hat vorn einen dekorativen Stoff und hinten eine Verdunkelungsschicht. Die Schicht, die das Licht hält, entsteht durch dichtes Weben oder eine Beschichtung. Es gibt zwei Arten, mit und ohne Falten. Die Farbauswahl ist groß; helle Verdunkelungsvorhänge können durch besondere Webtechniken ausreichend abdunkeln. Übliche dreilagige Gewebe sind in der Regel maschinenwaschbar. Deshalb ist der Verdunkelungsvorhang ein Rezept aus Stoff und Naht. Wie sich der Behang öffnet und schließt, sagt er nicht; das bestimmt die Konstruktion. Dieselbe Verdunkelung lässt sich also mit verschiedenen Konstruktionen nutzen. Dieses Wissen beugt einer häufigen Verwechslung vor.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Blackout-Plissee wählen Sie, wenn…</strong> Blackout-Rollo ist die Standard-, wirtschaftliche Lösung für Schlafzimmer.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Sonderfenster haben"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee-Blackout funktioniert an Dachfenstern und Formgläsern, wo der Rollo nicht kann.</p>"
+     "text": "<p>Das Plissee beschreibt nicht die Lichteigenschaft des Gewebes, sondern seine Bewegung. Der Stoff bleibt einlagig, faltet sich wie ein Balg und nimmt zusammengeschoben wenig Platz ein. Die Bedienung von oben und unten erlaubt das Öffnen von oben oder von unten. So bleibt die Privatsphäre gewahrt, und trotzdem fällt Tageslicht ein. Die Stoffe gibt es als transparente, Sonnenschutz-, halb abdunkelnde, Blackout- oder Wabenvariante mit ihren Zellen. Gesteuert wird mit Kette, schnurlosem System oder Motor. Ein Plissee kann also auch ein Verdunkelungsplissee sein; dafür wählen Sie die Blackout-Option. Beide Produkte einzeln zu betrachten, beugt falschen Erwartungen vor. Der Grad der Verdunkelung kommt vom Stoff, die Bedienungsart ist davon unabhängig.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Licht und Privatsphäre"
     },
     {
      "type": "paragraph",
-     "text": "<p>Beide dunkeln ab; der Unterschied liegt in Qualität und Funktion: echte Dunkelheit ohne Kantenaustritt, Tag-Teilnutzung und Formkompatibilität geben dem Plissee den Vorteil.</p>"
+     "text": "<p>Im Schlafzimmer ist das Ziel meist Dunkelheit. Der Verdunkelungsvorhang trägt dazu direkt bei: Dichtes Gewebe oder eine Beschichtung hält die Helligkeit zurück. Auch ein Blackout-Plissee nimmt tagsüber den größten Teil der Helligkeit. Für Licht, das an den Rändern durchdringt, gibt es keinen gemessenen Vergleich. Im Wohnzimmer am Tag ändert sich das Bild. Ein Plissee kann den oberen Teil offen und den unteren geschlossen halten; der Raum zur Straße wird hell, und der Einblick bleibt aus. Beim Verdunkelungsvorhang gibt es keine solche Teilung, der Behang wird als Ganzes zusammengeschoben. Wer Privatsphäre wünscht, den Raum aber nicht abdunkeln möchte, ist mit dem Plissee besser bedient.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Verdunkelungsvorhang an der Gardinenstange braucht eine Befestigung an der Wand. In einer Mietwohnung ist dieser Unterschied entscheidend. Ein Plissee lässt sich ohne Bohren in den Flügel anbringen. Die Hakenvariante lässt sich an Kippfenstern abnehmen und wieder einhängen. Das verschraubte Modell passt auf PVC-Fenster und feststehende Glasflächen am Balkon. Eine selbstklebende Ausführung gibt es ebenfalls; schnurlose Klemmfix-Systeme mit Federspannung brauchen kein Bohrloch. Die Maße nehmen Sie an der Innenseite der Scheibe; jeder zu öffnende Flügel hat eigene Breite und Höhe. Beim Verdunkelungsvorhang beeinflussen Fülle und Faltenbild die Größe; fragen Sie dazu den Betrieb, der ihn näht. In unseren Servicegebieten ist der Aufmaß-Besuch kostenlos.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pflege und Reinigung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Waschbarkeit ist der praktischste Trumpf des Verdunkelungsvorhangs. Übliche dreilagige Gewebe lassen sich in der Maschine waschen; beachten Sie trotzdem die Anweisung auf dem Etikett. Ein Plissee wird nicht gewaschen. Es zu reinigen heißt, die Fläche mit einem feuchten Tuch abzuwischen, wo es auch hängt. Scheuernde Reiniger können den Stoff angreifen. Gegen Staub genügt meist ein leichtes Abwischen. Beide Wege hängen von den Gewohnheiten im Haushalt ab. An einem Küchenfenster ist das sofortige Abwischen eines Flecks beim Plissee schnell erledigt. Im Kinderzimmer fällt es vielleicht leichter, den Vorhang abzunehmen und zu waschen. Die Pflege richtet sich vor allem danach, wie oft etwas schmutzig wird. Die Wahl hängt davon ab, wie sich der Schmutz entwickelt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hält mit Blackout-Stoff den Großteil des Lichts ab.",
+      "Arbeitet in zwei Richtungen, sodass nur der benötigte Teil offen bleibt.",
+      "Maßanfertigung für schräge, trapezförmige und runde Scheiben.",
+      "Varianten mit Haken, Klebung und Klemmfix gehen ohne Bohren an.",
+      "Die Wabenbauweise kann bei Wärme und Schall zusätzlich helfen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Verdunkelungsvorhangs"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Hält Licht mit dichtem Gewebe oder beschichteter Rückseite ab.",
+      "Es gibt zwei Arten, mit und ohne Falten.",
+      "Die Farbauswahl ist groß.",
+      "Helle Verdunkelungsvorhänge können durch besondere Webtechnik ausreichend abdunkeln.",
+      "Übliche dreilagige Gewebe sind in der Regel maschinenwaschbar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist der Verdunkelungsvorhang die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In manchen Räumen ist der Verdunkelungsvorhang sinnvoller. Wünschen Sie eine große Auswahl an Mustern und Tönen, finden Sie hier ein reiches Angebot. Wollen Sie den Behang oft reinigen, erfüllt ein leicht abwischbarer Stoff diesen Zweck. Sitzt die Scheibe in einem normalen, geraden Rahmen, kommt der Vorteil des Plissees bei Formscheiben nicht zum Tragen. Auch der klassische Faltenwurf ist in manchen Räumen ein Grund. Stören Straßenlaterne oder Sonnenaufgang den Schlaf, hilft die dicht gewebte Rückschicht. Suchen Sie völlige Dunkelheit, große Auswahl und leichtes Waschen, <em>reicht der Verdunkelungsvorhang aus</em>. Der Preis beider Produkte richtet sich nach Maßen, Stoff und Nähart.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Vor dem Kauf fallen drei Irrtümer auf. Der erste: den Verdunkelungsvorhang für einen Konkurrenten des Plissees zu halten; die beiden stehen auf verschiedenen Ebenen. Der zweite: anzunehmen, ein pastellfarbener oder weißer Stoff dunkle nicht ab. Besondere Webtechniken können auch in diesen Tönen eine zufriedenstellende Verdunkelung bieten. Der dritte: jeden Verdunkelungsvorhang ohne Weiteres in der Maschine zu waschen. Diese Aussage ersetzt das Etikett nicht. Beim Plissee macht das Messen Probleme: Messen Sie jeden Flügel einzeln, von innen. Ein Muster zeigt, wie der Farbton in Ihrem Raum wirklich aussieht, und verlangt keine Bestellung. Den drei Fehlern ist gemeinsam, dass man sich auf eine einzige Aussage verlässt; lesen Sie Produktseite und Etikett zusammen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wissen Sie, wohin Sie neigen, gehen Sie zum Produkt über. Im Katalog stehen Plissees mit Blackout-Stoff nebeneinander. Am Muster liest man den Farbton bei der Helligkeit Ihres Raums ab. Ein Aufmaß-Termin verringert die Fehlerquote; bei Adressen im Servicegebiet wird für das Aufmaß nichts berechnet. Möchten Sie eine andere Lösung abwägen, schauen Sie auf der <a href=\"/de/vergleiche/\">Seite mit den Vergleichen</a> vorbei. Der Katalog hilft bei der Struktur, das Muster beim Farbton, der Termin beim Maß. Diese drei Stufen ergänzen sich, halten Sie die Reihenfolge ein. Der Unterschied zwischen dem Farbton im Foto und dem echten Stoff hängt vom Licht ab. Liegen Sie außerhalb des Servicegebiets, hilft Ihnen die Anleitung auf der Website beim Messen. Für ein Muster ist keine Bestellung nötig.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Vereinbaren Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +661,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Dunkelt der Blackout-Rollo wirklich zu 100% ab?",
-       "answer": "<p>Der Stoff dunkelt zu 100% ab, aber Licht tritt aus Seiten- und oberen Lücken aus; in der Praxis ist es schwierig, volle Dunkelheit zu erreichen. Glas-Blackout-Plissee minimiert diesen Austritt.</p>"
+       "question": "Ist ein Verdunkelungsvorhang dasselbe wie ein Plissee?",
+       "answer": "<p>Nein. Ein Verdunkelungsvorhang ist eine Stoff- und Nähart, die Licht abhält. Ein Plissee ist eine Mechanikart: Es faltet den Stoff wie eine Ziehharmonika und lässt sich auch aus Blackout-Stoff fertigen.</p>"
       },
       {
-       "question": "Kann Plissee-Blackout tagsüber verwendet werden?",
-       "answer": "<p>Ja, durch teilweises Öffnen des Plissees oder Top-down-Position wird Tag-Privatsphäre + Lichtbalance erreicht. Der Blackout-Rollo partiell zu öffnen lässt den unteren Teil offen — die Privatsphäre ist gestört.</p>"
+       "question": "Sorgt ein Plissee für völlige Verdunkelung?",
+       "answer": "<p>Mit Blackout-Stoff hält es den Großteil des Lichts ab. Den Stoff wählen Sie bei der Bestellung aus nicht abdunkelnden, halb abdunkelnden und vollständig abdunkelnden Varianten.</p>"
       },
       {
-       "question": "Was funktioniert an Dachfenstern?",
-       "answer": "<p>Nur Plissee. Der Blackout-Rollo kann aufgrund seines Rollomechanismus nicht auf schrägen Flächen arbeiten; das Plissee bleibt bei jedem Winkel mit seinem feder-gespannten System stehen.</p>"
+       "question": "Dunkelt ein hellfarbiger Verdunkelungsvorhang ab?",
+       "answer": "<p>Ja. Die Farbauswahl ist groß, und helle Verdunkelungsvorhänge können durch besondere Webtechniken ausreichend abdunkeln. Farbton und Grad der Verdunkelung sind getrennte Eigenschaften.</p>"
       },
       {
-       "question": "Wie groß ist der Preisunterschied?",
-       "answer": "<p>In Standardgrößen ist der Blackout-Rollo wirtschaftlicher; das Plissee-Blackout wird auf Maß gefertigt. Bei Berücksichtigung von echter Vollabdunklung und Zusatzfunktionen bietet das Plissee Preis/Leistung.</p>"
+       "question": "Ist ein Verdunkelungsvorhang maschinenwaschbar?",
+       "answer": "<p>Übliche dreilagige Gewebe sind in der Regel maschinenwaschbar. Beachten Sie trotzdem die Anweisung auf dem Etikett. Ein Plissee wird nicht gewaschen, sondern mit feuchtem Tuch oder Schwamm abgewischt.</p>"
+      },
+      {
+       "question": "Was bedeutet Verdunkelungsvorhang mit und ohne Falten?",
+       "answer": "<p>Das sind die beiden Arten des Verdunkelungsvorhangs: mit Falten und ohne Falten. Der Unterschied beschreibt, wie der Stoff genäht und gelegt ist. Ein Plissee dagegen ist eine Mechanik, die durch Falten des Stoffes arbeitet.</p>"
+      },
+      {
+       "question": "Was passt besser in eine Mietwohnung?",
+       "answer": "<p>Wenn nicht gebohrt wird, ist das Plissee mit seinen Haken- und Klebevarianten ein einfacher Weg. Ein Verdunkelungsvorhang hängt meist an der Gardinenstange; dafür braucht es eine Befestigung an Wand oder Decke.</p>"
       }
      ]
     }
@@ -571,163 +691,195 @@
   "fr": {
    "title": "Store plissé vs Store occultant",
    "slug": "store-plisse-vs-store-occultant",
-   "summary": "Le store enrouleur occultant est le système dont la seule fonction est l'obscurité totale. Le plissé offre la même occultation avec tissu blackout et ajoute des fonctions.",
-   "meta_title": "Store plissé vs Store occultant : obscurité réelle",
-   "meta_description": "Store plissé vs Store occultant : étanchéité des bords, usage de jour, fenêtres de toit et différences de prix. Voyez lequel obscurcit vraiment.",
+   "summary": "Un rideau occultant est un type de tissu et de couture, un store plissé un type de mécanisme. Huit critères, trois questions, un verdict honnête.",
+   "meta_title": "Store plissé vs Store occultant: différences",
+   "meta_description": "Store plissé vs Store occultant: un rideau occultant est un type de tissu, un plissé un type de mécanisme. Huit critères, trois questions, verdict honnête.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Un rideau occultant est un type de tissu et de couture ; un store plissé est un type de mécanisme. Les deux notions ne relèvent pas de la même catégorie, la comparaison n’est donc pas un simple choix binaire. Le rideau occultant arrête la lumière grâce à une structure très serrée ou doublée au dos. Le plissé est un système qui se replie en accordéon ; sur demande, il se fabrique en toile occultante. La vraie question est la suivante : l’obscurité compte-t-elle le plus, ou le fonctionnement sur la vitre ? Plus bas, un tableau de huit lignes oppose les deux côtés critère par critère. La liste de la section suivante guide le choix, et aucun point ne demande de connaissance technique.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du rideau occultant sur huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store occultant"
+      "Rideau occultant",
+      "Avantage"
      ],
      "rows": [
       [
-       "Force d'occultation",
-       "Complet (sur vitre)",
-       "Complet (fuite aux bords)"
+       "Nature",
+       "Un type de mécanisme : toile à une couche qui se replie",
+       "Un type de tissu et de couture",
+       "Égalité"
       ],
       [
-       "Étanchéité des bords",
-       "Oui",
-       "Partiellement"
+       "Blocage de la lumière",
+       "Bloque l’essentiel de la lumière avec une toile occultante",
+       "La bloque par un tissage serré ou une couche arrière enduite",
+       "Occultant"
       ],
       [
-       "Usage partiel diurne",
-       "Oui",
-       "Non"
+       "Réglage de la lumière",
+       "Haut-bas ; seule la partie voulue s’ouvre",
+       "Le tissu s’ouvre et se ferme d’un bloc",
+       "Plissé"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Non"
+       "Choix de couleurs",
+       "Voile, toile solaire, mi-occultant, occultant",
+       "Large gamme de couleurs ; les tons clairs peuvent aussi occulter",
+       "Occultant"
       ],
       [
-       "Fenêtre toit/inclinée",
-       "Oui",
-       "Non"
+       "Pose",
+       "À crochets, vissée, adhésive ou klemmfix",
+       "Dépend d’une tringle ou d’un système d’accroche",
+       "Plissé"
       ],
       [
-       "Montage",
-       "Sans perçage possible",
-       "Visé"
+       "Nettoyage",
+       "S’essuie avec un chiffon humide",
+       "Les tissus standard à trois couches se lavent généralement en machine",
+       "Occultant"
       ],
       [
-       "Prix",
-       "Moyen",
-       "Économie-milieu"
+       "Aspect",
+       "Se replie en accordéon",
+       "Avec ou sans plis",
+       "Égalité"
       ],
       [
-       "Apparence",
-       "Compact, sans caisson",
-       "Caisson enrouleur visible"
+       "Ce qui fait le prix",
+       "Dimensions, toile, type de commande",
+       "Dimensions, tissu, type de couture",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store occultant"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Deux chemins vers le même objectif"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store occultant fonctionne en enroulant un tissu spécialement enduit qui coupe 100% de la lumière sur un rouleau. C'est la solution standard pour chambres et home cinémas. Le store plissé fournit la même occultation complète avec son option tissu occultant — et offre des fonctions supplémentaires avec son mécanisme de pliage.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>La différence critique est dans l'étanchéité des bords : comme le tissu du store enrouleur pend devant la vitre, la lumière fuit des côtés et du haut. Cette fuite gâche l'attente d'\"obscurité complète\". Comme le store plissé travaille sur la vitre, les espaces latéraux sont minimaux.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Fonctions supplémentaires"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Avec l'occultant plissé, non seulement l'occultation mais aussi la vie privée sélective est atteinte pendant la journée : tandis que le store reste fermé en bas, la lumière du jour entre par le haut (top-down). Le store enrouleur occultant, en revanche, est soit complètement ouvert soit complètement fermé — quand vous voulez de la lumière du jour pendant la journée, vous renoncez complètement à la vie privée.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Limites d'application"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store enrouleur occultant ne fonctionne que sur surfaces rectangulaires et visées. L'occultant plissé est aussi appliqué là où le besoin d'occultation est le plus critique comme fenêtres de toit inclinées, vitrages triangulaires et entre-verres.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Fuite de lumière aux bords minimale avec montage sur vitre",
-      "Usage partiel diurne avec top-down",
-      "Occultation possible sur fenêtres de toit et à forme",
-      "Montage sans perçage",
-      "Apparence compacte sans caisson"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store occultant"
+     "text": "Le choix en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avant de décider, clarifiez deux points. Le premier est le niveau de luminosité, le second l’installation autour de la vitre. Vos notes feront gagner du temps à l’écran de commande. Trois questions traitent ces deux sujets en quelques minutes. Voir le plissé et l’occultant comme des rivaux peut tromper ; les deux se combinent souvent. Un store plissé en toile occultante apporte à la fois le mécanisme et l’obscurité. Répondez dans l’ordre et écrivez vos réponses sur papier. Passez aux dimensions et aux coloris une fois les réponses claires. Le dernier point règle souvent l’affaire, car l’habitude de lavage sépare nettement les deux produits. Chaque point <u>resserre le précédent</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "La solution d'occultation la plus connue",
-      "Livraison rapide et abordable en tailles standard",
-      "Mécanisme simple — peu de pannes",
-      "Vitre 100% libre quand complètement ouvert"
+      "<strong>La pièce doit-elle être totalement obscure ?</strong> Si oui, regardez un rideau occultant ou un store plissé en toile occultante.",
+      "<strong>La vitre est-elle de forme particulière ?</strong> Alors le store plissé est préparé selon vos mesures ; le rideau occultant n’est pas présenté comme adapté à cette tâche.",
+      "<strong>Le lavage en machine est-il indispensable ?</strong> Si oui, les tissus occultants standard à trois couches conviennent généralement."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez besoin d'obscurité complète"
+     "text": "Type de couture et type de mécanisme"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Pour obscurité réelle sans fuite aux bords, l'occultant plissé est supérieur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez des fenêtres rectangulaires standard"
+     "text": "<p>Un rideau occultant a une face avant décorative et une couche occultante au dos. La couche qui retient la lumière vient d’un tissage serré ou d’un enduit. Il en existe deux types, à plis et sans plis. La gamme de couleurs est large ; les rideaux occultants clairs peuvent assurer une obscurité suffisante grâce à des techniques de tissage particulières. Les tissus standard à trois couches se lavent généralement en machine. Le rideau occultant est donc une recette de tissu et de couture. Il ne dit pas comment la toile s’ouvre et se ferme ; c’est la conception qui le détermine. Autrement dit, le même occultant peut s’utiliser avec des montages différents. Le savoir évite une confusion fréquente.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store occultant : à choisir si…</strong> Le store enrouleur occultant est la solution standard, économique pour chambres.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez des fenêtres spéciales"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> L'occultant plissé fonctionne sur fenêtres de toit et vitrages à forme où l'enrouleur ne peut pas.</p>"
+     "text": "<p>Le store plissé décrit le mouvement du tissu, non sa propriété lumineuse. La toile reste à une couche, se plie comme un soufflet et occupe peu de place une fois repliée. La commande haut-bas permet d’ouvrir par le haut ou par le bas. On garde l’intimité tout en laissant entrer la lumière du jour. Les toiles se choisissent en voile, solaire, mi-occultant, occultant ou nid d’abeille à alvéoles. La commande se fait par chaînette, système sans cordon ou moteur. Un store plissé peut donc aussi être occultant ; on coche pour cela l’option occultante. Lire les deux produits un à un évite les mauvaises attentes. Le niveau d’obscurité vient de la toile, le type de commande en est indépendant.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Lumière et intimité"
     },
     {
      "type": "paragraph",
-     "text": "<p>Les deux occultent ; la différence est dans la qualité et la fonction : obscurité réelle sans fuite aux bords, usage partiel diurne et compatibilité de forme donnent au plissé l'avantage.</p>"
+     "text": "<p>Dans une chambre, l’objectif est le plus souvent l’obscurité. Le rideau occultant y contribue directement : un tissage dense ou un enduit retient la luminosité. Un store plissé occultant coupe lui aussi l’essentiel de la luminosité de la journée. Pour la lumière qui filtre sur les bords, aucune comparaison mesurée n’existe. Dans un salon de jour, le tableau change. Le plissé peut garder la partie haute ouverte et la partie basse fermée ; la pièce côté rue s’éclaire et l’intérieur reste caché. Le rideau occultant n’offre pas une telle division, la toile se rassemble d’un bloc. Celui qui veut de l’intimité sans assombrir la pièce sera donc plus à l’aise avec le plissé.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un rideau occultant suspendu à une tringle demande une fixation au mur. En location, cette différence est déterminante. Un store plissé peut se poser sans percer le battant. Le modèle à crochets se retire et se remet sur les fenêtres ouvrantes. Le modèle vissé convient aux fenêtres PVC et aux vitres fixes de balcon. Une version adhésive existe aussi ; les systèmes klemmfix sans cordon, à ressort, n’exigent aucun perçage. Les dimensions se prennent sur la face intérieure de la vitre ; chaque battant ouvrant a sa largeur et sa hauteur. Pour le rideau occultant, l’ampleur et la disposition des plis influencent les dimensions ; renseignez-vous auprès de l’atelier qui le coud. Dans nos zones d’intervention, la visite de relevé est gratuite.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Entretien et nettoyage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La possibilité de laver est l’atout le plus pratique du rideau occultant. Les tissus standard à trois couches se lavent en machine ; consultez tout de même la consigne de l’étiquette. Un store plissé ne se lave pas. Le nettoyer revient à passer un chiffon humide sur la surface, où qu’il soit posé. Les nettoyants abrasifs peuvent abîmer la toile. Pour la poussière, un léger essuyage suffit le plus souvent. Les deux méthodes dépendent des habitudes du foyer. Près d’une fenêtre de cuisine, essuyer une tache tout de suite est rapide avec le plissé. Dans une chambre d’enfant, décrocher et laver le rideau peut sembler plus facile. Ce qui guide l’entretien, c’est la fréquence des salissures. Le choix dépend de la façon dont la saleté s’installe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et inconvénients"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les atouts du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Bloque l’essentiel de la lumière avec une toile occultante.",
+      "Fonctionne dans deux sens : seule la partie nécessaire reste ouverte.",
+      "Fabriqué sur mesure pour les vitres inclinées, trapézoïdales et rondes.",
+      "Les types à crochets, adhésifs et klemmfix se posent sans perçage.",
+      "La structure nid d’abeille peut apporter un soutien en chaleur et en bruit."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les atouts du rideau occultant"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Bloque la lumière par un tissage serré ou une couche arrière enduite.",
+      "Il en existe deux types, à plis et sans plis.",
+      "La gamme de couleurs est large.",
+      "Les rideaux occultants clairs peuvent assurer une obscurité suffisante grâce à un tissage particulier.",
+      "Les tissus standard à trois couches se lavent généralement en machine."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le rideau occultant est-il plus pertinent ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans certaines pièces, le rideau occultant a plus de sens. Si vous voulez un vaste choix de motifs et de tons, vous trouverez ici une riche sélection. Si vous souhaitez le nettoyer souvent, un tissu facile à essuyer fait l’affaire. Quand la vitre est dans un cadre standard et droit, l’avantage du plissé pour les vitres de forme ne joue pas. L’aspect classique à plis est aussi une raison de choix dans certains intérieurs. Si un lampadaire ou le lever du jour interrompt votre sommeil, une couche arrière densément tissée aide. Si ce que vous cherchez est l’obscurité totale, une grande variété et un lavage facile, <em>le rideau occultant suffit</em>. Le prix des deux produits varie selon les dimensions, le tissu et le type de couture.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Avant l’achat, trois méprises ressortent. La première : voir le rideau occultant comme un rival du store plissé ; les deux se situent à des niveaux différents. La deuxième : supposer qu’un tissu pastel ou blanc n’occulte pas. Des techniques de tissage particulières peuvent donner une obscurité satisfaisante dans ces tons aussi. La troisième : laver en machine tout rideau occultant sans réfléchir. Cette phrase ne remplace pas l’étiquette. Avec le plissé, c’est la mesure qui pose problème : mesurez chaque battant séparément, par l’intérieur. L’échantillon montre l’aspect réel de la teinte dans votre pièce et n’exige pas de commande. Les trois erreurs ont en commun de se fier à une seule affirmation ; lisez ensemble la fiche produit et l’étiquette.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Quand vous savez de quel côté vous penchez, passez au produit. Dans le catalogue, les stores plissés en toile occultante se côtoient. Sur l’échantillon, la teinte se lit avec la luminosité de votre pièce. Une visite de mesure réduit la marge d’erreur ; aux adresses situées dans la zone d’intervention, la visite est gratuite. Si vous voulez peser une autre solution, passez par la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. Le catalogue aide pour la texture, l’échantillon pour la teinte, le rendez-vous pour les dimensions. Ces trois étapes se complètent, gardez l’ordre. L’écart entre la teinte sur photo et la vraie toile dépend de la lumière. Si vous êtes hors de la zone d’intervention, le guide du site vous accompagne pour la mesure. Aucune commande n’est exigée pour un échantillon.</p><ol><li>Parcourez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +890,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Le store enrouleur occultant occulte-t-il vraiment à 100% ?",
-       "answer": "<p>Le tissu occulte à 100% mais la lumière fuit des espaces latéraux et supérieurs ; en pratique, obtenir une obscurité complète est difficile. L'occultant plissé sur vitre minimise cette fuite.</p>"
+       "question": "Un rideau occultant et un store plissé, est-ce la même chose ?",
+       "answer": "<p>Non. Le rideau occultant est un type de tissu et de couture qui arrête la lumière. Le store plissé est un type de mécanisme : il plie la toile en accordéon et peut aussi se fabriquer en toile occultante.</p>"
       },
       {
-       "question": "L'occultant plissé peut-il être utilisé pendant la journée ?",
-       "answer": "<p>Oui, en ouvrant partiellement le plissé ou en utilisant la position top-down, vie privée diurne + équilibre de lumière est atteint. Ouvrir partiellement le store enrouleur occultant laisse le bas ouvert — la vie privée est gâchée.</p>"
+       "question": "Le store plissé offre-t-il une occultation totale ?",
+       "answer": "<p>Avec la toile occultante, il bloque l’essentiel de la lumière. Vous choisissez la toile à la commande parmi les options non occultante, mi-occultante et totalement occultante.</p>"
       },
       {
-       "question": "Lequel fonctionne sur fenêtres de toit ?",
-       "answer": "<p>Seulement le plissé. Le store enrouleur occultant ne peut pas fonctionner sur surfaces inclinées à cause de son mécanisme de rouleau ; le plissé reste à chaque angle avec son système à ressort.</p>"
+       "question": "Un rideau occultant de couleur claire bloque-t-il la lumière ?",
+       "answer": "<p>Oui. La gamme de couleurs est large et les rideaux occultants clairs peuvent assurer une obscurité suffisante grâce à des techniques de tissage particulières. La teinte et le niveau d’obscurité sont deux propriétés distinctes.</p>"
       },
       {
-       "question": "Quelle est la différence de prix ?",
-       "answer": "<p>En tailles standard, le store enrouleur occultant est plus économique ; l'occultant plissé est fabriqué sur mesure. Cependant, en tenant compte de l'occultation complète réelle et des fonctions supplémentaires, le plissé offre un rapport prix/performance.</p>"
+       "question": "Un rideau occultant se lave-t-il en machine ?",
+       "answer": "<p>Les tissus standard à trois couches se lavent généralement en machine. Consultez tout de même la consigne de l’étiquette. Le store plissé ne se lave pas ; il s’essuie avec un chiffon humide ou une éponge.</p>"
+      },
+      {
+       "question": "Que signifie rideau occultant à plis ou sans plis ?",
+       "answer": "<p>Ce sont les deux types de rideau occultant : à plis et sans plis. Cette distinction décrit la manière dont le tissu est cousu et disposé. Le store plissé, lui, est un mécanisme qui fonctionne en repliant la toile.</p>"
+      },
+      {
+       "question": "Lequel convient le mieux en location ?",
+       "answer": "<p>Si l’on ne perce pas, le store plissé, avec ses versions à crochets et adhésives, est une solution simple. Le rideau occultant se suspend généralement à une tringle, ce qui demande une fixation au mur ou au plafond.</p>"
       }
      ]
     }
@@ -760,163 +920,195 @@
   "nl": {
    "title": "Plisségordijn vs. Blackout-gordijn",
    "slug": "plissegordijn-vs-blackout-gordijn",
-   "summary": "Blackout-rolgordijn is het systeem waarvan de enige functie volledige duisternis is. Plissé biedt dezelfde blackout met blackout-stof en voegt functies toe.",
-   "meta_title": "Plisségordijn vs. Blackout-gordijn: echte duisternis",
-   "meta_description": "Plisségordijn vs. Blackout-gordijn: randafdichting, daggebruik, geschiktheid voor dakramen en prijsverschillen. Zie welk gordijn echt verduistert.",
+   "summary": "Een verduisterend gordijn is een stof- en naaisoort, een plisségordijn een mechanismesoort. Acht criteria, drie vragen en een eerlijk oordeel.",
+   "meta_title": "Plisségordijn vs. Blackout-gordijn: verschil en keuze",
+   "meta_description": "Plisségordijn vs. Blackout-gordijn: verduisteren is een stofsoort, plissé een mechanismesoort. Acht criteria, drie vragen en een eerlijk oordeel.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Een verduisterend gordijn is een stof- en naaisoort; een plisségordijn is een mechanismesoort. De twee begrippen vallen niet in dezelfde categorie, dus de vergelijking is geen simpele keuze tussen twee. Een verduisterend gordijn houdt licht tegen met een dicht geweven of aan de achterkant gecoate opbouw. Plissé is een systeem dat als een harmonica vouwt; op verzoek wordt het met verduisterende stof gemaakt. De echte vraag is: telt duisternis het zwaarst, of de werking op het glas? Hieronder zet een tabel met acht rijen beide kanten criterium voor criterium tegenover elkaar. De lijst in de volgende paragraaf leidt de keuze, en geen enkel punt vraagt technische kennis.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plisségordijn en verduisterend gordijn vergeleken op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Blackout-gordijn"
+      "Verduisterend gordijn",
+      "Voordeel"
      ],
      "rows": [
       [
-       "Blackout-sterkte",
-       "Volledig (op glas)",
-       "Volledig (lekt uit randen)"
+       "Wat het is",
+       "Een mechanismesoort: enkellaagse stof die vouwt",
+       "Een stof- en naaisoort",
+       "Gelijkspel"
       ],
       [
-       "Randafdichting",
-       "Ja",
-       "Gedeeltelijk"
+       "Lichtafscherming",
+       "Houdt met verduisterende stof het meeste licht tegen",
+       "Houdt het tegen met dicht weefsel of een gecoate achterlaag",
+       "Verduistering"
       ],
       [
-       "Dagtijd-gedeeltelijk gebruik",
-       "Ja",
-       "Nee"
+       "Lichtregeling",
+       "Van boven en van onder; alleen het gewenste deel gaat open",
+       "De stof gaat als geheel open en dicht",
+       "Plissé"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Nee"
-      ],
-      [
-       "Dak-/schuin raam",
-       "Ja",
-       "Nee"
+       "Kleurkeuze",
+       "Doorschijnende, zonwerende, halfverduisterende en verduisterende stoffen",
+       "Groot kleurenbereik; ook lichte tinten kunnen verduisteren",
+       "Verduistering"
       ],
       [
        "Montage",
-       "Boor-vrij mogelijk",
-       "Geschroefd"
+       "Met haken, geschroefd, zelfklevend of klemmfix",
+       "Afhankelijk van een roede of ophangsysteem",
+       "Plissé"
       ],
       [
-       "Prijs",
-       "Midden",
-       "Economy-midden"
+       "Reiniging",
+       "Afnemen met een vochtige doek",
+       "Gangbare driedubbele weefsels zijn meestal in de machine te wassen",
+       "Verduistering"
       ],
       [
        "Uiterlijk",
-       "Compact, kokervrij",
-       "Rolgordijnkoker zichtbaar"
+       "Vouwt als een harmonica",
+       "Met of zonder plooien",
+       "Gelijkspel"
+      ],
+      [
+       "Wat de prijs bepaalt",
+       "Maat, stof, bedieningstype",
+       "Maat, stof, naaiwijze",
+       "Gelijkspel"
       ]
-     ],
-     "caption": "Plissé vs Blackout-gordijn vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Twee wegen naar hetzelfde doel"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het blackout-gordijn werkt door een speciaal gecoate stof, die 100% van het licht afsnijdt, op een rol op te winden. Het is de standaardoplossing voor slaapkamers en thuisbioscopen. Het plissé-gordijn biedt dezelfde volledige blackout met zijn blackout-stofoptie — en biedt extra functies met zijn vouwworstmechanisme.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het kritieke verschil zit in de randafdichting: aangezien de stof van het rolgordijn voor het glas hangt, lekt licht uit de zijkanten en bovenkant. Dit lek bederft de \"volledige duisternis\"-verwachting. Aangezien het plissé-gordijn op het glas werkt, zijn de zijgaten minimaal.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Extra functies"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Met plissé-blackout wordt niet alleen blackout bereikt maar ook selectieve privacy overdag: terwijl het gordijn onderaan gesloten blijft, valt daglicht van bovenaf binnen (top-down). Het blackout-rolgordijn daarentegen is ofwel volledig open of volledig gesloten — wanneer u daglicht overdag wilt, geeft u de privacy volledig op.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Toepassingsgrenzen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het blackout-rolgordijn werkt alleen op rechthoekige en geschroefde oppervlakken. Plissé-blackout wordt ook toegepast waar de blackout-behoefte het meest kritiek is zoals schuine dakramen, driehoekig glas en tussenverglas.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Minimale randlichtlekken met glas-montage",
-      "Dagtijd-gedeeltelijk gebruik met top-down",
-      "Blackout mogelijk op dak- en vormramen",
-      "Boor-vrije montage",
-      "Compact kokervrij uiterlijk"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Blackout-gordijn voordelen"
+     "text": "Kiezen in drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Maak eerst twee dingen duidelijk. Het eerste is het lichtniveau, het tweede de opstelling rond het glas. Uw aantekeningen besparen tijd in het bestelscherm. Drie vragen behandelen beide punten in een paar minuten. Plissé en verduistering als rivalen zien kan misleiden; de twee gaan vaak samen. Een plisségordijn in verduisterende stof geeft u zowel het mechanisme als de duisternis. Beantwoord de vragen op volgorde en schrijf de antwoorden op papier. Ga pas over op maat en kleur als de antwoorden duidelijk zijn. Het laatste punt beslist meestal, want de wasgewoonte scheidt de twee producten scherp. Elk punt <u>beperkt het vorige verder</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "De meest bekende blackout-oplossing",
-      "Snelle en betaalbare levering in standaardgroottes",
-      "Eenvoudig mechanisme — weinig uitval",
-      "Glas 100% vrij wanneer volledig open"
+      "<strong>Moet de kamer helemaal donker zijn?</strong> Zo ja, kijk dan naar een verduisterend gordijn of een plisségordijn in verduisterende stof.",
+      "<strong>Heeft het glas een bijzondere vorm?</strong> Dan wordt plissé volgens uw maten gemaakt; een verduisterend gordijn wordt voor deze taak niet beschreven.",
+      "<strong>Moet het in de wasmachine kunnen?</strong> Zo ja, dan passen gangbare driedubbele verduisterende weefsels doorgaans."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u volledige duisternis nodig heeft"
+     "text": "Naaisoort en mechanismesoort"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Voor echte duisternis zonder randlekken is plissé-blackout superieur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u standaard rechthoekige ramen heeft"
+     "text": "<p>Een verduisterend gordijn heeft aan de voorkant een decoratieve stof en aan de achterkant een verduisterende laag. De laag die het licht tegenhoudt, komt van dicht weven of van een coating. Er zijn twee soorten, met plooien en zonder plooien. Het kleurenbereik is groot; lichte verduisterende gordijnen kunnen met bijzondere weeftechnieken genoeg verduisteren. Gangbare driedubbele weefsels zijn meestal in de machine te wassen. Daarom is het verduisterende gordijn een recept van stof en naad. Het zegt niet hoe het doek open en dicht gaat; de constructie bepaalt dat. Dezelfde verduistering kan dus met verschillende opstellingen worden gebruikt. Dit weten voorkomt een veelvoorkomende verwarring.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Blackout-gordijn als…</strong> Blackout-rolgordijn is de standaard, economische oplossing voor slaapkamers.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u speciale ramen heeft"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé-blackout werkt op dakramen en vormglas waar rolgordijn niet kan.</p>"
+     "text": "<p>Plissé beschrijft niet de lichteigenschap van het weefsel, maar de beweging ervan. De stof blijft enkellaags, vouwt als een balg en neemt opgetrokken weinig ruimte in. Bediening van boven en van onder maakt openen van boven of van onder mogelijk. U houdt uw privacy en laat toch daglicht binnen. De stoffen zijn te kiezen als doorschijnend, zonwerend, halfverduisterend, verduisterend of honingraat met cellen. Bediening kan met ketting, zonder koord of met motor. Een plisségordijn kan dus ook verduisterend zijn; daarvoor kiest u de verduisterende optie. Beide producten afzonderlijk lezen voorkomt verkeerde verwachtingen. Het verduisteringsniveau komt van de stof, het bedieningstype staat daar los van.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Licht en privacy"
     },
     {
      "type": "paragraph",
-     "text": "<p>Beide blacken uit; het verschil zit in kwaliteit en functie: echte duisternis zonder randlekken, dagtijd-gedeeltelijk gebruik en vormcompatibiliteit geven plissé de voorsprong.</p>"
+     "text": "<p>In een slaapkamer is het doel meestal duisternis. Het verduisterende gordijn draagt daar direct aan bij: dicht weefsel of een coating houdt de helderheid tegen. Ook een plisségordijn in verduisterende stof haalt overdag het grootste deel van de helderheid weg. Voor licht dat langs de randen binnendringt, bestaat geen gemeten vergelijking. In een woonkamer overdag verandert het beeld. Plissé kan het bovenste deel open en het onderste dicht houden; de kamer aan de straatkant wordt licht en de inkijk blijft uit. Bij het verduisterende gordijn is er zo’n verdeling niet, het doek wordt als één stuk samengeschoven. Wie privacy wil maar de kamer niet wil verduisteren, zit dus beter met plissé.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en maten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een verduisterend gordijn aan een roede vraagt een bevestiging aan de muur. In een huurwoning geeft dit verschil de doorslag. Een plisségordijn kan zonder boren in het raamblad worden aangebracht. Het type met haken is bij draai-kiepramen weg te nemen en terug te hangen. Het geschroefde model past op pvc-ramen en vaste glaspartijen van een balkon. Een zelfklevende variant bestaat ook; klemmfix-systemen zonder koord, met veerspanning, vragen geen boorgat. U meet aan de binnenkant van het glas; elk te openen raam heeft een eigen breedte en hoogte. Bij een verduisterend gordijn beïnvloeden volte en plooiwijze de maat; vraag het aan het bedrijf dat het naait. In onze servicegebieden is het bezoek voor het opmeten gratis.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Onderhoud en reiniging"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wasbaarheid is de praktischste troef van het verduisterende gordijn. Gangbare driedubbele weefsels zijn in de machine te wassen; kijk toch naar de instructie op het label. Een plisségordijn wordt niet gewassen. Reinigen betekent het oppervlak met een vochtige doek afnemen, waar het ook hangt. Schurende schoonmaakmiddelen kunnen de stof aantasten. Tegen stof is een lichte veegbeurt meestal genoeg. Beide wegen hangen af van de gewoonten in huis. Bij een keukenraam is een vlek meteen wegvegen met plissé snel gedaan. In een kinderkamer voelt het gordijn afnemen en wassen misschien makkelijker. Wat het onderhoud vooral bepaalt, is hoe vaak iets vuil wordt. De keuze hangt af van hoe het vuil zich opbouwt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Houdt met verduisterende stof het meeste licht tegen.",
+      "Werkt in twee richtingen, zodat alleen het benodigde deel open blijft.",
+      "Op maat gemaakt voor schuine, trapeziumvormige en ronde ramen.",
+      "Typen met haken, kleefstrip en klemmfix gaan zonder boren op.",
+      "De honingraatopbouw kan extra steun bieden bij warmte en geluid."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van een verduisterend gordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Houdt licht tegen met dicht weefsel of een gecoate achterlaag.",
+      "Er zijn twee soorten, met plooien en zonder plooien.",
+      "Het kleurenbereik is groot.",
+      "Lichte verduisterende gordijnen kunnen met bijzonder weefsel genoeg verduisteren.",
+      "Gangbare driedubbele weefsels zijn meestal in de machine te wassen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is een verduisterend gordijn de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In sommige kamers is een verduisterend gordijn zinvoller. Wilt u een brede keuze aan patronen en tinten, dan vindt u hier een rijk aanbod. Wilt u het gordijn vaak reinigen, dan doet een makkelijk afneembare stof dat werk. Zit het glas in een gewoon, recht kozijn, dan speelt het voordeel van plissé bij vormglas niet mee. De klassieke plooi is in sommige interieurs ook een reden. Verstoort een straatlantaarn of de zonsopgang uw slaap, dan helpt een dicht geweven achterlaag. Is wat u zoekt volledige duisternis, veel keuze en makkelijk wassen, dan is <em>een verduisterend gordijn genoeg</em>. De prijs van beide producten hangt af van maat, stof en naaiwijze.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Voor de aankoop vallen drie misverstanden op. Het eerste: een verduisterend gordijn als rivaal van plissé zien; de twee staan op verschillende niveaus. Het tweede: aannemen dat een pastelkleurige of witte stof niet verduistert. Bijzondere weeftechnieken kunnen ook in deze tinten een bevredigende verduistering geven. Het derde: elk verduisterend gordijn zonder meer in de machine wassen. Die uitspraak vervangt het label niet. Bij plissé geeft het meten problemen: meet elk raamblad apart, aan de binnenkant. Een stofstaal laat zien hoe de tint echt in uw kamer oogt en vraagt geen bestelling. De drie fouten hebben gemeen dat men op één uitspraak vertrouwt; lees de productpagina en het label samen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Weet u naar welke kant u neigt, ga dan door naar het product. In de catalogus staan plisségordijnen in verduisterende stof naast elkaar. Op het stofstaal leest u de tint af bij de helderheid van uw eigen kamer. Een opmeetafspraak verkleint de foutmarge; op adressen binnen het servicegebied betaalt u niets voor het opmeten. Wilt u een andere oplossing afwegen, kijk dan op de <a href=\"/nl/vergelijkingen/\">pagina met vergelijkingen</a>. De catalogus helpt bij de structuur, het stofstaal bij de tint, de afspraak bij de maat. Deze drie stappen vullen elkaar aan, houd de volgorde aan. Het verschil tussen de tint op een foto en de echte stof hangt af van het licht. Valt u buiten het servicegebied, dan helpt de gids op de site u bij het meten. Voor een stofstaal is geen bestelling nodig.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Plan een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1119,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Dekt het blackout-rolgordijn echt 100% uit?",
-       "answer": "<p>De stof blackt 100% uit maar licht lekt uit zij- en bovenlekken; in de praktijk is het moeilijk volledige duisternis te bereiken. Op glas blackout-plissé minimaliseert dit lek.</p>"
+       "question": "Is een verduisterend gordijn hetzelfde als een plisségordijn?",
+       "answer": "<p>Nee. Een verduisterend gordijn is een stof- en naaisoort die licht tegenhoudt. Een plisségordijn is een mechanismesoort: het vouwt de stof als een harmonica en kan ook in verduisterende stof worden gemaakt.</p>"
       },
       {
-       "question": "Kan plissé-blackout overdag worden gebruikt?",
-       "answer": "<p>Ja, door plissé gedeeltelijk te openen of top-down positie te gebruiken, wordt dagprivacy + lichtbalans bereikt. Het blackout-rolgordijn gedeeltelijk openen laat de onderkant open — de privacy is bedorven.</p>"
+       "question": "Geeft een plisségordijn volledige verduistering?",
+       "answer": "<p>Met verduisterende stof houdt het het meeste licht tegen. U kiest de stof bij het bestellen uit niet-verduisterende, halfverduisterende en volledig verduisterende opties.</p>"
       },
       {
-       "question": "Wat werkt op dakramen?",
-       "answer": "<p>Alleen plissé. Het blackout-rolgordijn kan niet werken op schuine oppervlakken vanwege zijn rolgordijnmechanisme; plissé blijft op elke hoek staan met zijn veer-gespannen systeem.</p>"
+       "question": "Verduistert een lichtgekleurd verduisterend gordijn wel?",
+       "answer": "<p>Ja. Het kleurenbereik is groot en lichte verduisterende gordijnen kunnen met bijzondere weeftechnieken genoeg verduisteren. Tint en verduisteringsniveau zijn aparte eigenschappen.</p>"
       },
       {
-       "question": "Hoe groot is het prijsverschil?",
-       "answer": "<p>In standaardgroottes is het blackout-rolgordijn economischer; het plissé-blackout wordt op maat gemaakt. Echter, rekening houdend met echte volledige blackout en extra functies, biedt plissé prijs/prestatie.</p>"
+       "question": "Kan een verduisterend gordijn in de wasmachine?",
+       "answer": "<p>Gangbare driedubbele weefsels zijn meestal in de machine te wassen. Kijk toch naar de instructie op het label. Een plisségordijn wordt niet gewassen; het wordt met een vochtige doek of spons afgenomen.</p>"
+      },
+      {
+       "question": "Wat betekent verduisterend gordijn met of zonder plooien?",
+       "answer": "<p>Dat zijn de twee soorten verduisterend gordijn: met plooien en zonder plooien. Het verschil beschrijft hoe de stof is genaaid en gelegd. Plissé is daarentegen een mechanisme dat werkt door de stof te vouwen.</p>"
+      },
+      {
+       "question": "Wat past beter in een huurwoning?",
+       "answer": "<p>Als er niet wordt geboord, is plissé met zijn haak- en kleefvarianten een eenvoudige weg. Een verduisterend gordijn hangt meestal aan een roede, en die vraagt een bevestiging aan muur of plafond.</p>"
       }
      ]
     }

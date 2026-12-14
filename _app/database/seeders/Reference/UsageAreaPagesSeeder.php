@@ -92,7 +92,7 @@ final class UsageAreaPagesSeeder extends Seeder
         Slug::query()->create(['locale' => $locale, 'slug' => $row['slug'], 'page_id' => $page->id, 'is_reserved' => false]);
 
         if ($row['meta_title'] !== null || $row['meta_description'] !== null) {
-            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description']]);
+            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description'], 'faq' => array_values((array) ($row['faq'] ?? []))]);
         }
     }
 }

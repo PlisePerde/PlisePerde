@@ -280,7 +280,7 @@
     {{-- The desktop price panel stays at the bottom of the product's right column while the earlier steps are open (SHB-26). --}}
     @if ($barPrice !== null && ! $madeToMeasure)
         <div class="sticky bottom-0 z-(--z-sticky) hidden flex-wrap items-center justify-between gap-stack border border-border bg-surface px-card py-action md:flex in-data-price-stale:opacity-50" data-wizard-price-panel x-show="desktop && step < total - 1 && ! sizeInView" x-cloak>
-            <p class="type-price-lg min-w-0 break-words">{{ $barPrice }}</p>
+            <p class="type-price-lg min-w-0 break-words" data-wizard-price>{{ $barPrice }}</p>
             <x-store.button variant="secondary" x-on:click="go(total - 1)">{{ __('store.wizard.summary') }}</x-store.button>
         </div>
     @endif
@@ -302,26 +302,4 @@
             </div>
         </x-store.drawer>
     @endif
-
-    <x-store.bottom-bar :label="__('store.wizard.steps')" :hide-at-lg="false" class="md:hidden" x-cloak x-show="! desktop && inView" data-wizard-bar>
-        @if ($barPrice !== null || (! $this->unavailable && $this->inStock === false))
-            <div class="flex min-w-0 flex-col gap-title-desc-tight">
-                @if ($barPrice !== null)
-                    <p class="type-price-lg in-data-price-stale:opacity-50" data-wizard-bar-price>{{ $barPrice }}</p>
-                @endif
-                @if (! $this->unavailable && $this->inStock === false)
-                    <p id="add-blocked-reason-bar" class="type-caption" x-show="step === total - 1">{{ __('store.checkout.out_of_stock') }}</p>
-                @endif
-            </div>
-        @endif
-        <x-slot:actions>
-            <x-store.button variant="secondary" size="sm" x-on:click="back()" x-bind:disabled="step === 0">{{ __('store.wizard.back') }}</x-store.button>
-            {{-- Never blocked: without a size it takes the shopper to the field that is missing (the width box first). --}}
-            <x-store.button variant="primary" size="sm" data-bar-next x-show="step < total - 1" x-on:click="next()">{{ __('store.wizard.next') }}</x-store.button>
-            @if (! $this->unavailable)
-                {{-- The same button as in the summary step: the same state, the same reason, the same focus on errors. --}}
-                <x-store.button variant="primary" size="sm" data-wizard-add data-bar-twin="[data-wizard] [data-add-to-cart]" data-focus-errors x-show="step === total - 1" wire:click="addToCart" wire:loading.attr="aria-busy" wire:target="addToCart" :aria-disabled="$canAdd ? null : 'true'" :aria-describedby="$this->inStock === false ? 'add-blocked-reason-bar' : null">{{ $this->isEditing() ? __('wizard.update_line') : __('store.cart.add') }}</x-store.button>
-            @endif
-        </x-slot:actions>
-    </x-store.bottom-bar>
 </div>

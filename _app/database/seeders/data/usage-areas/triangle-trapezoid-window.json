@@ -5,565 +5,640 @@
   "tr": {
    "title": "Üçgen ve Trapez Pencere Plise Perde",
    "slug": "ucgen-ve-trapez-pencere-plise-perde",
-   "summary": "Üçgen, trapez ve diğer şekilli camlara standart perde uymaz. Plise perde cam formuna göre ölçüyle üretilir.",
-   "meta_title": "Üçgen ve Trapez Pencere Plise Perde | Cam Formuna Özel",
-   "meta_description": "Üçgen ve Trapez Pencere Plise Perde: üçgen, trapez, yuvarlak ve eğimli pencereler için cam şekline göre üretilen plise perde: ölçü alma ve montaj ipuçları.",
+   "summary": "Üçgen ve trapez camlara hazır dikdörtgen perde uymaz. Ölçüye özel plise perde cam biçimini izler; hangi sisteme gidileceğini köşe sayısı ve eğim belirler.",
+   "meta_title": "Üçgen ve Trapez Pencere Plise Perde: Şekilli Cam",
+   "meta_description": "Üçgen ve Trapez Pencere Plise Perde: alınlık, yamuk ve kemerli camlarda biçime uyan sistemi, ışık sınıfını ve sabit ya da hareketli düzeni seçme rehberi.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Şekilli Camlarda Plise Perde Neden Uygun?"
+     "text": "Sivri Uçlu Camın Boş Köşeleri"
     },
     {
      "type": "paragraph",
-     "text": "<p>Üçgen, trapez ya da yuvarlak cam mimariye karakter katar. Klasik perde bu formda ya köşeleri açıkta bırakır ya da camı bütünüyle örter.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bu camlar için hazır ölçü perde bulmak zordur. Ölçüye özel üretim, camın kendi geometrisine göre perde hazırlanmasını sağlar.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde ölçüye özel üretildiği için <strong>cam formuna göre hazırlanır</strong> ve cama oturur. Montaj delmeden cam kanadına yapılır.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Çatı arası ve duvarın üst bölümündeki şekilli camlar çoğu zaman uzanılması zor yüksekliktedir. Perdenin kolay çalışması bu yüzden önem kazanır.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Perdenin camın tamamını mı yoksa bir bölümünü mü örteceğine ölçü almadan önce karar verin; bu karar kumaş ve model seçimini de belirler.</p>"
+     "text": "<p>Üçgen ve Trapez Pencere Plise Perde, dikdörtgen olmayan camlar için kenarlarına göre kesilen ölçüye özel çözümdür. Hazır dikdörtgen bir perde üçgen camda köşeleri boş bırakır ya da taşar. Plise ise katlarını eğik hattı izleyecek düzende alır. Sivri uç, düzgün üretilmediğinde açık kalan ilk yerdir. Alınlık duvardaki cam, çatı arasının sivri bölümü, galeri boşluğundaki yamuk yüzey aynı sorunu yaşar. Perdenin görevi yalnızca aydınlığı kesmek değildir. <em>Çizgiyi korumak</em> da işin parçasıdır. Bu çizgi cephenin imzasıdır; bozulursa mimari etkisi kaybolur.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Şekilli Cam İçin Hangi Kumaş ve Model?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Işık Düzeyi"
+     "text": "Köşeleri Saymakla Başlayın"
     },
     {
      "type": "paragraph",
-     "text": "<p>Gün ışığı kumaşı ışığı süzerken cam formunu dışarıdan okunur bırakır. Yarı karartma ya da tam karartma kumaş yüksek camlarda parlamayı keser; yatak odası ve çalışma odası gibi ışığa duyarlı mekânlarda tam karartma kumaş daha uygundur.</p>"
+     "text": "<p>Her farklı cam aynı sisteme gitmez. Üç düz kenarlı cam için <a href=\"/ucgen-plise-perde/\">üçgen plise perde</a> uygundur. Kemerli ya da eğri hatlı camlarda <a href=\"/yuvarlak-plise-perde/\">yuvarlak</a> ile <a href=\"/oval-plise-perde/\">oval</a> sistemler devreye girer. Çatıya yatık duran düzlem <a href=\"/egimli-plise-perde/\">eğimli plise perde</a> konusudur. Trapez ve yamuk formlar ayrıca değerlendirilir. Bu yüzden <strong>biçimi baştan netleştirmek</strong> en güvenli yoldur. Üç köşe üçgeni, dört köşe yamuğu ya da dikdörtgeni gösterir. Dik açılı dört köşeli camda yatay yapı yeter. Sayım, ilk ayrımı çoğu zaman çözer. Köşe sayısı belirsizse camın fotoğrafında kenarları işaretlemek yardımcı olur.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>Yüksekte duran sabit camlarda motorlu ve uzaktan kumandalı seçenek, perdeye uzanma sorununu ortadan kaldırır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Yalıtım ve Hava Katmanı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Petek yapılı kumaş büyük şekilli camda hava katmanı oluşturarak yalıtıma yardımcı olur. Her camın yapısı farklı olduğundan sonuç değişir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Sabit ve Açılan Kanat"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sabit camda perde cama oturacak, açılan kanatta kanatla birlikte hareket edecek biçimde üretilir. Aynı kumaş bütün cam bölümlerinde devam eder; sipariş sırasında hangi bölümün açıldığını belirtmeniz yeterlidir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Şekilli Camlar İçin Ölçü ve Montaj"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Şekilli camda ölçü, üretimin en kritik adımıdır. Her kenarı ayrı ölçün ve ölçüleri camın basit bir çizimi üzerine yazın.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Üçgen camda üç kenarı, trapezde alt, üst ve iki yan kenarı ayrı ayrı yazın. Yuvarlak ya da kemerli camda çapı ve yüksekliği belirtin. Çift cam arası montaj seçeneği de vardır.</p>"
+     "type": "table",
+     "columns": [
+      "Cam biçimi",
+      "Yönlendirilecek sistem",
+      "Dikkat noktası"
+     ],
+     "rows": [
+      [
+       "Üç düz kenarlı alınlık",
+       "Üçgen sistem",
+       "Sabit ya da hareketli düzen önceden seçilir"
+      ],
+      [
+       "Trapez ya da yamuk cam",
+       "Biçim ayrıca değerlendirilir",
+       "Form baştan netleştirilmeli"
+      ],
+      [
+       "Kemerli, eğri hatlı cam",
+       "Yuvarlak ya da oval sistem",
+       "Hat, sistem tanımıyla örtüşmeli"
+      ],
+      [
+       "Çatıya yatık düzlem",
+       "Eğimli sistem",
+       "Üçgen camla karıştırılmamalı"
+      ]
+     ],
+     "caption": "Cam biçimine göre sistem yönlendirmesi"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "text": "Yükseklikteki Cam, Bitişik Çatılardan Bakış"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Bu camlar zeminden uzakta durur. Sokaktan bakan göz oraya çoğunlukla ulaşmaz. Mahremiyet kaygısı bu yüzden daha çok bitişik yapının üst katlarından doğar. Tül gün ışığını dağıtır, görüşü açık tutar. Yarı geçirgen doku güneşi süzer, dışarıdan görünümü yumuşatır. <strong>Tam karartma kumaş</strong> geceyi etkili kılar; aralıklardan hafif aydınlık sızabilir. Yüksekte bu ince çizgi geceleri belirgin görünür. İçeride yanan lamba da camı bir fener gibi gösterir. Alınlık camlı odalar çoğunlukla gün boyu aydınlık alır, bu da sınıf seçimini etkiler.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sabit mi Kalsın, Oynasın mı?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Erişim, bu tercihi belirler. Elin ulaşmadığı yerde her gün perde oynatmak gerçekçi değildir. Orada <u>sabit uygulama</u> işi sadeleştirir. Sık kullanılan, ulaşılabilir bir camda hareketli düzen daha rahat çalışır. Motorlu seçenek yüksek camlar için sorulabilecek bir yoldur. Kordon, küçük çocuklar için dolanma tehlikesi yaratır. Çocuk odasında dokunuşla çalışan ya da kumandalı modeller akla gelir. Sabit düzende perde kapalı konumda kalır; kumaş sınıfı bu yüzden baştan seçilmelidir. Sonradan değiştirmek kolay değildir. Karar verirken günlük alışkanlıklar da tartılır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Şekilli Camlar İçin Kısa Liste"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Üçgen cama plise perde takılır mı?",
-       "answer": "<p>Evet. Perde cam formuna göre özel ölçüyle üretilir.</p>"
-      },
-      {
-       "question": "Trapez ve asimetrik camlarda çalışır mı?",
-       "answer": "<p>Evet. Eğimli kenarlar ölçüye yansıtıldığı için perde cama düzgün oturur.</p>"
-      },
-      {
-       "question": "Yuvarlak ve kemerli camlar için de yapılır mı?",
-       "answer": "<p>Yuvarlak ve kemerli gibi şekilli camlara özel ölçüyle uygulama yapılır.</p>"
-      },
-      {
-       "question": "Yüksekteki camı nasıl açarım?",
-       "answer": "<p>Motorlu ve uzaktan kumandalı seçenek yüksekte duran camlar için uygundur.</p>"
-      },
-      {
-       "question": "Ölçüyü nasıl alırım?",
-       "answer": "<p>Her kenarı ayrı ayrı ölçüp camın çizimine yazın. Ölçü rehberimiz de süreçte size yol gösterir.</p>"
-      }
+      "Alınlık camı: üçgen sistem, sabit ya da hareketli düzen.",
+      "Trapez ve yamuk cam: form baştan netleştirilir.",
+      "Kemerli cam: yuvarlak ya da oval sistem.",
+      "Yüksek cam: sabit uygulama ya da motorlu seçenek."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sizin Camınız Hangi Şekilde?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Pencereniz üç düz kenardan mı oluşuyor? Üçgen sistemi inceleyin.",
+      "Pencereniz yamuk ya da trapez biçiminde mi? Şeklini baştan netleştirin.",
+      "Pencereniz kemerli, eğri hatlı bir yapıda mı? Yuvarlak ya da oval sayfaya bakın.",
+      "Pencereniz günde bir kez bile elinizin ulaşmayacağı yükseklikte mi? Sabit uygulamayı düşünün."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dokuz seçeneği yan yana görmek ve karşılaştırmak için <a href=\"/plise-perde-sistemleri/\">plise perde sistemleri</a> sayfasına bakmak yeterlidir. Tonu gün ışığında denemek için <a href=\"/kumas-numuneleri/\">kumaş numuneleri</a> istenebilir. Üst katın eğimli yüzeylerine ilişkin sorular <a href=\"/egimli-pencere-plise-perde/\">eğimli pencere</a> ile <a href=\"/cati-kati-plise-perde/\">çatı katı</a> sayfalarında da geçer. Eğik hatlı bir cam yapının karakterini taşır. Perde bu karakteri gizlememeli, desteklemelidir. Bu denge, şeklin hangi gruba ait olduğunu doğru okumakla başlar. Böyle camlarda ilk adım biçim, ikinci adım ışık sınıfıdır. Sıra bozulursa yanlış ürün alınır. <em>Yanlış okunan şekil</em> yanlış sayfaya götürür.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Üçgen camlara plise perde yapılır mı?",
+     "answer": "Evet. Plise perde cam biçimine göre ölçüye özel üretilir. Üç düz kenarlı camlar için üçgen sistem düşünülür."
+    },
+    {
+     "question": "Trapez pencere için hangi sistem uygun?",
+     "answer": "Trapez ve yamuk formlar ayrıca değerlendirilir. Biçimin baştan netleştirilmesi en güvenli yoldur; sistem ona göre belirlenir."
+    },
+    {
+     "question": "Yüksekteki üçgen cama sabit mi, hareketli perde mi seçilmeli?",
+     "answer": "Elin ulaşmadığı camda sabit uygulama kolaylık sağlar. Sık kullanılan camlarda hareketli düzen ya da motorlu seçenek tercih edilebilir."
+    },
+    {
+     "question": "Üçgen camda tam karartma ışık sızdırır mı?",
+     "answer": "Tam karartma kumaşta kenarlardan hafif ışık sızabilir. Yüksekteki camda bu çizgi geceleri belirgin görünebilir."
     }
    ]
   },
   "en": {
    "title": "Pleated Blind for Triangular and Trapezoid Window",
    "slug": "pleated-blind-for-triangular-and-trapezoid-window",
-   "summary": "A standard blind does not fit triangular, trapezoid and other shaped windows. A pleated blind is made to measure for the form of the glass.",
+   "summary": "A ready-made rectangular blind does not fit triangular and trapezoid glass. A made-to-measure pleated blind follows the shape of the glass; the number of corners and the slope decide the system.",
    "meta_title": "Pleated Blind for Triangular and Trapezoid Window",
-   "meta_description": "Pleated Blind for Triangular and Trapezoid Window: a blind made to the shape of the glass for triangular, trapezoid and round windows, with measuring tips.",
+   "meta_description": "Pleated Blind for Triangular and Trapezoid Window: choose the system, light level and fixed or moving setup for gable, trapezoid and arched glass.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Why Are Pleated Blinds a Good Fit for Shaped Windows?"
+     "text": "The Empty Corners of Pointed Glass"
     },
     {
      "type": "paragraph",
-     "text": "<p>A triangular, trapezoid or round window adds character to architecture. On this form, a classic blind either leaves the corners exposed or covers the glass entirely.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>It is hard to find a ready-made blind for these windows. Made-to-measure production lets a blind be prepared to the glass's own geometry.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Because a pleated blind is made to measure, it is <strong>prepared to the form of the glass</strong> and sits snugly on it. Installation is done on the window sash without drilling.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Shaped windows in the attic and in the upper part of a wall are often at a height that is hard to reach. That is why easy operation of the blind matters.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Before measuring, decide whether the blind will cover the whole glass or only a part of it; this decision also shapes the choice of fabric and model.</p>"
+     "text": "<p>A pleated blind for triangular and trapezoid windows is a made-to-measure solution cut to the edges of glass that is not rectangular. A ready-made rectangular blind leaves the corners empty on triangular glass or sticks out past them. A pleated blind takes its folds in an order that follows the slanted line. The pointed tip is the first place left open when a blind is not made properly. Glass in a gable wall, the pointed part of an attic and trapezoid surfaces in a gallery void all share the same problem. The blind's job is not only to cut the light. <em>Preserving the line</em> is part of the work. That line is the signature of the facade; if it is broken, the architectural effect is lost.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Fabric and Model for Shaped Windows?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Light Level"
+     "text": "Start by Counting the Corners"
     },
     {
      "type": "paragraph",
-     "text": "<p>Light-filtering fabric filters the light while keeping the shape of the glass readable from outside. Room-darkening or blackout fabric cuts glare on high windows; in light-sensitive spaces such as bedrooms and study rooms, blackout fabric is more suitable.</p>"
+     "text": "<p>Not every different window goes to the same system. For glass with three straight edges, the <a href=\"/en/triangular-pleated-blind/\">triangular pleated blind</a> is suitable. For arched or curved glass, the <a href=\"/en/round-pleated-blind/\">round</a> and <a href=\"/en/oval-pleated-blind/\">oval</a> systems come into play. A plane lying along the roof is a matter for the <a href=\"/en/sloped-pleated-blind/\">sloped pleated blind</a>. Trapezoid and irregular forms are assessed separately. For that reason, <strong>settling the shape first</strong> is the safest route. Three corners point to a triangle, four corners to a trapezoid or a rectangle. On glass with four right-angled corners, the horizontal structure is enough. Counting often settles the first distinction. If the number of corners is unclear, marking the edges on a photo of the glass helps.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>On fixed windows set high, the motorized, remote-controlled option removes the problem of reaching the blind.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Insulation and the Air Layer"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>On large shaped glass, honeycomb-structured fabric creates an air layer and helps with insulation. The result varies, because the structure of each window is different.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Fixed Glass and Opening Sashes"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>On fixed glass, the blind is made to sit on the glass; on an opening sash, it is made to move with the sash. The same fabric continues across all sections of the glass; when ordering, just state which section opens.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Measuring and Installing for Shaped Windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>On shaped glass, the measurement is the most critical step of production. Measure each side separately and write the measurements on a simple sketch of the glass.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>On a triangular window, write down the three sides; on a trapezoid, the bottom, the top and the two sides separately. On a round or arched window, state the diameter and the height. There is also an option to mount between double glazing.</p>"
+     "type": "table",
+     "columns": [
+      "Glass shape",
+      "System to go to",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "Gable with three straight edges",
+       "Triangular system",
+       "A fixed or moving setup is chosen beforehand"
+      ],
+      [
+       "Trapezoid or irregular glass",
+       "Shape assessed separately",
+       "The form must be settled first"
+      ],
+      [
+       "Arched, curved glass",
+       "Round or oval system",
+       "The outline must match the system definition"
+      ],
+      [
+       "Plane lying along the roof",
+       "Sloped system",
+       "Should not be confused with triangular glass"
+      ]
+     ],
+     "caption": "System guidance by glass shape"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Frequently Asked Questions"
+     "text": "High Glass, Views From Neighboring Roofs"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>These windows sit far from the floor. A person looking from the street mostly cannot reach them with their eyes. So privacy concerns arise more from the upper floors of an adjoining building. Sheer scatters daylight and keeps the view open. A semi-transparent texture filters the sun and softens the look from outside. <strong>Blackout fabric</strong> works well at night; a faint glow may filter through the gaps. High up, this thin line shows more at night. A lamp lit inside also makes the glass look like a lantern. Rooms with gable glass often get light all day, which affects the choice of level.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fixed or Moving?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Access decides this choice. Where a hand cannot reach, moving the blind every day is not realistic. There a <u>fixed installation</u> simplifies the job. On glass that is used often and within reach, a moving setup works more comfortably. A motorized option is a route to ask about for high glass. A cord creates an entanglement hazard for small children. In a child's room, touch-operated or remote models come to mind. In a fixed setup the blind stays in the closed position, so the fabric level has to be chosen at the start. Changing it later is not easy. Daily habits also weigh in when you decide.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "A Short List for Shaped Glass"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Can a pleated blind be fitted to a triangular window?",
-       "answer": "<p>Yes. The blind is made with a custom measurement to the form of the glass.</p>"
-      },
-      {
-       "question": "Does it work on trapezoid and asymmetrical windows?",
-       "answer": "<p>Yes. Because the sloped sides are reflected in the measurement, the blind sits properly on the glass.</p>"
-      },
-      {
-       "question": "Is it made for round and arched windows too?",
-       "answer": "<p>Custom-measured solutions are made for shaped windows such as round and arched ones.</p>"
-      },
-      {
-       "question": "How do I open a window set high?",
-       "answer": "<p>The motorized, remote-controlled option suits windows set high.</p>"
-      },
-      {
-       "question": "How do I measure?",
-       "answer": "<p>Measure each side separately and write it on a sketch of the glass. Our measuring guide will also lead you through the process.</p>"
-      }
+      "Gable glass: triangular system, fixed or moving setup.",
+      "Trapezoid and irregular glass: the form is settled first.",
+      "Arched glass: round or oval system.",
+      "High glass: fixed installation or a motorized option."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What Shape Is Your Window?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Does your window consist of three straight edges? Look at the triangular system.",
+      "Is your window an irregular or trapezoid shape? Settle its shape first.",
+      "Is your window arched, in a curved structure? Look at the round or oval page.",
+      "Is your window at a height your hand will not reach even once a day? Consider a fixed installation."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>To see and compare the nine options side by side, it is enough to look at the <a href=\"/en/systems/\">pleated blind systems</a> page. To test the tone in daylight, you can ask for <a href=\"/en/fabric-samples/\">fabric samples</a>. Questions about the sloped surfaces of an upper floor also come up on the <a href=\"/en/pleated-blind-for-sloped-window/\">sloped window</a> and <a href=\"/en/pleated-blind-for-attic/\">attic</a> pages. Glass with a slanted line carries the character of the building. The blind should support that character, not hide it. This balance starts with reading correctly which group the shape belongs to. With such glass, the first step is the shape and the second the light level. If the order is broken, the wrong product is bought. <em>A shape misread</em> leads to the wrong page.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Can pleated blinds be made for triangular windows?",
+     "answer": "Yes. A pleated blind is made to measure for the shape of the glass. The triangular system is considered for glass with three straight edges."
+    },
+    {
+     "question": "Which system suits a trapezoid window?",
+     "answer": "Trapezoid and irregular forms are assessed separately. Settling the shape first is the safest route; the system is determined accordingly."
+    },
+    {
+     "question": "Should I choose a fixed or a moving blind for high triangular glass?",
+     "answer": "On glass your hand cannot reach, a fixed installation adds convenience. On glass used often, a moving setup or a motorized option can be preferred."
+    },
+    {
+     "question": "Does blackout let light leak on triangular glass?",
+     "answer": "On blackout fabric a faint light can leak along the edges. On high glass, this line can look pronounced at night."
     }
    ]
   },
   "de": {
    "title": "Plissee für Dreieck- und Trapezfenster",
    "slug": "plissee-fuer-dreieck-und-trapezfenster",
-   "summary": "Dreiecks-, Trapez- und andere Sonderfenster passen nicht zu Standardvorhängen. Das Plissee wird nach der Form des Fensters maßgefertigt.",
-   "meta_title": "Plissee für Dreieck- und Trapezfenster | Nach Form",
-   "meta_description": "Plissee für Dreieck- und Trapezfenster: Plissee nach der Form des Fensters für Dreiecks-, Trapez-, runde und schräge Fenster: Tipps zum Aufmaß.",
+   "summary": "Auf dreieckige und trapezförmige Fenster passt kein fertiges Rechteckplissee. Das Plissee nach Maß folgt der Glasform; Eckenzahl und Neigung bestimmen, welches System infrage kommt.",
+   "meta_title": "Plissee für Dreieck- und Trapezfenster: Formglas",
+   "meta_description": "Plissee für Dreieck- und Trapezfenster: Giebel-, Trapez- und Bogenfenster: passendes System, Lichtklasse, feste oder bewegliche Ausführung im Überblick.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Warum ist ein Plissee an Sonderfenstern geeignet?"
+     "text": "Leere Ecken am spitzen Glas"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein dreieckiges, trapezförmiges oder rundes Fenster verleiht der Architektur Charakter. Ein klassischer Vorhang lässt bei dieser Form entweder die Ecken frei oder verdeckt das Fenster ganz.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Für solche Fenster ist ein Fertigplissee schwer zu finden. Die Maßanfertigung erlaubt es, das Plissee nach der Geometrie des Fensters zu fertigen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Da das Plissee nach Maß gefertigt wird, ist es <strong>nach der Form des Fensters gefertigt</strong> und sitzt passgenau am Glas. Die Montage erfolgt ohne Bohren am Fensterflügel.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sonderfenster im Spitzboden und im oberen Wandbereich liegen oft in einer Höhe, die schwer zu erreichen ist. Deshalb ist es wichtig, dass sich das Plissee leicht bedienen lässt.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Entscheiden Sie vor dem Aufmaß, ob das Plissee das ganze Fenster oder nur einen Teil bedecken soll; diese Entscheidung bestimmt auch die Wahl von Gewebe und Modell.</p>"
+     "text": "<p>Das Plissee für Dreieck- und Trapezfenster ist eine Maßanfertigung, die für nicht rechteckige Scheiben entlang der Kanten zugeschnitten wird. Ein fertiges Rechteckplissee lässt an einem Dreiecksfenster die Ecken leer oder ragt über sie hinaus. Beim Plissee ordnen sich die Falten dagegen so an, dass sie der schrägen Linie folgen. Die spitze Ecke ist die erste Stelle, die offen bleibt, wenn nicht sauber gefertigt wird. Ein Fenster in der Giebelwand, der spitze Teil eines Dachbodens oder eine trapezförmige Fläche im Galerieraum haben dasselbe Problem. Der Vorhang soll nicht nur das Licht abhalten. <em>Die Linie zu bewahren</em> gehört ebenfalls zur Aufgabe. Diese Linie ist das Merkmal der Fassade; geht sie verloren, verschwindet die architektonische Wirkung.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches Gewebe und welches Modell für Sonderfenster?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Lichtgrad"
+     "text": "Beginnen Sie mit dem Zählen der Ecken"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Tageslichtgewebe filtert das Licht und lässt die Form des Fensters von außen erkennbar. Ein Gewebe mit Verdunkelung (Dimout) oder ein Blackout-Gewebe hält an hohen Fenstern die Blendung ab; in lichtempfindlichen Räumen wie Schlaf- und Arbeitszimmer ist ein Blackout-Gewebe besser geeignet.</p>"
+     "text": "<p>Nicht jedes ungewöhnliche Fenster führt zum selben System. Für ein Fenster mit drei geraden Kanten passt das <a href=\"/de/dreiecksplissee/\">Dreiecksplissee</a>. Bei Bogenfenstern oder Fenstern mit geschwungener Linie kommen das <a href=\"/de/rundplissee/\">Rundplissee</a> und das <a href=\"/de/ovalplissee/\">Ovalplissee</a> ins Spiel. Eine Fläche, die in das Dach hineinragt, ist ein Fall für das <a href=\"/de/schraegplissee/\">Schrägplissee</a>. Trapez- und Parallelogrammformen werden gesondert beurteilt. Der sicherste Weg ist deshalb, <strong>die Form von Anfang an zu klären</strong>. Drei Ecken weisen auf ein Dreieck, vier auf ein Trapez oder ein Rechteck. Bei einem Fenster mit vier rechten Winkeln genügt der horizontale Aufbau. Das Zählen entscheidet meist schon die erste Unterscheidung. Ist die Eckenzahl unklar, hilft es, die Kanten auf einem Foto des Fensters zu markieren.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>An hoch sitzenden, fest eingebauten Fenstern beseitigt die motorisierte Variante mit Fernbedienung das Problem, das Plissee zu erreichen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Dämmung und Luftschicht"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Wabenstoff bildet an einem großen Sonderfenster eine Luftschicht und unterstützt die Dämmung. Da jedes Fenster anders aufgebaut ist, fällt das Ergebnis unterschiedlich aus.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Festverglasung und zu öffnender Flügel"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>An einem festen Fenster wird das Plissee so gefertigt, dass es am Glas sitzt, an einem zu öffnenden Flügel so, dass es sich mit dem Flügel bewegt. Dasselbe Gewebe setzt sich über alle Fensterteile fort; bei der Bestellung genügt es anzugeben, welcher Teil sich öffnet.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Aufmaß und Montage für Sonderfenster"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bei einem Sonderfenster ist das Aufmaß der wichtigste Schritt der Fertigung. Messen Sie jede Kante einzeln und tragen Sie die Maße in eine einfache Skizze des Fensters ein.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Geben Sie bei einem dreieckigen Fenster die drei Kanten an, bei einem Trapez die untere, die obere und die beiden seitlichen Kanten einzeln. Bei einem runden oder bogenförmigen Fenster nennen Sie Durchmesser und Höhe. Auch die Montage zwischen den Scheiben ist möglich.</p>"
+     "type": "table",
+     "columns": [
+      "Glasform",
+      "Passendes System",
+      "Worauf Sie achten sollten"
+     ],
+     "rows": [
+      [
+       "Giebelfenster mit drei geraden Kanten",
+       "Dreiecksystem",
+       "Feste oder bewegliche Ausführung vorab festlegen"
+      ],
+      [
+       "Trapez- oder Parallelogrammfenster",
+       "Form wird gesondert beurteilt",
+       "Die Form muss von Anfang an geklärt sein"
+      ],
+      [
+       "Bogenfenster mit geschwungener Linie",
+       "Rund- oder Ovalsystem",
+       "Die Linie muss zur Systembeschreibung passen"
+      ],
+      [
+       "In das Dach geneigte Fläche",
+       "Schrägsystem",
+       "Nicht mit einem Dreiecksfenster verwechseln"
+      ]
+     ],
+     "caption": "Systemzuordnung nach Glasform"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Häufige Fragen"
+     "text": "Fenster in der Höhe, Blicke von den Nachbardächern"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Diese Fenster liegen weit vom Boden entfernt. Der Blick von der Straße erreicht sie meist nicht. Die Sorge um den Sichtschutz entsteht daher eher von den oberen Stockwerken eines angrenzenden Gebäudes aus. Ein transparenter Stoff streut das Tageslicht und hält die Sicht offen. Ein halbtransparenter Stoff filtert die Sonne und mildert den Einblick von außen. Ein <strong>verdunkelnder Stoff</strong> macht die Nacht wirksam; durch die Ränder kann ein schwacher Lichtschein dringen. In der Höhe fällt diese feine Linie nachts deutlich auf. Auch eine brennende Lampe im Raum lässt das Fenster wie eine Laterne wirken. Räume mit Giebelfenstern bekommen meist den ganzen Tag Licht, was die Wahl der Klasse beeinflusst.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fest oder beweglich?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Erreichbarkeit entscheidet hier. Wo die Hand nicht hinreicht, ist es unrealistisch, den Vorhang jeden Tag zu bewegen. Dort vereinfacht eine <u>feste Ausführung</u> die Sache. An einem häufig genutzten, erreichbaren Fenster arbeitet eine bewegliche Ausführung bequemer. Für hoch liegende Fenster können Sie nach der motorisierten Variante fragen. Eine Schnur birgt für kleine Kinder die Gefahr, sich darin zu verfangen. In Kinderzimmern kommen Modelle in Betracht, die per Berührung oder Fernbedienung arbeiten. Bei der festen Ausführung bleibt das Plissee in geschlossener Stellung, die Stoffklasse sollte deshalb von Anfang an feststehen. Ein späterer Wechsel ist nicht einfach. Bei der Entscheidung zählen auch die täglichen Gewohnheiten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Kurzliste für Formfenster"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Lässt sich ein Plissee an einem dreieckigen Fenster anbringen?",
-       "answer": "<p>Ja. Das Plissee wird nach der Form des Fensters nach Sondermaß gefertigt.</p>"
-      },
-      {
-       "question": "Funktioniert es auch an Trapez- und asymmetrischen Fenstern?",
-       "answer": "<p>Ja. Da die schrägen Kanten im Maß berücksichtigt werden, sitzt das Plissee passgenau am Glas.</p>"
-      },
-      {
-       "question": "Ist es auch für runde und bogenförmige Fenster möglich?",
-       "answer": "<p>Für Sonderformen wie runde und bogenförmige Fenster wird nach Sondermaß gefertigt.</p>"
-      },
-      {
-       "question": "Wie öffne ich ein hoch gelegenes Fenster?",
-       "answer": "<p>Die motorisierte Variante mit Fernbedienung eignet sich für hoch sitzende Fenster.</p>"
-      },
-      {
-       "question": "Wie nehme ich das Maß?",
-       "answer": "<p>Messen Sie jede Kante einzeln und tragen Sie die Maße in die Skizze des Fensters ein. Auch unsere Anleitung zum Aufmaß führt Sie durch den Vorgang.</p>"
-      }
+      "Giebelfenster: Dreiecksystem, feste oder bewegliche Ausführung.",
+      "Trapez- und Parallelogrammfenster: Die Form wird von Anfang an geklärt.",
+      "Bogenfenster: Rund- oder Ovalsystem.",
+      "Hohes Fenster: feste Ausführung oder motorisierte Variante."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welche Form hat Ihr Fenster?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Besteht Ihr Fenster aus drei geraden Kanten? Dann sehen Sie sich das Dreiecksystem an.",
+      "Hat Ihr Fenster eine Trapez- oder Parallelogrammform? Dann klären Sie die Form von Anfang an.",
+      "Ist Ihr Fenster ein Bogenfenster mit geschwungener Linie? Dann lesen Sie die Seite zu Rund- oder Ovalplissees.",
+      "Liegt Ihr Fenster in einer Höhe, die Sie nicht einmal am Tag mit der Hand erreichen? Dann denken Sie an die feste Ausführung."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Um alle neun Systeme nebeneinander zu sehen und zu vergleichen, genügt ein Blick auf die Seite <a href=\"/de/plissees-systeme/\">Plissee-Systeme</a>. Um den Farbton im Tageslicht zu prüfen, können Sie <a href=\"/de/stoffmuster/\">Stoffmuster</a> anfordern. Fragen zu den geneigten Flächen des Obergeschosses werden auch bei den Seiten <a href=\"/de/plissee-fuer-schraegfenster/\">Schrägfenster</a> und <a href=\"/de/plissee-fuer-dachgeschoss/\">Dachgeschoss</a> behandelt. Ein Fenster mit schräger Linie trägt den Charakter des Gebäudes. Der Vorhang sollte diesen Charakter nicht verstecken, sondern unterstützen. Dieses Gleichgewicht beginnt damit, die Gruppe der Form richtig zu erkennen. Bei solchen Fenstern ist die Form der erste Schritt, die Lichtklasse der zweite. Wird die Reihenfolge vertauscht, kauft man das falsche Produkt. <em>Eine falsch gelesene Form</em> führt auf die falsche Seite.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kann man für dreieckige Fenster ein Plissee anfertigen lassen?",
+     "answer": "Ja. Das Plissee wird nach Maß passend zur Glasform gefertigt. Für Fenster mit drei geraden Kanten kommt das Dreiecksystem in Betracht."
+    },
+    {
+     "question": "Welches System passt zu einem Trapezfenster?",
+     "answer": "Trapez- und Parallelogrammformen werden gesondert beurteilt. Am sichersten ist es, die Form von Anfang an zu klären; das System richtet sich danach."
+    },
+    {
+     "question": "Sollte ich für ein hoch liegendes Dreiecksfenster ein festes oder ein bewegliches Plissee wählen?",
+     "answer": "Bei einem Fenster, das die Hand nicht erreicht, ist die feste Ausführung praktisch. Bei häufig genutzten Fenstern kann man die bewegliche Ausführung oder eine motorisierte Variante wählen."
+    },
+    {
+     "question": "Lässt ein verdunkelndes Plissee am Dreiecksfenster Licht durch?",
+     "answer": "Bei verdunkelndem Stoff kann an den Rändern ein schwacher Lichtschein durchdringen. An einem hohen Fenster kann diese Linie nachts deutlich sichtbar sein."
     }
    ]
   },
   "fr": {
    "title": "Store plissé pour fenêtre triangulaire et trapèze",
    "slug": "store-plisse-pour-fenetre-triangulaire-et-trapeze",
-   "summary": "Un store standard ne convient pas aux vitres triangulaires, trapézoïdales et autres vitres de forme. Le store plissé se fabrique d’après la forme de la vitre.",
+   "summary": "Un store rectangulaire tout fait ne convient pas aux vitres triangulaires et trapézoïdales. Le store plissé sur mesure suit la forme de la vitre ; le nombre de coins et l’inclinaison déterminent le système.",
    "meta_title": "Store plissé pour fenêtre triangulaire et trapèze",
-   "meta_description": "Store plissé pour fenêtre triangulaire et trapèze : store plissé fabriqué selon la forme de la vitre pour fenêtres triangulaires, trapézoïdales.",
+   "meta_description": "Store plissé pour fenêtre triangulaire et trapèze : choisir le système, la classe de lumière et le mode fixe ou mobile sur pignons et vitres obliques.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Pourquoi le store plissé convient-il aux vitres de forme ?"
+     "text": "Les coins vides d’une vitre à pointe"
     },
     {
      "type": "paragraph",
-     "text": "<p>Une vitre triangulaire, trapézoïdale ou ronde donne du caractère à l’architecture. Dans cette forme, un rideau classique laisse les angles à découvert ou recouvre entièrement la vitre.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Trouver un store aux dimensions standard pour ces vitres est difficile. La fabrication sur mesure permet de préparer le store selon la géométrie propre de la vitre.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Fabriqué sur mesure, le store plissé est <strong>préparé selon la forme de la vitre</strong> et épouse celle-ci. La pose se fait sur l’ouvrant, sans perçage.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Les vitres de forme sous les combles et en haut des murs sont souvent à une hauteur difficile à atteindre. Un fonctionnement facile du store est donc important.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Avant de prendre la mesure, décidez si le store doit couvrir toute la vitre ou une partie seulement : cette décision détermine aussi le choix du tissu et du modèle.</p>"
+     "text": "<p>Le store plissé pour fenêtre triangulaire et trapèze est une solution sur mesure, coupée selon les bords, pour les vitres qui ne sont pas rectangulaires. Un store rectangulaire tout fait laisse les coins vides sur une vitre triangulaire, ou dépasse. Le plissé, lui, range ses plis selon une disposition qui suit la ligne oblique. La pointe est le premier endroit qui reste ouvert quand la fabrication n’est pas soignée. La vitre d’un mur pignon, la partie pointue sous les combles, la surface trapézoïdale du vide de la galerie rencontrent le même problème. Le rôle du store n’est pas seulement de couper la clarté. <em>Préserver la ligne</em> fait aussi partie du travail. Cette ligne est la signature de la façade ; si elle est abîmée, l’effet architectural se perd.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Quel tissu et quel modèle pour une vitre de forme ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Niveau de lumière"
+     "text": "Commencez par compter les coins"
     },
     {
      "type": "paragraph",
-     "text": "<p>Un tissu tamisant filtre la lumière et laisse la forme de la vitre lisible de l’extérieur. Un tissu semi-occultant ou blackout coupe l’éblouissement sur les vitres hautes. Dans les pièces sensibles à la lumière, comme la chambre et le bureau, le blackout est plus adapté.</p>"
+     "text": "<p>Chaque vitre différente ne relève pas du même système. Pour une vitre à trois bords droits, le <a href=\"/fr/store-plisse-triangulaire/\">store plissé triangulaire</a> convient. Pour les vitres cintrées ou aux lignes courbes, les systèmes <a href=\"/fr/store-plisse-rond/\">rond</a> et <a href=\"/fr/store-plisse-ovale/\">ovale</a> entrent en jeu. Le plan couché sur le toit relève du <a href=\"/fr/store-plisse-incline/\">store plissé incliné</a>. Les formes de trapèze et de quadrilatère irrégulier sont évaluées à part. C’est pourquoi <strong>préciser la forme dès le départ</strong> est la voie la plus sûre. Trois coins indiquent un triangle, quatre un trapèze ou un rectangle. Sur une vitre à quatre coins à angle droit, la structure horizontale suffit. Le décompte règle le plus souvent la première distinction. Si le nombre de coins est incertain, marquer les bords sur la photo de la vitre aide.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>Sur les vitres fixes placées en hauteur, l’option motorisée et télécommandée supprime le problème d’atteindre le store.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Isolation et couche d’air"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le tissu à structure nid d’abeille crée une couche d’air sur une grande vitre de forme et contribue à l’isolation. Le résultat varie, la construction de chaque vitre étant différente.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Vantail fixe et ouvrant"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sur une vitre fixe, le store est fabriqué pour épouser la vitre, sur un ouvrant, pour suivre son mouvement. Le même tissu se poursuit sur toutes les parties de la vitre : il suffit d’indiquer à la commande quelle partie s’ouvre.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Mesure et pose pour les vitres de forme"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sur une vitre de forme, la mesure est l’étape la plus critique de la fabrication. Mesurez chaque côté séparément et reportez les dimensions sur un croquis simple de la vitre.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Pour une vitre triangulaire, notez les trois côtés, pour un trapèze, les bords bas, haut et les deux côtés. Pour une vitre ronde ou cintrée, indiquez le diamètre et la hauteur. L’option de montage entre double vitrage existe aussi.</p>"
+     "type": "table",
+     "columns": [
+      "Forme de la vitre",
+      "Système à retenir",
+      "Point d’attention"
+     ],
+     "rows": [
+      [
+       "Pignon à trois bords droits",
+       "Système triangulaire",
+       "Le mode fixe ou mobile se choisit d’avance"
+      ],
+      [
+       "Vitre trapézoïdale ou en quadrilatère irrégulier",
+       "Forme évaluée à part",
+       "La forme doit être précisée dès le départ"
+      ],
+      [
+       "Vitre cintrée, à lignes courbes",
+       "Système rond ou ovale",
+       "Le tracé doit correspondre à la définition du système"
+      ],
+      [
+       "Plan couché sur le toit",
+       "Système incliné",
+       "Ne pas le confondre avec la vitre triangulaire"
+      ]
+     ],
+     "caption": "Orientation du système selon la forme de la vitre"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Questions fréquentes"
+     "text": "Vitre en hauteur, regard depuis les toits voisins"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Ces vitres se tiennent loin du sol. Le regard venu de la rue n’y arrive le plus souvent pas. Le souci d’intimité naît donc plutôt des étages supérieurs du bâtiment voisin. Le transparent diffuse la lumière du jour et garde la vue ouverte. Une texture semi-transparente filtre le soleil et adoucit l’aspect depuis l’extérieur. Le <strong>tissu occultant</strong> rend la nuit efficace ; une légère clarté peut filtrer par les jours. En hauteur, ce fin trait se voit nettement la nuit. La lampe allumée à l’intérieur fait aussi ressembler la vitre à une lanterne. Les pièces à vitre de pignon reçoivent le plus souvent la clarté toute la journée, ce qui influe sur le choix de la classe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fixe ou mobile ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’accès détermine ce choix. Là où la main n’atteint pas, déplacer le store chaque jour n’est pas réaliste. Une <u>pose fixe</u> y simplifie les choses. Sur une vitre accessible, souvent utilisée, une disposition mobile fonctionne plus aisément. L’option motorisée est une voie à demander pour les vitres hautes. Le cordon crée un risque d’enroulement pour les jeunes enfants. Dans une chambre d’enfant, on pense aux modèles qui fonctionnent au toucher ou à la télécommande. Dans une disposition fixe, le store reste en position fermée ; la classe de tissu doit donc être choisie dès le départ. Le changer ensuite n’est pas facile. Les habitudes quotidiennes se pèsent aussi au moment de décider.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Courte liste pour les vitres aux formes particulières"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Peut-on poser un store plissé sur une vitre triangulaire ?",
-       "answer": "<p>Oui. Le store est fabriqué sur mesure d’après la forme de la vitre.</p>"
-      },
-      {
-       "question": "Convient-il aux vitres trapézoïdales et asymétriques ?",
-       "answer": "<p>Oui. Les côtés inclinés étant reportés dans la mesure, le store épouse bien la vitre.</p>"
-      },
-      {
-       "question": "Fait-on aussi des stores pour vitres rondes et cintrées ?",
-       "answer": "<p>Pour les vitres de forme, comme les vitres rondes et cintrées, la fabrication se fait sur mesure.</p>"
-      },
-      {
-       "question": "Comment ouvrir une vitre en hauteur ?",
-       "answer": "<p>L’option motorisée et télécommandée convient aux vitres placées en hauteur.</p>"
-      },
-      {
-       "question": "Comment prendre la mesure ?",
-       "answer": "<p>Mesurez chaque côté séparément et reportez les dimensions sur un croquis de la vitre. Notre guide de mesure vous accompagne aussi dans la démarche.</p>"
-      }
+      "Vitre de pignon : système triangulaire, disposition fixe ou mobile.",
+      "Vitre en trapèze ou quadrilatère irrégulier : la forme est précisée dès le départ.",
+      "Vitre cintrée : système rond ou ovale.",
+      "Vitre en hauteur : pose fixe ou option motorisée."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "De quelle forme est votre vitre ?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Votre fenêtre est-elle formée de trois bords droits ? Examinez le système triangulaire.",
+      "Votre fenêtre a-t-elle la forme d’un quadrilatère irrégulier ou d’un trapèze ? Précisez sa forme dès le départ.",
+      "Votre fenêtre est-elle une structure cintrée, à lignes courbes ? Voyez la page ronde ou ovale.",
+      "Votre fenêtre est-elle à une hauteur que la main n’atteindra pas, même une fois par jour ? Pensez à la pose fixe."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour voir les neuf options côte à côte et les comparer, il suffit de consulter la page <a href=\"/fr/plisses-systemes/\">systèmes de stores plissés</a>. Pour essayer la teinte à la lumière du jour, on peut demander des <a href=\"/fr/echantillons-de-tissu/\">échantillons de tissu</a>. Les questions sur les surfaces inclinées de l’étage se retrouvent aussi sur les pages <a href=\"/fr/store-plisse-pour-fenetre-inclinee/\">fenêtre inclinée</a> et <a href=\"/fr/store-plisse-pour-combles/\">grenier aménagé</a>. Une vitre à ligne oblique porte le caractère du bâtiment. Le store ne doit pas le cacher, il doit le soutenir. Cet équilibre commence par la bonne lecture du groupe auquel appartient la forme. Pour de telles vitres, la première étape est la forme, la deuxième la classe de lumière. Si l’ordre est rompu, on achète le mauvais produit. <em>Une forme mal lue</em> conduit à la mauvaise page.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Peut-on faire un store plissé pour les vitres triangulaires ?",
+     "answer": "Oui. Le store plissé est fabriqué sur mesure selon la forme de la vitre. Pour les vitres à trois bords droits, on pense au système triangulaire."
+    },
+    {
+     "question": "Quel système convient à une fenêtre trapézoïdale ?",
+     "answer": "Les formes de trapèze et de quadrilatère irrégulier sont évaluées à part. Préciser la forme dès le départ est la voie la plus sûre ; le système se détermine en conséquence."
+    },
+    {
+     "question": "Faut-il un store fixe ou mobile pour une vitre triangulaire en hauteur ?",
+     "answer": "Sur une vitre hors de portée, la pose fixe apporte de la commodité. Sur les vitres souvent utilisées, une disposition mobile ou l’option motorisée peut être préférée."
+    },
+    {
+     "question": "L’occultant laisse-t-il filtrer la lumière sur une vitre triangulaire ?",
+     "answer": "Avec un tissu occultant, un peu de lumière peut filtrer par les bords. Sur une vitre en hauteur, ce trait peut se voir nettement la nuit."
     }
    ]
   },
   "nl": {
    "title": "Plisségordijn voor Driehoek- en Trapeziumraam",
    "slug": "plissegordijn-voor-driehoek-en-trapeziumraam",
-   "summary": "Een standaardgordijn past niet op driehoekige, trapeziumvormige en andere gevormde ramen. Een plisségordijn wordt op maat naar de vorm van het raam gemaakt.",
-   "meta_title": "Plisségordijn voor Driehoek- en Trapeziumraam | Op maat",
-   "meta_description": "Plisségordijn voor Driehoek- en Trapeziumraam: plisségordijn naar de vorm van driehoekige, trapeziumvormige, ronde en schuine ramen, met maatadvies.",
+   "summary": "Een standaard rechthoekig gordijn past niet bij driehoekige en trapeziumvormige ramen. Een plisségordijn op maat volgt de vorm van het glas; het aantal hoeken en de helling bepalen het systeem.",
+   "meta_title": "Plisségordijn voor Driehoek- en Trapeziumraam | Vorm",
+   "meta_description": "Plisségordijn voor Driehoek- en Trapeziumraam: gids voor ramen in een gevelspits, trapezium of boog, met keuze van systeem en lichtklasse op maat.",
    "blocks": [
     {
      "type": "heading",
      "level": 2,
-     "text": "Waarom is een plisségordijn geschikt voor gevormde ramen?"
+     "text": "De lege hoeken van het spitse raam"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een driehoekig, trapeziumvormig of rond raam geeft de architectuur karakter. Een klassiek gordijn laat bij zo'n vorm de hoeken bloot of bedekt het raam helemaal.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Voor deze ramen is een kant-en-klaar gordijn moeilijk te vinden. Productie op maat zorgt dat het gordijn naar de eigen geometrie van het raam wordt gemaakt.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Omdat een plisségordijn op maat wordt gemaakt, wordt het <strong>naar de vorm van het raam gemaakt</strong> en sluit het op het glas aan. De montage gebeurt zonder boren op de raamvleugel.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Gevormde ramen op zolder en hoog in de wand zitten vaak op een hoogte waar het lastig reiken is. Daarom is het belangrijk dat het gordijn gemakkelijk te bedienen is.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Beslis vóór het opmeten of het gordijn het hele raam of maar een deel ervan moet bedekken; dat bepaalt ook de keuze van stof en model.</p>"
+     "text": "<p>Een plisségordijn voor een driehoekig of trapeziumvormig raam is een oplossing op maat die voor ramen die niet rechthoekig zijn naar hun zijden wordt gesneden. Een standaard rechthoekig gordijn laat bij een driehoekig raam de hoeken leeg of steekt erbuiten uit. De plooien van een plisségordijn volgen daarentegen de schuine lijn. De scherpe punt is de eerste plek die openblijft als er niet goed wordt geproduceerd. Een raam in de gevelspits, het spitse deel van de nok en een trapeziumvormig vlak in een galerijruimte hebben hetzelfde probleem. De taak van het gordijn is niet alleen het licht tegenhouden. <em>De lijn behouden</em> hoort er ook bij. Die lijn is de handtekening van de gevel; wordt ze verstoord, dan gaat het architectonische effect verloren.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke stof en welk model voor een gevormd raam?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Lichtniveau"
+     "text": "Begin met het tellen van de hoeken"
     },
     {
      "type": "paragraph",
-     "text": "<p>Lichtfilterende stof filtert het licht en laat de vorm van het raam van buiten zichtbaar. Verduisterende stof (dimout) of blackout-stof houdt bij hoge ramen de schittering tegen; in lichtgevoelige ruimtes zoals een slaapkamer of werkkamer is blackout-stof geschikter.</p>"
+     "text": "<p>Niet elk afwijkend raam hoort bij hetzelfde systeem. Voor een raam met drie rechte zijden past het <a href=\"/nl/driehoekplissegordijn/\">driehoekige plisségordijn</a>. Bij ramen met een boog of een kromme lijn komen het <a href=\"/nl/rondplissegordijn/\">ronde</a> en het <a href=\"/nl/ovaalplissegordijn/\">ovale</a> systeem in beeld. Een vlak dat tegen het dak ligt, is een kwestie voor het <a href=\"/nl/schuinplissegordijn/\">schuine plisségordijn</a>. Trapezium- en parallelvormen worden apart beoordeeld. Daarom is <strong>de vorm vooraf duidelijk maken</strong> de veiligste weg. Drie hoeken wijzen op een driehoek, vier op een trapezium of een rechthoek. Bij een raam met vier rechte hoeken volstaat de horizontale opbouw. Het tellen lost het eerste onderscheid meestal op. Is het aantal hoeken onduidelijk, dan helpt het de zijden op een foto van het raam te markeren.</p>"
     },
     {
-     "type": "paragraph",
-     "text": "<p>Bij vaste ramen die hoog zitten, maakt de gemotoriseerde uitvoering met afstandsbediening het reiken naar het gordijn overbodig.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Isolatie en luchtlaag"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Honingraatstof vormt bij een groot gevormd raam een luchtlaag en helpt bij de isolatie. Omdat de opbouw van elk raam anders is, verschilt het resultaat.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Vast raam en openende vleugel"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bij een vast raam wordt het gordijn zo gemaakt dat het op het glas aansluit, bij een openende vleugel zo dat het met de vleugel meebeweegt. Dezelfde stof loopt door over alle ruitdelen; bij de bestelling hoeft u alleen aan te geven welk deel opent.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Maat en montage voor gevormde ramen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bij een gevormd raam is het opmeten de meest kritieke stap van de productie. Meet elke zijde apart op en schrijf de maten op een eenvoudige tekening van het raam.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Noteer bij een driehoekig raam de drie zijden, bij een trapezium de onderzijde, de bovenzijde en de twee zijkanten apart. Geef bij een rond of gewelfd raam de diameter en de hoogte aan. Er is ook een montageoptie tussen dubbel glas.</p>"
+     "type": "table",
+     "columns": [
+      "Vorm van het raam",
+      "Systeem waarnaar u wordt verwezen",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Gevelspits met drie rechte zijden",
+       "Driehoekig systeem",
+       "Vaste of bewegende opstelling wordt vooraf gekozen"
+      ],
+      [
+       "Trapezium- of parallelraam",
+       "De vorm wordt apart beoordeeld",
+       "De vorm moet vooraf duidelijk zijn"
+      ],
+      [
+       "Raam met een boog of kromme lijn",
+       "Rond of ovaal systeem",
+       "De lijn moet overeenkomen met de beschrijving van het systeem"
+      ],
+      [
+       "Vlak dat tegen het dak ligt",
+       "Schuin systeem",
+       "Niet verwarren met een driehoekig raam"
+      ]
+     ],
+     "caption": "Doorverwijzing naar een systeem naar de vorm van het raam"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Veelgestelde vragen"
+     "text": "Hooggelegen glas, blikken van aangrenzende daken"
     },
     {
-     "type": "faq",
+     "type": "paragraph",
+     "text": "<p>Deze ramen zitten ver van de vloer. De blik van de straat komt er meestal niet bij. De zorg om privacy komt daarom vooral van de bovenverdiepingen van het aangrenzende gebouw. Transparant verspreidt het daglicht en houdt het zicht open. Halfdoorlatende structuur filtert de zon en verzacht de blik van buiten. <strong>Volledig verduisterende stof</strong> maakt de nacht effectief; langs de randen kan een zwak licht doorkomen. Hoog op de wand valt die dunne lijn 's nachts duidelijk op. Ook de lamp binnen laat het raam als een lantaarn zien. Kamers met een gevelraam krijgen meestal de hele dag licht, en dat beïnvloedt de klassekeuze.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vast laten of laten bewegen?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De bereikbaarheid bepaalt die keuze. Waar de hand niet bij kan, is het niet realistisch het gordijn elke dag te bewegen. Daar vereenvoudigt een <u>vaste toepassing</u> het werk. Bij een vaak gebruikt, bereikbaar raam werkt een bewegende opstelling gemakkelijker. De gemotoriseerde optie is een weg die voor hoge ramen kan worden nagevraagd. Een koord vormt voor kleine kinderen een gevaar van verstrikking. In de kinderkamer komen modellen in beeld die u aanraakt of met een afstandsbediening bedient. Bij een vaste opstelling blijft het gordijn in de gesloten stand; de stofklasse moet daarom vooraf worden gekozen. Achteraf wijzigen is niet eenvoudig. Bij de beslissing wegen ook de dagelijkse gewoonten mee.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Korte lijst voor ramen met een vorm"
+    },
+    {
+     "type": "list",
+     "ordered": false,
      "items": [
-      {
-       "question": "Kan een plisségordijn op een driehoekig raam?",
-       "answer": "<p>Ja. Het gordijn wordt op maat naar de vorm van het raam gemaakt.</p>"
-      },
-      {
-       "question": "Werkt het ook bij trapeziumvormige en asymmetrische ramen?",
-       "answer": "<p>Ja. De schuine zijden worden in de maat verwerkt, zodat het gordijn netjes op het raam aansluit.</p>"
-      },
-      {
-       "question": "Is het ook voor ronde en gewelfde ramen te maken?",
-       "answer": "<p>Voor gevormde ramen, zoals ronde en gewelfde, wordt op maat geproduceerd.</p>"
-      },
-      {
-       "question": "Hoe open ik een hooggelegen raam?",
-       "answer": "<p>De gemotoriseerde uitvoering met afstandsbediening is geschikt voor hooggelegen ramen.</p>"
-      },
-      {
-       "question": "Hoe meet ik het raam op?",
-       "answer": "<p>Meet elke zijde apart op en schrijf de maten op een tekening van het raam. Onze meetwijzer begeleidt u daarbij.</p>"
-      }
+      "Gevelraam: driehoekig systeem, vaste of bewegende opstelling.",
+      "Trapezium- en parallelraam: de vorm wordt vooraf duidelijk gemaakt.",
+      "Raam met een boog: rond of ovaal systeem.",
+      "Hoog raam: vaste toepassing of gemotoriseerde optie."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Welke vorm heeft uw raam?"
+    },
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "Bestaat uw raam uit drie rechte zijden? Bekijk het driehoekige systeem.",
+      "Is uw raam een parallel- of trapeziumvorm? Maak de vorm vooraf duidelijk.",
+      "Zit uw raam in een gebogen of kromme constructie? Kijk op de pagina rond of ovaal.",
+      "Zit uw raam op een hoogte die u zelfs eenmaal per dag niet bereikt? Denk aan een vaste toepassing."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Om negen opties naast elkaar te zien en te vergelijken, volstaat het de pagina <a href=\"/nl/plisse-systemen/\">plisségordijn-systemen</a> te bekijken. Voor het uitproberen van de tint in daglicht kunt u <a href=\"/nl/stofstalen/\">stofstalen</a> aanvragen. Vragen over de schuine vlakken van de bovenverdieping komen ook aan bod op de pagina's <a href=\"/nl/plissegordijn-voor-schuin-raam/\">schuin raam</a> en <a href=\"/nl/plissegordijn-voor-zolder/\">zolder</a>. Een raam met een schuine lijn draagt het karakter van het gebouw. Het gordijn moet dat karakter niet verbergen, maar ondersteunen. Dat evenwicht begint met het juist lezen van de groep waartoe de vorm behoort. Bij zulke ramen is de eerste stap de vorm, de tweede de lichtklasse. Wordt de volgorde omgedraaid, dan koopt u het verkeerde product. <em>Een verkeerd gelezen vorm</em> leidt naar de verkeerde pagina.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kan er een plisségordijn voor driehoekige ramen worden gemaakt?",
+     "answer": "Ja. Een plisségordijn wordt naar de vorm van het glas op maat gemaakt. Voor ramen met drie rechte zijden komt het driehoekige systeem in aanmerking."
+    },
+    {
+     "question": "Welk systeem past bij een trapeziumraam?",
+     "answer": "Trapezium- en parallelvormen worden apart beoordeeld. Het is het veiligst de vorm vooraf duidelijk te maken; het systeem wordt daarna bepaald."
+    },
+    {
+     "question": "Kies ik voor een hoog driehoekig raam een vast of bewegend gordijn?",
+     "answer": "Bij een raam waar de hand niet bij kan, geeft een vaste toepassing gemak. Bij vaak gebruikte ramen kan een bewegende opstelling of een gemotoriseerde optie worden gekozen."
+    },
+    {
+     "question": "Laat volledig verduisterend licht door bij een driehoekig raam?",
+     "answer": "Bij volledig verduisterende stof kan langs de randen een zwak licht doorkomen. Bij een hoog raam kan die lijn 's nachts duidelijk zichtbaar zijn."
     }
    ]
   }

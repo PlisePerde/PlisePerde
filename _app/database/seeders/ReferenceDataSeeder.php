@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Database\Seeders;
 
+use Database\Seeders\Reference\BlogPagesSeeder;
 use Database\Seeders\Reference\BrandPagesSeeder;
 use Database\Seeders\Reference\CatalogPagesSeeder;
 use Database\Seeders\Reference\ComparisonPagesSeeder;
@@ -58,6 +59,7 @@ final class ReferenceDataSeeder extends Seeder
             ServiceOfferingPagesSeeder::class,
             BrandPagesSeeder::class,
             MountingPagesSeeder::class,
+            BlogPagesSeeder::class,
             CatalogPagesSeeder::class,
             CorporatePagesSeeder::class,
             InfoPagesSeeder::class,

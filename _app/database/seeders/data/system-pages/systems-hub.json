@@ -4,705 +4,750 @@
   "tr": {
    "title": "Plise Perde Sistemleri",
    "slug": "plise-perde-sistemleri",
-   "summary": "Standart pencerelerden tavan ve özel formlu camlara kadar her ihtiyaca uygun sistemlerimizi inceleyin. Her sistem, kendi sayfasında detaylı anlatılır.",
-   "meta_title": "Plise Perde Sistemleri | Tüm Sistemler",
-   "meta_description": "Plise Perde Sistemleri: yatay, dikey, tavan, kasalı ve özel form plise perde sistemlerini inceleyin; özellikleri ve kullanım yerleri kendi sayfasında.",
+   "summary": "Dokuz plise perde sistemi, cam biçimine ve konumuna göre ayrışır. Tablo ve seçim adımları hangi sistemin camınıza uyduğunu gösterir.",
+   "meta_title": "Plise Perde Sistemleri | Dokuz Sistem Karşılaştırması",
+   "meta_description": "Plise Perde Sistemleri: yatay, dikey, tavan, kasalı, üçgen, eğimli, yuvarlak, oval ve çift cam arası sistemleri tabloda karşılaştırın, size uyanı seçin.",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Plise perde; akordeon formunda katlanan tekstil kumaşın iki ray arasında toplanıp açılmasıyla çalışan, kompakt ve esnek bir güneşlik sistemidir. Tek bir kumaş teknolojisi, farklı ray ve kasa düzenekleriyle birbirinden farklı sistemlere dönüşür — böylece standart dikdörtgen pencereden çatı ışıklığına, üçgen vitrine kadar hemen her yüzeye uyarlanır.</p>"
+     "text": "<p>Plise perde sistemi, akordeon gibi katlanan bezi iki uç arasında tutan, ölçüye özel cam örtüsüdür. Kapandığında cam örtülür, açıldığında bez dar bir yığına dönüşür. Katlı yapı <strong>çok az yer kaplar</strong>. Bırakıldığı konumda durur; yarım açık camda bile düzgün görünür. Rulo perde düzgün bir bezi sarar; plise ise katı kendi içinde saklar. Bu yüzden bazı modellerde üst ve alt bölüm bağımsız açılabilir. Gün ışığı oradan girer, manzara tümüyle kapanmaz. Bez, ışığın ne kadarını geçireceğine göre de seçilir.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bu sayfadaki her sistem, aynı kumaş mantığını farklı bir montaj ve form ihtiyacına göre çözer. Aşağıdaki karşılaştırma tablosu ve seçim rehberi, pencerenizin formuna ve kullanım amacınıza göre hangi sistemin uygun olduğunu hızlıca gösterir; detaylar için her sistemin kendi sayfasına geçebilirsiniz.</p>"
+     "text": "<p>Kıvrım mantığı sabittir; değişen ray, tel ve çerçeve düzenidir. Dokuz sistem aynı bezi farklı cam durumlarına uyarlar. Düz kanat, sürme kapı, cam tavan, çatı penceresi, köşesiz form, ısıcam içi başlıcalarıdır. Düz camda hareket yönü tercih meselesidir. Eğimde, tavanda, formda yerçekimi ile geometri belirleyici olur. Doğru <u>seçim</u> bu yüzden camın kendisinden başlar, renkten değil. Aşağıdaki tablo dokuz seçeneği yan yana koyar; her satırdaki ad ilgili bölümü açar. Tabloda fiyat ya da süre yer almaz; yalnız sistemler karşılaştırılır. Böylece kararı camın yapısı yönlendirir.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sistemleri Karşılaştırın"
+     "text": "Sistemler Bir Bakışta"
     },
     {
      "type": "table",
      "columns": [
       "Sistem",
-      "Montaj Tipi",
-      "Pencere Formu",
-      "Işık Kontrolü",
-      "İdeal Kullanım",
-      "Fiyat Bandı"
+      "Cam biçimi",
+      "Öne çıkan özellik",
+      "Tipik alan"
      ],
      "rows": [
       [
-       "Yatay Plise Perde",
-       "Kasa ya da ray montajı",
-       "Standart dikdörtgen",
-       "Tam karartma seçeneği",
-       "Geniş pencereler, balkon kapıları",
-       "₺₺"
+       "<a href=\"/yatay-plise-perde/\">Yatay Plise Perde Sistemi</a>",
+       "Düz, dikdörtgen kanatlı ya da sabit cam",
+       "Katlar yukarı ile aşağı hareket eder; çift yönlü modelde üstten de açılır",
+       "Oturma odası, yatak odası, mutfak"
       ],
       [
-       "Dikey Plise Perde",
-       "Tavan rayına montaj",
-       "Geniş cepheler, sürme kapılar",
-       "Yönlendirilebilir kademeli",
-       "Vitrin, balkon kapısı, oda bölme",
-       "₺₺₺"
+       "<a href=\"/dikey-plise-perde/\">Dikey Plise Perde Sistemi</a>",
+       "Geniş cam, sürme kapı, balkon çıkışı",
+       "Perde yana yığılır; geçiş yolu açık kalır",
+       "Balkon girişi, büyük salon camı"
       ],
       [
-       "Tavan Plise Perde",
-       "Yatay tavan montajı",
-       "Kış bahçesi, tavan camı",
-       "Kısmi–tam karartma",
-       "Çatı ışıklıkları, kış bahçesi",
-       "₺₺₺"
+       "<a href=\"/tavan-plise-perde/\">Tavan Plise Perde Sistemi</a>",
+       "Yatay ya da yataya çok yakın cam tavan",
+       "Yan teller bezi cama yakın tutar",
+       "Kış bahçesi, ışıklık, veranda"
       ],
       [
-       "Kasalı Plise Perde",
-       "Vidasız klips / kasa",
-       "PVC pencere doğraması",
-       "Tam karartma seçeneği",
-       "Kiralık ev, delmeden montaj",
-       "₺₺"
+       "<a href=\"/kasali-plise-perde/\">Kasalı Plise Perde Sistemi</a>",
+       "Açılan kanatlı doğrama",
+       "Mekanizma kendi çerçevesinde çalışır; kanatla birlikte hareket eder",
+       "Havalandırılan oda, balkon kapısı camı"
       ],
       [
-       "Üçgen Plise Perde",
-       "Özel form kasa",
-       "Üçgen pencereler",
-       "Kısmi karartma",
-       "Çatı katı, asimetrik formlar",
-       "₺₺₺"
+       "<a href=\"/ucgen-plise-perde/\">Üçgen Plise Perde Sistemi</a>",
+       "Üç kenarlı alınlık camı",
+       "Bez, açılara göre kesilir; sabit ya da hareketli olabilir",
+       "Çatı katı, mimari alınlık"
       ],
       [
-       "Eğimli Plise Perde",
-       "Eğimli ray düzeneği",
-       "Eğimli çatı pencereleri",
-       "Kısmi–tam karartma",
-       "Çatı katı, mansard yüzeyler",
-       "₺₺₺"
+       "<a href=\"/egimli-plise-perde/\">Eğimli Plise Perde Sistemi</a>",
+       "Yatayla dikey arasında eğimle duran cam",
+       "Yan teller bezi eğime paralel tutar",
+       "Çatı penceresi, mansard, eğik cephe"
       ],
       [
-       "Yuvarlak Plise Perde",
-       "Özel form kasa",
-       "Daire ve yay pencereler",
-       "Kısmi karartma",
-       "Dekoratif form yüzeyler",
-       "₺₺₺"
+       "<a href=\"/yuvarlak-plise-perde/\">Yuvarlak Plise Perde Sistemi</a>",
+       "Daire, yarım daire, kemer",
+       "Sabit pano ya da yelpaze düzeninde üretilir",
+       "Kemerli giriş, tarihi bina"
       ],
       [
-       "Oval Plise Perde",
-       "Özel form kasa",
-       "Oval / eliptik pencereler",
-       "Kısmi karartma",
-       "Dekoratif form yüzeyler",
-       "₺₺₺"
+       "<a href=\"/oval-plise-perde/\">Oval Plise Perde Sistemi</a>",
+       "Elips biçimli cam",
+       "Şablonla alınan hatta göre kesilen pano",
+       "Oval giriş camı, merdiven sahanlığı"
       ],
       [
-       "Çift Cam Arası Plise Perde",
-       "Cam ünitesi içine montaj",
-       "Çift cam ünitesi",
-       "Mıknatıslı kademeli kontrol",
-       "Yeni cam ünitesi, bakım istemeyen alanlar",
-       "₺₺₺₺"
+       "<a href=\"/cift-cam-arasi-plise-perde/\">Çift Cam Arası Plise Perde Sistemi</a>",
+       "Isıcam ünitesinin iç aralığı",
+       "Mekanizma iki cam katmanı arasında, kapalı hacimde çalışır",
+       "Mutfak, ofis bölmesi, temizlik beklentisi yüksek oda"
       ]
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Doğru sistemi seçerken üç soru yeterlidir: <strong>Pencerenin formu nedir?</strong> Standart dikdörtgen yüzeylerde yatay sistem çoğu zaman yeterlidir; üçgen, daire, oval gibi özel formlar kendilerine özel kasa gerektiren sistemlerle çözülür. <strong>Montaj şekli nasıl olmalı?</strong> Delmeden montaj isteniyorsa kasalı sistem, yeni cam ünitesi takılıyorsa çift cam arası sistem öne çıkar. <strong>Alan nasıl kullanılıyor?</strong> Kış bahçesi ve çatı ışıklıkları tavan ya da eğimli sistem, geniş vitrin ve sürme kapılar dikey sistem ister.</p>"
+     ],
+     "caption": "Plise perde sistemlerinin karşılaştırması"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "text": "Camınıza Göre Seçim"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Hangi pencere formu için hangi sistem uygundur?",
-       "answer": "<p>Dikdörtgen pencerelerde yatay sistem standart çözümdür. Üçgen, daire ve oval formlar kendi adını taşıyan özel sistemlerle, eğimli yüzeyler eğimli sistemle, çatı ışıklıkları ise tavan sistemiyle kapatılır.</p>"
-      },
-      {
-       "question": "Kasalı sistem ile standart sistem arasındaki fark nedir?",
-       "answer": "<p>Kasalı sistem kendi profil kasası içinde gelir ve çoğu PVC pencereye vida delmeden klips ile takılabilir; bu yüzden kiralık evlerde ve delme istenmeyen yüzeylerde tercih edilir.</p>"
-      },
-      {
-       "question": "Montaj için pencerede delik açmak gerekir mi?",
-       "answer": "<p>Sisteme göre değişir. Kasalı ve çift cam arası sistemler delme gerektirmez; raylı ve vidalı sistemlerde ise kasaya ya da duvara küçük montaj noktaları açılır. Keşif sırasında yüzeye uygun yöntem belirlenir.</p>"
-      },
-      {
-       "question": "Plise perde kumaşı nasıl temizlenir?",
-       "answer": "<p>Kumaşlar düzenli olarak yumuşak fırça veya hafif nemli bezle temizlenebilir. Çift cam arası sistemde kumaş cam ünitesinin içinde kaldığı için bakım gerektirmez.</p>"
-      },
-      {
-       "question": "Ölçü ve montaj hizmeti veriyor musunuz?",
-       "answer": "<p>Evet; tüm sistemler ölçüye özel üretilir. Ücretsiz keşif ve ölçülendirme sonrası uzman ekibimiz montajı gerçekleştirir.</p>"
-      }
+      "Camınız dört köşeli ve düzse <a href=\"/yatay-plise-perde/\">Yatay Plise Perde Sistemi</a> ile başlayın. Balkon kapısı gibi geniş açıklıkta ise <a href=\"/dikey-plise-perde/\">Dikey Plise Perde Sistemi</a> yolu açık bırakır.",
+      "Cam başınızın üstünde yatay uzanıyorsa <a href=\"/tavan-plise-perde/\">Tavan Plise Perde Sistemi</a> uygundur. Çatı penceresi gibi eğimle duruyorsa <a href=\"/egimli-plise-perde/\">Eğimli Plise Perde Sistemi</a> gerekir. İkisi de yan tellerle çalışır.",
+      "Kanat sık açılıyor mu? Perdenin kanatla birlikte hareket etmesini istiyorsanız <a href=\"/kasali-plise-perde/\">Kasalı Plise Perde Sistemi</a> uygundur.",
+      "Camın köşesi yoksa ya da üç kenarlıysa biçime özgü sistemlere bakın: <a href=\"/ucgen-plise-perde/\">üçgen</a>, <a href=\"/yuvarlak-plise-perde/\">yuvarlak</a>, <a href=\"/oval-plise-perde/\">oval</a>.",
+      "Perdenin açıkta durmasını istemiyor musunuz? O zaman <a href=\"/cift-cam-arasi-plise-perde/\">Çift Cam Arası Plise Perde Sistemi</a> mekanizmayı ısıcamın içine alır."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Dokuz Sistemde Ortak Yapı"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Katlanma: kıvrımlar akordeon gibi üst üste biner; açık konumda perde dar bir yığın olarak durur.",
+      "Işık sınıfları: tül, yarı karartma, tam karartma. Koyu dokuda kenarlardan ışık sızabilir.",
+      "Ölçüye özel üretim: her perde kendi camının ölçüsüne göre kesilir.",
+      "Kumanda: sisteme göre elle, kordonlu, kordonsuz ya da motorlu seçenekler bulunabilir.",
+      "Doku ve renk: seçim her sistem için ayrı yapılır; hangi seçeneğin sunulduğu ilgili sayfada yazar."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ortak çekirdek burada yinelenmez. Fark yalnız mekanizmada, bir de perdenin camla kurduğu ilişkidedir. Bu ayrım <strong>önce biçim, sonra doku</strong> sırasıyla düşünmenizi sağlar. Işık beklentinizi seçim sırasında netleştirin; koyu dokuda bile uçlardan aydınlık girebilir, bu aralık sistemden sisteme değişir. Aynı bez farklı yapılarda farklı görünebilir. <em>Karar sırası bu yüzden</em> camdan, sonra ışık sınıfından, en son renkten oluşur. Her sistemin kendi sayfası bu kararın ayrıntısını açar; burada yalnız farklar karşılaştırılır. Yani önce camın konumu netleşir, ardından kumaş gelir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ayrı konular ayrı yerlerde toplanır. Ölçünün nasıl alınacağı <a href=\"/olcu-rehberi/\">ölçü rehberinde</a> anlatılır. Kurulumun nasıl yapıldığını <a href=\"/montaj/\">montaj</a> bölümü gösterir. Doku ve rengi elinizde görmek için <a href=\"/kumas-numuneleri/\">numune</a> hizmetinden yararlanın. Hazır serilere <a href=\"/plise-perde-modelleri/\">ürün listesinden</a> ulaşırsınız; modeller sistem türüne göre ayrılır. Bu sayfalara sistemi belirledikten sonra geçmek sırayı kolaylaştırır. Kısa yanıt arayanlar için <a href=\"/sikca-sorulan-sorular/\">sık sorulan sorular</a> düzenlenmiştir. Seçtiğiniz sistemin kendi sayfası bu <u>tablonun</u> ötesine geçer. Çalışma biçimi, güçlü yanlar, sınırlar ve komşu sistemlerle farklar orada yer alır. Karşılaştırmayı oradan sürdürebilir, aklınızdaki sistemi diğerleriyle yeniden tartabilirsiniz.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perde sistemi nedir?",
+     "answer": "Akordeon gibi katlanan bezin iki uç arasında tutulup açıldığı, ölçüye özel üretilen cam örtüsüdür. Aynı kat mantığı dokuz farklı cam durumuna uyarlanır."
+    },
+    {
+     "question": "Kaç plise perde sistemi var?",
+     "answer": "Dokuz sistem vardır: yatay, dikey, tavan, kasalı, üçgen, eğimli, yuvarlak, oval ve çift cam arası. Her biri farklı bir cam biçimi ya da konumu için kullanılır."
+    },
+    {
+     "question": "Düz bir cam için hangi sistem uygun?",
+     "answer": "Dört köşeli düz camda yatay sistem genel çözümdür. Balkon kapısı gibi geniş açıklıklarda ise dikey sistem, perdeyi yana yığarak geçişi serbest bırakır."
+    },
+    {
+     "question": "Tavan ile eğimli sistem arasındaki fark nedir?",
+     "answer": "İkisi de yan tellerle çalışır. Tavan sistemi yatay ya da yataya çok yakın cam tavanlar içindir. Eğimli sistem çatı penceresi ve mansard gibi belirgin eğimle duran camlarda kullanılır."
+    },
+    {
+     "question": "Işık geçirgenliği sınıfları nelerdir?",
+     "answer": "Tül, yarı karartma ve tam karartma olmak üzere üç sınıf vardır. Tam karartmada kenarlardan ışık sızabilir; bu, perdenin cama oturma biçiminden kaynaklanır."
     }
    ]
   },
   "en": {
    "title": "Pleated Blind Systems",
    "slug": "systems",
-   "summary": "Explore our systems suitable for every need, from standard windows to skylights and specially shaped glass. Each system is explained in detail on its own page.",
-   "meta_title": "Pleated Blind Systems | All Systems",
-   "meta_description": "Pleated Blind Systems: explore horizontal, vertical, ceiling, cased and custom-shape systems; each system is described in detail on its own page.",
+   "summary": "Nine pleated blind systems differ by the shape and position of the glass. The table and the selection steps show which system fits your window.",
+   "meta_title": "Pleated Blind Systems | Nine Systems Compared",
+   "meta_description": "Pleated Blind Systems: compare the horizontal, vertical, ceiling, cased, triangular, sloped, round, oval and between-glass systems in a table.",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>A pleated blind is a compact, flexible shading system in which textile fabric folded in an accordion pattern gathers and opens between two rails. One fabric technology becomes very different systems through different rail and cassette designs, so it adapts to almost any surface, from a standard rectangular window to a skylight or a triangular shopfront.</p>"
+     "text": "<p>A pleated blind system is a made-to-measure window covering that holds accordion-folded fabric between two ends. When closed, it covers the glass; when open, the fabric turns into a narrow stack. The pleated structure <strong>takes up very little space</strong>. It stays where you leave it and looks neat even on half-open glass. A roller blind winds up a flat piece of fabric, while a pleated blind keeps the folds inside itself. That is why, on some models, the upper and lower sections can open independently. Daylight comes in from there, and the view is not blocked completely. The fabric is also chosen by how much light it lets through.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Each system on this page solves the same fabric logic for a different installation and shape need. The comparison table and selection guide below quickly show which system suits your window shape and purpose; you can open each system's own page for details.</p>"
+     "text": "<p>The folding logic is fixed; what changes is the arrangement of the track, the wires and the frame. The nine systems adapt the same fabric to different glass situations. The main ones are a flat sash, a sliding door, a glass roof, a roof window, a shape without corners and the inside of an insulated glass unit. On flat glass, the direction of travel is a matter of preference. On a slope, on a ceiling or in a special shape, gravity and geometry decide. The right <u>choice</u> therefore starts with the glass itself, not with the color. The table below puts the nine options side by side; the name in each row opens the related section. The table has no prices or lead times; it only compares the systems. That way, the structure of the glass guides the decision.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Compare Systems"
+     "text": "Systems at a Glance"
     },
     {
      "type": "table",
      "columns": [
       "System",
-      "Installation Type",
-      "Window Shape",
-      "Light Control",
-      "Ideal Use",
-      "Price Range"
+      "Glass shape",
+      "Key feature",
+      "Typical space"
      ],
      "rows": [
       [
-       "Horizontal Pleated Blind",
-       "Cassette or rail mounting",
-       "Standard rectangular",
-       "Full blackout option",
-       "Wide windows, balcony doors",
-       "₺₺"
+       "<a href=\"/en/horizontal-pleated-blind/\">Horizontal Pleated Blind System</a>",
+       "Flat, rectangular sash or fixed glass",
+       "The pleats move up and down; the two-way model also opens from the top",
+       "Living room, bedroom, kitchen"
       ],
       [
-       "Vertical Pleated Blind",
-       "Ceiling rail mounting",
-       "Wide façades, sliding doors",
-       "Adjustable, stepped",
-       "Shopfronts, balcony doors, room dividers",
-       "₺₺₺"
+       "<a href=\"/en/vertical-pleated-blind/\">Vertical Pleated Blind System</a>",
+       "Wide glass, sliding door, balcony exit",
+       "The blind stacks to the side; the passage stays open",
+       "Balcony entrance, large living room window"
       ],
       [
-       "Ceiling Pleated Blind",
-       "Horizontal ceiling mounting",
-       "Conservatory, ceiling glass",
-       "Partial to full blackout",
-       "Skylights, conservatories",
-       "₺₺₺"
+       "<a href=\"/en/ceiling-pleated-blind/\">Ceiling Pleated Blind System</a>",
+       "Horizontal or almost horizontal glass roof",
+       "Side wires keep the fabric close to the glass",
+       "Conservatory, skylight, veranda"
       ],
       [
-       "Cased Pleated Blind",
-       "Screwless clip / cassette",
-       "PVC window frame",
-       "Full blackout option",
-       "Rental homes, installation without drilling",
-       "₺₺"
+       "<a href=\"/en/cased-pleated-blind/\">Cased Pleated Blind System</a>",
+       "Window frame with an opening sash",
+       "The mechanism works in its own frame and moves with the sash",
+       "Ventilated room, balcony door glass"
       ],
       [
-       "Triangular Pleated Blind",
-       "Custom-shape cassette",
-       "Triangular windows",
-       "Partial blackout",
-       "Attic rooms, asymmetric shapes",
-       "₺₺₺"
+       "<a href=\"/en/triangular-pleated-blind/\">Triangular Pleated Blind System</a>",
+       "Three-sided gable glass",
+       "The fabric is cut to the angles; it can be fixed or movable",
+       "Attic, architectural gable"
       ],
       [
-       "Sloped Pleated Blind",
-       "Sloped rail system",
-       "Sloped roof windows",
-       "Partial to full blackout",
-       "Attic rooms, mansard surfaces",
-       "₺₺₺"
+       "<a href=\"/en/sloped-pleated-blind/\">Sloped Pleated Blind System</a>",
+       "Glass set at a slant between horizontal and vertical",
+       "Side wires keep the fabric parallel to the slope",
+       "Roof window, mansard, angled facade"
       ],
       [
-       "Round Pleated Blind",
-       "Custom-shape cassette",
-       "Circular and arched windows",
-       "Partial blackout",
-       "Decorative shaped surfaces",
-       "₺₺₺"
+       "<a href=\"/en/round-pleated-blind/\">Round Pleated Blind System</a>",
+       "Circle, semicircle, arch",
+       "Made as a fixed panel or in a fan layout",
+       "Arched entrance, historic building"
       ],
       [
-       "Oval Pleated Blind",
-       "Custom-shape cassette",
-       "Oval / elliptical windows",
-       "Partial blackout",
-       "Decorative shaped surfaces",
-       "₺₺₺"
+       "<a href=\"/en/oval-pleated-blind/\">Oval Pleated Blind System</a>",
+       "Elliptical glass",
+       "A panel cut to the outline taken with a template",
+       "Oval entrance window, stair landing"
       ],
       [
-       "Between-Glass Pleated Blind",
-       "Installed inside the glass unit",
-       "Double-glazed unit",
-       "Magnetic stepped control",
-       "New glass units, areas that need no maintenance",
-       "₺₺₺₺"
+       "<a href=\"/en/between-glass-pleated-blind/\">Between-Glass Pleated Blind System</a>",
+       "The inner gap of an insulated glass unit",
+       "The mechanism works in the sealed space between two layers of glass",
+       "Kitchen, office partition, rooms with high cleanliness expectations"
       ]
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Three questions are enough to choose the right system. <strong>What is the window shape?</strong> On standard rectangular surfaces the horizontal system is usually enough; special shapes such as triangles, circles and ovals are solved with systems that need their own cassette. <strong>How should it be installed?</strong> If you want installation without drilling, the cased system stands out; if a new glass unit is being fitted, the between-glass system does. <strong>How is the space used?</strong> Conservatories and skylights call for the ceiling or sloped system, while wide shopfronts and sliding doors call for the vertical system.</p>"
+     ],
+     "caption": "Comparison of pleated blind systems"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Frequently Asked Questions"
+     "text": "Choosing by Your Glass"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Which system suits which window shape?",
-       "answer": "<p>On rectangular windows the horizontal system is the standard solution. Triangular, round and oval shapes are covered by the special systems that carry their name, sloped surfaces by the sloped system, and skylights by the ceiling system.</p>"
-      },
-      {
-       "question": "What is the difference between the cased system and a standard system?",
-       "answer": "<p>The cased system comes in its own profile cassette and can be clipped onto most PVC windows without drilling screw holes, so it is preferred in rental homes and on surfaces where drilling is not wanted.</p>"
-      },
-      {
-       "question": "Do I need to drill holes in the window for installation?",
-       "answer": "<p>It depends on the system. Cased and between-glass systems need no drilling; rail and screw-fixed systems need small fixing points in the frame or wall. The method that suits the surface is decided during the survey.</p>"
-      },
-      {
-       "question": "How do I clean the pleated blind fabric?",
-       "answer": "<p>The fabric can be cleaned regularly with a soft brush or a lightly damp cloth. In the between-glass system the fabric stays inside the glass unit, so it needs no maintenance.</p>"
-      },
-      {
-       "question": "Do you offer measuring and installation?",
-       "answer": "<p>Yes; every system is made to measure. After a free survey and measurement, our expert team carries out the installation.</p>"
-      }
+      "If your window is square-cornered and flat, start with the <a href=\"/en/horizontal-pleated-blind/\">Horizontal Pleated Blind System</a>. On a wide opening such as a balcony door, the <a href=\"/en/vertical-pleated-blind/\">Vertical Pleated Blind System</a> leaves the way open.",
+      "If the glass lies horizontally overhead, the <a href=\"/en/ceiling-pleated-blind/\">Ceiling Pleated Blind System</a> is the fit. If it sits at a slant, like a roof window, you need the <a href=\"/en/sloped-pleated-blind/\">Sloped Pleated Blind System</a>. Both work with side wires.",
+      "Is the sash opened often? If you want the blind to move with the sash, the <a href=\"/en/cased-pleated-blind/\">Cased Pleated Blind System</a> is the fit.",
+      "If the glass has no corners or has three sides, look at the shape-specific systems: <a href=\"/en/triangular-pleated-blind/\">triangular</a>, <a href=\"/en/round-pleated-blind/\">round</a>, <a href=\"/en/oval-pleated-blind/\">oval</a>.",
+      "Do you not want the blind out in the open? Then the <a href=\"/en/between-glass-pleated-blind/\">Between-Glass Pleated Blind System</a> puts the mechanism inside the insulated glass."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What the Nine Systems Share"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Folding: the pleats stack on top of each other like an accordion; in the open position the blind sits as a narrow stack.",
+      "Light levels: sheer, light filtering, blackout. On a dark fabric, light can leak in at the edges.",
+      "Made to measure: every blind is cut to the size of its own glass.",
+      "Operation: depending on the system, manual, corded, cordless or motorized options may be available.",
+      "Fabric and color: the choice is made separately for each system; the page for each system states which options are offered."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The common core is not repeated here. The difference lies only in the mechanism and in how the blind relates to the glass. This distinction lets you think in the order of <strong>shape first, fabric second</strong>. Settle your light expectation during selection; even on a dark fabric, brightness can enter at the ends, and this gap varies from system to system. The same fabric can look different in different designs. <em>That is why the order of decision</em> runs from the glass, then the light level, and last the color. The page for each system opens up the details of this decision; here only the differences are compared. In other words, the position of the glass is settled first, and the fabric comes after.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Separate topics are collected in separate places. How to take a measurement is explained in the <a href=\"/en/measuring-guide/\">measuring guide</a>. The <a href=\"/en/free-installation/\">installation</a> section shows how the setup is done. To see the fabric and color in your hands, use the <a href=\"/en/fabric-samples/\">sample</a> service. You reach the ready-made ranges through the <a href=\"/en/pleated-blind-models/\">product list</a>; the models are separated by system type. Moving on to these pages after you have settled on a system makes the order easier. For those who want short answers, the <a href=\"/en/frequently-asked-questions/\">frequently asked questions</a> are arranged. The page of the system you choose goes beyond this <u>table</u>. The way it works, its strengths, its limits and its differences from neighboring systems are there. You can continue the comparison from there and weigh the system you have in mind against the others again.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "What is a pleated blind system?",
+     "answer": "It is a made-to-measure window covering in which accordion-folded fabric is held between two ends and opened. The same folding logic is adapted to nine different glass situations."
+    },
+    {
+     "question": "How many pleated blind systems are there?",
+     "answer": "There are nine systems: horizontal, vertical, ceiling, cased, triangular, sloped, round, oval and between-glass. Each is used for a different glass shape or position."
+    },
+    {
+     "question": "Which system suits a flat window?",
+     "answer": "On flat, square-cornered glass, the horizontal system is the general solution. On wide openings such as a balcony door, the vertical system stacks the blind to the side and leaves the passage free."
+    },
+    {
+     "question": "What is the difference between the ceiling and the sloped system?",
+     "answer": "Both work with side wires. The ceiling system is for glass roofs that are horizontal or almost horizontal. The sloped system is used on glass that sits at a clear angle, such as roof windows and mansards."
+    },
+    {
+     "question": "What are the light levels?",
+     "answer": "There are three levels: sheer, light filtering and blackout. With blackout, light can leak in at the edges; this comes from the way the blind sits against the glass."
     }
    ]
   },
   "de": {
    "title": "Plissee-Systeme",
    "slug": "plissees-systeme",
-   "summary": "Entdecken Sie unsere Systeme für jeden Bedarf, von Standardfenstern bis zu Dachfenstern und Sonderformen. Jedes System wird auf seiner eigenen Seite detailliert beschrieben.",
-   "meta_title": "Plissee-Systeme | Alle Systeme im Überblick",
-   "meta_description": "Plissee-Systeme: Entdecken Sie horizontale, vertikale, Decken-, Kassetten- und Sonderform-Systeme; jedes System wird auf seiner Seite beschrieben.",
+   "summary": "Neun Plissee-Systeme unterscheiden sich nach Form und Lage der Verglasung. Tabelle und Auswahlschritte zeigen, welches System zu Ihrem Fenster passt.",
+   "meta_title": "Plissee-Systeme | Neun Systeme im Vergleich",
+   "meta_description": "Plissee-Systeme: Horizontal, vertikal, Decke, Kassette, Dreieck, Schräg, rund, oval und zwischen den Scheiben im Vergleich. Finden Sie das passende System.",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Ein Plissee ist ein kompaktes, flexibles Sonnenschutzsystem: Ein in Ziehharmonika-Form gefalteter Textilstoff wird zwischen zwei Schienen zusammengeschoben und wieder geöffnet. Eine einzige Stofftechnologie wird durch unterschiedliche Schienen- und Kassettenkonstruktionen zu ganz verschiedenen Systemen – so passt sie sich nahezu jeder Fläche an, vom rechteckigen Standardfenster über das Dachfenster bis zum dreieckigen Schaufenster.</p>"
+     "text": "<p>Ein Plissee-System ist ein maßgefertigter Fensterbehang, bei dem ein ziehharmonikaartig gefalteter Stoff zwischen zwei Endpunkten gehalten wird. Geschlossen bedeckt er die Scheibe, geöffnet schiebt er sich zu einem schmalen Paket zusammen. Die Faltung <strong>braucht sehr wenig Platz</strong>. Das Plissee bleibt, wo Sie es loslassen, und sieht auch bei halb geöffneter Scheibe ordentlich aus. Ein Rollo wickelt eine glatte Bahn auf, ein Plissee dagegen verbirgt die Falten in sich selbst. Deshalb lassen sich bei manchen Modellen oberer und unterer Teil getrennt öffnen. Tageslicht fällt dann an dieser Stelle ein, und die Aussicht bleibt teilweise frei. Der Stoff wird auch danach gewählt, wie viel Licht er durchlässt.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Jedes System auf dieser Seite löst dieselbe Stofflogik für einen anderen Montage- und Formbedarf. Die folgende Vergleichstabelle und der Auswahlratgeber zeigen schnell, welches System zu Ihrer Fensterform und Ihrem Verwendungszweck passt; Details finden Sie auf der jeweiligen Systemseite.</p>"
+     "text": "<p>Die Faltlogik ist immer dieselbe; es ändern sich Schiene, Spannschnüre und Rahmenaufbau. Die neun Systeme passen denselben Stoff an unterschiedliche Fenstersituationen an. Zu den wichtigsten zählen ebene Flügel, Schiebetüren, Glasdächer, Dachfenster, Formen ohne Ecken und das Innere von Isolierglas. Bei ebener Verglasung ist die Bewegungsrichtung Geschmackssache. Bei Schrägen, Decken und Sonderformen bestimmen Schwerkraft und Geometrie die Lösung. Die richtige <u>Wahl</u> beginnt deshalb bei der Scheibe selbst und nicht bei der Farbe. Die folgende Tabelle stellt alle neun Möglichkeiten nebeneinander; der Name in jeder Zeile führt zum zugehörigen Abschnitt. Preise oder Zeiten stehen darin nicht; verglichen werden nur die Systeme. So bestimmt der Aufbau der Scheibe Ihre Entscheidung.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Systeme vergleichen"
+     "text": "Die Systeme auf einen Blick"
     },
     {
      "type": "table",
      "columns": [
       "System",
-      "Montageart",
-      "Fensterform",
-      "Lichtkontrolle",
-      "Ideale Verwendung",
-      "Preisspanne"
+      "Glasform",
+      "Besonderheit",
+      "Typischer Einsatz"
      ],
      "rows": [
       [
-       "Horizontales Plissee",
-       "Kassetten- oder Schienenmontage",
-       "Standard-Rechteck",
-       "Option für vollständige Verdunkelung",
-       "Große Fenster, Balkontüren",
-       "₺₺"
+       "<a href=\"/de/horizontales-plissee/\">Horizontales Plissee-System</a>",
+       "Ebene, rechteckige Flügel- oder Festverglasung",
+       "Die Falten bewegen sich auf und ab; beim zweiseitig öffnenden Modell lässt sich auch von oben öffnen",
+       "Wohnzimmer, Schlafzimmer, Küche"
       ],
       [
-       "Vertikales Plissee",
-       "Montage an der Deckenschiene",
-       "Große Fassaden, Schiebetüren",
-       "Verstellbar, stufenweise",
-       "Schaufenster, Balkontüren, Raumteiler",
-       "₺₺₺"
+       "<a href=\"/de/vertikales-plissee/\">Vertikales Plissee-System</a>",
+       "Große Verglasung, Schiebetür, Balkonausgang",
+       "Das Plissee schiebt sich zur Seite; der Durchgang bleibt frei",
+       "Balkontür, große Wohnzimmerscheibe"
       ],
       [
-       "Deckenplissee",
-       "Waagerechte Deckenmontage",
-       "Wintergarten, Deckenverglasung",
-       "Teil- bis vollständige Verdunkelung",
-       "Dachfenster, Wintergärten",
-       "₺₺₺"
+       "<a href=\"/de/deckenplissee/\">Deckenplissee-System</a>",
+       "Waagerechtes oder nahezu waagerechtes Glasdach",
+       "Seitliche Spannschnüre halten den Stoff nah an der Scheibe",
+       "Wintergarten, Oberlicht, Veranda"
       ],
       [
-       "Kassettenplissee",
-       "Schraubenlose Klemmmontage / Kassette",
-       "PVC-Fensterrahmen",
-       "Option für vollständige Verdunkelung",
-       "Mietwohnungen, Montage ohne Bohren",
-       "₺₺"
+       "<a href=\"/de/kassettenplissee/\">Kassettenplissee-System</a>",
+       "Fenster mit Öffnungsflügel",
+       "Die Mechanik arbeitet im eigenen Rahmen und bewegt sich mit dem Flügel",
+       "Gelüftete Räume, Balkontürscheibe"
       ],
       [
-       "Dreiecksplissee",
-       "Sonderform-Kassette",
-       "Dreieckige Fenster",
-       "Teilverdunkelung",
-       "Dachgeschoss, asymmetrische Formen",
-       "₺₺₺"
+       "<a href=\"/de/dreiecksplissee/\">Dreiecksplissee-System</a>",
+       "Giebelfenster mit drei Kanten",
+       "Der Stoff wird passend zu den Winkeln zugeschnitten; fest oder beweglich möglich",
+       "Dachgeschoss, architektonischer Giebel"
       ],
       [
-       "Schrägplissee",
-       "Geneigtes Schienensystem",
-       "Geneigte Dachfenster",
-       "Teil- bis vollständige Verdunkelung",
-       "Dachgeschoss, Mansardenflächen",
-       "₺₺₺"
+       "<a href=\"/de/schraegplissee/\">Schrägplissee-System</a>",
+       "Scheibe, die zwischen waagerecht und senkrecht geneigt steht",
+       "Seitliche Spannschnüre halten den Stoff parallel zur Neigung",
+       "Dachfenster, Mansarde, geneigte Fassade"
       ],
       [
-       "Rundplissee",
-       "Sonderform-Kassette",
-       "Kreis- und Bogenfenster",
-       "Teilverdunkelung",
-       "Dekorative Formflächen",
-       "₺₺₺"
+       "<a href=\"/de/rundplissee/\">Rundplissee-System</a>",
+       "Kreis, Halbkreis, Bogen",
+       "Wird als feststehendes Paneel oder als Fächer gefertigt",
+       "Bogeneingang, historisches Gebäude"
       ],
       [
-       "Ovalplissee",
-       "Sonderform-Kassette",
-       "Ovale / elliptische Fenster",
-       "Teilverdunkelung",
-       "Dekorative Formflächen",
-       "₺₺₺"
+       "<a href=\"/de/ovalplissee/\">Ovalplissee-System</a>",
+       "Elliptische Verglasung",
+       "Paneel, das nach der per Schablone abgenommenen Kontur zugeschnitten wird",
+       "Ovale Eingangsscheibe, Treppenpodest"
       ],
       [
-       "Zwischenverglasungsplissee",
-       "Montage im Glaselement",
-       "Doppelverglasung",
-       "Magnetische, stufenweise Steuerung",
-       "Neue Glaselemente, wartungsfreie Bereiche",
-       "₺₺₺₺"
+       "<a href=\"/de/zwischenverglasungsplissee/\">Zwischenverglasungsplissee-System</a>",
+       "Innerer Zwischenraum einer Isolierglaseinheit",
+       "Die Mechanik arbeitet zwischen zwei Glasschichten in einem geschlossenen Raum",
+       "Küche, Büroabtrennung, Räume mit hohen Ansprüchen an die Sauberkeit"
       ]
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Drei Fragen genügen, um das richtige System zu wählen. <strong>Welche Form hat das Fenster?</strong> Bei rechteckigen Standardflächen reicht meist das horizontale System; Sonderformen wie Dreieck, Kreis oder Oval werden mit Systemen gelöst, die eine eigene Kassette benötigen. <strong>Wie soll montiert werden?</strong> Wer ohne Bohren montieren möchte, wählt das Kassettenplissee; wird eine neue Glaseinheit eingebaut, bietet sich das Plissee zwischen den Scheiben an. <strong>Wie wird der Raum genutzt?</strong> Wintergärten und Dachfenster verlangen das Decken- oder Schrägplissee, große Schaufenster und Schiebetüren das vertikale System.</p>"
+     ],
+     "caption": "Vergleich der Plissee-Systeme"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Häufig gestellte Fragen"
+     "text": "Die Wahl nach Ihrer Scheibe"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Welches System passt zu welcher Fensterform?",
-       "answer": "<p>Bei rechteckigen Fenstern ist das horizontale System die Standardlösung. Dreieckige, runde und ovale Formen werden mit den gleichnamigen Sondersystemen versorgt, geneigte Flächen mit dem Schrägplissee und Dachfenster mit dem Deckenplissee.</p>"
-      },
-      {
-       "question": "Was ist der Unterschied zwischen dem Kassettensystem und einem Standardsystem?",
-       "answer": "<p>Das Kassettensystem wird in einer eigenen Profilkassette geliefert und lässt sich an den meisten PVC-Fenstern ohne Bohren mit Klemmen befestigen; deshalb wird es in Mietwohnungen und auf Flächen bevorzugt, die nicht gebohrt werden sollen.</p>"
-      },
-      {
-       "question": "Muss für die Montage ein Loch ins Fenster gebohrt werden?",
-       "answer": "<p>Das hängt vom System ab. Kassetten- und Zwischenverglasungssysteme benötigen kein Bohren; bei Schienen- und Schraubsystemen werden kleine Befestigungspunkte in Rahmen oder Wand gesetzt. Beim Aufmaßtermin wird die zur Fläche passende Methode festgelegt.</p>"
-      },
-      {
-       "question": "Wie reinige ich den Plisseestoff?",
-       "answer": "<p>Der Stoff lässt sich regelmäßig mit einer weichen Bürste oder einem leicht feuchten Tuch reinigen. Beim Plissee zwischen den Scheiben bleibt der Stoff im Glaselement und ist wartungsfrei.</p>"
-      },
-      {
-       "question": "Bieten Sie Aufmaß und Montage an?",
-       "answer": "<p>Ja; alle Systeme werden nach Maß gefertigt. Nach kostenlosem Aufmaß und Beratung führt unser Fachteam die Montage durch.</p>"
-      }
+      "Ist Ihre Scheibe viereckig und eben, beginnen Sie mit dem <a href=\"/de/horizontales-plissee/\">Horizontalen Plissee-System</a>. Bei einer breiten Öffnung wie einer Balkontür lässt das <a href=\"/de/vertikales-plissee/\">Vertikale Plissee-System</a> den Weg frei.",
+      "Liegt die Scheibe waagerecht über Ihrem Kopf, passt das <a href=\"/de/deckenplissee/\">Deckenplissee-System</a>. Steht sie wie ein Dachfenster geneigt, brauchen Sie das <a href=\"/de/schraegplissee/\">Schrägplissee-System</a>. Beide arbeiten mit seitlichen Spannschnüren.",
+      "Wird der Flügel oft geöffnet? Soll sich das Plissee mit dem Flügel bewegen, passt das <a href=\"/de/kassettenplissee/\">Kassettenplissee-System</a>.",
+      "Hat die Scheibe keine Ecken oder nur drei Kanten, sehen Sie sich die Systeme für besondere Formen an: <a href=\"/de/dreiecksplissee/\">Dreieck</a>, <a href=\"/de/rundplissee/\">rund</a>, <a href=\"/de/ovalplissee/\">oval</a>.",
+      "Möchten Sie, dass das Plissee nicht offen sichtbar ist? Dann verlegt das <a href=\"/de/zwischenverglasungsplissee/\">Zwischenverglasungsplissee-System</a> die Mechanik in das Isolierglas."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Der gemeinsame Aufbau aller neun Systeme"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Faltung: Die Falten legen sich wie bei einer Ziehharmonika übereinander; geöffnet bleibt das Plissee als schmales Paket stehen.",
+      "Lichtklassen: lichtdurchlässig, halbverdunkelnd, vollständig verdunkelnd. Bei dunklen Stoffen kann an den Rändern Licht eindringen.",
+      "Maßanfertigung: Jedes Plissee wird auf das Maß der eigenen Scheibe zugeschnitten.",
+      "Bedienung: Je nach System gibt es Varianten von Hand, mit Schnur, ohne Schnur oder motorisiert.",
+      "Stoff und Farbe: Die Auswahl erfolgt für jedes System gesondert; welche Optionen angeboten werden, steht auf der jeweiligen Seite."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der gemeinsame Kern wird hier nicht wiederholt. Der Unterschied liegt allein in der Mechanik und in der Beziehung des Plissees zur Scheibe. Diese Trennung hilft Ihnen, <strong>erst an die Form, dann an den Stoff</strong> zu denken. Klären Sie Ihre Lichtvorstellung schon bei der Auswahl; selbst bei dunklem Stoff kann an den Rändern Helligkeit eindringen, und dieser Spalt unterscheidet sich von System zu System. Derselbe Stoff kann in verschiedenen Aufbauten anders aussehen. <em>Die Reihenfolge der Entscheidung</em> lautet daher: erst die Scheibe, dann die Lichtklasse, zuletzt die Farbe. Jede Systemseite erklärt diese Entscheidung genauer; hier werden nur die Unterschiede verglichen. Zuerst steht also die Lage der Scheibe fest, danach folgt der Stoff.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Andere Themen finden Sie an anderer Stelle. Wie Sie richtig messen, erklärt die <a href=\"/de/messanleitung/\">Messanleitung</a>. Wie die Befestigung abläuft, zeigt der Bereich <a href=\"/de/kostenlose-montage/\">Montage</a>. Stoff und Farbe können Sie mit den <a href=\"/de/stoffmuster/\">Stoffmustern</a> in der Hand prüfen. Die fertigen Serien erreichen Sie über die <a href=\"/de/plissee-modelle/\">Produktliste</a>; die Modelle sind nach Systemtyp geordnet. Am einfachsten wechseln Sie zu diesen Seiten, nachdem Sie das System bestimmt haben. Wer kurze Antworten sucht, findet sie in den <a href=\"/de/haeufig-gestellte-fragen/\">häufig gestellten Fragen</a>. Die Seite des gewählten Systems geht über diese <u>Tabelle</u> hinaus. Dort stehen Funktionsweise, Stärken, Grenzen und die Unterschiede zu Nachbarsystemen. Von dort aus können Sie den Vergleich fortsetzen und das System, an das Sie denken, noch einmal gegen die anderen abwägen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Was ist ein Plissee-System?",
+     "answer": "Es ist ein maßgefertigter Fensterbehang, bei dem ein ziehharmonikaartig gefalteter Stoff zwischen zwei Endpunkten gehalten und geöffnet wird. Dieselbe Faltlogik ist auf neun verschiedene Fenstersituationen übertragen."
+    },
+    {
+     "question": "Wie viele Plissee-Systeme gibt es?",
+     "answer": "Es gibt neun Systeme: horizontal, vertikal, Decke, Kassette, Dreieck, Schräg, rund, oval und zwischen den Scheiben. Jedes ist für eine andere Glasform oder Lage gedacht."
+    },
+    {
+     "question": "Welches System passt zu einer ebenen Scheibe?",
+     "answer": "Bei einer viereckigen, ebenen Scheibe ist das horizontale System die gängige Lösung. Bei breiten Öffnungen wie einer Balkontür schiebt das vertikale System das Plissee zur Seite und lässt den Durchgang frei."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen Decken- und Schrägsystem?",
+     "answer": "Beide arbeiten mit seitlichen Spannschnüren. Das Deckensystem ist für waagerechte oder nahezu waagerechte Glasdächer gedacht. Das Schrägsystem wird bei deutlich geneigten Scheiben wie Dachfenstern und Mansarden eingesetzt."
+    },
+    {
+     "question": "Welche Lichtklassen gibt es?",
+     "answer": "Es gibt drei Klassen: lichtdurchlässig, halbverdunkelnd und vollständig verdunkelnd. Bei vollständiger Verdunklung kann an den Rändern Licht eindringen; das hängt davon ab, wie das Plissee an der Scheibe sitzt."
     }
    ]
   },
   "nl": {
-   "title": "Plisségordijn-systemen",
+   "title": "Plisségordijnsystemen",
    "slug": "plisse-systemen",
-   "summary": "Ontdek onze systemen voor elke behoefte, van standaardramen tot dakramen en speciale vormen. Elk systeem wordt op een eigen pagina in detail uitgelegd.",
-   "meta_title": "Plisségordijn-systemen | Alle systemen",
-   "meta_description": "Plisségordijn-systemen: ontdek horizontale, verticale, plafond-, cassette- en maatwerksystemen; elk systeem wordt op een eigen pagina toegelicht.",
+   "summary": "Negen plisségordijnsystemen verschillen naar vorm en stand van het glas. De tabel en de keuzestappen laten zien welk systeem bij uw raam past.",
+   "meta_title": "Plisségordijnsystemen | Negen systemen vergeleken",
+   "meta_description": "Plisségordijnsystemen: vergelijk in de tabel het horizontale, verticale, plafond-, frame-, driehoekige, schuine, ronde, ovale en tussenglassysteem en kies.",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Een plisségordijn is een compact en flexibel zonweringssysteem: een in harmonicavorm gevouwen textielstof wordt tussen twee rails samengeschoven en weer geopend. Eén stoftechnologie wordt met verschillende rail- en kastconstructies tot heel verschillende systemen, waardoor het zich aanpast aan vrijwel elk oppervlak, van het gewone rechthoekige raam tot een dakraam of een driehoekige etalage.</p>"
+     "text": "<p>Een plisségordijnsysteem is een op maat gemaakte raamafwerking die een als een harmonica gevouwen doek tussen twee uiteinden vasthoudt. Gesloten bedekt het het glas, open schuift de stof samen tot een smal pakket. De gevouwen opbouw <strong>neemt heel weinig ruimte in</strong>. Het gordijn blijft staan waar u het loslaat en ziet er ook bij half open glas netjes uit. Een rolgordijn rolt een vlakke stof op; een plissé verbergt de vouw in zichzelf. Daarom kunnen bij sommige modellen het boven- en het onderdeel los van elkaar openen. Het daglicht komt dan binnen, zonder dat het uitzicht helemaal wordt afgesloten. De stof kiest u ook naar de hoeveelheid licht die ze doorlaat.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Elk systeem op deze pagina lost dezelfde stoflogica op voor een andere montage- en vormbehoefte. De vergelijkingstabel en keuzegids hieronder laten snel zien welk systeem past bij de vorm van uw raam en uw gebruiksdoel; voor details kunt u de pagina van elk systeem openen.</p>"
+     "text": "<p>De logica van de vouwen blijft gelijk; wat verandert, is de opbouw van rail, draden en frame. De negen systemen passen dezelfde stof aan verschillende glassituaties aan. Rechte vleugels, schuifdeuren, glasdaken, dakramen, vormen zonder hoeken en glas binnen isolatieglas zijn de belangrijkste. Bij vlak glas is de bewegingsrichting een kwestie van voorkeur. Bij een helling, een plafond of een bijzondere vorm geven zwaartekracht en meetkunde de doorslag. De juiste <u>keuze</u> begint daarom bij het glas zelf en niet bij de kleur. De tabel hieronder zet de negen opties naast elkaar; de naam in elke rij opent de bijbehorende pagina. In de tabel staan geen prijzen of levertijden; alleen de systemen worden vergeleken. Zo bepaalt de opbouw van uw raam de beslissing.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Systemen vergelijken"
+     "text": "De systemen in één oogopslag"
     },
     {
      "type": "table",
      "columns": [
       "Systeem",
-      "Montagetype",
-      "Raamvorm",
-      "Lichtcontrole",
-      "Ideaal gebruik",
-      "Prijsklasse"
+      "Glasvorm",
+      "Kenmerk",
+      "Typische plek"
      ],
      "rows": [
       [
-       "Horizontaal Plisségordijn",
-       "Montage in kast of op rail",
-       "Standaard rechthoekig",
-       "Optie voor volledige verduistering",
-       "Brede ramen, balkondeuren",
-       "₺₺"
+       "<a href='/nl/horizontaal-plissegordijn/'>Horizontaal plisségordijnsysteem</a>",
+       "Vlak, rechthoekig glas met vleugel of vast",
+       "De vouwen bewegen omhoog en omlaag; bij het model met twee richtingen opent het ook van boven",
+       "Woonkamer, slaapkamer, keuken"
       ],
       [
-       "Verticaal Plisségordijn",
-       "Montage op plafondrail",
-       "Brede gevels, schuifdeuren",
-       "Instelbaar, in stappen",
-       "Etalages, balkondeuren, ruimteverdeling",
-       "₺₺₺"
+       "<a href='/nl/verticaal-plissegordijn/'>Verticaal plisségordijnsysteem</a>",
+       "Breed glas, schuifdeur, balkondeur",
+       "Het gordijn wordt zijwaarts opgeborgen; de doorgang blijft vrij",
+       "Balkondeur, groot woonkamerraam"
       ],
       [
-       "Plafondplisségordijn",
-       "Horizontale plafondmontage",
-       "Serre, plafondglas",
-       "Gedeeltelijke tot volledige verduistering",
-       "Dakramen, serres",
-       "₺₺₺"
+       "<a href='/nl/plafondplissegordijn/'>Plafondplisségordijnsysteem</a>",
+       "Horizontaal of bijna horizontaal glasdak",
+       "Zijdraden houden de stof dicht bij het glas",
+       "Serre, lichtkoepel, veranda"
       ],
       [
-       "Kasplisségordijn",
-       "Schroefloze klem / kast",
-       "PVC-raamkozijn",
-       "Optie voor volledige verduistering",
-       "Huurwoningen, montage zonder boren",
-       "₺₺"
+       "<a href='/nl/kasplissegordijn/'>Plisségordijnsysteem met frame</a>",
+       "Kozijn met openende vleugel",
+       "Het mechanisme werkt in een eigen frame en beweegt mee met de vleugel",
+       "Kamer die u ventileert, glas van balkondeur"
       ],
       [
-       "Driehoekplisségordijn",
-       "Kast in speciale vorm",
-       "Driehoekige ramen",
-       "Gedeeltelijke verduistering",
-       "Zolderverdieping, asymmetrische vormen",
-       "₺₺₺"
+       "<a href='/nl/driehoekplissegordijn/'>Driehoekig plisségordijnsysteem</a>",
+       "Driehoekig glas in een puntgevel",
+       "De stof wordt naar de hoeken gesneden; vast of beweegbaar mogelijk",
+       "Zolder, architectonische puntgevel"
       ],
       [
-       "Schuinplisségordijn",
-       "Hellend railsysteem",
-       "Hellende dakramen",
-       "Gedeeltelijke tot volledige verduistering",
-       "Zolderverdieping, mansardevlakken",
-       "₺₺₺"
+       "<a href='/nl/schuinplissegordijn/'>Schuin plisségordijnsysteem</a>",
+       "Glas dat schuin staat tussen horizontaal en verticaal",
+       "Zijdraden houden de stof evenwijdig aan de helling",
+       "Dakraam, mansarde, schuine gevel"
       ],
       [
-       "Rondplisségordijn",
-       "Kast in speciale vorm",
-       "Ronde en boogramen",
-       "Gedeeltelijke verduistering",
-       "Decoratieve vormvlakken",
-       "₺₺₺"
+       "<a href='/nl/rondplissegordijn/'>Rond plisségordijnsysteem</a>",
+       "Cirkel, halve cirkel, boog",
+       "Wordt gemaakt als vast paneel of als waaier",
+       "Boogvormige ingang, historisch gebouw"
       ],
       [
-       "Ovaalplisségordijn",
-       "Kast in speciale vorm",
-       "Ovale / elliptische ramen",
-       "Gedeeltelijke verduistering",
-       "Decoratieve vormvlakken",
-       "₺₺₺"
+       "<a href='/nl/ovaalplissegordijn/'>Ovaal plisségordijnsysteem</a>",
+       "Ellipsvormig glas",
+       "Een paneel dat naar de lijn van een mal wordt gesneden",
+       "Ovaal raam bij de ingang, trappenhuisplateau"
       ],
       [
-       "Tussenbeglazing-plisségordijn",
-       "Montage in de glaseenheid",
-       "Dubbele beglazing",
-       "Magnetische bediening in stappen",
-       "Nieuwe glaseenheden, onderhoudsvrije ruimtes",
-       "₺₺₺₺"
+       "<a href='/nl/tussenbeglazing-plissegordijn/'>Plisségordijnsysteem tussen het glas</a>",
+       "Spouw van een isolatieglaseenheid",
+       "Het mechanisme werkt tussen twee glaslagen, in een afgesloten ruimte",
+       "Keuken, kantoorwand, ruimte met hoge eisen aan reinheid"
       ]
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Drie vragen volstaan om het juiste systeem te kiezen. <strong>Wat is de vorm van het raam?</strong> Op standaard rechthoekige vlakken is het horizontale systeem meestal voldoende; speciale vormen zoals driehoek, cirkel en ovaal worden opgelost met systemen die een eigen kast nodig hebben. <strong>Hoe moet het gemonteerd worden?</strong> Wie zonder boren wil monteren, kiest het kassysteem; wordt er een nieuwe glaseenheid geplaatst, dan komt het systeem tussen het glas in aanmerking. <strong>Hoe wordt de ruimte gebruikt?</strong> Serres en dakramen vragen om het plafond- of hellende systeem, brede etalages en schuifdeuren om het verticale systeem.</p>"
+     ],
+     "caption": "Vergelijking van plisségordijnsystemen"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Veelgestelde vragen"
+     "text": "Kiezen naar uw glas"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Welk systeem past bij welke raamvorm?",
-       "answer": "<p>Bij rechthoekige ramen is het horizontale systeem de standaardoplossing. Driehoekige, ronde en ovale vormen worden gedekt door de speciale systemen met dezelfde naam, hellende vlakken door het hellende systeem en dakramen door het plafondsysteem.</p>"
-      },
-      {
-       "question": "Wat is het verschil tussen het kassysteem en een standaardsysteem?",
-       "answer": "<p>Het kassysteem wordt geleverd in een eigen profielkast en kan bij de meeste PVC-ramen zonder boren met klemmen worden bevestigd; daarom heeft het de voorkeur in huurwoningen en op oppervlakken waar niet geboord mag worden.</p>"
-      },
-      {
-       "question": "Moet er voor de montage een gat in het raam worden geboord?",
-       "answer": "<p>Dat hangt van het systeem af. Kas- en tussenglassystemen vereisen geen boren; bij rail- en schroefsystemen worden kleine bevestigingspunten in het kozijn of de muur aangebracht. Tijdens de opname wordt de methode bepaald die bij het oppervlak past.</p>"
-      },
-      {
-       "question": "Hoe maak ik de stof van een plisségordijn schoon?",
-       "answer": "<p>De stof kan regelmatig worden gereinigd met een zachte borstel of een licht vochtige doek. Bij het systeem tussen het glas blijft de stof in de glaseenheid en is geen onderhoud nodig.</p>"
-      },
-      {
-       "question": "Bieden jullie opmeting en montage aan?",
-       "answer": "<p>Ja; alle systemen worden op maat gemaakt. Na een gratis opname en opmeting voert ons deskundige team de montage uit.</p>"
-      }
+      "Is uw glas vlak en vierkant of rechthoekig, begin dan met het <a href='/nl/horizontaal-plissegordijn/'>Horizontaal plisségordijnsysteem</a>. Bij een brede opening zoals een balkondeur houdt het <a href='/nl/verticaal-plissegordijn/'>Verticaal plisségordijnsysteem</a> de weg vrij.",
+      "Ligt het glas horizontaal boven uw hoofd, dan past het <a href='/nl/plafondplissegordijn/'>Plafondplisségordijnsysteem</a>. Staat het schuin, zoals een dakraam, dan hebt u het <a href='/nl/schuinplissegordijn/'>Schuin plisségordijnsysteem</a> nodig. Beide werken met zijdraden.",
+      "Opent de vleugel vaak? Wilt u dat het gordijn met de vleugel meebeweegt, dan past het <a href='/nl/kasplissegordijn/'>Plisségordijnsysteem met frame</a>.",
+      "Heeft het glas geen hoeken of drie zijden, kijk dan naar de systemen voor die vorm: het <a href='/nl/driehoekplissegordijn/'>driehoekige</a>, het <a href='/nl/rondplissegordijn/'>ronde</a> en het <a href='/nl/ovaalplissegordijn/'>ovale</a>.",
+      "Wilt u niet dat het gordijn open en bloot hangt? Dan brengt het <a href='/nl/tussenbeglazing-plissegordijn/'>Plisségordijnsysteem tussen het glas</a> het mechanisme onder in het isolatieglas."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wat de negen systemen gemeen hebben"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Vouwen: de plooien liggen als een harmonica op elkaar; open staat het gordijn als een smal pakket.",
+      "Lichtklassen: lichtdoorlatend, halfverduisterend en volledig verduisterend. Bij donkere stof kan er langs de randen licht doorkomen.",
+      "Productie op maat: elk gordijn wordt naar de maat van zijn eigen glas gesneden.",
+      "Bediening: afhankelijk van het systeem zijn er varianten met de hand, met koord, koordloos of met motor.",
+      "Stof en kleur: de keuze wordt per systeem gemaakt; welke opties worden aangeboden, staat op de bijbehorende pagina."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De gemeenschappelijke kern wordt hier niet herhaald. Het verschil zit alleen in het mechanisme en in de verhouding van het gordijn tot het glas. Dat onderscheid zorgt ervoor dat u in de volgorde <strong>eerst de vorm, dan de stof</strong> denkt. Leg uw verwachting over licht tijdens het kiezen vast; ook bij een donkere stof kan er langs de randen licht binnenkomen, en dat verschilt per systeem. Dezelfde stof kan er in een andere opbouw anders uitzien. <em>De volgorde van de beslissing</em> is daarom: eerst het glas, dan de lichtklasse en pas als laatste de kleur. De pagina van elk systeem werkt die beslissing uit; hier worden alleen de verschillen vergeleken. Eerst staat dus de plaats van het glas vast, daarna volgt de stof.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aparte onderwerpen staan op aparte plekken. Hoe u opmeet, leest u in de <a href='/nl/meetgids/'>meetgids</a>. Hoe de installatie verloopt, ziet u bij <a href='/nl/gratis-montage/'>montage</a>. Om stof en kleur in de hand te zien, gebruikt u de service met <a href='/nl/stofstalen/'>stalen</a>. Kant-en-klare series vindt u in de <a href='/nl/plissegordijn-modellen/'>productlijst</a>; de modellen zijn naar systeemtype ingedeeld. Naar die pagina's gaat u het gemakkelijkst nadat u het systeem hebt bepaald. Voor wie een kort antwoord zoekt, zijn de <a href='/nl/vaak-gestelde-vragen/'>veelgestelde vragen</a> samengesteld. De pagina van het door u gekozen systeem gaat verder dan deze <u>tabel</u>. Daar staan de werking, de sterke punten, de grenzen en de verschillen met naburige systemen. Vanaf daar kunt u de vergelijking voortzetten en het systeem dat u op het oog hebt opnieuw naast de andere leggen.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Wat is een plisségordijnsysteem?",
+     "answer": "Een op maat gemaakte raamafwerking waarbij een als een harmonica gevouwen doek tussen twee uiteinden wordt vastgehouden en open- en dichtgaat. Dezelfde vouwlogica wordt aangepast aan negen verschillende glassituaties."
+    },
+    {
+     "question": "Hoeveel plisségordijnsystemen zijn er?",
+     "answer": "Er zijn negen systemen: horizontaal, verticaal, plafond, met frame, driehoekig, schuin, rond, ovaal en tussen het glas. Elk is bedoeld voor een andere glasvorm of stand."
+    },
+    {
+     "question": "Welk systeem past bij vlak glas?",
+     "answer": "Bij vierkant of rechthoekig vlak glas is het horizontale systeem de algemene oplossing. Bij brede openingen zoals een balkondeur bergt het verticale systeem het gordijn zijwaarts op en blijft de doorgang vrij."
+    },
+    {
+     "question": "Wat is het verschil tussen het plafond- en het schuine systeem?",
+     "answer": "Beide werken met zijdraden. Het plafondsysteem is bedoeld voor glasdaken die horizontaal of bijna horizontaal liggen. Het schuine systeem gebruikt u bij glas met een duidelijke helling, zoals dakramen en mansardes."
+    },
+    {
+     "question": "Welke lichtklassen zijn er?",
+     "answer": "Er zijn drie klassen: lichtdoorlatend, halfverduisterend en volledig verduisterend. Bij volledige verduistering kan er langs de randen licht doorkomen; dat komt door de manier waarop het gordijn tegen het glas ligt."
     }
    ]
   },
   "fr": {
    "title": "Systèmes de stores plissés",
    "slug": "plisses-systemes",
-   "summary": "Découvrez nos systèmes adaptés à chaque besoin, des fenêtres standard aux fenêtres de toit et aux formes spéciales. Chaque système est détaillé sur sa propre page.",
-   "meta_title": "Systèmes de stores plissés | Tous les modèles",
-   "meta_description": "Systèmes de stores plissés : découvrez les systèmes horizontaux, verticaux, de plafond, en caisson et sur mesure ; chacun est détaillé sur sa page.",
+   "summary": "Neuf systèmes de stores plissés se distinguent par la forme et la position de la vitre. Le tableau et les étapes de choix montrent celui qui convient à votre fenêtre.",
+   "meta_title": "Systèmes de stores plissés | Comparatif des neuf",
+   "meta_description": "Systèmes de stores plissés : comparez les neuf systèmes dans un tableau, de l'horizontal à l'entre vitrages, et choisissez celui de votre fenêtre.",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé est un système de protection solaire compact et flexible : un tissu textile plié en accordéon se rassemble et s'ouvre entre deux rails. Une même technologie de tissu devient des systèmes très différents grâce à des rails et des caissons variés ; il s'adapte ainsi à presque toutes les surfaces, de la fenêtre rectangulaire standard à la verrière de toit ou à la vitrine triangulaire.</p>"
+     "text": "<p>Un système de store plissé est un habillage de vitre sur mesure, dont le tissu se plie comme un accordéon entre deux extrémités. Fermé, il couvre la vitre ; ouvert, le tissu se réduit à une pile étroite. La structure plissée <strong>prend très peu de place</strong>. Le store reste dans la position où on le laisse et garde un bel aspect même à moitié ouvert. Le store enrouleur enroule un tissu lisse ; le plissé, lui, range ses plis en lui-même. C'est pourquoi, sur certains modèles, les parties haute et basse peuvent s'ouvrir indépendamment. La lumière du jour entre par là, sans que la vue soit entièrement fermée. Le tissu se choisit aussi selon la quantité de lumière qu'il laisse passer.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p>Chaque système présenté sur cette page applique la même logique de tissu à un besoin de pose et de forme différent. Le tableau comparatif et le guide de choix ci-dessous montrent rapidement quel système convient à la forme de votre fenêtre et à votre usage ; vous pouvez ouvrir la page de chaque système pour les détails.</p>"
+     "text": "<p>La logique du pli est constante ; ce qui change, c'est le rail, les fils et le cadre. Les neuf systèmes adaptent le même tissu à des situations de vitre différentes : fenêtre à battant plane, porte coulissante, verrière, fenêtre de toit, forme sans angle, intérieur du double vitrage. Sur une vitre plane, le sens du mouvement est une question de préférence. Sur une pente, au plafond ou dans une forme particulière, la gravité et la géométrie décident. Le bon <u>choix</u> part donc de la vitre elle-même, non de la couleur. Le tableau ci-dessous place les neuf options côte à côte ; le nom de chaque ligne ouvre la section correspondante. Il ne contient ni prix ni délai : il compare seulement les systèmes. La structure de la vitre guide ainsi la décision.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Comparer les systèmes"
+     "text": "Les systèmes en un coup d'œil"
     },
     {
      "type": "table",
      "columns": [
       "Système",
-      "Type de pose",
-      "Forme de la fenêtre",
-      "Contrôle de la lumière",
-      "Utilisation idéale",
-      "Fourchette de prix"
+      "Forme de la vitre",
+      "Particularité",
+      "Emplacement type"
      ],
      "rows": [
       [
-       "Store plissé horizontal",
-       "Pose en caisson ou sur rail",
-       "Rectangulaire standard",
-       "Option occultation totale",
-       "Grandes fenêtres, portes de balcon",
-       "₺₺"
+       "<a href='/fr/store-plisse-horizontal/'>Système de store plissé horizontal</a>",
+       "Vitre plane, rectangulaire, à battant ou fixe",
+       "Les plis montent et descendent ; le modèle double face s'ouvre aussi par le haut",
+       "Salon, chambre, cuisine"
       ],
       [
-       "Store plissé vertical",
-       "Pose sur rail de plafond",
-       "Grandes façades, portes coulissantes",
-       "Orientable, par paliers",
-       "Vitrines, portes de balcon, séparation de pièces",
-       "₺₺₺"
+       "<a href='/fr/store-plisse-vertical/'>Système de store plissé vertical</a>",
+       "Grande vitre, porte coulissante, sortie de balcon",
+       "Le store s'empile sur le côté ; le passage reste libre",
+       "Entrée de balcon, grande baie de salon"
       ],
       [
-       "Store plissé de plafond",
-       "Pose horizontale au plafond",
-       "Véranda, verrière",
-       "Occultation partielle à totale",
-       "Verrières de toit, vérandas",
-       "₺₺₺"
+       "<a href='/fr/store-plisse-de-plafond/'>Système de store plissé de plafond</a>",
+       "Verrière horizontale ou presque",
+       "Des fils latéraux gardent le tissu près du verre",
+       "Jardin d'hiver, puits de lumière, véranda"
       ],
       [
-       "Store plissé en caisson",
-       "Clips sans vis / caisson",
-       "Châssis de fenêtre PVC",
-       "Option occultation totale",
-       "Logements en location, pose sans perçage",
-       "₺₺"
+       "<a href='/fr/store-plisse-en-caisson/'>Système de store plissé en caisson</a>",
+       "Menuiserie à ouvrant",
+       "Le mécanisme travaille dans son propre cadre et suit l'ouvrant",
+       "Pièce aérée, vitre de porte de balcon"
       ],
       [
-       "Store plissé triangulaire",
-       "Caisson de forme spéciale",
-       "Fenêtres triangulaires",
-       "Occultation partielle",
-       "Combles, formes asymétriques",
-       "₺₺₺"
+       "<a href='/fr/store-plisse-triangulaire/'>Système de store plissé triangulaire</a>",
+       "Vitre de pignon à trois côtés",
+       "Le tissu est découpé selon les angles ; fixe ou mobile",
+       "Comble, pignon architectural"
       ],
       [
-       "Store plissé incliné",
-       "Système de rails inclinés",
-       "Fenêtres de toit inclinées",
-       "Occultation partielle à totale",
-       "Combles, surfaces mansardées",
-       "₺₺₺"
+       "<a href='/fr/store-plisse-incline/'>Système de store plissé incliné</a>",
+       "Vitre en pente entre l'horizontale et la verticale",
+       "Des fils latéraux gardent le tissu parallèle à la pente",
+       "Fenêtre de toit, mansarde, façade inclinée"
       ],
       [
-       "Store plissé rond",
-       "Caisson de forme spéciale",
-       "Fenêtres rondes et cintrées",
-       "Occultation partielle",
-       "Surfaces décoratives de forme spéciale",
-       "₺₺₺"
+       "<a href='/fr/store-plisse-rond/'>Système de store plissé rond</a>",
+       "Cercle, demi-cercle, arc",
+       "Fabriqué en panneau fixe ou en éventail",
+       "Entrée en arc, bâtiment historique"
       ],
       [
-       "Store plissé ovale",
-       "Caisson de forme spéciale",
-       "Fenêtres ovales / elliptiques",
-       "Occultation partielle",
-       "Surfaces décoratives de forme spéciale",
-       "₺₺₺"
+       "<a href='/fr/store-plisse-ovale/'>Système de store plissé ovale</a>",
+       "Vitre de forme elliptique",
+       "Panneau découpé selon une ligne relevée au gabarit",
+       "Vitre d'entrée ovale, palier d'escalier"
       ],
       [
-       "Store plissé entre vitrages",
-       "Pose dans l'unité vitrée",
-       "Double vitrage",
-       "Commande magnétique par paliers",
-       "Nouvelles unités vitrées, zones sans entretien",
-       "₺₺₺₺"
+       "<a href='/fr/store-plisse-entre-vitrages/'>Système de store plissé entre vitrages</a>",
+       "Espace intérieur d'un double vitrage",
+       "Le mécanisme travaille entre les deux couches de verre, dans un volume fermé",
+       "Cuisine, cloison de bureau, pièce où l'on attend un haut niveau de propreté"
       ]
-     ]
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Trois questions suffisent pour choisir le bon système. <strong>Quelle est la forme de la fenêtre ?</strong> Sur les surfaces rectangulaires standard, le système horizontal suffit le plus souvent ; les formes spéciales comme le triangle, le cercle ou l'ovale se résolvent avec des systèmes qui exigent leur propre caisson. <strong>Quel mode de pose choisir ?</strong> Pour une pose sans perçage, le système en caisson s'impose ; pour une nouvelle unité vitrée, le système entre vitrages. <strong>Comment l'espace est-il utilisé ?</strong> Les vérandas et les verrières de toit demandent le système de plafond ou incliné, les grandes vitrines et les portes coulissantes le système vertical.</p>"
+     ],
+     "caption": "Comparatif des systèmes de stores plissés"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Questions fréquentes"
+     "text": "Choisir selon votre vitre"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Quel système convient à quelle forme de fenêtre ?",
-       "answer": "<p>Sur les fenêtres rectangulaires, le système horizontal est la solution standard. Les formes triangulaires, rondes et ovales sont couvertes par les systèmes spéciaux du même nom, les surfaces inclinées par le système incliné et les verrières de toit par le système de plafond.</p>"
-      },
-      {
-       "question": "Quelle est la différence entre le système en caisson et un système standard ?",
-       "answer": "<p>Le système en caisson est livré dans son propre caisson profilé et se fixe par clips, sans perçage, sur la plupart des fenêtres PVC ; on le privilégie donc dans les logements en location et sur les surfaces que l'on ne souhaite pas percer.</p>"
-      },
-      {
-       "question": "Faut-il percer la fenêtre pour la pose ?",
-       "answer": "<p>Cela dépend du système. Les systèmes en caisson et entre vitrages ne demandent aucun perçage ; pour les systèmes à rails et à vis, de petits points de fixation sont percés dans le cadre ou le mur. La méthode adaptée à la surface est définie lors du relevé.</p>"
-      },
-      {
-       "question": "Comment nettoyer le tissu d'un store plissé ?",
-       "answer": "<p>Le tissu peut être nettoyé régulièrement avec une brosse douce ou un chiffon légèrement humide. Dans le système entre vitrages, le tissu reste à l'intérieur de l'unité vitrée et ne demande aucun entretien.</p>"
-      },
-      {
-       "question": "Proposez-vous la prise de mesures et la pose ?",
-       "answer": "<p>Oui ; tous les systèmes sont fabriqués sur mesure. Après un relevé et une prise de mesures gratuits, notre équipe d'experts réalise la pose.</p>"
-      }
+      "Si votre vitre est plane et à quatre angles, commencez par le <a href='/fr/store-plisse-horizontal/'>système de store plissé horizontal</a>. Pour une grande ouverture, comme une porte de balcon, le <a href='/fr/store-plisse-vertical/'>système de store plissé vertical</a> laisse le passage libre.",
+      "Si la vitre s'étend à l'horizontale au-dessus de votre tête, le <a href='/fr/store-plisse-de-plafond/'>système de store plissé de plafond</a> convient. Si elle est en pente, comme une fenêtre de toit, il vous faut le <a href='/fr/store-plisse-incline/'>système de store plissé incliné</a>. Tous deux fonctionnent avec des fils latéraux.",
+      "L'ouvrant s'ouvre-t-il souvent ? Si vous voulez que le store suive l'ouvrant, le <a href='/fr/store-plisse-en-caisson/'>système de store plissé en caisson</a> convient.",
+      "Si la vitre n'a pas d'angles ou n'a que trois côtés, regardez les systèmes propres à sa forme : <a href='/fr/store-plisse-triangulaire/'>triangulaire</a>, <a href='/fr/store-plisse-rond/'>rond</a>, <a href='/fr/store-plisse-ovale/'>ovale</a>.",
+      "Vous ne voulez pas d'un store apparent ? Alors le <a href='/fr/store-plisse-entre-vitrages/'>système de store plissé entre vitrages</a> loge le mécanisme à l'intérieur du double vitrage."
      ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Ce que les neuf systèmes ont en commun"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Pliage : les plis s'empilent comme un accordéon ; en position ouverte, le store forme une pile étroite.",
+      "Classes de lumière : voile, tamisant, occultant. Sur un tissu foncé, un peu de lumière peut passer par les bords.",
+      "Fabrication sur mesure : chaque store est découpé selon la dimension de sa vitre.",
+      "Commande : selon le système, des options manuelles, à cordon, sans cordon ou motorisées peuvent exister.",
+      "Tissu et couleur : le choix se fait séparément pour chaque système ; la page concernée indique les options proposées."
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le socle commun n'est pas répété ici. La différence tient uniquement au mécanisme et à la relation entre le store et la vitre. Cette distinction vous invite à penser <strong>d'abord la forme, ensuite le tissu</strong>. Précisez votre attente en matière de lumière au moment du choix ; même sur un tissu foncé, la clarté peut entrer par les extrémités, et cet écart varie d'un système à l'autre. Un même tissu peut paraître différent sur des structures différentes. <em>L'ordre de décision</em> est donc la vitre, puis la classe de lumière, enfin la couleur. La page de chaque système détaille cette décision ; ici, on compare seulement les différences. Autrement dit, la position de la vitre se précise d'abord, le tissu vient ensuite.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les autres sujets sont réunis ailleurs. La façon de prendre les mesures est expliquée dans le <a href='/fr/guide-de-mesure/'>guide de mesure</a>. La section <a href='/fr/pose-gratuite/'>pose</a> montre comment se fait l'installation. Pour voir le tissu et la couleur en main, profitez du service d'<a href='/fr/echantillons-de-tissu/'>échantillons</a>. Les séries prêtes à choisir se trouvent dans la <a href='/fr/modeles-de-stores-plisses/'>liste des modèles</a> ; ils y sont classés par type de système. Passer à ces pages une fois le système déterminé facilite l'ordre des choses. Pour une réponse courte, la <a href='/fr/foire-aux-questions/'>foire aux questions</a> est organisée. La page du système que vous choisissez va plus loin que ce <u>tableau</u> : elle présente le fonctionnement, les atouts, les limites et les différences avec les systèmes voisins. Vous pouvez poursuivre la comparaison à partir de là et peser de nouveau le système que vous avez en tête face aux autres.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Qu'est-ce qu'un système de store plissé ?",
+     "answer": "C'est un habillage de vitre fabriqué sur mesure, dont le tissu, plié comme un accordéon, se tend entre deux extrémités et s'ouvre. La même logique de plis s'adapte à neuf situations de vitre différentes."
+    },
+    {
+     "question": "Combien y a-t-il de systèmes de stores plissés ?",
+     "answer": "Il y en a neuf : horizontal, vertical, de plafond, en caisson, triangulaire, incliné, rond, ovale et entre vitrages. Chacun s'utilise pour une forme ou une position de vitre différente."
+    },
+    {
+     "question": "Quel système convient à une vitre plane ?",
+     "answer": "Sur une vitre plane à quatre angles, le système horizontal est la solution générale. Pour les grandes ouvertures, comme une porte de balcon, le système vertical rassemble le store sur le côté et libère le passage."
+    },
+    {
+     "question": "Quelle différence entre le système de plafond et le système incliné ?",
+     "answer": "Tous deux fonctionnent avec des fils latéraux. Le système de plafond est prévu pour les verrières horizontales ou presque. Le système incliné sert pour les vitres nettement en pente, comme les fenêtres de toit et les mansardes."
+    },
+    {
+     "question": "Quelles sont les classes de transmission de la lumière ?",
+     "answer": "Il y a trois classes : voile, tamisant et occultant. En occultant total, un peu de lumière peut passer par les bords ; cela tient à la manière dont le store se pose contre la vitre."
     }
    ]
   }

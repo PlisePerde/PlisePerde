@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Services\Appearance\BrandColour;
+use App\Services\Settings\RasterLogo;
 use App\Settings\GeneralSettings;
 use GdImage;
 use Illuminate\Support\Facades\Storage;
@@ -102,7 +103,7 @@ final readonly class GeneratedShareImage
 
     private function logoPath(): ?string
     {
-        $logo = $this->general->logo;
+        $logo = app(RasterLogo::class)->path();
 
         if ($logo === null || $logo === '' || preg_match('#^(https?:)?//#', $logo) === 1) {
             return null;

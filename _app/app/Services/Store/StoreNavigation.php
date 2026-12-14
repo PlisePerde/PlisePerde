@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Store;
 
 use App\Enums\MenuLocation;
+use App\Services\Content\LinkTarget;
 use App\Services\Menu\MenuRenderer;
 
 /**
@@ -14,6 +15,9 @@ use App\Services\Menu\MenuRenderer;
  */
 final readonly class StoreNavigation
 {
+    /** Free places in a row of footer groups that stay empty; a larger gap is not a place but a typing slip. */
+    private const int MAX_FREE_PLACES = 11;
+
     public function __construct(private MenuRenderer $menus, private StoreMenu $categories, private FooterPageLinks $pages) {}
 
     /**
@@ -39,21 +43,65 @@ final readonly class StoreNavigation
     /**
      * Footer columns from both footer menus: a top-level item is the heading, its children the links.
      *
-     * @return list<array{title: string, links: list<array<string, mixed>>}>
+     * @return list<array{title: string, url: string|null, links: list<array<string, mixed>>, spacer: bool}>
      */
     public function footerColumns(): array
     {
-        $columns = [];
+        $columns = $this->footerMenuColumns();
 
-        foreach ([MenuLocation::FooterPrimary, MenuLocation::FooterSecondary] as $location) {
-            foreach ($this->menus->items($location) as $item) {
-                if ($item['children'] !== []) {
-                    $columns[] = ['title' => $item['label'], 'links' => $item['children']];
-                }
+        return $columns !== [] ? $columns : [['title' => (string) __('seo.footer_pages'), 'url' => null, 'links' => $this->pages->links(), 'spacer' => false]];
+    }
+
+    /**
+     * The link groups of the primary footer menu only: no built-in page list stands in while it is empty. A place the menu leaves free
+     * (the groups are numbered from 0 and one is missing) comes back as an empty column, so the groups keep the place they were given.
+     *
+     * @return list<array{title: string, url: string|null, links: list<array<string, mixed>>, spacer: bool}>
+     */
+    public function footerMenuColumns(): array
+    {
+        $columns = [];
+        $next = 0;
+
+        foreach ($this->menus->items(MenuLocation::FooterPrimary) as $item) {
+            if ($item['children'] === []) {
+                continue;
+            }
+
+            for ($free = min(self::MAX_FREE_PLACES, $item['order'] - $next); $free > 0; $free--) {
+                $columns[] = ['title' => '', 'url' => null, 'links' => [], 'spacer' => true];
+            }
+
+            $next = $item['order'] + 1;
+            $columns[] = $this->group($item);
+        }
+
+        return $columns;
+    }
+
+    /**
+     * The service-region strip under the footer columns: the first group of the secondary footer menu, or null while it is empty.
+     *
+     * @return array{title: string, url: string|null, links: list<array<string, mixed>>, spacer: bool}|null
+     */
+    public function footerRegionStrip(): ?array
+    {
+        foreach ($this->menus->items(MenuLocation::FooterSecondary) as $item) {
+            if ($item['children'] !== []) {
+                return $this->group($item);
             }
         }
 
-        return $columns !== [] ? $columns : [['title' => (string) __('seo.footer_pages'), 'links' => $this->pages->links()]];
+        return null;
+    }
+
+    /**
+     * @param  array<string, mixed>  $item
+     * @return array{title: string, url: string|null, links: list<array<string, mixed>>, spacer: bool}
+     */
+    private function group(array $item): array
+    {
+        return ['title' => (string) $item['label'], 'url' => $item['url'] === LinkTarget::PLACEHOLDER ? null : (string) $item['url'], 'links' => array_values((array) $item['children']), 'spacer' => false];
     }
 
     /**

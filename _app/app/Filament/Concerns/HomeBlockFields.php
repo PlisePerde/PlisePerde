@@ -40,9 +40,16 @@ trait HomeBlockFields
                 Select::make('hidden_category_ids')->label(__('home_content.admin.home_page.hidden_categories'))->helperText(__('home_content.admin.home_page.hidden_categories_help'))->multiple()->searchable()
                     ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->categories($search))
                     ->getOptionLabelsUsing(static fn (array $values): array => app(TranslatedChoices::class)->categories(null, $values)),
+                Textarea::make('intro')->label(__('home_content.admin.home_page.categories_intro'))->helperText(__('home_content.admin.home_page.categories_intro_help'))->rows(3)->maxLength(300),
+                Select::make('link_page_id')->label(__('home_content.admin.home_page.categories_link_page'))->helperText(__('home_content.admin.home_page.categories_link_page_help'))->searchable()->live()
+                    ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->pages($search))
+                    ->getOptionLabelUsing(static fn (?string $value): ?string => $value === null ? null : (app(TranslatedChoices::class)->pages(null, [$value])[$value] ?? null)),
+                TextInput::make('link_label')->label(__('home_content.admin.home_page.categories_link_label'))->helperText(__('home_content.admin.home_page.categories_link_label_help'))->maxLength(60)
+                    ->visible(static fn (Get $get): bool => filled($get('link_page_id'))),
             ])->columns(1),
             Block::make('products')->label(__('home_content.admin.home_page.blocks.products'))->schema([
                 $title(),
+                Textarea::make('intro')->label(__('home_content.admin.home_page.categories_intro'))->helperText(__('home_content.admin.home_page.categories_intro_help'))->rows(3)->maxLength(300)->columnSpanFull(),
                 Select::make('source')->label(__('home_content.admin.home_page.product_source'))->required()->live()->default(HomeBlocks::SOURCE_NEWEST)
                     ->options(collect(HomeBlocks::PRODUCT_SOURCES)->mapWithKeys(static fn (string $source): array => [$source => (string) __('home_content.admin.home_page.sources.'.$source)])->all()),
                 Select::make('count')->label(__('home_content.admin.home_page.count'))->options(self::numbers(HomeBlocks::MAX_ITEMS))->default(HomeBlocks::DEFAULT_ITEMS),
@@ -80,7 +87,6 @@ trait HomeBlockFields
             ]),
             $simple('contact'),
             ...HomeSectionFields::blocks(),
-            $simple('newsletter', false),
         ]);
     }
 

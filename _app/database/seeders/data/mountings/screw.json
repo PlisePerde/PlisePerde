@@ -4,274 +4,419 @@
         "tr": {
             "title": "Vidalı Plise Perde",
             "slug": "vidali-plise-perde",
-            "summary": "Vidalı montajda ray profili vida ve dübelle doğramaya, duvara ya da tavana sabitlenir; kalıcı kurulum içindir.",
-            "meta_title": "Vidalı Plise Perde Montajı Nasıl Yapılır?",
-            "meta_description": "Vidalı Plise Perde montajı ray profilini vida ve dübelle sabitler. Uygun yüzeyleri, kurulum adımlarını ve dikkat edilecek noktaları bu rehberde öğrenin.",
+            "summary": "Vidalı tipte aparatlar doğramaya, duvara ya da tavana vidalanır, ray onlara oturur. Zeminlere göre dikkatler, takma sırası ve sökümü bu sayfada.",
+            "meta_title": "Vidalı Plise Perde: Zemin, Adımlar ve Hatalar",
+            "meta_description": "Vidalı Plise Perde: PVC, alüminyum ve ahşap doğramada vidalama, doğru takma sırası, sık yapılan hatalar, çözümleri ve sökümde kalan küçük izler.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Vidalı Plise Perde Montajı Nedir?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Vidalı montajda perdenin üst ray profili vida ve dübelle pencere doğramasına, duvara ya da tavana sabitlenir. Perdenin yükünü doğrudan bu bağlantı noktaları taşır; bu yüzden ağır kumaşlı ve geniş perdeler için sık tercih edilir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>PVC, alüminyum ve ahşap doğramaya, beton ya da alçı duvara ve tavana uygulanabilir. Montaj tipi sipariş sırasında seçilir ya da belirtilir; kararsızsanız hizmet bölgelerinde keşif randevusu veya iletişim kanalları yardımcı olur.</p>"
+                    "text": "<p>Vidalı plise perde, rayı taşıyan aparatların doğramaya, duvara ya da tavana tutturulduğu tiptir. Aparatlar yerine oturunca ray onlara geçirilir. Bu yol matkap kullandırır, karşılığında <strong>kalıcı ve sarsılmaz bir bağ</strong> sunar. Geniş, ağır açıklıklarda firmalar çoğunlukla bu yolu önerir; yük sabit noktalara iner. Bedeli iz bırakmasıdır. Delik istemeyen kiracılar için uygun olan tip yapışkanlı ya da kancalıdır. Aşağıda zeminin neye izin verdiğini, uygulamanın sırasını ve sınırları bulacaksınız. <em>Ürünle gelen talimat</em> her durumda bu genel anlatımın önündedir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Ne Zaman Tercih Edilir?"
+                    "text": "Vida Hangi Zeminde Tutar?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>PVC, alüminyum ve ahşap çerçevenin hepsi vidayı kabul eder; fark, vidanın gireceği malzemeden doğar. Plastik profile vida dik girer, sıkma ölçülü yapılır. <strong>Fazla tork</strong> dişi sıyırır ve tutuşu zayıflatır. Alüminyumda önce ince bir kılavuz yuva açılır; uç, vidadan biraz daha incedir. Ahşapta küçük bir ön oyuk, liflerin çatlamasını önler. Cam çıtasında boy önem kazanır: <u>çıtanın derinliğine</u> uymayan uzun vida cama ulaşıp zarar verir. Isıcamlı cam balkonda bazı üreticiler bu yolu önermez. Orada yapışkanlı ya da kancalı seçenek öne çıkar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Zemin",
+                        "Vidalama biçimi",
+                        "Dikkat"
+                    ],
+                    "rows": [
+                        [
+                            "PVC doğrama",
+                            "Doğrudan, profile dik",
+                            "Fazla sıkma dişi sıyırır"
+                        ],
+                        [
+                            "Alüminyum doğrama",
+                            "Kılavuz delikle",
+                            "Vida çapına uygun uç seçin"
+                        ],
+                        [
+                            "Ahşap doğrama",
+                            "İnce ön delikle",
+                            "Ön delik çatlamayı önler"
+                        ],
+                        [
+                            "Cam çıtası",
+                            "Çıta derinliğine uygun kısa vida",
+                            "Uzun vida cama değebilir"
+                        ],
+                        [
+                            "Beton, tuğla ve gazbeton duvar",
+                            "Dübelle",
+                            "Dübel duvarın cinsine göre seçilir"
+                        ]
+                    ],
+                    "caption": "Zemine göre vidalama"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başlamadan Önce Hazırlanacaklar"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Geniş açıklıklı ve ağır kumaşlı perdelerde",
-                        "Duvar ya da tavana montaj gereken yerlerde",
-                        "Uzun süre aynı yerde kalacak perdelerde",
-                        "Ofis ve ticari mekânlarda",
-                        "Sık açılıp kapanan, yoğun kullanılan pencerelerde"
+                        "Paketle gelen aparatlar ve vidalar; başka vida aramak yerine bunları kullanın.",
+                        "Kalem ve metre; işaret konumları ölçülü olsun.",
+                        "Su terazisi; aparatlar aynı hizada durmalı.",
+                        "Akülü matkap ya da yıldız tornavida.",
+                        "Alüminyum ve ahşap için ince uçlu matkap.",
+                        "Duvara takılacaksa uygun dübel ve darbeli matkap."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Mekanik bir bağlantı olduğu için yapışkan ya da yaylı parçalara bağımlı değildir. Bu, kalıcı kurulum isteyenler için rahat bir seçenektir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Vidalı Montaj Nasıl Yapılır?"
+                    "text": "Vidalı Plise Perde Nasıl Takılır?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Perde rayını camın üstüne tutup vidalanacak noktaları kalemle işaretleyin; su terazisiyle hizayı kontrol edin.",
-                        "İşaretli noktalara uygun matkap ucuyla delikleri açın; duvara montajda dübelleri yerleştirin.",
-                        "Montaj braketlerini vidalarla sıkın ve bağlantının gevşek kalmadığından emin olun.",
-                        "Üst rayı braketlere oturtup klik sesi duyana kadar hafifçe itin.",
-                        "Kumaşın düzgün açılıp toplandığını deneyin; gerekirse gerdirme vidasıyla ince ayar yapın."
+                        "Aparat konumlarını işaretleyin; köşelerden eşit uzaklıkta ve aynı hizada olsunlar.",
+                        "Alüminyum ya da ahşapta kılavuz deliği açın; PVC'de çoğu kez gerekmez.",
+                        "Aparatı vidayla bağlayın; profile dik girin ve fazla sıkmayın.",
+                        "Her aparatın hizasını su terazisiyle kontrol edin.",
+                        "Rayı aparatlara oturtun; yerine geçtiğini elinizle yoklayın.",
+                        "Perdeyi birkaç kez açıp kapatın; kumaşın cama değmediğini görün."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sıra önemlidir: önce bütün taşıyıcıları takın, ardından rayı oturtun. Rayı yarım takılı bırakıp sıkmak gövdeyi eğer. Kumaşın cama değmemesi gerekir; sıkışan sıcaklık camı zorlar, bu yüzden araya boşluk bırakılır. Alman bir üreticide bu pay karartma kumaşta beş milimetredir. Taşıyıcılar birbirine göre kaymışsa perde yamuk durur. Böyle bir kayıkta sökmek ve yeniden yerleştirmek en temiz çözümdür. Üreticinin kendi ürünü için verdiği ölçü bu örneğin üstündedir. Takmadan önce kutudaki parça listesini sayın; eksik parça, yarım kalmış işin en sık sebebidir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Dikkat Edilecekler"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Delik İzi"
+                    "text": "Yaygın Hatalar ve Çözümleri"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Vidalı montajda doğramaya ya da duvara delik açılır. Perde söküldüğünde bu izler kalır. Kiracıysanız veya delik istemiyorsanız yapışkanlı ya da kancalı tipi değerlendirin.</p>"
+                    "text": "<p>Perde yamuk duruyorsa suçlu çoğunlukla hizadır. Birkaç milimetrelik kayma kumaşı bir yana iter. Su terazisi bu hatayı baştan yakalar. İkinci sık sorun, vidanın yuvasında dönüp gevşemesidir; fazla sıkma dişi sıyırır. Üçüncüsü, uzun vidanın çıtanın ötesine geçmesidir. Tablo üç belirtiyi nedeni ve çözümüyle eşler. Belirtiyi bulun, nedene bakın, çözümü uygulayın. Çoğu çözüm ek malzeme istemez; sökmek ve yeniden yerleştirmek yeter. Acele ederek sıkmak ise sorunu büyütür. Kalem izi her tutucunun tam merkezini göstermelidir. Ölçüyü iki kez almak da hatayı azaltır.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Yüzeye Uygun Bağlantı"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>PVC doğramada vidayı profilin içindeki çelik destek sacına denk getirmek bağlantıyı güçlendirir. Duvarda ise yüzeye uygun dübel kullanmak gerekir.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Gerekli Araçlar"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Matkap, uygun vida ve dübel ile su terazisi yeterlidir. Kendiniz takmak isterseniz sitedeki ölçü rehberi ve kılavuz size yol gösterir.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Belirti",
+                        "Olası neden",
+                        "Çözüm"
+                    ],
+                    "rows": [
+                        [
+                            "Perde yamuk duruyor",
+                            "Aparatlar aynı hizada değil",
+                            "Aparatı sökün, terazi ile yeniden işaretleyin"
+                        ],
+                        [
+                            "Vida dönüyor, tutmuyor",
+                            "Diş sıyrılmış, fazla sıkılmış",
+                            "Bir boy kalın vida kullanın ya da aparatı yeni noktaya taşıyın"
+                        ],
+                        [
+                            "Kumaş cama değiyor",
+                            "Aparatlar camdan yeterince uzak değil",
+                            "Boşluğu artırın; üreticinin ölçüsüne bakın"
+                        ],
+                        [
+                            "Cam çıtasında çatlak izi",
+                            "Vida çıtadan uzun",
+                            "Daha kısa vida kullanın"
+                        ]
+                    ],
+                    "caption": "Belirti, neden ve çözüm"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Vidalı Perdeyi Sökmek"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Vidalı montajda delik izi kalır mı?",
-                            "answer": "<p>Evet, perde söküldüğünde vida delikleri görünür kalır. İz istemiyorsanız yapışkanlı ya da kancalı tipe bakabilirsiniz.</p>"
-                        },
-                        {
-                            "question": "PVC doğramaya vida atmak doğramaya zarar verir mi?",
-                            "answer": "<p>Doğru noktaya uygulandığında vermez. Vidayı profilin içindeki çelik destek sacına denk getirmek hem bağlantıyı güçlendirir hem profili korur.</p>"
-                        },
-                        {
-                            "question": "Vidalı plise perdeyi kendim takabilir miyim?",
-                            "answer": "<p>Evet. Matkap, vida ve dübel ile su terazisi yeterlidir. Hizmet bölgelerinde isterseniz montaj hizmetini de siparişte seçebilirsiniz.</p>"
-                        },
-                        {
-                            "question": "Vidalı montaj hangi yüzeylere uygulanır?",
-                            "answer": "<p>PVC, alüminyum ve ahşap doğramaya, beton ya da alçı duvara ve tavana uygulanabilir. Duvarda uygun dübel kullanılır.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Söküldüğünde çerçevede küçük yuvalar kalır. Kiracıysanız bu izler teslimde sorun çıkarabilir. Plastik doğramada yuvalar, uygun bir dolgu macunuyla kapatılabilir; macunun rengi çerçeveye yakın seçilmelidir. Söküm sırası takmanın tersidir: önce ray ayrılır, sonra vidalar gevşetilir. Her birini tek tek, aynı yönde ve dik açıyla çevirin; profili sıyırmamak için hafifçe bastırın. Matkap istemiyorsanız bu sayfa size doğru adres değildir. <a href=\"/yapiskanli-plise-perde/\">Yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\">kancalı</a> tipe göz atın. Çıkardığınız vidaları küçük bir kutuda toplamak yeniden kurulumu hızlandırır. Kutu içeriğini atmayın.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Usta Çağırmalı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Yüksek bir camda merdiven üstünde iki elinizin de serbest olması gerekir. Zor ulaşılan açıklıkta ikinci bir kişi şarttır. Geniş ve ağır perdede tutunma noktası çoğalır, kayma payı da büyür. Duvarın cinsi bilinmiyorsa yanlış dübel seçmek kolaydır. Bu durumlarda <a href=\"/montaj/\">montaj hizmeti</a> ekibine danışın. Hizmet bölgesi dışındaysanız <a href=\"/olcu-rehberi/\">ölçü rehberi</a> ile çıta kesitinin fotoğrafı yeterli ipucu verir. Emin olmadığınız noktada başka bir tipi seçmek de geçerli bir karardır. Sorunuzu fotoğrafla birlikte iletmek çoğu zaman yeter. Doğru bilgi, yanlış deliği baştan engeller.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Vidalı plise perde pencereye zarar verir mi?",
+                    "answer": "Vida çerçevede küçük, kalıcı yuvalar bırakır. Dik girilen ve ölçülü sıkılan vida profili bozmaz. Fazla sıkma dişi sıyırır, uzun vida camı zorlar. Delik istemiyorsanız yapışkanlı ya da kancalı tipi seçin."
+                },
+                {
+                    "question": "Vidalı takmada PVC doğramaya kılavuz delik gerekir mi?",
+                    "answer": "PVC için çoğu talimat doğrudan vidalamayı anlatır. Alüminyumda kılavuz delik açılır, ahşapta ince bir ön delik çatlamayı önler. Ürünle gelen talimattaki ölçüyü esas alın."
+                },
+                {
+                    "question": "Isıcamlı cam balkonda vida kullanılır mı?",
+                    "answer": "Bazı üreticiler ısıcamlı cam balkon profilinde vidalamayı önermez ve yapışkanlı ya da kancalı seçeneği öne çıkarır. Doğrama üreticisine ya da perde sağlayıcınıza sorun."
+                },
+                {
+                    "question": "Vidalı perdeyi sonradan sökebilir miyim?",
+                    "answer": "Evet. Sökümde çerçevede yuvalar kalır; uygun bir dolgu macunu bunları kapatır. Kiralık evde bu izler teslimde sorun çıkarabilir."
                 }
             ]
         },
         "en": {
             "title": "Screwed Pleated Blind",
             "slug": "screwed-pleated-blind",
-            "summary": "In screwed installation, the headrail is fixed to the frame, wall or ceiling with screws and anchors, for a permanent setup.",
-            "meta_title": "Screwed Pleated Blind: How to Install It",
-            "meta_description": "Screwed Pleated Blind installation fixes the headrail with screws and plugs. Learn which surfaces suit it, the steps and what to watch out for.",
+            "summary": "In the screwed type, holders are screwed to the frame, wall or ceiling, and the headrail sits on them. This page covers substrates, installation order and removal.",
+            "meta_title": "Screwed Pleated Blind: Surface, Steps, Mistakes",
+            "meta_description": "Screwed Pleated Blind: screwing into PVC, aluminum and wood frames, the right installation order, common mistakes, fixes and small marks after removal.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What Is Screwed Pleated Blind Installation?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>In screwed installation, the blind's top rail profile is fixed to the window frame, wall or ceiling with screws and anchors. These fixing points carry the weight of the blind directly, which is why the type is often preferred for wide blinds and heavy fabrics.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>It can be applied to PVC, aluminum and wooden frames, and to concrete or plaster walls and ceilings. You choose or specify the installation type when you order; if you are unsure, a survey appointment in our service areas or our contact channels can help.</p>"
+                    "text": "<p>A screwed pleated blind is the type in which the holders that carry the headrail are fixed to the frame, wall or ceiling. Once the holders are in place, the headrail is fitted onto them. This method requires a drill, and in return it gives <strong>a permanent, rock-solid fixing</strong>. On wide, heavy openings, companies mostly recommend it; the load falls on fixed points. The cost is that it leaves marks. For tenants who want no holes, the adhesive or hook type is the better fit. Below you will find what the substrate allows, the order of work and the limits. <em>The instructions supplied with the product</em> always take precedence over this general description.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "When Is It Preferred?"
+                    "text": "Which Surface Will Hold a Screw?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>PVC, aluminum and wood frames all accept screws; the difference comes from the material the screw enters. In plastic profile, the screw goes in straight, and tightening is done with measure. <strong>Excess torque</strong> strips the thread and weakens the hold. In aluminum, a thin pilot hole is drilled first; the bit is slightly thinner than the screw. In wood, a small pilot hole prevents the grain from splitting. On a glazing bead, length matters: a long screw that does not match the <u>bead depth</u> reaches the glass and damages it. Some manufacturers do not recommend this method on double-glazed balcony profiles. There, the adhesive or hook option comes first.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Surface",
+                        "How to screw",
+                        "Watch out for"
+                    ],
+                    "rows": [
+                        [
+                            "PVC frame",
+                            "Directly, straight into the profile",
+                            "Overtightening strips the thread"
+                        ],
+                        [
+                            "Aluminum frame",
+                            "With a pilot hole",
+                            "Choose a bit that suits the screw diameter"
+                        ],
+                        [
+                            "Wood frame",
+                            "With a thin pilot hole",
+                            "A pilot hole prevents splitting"
+                        ],
+                        [
+                            "Glazing bead",
+                            "Short screw that suits the bead depth",
+                            "A long screw may touch the glass"
+                        ],
+                        [
+                            "Concrete, brick and aerated concrete wall",
+                            "With a wall plug",
+                            "Choose the plug to suit the wall type"
+                        ]
+                    ],
+                    "caption": "Screwing by surface"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Prepare Before You Start"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "For wide openings and blinds with heavy fabric",
-                        "Where installation on a wall or ceiling is required",
-                        "For blinds that will stay in the same place for a long time",
-                        "In offices and commercial spaces",
-                        "On windows that are opened and closed often and used heavily"
+                        "The holders and screws supplied in the pack; use these instead of looking for other screws.",
+                        "Pencil and tape measure; marked positions should be measured.",
+                        "Spirit level; the holders must sit at the same level.",
+                        "Cordless drill or Phillips screwdriver.",
+                        "Thin drill bit for aluminum and wood.",
+                        "For wall mounting, suitable wall plugs and a hammer drill."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Because it is a mechanical fixing, it does not depend on adhesive or spring-loaded parts. That makes it a comfortable choice for anyone who wants a permanent installation.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Is a Screwed Blind Installed?"
+                    "text": "How to Install a Screwed Pleated Blind"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Hold the blind rail against the top of the glass and mark the screw points with a pencil; check that it is level with a spirit level.",
-                        "Drill the holes at the marked points with a suitable drill bit; insert the anchors when mounting on a wall.",
-                        "Tighten the mounting brackets with the screws and make sure the fixing is not loose.",
-                        "Seat the top rail onto the brackets and push it gently until you hear a click.",
-                        "Test that the fabric opens and gathers smoothly; fine-tune it with the tension screw if needed."
+                        "Mark the holder positions; they should be equidistant from the corners and level with each other.",
+                        "On aluminum or wood, drill the pilot hole; on PVC it is often not needed.",
+                        "Fix the holder with a screw; go in straight and do not overtighten.",
+                        "Check the level of each holder with a spirit level.",
+                        "Seat the headrail on the holders; check by hand that it has snapped into place.",
+                        "Open and close the blind a few times; check that the fabric does not touch the glass."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The order matters: fit all the carriers first, then seat the headrail. Tightening a half-seated headrail bends the body. The fabric must not touch the glass; trapped heat stresses the glass, so a gap is left. For one German manufacturer, this gap is 5 mm on blackout fabric. If the carriers have shifted relative to each other, the blind hangs crooked. In that case, removing and refitting is the cleanest fix. The dimension a manufacturer gives for its own product overrides this example. Before installing, count the parts in the box; a missing part is the most common reason a job stalls.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "What to Watch Out For"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Drill Marks"
+                    "text": "Common Mistakes and Fixes"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Screwed installation means drilling holes in the frame or wall. These marks remain when the blind is removed. If you are a renter or do not want holes, consider the adhesive or hook type.</p>"
+                    "text": "<p>If the blind hangs crooked, the culprit is usually alignment. A shift of a few millimeters pushes the fabric to one side. A spirit level catches this error early. The second common problem is a screw that spins in its hole and loosens; overtightening strips the thread. The third is a long screw that goes beyond the bead. The table matches three symptoms with their cause and fix. Find the symptom, check the cause, apply the fix. Most fixes need no extra material; removing and refitting is enough. Tightening in a hurry only makes the problem worse. The pencil mark should show the exact center of each holder. Measuring twice also reduces errors.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "A Fixing That Suits the Surface"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>On a PVC frame, lining the screw up with the steel reinforcement inside the profile strengthens the fixing. On a wall, you need to use an anchor that suits the surface.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Tools You Need"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>A drill, suitable screws and anchors, and a spirit level are enough. If you want to install it yourself, the measuring guide and the manual on the site will guide you.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Likely cause",
+                        "Fix"
+                    ],
+                    "rows": [
+                        [
+                            "Blind hangs crooked",
+                            "Holders are not level with each other",
+                            "Remove the holder and mark again with a level"
+                        ],
+                        [
+                            "Screw spins and does not hold",
+                            "Thread is stripped from overtightening",
+                            "Use a screw one size thicker or move the holder to a new point"
+                        ],
+                        [
+                            "Fabric touches the glass",
+                            "Holders are not far enough from the glass",
+                            "Increase the gap; check the manufacturer's dimension"
+                        ],
+                        [
+                            "Crack marks on the glazing bead",
+                            "Screw is longer than the bead",
+                            "Use a shorter screw"
+                        ]
+                    ],
+                    "caption": "Symptom, cause and fix"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "Removing a Screwed Blind"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Does screwed installation leave drill marks?",
-                            "answer": "<p>Yes, the screw holes remain visible when the blind is removed. If you do not want marks, you can look at the adhesive or hook type.</p>"
-                        },
-                        {
-                            "question": "Does screwing into a PVC frame damage the frame?",
-                            "answer": "<p>Not when it is done at the right point. Lining the screw up with the steel reinforcement inside the profile both strengthens the fixing and protects the profile.</p>"
-                        },
-                        {
-                            "question": "Can I install a screwed pleated blind myself?",
-                            "answer": "<p>Yes. A drill, screws and anchors, and a spirit level are enough. In our service areas, you can also choose the installation service when you order.</p>"
-                        },
-                        {
-                            "question": "Which surfaces does screwed installation suit?",
-                            "answer": "<p>It can be applied to PVC, aluminum and wooden frames, and to concrete or plaster walls and ceilings. A suitable anchor is used on walls.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>When removed, small holes remain in the frame. If you rent, these marks can cause trouble at handover. On a plastic frame, the holes can be closed with a suitable filler; the filler's color should be close to the frame. The removal order is the reverse of installation: first the headrail comes off, then the screws are loosened. Turn each one separately, in the same direction and at a right angle; press lightly so you do not strip the profile. If you do not want a drill, this page is not the right address. Look at the <a href=\"/en/adhesive-pleated-blind/\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\">hook</a> type. Collecting the screws in a small box speeds up reinstallation. Do not throw away the box contents.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When to Call a Fitter"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>On a tall window, you need both hands free on the ladder. On a hard-to-reach opening, a second person is a must. On a wide, heavy blind, the fixing points multiply and the margin for slippage grows. If the wall type is unknown, it is easy to choose the wrong plug. In these cases, consult the <a href=\"/en/free-installation/\">installation service</a> team. If you are outside the service area, the <a href=\"/en/measuring-guide/\">measuring guide</a> and a photo of the bead section give enough clues. Choosing another type where you are unsure is also a valid decision. Sending your question with a photo is often enough. The right information prevents the wrong hole from the start.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Does a screwed pleated blind damage the window?",
+                    "answer": "Screws leave small, permanent holes in the frame. A screw driven in straight and tightened with measure does not damage the profile. Overtightening strips the thread, and a long screw stresses the glass. If you want no holes, choose the adhesive or hook type."
+                },
+                {
+                    "question": "Does a PVC frame need a pilot hole for screwed installation?",
+                    "answer": "For PVC, most instructions describe screwing directly. In aluminum, a pilot hole is drilled; in wood, a thin pilot hole prevents splitting. Follow the dimension in the instructions supplied with the product."
+                },
+                {
+                    "question": "Can screws be used on a double-glazed balcony?",
+                    "answer": "Some manufacturers do not recommend screwing into double-glazed balcony profiles and put the adhesive or hook option first. Ask the frame manufacturer or your blind supplier."
+                },
+                {
+                    "question": "Can I remove a screwed blind later?",
+                    "answer": "Yes. Removal leaves holes in the frame; a suitable filler closes them. In a rented home, these marks can cause trouble at handover."
                 }
             ]
         },
         "de": {
             "title": "Plissee mit Schrauben",
             "slug": "plissee-mit-schrauben",
-            "summary": "Bei der Montage mit Schrauben wird die Schiene mit Schrauben und Dübeln an Rahmen, Wand oder Decke befestigt; sie ist für dauerhafte Installationen gedacht.",
-            "meta_title": "Plissee mit Schrauben montieren: so geht es",
-            "meta_description": "Plissee mit Schrauben wird mit Schrauben und Dübeln fest an Rahmen, Wand oder Decke montiert. Passende Flächen, Montageschritte und wichtige Hinweise.",
+            "summary": "Beim Typ mit Schrauben werden Halter an Rahmen, Wand oder Decke geschraubt, die Schiene rastet ein. Hinweise je Untergrund, Montagereihenfolge und Demontage stehen hier.",
+            "meta_title": "Plissee mit Schrauben: Untergrund, Schritte, Fehler",
+            "meta_description": "Plissee mit Schrauben: Verschrauben an PVC-, Aluminium- und Holzrahmen, richtige Reihenfolge, häufige Fehler samt Lösungen und Spuren nach dem Ausbau.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Was ist die Montage eines Plissees mit Schrauben?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bei der Montage mit Schrauben wird die obere Schiene des Plissees mit Schrauben und Dübeln am Fensterrahmen, an der Wand oder an der Decke befestigt. Das Gewicht des Plissees tragen unmittelbar diese Befestigungspunkte; deshalb wird sie häufig für Plissees mit schwerem Stoff und große Breiten gewählt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Sie lässt sich an Rahmen aus PVC, Aluminium und Holz sowie an Wänden und Decken aus Beton oder Gips anwenden. Die Montageart wird bei der Bestellung ausgewählt oder angegeben; wenn Sie unsicher sind, helfen ein Besichtigungstermin in den Servicegebieten oder unsere Kontaktkanäle.</p>"
+                    "text": "<p>Beim Plissee mit Schrauben werden die Halter, die die Schiene tragen, an Rahmen, Wand oder Decke befestigt. Sitzen die Halter, wird die Schiene aufgesetzt. Dieser Weg braucht eine Bohrmaschine und bietet dafür <strong>eine dauerhafte, feste Verbindung</strong>. Bei breiten, schweren Öffnungen empfehlen Anbieter meist diesen Weg, weil die Last auf feste Punkte geht. Der Preis ist die Spur im Material. Mieter, die nicht bohren möchten, sind mit Klebeband oder Haken besser bedient. Unten finden Sie, was der Untergrund erlaubt, wie die Montage abläuft und wo die Grenzen liegen. <em>Die Anleitung des Produkts</em> geht dieser allgemeinen Darstellung in jedem Fall vor.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wann wird sie gewählt?"
+                    "text": "In welchem Untergrund halten Schrauben?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>PVC-, Aluminium- und Holzrahmen nehmen Schrauben an; der Unterschied liegt im Material, in das die Schraube greift. In Kunststoffprofile dreht man die Schraube senkrecht ein und zieht sie maßvoll an. <strong>Zu hohes Drehmoment</strong> überdreht das Gewinde und schwächt den Halt. In Aluminium wird zuerst ein dünnes Führungsloch gebohrt; der Bohrer ist etwas dünner als die Schraube. Bei Holz verhindert eine kleine Vorbohrung Risse in den Fasern. An der Glasleiste kommt es auf die Länge an: Eine lange Schraube, die nicht zur <u>Tiefe der Leiste</u> passt, erreicht das Glas und beschädigt es. Bei Isolierglas-Glasbalkonen raten manche Hersteller von diesem Weg ab. Dort bieten sich Klebeband oder Haken an.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Untergrund",
+                        "Art der Verschraubung",
+                        "Hinweis"
+                    ],
+                    "rows": [
+                        [
+                            "PVC-Rahmen",
+                            "Direkt, senkrecht ins Profil",
+                            "Zu festes Anziehen überdreht das Gewinde"
+                        ],
+                        [
+                            "Aluminiumrahmen",
+                            "Mit Führungsloch",
+                            "Bohrer passend zum Schraubendurchmesser wählen"
+                        ],
+                        [
+                            "Holzrahmen",
+                            "Mit dünner Vorbohrung",
+                            "Die Vorbohrung verhindert Risse"
+                        ],
+                        [
+                            "Glasleiste",
+                            "Kurze Schraube passend zur Leistentiefe",
+                            "Eine lange Schraube kann das Glas berühren"
+                        ],
+                        [
+                            "Wand aus Beton, Ziegel und Porenbeton",
+                            "Mit Dübel",
+                            "Der Dübel richtet sich nach der Wandart"
+                        ]
+                    ],
+                    "caption": "Verschraubung nach Untergrund"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Das sollten Sie vorbereiten"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Bei Plissees mit großer Breite und schwerem Stoff",
-                        "Dort, wo an Wand oder Decke montiert werden muss",
-                        "Bei Plissees, die lange am selben Ort bleiben",
-                        "In Büros und gewerblich genutzten Räumen",
-                        "An Fenstern, die häufig geöffnet und geschlossen werden und stark beansprucht sind"
+                        "Die mitgelieferten Halter und Schrauben; verwenden Sie diese, statt andere Schrauben zu suchen.",
+                        "Bleistift und Maßband; die Markierungen sollen exakt gemessen sein.",
+                        "Wasserwaage; die Halter müssen auf einer Höhe sitzen.",
+                        "Akkuschrauber oder Kreuzschlitz-Schraubendreher.",
+                        "Dünner Bohrer für Aluminium und Holz.",
+                        "Bei Wandmontage passende Dübel und eine Schlagbohrmaschine."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Da es sich um eine mechanische Verbindung handelt, ist sie nicht von Klebe- oder Federteilen abhängig. Das ist eine verlässliche Wahl für alle, die eine dauerhafte Installation wünschen.</p>"
                 },
                 {
                     "type": "heading",
@@ -282,302 +427,437 @@
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Halten Sie die Schiene oberhalb der Scheibe an, markieren Sie die Schraubpunkte mit einem Bleistift und prüfen Sie die Ausrichtung mit einer Wasserwaage.",
-                        "Bohren Sie die Löcher an den markierten Stellen mit einem passenden Bohrer; bei der Montage an der Wand setzen Sie die Dübel ein.",
-                        "Ziehen Sie die Montagehalter mit den Schrauben fest und achten Sie darauf, dass die Verbindung nicht wackelt.",
-                        "Setzen Sie die obere Schiene auf die Halter und drücken Sie leicht, bis Sie ein Klicken hören.",
-                        "Prüfen Sie, ob sich der Stoff sauber öffnen und zusammenschieben lässt; bei Bedarf stellen Sie mit der Spannschraube nach."
+                        "Markieren Sie die Halterpositionen; sie sollen gleich weit von den Ecken entfernt und auf einer Höhe liegen.",
+                        "Bohren Sie bei Aluminium oder Holz das Führungsloch; bei PVC ist es meist nicht nötig.",
+                        "Befestigen Sie den Halter mit der Schraube; drehen Sie senkrecht ein und ziehen Sie nicht zu fest an.",
+                        "Prüfen Sie die Lage jedes Halters mit der Wasserwaage.",
+                        "Setzen Sie die Schiene auf die Halter; fühlen Sie mit der Hand, ob sie eingerastet ist.",
+                        "Öffnen und schließen Sie das Plissee mehrmals; der Stoff darf das Glas nicht berühren."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Reihenfolge ist wichtig: Erst alle Träger montieren, dann die Schiene aufsetzen. Wird die Schiene halb eingesetzt und festgezogen, verzieht sich der Korpus. Der Stoff darf das Glas nicht berühren; gestaute Wärme belastet das Glas, deshalb bleibt ein Abstand. Bei einem deutschen Hersteller beträgt dieser Abstand bei Verdunkelungsstoff 5 mm. Sind die Träger gegeneinander verschoben, hängt das Plissee schief. In diesem Fall ist Abbauen und Neusetzen die sauberste Lösung. Das Maß, das der Hersteller für sein Produkt angibt, geht diesem Beispiel vor. Zählen Sie vor der Montage die Teile im Karton; fehlende Teile sind der häufigste Grund für unfertige Arbeit.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Was zu beachten ist"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Bohrlöcher"
+                    "text": "Häufige Fehler und Lösungen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Bei der Montage mit Schrauben werden Löcher in den Rahmen oder die Wand gebohrt. Wenn das Plissee abgenommen wird, bleiben diese Spuren zurück. Wenn Sie zur Miete wohnen oder nicht bohren möchten, ziehen Sie die Montage mit Klebeband oder mit Haken in Betracht.</p>"
+                    "text": "<p>Hängt das Plissee schief, liegt es meist an der Ausrichtung. Eine Abweichung von wenigen Millimetern schiebt den Stoff zur Seite. Die Wasserwaage zeigt diesen Fehler von Anfang an. Das zweite häufige Problem: Die Schraube dreht im Loch durch und lockert sich; zu festes Anziehen überdreht das Gewinde. Drittens ragt eine zu lange Schraube über die Leiste hinaus. Die Tabelle ordnet drei Symptome ihrer Ursache und Lösung zu. Finden Sie das Symptom, lesen Sie die Ursache, setzen Sie die Lösung um. Die meisten Lösungen brauchen kein zusätzliches Material; Abbauen und neu Setzen genügt. Hastiges Anziehen vergrößert das Problem. Die Bleistiftmarkierung muss die Mitte jedes Halters zeigen. Auch doppeltes Messen verringert Fehler.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Passende Befestigung für die Fläche"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bei PVC-Rahmen verstärkt es die Verbindung, wenn die Schraube auf das Stahlblech im Inneren des Profils trifft. In der Wand ist ein zur Fläche passender Dübel erforderlich.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Benötigtes Werkzeug"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bohrmaschine, passende Schrauben und Dübel sowie eine Wasserwaage genügen. Wenn Sie selbst montieren möchten, führen Sie die Anleitung zum Aufmaß und die Montageanleitung auf der Website durch den Vorgang.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Mögliche Ursache",
+                        "Lösung"
+                    ],
+                    "rows": [
+                        [
+                            "Das Plissee hängt schief",
+                            "Die Halter liegen nicht auf einer Höhe",
+                            "Halter abnehmen, mit der Wasserwaage neu anzeichnen"
+                        ],
+                        [
+                            "Die Schraube dreht durch, hält nicht",
+                            "Gewinde überdreht, zu fest angezogen",
+                            "Eine dickere Schraube verwenden oder den Halter an eine neue Stelle versetzen"
+                        ],
+                        [
+                            "Der Stoff berührt das Glas",
+                            "Die Halter sitzen nicht weit genug vom Glas entfernt",
+                            "Abstand vergrößern; Maß des Herstellers beachten"
+                        ],
+                        [
+                            "Rissspuren an der Glasleiste",
+                            "Die Schraube ist länger als die Leiste",
+                            "Eine kürzere Schraube verwenden"
+                        ]
+                    ],
+                    "caption": "Symptom, Ursache und Lösung"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Plissee mit Schrauben abbauen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Bleiben bei der Montage mit Schrauben Bohrlöcher zurück?",
-                            "answer": "<p>Ja, wenn das Plissee abgenommen wird, bleiben die Schraublöcher sichtbar. Wenn Sie keine Spuren möchten, sehen Sie sich die Montage mit Klebeband oder mit Haken an.</p>"
-                        },
-                        {
-                            "question": "Beschädigt das Einschrauben den PVC-Rahmen?",
-                            "answer": "<p>Nein, wenn an der richtigen Stelle geschraubt wird. Trifft die Schraube auf das Stahlblech im Inneren des Profils, wird die Verbindung stärker und das Profil geschont.</p>"
-                        },
-                        {
-                            "question": "Kann ich ein Plissee mit Schrauben selbst montieren?",
-                            "answer": "<p>Ja. Bohrmaschine, Schrauben und Dübel sowie eine Wasserwaage genügen. In den Servicegebieten können Sie bei der Bestellung auch die Montage dazubuchen.</p>"
-                        },
-                        {
-                            "question": "Für welche Flächen ist die Montage mit Schrauben geeignet?",
-                            "answer": "<p>Sie lässt sich an Rahmen aus PVC, Aluminium und Holz sowie an Wänden und Decken aus Beton oder Gips anwenden. In der Wand werden passende Dübel verwendet.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Nach dem Ausbau bleiben kleine Löcher im Rahmen. Als Mieter können Sie bei der Übergabe deshalb Ärger bekommen. Bei Kunststoffrahmen lassen sich die Löcher mit passender Spachtelmasse schließen; die Farbe sollte dem Rahmen nahekommen. Der Abbau läuft umgekehrt zur Montage: erst die Schiene lösen, dann die Schrauben. Drehen Sie jede einzeln, in gleicher Richtung und im rechten Winkel; drücken Sie leicht an, damit das Profil nicht beschädigt wird. Wenn Sie nicht bohren möchten, ist diese Seite nicht die richtige. Schauen Sie sich den Typ <a href=\"/de/plissee-mit-klebeband/\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\">mit Haken</a> an. Sammeln Sie die ausgebauten Schrauben in einer kleinen Box, das beschleunigt den Wiederaufbau. Werfen Sie den Inhalt der Packung nicht weg.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann eine Fachkraft sinnvoll ist"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Auf einer Leiter vor einem hohen Fenster müssen beide Hände frei sein. Bei schwer erreichbarer Öffnung ist eine zweite Person Pflicht. Bei breitem, schwerem Plissee nehmen die Befestigungspunkte zu, und auch der Spielraum für Verrutschen wächst. Ist die Wandart unbekannt, wählt man leicht den falschen Dübel. Fragen Sie in diesen Fällen das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a>. Außerhalb des Servicegebiets reichen die <a href=\"/de/messanleitung/\">Messanleitung</a> und ein Foto des Leistenprofils als Hinweis. Wer unsicher ist, entscheidet sich besser für einen anderen Typ. Meist genügt es, die Frage mit einem Foto zu senden. Richtige Angaben verhindern das falsche Loch von vornherein.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Beschädigt ein Plissee mit Schrauben das Fenster?",
+                    "answer": "Die Schraube hinterlässt kleine, dauerhafte Löcher im Rahmen. Senkrecht eingedrehte und maßvoll angezogene Schrauben beschädigen das Profil nicht. Zu festes Anziehen überdreht das Gewinde, eine zu lange Schraube belastet das Glas. Wenn Sie nicht bohren möchten, wählen Sie den Typ mit Klebeband oder Haken."
+                },
+                {
+                    "question": "Braucht ein PVC-Rahmen beim Verschrauben ein Führungsloch?",
+                    "answer": "Für PVC beschreiben die meisten Anleitungen direktes Verschrauben. In Aluminium wird ein Führungsloch gebohrt, bei Holz verhindert eine dünne Vorbohrung Risse. Maßgeblich ist das Maß in der Anleitung des Produkts."
+                },
+                {
+                    "question": "Darf man bei Isolierglas-Glasbalkonen schrauben?",
+                    "answer": "Manche Hersteller raten bei Isolierglas-Profilen von Glasbalkonen vom Verschrauben ab und empfehlen Klebeband oder Haken. Fragen Sie den Rahmenhersteller oder Ihren Plissee-Anbieter."
+                },
+                {
+                    "question": "Kann ich ein verschraubtes Plissee später wieder abbauen?",
+                    "answer": "Ja. Nach dem Abbau bleiben Löcher im Rahmen; passende Spachtelmasse verschließt sie. In einer Mietwohnung können diese Spuren bei der Übergabe Probleme machen."
                 }
             ]
         },
         "nl": {
             "title": "Plisségordijn met schroeven",
             "slug": "plissegordijn-met-schroeven",
-            "summary": "Bij montage met schroeven wordt het railprofiel met schroeven en pluggen aan kozijn, muur of plafond bevestigd; voor een permanente plaatsing.",
-            "meta_title": "Plisségordijn met schroeven monteren: zo werkt het",
-            "meta_description": "Plisségordijn met schroeven wordt met schroeven en pluggen vastgezet op kozijn, muur of plafond. Lees welke oppervlakken geschikt zijn en hoe u monteert.",
+            "summary": "Bij het type met schroeven worden houders aan kozijn, muur of plafond geschroefd en klikt het profiel erop. Aandachtspunten per ondergrond, volgorde en demontage.",
+            "meta_title": "Plisségordijn met schroeven: ondergrond en stappen",
+            "meta_description": "Plisségordijn met schroeven: schroeven in pvc-, aluminium en houten kozijnen, montagevolgorde, veelgemaakte fouten, oplossingen en sporen na demontage.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wat is montage met schroeven?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bij montage met schroeven wordt het bovenste railprofiel van het gordijn met schroeven en pluggen aan het raamkozijn, de muur of het plafond bevestigd. De belasting van het gordijn wordt direct door deze bevestigingspunten gedragen; daarom wordt dit type vaak gekozen voor brede gordijnen met zware stof.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het is toepasbaar op kozijnen van pvc, aluminium en hout en op muren en plafonds van beton of gips. Het montagetype kiest of vermeldt u tijdens het bestellen; bent u er niet zeker van, dan helpen een afspraak voor opmeten in de servicegebieden of onze contactkanalen.</p>"
+                    "text": "<p>Een plisségordijn met schroeven is het type waarbij de houders die het profiel dragen aan kozijn, muur of plafond worden vastgezet. Zitten de houders op hun plek, dan wordt het profiel erop gezet. Deze methode vraagt een boormachine, maar geeft <strong>een blijvende, stevige bevestiging</strong>. Bij brede, zware openingen adviseren leveranciers meestal deze weg; de belasting komt op vaste punten terecht. De prijs is dat er sporen achterblijven. Voor huurders die niet willen boren zijn de types met tape of haken geschikter. Hieronder leest u wat de ondergrond toelaat, in welke volgorde u werkt en waar de grenzen liggen. <em>De instructie bij het product</em> gaat altijd voor op deze algemene uitleg.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wanneer kiest u dit type?"
+                    "text": "Op welke ondergrond houdt een schroef?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pvc-, aluminium en houten kozijnen nemen allemaal een schroef aan; het verschil zit in het materiaal waarin de schroef komt. In kunststof profiel gaat de schroef haaks naar binnen en draait u met mate vast. <strong>Te veel kracht</strong> beschadigt de draad en verzwakt de grip. Bij aluminium boort u eerst een dun voorgaatje; de boor is iets dunner dan de schroef. Bij hout voorkomt een klein voorgaatje dat de vezels splijten. Bij een glaslat telt de lengte: een lange schroef die niet bij <u>de diepte van de lat</u> past, raakt het glas en beschadigt het. Bij een glazen balkon met dubbel glas raden sommige fabrikanten deze methode af. Daar komen de plak- of hangvariant naar voren.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Ondergrond",
+                        "Manier van schroeven",
+                        "Let op"
+                    ],
+                    "rows": [
+                        [
+                            "Pvc-kozijn",
+                            "Direct, haaks op het profiel",
+                            "Te strak vastdraaien beschadigt de draad"
+                        ],
+                        [
+                            "Aluminium kozijn",
+                            "Met een voorgaatje",
+                            "Kies een boor die bij de schroefdiameter past"
+                        ],
+                        [
+                            "Houten kozijn",
+                            "Met een dun voorgaatje",
+                            "Het voorgaatje voorkomt scheuren"
+                        ],
+                        [
+                            "Glaslat",
+                            "Korte schroef die bij de diepte van de lat past",
+                            "Een lange schroef kan het glas raken"
+                        ],
+                        [
+                            "Beton, baksteen en cellenbeton",
+                            "Met een plug",
+                            "Kies de plug op basis van het type muur"
+                        ]
+                    ],
+                    "caption": "Schroeven per ondergrond"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat u vooraf klaarlegt"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Bij gordijnen met een brede opening en zware stof",
-                        "Op plekken waar montage aan muur of plafond nodig is",
-                        "Bij gordijnen die lange tijd op dezelfde plek blijven hangen",
-                        "In kantoren en zakelijke ruimtes",
-                        "Bij ramen die vaak worden geopend en gesloten en intensief worden gebruikt"
+                        "De houders en schroeven uit de verpakking; gebruik die in plaats van andere schroeven te zoeken.",
+                        "Potlood en meetlint; de markeringen moeten kloppen.",
+                        "Een waterpas; de houders moeten op één lijn zitten.",
+                        "Een accuboormachine of kruiskopschroevendraaier.",
+                        "Een dunne boor voor aluminium en hout.",
+                        "Bij montage op de muur: passende pluggen en een slagboormachine."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Omdat het een mechanische bevestiging is, hangt het niet af van lijm of veerdelen. Dat is een prettige keuze voor wie een permanente plaatsing wil.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Zo monteert u met schroeven"
+                    "text": "Een plisségordijn met schroeven monteren"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Houd de gordijnrail boven het glas en markeer de schroefpunten met een potlood; controleer de uitlijning met een waterpas.",
-                        "Boor de gaten met een geschikte boor op de gemarkeerde punten; plaats bij montage in een muur de pluggen.",
-                        "Draai de montagebeugels vast met schroeven en controleer of de bevestiging nergens los zit.",
-                        "Plaats de bovenrail op de beugels en duw hem lichtjes aan tot u een klik hoort.",
-                        "Probeer of de stof soepel opent en sluit; stel zo nodig bij met de spanschroef."
+                        "Markeer de posities van de houders; ze moeten op gelijke afstand van de hoeken en op één lijn liggen.",
+                        "Boor bij aluminium of hout een voorgaatje; bij pvc is dat meestal niet nodig.",
+                        "Schroef de houder vast; draai haaks in en niet te strak.",
+                        "Controleer de stand van elke houder met de waterpas.",
+                        "Plaats het profiel op de houders en voel met de hand of het goed vastzit.",
+                        "Open en sluit het gordijn een paar keer en controleer dat de stof het glas niet raakt."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De volgorde is belangrijk: monteer eerst alle dragers en zet daarna het profiel erop. Een half geplaatst profiel dat u vastzet, trekt de behuizing scheef. De stof mag het glas niet raken; opgesloten warmte belast het glas, en daarom blijft er ruimte over. Bij een Duitse fabrikant is die ruimte bij verduisterende stof 5 mm. Zijn de dragers ten opzichte van elkaar verschoven, dan hangt het gordijn scheef. Dan is demonteren en opnieuw plaatsen de nette oplossing. De maat die de fabrikant voor zijn eigen product opgeeft, gaat boven dit voorbeeld. Tel vóór het monteren de onderdelen in de doos; ontbrekende onderdelen zijn de vaakste reden dat een klus half blijft liggen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Waar u op moet letten"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Boorgaten"
+                    "text": "Veelgemaakte fouten en oplossingen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Bij montage met schroeven worden gaten in het kozijn of de muur geboord. Als het gordijn wordt verwijderd, blijven deze sporen zichtbaar. Bent u huurder of wilt u niet boren, overweeg dan het type met tape of haken.</p>"
+                    "text": "<p>Hangt het gordijn scheef, dan ligt de oorzaak meestal bij de uitlijning. Een verschuiving van enkele millimeters duwt de stof opzij. Een waterpas voorkomt deze fout vooraf. Het tweede veelvoorkomende probleem is een schroef die in zijn gat blijft draaien; te strak aandraaien beschadigt de draad. Het derde is een lange schroef die voorbij de lat komt. De tabel koppelt drie klachten aan oorzaak en oplossing. Zoek de klacht, bekijk de oorzaak en pas de oplossing toe. De meeste oplossingen vragen geen extra materiaal; demonteren en opnieuw plaatsen is genoeg. Haastig vastdraaien maakt het probleem groter. Het potloodstreepje moet het midden van elke houder aanwijzen. Twee keer meten verkleint de kans op fouten.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Bevestiging die bij het oppervlak past"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bij een pvc-kozijn versterkt u de bevestiging door de schroef op de stalen versterkingsplaat in het profiel te laten uitkomen. In een muur gebruikt u een plug die bij het oppervlak past.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Benodigd gereedschap"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Een boor, passende schroeven en pluggen en een waterpas zijn voldoende. Wilt u het zelf monteren, dan helpen de meetgids en de handleiding op de site u op weg.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Klacht",
+                        "Mogelijke oorzaak",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "Het gordijn hangt scheef",
+                            "De houders liggen niet op één lijn",
+                            "Haal de houder los en markeer opnieuw met de waterpas"
+                        ],
+                        [
+                            "De schroef draait door en houdt niet",
+                            "De draad is beschadigd, te strak aangedraaid",
+                            "Gebruik een dikkere schroef of verplaats de houder naar een nieuw punt"
+                        ],
+                        [
+                            "De stof raakt het glas",
+                            "De houders staan te dicht bij het glas",
+                            "Vergroot de ruimte; raadpleeg de maat van de fabrikant"
+                        ],
+                        [
+                            "Scheurtje in de glaslat",
+                            "De schroef is langer dan de lat",
+                            "Gebruik een kortere schroef"
+                        ]
+                    ],
+                    "caption": "Klacht, oorzaak en oplossing"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Het gordijn met schroeven verwijderen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Blijven er boorgaten achter bij montage met schroeven?",
-                            "answer": "<p>Ja, als het gordijn wordt verwijderd, blijven de schroefgaten zichtbaar. Wilt u geen sporen, dan kunt u het type met tape of haken bekijken.</p>"
-                        },
-                        {
-                            "question": "Beschadigt een schroef in een pvc-kozijn het kozijn?",
-                            "answer": "<p>Niet als de schroef op de juiste plek wordt geplaatst. Laat u de schroef op de stalen versterkingsplaat in het profiel uitkomen, dan wordt de bevestiging sterker en blijft het profiel beschermd.</p>"
-                        },
-                        {
-                            "question": "Kan ik een plisségordijn met schroeven zelf monteren?",
-                            "answer": "<p>Ja. Een boor, schroeven, pluggen en een waterpas zijn voldoende. In de servicegebieden kunt u bij het bestellen ook de montageservice kiezen.</p>"
-                        },
-                        {
-                            "question": "Op welke oppervlakken kan montage met schroeven worden toegepast?",
-                            "answer": "<p>Het is toepasbaar op kozijnen van pvc, aluminium en hout en op muren en plafonds van beton of gips. In een muur wordt een passende plug gebruikt.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Na demontage blijven kleine gaten in het kozijn achter. Bij een huurwoning kunnen die sporen bij de oplevering problemen geven. In kunststof kozijnen kunt u de gaten met een geschikt vulmiddel dichtmaken; kies een kleur die dicht bij het kozijn ligt. De demontage gaat in omgekeerde volgorde: eerst het profiel eraf, dan de schroeven los. Draai ze een voor een, in dezelfde richting en haaks, en druk licht aan om het profiel niet te beschadigen. Wilt u niet boren, dan is deze pagina niet de juiste. Kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\">met haken</a>. Bewaar de schroeven in een doosje; dat versnelt een nieuwe montage. Gooi de inhoud van de doos niet weg.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer schakelt u een vakman in?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij een hoog raam moet u op de ladder beide handen vrij hebben. Bij een moeilijk bereikbare opening is een tweede persoon noodzakelijk. Bij een breed, zwaar gordijn komen er meer bevestigingspunten en wordt de marge voor verschuiving groter. Kent u het type muur niet, dan kiest u gemakkelijk de verkeerde plug. Vraag in die gevallen advies aan het team van de <a href=\"/nl/gratis-montage/\">montageservice</a>. Woont u buiten het servicegebied, dan geven de <a href=\"/nl/meetgids/\">meetgids</a> en een foto van de doorsnede van de lat genoeg aanwijzingen. Kiest u bij twijfel een ander type, dan is dat ook een goede beslissing. Meestal volstaat het om uw vraag met een foto te sturen. Juiste informatie voorkomt een verkeerd gat.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Beschadigt een plisségordijn met schroeven het raam?",
+                    "answer": "De schroef laat kleine, blijvende gaten in het kozijn achter. Een schroef die haaks en met mate wordt vastgedraaid, beschadigt het profiel niet. Te strak aandraaien beschadigt de draad en een lange schroef belast het glas. Wilt u niet boren, kies dan het type met tape of haken."
+                },
+                {
+                    "question": "Is bij pvc-kozijnen een voorgaatje nodig voor schroeven?",
+                    "answer": "Voor pvc beschrijven de meeste instructies direct schroeven. Bij aluminium boort u een voorgaatje; bij hout voorkomt een dun voorgaatje scheuren. Volg de maat in de instructie bij het product."
+                },
+                {
+                    "question": "Kunnen schroeven worden gebruikt bij een glazen balkon met dubbel glas?",
+                    "answer": "Sommige fabrikanten raden schroeven in het profiel van een glazen balkon met dubbel glas af en kiezen liever de plak- of hangvariant. Vraag het aan de kozijnfabrikant of uw gordijnleverancier."
+                },
+                {
+                    "question": "Kan ik een gordijn met schroeven later weer verwijderen?",
+                    "answer": "Ja. Na demontage blijven er gaten in het kozijn; met een geschikt vulmiddel maakt u ze dicht. In een huurwoning kunnen die sporen bij de oplevering problemen geven."
                 }
             ]
         },
         "fr": {
             "title": "Store plissé vissé",
             "slug": "store-plisse-visse",
-            "summary": "Avec le montage vissé, le rail se fixe par vis et chevilles sur le dormant, le mur ou le plafond : c’est une installation durable.",
-            "meta_title": "Store plissé vissé : comment le poser ?",
-            "meta_description": "Store plissé vissé : le rail se fixe avec vis et chevilles sur l’ouvrant, le mur ou le plafond. Surfaces adaptées, étapes de pose et points d’attention.",
+            "summary": "Dans le type vissé, les supports sont vissés au châssis, au mur ou au plafond, et le rail s'y emboîte. Précautions par support, ordre de pose et dépose sont détaillés ici.",
+            "meta_title": "Store plissé vissé : supports, étapes et erreurs",
+            "meta_description": "Store plissé vissé : vissage sur châssis PVC, aluminium et bois, ordre de pose correct, erreurs fréquentes, solutions et traces laissées à la dépose.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Qu’est-ce que le montage vissé d’un store plissé ?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Avec le montage vissé, le profilé de rail supérieur du store se fixe par vis et chevilles sur le dormant de la fenêtre, le mur ou le plafond. Ce sont ces points de fixation qui supportent directement le poids du store, ce qui explique qu’on le choisisse souvent pour les stores larges ou à tissu lourd.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Il s’applique aux dormants en PVC, en aluminium et en bois, ainsi qu’aux murs en béton ou en plâtre et aux plafonds. Le type de montage se choisit ou s’indique lors de la commande. Si vous hésitez, le rendez-vous de visite dans nos zones de service ou nos moyens de contact vous aident.</p>"
+                    "text": "<p>Le store plissé vissé est le type où les supports qui portent le rail sont fixés au châssis, au mur ou au plafond. Une fois les supports en place, le rail s'y engage. Cette méthode demande une perceuse, mais elle offre <strong>une fixation durable et solide</strong>. Pour les grandes ouvertures lourdes, les fabricants recommandent le plus souvent cette voie ; la charge se répartit sur des points fixes. Son prix est la trace laissée. Pour les locataires qui refusent de percer, le type adhésif ou à crochets convient mieux. Vous trouverez ci-dessous ce que permet chaque support, l'ordre de pose et les limites. <em>La notice fournie avec le produit</em> l'emporte toujours sur ce guide général.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Quand le choisir ?"
+                    "text": "Sur quel support la vis tient-elle ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les cadres en PVC, en aluminium et en bois acceptent tous la vis ; la différence vient du matériau où la vis pénètre. Dans le profilé plastique, la vis entre perpendiculairement et le serrage reste mesuré. <strong>Un couple excessif</strong> arrache le filet et affaiblit la tenue. Sur l'aluminium, on perce d'abord un avant-trou fin, dont le foret est un peu plus mince que la vis. Dans le bois, un petit avant-trou évite la fente des fibres. Sur une parclose, la longueur compte : une vis trop longue pour <u>la profondeur de la parclose</u> atteint le verre et l'abîme. Sur un balcon vitré à double vitrage, certains fabricants déconseillent cette voie. L'option adhésive ou à crochets s'impose alors.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Support",
+                        "Mode de vissage",
+                        "Attention"
+                    ],
+                    "rows": [
+                        [
+                            "Châssis en PVC",
+                            "Directement, perpendiculaire au profilé",
+                            "Un serrage excessif arrache le filet"
+                        ],
+                        [
+                            "Châssis en aluminium",
+                            "Avec un avant-trou",
+                            "Choisissez un foret adapté au diamètre de la vis"
+                        ],
+                        [
+                            "Châssis en bois",
+                            "Avec un fin avant-trou",
+                            "L'avant-trou évite la fente"
+                        ],
+                        [
+                            "Parclose",
+                            "Vis courte adaptée à la profondeur de la parclose",
+                            "Une vis longue peut toucher le verre"
+                        ],
+                        [
+                            "Mur en béton, brique et béton cellulaire",
+                            "Avec une cheville",
+                            "La cheville se choisit selon la nature du mur"
+                        ]
+                    ],
+                    "caption": "Vissage selon le support"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "À préparer avant de commencer"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Pour les stores de grande largeur et à tissu lourd",
-                        "Là où un montage au mur ou au plafond est nécessaire",
-                        "Pour les stores qui resteront longtemps au même endroit",
-                        "Dans les bureaux et les locaux commerciaux",
-                        "Pour les fenêtres très utilisées, souvent ouvertes et fermées"
+                        "Les supports et les vis fournis dans l'emballage ; utilisez-les plutôt que de chercher d'autres vis.",
+                        "Un crayon et un mètre ; les repères doivent être mesurés.",
+                        "Un niveau à bulle ; les supports doivent rester alignés.",
+                        "Une perceuse-visseuse ou un tournevis cruciforme.",
+                        "Un foret fin pour l'aluminium et le bois.",
+                        "Pour un mur : une cheville adaptée et une perceuse à percussion."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Comme il s’agit d’une fixation mécanique, elle ne dépend ni d’un adhésif ni de pièces à ressort. C’est un choix rassurant pour qui souhaite une installation durable.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment réaliser le montage vissé ?"
+                    "text": "Comment poser un store plissé vissé ?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Placez le rail au-dessus de la vitre et marquez au crayon les points à visser, puis vérifiez l’alignement au niveau à bulle.",
-                        "Percez les trous aux points marqués avec une mèche adaptée, et mettez en place les chevilles en cas de pose sur un mur.",
-                        "Serrez les consoles de montage avec les vis et assurez-vous que la fixation ne bouge pas.",
-                        "Posez le rail supérieur sur les consoles et poussez doucement jusqu’au clic.",
-                        "Testez l’ouverture et le repli du tissu, et réglez finement avec la vis de tension si nécessaire."
+                        "Repérez la position des supports ; ils doivent être à égale distance des angles et alignés.",
+                        "Percez l'avant-trou sur l'aluminium ou le bois ; sur le PVC, il est souvent inutile.",
+                        "Fixez le support à la vis ; entrez perpendiculairement au profilé sans trop serrer.",
+                        "Contrôlez l'alignement de chaque support au niveau à bulle.",
+                        "Emboîtez le rail dans les supports ; vérifiez à la main qu'il est bien en place.",
+                        "Ouvrez et fermez le store plusieurs fois ; vérifiez que le tissu ne touche pas le verre."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>L'ordre compte : posez d'abord tous les supports, puis engagez le rail. Serrer un rail à moitié engagé tord le corps du store. Le tissu ne doit pas toucher le verre ; la chaleur emprisonnée sollicite la vitre, d'où ce jeu. Chez un fabricant allemand, ce jeu est de 5 mm pour un tissu occultant. Si les supports sont décalés l'un par rapport à l'autre, le store pend de travers. Dans ce cas, déposer et reposer reste la solution la plus propre. La cote donnée par le fabricant pour son produit prime sur cet exemple. Avant la pose, comptez les pièces de la boîte ; une pièce manquante est la cause la plus fréquente d'un travail interrompu.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Points d’attention"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Trace des perçages"
+                    "text": "Erreurs fréquentes et solutions"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le montage vissé implique de percer le dormant ou le mur. Ces traces restent une fois le store déposé. Si vous êtes locataire ou ne souhaitez pas de perçage, envisagez le type adhésif ou à crochets.</p>"
+                    "text": "<p>Si le store pend de travers, le coupable est le plus souvent l'alignement. Un décalage de quelques millimètres pousse le tissu d'un côté. Le niveau à bulle repère cette erreur d'emblée. Deuxième problème courant : la vis tourne dans son logement et se desserre ; un serrage excessif arrache le filet. Troisième cas : une vis trop longue dépasse la parclose. Le tableau associe trois symptômes à leur cause et à leur solution. Repérez le symptôme, consultez la cause, appliquez la solution. La plupart des corrections n'exigent aucun matériel supplémentaire ; déposer et reposer suffit. Serrer dans la précipitation aggrave le problème. Le trait de crayon doit indiquer le centre exact de chaque support. Mesurer deux fois réduit aussi l'erreur.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Fixation adaptée à la surface"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Sur un dormant en PVC, placer la vis au niveau du renfort en acier à l’intérieur du profilé renforce la fixation. Sur un mur, il faut utiliser une cheville adaptée à la surface.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Outils nécessaires"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Une perceuse, des vis et chevilles adaptées et un niveau à bulle suffisent. Si vous souhaitez poser le store vous-même, le guide de mesure et le mode d’emploi du site vous accompagnent.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptôme",
+                        "Cause probable",
+                        "Solution"
+                    ],
+                    "rows": [
+                        [
+                            "Le store pend de travers",
+                            "Les supports ne sont pas alignés",
+                            "Déposez le support, repérez de nouveau au niveau à bulle"
+                        ],
+                        [
+                            "La vis tourne sans tenir",
+                            "Filet arraché, serrage excessif",
+                            "Utilisez une vis plus grosse ou déplacez le support à un nouvel endroit"
+                        ],
+                        [
+                            "Le tissu touche le verre",
+                            "Les supports ne sont pas assez éloignés du verre",
+                            "Augmentez le jeu ; consultez la cote du fabricant"
+                        ],
+                        [
+                            "Trace de fissure sur la parclose",
+                            "Vis plus longue que la parclose",
+                            "Utilisez une vis plus courte"
+                        ]
+                    ],
+                    "caption": "Symptôme, cause et solution"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Déposer un store vissé"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Le montage vissé laisse-t-il des traces de perçage ?",
-                            "answer": "<p>Oui, les trous de vis restent visibles une fois le store déposé. Si vous ne voulez pas de traces, vous pouvez regarder le type adhésif ou à crochets.</p>"
-                        },
-                        {
-                            "question": "Visser dans un dormant en PVC l’abîme-t-il ?",
-                            "answer": "<p>Non, si la vis est placée au bon endroit. La positionner au niveau du renfort en acier à l’intérieur du profilé renforce la fixation et protège le profilé.</p>"
-                        },
-                        {
-                            "question": "Puis-je poser moi-même un store plissé vissé ?",
-                            "answer": "<p>Oui. Une perceuse, des vis et chevilles et un niveau à bulle suffisent. Dans nos zones de service, vous pouvez aussi choisir le service de pose lors de la commande.</p>"
-                        },
-                        {
-                            "question": "Sur quelles surfaces le montage vissé s’applique-t-il ?",
-                            "answer": "<p>Il s’applique aux dormants en PVC, en aluminium et en bois, aux murs en béton ou en plâtre et aux plafonds. Sur un mur, on utilise une cheville adaptée.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>À la dépose, de petits trous restent dans le cadre. Pour un locataire, ces traces peuvent poser problème à la restitution. Sur un châssis plastique, on peut combler les trous avec un enduit de rebouchage adapté ; sa teinte doit être proche de celle du cadre. La dépose suit l'ordre inverse de la pose : d'abord le rail se détache, puis les vis se desserrent. Tournez-les une par une, dans le même sens et à angle droit ; appuyez légèrement pour ne pas arracher le profilé. Si vous ne voulez pas de perceuse, cette page n'est pas la bonne. Regardez le type <a href=\"/fr/store-plisse-adhesif/\">adhésif</a> ou <a href=\"/fr/store-plisse-a-crochets/\">à crochets</a>. Ranger les vis retirées dans une petite boîte accélère la repose. Ne jetez pas le contenu de la boîte.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand faire appel à un professionnel ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sur une vitre haute, vos deux mains doivent rester libres sur l'escabeau. Sur une ouverture difficile d'accès, une seconde personne est indispensable. Sur un store large et lourd, les points de fixation se multiplient et la marge de décalage grandit. Si la nature du mur est inconnue, le mauvais choix de cheville est facile. Dans ces cas, consultez l'équipe de <a href=\"/fr/pose-gratuite/\">pose gratuite</a>. Hors de la zone de service, le <a href=\"/fr/guide-de-mesure/\">guide de mesure</a> et une photo de la section de parclose donnent assez d'indications. Choisir un autre type, quand le doute persiste, est aussi une décision valable. Envoyer votre question avec une photo suffit souvent. La bonne information évite le mauvais trou dès le départ.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Un store plissé vissé abîme-t-il la fenêtre ?",
+                    "answer": "La vis laisse de petits trous permanents dans le cadre. Une vis posée perpendiculairement et serrée avec mesure n'abîme pas le profilé. Un serrage excessif arrache le filet, une vis longue sollicite le verre. Si vous ne voulez pas percer, choisissez le type adhésif ou à crochets."
+                },
+                {
+                    "question": "Faut-il un avant-trou sur un châssis PVC pour la pose vissée ?",
+                    "answer": "Pour le PVC, la plupart des notices prévoient le vissage direct. Sur l'aluminium, on perce un avant-trou ; dans le bois, un fin avant-trou évite la fente. Suivez la cote de la notice fournie avec le produit."
+                },
+                {
+                    "question": "Peut-on visser sur un balcon vitré à double vitrage ?",
+                    "answer": "Certains fabricants déconseillent le vissage sur le profilé d'un balcon vitré à double vitrage et privilégient l'option adhésive ou à crochets. Demandez au fabricant du châssis ou à votre fournisseur de stores."
+                },
+                {
+                    "question": "Puis-je déposer plus tard un store vissé ?",
+                    "answer": "Oui. À la dépose, des trous restent dans le cadre ; un enduit de rebouchage adapté les comble. En location, ces traces peuvent poser problème à la restitution."
                 }
             ]
         }

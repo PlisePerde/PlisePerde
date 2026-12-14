@@ -2,537 +2,622 @@
  "kind": "system",
  "locales": {
   "tr": {
-   "title": "Oval Plise Perde",
+   "title": "Oval Plise Perde Sistemi",
    "slug": "oval-plise-perde",
-   "summary": "Oval ve eliptik pencereler için elips geometrisine göre kalıplanan özel form plise sistemleri.",
-   "meta_title": "Oval Plise Perde | Eliptik Pencerelere Özel",
-   "meta_description": "Oval Plise Perde: oval ve eliptik pencereler için eksen ölçüsüne göre kalıplanan form panel üretimi. Boşluksuz kapsama sağlar ve ölçüye özel yapılır.",
+   "summary": "Elips biçimli camın hattına göre şablonla kesilen plise sistemi. Hazır kemer ürünlerinden farkını, uygun alanlarını ve sınırlarını bu sayfada okuyabilirsiniz.",
+   "meta_title": "Oval Plise Perde Sistemi | Elips Biçimli Camlar",
+   "meta_description": "Oval Plise Perde Sistemi: elips biçimli camlar için şablona göre kesilen plise yapısı. Çalışma biçimi, uygun alanlar, güçlü ve zayıf yanları.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Oval Plise Perde Sistemi, elips biçimli camın hattına göre kesilen, ölçüye özel plise sistemidir. İki ekseni farklıdır: uzun yanlar yumuşak akar, uçlar daha sıkı döner. Kavis her noktada değiştiği için kalıp ürünler bu cama genellikle uymaz. Perde burada şablona göre hazırlanır, örtü çevreyi birebir izler. Eğri hatta uygulama çoğunlukla sabittir; hareket isteniyorsa bunu üretici ayrıca değerlendirir. Sonuçta <strong>oval çizgi korunur</strong>, <strong>kenarda aralık kalmaz</strong>. Sistemin temel katkısı budur; perde eğriye yaslanır, onu bastırmaz. Okuyucu burada yalnızca düzgün bir perde değil, camla bütünleşmiş bir yüzey görür.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Öne Çıkan Özellikler"
+     "text": "Elipsin Hattı Panoya Nasıl Geçer"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Daire tek merkezden tarif edilir, oval ise edilmez. Bu fark üretimi belirler. Çemberde katlar bir odaktan yayılabilir; ovalde her bölge ayrı bir eğriliğe sahiptir. Bu nedenle örtü, baştan kâğıt ya da karton şablonla alınan hatta göre kesilir. Şablonun hatası panoya yansır; <em>hat doğruysa pano düzgün durur</em>. Gün ışığı altında kıvrım çizgileri bu düzgünlüğü hemen gösterir; sapma ilk bakışta fark edilir. Katlar yatay dizilir, uçlara doğru kısalır. Perde yerinde durduğu için kumaşın gergin kalması kolaylaşır; çünkü sürüklenen bir parça yoktur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Oval Panonun Belirgin Özellikleri"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Eksen Bazlı Üretim: Uzun eksen, kısa eksen ve derinlik ölçüleriyle milimetrik kalıplama.",
-      "Form Panel: Elips geometrisine göre kesilmiş, çevresi profilli sabit panel.",
-      "Yumuşak Çizgi: Oval pencerenin estetik formunu koruyan çerçeveye oturan tasarım.",
-      "Kumaş Seçeneği: Şeffaf, yarı geçirgen ve karartma kumaşlarla üretilebilir."
+      "Şablonlu kesim: kumaşın dış hattı, elipsin gerçek çizgisini izler.",
+      "Köşesiz uyum: dikdörtgen perdenin bıraktığı aralıklar oluşmaz.",
+      "Sade yüzey: durağan uygulamada hareketli parça az olduğundan görüntü temiz kalır.",
+      "Kalıp ürün farkı: standart kemer perdeleri düzgün yarım daire için üretilir.",
+      "Işık sınıfı: tül, yarı karartma ya da tam karartma kumaş seçilebilir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Oval Plise Perde Sistemi Nedir?"
+     "text": "Oval Camların Sık Rastlandığı Yerler"
     },
     {
      "type": "paragraph",
-     "text": "<p>Oval plise perde; eliptik ve oval formlu pencereler için pencerenin eksen ölçülerine göre tekil kalıplanan özel sistemdir. Standart dikdörtgen perdelerin hiçbir şekilde uymayacağı elips geometrisinde boşluksuz kapsama sağlar.</p>"
+     "text": "<p>Oval cam çoğu zaman bilinçli bir mimari tercihtir. Giriş kapısının yanında, merdiven boşluğunda ya da villa cephesinde karşımıza çıkar. Klasik yapılarda cephenin ritmini bozmadan araya girer. Dikdörtgen bir perde bu camda köşe kaybettirir, yanlarda aralık bırakır. Oval pano bu aralığı kapatır; cam kenarı perdeyle aynı sürekliliği taşır. Yüksekteki cama el uzanmaz; durağan yapı işi kolaylaştırır; giriş yanındaki yerlerde de aynı mantık işler. Tabloda dört tipik yer, görülen işle birlikte sıralanır. Kendi camınıza en yakın satırı bulmak, sistemin size uyup uymadığını netleştirir.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Alan / pencere",
+      "Bu sistemin yaptığı",
+      "Dikkat edilecek nokta"
+     ],
+     "rows": [
+      [
+       "Giriş kapısı yanındaki oval cam",
+       "Camı kenarına dek örter, iç görünümü kapatır",
+       "Kapıyla birlikte açılan camda panonun yeri ayrıca düşünülür"
+      ],
+      [
+       "Merdiven sahanlığı camı",
+       "Gün ışığını süzer, yüksek camı sade tutar",
+       "Elin ulaşmadığı yerde durağan pano seçilir"
+      ],
+      [
+       "Banyo ya da yardımcı oda camı",
+       "Dışarıdan bakışı perdeler, çizgiyi korur",
+       "Kumaşın nemli ortamdaki davranışı üreticiye sorulur"
+      ],
+      [
+       "Villa ve tarihi yapı camı",
+       "Cephenin oval çizgisini bozmadan örter",
+       "Çerçeve rengi ile kumaş rengi birlikte seçilir"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Nasıl Çalışır?"
+     "level": 2,
+     "text": "Hangi Durumda Başka Tür Gerekir"
     },
     {
      "type": "paragraph",
-     "text": "<p>Oval pencerelerde en yaygın uygulama, kumaşın elips çevresine göre kesildiği <strong>sabit form paneli</strong>dir. Dikey uzun eksenli ovallerde kısmi hareketli sistemler de uygulanabilir. Üretim için uzun eksen, kısa eksen ve derinlik ölçüleri yeterlidir.</p>"
+     "text": "<p>İki ekseni eşit olan cam çemberdir; orada <a href=\"/yuvarlak-plise-perde/\">yuvarlak plise perde</a> daha doğru sonuç verir. Dikdörtgen çerçeveli camda <a href=\"/yatay-plise-perde/\">yatay plise perde</a> yeterlidir. Köşeleri belirgin camlar için <a href=\"/ucgen-plise-perde/\">üçgen plise perde</a> sayfasına bakılır. Hangisinin camınıza yaklaştığı, hattın sürekliliğiyle anlaşılır. Çatı düzlemine yatık duran oval cam için <a href=\"/egimli-plise-perde/\">eğimli plise perde</a> de okunmalıdır. Köşe sayısı arttıkça kalıp mantığı değişir. Oval çözüm yalnızca sürekli eğrilerde dengeyi korur. Kırık çizgi varsa, o biçime özel başka bir sayfa gerekir. Standart kemer ürünleri ise düzgün yarım daireler için üretilir. Hepsinin özeti <a href=\"/plise-perde-sistemleri/\">sistemler sayfasında</a> durur.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantajları"
+     "level": 2,
+     "text": "Oval Seçimi İçin Dört Soru"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Eliptik kalıplama:</strong> Uzun ve kısa eksen ölçülerine göre birebir form üretimi.",
-      "<strong>Kesintisiz kapsama:</strong> Oval camın hiçbir bölümü boşta kalmaz.",
-      "<strong>Estetik bütünlük:</strong> Oval pencerenin yumuşak çizgisini perdeyle korumak mümkün."
+      "Camınızın uzun ve kısa ekseni belirgin biçimde farklı mı?",
+      "Çevre, köşesiz ve sürekli bir eğriden mi oluşuyor?",
+      "Perdenin her gün açılıp kapanması gerekmiyor mu?",
+      "Cam, dikdörtgen çerçevenin değil, kendi hattının içinde mi duruyor?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İdeal Kullanım Alanları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Oval ve eliptik pencereler",
-      "Dikey uzun eksenli mimari camlar",
-      "Banyo ve spa oval camları",
-      "Tarihi ve özel proje pencereleri",
-      "Otel ve villa özel formlar"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montaj Bilgisi"
     },
     {
      "type": "paragraph",
-     "text": "<p>Uzun eksen, kısa eksen ve kasa derinliği ölçüleriyle üretilir. Elips panel, çevresindeki özel profille cam kasasına oturtulur; fotoğraflı ölçü teyidi önerilir.</p>"
+     "text": "<p>Tül, oval camdan gelen ışığı yumuşak bir örtüden geçirir. Yarı karartma gün boyu rahatsız etmeyen bir aydınlık bırakır. Tam karartma odayı en çok kapatır; kenarlardan hafif ışık sızabilir. Oval cam duvarda göze çarpan <u>tek özel form</u> olduğundan rengi duvarla birlikte okunur. Işık yönü değiştikçe ton da kayar. Soğuk bir gri ile sıcak bir krem aynı camda bambaşka bir hava verir. Dokuyu ve rengi elinizde karşılaştırmak için <a href=\"/kumas-numuneleri/\">kumaş numunelerini</a> inceleyin. Hat ölçüsü için <a href=\"/olcu-rehberi/\">ölçü rehberi</a> hazırdır.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Oval pencereye plise perde yapılır mı?",
+     "answer": "Evet. Elips biçimli camlar için kumaş, camın hattına göre şablonla kesilir. Dikdörtgen perde köşelerde ve yanlarda aralık bırakır; ölçüye özel oval pano bu aralığı kapatır."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "question": "Oval ile yuvarlak sistem arasındaki fark nedir?",
+     "answer": "Çemberin tek merkezi vardır, katlar oradan yayılabilir. Elipste iki eksen ve her bölgede değişen bir eğrilik bulunur. Bu yüzden oval pano camın bütün hattına göre kesilir."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Oval pencereye perde yaptırmak mümkün mü?",
-       "answer": "<p>Evet. Oval ve eliptik formlar için eksen ölçülerine göre kalıplanmış plise panel üretiyoruz; bu formda en uygun sistemdir.</p>"
-      },
-      {
-       "question": "Oval plise açılıp kapanır mı?",
-       "answer": "<p>Oval formlarda genellikle sabit panel kullanılır; kumaş ışık geçirgenliğine göre seçilir. Dikey uzun ovallerde kısmi hareketli sistem değerlendirilebilir.</p>"
-      },
-      {
-       "question": "Ölçü için ne gerekli?",
-       "answer": "<p>Uzun eksen, kısa eksen ve cam kasa derinliği. Formun standart elips olup olmadığını fotoğrafla teyit ediyoruz.</p>"
-      },
-      {
-       "question": "Banyo nemi oval perdeye zarar verir mi?",
-       "answer": "<p>Plise kumaşlarımızın büyük bölümü nemli ortama uygundur; banyo kullanımında nem dayanımlı kumaş seçiyoruz.</p>"
-      }
-     ]
+     "question": "Oval plise perde açılıp kapanır mı?",
+     "answer": "Eğri hatta uygulama çoğunlukla sabittir. Kumaş, ışığı süzmek ya da dışarıdan bakışı kapatmak için seçilir. Hareketli bir yapı isteniyorsa üretici ayrıca değerlendirir."
+    },
+    {
+     "question": "Oval camda hangi ışık sınıfı seçilebilir?",
+     "answer": "Tül, yarı karartma ve tam karartma sınıfları bulunur. Tül ışığı süzer, yarı karartma yumuşatır, tam karartma en çok engeli sağlar. Tam karartmada kenarlardan hafif ışık sızabilir."
     }
    ]
   },
   "en": {
-   "title": "Oval Pleated Blind",
+   "title": "Oval Pleated Blind System",
    "slug": "oval-pleated-blind",
-   "summary": "Special form pleated systems moulded to ellipse geometry for oval and elliptical windows.",
-   "meta_title": "Oval Pleated Blind | Special for Elliptical Windows",
-   "meta_description": "Oval Pleated Blind: shaped panels moulded to the axis measurement of oval and elliptical windows. Gapless coverage and made-to-measure production.",
+   "summary": "This pleated system is cut with a template to the outline of an elliptical window. Read here how it differs from ready-made arch products, where it fits and where it stops.",
+   "meta_title": "Oval Pleated Blind System | Elliptical Windows",
+   "meta_description": "Oval Pleated Blind System: a pleated blind cut from a template for elliptical windows. How it works, suitable spaces, its strengths and its weaknesses.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The Oval Pleated Blind System is a made-to-measure pleated system cut to the outline of an elliptical window. The two axes differ: the long sides flow gently, and the ends turn more tightly. Because the curve changes at every point, off-the-shelf products generally do not fit this glass. Here the blind is prepared from a template, and the fabric follows the edge exactly. On a curved outline, the installation is mostly fixed; if you want movement, the manufacturer assesses that separately. In the end, <strong>the oval line is preserved</strong> and <strong>no gap is left at the edge</strong>. This is the main contribution of the system: the blind rests against the curve and does not overpower it. What you see is not just a neat blind but a surface that has become one with the glass.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Key Features"
+     "text": "How the Ellipse Outline Is Carried Over to the Panel"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A circle is described from a single center; an oval is not. This difference shapes the production. On a circle, the pleats can spread from a focal point; on an oval, each region has a different curvature. That is why the fabric is cut to an outline taken from the start with a paper or cardboard template. An error in the template shows in the panel; <em>if the outline is right, the panel sits neatly</em>. Under daylight, the pleat lines show this neatness right away, and any deviation is noticed at first glance. The pleats run horizontally and get shorter toward the ends. Because the blind stays in place, keeping the fabric taut is easier; there is no part being dragged along.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Distinctive Features of the Oval Panel"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Axis-Based Production: Millimetric moulding with long axis, short axis and depth measurements.",
-      "Form Panel: Fixed panel cut according to ellipse geometry, framed perimeter.",
-      "Soft Line: Design that fits the frame preserving the aesthetic form of the oval window.",
-      "Fabric Options: Can be produced with sheer, semi-transparent and blackout fabrics."
+      "Template cutting: the outer outline of the fabric follows the true line of the ellipse.",
+      "Fit without corners: the gaps a rectangular blind leaves do not appear.",
+      "A plain surface: in a fixed installation, there are few moving parts, so the look stays clean.",
+      "Unlike ready-made products: standard arch blinds are made for true semicircles.",
+      "Light level: sheer, light filtering or blackout fabrics can be chosen."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "What Is the Oval Pleated Blind System?"
+     "text": "Where Oval Windows Are Common"
     },
     {
      "type": "paragraph",
-     "text": "<p>The oval pleated blind is a special system individually moulded according to the window's axis measurements for elliptical and oval-formed windows. It provides gapless coverage in the ellipse geometry where no standard rectangular blind can fit in any way.</p>"
+     "text": "<p>An oval window is most often a deliberate architectural choice. We meet it next to the front door, in a stairwell or on a villa facade. In classic buildings, it slips in without breaking the rhythm of the facade. A rectangular blind loses its corners on this glass and leaves gaps at the sides. The oval panel closes those gaps; the edge of the glass carries the same continuity as the blind. A high window is out of reach, so a fixed design makes the job easier; the same logic applies by the entrance. The table lists four typical places with the job being done. Finding the row closest to your own window makes it clear whether the system suits you.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Space / window",
+      "What this system does",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "Oval window beside the front door",
+       "Covers the glass right up to its edge and closes the view into the interior",
+       "On glass that opens with the door, the placement of the panel is considered separately"
+      ],
+      [
+       "Stair landing window",
+       "Filters the daylight and keeps the high glass plain",
+       "Where you cannot reach, a fixed panel is chosen"
+      ],
+      [
+       "Bathroom or utility room window",
+       "Screens the view from outside and keeps the line",
+       "Ask the manufacturer how the fabric behaves in a humid space"
+      ],
+      [
+       "Villa and historic building window",
+       "Covers the glass without disturbing the oval line of the facade",
+       "The frame color and the fabric color are chosen together"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "How Does It Work?"
+     "level": 2,
+     "text": "When a Different Type Is Needed"
     },
     {
      "type": "paragraph",
-     "text": "<p>In oval windows, the most common application is the <strong>fixed form panel</strong> where the fabric is cut according to the ellipse perimeter. Partially movable systems can also be applied in vertically long-axis ovals. For production, long axis, short axis and depth measurements are sufficient.</p>"
+     "text": "<p>A window whose two axes are equal is a circle; there, the <a href=\"/en/round-pleated-blind/\">round pleated blind</a> gives a better result. On glass in a rectangular frame, the <a href=\"/en/horizontal-pleated-blind/\">horizontal pleated blind</a> is enough. For glass with clear corners, look at the <a href=\"/en/triangular-pleated-blind/\">triangular pleated blind</a> page. Which one comes close to your window shows in the continuity of the outline. For an oval window set on a plane tilted against the roof, the <a href=\"/en/sloped-pleated-blind/\">sloped pleated blind</a> should also be read. As the number of corners grows, the template logic changes. The oval solution keeps its balance only on continuous curves. If the line is broken, another page specific to that shape is needed. Standard arch products, for their part, are made for neat semicircles. A summary of all of them sits on the <a href=\"/en/systems/\">systems page</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Advantages"
+     "level": 2,
+     "text": "Four Questions for Choosing an Oval"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Elliptical moulding:</strong> One-to-one form production according to long and short axis measurements.",
-      "<strong>Seamless coverage:</strong> No part of the oval glass is left exposed.",
-      "<strong>Aesthetic integrity:</strong> It is possible to protect the soft line of the oval window with the blind."
+      "Are the long and short axes of your window clearly different?",
+      "Is the edge made of a continuous curve with no corners?",
+      "Does the blind not need to open and close every day?",
+      "Does the glass sit within its own outline rather than a rectangular frame?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideal Use Areas"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Oval and elliptical windows",
-      "Vertically elongated architectural glazing",
-      "Bathroom and spa oval glazing",
-      "Historic and special-project windows",
-      "Hotel and villa special shapes"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Installation Information"
     },
     {
      "type": "paragraph",
-     "text": "<p>Produced with major axis, minor axis and frame depth measurements. The ellipse panel is seated into the glass frame with its special perimeter profile; photo-confirmed measurement verification is recommended.</p>"
+     "text": "<p>A sheer fabric passes the light from an oval window through a soft cover. Light filtering leaves a brightness that does not bother you all day. Blackout darkens the room most; a little light can leak in around the edges. Because an oval window is often <u>the only special shape</u> that catches the eye on a wall, its color is read together with the wall. As the direction of the light changes, the tone shifts too. A cool gray and a warm cream give a completely different feel on the same glass. To compare texture and color in your hands, look at the <a href=\"/en/fabric-samples/\">fabric samples</a>. For the measurement of the outline, the <a href=\"/en/measuring-guide/\">measuring guide</a> is ready.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Can a pleated blind be made for an oval window?",
+     "answer": "Yes. For elliptical windows, the fabric is cut from a template to the outline of the glass. A rectangular blind leaves gaps at the corners and sides; a made-to-measure oval panel closes those gaps."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Frequently Asked Questions"
+     "question": "What is the difference between the oval and the round system?",
+     "answer": "A circle has a single center, and the pleats can spread out from it. An ellipse has two axes and a curvature that changes in every region. That is why an oval panel is cut to the whole outline of the glass."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Is it possible to have a blind made for an oval window?",
-       "answer": "<p>Yes. We produce pleated panels moulded according to axis measurements for oval and elliptical forms; it is the most suitable system in this form.</p>"
-      },
-      {
-       "question": "Does an oval pleated open and close?",
-       "answer": "<p>Fixed panels are generally used in oval forms; the fabric is selected according to light transmission. In vertically long ovals, partially movable systems can be evaluated.</p>"
-      },
-      {
-       "question": "What is needed for measurement?",
-       "answer": "<p>Long axis, short axis and glass case depth. We confirm whether the form is a standard ellipse with a photo.</p>"
-      },
-      {
-       "question": "Does bathroom humidity damage an oval blind?",
-       "answer": "<p>Most of our pleated fabrics are suitable for humid environments; we select moisture-resistant fabric for bathroom use.</p>"
-      }
-     ]
+     "question": "Does an oval pleated blind open and close?",
+     "answer": "On a curved outline, the installation is mostly fixed. The fabric is chosen to filter light or to block the view from outside. If you want a movable design, the manufacturer assesses it separately."
+    },
+    {
+     "question": "Which light level can I choose for an oval window?",
+     "answer": "Sheer, light filtering and blackout levels are available. Sheer filters the light, light filtering softens it and blackout blocks the most. With blackout, a little light can leak in around the edges."
     }
    ]
   },
   "de": {
-   "title": "Ovalplissee",
+   "title": "Ovalplissee-System",
    "slug": "ovalplissee",
-   "summary": "Spezialform-Plisseesysteme, nach Ellipsengeometrie für ovale und elliptische Fenster gegossen.",
-   "meta_title": "Ovalplissee | Speziell für elliptische Fenster",
-   "meta_description": "Ovalplissee: Formpaneele nach Achsenmaß für ovale und elliptische Fenster. Sie decken spaltfrei ab und werden als Maßanfertigung hergestellt.",
+   "summary": "Dieses Plissee-System wird nach Schablone passend zur Kontur einer elliptischen Scheibe zugeschnitten. Hier lesen Sie, was es von fertigen Bogenprodukten unterscheidet, wo es passt und wo seine Grenzen liegen.",
+   "meta_title": "Ovalplissee-System | Elliptische Scheiben",
+   "meta_description": "Ovalplissee-System: Nach Schablone geschnitten für elliptische Scheiben. Funktionsweise, geeignete Bereiche sowie Stärken und Schwächen im Überblick.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Das Ovalplissee-System ist ein nach Maß gefertigtes Plissee, das passend zur Kontur einer elliptischen Scheibe zugeschnitten wird. Seine zwei Achsen sind verschieden: Die langen Seiten verlaufen sanft, die Enden wenden sich enger. Da sich die Krümmung an jedem Punkt ändert, passen Serienprodukte meist nicht an diese Scheibe. Das Plissee wird hier nach einer Schablone gefertigt, der Behang folgt dem Rand exakt. Bei einer gekrümmten Kontur ist die Ausführung meist feststehend; wird Bewegung gewünscht, prüft das der Hersteller gesondert. Im Ergebnis <strong>bleibt die ovale Linie erhalten</strong>, <strong>am Rand bleibt kein Spalt</strong>. Das ist der Kern des Systems: Das Plissee lehnt sich an die Kurve an und drückt sie nicht nieder. Man sieht hier nicht nur ein ordentliches Plissee, sondern eine Fläche, die mit der Scheibe verschmilzt.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Hauptmerkmale"
+     "text": "Wie die Kontur der Ellipse auf das Paneel übertragen wird"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Kreis lässt sich von einem Mittelpunkt aus beschreiben, ein Oval nicht. Dieser Unterschied bestimmt die Fertigung. Beim Kreis können sich die Falten von einem Brennpunkt ausbreiten; beim Oval hat jeder Bereich eine eigene Krümmung. Deshalb wird der Behang von Anfang an nach der Kontur zugeschnitten, die mit einer Schablone aus Papier oder Karton abgenommen wird. Ein Fehler in der Schablone überträgt sich auf das Paneel; <em>stimmt die Kontur, sitzt das Paneel gerade</em>. Im Tageslicht zeigen die Faltenlinien diese Gleichmäßigkeit sofort; eine Abweichung fällt auf den ersten Blick auf. Die Falten liegen waagerecht und werden zu den Enden hin kürzer. Da das Plissee an seinem Platz bleibt, fällt es leichter, den Stoff gespannt zu halten; es gibt kein Teil, das mitgezogen wird.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Die Merkmale des ovalen Paneels"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Achsenbasierte Fertigung: Millimetergenaue Formung mit den Maßen langer Achse, kurzer Achse und Tiefe.",
-      "Formpaneel: Festes Paneel, nach Ellipsengeometrie geschnitten, mit umrandetem Profil.",
-      "Weiche Linie: Design, das in den Rahmen passt und die ästhetische Form des ovalen Fensters bewahrt.",
-      "Stoffoptionen: Kann mit-transparenten, halbtransparenten und Blackout-Stoffen gefertigt werden."
+      "Zuschnitt nach Schablone: Die Außenkontur des Gewebes folgt der tatsächlichen Linie der Ellipse.",
+      "Passung ohne Ecken: Die Spalten, die ein rechteckiges Plissee lässt, entstehen nicht.",
+      "Schlichte Fläche: Bei feststehender Ausführung gibt es wenige bewegliche Teile, die Optik bleibt sauber.",
+      "Unterschied zum Serienprodukt: Standardmäßige Bogenplissees werden für regelmäßige Halbkreise gefertigt.",
+      "Lichtklasse: Lichtdurchlässiger, halbverdunkelnder oder vollständig verdunkelnder Stoff kann gewählt werden."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Was ist das ovale Plissee-System?"
+     "text": "Wo ovale Scheiben häufig vorkommen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Das ovale Plissee ist ein spezielles System, das für elliptische und ovale Fenster individuell nach den Achsenmaßen des Fensters geformt wird. Es bietet lückenlose Abdeckung in der Ellipsengeometrie, in die kein Standardrechteckplissee in irgendeiner Form passt.</p>"
+     "text": "<p>Eine ovale Scheibe ist meist eine bewusste architektonische Entscheidung. Man begegnet ihr neben der Eingangstür, im Treppenhaus oder an der Fassade einer Villa. In klassischen Gebäuden fügt sie sich in den Rhythmus der Fassade ein, ohne ihn zu stören. Ein rechteckiges Plissee verliert an dieser Scheibe die Ecken und lässt an den Seiten Spalten. Das ovale Paneel schließt diesen Spalt; der Rand der Scheibe behält dieselbe Kontinuität wie das Plissee. Eine hohe Scheibe ist mit der Hand nicht erreichbar; die feststehende Ausführung erleichtert die Arbeit, und dieselbe Überlegung gilt neben dem Eingang. Die Tabelle nennt vier typische Orte mit der jeweiligen Aufgabe. Die Zeile, die Ihrer Scheibe am nächsten kommt, zeigt Ihnen, ob das System zu Ihnen passt.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Bereich / Fenster",
+      "Was dieses System leistet",
+      "Worauf zu achten ist"
+     ],
+     "rows": [
+      [
+       "Ovale Scheibe neben der Haustür",
+       "Bedeckt die Scheibe bis zum Rand und nimmt den Einblick",
+       "Bei einer Scheibe, die sich mit der Tür öffnet, wird der Sitz des Paneels gesondert bedacht"
+      ],
+      [
+       "Scheibe am Treppenpodest",
+       "Filtert das Tageslicht und hält die hohe Scheibe schlicht",
+       "Außer Reichweite wird ein feststehendes Paneel gewählt"
+      ],
+      [
+       "Scheibe im Bad oder Nebenraum",
+       "Verhindert den Blick von außen und bewahrt die Linie",
+       "Das Verhalten des Gewebes in feuchter Umgebung wird beim Hersteller erfragt"
+      ],
+      [
+       "Scheibe einer Villa oder eines historischen Gebäudes",
+       "Deckt die ovale Linie der Fassade ab, ohne sie zu stören",
+       "Rahmenfarbe und Stofffarbe werden gemeinsam gewählt"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Wie funktioniert es?"
+     "level": 2,
+     "text": "Wann eine andere Art nötig ist"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bei ovalen Fenstern ist die häufigste Anwendung das <strong>feste Formpaneel</strong>, bei dem der Stoff nach dem Ellipsenumfang geschnitten wird. Bei senkrecht langen Achsenovalen können auch teilweise bewegliche Systeme angewendet werden. Für die Fertigung genügen die Maße der langen Achse, kurzen Achse und Tiefe.</p>"
+     "text": "<p>Eine Scheibe mit zwei gleichen Achsen ist ein Kreis; dort liefert das <a href=\"/de/rundplissee/\">Rundplissee</a> das richtigere Ergebnis. Bei einer Scheibe mit rechteckigem Rahmen genügt das <a href=\"/de/horizontales-plissee/\">horizontale Plissee</a>. Für Scheiben mit deutlichen Ecken sehen Sie sich die Seite zum <a href=\"/de/dreiecksplissee/\">Dreiecksplissee</a> an. Welches System Ihrer Scheibe am nächsten kommt, erkennt man an der Kontinuität der Linie. Für eine ovale Scheibe, die in der Dachfläche schräg liegt, lesen Sie auch das <a href=\"/de/schraegplissee/\">Schrägplissee</a>. Mit zunehmender Zahl der Ecken ändert sich die Logik der Schablone. Die ovale Lösung hält ihr Gleichgewicht nur bei durchgehenden Kurven. Gibt es eine geknickte Linie, braucht es eine eigene Seite für diese Form. Standardplissees für Bogenfenster werden dagegen für regelmäßige Halbkreise gefertigt. Eine Übersicht aller Systeme steht auf der <a href=\"/de/plissees-systeme/\">Seite der Systeme</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Vorteile"
+     "level": 2,
+     "text": "Vier Fragen zur Wahl des Ovals"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Elliptische Formung:</strong> Exakte Formfertigung nach den Maßen der langen und kurzen Achse.",
-      "<strong>Nahtlose Abdeckung:</strong> Kein Teil der ovalen Verglasung bleibt unbedeckt.",
-      "<strong>Ästhetische Integrität:</strong> Es ist möglich, die weiche Linie des ovalen Fensters mit dem Plissee zu bewahren."
+      "Unterscheiden sich lange und kurze Achse Ihrer Scheibe deutlich?",
+      "Besteht der Rand aus einer durchgehenden Kurve ohne Ecken?",
+      "Muss das Plissee nicht jeden Tag geöffnet und geschlossen werden?",
+      "Steht die Scheibe in ihrer eigenen Linie und nicht in einem rechteckigen Rahmen?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale Einsatzbereiche"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Ovale und elliptische Fenster",
-      "Vertikal langgestreckte Architekturverglasungen",
-      "Ovale Bad- und Spa-Verglasungen",
-      "Historische und Sonderprojektfenster",
-      "Spezielle Hotel- und Villenformen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montageinformationen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Wird nach Großachse, Kleinachse und Rahmentiefe gefertigt. Das Ellipsenpaneel wird mit seinem Spezialrandprofil in den Glasrahmen eingesetzt; eine fotoverifizierte Maßkontrolle wird empfohlen.</p>"
+     "text": "<p>Lichtdurchlässiger Stoff lässt das Licht der ovalen Scheibe durch einen weichen Behang. Halbverdunkelnd hinterlässt eine Helligkeit, die den ganzen Tag nicht stört. Vollständige Verdunklung schließt den Raum am stärksten ab; an den Rändern kann leicht Licht eindringen. Da die ovale Scheibe die <u>einzige besondere Form</u> ist, die an der Wand ins Auge fällt, wird die Farbe zusammen mit der Wand gelesen. Mit der Lichtrichtung verschiebt sich auch der Ton. Ein kühles Grau und ein warmes Creme geben derselben Scheibe eine völlig andere Stimmung. Um Gewebe und Farbe in der Hand zu vergleichen, sehen Sie sich die <a href=\"/de/stoffmuster/\">Stoffmuster</a> an. Für das Maß der Kontur steht die <a href=\"/de/messanleitung/\">Messanleitung</a> bereit.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kann man ein Plissee für ein ovales Fenster anfertigen lassen?",
+     "answer": "Ja. Für elliptische Scheiben wird der Stoff nach der Kontur der Scheibe mit einer Schablone zugeschnitten. Ein rechteckiges Plissee lässt an den Ecken und Seiten Spalten; das nach Maß gefertigte ovale Paneel schließt sie."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Häufig gestellte Fragen"
+     "question": "Was ist der Unterschied zwischen ovalem und rundem System?",
+     "answer": "Ein Kreis hat einen einzigen Mittelpunkt, von dem aus sich die Falten ausbreiten können. Eine Ellipse hat zwei Achsen und eine Krümmung, die sich in jedem Bereich ändert. Deshalb wird das ovale Paneel nach der gesamten Kontur der Scheibe zugeschnitten."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Ist es möglich, ein Plissee für ein ovales Fenster fertigen zu lassen?",
-       "answer": "<p>Ja. Wir fertigen nach den Achsenmaßen geformte Plissee-Paneele für ovale und elliptische Formen; es ist das geeignetste System in dieser Form.</p>"
-      },
-      {
-       "question": "Öffnet und schließt sich ein ovales Plissee?",
-       "answer": "<p>Bei ovalen Formen werden in der Regel feste Paneele verwendet; der Stoff wird nach der Lichtdurchlässigkeit ausgewählt. Bei senkrecht langen Ovalen kann ein teilweise bewegliches System evaluiert werden.</p>"
-      },
-      {
-       "question": "Was wird für das Maß benötigt?",
-       "answer": "<p>Lange Achse, kurze Achse und Glaskassetten-Tiefe. Ob die Form eine Standardellipse ist, bestätigen wir per Foto.</p>"
-      },
-      {
-       "question": "Schadet die Badezimmereuchtigkeit einem ovalen Plissee?",
-       "answer": "<p>Der Großteil unserer Plissee-Stoffe ist für feuchte Umgebungen geeignet; für den Badeinsatz wählen wir feuchtigkeitsbeständigen Stoff.</p>"
-      }
-     ]
+     "question": "Lässt sich das Ovalplissee öffnen und schließen?",
+     "answer": "Bei einer gekrümmten Kontur ist die Ausführung meist feststehend. Der Stoff wird gewählt, um das Licht zu filtern oder den Blick von außen zu nehmen. Wird eine bewegliche Ausführung gewünscht, prüft das der Hersteller gesondert."
+    },
+    {
+     "question": "Welche Lichtklasse lässt sich an einer ovalen Scheibe wählen?",
+     "answer": "Es gibt die Klassen lichtdurchlässig, halbverdunkelnd und vollständig verdunkelnd. Lichtdurchlässig filtert das Licht, halbverdunkelnd mildert es, vollständige Verdunklung schirmt am stärksten ab. Bei vollständiger Verdunklung kann an den Rändern leicht Licht eindringen."
     }
    ]
   },
   "nl": {
-   "title": "Ovaalplisségordijn",
+   "title": "Ovaal plisségordijnsysteem",
    "slug": "ovaalplissegordijn",
-   "summary": "Speciale vorm-plissé-systemen gegoten naar ellipsgeometrie voor ovale en elliptische ramen.",
-   "meta_title": "Ovaalplisségordijn | Speciaal voor elliptische ramen",
-   "meta_description": "Ovaalplisségordijn: vormpanelen op maat van de asmaat voor ovale en elliptische ramen. Ze sluiten spleetloos aan en worden volledig op maat gemaakt.",
+   "summary": "Een plisségordijnsysteem dat met een mal naar de lijn van ellipsvormig glas wordt gesneden. Lees hier hoe het verschilt van kant-en-klare boogproducten, waar het past en wat de grenzen zijn.",
+   "meta_title": "Ovaal plisségordijnsysteem | Ellipsvormig glas",
+   "meta_description": "Ovaal plisségordijnsysteem: voor ellipsvormig glas, gesneden naar een mal. Werking, geschikte plekken en de sterke en zwakke punten van deze opbouw.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Het ovale plisségordijnsysteem is een op maat gemaakt systeem dat naar de lijn van ellipsvormig glas wordt gesneden. De twee assen verschillen: de lange zijden lopen zacht, de uiteinden draaien strakker. Omdat de kromming op elk punt verandert, passen standaardproducten meestal niet op dit glas. Het gordijn wordt hier naar een mal gemaakt en het doek volgt de omtrek exact. Bij een gebogen lijn is de uitvoering meestal vast; wilt u beweging, dan beoordeelt de fabrikant dat apart. Het resultaat is dat <strong>de ovale lijn behouden blijft</strong> en <strong>er langs de rand geen spleet overblijft</strong>. Dat is de kern van het systeem: het gordijn leunt tegen de kromming en drukt die niet weg. De kijker ziet niet alleen een net gordijn, maar een vlak dat met het glas één geheel vormt.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Belangrijkste kenmerken"
+     "text": "Hoe de lijn van de ellips op het paneel komt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een cirkel is vanuit één middelpunt te beschrijven, een ovaal niet. Dat verschil bepaalt de productie. In een cirkel kunnen de vouwen vanuit een brandpunt uitwaaieren; in een ovaal heeft elk deel een andere kromming. Daarom wordt het doek gesneden naar de lijn die vooraf met een papieren of kartonnen mal is overgenomen. Een fout in de mal werkt door in het paneel; <em>klopt de lijn, dan zit het paneel netjes</em>. In daglicht tonen de vouwlijnen die netheid meteen; een afwijking valt direct op. De vouwen liggen horizontaal en worden naar de uiteinden korter. Omdat het gordijn op zijn plaats blijft, is het gemakkelijker om de stof strak te houden; er is immers geen deel dat meeschuift.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "De opvallende kenmerken van het ovale paneel"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Asgebaseerde productie: Millimeternauwkeurige vorming met de maten lange as, korte as en diepte.",
-      "Vormpaneel: Vast paneel, naar ellipsgeometrie gesneden, met omlijst_profiel.",
-      "Zachte lijn: Ontwerp dat in het frame past en de esthetische vorm van het ovale raam bewaart.",
-      "Stofopties: Kan worden geproduceerd met doorschijnende, halfdoorschijnende en blackout-stoffen."
+      "Snijden met een mal: de buitenlijn van de stof volgt de werkelijke lijn van de ellips.",
+      "Aansluiting zonder hoeken: de spleten die een rechthoekig gordijn laat, ontstaan niet.",
+      "Rustig oppervlak: bij een vaste uitvoering zijn er weinig bewegende delen, dus het beeld blijft schoon.",
+      "Verschil met standaardproducten: standaard boogjes zijn gemaakt voor een zuivere halve cirkel.",
+      "Lichtklasse: lichtdoorlatende, halfverduisterende of volledig verduisterende stof is te kiezen."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wat is het ovale plissé-systeem?"
+     "text": "Waar ovaal glas vaak voorkomt"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het ovale plissé is een speciaal systeem dat voor elliptische en ovale ramen individueel naar de asmaten van het raam wordt gevormd. Het biedt spleetloze bedekking in de ellipsgeometrie waar geen standaard rechthoekig plissé in welke vorm dan ook past.</p>"
+     "text": "<p>Ovaal glas is vaak een bewuste architectonische keuze. Het komt voor naast een voordeur, in een trappenhuis of in de gevel van een villa. In klassieke gebouwen past het in het ritme van de gevel. Een rechthoekig gordijn mist in dit glas de hoeken en laat aan de zijkanten een spleet. Het ovale paneel sluit die spleet; de rand van het glas behoudt dezelfde continuïteit als het gordijn. Hoog glas is met de hand niet te bereiken; een vaste uitvoering maakt het werk gemakkelijker, en bij ramen naast de ingang geldt dezelfde logica. De tabel zet vier typische plekken op een rij met de taak die het gordijn daar heeft. De rij die het best bij uw glas past, laat zien of het systeem bij u past.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Ruimte / raam",
+      "Wat dit systeem doet",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Ovaal raam naast de voordeur",
+       "Bedekt het glas tot de rand en sluit het zicht naar binnen af",
+       "Bij glas dat met de deur opent, wordt de plaats van het paneel apart bekeken"
+      ],
+      [
+       "Glas op het trappenhuisplateau",
+       "Filtert het daglicht en houdt hoog glas rustig",
+       "Waar u er niet bij kunt, kiest u een vast paneel"
+      ],
+      [
+       "Raam van badkamer of bijruimte",
+       "Schermt de inkijk af en behoudt de lijn",
+       "Vraag de fabrikant hoe de stof zich in een vochtige ruimte gedraagt"
+      ],
+      [
+       "Glas van villa en historisch gebouw",
+       "Bedekt de ovale lijn van de gevel zonder die te verstoren",
+       "Kleur van het kozijn en kleur van de stof worden samen gekozen"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Hoe werkt het?"
+     "level": 2,
+     "text": "Wanneer een ander type nodig is"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bij ovale ramen is de meest voorkomende toepassing het <strong>vaste vormpaneel</strong> waarbij de stof naar de ellipsomtrek wordt gesneden. Bij verticaal lange asovalen kunnen ook gedeeltelijk bewegende systemen worden toegepast. Voor de productie volstaan de maten van de lange as, korte as en diepte.</p>"
+     "text": "<p>Een raam met twee gelijke assen is een cirkel; daar geeft het <a href='/nl/rondplissegordijn/'>ronde plisségordijn</a> een beter resultaat. Bij glas in een rechthoekig kozijn volstaat het <a href='/nl/horizontaal-plissegordijn/'>horizontale plisségordijn</a>. Voor glas met duidelijke hoeken bekijkt u de pagina over het <a href='/nl/driehoekplissegordijn/'>driehoekige plisségordijn</a>. Welke vorm uw glas het dichtst benadert, blijkt uit de continuïteit van de lijn. Voor ovaal glas in een hellend dakvlak leest u ook over het <a href='/nl/schuinplissegordijn/'>schuine plisségordijn</a>. Naarmate het aantal hoeken toeneemt, verandert de logica van de mal. De ovale oplossing houdt alleen bij doorlopende bochten het evenwicht. Heeft de lijn knikken, dan is voor die vorm een andere pagina nodig. Standaard boogproducten zijn gemaakt voor zuivere halve cirkels. Het overzicht van alles staat op de <a href='/nl/plisse-systemen/'>pagina met systemen</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Voordelen"
+     "level": 2,
+     "text": "Vier vragen voor de keuze van ovaal"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Elliptische vorming:</strong> Exacte vormproductie naar de maten van lange en korte as.",
-      "<strong>Naadloze bedekking:</strong> Geen deel van de ovale beglazing blijft onbedekt.",
-      "<strong>Esthetische integriteit:</strong> Het is mogelijk de zachte lijn van het ovale raam met het gordijn te bewaren."
+      "Verschillen de lange en de korte as van uw glas duidelijk?",
+      "Bestaat de omtrek uit een doorlopende bocht zonder hoeken?",
+      "Hoeft het gordijn niet elke dag open en dicht?",
+      "Ligt het glas binnen zijn eigen lijn en niet binnen een rechthoekig kozijn?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Ideale gebruiksgebieden"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Ovale en elliptische ramen",
-      "Verticaal langwerpige architectonische beglazing",
-      "Ovale bad- en spa-verglas",
-      "Historische en speciale projectramen",
-      "Speciale hotel- en villavormen"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Montage-informatie"
     },
     {
      "type": "paragraph",
-     "text": "<p>Wordt geproduceerd op basis van lange as, korte as en raamdikte. Het ellipspaneel wordt met zijn speciale randprofiel in het glasraam gezet; foto-geverifieerde maatcontrole wordt aanbevolen.</p>"
+     "text": "<p>Een lichtdoorlatende stof laat het licht door een zachte laag van het ovale glas komen. Halfverduisterend laat een helderheid achter die de hele dag niet hindert. Volledige verduistering sluit de kamer het meest af; langs de randen kan er een beetje licht doorkomen. Omdat ovaal glas in de muur <u>de enige bijzondere vorm</u> is die opvalt, wordt de kleur samen met de muur gelezen. Verandert de lichtrichting, dan verschuift ook de tint. Een koel grijs en een warm crème geven op hetzelfde glas een heel andere sfeer. Om stof en kleur in de hand te vergelijken, bekijkt u de <a href='/nl/stofstalen/'>stofstalen</a>. Voor het opmeten van de lijn staat de <a href='/nl/meetgids/'>meetgids</a> klaar.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kan een plisségordijn voor een ovaal raam worden gemaakt?",
+     "answer": "Ja. Voor ellipsvormig glas wordt de stof met een mal naar de lijn van het glas gesneden. Een rechthoekig gordijn laat in de hoeken en aan de zijkanten een spleet; een ovaal paneel op maat sluit die."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Veelgestelde vragen"
+     "question": "Wat is het verschil tussen het ovale en het ronde systeem?",
+     "answer": "Een cirkel heeft één middelpunt, waaruit de vouwen kunnen uitwaaieren. Een ellips heeft twee assen en een kromming die per deel verandert. Daarom wordt het ovale paneel naar de hele lijn van het glas gesneden."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Is het mogelijk een gordijn voor een ovaal raam te laten maken?",
-       "answer": "<p>Ja. Wij produceren naar de asmaten gevormde plissé-panelen voor ovale en elliptische vormen; het is het meest geschikte systeem in deze vorm.</p>"
-      },
-      {
-       "question": "Opent en sluit een ovaal plissé zich?",
-       "answer": "<p>Bij ovale vormen worden meestal vaste panelen gebruikt; de stof wordt gekozen naar lichtdoorlatendheid. Bij verticaal lange ovalen kan een gedeeltelijk bewegend systeem worden geëvalueerd.</p>"
-      },
-      {
-       "question": "Wat is er nodig voor de maat?",
-       "answer": "<p>Lange as, korte as en glas-kastdiepte. Of de vorm een standaard ellips is, bevestigen we per foto.</p>"
-      },
-      {
-       "question": "Schade de badkamervochtigheid een ovaal gordijn?",
-       "answer": "<p>Het grootste deel van onze plissé-stoffen is geschikt voor vochtige omgevingen; voor badkamertoepassing kiezen we vochtbestendige stof.</p>"
-      }
-     ]
+     "question": "Kan een ovaal plisségordijn open en dicht?",
+     "answer": "Bij een gebogen lijn is de uitvoering meestal vast. De stof kiest u om het licht te filteren of de inkijk af te sluiten. Wilt u een beweegbare opbouw, dan beoordeelt de fabrikant dat apart."
+    },
+    {
+     "question": "Welke lichtklasse kan ik bij ovaal glas kiezen?",
+     "answer": "Er zijn lichtdoorlatende, halfverduisterende en volledig verduisterende klassen. Lichtdoorlatend filtert het licht, halfverduisterend maakt het zachter, volledig verduisterend houdt het meest tegen. Bij volledige verduistering kan er langs de randen een beetje licht doorkomen."
     }
    ]
   },
   "fr": {
-   "title": "Store plissé ovale",
+   "title": "Système de store plissé ovale",
    "slug": "store-plisse-ovale",
-   "summary": "Systèmes de store plissé en forme spéciale moulés selon la géométrie elliptique pour fenêtres ovales et elliptiques.",
-   "meta_title": "Store plissé ovale | Spécial fenêtres elliptiques",
-   "meta_description": "Store plissé ovale : panneaux moulés selon la mesure d'axe pour fenêtres ovales et elliptiques. Couverture sans interstice et fabrication sur mesure.",
+   "summary": "Un système plissé découpé au gabarit selon la ligne d'une vitre elliptique. Cette page explique ce qui le distingue des produits en arc prêts à poser, ses usages et ses limites.",
+   "meta_title": "Système de store plissé ovale | Vitres elliptiques",
+   "meta_description": "Système de store plissé ovale : pour les vitres elliptiques, une structure plissée découpée au gabarit. Fonctionnement, emplacements adaptés et limites.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le système de store plissé ovale est un système plissé sur mesure, découpé selon la ligne d'une vitre elliptique. Ses deux axes diffèrent : les longs côtés s'écoulent doucement, les extrémités tournent plus serré. La courbure changeant en chaque point, les produits moulés ne vont généralement pas à cette vitre. Ici, le store est préparé au gabarit, et le tissu suit le pourtour au plus près. Sur une ligne courbe, le montage est le plus souvent fixe ; si l'on souhaite un mouvement, le fabricant l'évalue à part. Au final, <strong>la ligne ovale est préservée</strong> et <strong>aucun interstice ne reste sur le bord</strong>. C'est l'apport essentiel du système : le store s'appuie sur la courbe sans l'écraser. On ne voit pas seulement un store soigné, mais une surface intégrée à la vitre.</p>"
+    },
+    {
      "type": "heading",
      "level": 2,
-     "text": "Caractéristiques principales"
+     "text": "Comment la ligne de l'ellipse passe au panneau"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un cercle se décrit à partir d'un seul centre ; un ovale, non. Cette différence conditionne la fabrication. Dans un cercle, les plis peuvent rayonner depuis un foyer ; dans un ovale, chaque zone a une courbure distincte. Le tissu est donc découpé selon la ligne relevée dès le départ avec un gabarit en papier ou en carton. L'erreur du gabarit se répercute sur le panneau ; <em>si la ligne est juste, le panneau tient bien</em>. À la lumière du jour, les lignes de plis révèlent aussitôt cette régularité, et un écart se remarque au premier coup d'œil. Les plis sont horizontaux et raccourcissent vers les extrémités. Comme le store reste en place, il est plus facile de garder le tissu tendu : aucune pièce ne traîne.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Les caractéristiques marquantes du panneau ovale"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Production par axe: Moulage millimétrique avec les mesures grand axe, petit axe et profondeur.",
-      "Panneau de forme: Panneau fixe découpé selon la géométrie elliptique, avec profil encadré.",
-      "Ligne douce: Design qui s'insère dans le cadre préservant la forme esthétique de la fenêtre ovale.",
-      "Options de tissus: Peut être produit avec des tissus voile, semi-transparents et blackout."
+      "Découpe au gabarit : le contour du tissu suit la vraie ligne de l'ellipse.",
+      "Ajustement sans angles : pas d'interstices comme en laisserait un store rectangulaire.",
+      "Surface sobre : en montage fixe, il y a peu de pièces mobiles et l'aspect reste net.",
+      "Différence avec le produit moulé : les stores en arc standard sont fabriqués pour des demi-cercles réguliers.",
+      "Classe de lumière : voile, tamisant ou occultant au choix."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Qu'est-ce que le système de store plissé ovale ?"
+     "text": "Où trouve-t-on souvent des vitres ovales ?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store plissé ovale est un système spécial moulé individuellement selon les mesures des axes de la fenêtre pour les fenêtres elliptiques et ovales. Il offre une couverture sans interstice dans la géométrie elliptique où aucun store rectangulaire standard ne peut s'adapter d'aucune manière.</p>"
+     "text": "<p>Une vitre ovale est le plus souvent un choix architectural délibéré. On la rencontre près d'une porte d'entrée, dans une cage d'escalier ou sur la façade d'une villa. Dans les bâtiments classiques, elle s'insère sans rompre le rythme de la façade. Un store rectangulaire fait perdre les angles de cette vitre et laisse des vides sur les côtés. Le panneau ovale comble ces vides : le bord de la vitre garde la même continuité que le store. À une hauteur hors de portée, un montage fixe facilite les choses ; près d'une entrée, la même logique s'applique. Le tableau liste quatre emplacements typiques avec le travail réalisé. Trouver la ligne la plus proche de votre vitre permet de voir si le système vous convient.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Pièce / fenêtre",
+      "Ce que fait ce système",
+      "Point d'attention"
+     ],
+     "rows": [
+      [
+       "Vitre ovale près de la porte d'entrée",
+       "Couvre la vitre jusqu'au bord et ferme la vue vers l'intérieur",
+       "Sur une vitre qui s'ouvre avec la porte, la place du panneau se pense à part"
+      ],
+      [
+       "Vitre de palier d'escalier",
+       "Filtre la lumière du jour et garde une vitre haute sobre",
+       "Hors de portée de la main, on choisit un panneau fixe"
+      ],
+      [
+       "Vitre de salle de bains ou de pièce annexe",
+       "Cache la vue de l'extérieur et conserve la ligne",
+       "On interroge le fabricant sur le comportement du tissu en milieu humide"
+      ],
+      [
+       "Vitre de villa ou de bâtiment historique",
+       "Couvre sans casser la ligne ovale de la façade",
+       "La couleur du cadre et celle du tissu se choisissent ensemble"
+      ]
+     ],
+     "caption": ""
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Comment ça marche ?"
+     "level": 2,
+     "text": "Quand un autre type s'impose"
     },
     {
      "type": "paragraph",
-     "text": "<p>Dans les fenêtres ovales, l'application la plus courante est le <strong>panneau de forme fixe</strong> où le tissu est découpé selon le périmètre de l'ellipse. Dans les ovales à long axe vertical, des systèmes partiellement mobiles peuvent aussi être appliqués. Pour la production, les mesures du grand axe, petit axe et profondeur suffisent.</p>"
+     "text": "<p>Une vitre dont les deux axes sont égaux est un cercle ; le <a href='/fr/store-plisse-rond/'>store plissé rond</a> y donne un résultat plus juste. Pour une vitre à cadre rectangulaire, le <a href='/fr/store-plisse-horizontal/'>store plissé horizontal</a> suffit. Pour les vitres aux angles marqués, voyez la page du <a href='/fr/store-plisse-triangulaire/'>store plissé triangulaire</a>. La continuité de la ligne indique lequel se rapproche de votre vitre. Pour une vitre ovale posée sur le plan incliné du toit, il faut aussi lire la page du <a href='/fr/store-plisse-incline/'>store plissé incliné</a>. À mesure que le nombre d'angles augmente, la logique du gabarit change. La solution ovale ne garde son équilibre que sur des courbes continues. S'il y a une ligne brisée, une page propre à cette forme est nécessaire. Les produits en arc standard, eux, sont fabriqués pour des demi-cercles réguliers. Le résumé de l'ensemble se trouve sur la <a href='/fr/plisses-systemes/'>page des systèmes</a>.</p>"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Avantages"
+     "level": 2,
+     "text": "Quatre questions pour choisir l'ovale"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "<strong>Moulage elliptique :</strong> Fabrication de forme exacte selon les mesures du grand et petit axe.",
-      "<strong>Couverture sans interstice :</strong> Aucune partie du vitrage ovale ne reste découverte.",
-      "<strong>Intégrité esthétique :</strong> Il est possible de préserver la ligne douce de la fenêtre ovale avec le store."
+      "Les axes long et court de votre vitre sont-ils nettement différents ?",
+      "Le pourtour est-il formé d'une courbe continue, sans angles ?",
+      "Le store n'a-t-il pas besoin de s'ouvrir et de se fermer chaque jour ?",
+      "La vitre se tient-elle dans sa propre ligne, et non dans un cadre rectangulaire ?"
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Domaines d'utilisation idéaux"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Fenêtres ovales et elliptiques",
-      "Vitrages architecturaux allongés verticalement",
-      "Vitrages ovales de salles de bain et spas",
-      "Fenêtres historiques et de projets spéciaux",
-      "Formes spéciales d'hôtels et de villas"
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Informations de pose"
     },
     {
      "type": "paragraph",
-     "text": "<p>Fabriqué selon les dimensions du grand axe, du petit axe et de la profondeur du cadre. Le panneau elliptique est inséré dans le cadre du vitrage avec son profil périphérique spécial ; une vérification photographique de la mesure est recommandée.</p>"
+     "text": "<p>Le voile laisse passer la lumière d'une vitre ovale à travers un tissu doux. Le tamisant donne une clarté qui ne gêne pas de la journée. L'occultant total ferme le plus la pièce ; un peu de lumière peut passer sur les bords. Comme la vitre ovale est <u>la seule forme particulière</u> qui attire l'œil sur le mur, sa couleur se lit avec celle du mur. Quand l'orientation de la lumière change, le ton se déplace aussi. Un gris froid et un crème chaud donnent à la même vitre une ambiance toute différente. Pour comparer le tissu et la couleur en main, consultez les <a href='/fr/echantillons-de-tissu/'>échantillons de tissu</a>. Pour la mesure de la ligne, le <a href='/fr/guide-de-mesure/'>guide de mesure</a> est disponible.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Peut-on faire un store plissé pour une fenêtre ovale ?",
+     "answer": "Oui. Pour les vitres elliptiques, le tissu est découpé au gabarit selon la ligne de la vitre. Un store rectangulaire laisse des vides dans les angles et sur les côtés ; le panneau ovale sur mesure comble ces vides."
     },
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Questions fréquentes"
+     "question": "Quelle différence entre le système ovale et le système rond ?",
+     "answer": "Un cercle a un seul centre, d'où les plis peuvent rayonner. Une ellipse a deux axes et une courbure qui varie en chaque zone. C'est pourquoi le panneau ovale est découpé selon toute la ligne de la vitre."
     },
     {
-     "type": "faq",
-     "items": [
-      {
-       "question": "Est-il possible de faire faire un store pour une fenêtre ovale ?",
-       "answer": "<p>Oui. Nous produisons des panneaux plissés moulés selon les mesures des axes pour les formes ovales et elliptiques ; c'est le système le plus adapté à cette forme.</p>"
-      },
-      {
-       "question": "Un store ovale s'ouvre-t-il et se ferme-t-il ?",
-       "answer": "<p>Dans les formes ovales, des panneaux fixes sont généralement utilisés ; le tissu est choisi selon la transmission lumineuse. Dans les ovales à long axe vertical, un système partiellement mobile peut être évalué.</p>"
-      },
-      {
-       "question": "Que faut-il pour la mesure ?",
-       "answer": "<p>Grand axe, petit axe et profondeur du caisson vitré. Nous confirmons par photo si la forme est une ellipse standard.</p>"
-      },
-      {
-       "question": "L'humidité de la salle de bain endommage-t-elle un store ovale ?",
-       "answer": "<p>La majeure partie de nos tissus plissés convient aux environnements humides ; pour une utilisation en salle de bain, nous choisissons un tissu résistant à l'humidité.</p>"
-      }
-     ]
+     "question": "Le store plissé ovale s'ouvre-t-il et se ferme-t-il ?",
+     "answer": "Sur une ligne courbe, le montage est le plus souvent fixe. Le tissu se choisit pour filtrer la lumière ou fermer la vue de l'extérieur. Si l'on souhaite une structure mobile, le fabricant l'évalue à part."
+    },
+    {
+     "question": "Quelle classe de lumière choisir pour une vitre ovale ?",
+     "answer": "Les classes voile, tamisant et occultant sont disponibles. Le voile filtre la lumière, le tamisant l'adoucit, l'occultant total offre le plus d'obstacle. Même en occultant total, un peu de lumière peut passer par les bords."
     }
    ]
   }

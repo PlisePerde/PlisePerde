@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('store.lookup.title')" :description="__('store.lookup.intro')" />
+    <x-store.page-header :title="__('store.lookup.title')" :description="__('store.lookup.intro')" />
 
     @if (session('order_link_expired'))
         <div class="container-page pt-stack">

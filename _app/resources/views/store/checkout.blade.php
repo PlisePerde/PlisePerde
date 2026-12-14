@@ -4,7 +4,7 @@
         <x-store.header :minimal="true" />
     </x-slot:header>
 
-    <x-store.page-header type="checkout" :title="__('store.checkout.title')" :description="__('page_header.descriptions.checkout')" />
+    <x-store.page-header :breadcrumbs="[]" :title="__('store.checkout.title')" :description="__('page_header.descriptions.checkout')" />
 
     <section class="container-page section-space">
         <livewire:store.checkout-page />

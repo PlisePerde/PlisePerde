@@ -13,8 +13,10 @@ final class SettingsSectionLayout
     /** @var array<string, array<string, list<string>>> group => section key => property names */
     public const array SECTIONS = [
         'general' => [
-            'brand' => ['brand_name', 'brand_slogan', 'app_short_name', 'site_url', 'timezone'],
-            'images' => ['logo', 'logo_mail', 'favicon', 'pwa_icon', 'pwa_screenshots'],
+            'brand' => ['brand_name', 'brand_slogan', 'footer_description', 'app_short_name', 'site_url', 'timezone'],
+            'images' => ['logo', 'logo_mail', 'footer_logo', 'favicon', 'pwa_icon', 'pwa_screenshots'],
+            'app' => ['app_store_link', 'google_play_link'],
+            'owner' => ['owner_name', 'owner_url', 'owner_legal_name', 'owner_logo', 'owner_logo_dark'],
             'developer' => ['developer_name', 'developer_url'],
             'panel' => ['admin_table_page_size'],
             'dealer' => ['dealer_code_prefix', 'dealer_code_previous_prefixes', 'dealer_code_min_digits', 'dealer_number_start'],
@@ -102,9 +104,10 @@ final class SettingsSectionLayout
             'checkout' => ['guest_checkout_enabled', 'order_note_max_length'],
         ],
         'contact' => [
-            'channels' => ['phone_display', 'phone_e164', 'whatsapp_e164', 'email'],
+            'channels' => ['phone_display', 'phone_e164', 'whatsapp_e164', 'email', 'live_chat_url', 'telegram_url'],
             'address' => ['address_neighbourhood', 'address_street', 'address_postal_code', 'address_district', 'address_city', 'address_country'],
             'map' => ['latitude', 'longitude', 'maps_share_url', 'maps_url', 'google_place_id'],
+            'google' => ['google_rating', 'google_review_count', 'google_reviews_url'],
             'hours' => ['opening_hours', 'special_hours'],
             'notices' => ['holiday_notice', 'showroom_info'],
             'form' => ['form_enabled', 'callback_enabled', 'form_topics'],
@@ -137,7 +140,7 @@ final class SettingsSectionLayout
             'purchasing' => ['po_number_format', 'over_receipt_tolerance_basis_points', 'suggestion_run_time', 'consumption_window_days', 'reorder_multiplier', 'margin_alert_basis_points', 'margin_alert_window_days', 'labor_cost_per_line_minor'],
         ],
         'regions' => [
-            'defaults' => ['base_currency', 'default_country', 'default_phone_country', 'detection_order', 'region_estimation_enabled'],
+            'defaults' => ['base_currency', 'default_country', 'default_phone_country', 'detection_order', 'locale_countries', 'region_estimation_enabled'],
             'fx' => ['fx_provider', 'fx_rate_type', 'fx_margin_basis_points', 'fx_update_time', 'fx_stale_after_hours'],
         ],
         'retention' => [

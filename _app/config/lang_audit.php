@@ -17,7 +17,7 @@ return [
     // Brand names, units, abbreviations and loanwords that are written the same in every language.
     'shared_terms' => [
         'SEO', 'SKU', 'MPN', 'IBAN', 'SMS', 'mm', 'mm²', 'min', 'max', 'Blog', 'Spam', 'Webhook', 'Segment', 'Showroom',
-        ':width × :height cm', ':value cm', ':min–:max cm', ':width × :height mm', 'WhatsApp', 'Instagram', 'Google Merchant Center', 'Merchant API',
+        ':width × :height cm', ':value cm', ':min–:max cm', ':width × :height mm', 'WhatsApp', 'Telegram', 'Instagram', 'Google Merchant Center', 'Merchant API',
         'Paraşüt', 'Logo İşbaşı', 'Logo', 'iyzico', 'iyzico e-Arşiv', 'PDF', 'Staging', 'UBL', 'e-Arşiv', 'e-Fatura', 'İşbaşı', 'Test', 'CSV', 'Excel (.xlsx)', 'Google Drive', 'Drive',
     ],
 

@@ -27,7 +27,7 @@
                 @endphp
                 <li @class(['border-e border-b border-border', 'max-sm:hidden' => $wide && ! $marked])>
                     @if ($page === $current)
-                        <span aria-current="page" class="tap type-data inline-flex min-w-11 items-center justify-center bg-action-primary px-2 text-text-inverse sm:px-3">{{ $page }}</span>
+                        <span aria-current="page" class="tap type-data inline-flex min-w-11 items-center justify-center bg-action-primary px-2 text-action-primary-fg sm:px-3">{{ $page }}</span>
                     @else
                         <x-store.link :href="$url" :class="'tap type-data inline-flex min-w-11 items-center justify-center px-2 text-text-strong hover:bg-surface-muted sm:px-3'.($marked ? ' max-sm:hidden' : '')" :aria-label="__('store.page_number', ['page' => $page])">{{ $page }}</x-store.link>
                         @if ($marked)

@@ -14,7 +14,7 @@ use App\Services\Store\StoreMenu;
  */
 final readonly class HomeStartingBlocks
 {
-    public function __construct(private StoreMenu $menu, private StorePages $pages) {}
+    public function __construct(private StoreMenu $menu, private StorePages $pages, private FabricFinderDefaults $finder) {}
 
     /**
      * @return list<array<string, mixed>>
@@ -34,11 +34,11 @@ final readonly class HomeStartingBlocks
             ['type' => 'campaign'],
             ['type' => 'categories'],
             ['type' => 'products', 'source' => HomeBlocks::SOURCE_NEWEST, 'count' => NewArrivals::HOME_COUNT],
+            $this->finder->block($locale),
             DefaultHomeLayout::steps($locale),
             DefaultHomeLayout::features($locale),
             ['type' => 'store_reviews', 'count' => HomeSectionBlocks::DEFAULT_REVIEWS],
             $categoryUrl === null ? null : DefaultHomeLayout::callToAction($locale, $categoryUrl),
-            ['type' => 'newsletter'],
         ]));
     }
 }

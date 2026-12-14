@@ -12,15 +12,18 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
 /**
- * Picks the zone a visitor sees prices in before the delivery address is known (BLG-06, BLG-07, ADR-0014): the region the
- * visitor chose comes first, then the sources of `regions.detection_order` in their order, then the default country. The
+ * Picks the zone a visitor sees prices in before the delivery address is known (BLG-06, BLG-07, ADR-0014, ADR-0806): the region the
+ * visitor chose comes first, then the sources of `regions.detection_order` in their order (the language of the page among them),
+ * then the default country. The
  * answer is always an active zone; the IP address is never stored or logged (BLG-08), only the country the CDN already
  * put in its header is read.
  */
 final readonly class RegionEstimator
 {
     /** What `regions.detection_order` may name; "manual" stands for the visitor's own choice, which always comes first. */
-    public const array SOURCES = [self::SOURCE_SAVED_ADDRESS, self::SOURCE_IP_COUNTRY, 'manual'];
+    public const array SOURCES = [self::SOURCE_LOCALE, self::SOURCE_SAVED_ADDRESS, self::SOURCE_IP_COUNTRY, 'manual'];
+
+    public const string SOURCE_LOCALE = 'locale';
 
     public const string SOURCE_SAVED_ADDRESS = 'saved_address';
 
@@ -49,6 +52,7 @@ final readonly class RegionEstimator
 
         foreach ($this->settings->detection_order as $source) {
             $country = match ($source) {
+                self::SOURCE_LOCALE => $this->localeCountry(),
                 self::SOURCE_SAVED_ADDRESS => $this->savedAddressCountry(),
                 self::SOURCE_IP_COUNTRY => $this->settings->region_estimation_enabled ? $this->ipCountry->of($this->request) : null,
                 default => null,
@@ -70,6 +74,17 @@ final readonly class RegionEstimator
         $value = $this->request->cookie(config()->string('regions.cookie'));
 
         return is_string($value) && preg_match('/^[A-Z]{2}$/', $value) === 1 ? $value : null;
+    }
+
+    /**
+     * The country the language of the page starts with (`regions.locale_countries`), so English shows dollars and German euros until the
+     * visitor or the delivery address says otherwise (ADR-0806).
+     */
+    private function localeCountry(): ?string
+    {
+        $country = $this->settings->locale_countries[app()->getLocale()] ?? null;
+
+        return is_string($country) && preg_match('/^[A-Z]{2}$/', $country) === 1 ? $country : null;
     }
 
     private function savedAddressCountry(): ?string

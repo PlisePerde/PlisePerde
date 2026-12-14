@@ -70,7 +70,7 @@
                                         <span class="sr-only">{{ __($notes[$day]['closed'] ? 'queue_hints.closed' : 'queue_hints.outside_hours') }}</span>
                                     @endif
                                     @if (in_array($hour, $dropHours, true) && ! isset($notes[$day]['outside'][$hour]) && \App\Filament\Resources\Appointments\CreateAppointmentAction::allowed())
-                                        <x-filament::icon-button icon="heroicon-o-plus" size="xs" color="gray" :label="__('order_ops.new_appointment.at', ['day' => $this->dayLabel($day), 'hour' => sprintf('%02d:00', $hour)])" wire:click="mountAction('createAppointment', { date: '{{ $day }}', hour: {{ (int) $hour }} })" class="float-right" />
+                                        <x-filament::icon-button icon="heroicon-m-plus" size="xs" color="gray" :label="__('order_ops.new_appointment.at', ['day' => $this->dayLabel($day), 'hour' => sprintf('%02d:00', $hour)])" wire:click="mountAction('createAppointment', { date: '{{ $day }}', hour: {{ (int) $hour }} })" class="float-right" />
                                     @endif
                                     @foreach ($this->cellBlocks($blocks, $column, (int) $hour, $loop->first) as $block)
                                         @if ($block['continued'])
@@ -97,7 +97,7 @@
                                                 @endif
                                             </a>
                                             @if ($block['movable'])
-                                                <x-filament::icon-button icon="heroicon-o-arrows-pointing-out" size="sm" color="gray" :label="__('queue_hints.move_visit').': '.$block['title']" wire:click="mountAction('moveVisit', { appointment: {{ (int) $block['id'] }} })" class="absolute end-0 top-0 z-20" />
+                                                <x-filament::icon-button icon="heroicon-m-arrows-pointing-out" size="sm" color="gray" :label="__('queue_hints.move_visit').': '.$block['title']" wire:click="mountAction('moveVisit', { appointment: {{ (int) $block['id'] }} })" class="absolute end-0 top-0 z-20" />
                                             @endif
                                         </div>
                                     @endforeach
@@ -117,7 +117,7 @@
             </x-slot>
 
             @if ($waiting === [])
-                <x-filament::empty-state :heading="__('admin.calendar_view.none_waiting')" icon="heroicon-o-inbox" :contained="false" />
+                <x-filament::empty-state :heading="__('admin.calendar_view.none_waiting')" icon="heroicon-m-inbox" :contained="false" />
             @else
                 <ul class="flex flex-col gap-2 text-sm">
                     @foreach ($waiting as $item)
@@ -133,7 +133,7 @@
                                 @endif
                             </a>
                             @if ($item['movable'])
-                                <x-filament::icon-button icon="heroicon-o-arrows-pointing-out" size="sm" color="gray" :label="__('queue_hints.move_visit').': '.$item['title']" wire:click="mountAction('moveVisit', { appointment: {{ (int) $item['id'] }} })" class="m-1" />
+                                <x-filament::icon-button icon="heroicon-m-arrows-pointing-out" size="sm" color="gray" :label="__('queue_hints.move_visit').': '.$item['title']" wire:click="mountAction('moveVisit', { appointment: {{ (int) $item['id'] }} })" class="m-1" />
                             @endif
                         </li>
                     @endforeach

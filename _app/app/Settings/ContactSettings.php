@@ -16,6 +16,12 @@ final class ContactSettings extends Settings
 
     public string $email;
 
+    /** The address of the live support chat (https); the footer shows the link only while it is filled. */
+    public ?string $live_chat_url = null;
+
+    /** The address of the Telegram profile or channel (https); the footer shows the link only while it is filled. */
+    public ?string $telegram_url = null;
+
     public string $address_neighbourhood;
 
     public string $address_street;
@@ -37,6 +43,14 @@ final class ContactSettings extends Settings
     public string $maps_url;
 
     public ?string $google_place_id = null;
+
+    /** The shop's rating on its Google business profile, one decimal with a dot ("5.0"); the footer badge shows it, structured data never does. */
+    public ?string $google_rating = null;
+
+    public ?int $google_review_count = null;
+
+    /** The page of the business profile where the reviews are read (https). */
+    public ?string $google_reviews_url = null;
 
     /** @phpstan-var array<int|string, mixed> */
     public array $opening_hours;

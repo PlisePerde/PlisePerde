@@ -4,163 +4,195 @@
   "tr": {
    "title": "Plise Perde vs Tül Perde",
    "slug": "plise-perde-vs-tul-perde",
-   "summary": "Tül perde gündüz mahremiyeti ve dekoratif dokunuş sağlar. Plise perde ise ışık kontrolü, karartma ve ölçüye özel montaj sunar. İkisi rakip değil tamamlayıcı olabilir.",
-   "meta_title": "Plise Perde vs Tül Perde: Farklar ve Birlikte Kullanım",
-   "meta_description": "Plise Perde vs Tül Perde: mahremiyet, karartma, estetik ve kullanım farkları. İkisini birlikte kullanmanın avantajlarını keşfedin, doğru kararı verin.",
+   "summary": "Tül perde ince gözenekli yapısıyla gün ışığını süzer, plise perde ise ayarlanabilir ve ölçüye özeldir. Sekiz ölçütlü tablo ve üç soruluk rehber.",
+   "meta_title": "Plise Perde vs Tül Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Tül Perde: Tül gün ışığını süzer, plise ise ayarlanabilir ve ölçüye özeldir. Sekiz ölçütlü tablo ve üç soruluk rehber yol gösterir.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Tül perde, ince gözenekli yapısıyla gün ışığını süzer. Plise perde ise akordeon gibi katlanan tek katmanlı bir yapıdır. İkisi de odayı sakin bir ortamla doldurabilir. Ayrım kontrolde ve biçimde ortaya çıkar. Tül genelde korniş ya da rayda pileli asılır. Plise ölçüye özel üretilir, delmeden de takılabilir. Birinin gücü doku zenginliğidir, ötekinin gücü ayar ve uyumdur. Sekiz satırlık tablo kıyası somutlaştırır. Satırları okurken aklınızda bir oda olsun; örneğin en çok vakit geçirdiğiniz salon. Ardından üç soru, ihtiyacınıza uyan adayı bulmanızı sağlar.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile tül perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Tül Perde"
+      "Tül Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
+       "Gün ışığı geçirme",
+       "Tül kumaşla yumuşatır, güneşlikle keser",
+       "İnce gözenekli yapı ışığı geçirir",
+       "Berabere"
+      ],
+      [
+       "Tam karanlık",
+       "Blackout kumaşla büyük ölçüde mümkün",
+       "Karartma sağlamaz",
+       "Plise"
+      ],
+      [
        "Gündüz mahremiyeti",
-       "Evet",
-       "Evet"
+       "Alt bölüm kapalı, üst bölüm açık kalır",
+       "Tek katmanlı, ayar yok",
+       "Plise"
       ],
       [
-       "Gece mahremiyeti",
-       "Evet",
-       "Hayır"
+       "Doku ve renk",
+       "Kumaş serisine bağlı",
+       "Yapı ve renk seçenekleri çok çeşitli",
+       "Tül"
       ],
       [
-       "Güneş/karartma",
-       "Blackout ile tam",
-       "Hayır"
+       "Kullanım alanı",
+       "Cam kanadına ve şekilli yüzeylere uyar",
+       "Geniş kullanım alanı",
+       "Tül"
       ],
       [
-       "Isı yalıtımı",
-       "Evet",
-       "Hayır"
+       "Cam biçimi ve montaj",
+       "Üçgen, trapez, yuvarlak, eğimli; delmeden takılabilir",
+       "Korniş ya da ray gerekir",
+       "Plise"
       ],
       [
-       "Dekoratif katman",
-       "Kısmen",
-       "Evet"
+       "Bakım",
+       "Nemli bez ya da süngerle silinir",
+       "Ütü gerektirmeyen modeller var",
+       "Berabere"
       ],
       [
-       "Montaj",
-       "Cam üzeri/delmeden",
-       "Korniş"
-      ],
-      [
-       "Yıkama",
-       "Silinir/yıkanır",
-       "Makinede yıkanır"
-      ],
-      [
-       "Şekilli pencere",
-       "Evet",
-       "Hayır"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, doku, ilmek sıklığı",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Tül Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Tül ve Plise Farklı İhtiyaçlara Cevap Verir"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Tül perde klasik bir iç perde: gündüz dışarıdan bakışı kırar, odaya yumuşak ışık alır ve dekoratif bir katman oluşturur... Ancak gece içerisi aydınlıkken tül şeffaflaşır ve güneş ışığını kesemez. Karartma ya da ısı yalıtımı sunmaz.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde ise fonksiyonel bir güneşlik: ışığı yöne, blackout kumaşla tam karanlık sağlar, petekli yapısıyla ısı yalıtımına katkıda bulunur ve cam üzerine delmeden monte edilir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Birlikte Kullanım"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bu iki ürün aslında birbirinin rakibi değil tamamlayıcısı: kornişte dekoratif tül + cam üzerinde plise perde. Estetik hem fonksiyonun en yaygın modern kombinasyonu. Tül sıcaklık ve doku katar. Plise ışık ve mahremiyet kontrolünü üstlenir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Tek Ürünle Çözüm İsteyenler"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Tülden vazgeçmek istemeyenler için plise perdenin gün ışığı (sheer/yarı geçirgen) kumaşları benzer yumuşak ışık etkisi verir.. Üstelik top-down modellerde mahremiyet korunurken üstten ışık alınmaya devam edilir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Gece-gündüz kesintisiz mahremiyet",
-      "Blackout kumaşla tam karartma",
-      "Isı ve güneş yalıtımı",
-      "Cam üzerine delmeden montaj",
-      "Top-down modellerle kısmi açıklık"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Tül Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Üç soru, bir odanın ihtiyacını hızla toparlar. Sorular sırayla ilerler; ilk uyumsuzlukta bir aday elenir. Camın önünde dururken yanıtlamak en kolayıdır. Gündüz beklentisiyle gece beklentisini ayrı düşünün. İki zaman diliminde odadan istediğiniz şey değişebilir. Cevapları bir kâğıda yazın, sonra ilgili tipi arayın. Notlarınız ölçüm randevusunda da işe yarar. Aynı evde odaların sonuçları ayrışabilir; bu doğaldır ve olağan bir durumdur. Evde birden çok oda varsa her biri için liste çıkarın. <u>Salonun cevabı</u>, yatak odasınınkinden başka olabilir.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Klasik ve sıcak dekoratif görünüm",
-      "Gündüz odaya yumuşak doğal ışık",
-      "Çok ekonomik fiyatlar",
-      "Makinede kolay yıkama"
+      "<strong>Tam karanlık şart mı?</strong> Zorunluysa blackout dokulu plise uygundur; değilse ikinci soruya bakın.",
+      "<strong>Cam dikdörtgen mi?</strong> Aksi hâlde yalnız plise uyar; evetse üçüncü soruya geçin.",
+      "<strong>Yarı saydam görünüm mü?</strong> Evetse tül öne çıkar; hayırsa plise yeterlidir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Sadece gündüz mahremiyeti ve dekorasyon istiyorsanız"
+     "text": "Süzmek mi, Yönetmek mi?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Tül Perde seçin eğer…</strong> Tek başına tül yeterlidir; fon perde ile kombinleyerek klasik görünümü tamamlayın.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Gece mahremiyeti ve güneş kontrolü gerekiyorsa"
+     "text": "<p>Tülün işi parlaklığı elemek değil, yumuşatmaktır. İnce gözenekli yapı gün ışığını içeri geçirir; oda gün boyu canlı kalır. Kullanım alanı geniştir. Dokuma dokusu ile ilmek sıklığı bu alanı doğrudan etkiler. Bu iki özellik, hangi odaya uyacağını belirler. Tek başına tül geceleri odayı kapatmaz; bunun için ek bir katman şarttır. Tül sıklıkla fon gibi ikinci bir katmanla birlikte düşünülür. Dekoratif bir yumuşaklık arayan odalar için bu sadelik yeterli olabilir. Bu özellik tülü hafif ve havadar bir ürün yapar.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Tül tek başına gece ve güneşte işlevsiz kalır; plise her saat çalışır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Minimal, kornişsiz görünüm istiyorsanız"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise tek başına hem estetik hem fonksiyon sunar; ek perde gerekmez.</p>"
+     "text": "<p>Plise aynı yumuşaklığı farklı yoldan sunar. Tül kumaş türü gündüz ortamını sakinleştirir, dışarıdan görünürlüğü azaltır. Güneşlik dokuma yoğun güneşi bastırır. Yarı karartma ile blackout da aynı ürün ailesinde bulunur. Çift yönlü kontrol, alt bölümü kapalı tutup üst bölümü açmaya izin verir. Böylece gizlilik korunurken gündüz aydınlığı alınır. Hücreli honeycomb yapı, ısı ve ses yalıtımı konusunda destek olabilir. Tülde tek ayar vardır; plisede sabah ve akşam için ayrı düzenleme yapılır. İki yönlü açılış, tülde olmayan bir esneklik kazandırır.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Doku, Renk ve Çeşit"
     },
     {
      "type": "paragraph",
-     "text": "<p>Tül dekorasyon, plise fonksiyon ürünüdür — en doğru sonuç ikisinin birlikte kullanımıdır. Tek ürün seçilecekse plise perde mahremiyet, karartma ve yalıtımı tek başına karşılar.</p>"
+     "text": "<p>Tülün asıl zenginliği gerçekten yüzeyindedir. Kumaş yapısı ve renk alternatifleri çok çeşitlidir. İki tül aynı odada başka sonuç verebilir. Ütü gerektirmeyen modeller de bulunur; yük azalır. Rayda pileli asıldığında cama bol bir dökümlülük kazandırır. Plisede ise tercih, dokuma serisiyle seçilir. Kontrol tipi ayrıca seçilir: zincirli, ipsiz ya da motorlu. Motorlu seçenekte kumandayı sipariş verirken seçersiniz. Süs ve süs öncelikliyse bu alanda tül daha çok alternatif sunar. Aynı rengin iki ayrı dokusu yan yana bambaşka görünebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tül asılırken duvara ya da tavana sabit bir korniş veya ray şarttır. Plisede ise delmeden tutturulan çözümler vardır. Kancalı tip açılır camlara oturur; klemmfix adlı kablosuz yay gergili sistem delik açmaz. Vidalı tip, PVC pencereye ve sabit balkon camına uygulanır. Yapışkanlı seçenek de mevcuttur. Ölçü, camın iç boyundan alınır. Çerçevenin dışını değil, iç tarafı ölçün. Kanat sayısı kadar en-boy çifti girilir; böylece her cam bağımsız hesaplanır. Hizmet bölgelerinde <u>ücretsiz keşif</u> randevusu alınabilir. Kiralık dairede bu fark belirleyicidir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bakım ve Temizlik"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bakım yükü iki üründe de hafiftir. Ütü gerektirmeyen tül modelleri vardır; kıvrım derdi ortadan kalkar. Tülün yıkama talimatı dokuya göre değişir, etiketi okuyun. Plisede nemli bez ya da sünger yeter; konum açık da olsa kapalı da olsa fark yaratmaz. Sert ürünlerle silmeyin, dokuya zarar verebilirler; ılık su bu iş için yeter. Buharlı bir mutfakta silme aralığı kısalabilir. Her iki durumda da düzenli ve hafif bir temizlik düzeni, işi ağırlaştırmaz. Bu yüzden sık silme ya da yıkama için bir plan koyun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Cam kanadı delinmeden takılır; kancalı, vidalı ya da yapışkanlı seçilebilir.",
+      "Üçgen ya da yuvarlak camlarda ölçüye göre kesilir.",
+      "Alt ve üst yönden hareket eder; yalnız gereken bölüm açılır.",
+      "Blackout kumaşla ışığı büyük ölçüde keser.",
+      "Nemli bezle silinir, toplandığında az yer kaplar."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Tül Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "İnce gözenekli yapısı sayesinde gün ışığını geçirir.",
+      "Kumaş yapısı ve renk seçenekleri çok çeşitlidir.",
+      "Geniş bir kullanım alanına sahiptir.",
+      "Ütü gerektirmeyen modeller bulunur.",
+      "Genelde korniş ya da rayda pileli asılarak dekoratif bir görünüm verir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Tül Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tül, bazı odalarda gerçekten daha yerindedir. Amacınız karanlık değil, süzülmüş bir doğal aydınlıksa fazlasını aramayın. Zengin bir görünüm arıyorsanız alternatifler tülde bol bulunur. Cam düz bir dikdörtgense ve korniş zaten duvardaysa ek montaj istemez. Ütü istemeyen bir ürün, bakımı kolaylaştırır. Bu koşullarda plisenin blackout ya da şekilli cam yetenekleri kullanılmayacaktır. Tül seçmek bu durumda <em>sağlam bir tercihtir</em>. Fiyatı ebat belirler. Bütçeyi fazladan özelliklere harcamamak da bir ölçüttür. Sade bir dekorasyon planında bu seçim uyum yaratır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İlk hata, tülden karartma beklemektir; bu yapı geçirgen olsun diye tasarlanmıştır. İkincisi, cam ölçüsünü gözle tahmin etmektir. Küçük bir ölçü kayması, camın bir yanını açıkta bırakır. Her kanat için iç boyu yazın. Üçüncüsü, tonu bilgisayar ekranına bakarak seçmektir; ışık altında ton değişir. Numune için sipariş vermeniz şart değildir; dokuyu odanızda görmek en güvenli yoldur. Üç hata da ürüne bakmadan seçim yapmaktan doğar. Satın almadan önce giderilebilir. Üçü de önceden bilinirse maliyetsiz biçimde önlenir. Kısa bir bakış işi çözer.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Sıra şöyle olsun. Önce katalogda doku ve ışık düzeyine bakın. Sonra numuneyi cama asın. En son keşif ziyaretini ayarlayın. Numune, tonu gün boyu izlemenize imkân tanır. Ziyaret hizmet bölgelerinde tamamen ücretsizdir. Başka bir yöntemi de tartacaksanız <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfası</a> yardımcı olur. Bu üç işin hiçbiri tek başına siparişe bağlı değildir. Bölge dışında kalıyorsanız sitedeki rehber ölçüyü adım adım anlatır. Tül ile plise arasında tereddüt ettiyseniz numuneyi sabah ve akşam ışığında karşılaştırın. Sırayı bozmayan biri, satın aldıktan sonra sürpriz yaşamaz.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +203,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Tül perde yerine plise perde kullanılır mı?",
-       "answer": "<p>Evet. Plisenin yarı geçirgen (sheer) kumaşları tülün verdiği yumuşak ışığı sağlar; üstelik gece mahremiyeti ve güneş kontrolü de eklenir.</p>"
+       "question": "Plise perde ile tül perde arasındaki temel fark nedir?",
+       "answer": "<p>Tül perde ince gözenekli yapısıyla gün ışığını geçirir ve genelde korniş ya da rayda pileli asılır. Plise, kıvrımlarla katlanan tek katmanlı bir yapıdır. Ölçüye göre yapılır, değişik biçimli camlara uyar, matkap istemeyen modelleri vardır.</p>"
       },
       {
-       "question": "Tül + plise birlikte mantıklı mı?",
-       "answer": "<p>Kesinlikle. Kornişte dekoratif tül, cam üzerinde fonksiyonel plise perde; modern evlerin en yaygın ve dengeli kombinasyonudur.</p>"
+       "question": "Tül perde odayı karartır mı?",
+       "answer": "<p>Hayır. Tül, ince gözenekli yapısı nedeniyle ışığı geçirir. Yatak odası gibi karanlık isteyen yerde plisenin blackout dokusu işe yarar; üç düzey sunulur: karartmasız, yarı ve tam.</p>"
       },
       {
-       "question": "Gece tül perde içeriyi gösterir mi?",
-       "answer": "<p>Evet, içerisi dışarıdan daha aydınlıkken tül şeffaflaşır ve mahremiyet sağlamaz. Plise perde gece de tam koruma verir.</p>"
+       "question": "Tül perde ütü gerektirir mi?",
+       "answer": "<p>Ütü gerektirmeyen modeller bulunur. Bakım talimatı dokuya göre değişir, bu yüzden ürün etiketini kontrol edin. Plisenin yüzeyi nemli bezle temizlenir.</p>"
       },
       {
-       "question": "Plise perde tül kadar ucuz mu?",
-       "answer": "<p>Tül kumaş olarak çok ekonomiktir ancak fonksiyon sağlamaz. Plise perde ölçüye özel üretilir; sunduğu ışık kontrolü, karartma ve yalıtım düşünüldüğünde fiyat-fonksiyon dengesi güçlüdür.</p>"
+       "question": "Tül perdenin kumaş çeşidi neye göre seçilir?",
+       "answer": "<p>Kumaş dokusu ve ilmek sıklığı kullanım alanını doğrudan etkiler. Renk ve yapı seçenekleri çok çeşitlidir. Aldığınız dokuyu kendi odanızda görmek için numune istemeniz yeterlidir.</p>"
+      },
+      {
+       "question": "Tül ile plise aynı camda birlikte kullanılabilir mi?",
+       "answer": "<p>Teknik olarak ayrı işlev görürler: tül gün ışığını süzer, plise ayarlar ve gerektiğinde kapatır. Birlikte kullanım camın biçimine ve montaj yerine bağlıdır. Karar vermeden önce numune isteyip tonu odanızda deneyin.</p>"
+      },
+      {
+       "question": "Kiralık evde hangisi daha uygun?",
+       "answer": "<p>Matkap kullanamıyorsanız plisenin kancalı, yapışkanlı ya da klemmfix türlerine bakın. Tül genelde korniş ya da rayda asılır; bunun için duvara ya da tavana sabit bir taşıyıcı gerekir.</p>"
       }
      ]
     }
@@ -193,163 +233,195 @@
   "en": {
    "title": "Pleated Blind vs Sheer Curtain",
    "slug": "pleated-blind-vs-sheer-curtain",
-   "summary": "Sheer curtain provides daytime privacy and a decorative touch. Pleated blind offers light control, blackout and custom-size mounting. They can be complementary rather than rivals.",
-   "meta_title": "Pleated Blind vs Sheer Curtain: Differences, Use",
-   "meta_description": "Pleated Blind vs Sheer Curtain: privacy, blackout, look and use compared. See the advantages of using both together and make the right choice.",
+   "summary": "A sheer filters daylight through its fine, open weave; a pleated blind is adjustable and made to measure. Eight-criteria table and a three-question guide.",
+   "meta_title": "Pleated Blind vs Sheer Curtain: Differences and Choice",
+   "meta_description": "Pleated Blind vs Sheer Curtain: An open weave filters daylight; pleats adjust and fit to measure. Eight criteria and a three-question guide.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>A sheer curtain filters daylight through its fine, open weave. A pleated blind is a single-layer fabric that folds like an accordion. Both can fill a room with a calm atmosphere. The difference lies in control and form. Sheers usually hang pleated on a curtain rod or track. Pleated blinds are made to measure and can also be fitted without drilling. One is strong in texture variety, the other in adjustability and fit. The eight-row table makes the comparison concrete. As you read the rows, keep one room in mind, such as the living room where you spend the most time. Then three questions help you find the candidate that suits your needs.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Pleated blind and sheer curtain compared on eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Sheer Curtain"
+      "Sheer Curtain",
+      "Stands Out"
      ],
      "rows": [
       [
+       "Daylight transmission",
+       "Softened with sheer fabric, cut with sunscreen fabric",
+       "The fine, open weave lets light through",
+       "Tie"
+      ],
+      [
+       "Full darkness",
+       "Largely possible with blackout fabric",
+       "Does not black out",
+       "Pleated blind"
+      ],
+      [
        "Daytime privacy",
-       "Yes",
-       "Yes"
+       "Lower section closed, upper section stays open",
+       "Single layer, no adjustment",
+       "Pleated blind"
       ],
       [
-       "Nighttime privacy",
-       "Yes",
-       "No"
+       "Texture and color",
+       "Depends on the fabric series",
+       "A wide variety of structures and colors",
+       "Sheer curtain"
       ],
       [
-       "Sun/blackout",
-       "Full with blackout",
-       "No"
+       "Range of use",
+       "Suits window sashes and shaped glass",
+       "Wide range of use",
+       "Sheer curtain"
       ],
       [
-       "Heat insulation",
-       "Yes",
-       "No"
+       "Glass shape and mounting",
+       "Triangular, trapezoid, round, sloped; can be fitted without drilling",
+       "Needs a curtain rod or track",
+       "Pleated blind"
       ],
       [
-       "Decorative layer",
-       "Partly",
-       "Yes"
+       "Care",
+       "Wipe with a damp cloth or sponge",
+       "Some models need no ironing",
+       "Tie"
       ],
       [
-       "Mounting",
-       "On glass/drill-free",
-       "Cornice"
-      ],
-      [
-       "Washing",
-       "Wipeable/washable",
-       "Machine washable"
-      ],
-      [
-       "Shaped window",
-       "Yes",
-       "No"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, texture, stitch density",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Sheer Curtain comparison table"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Sheer and Pleated Answer Different Needs"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The sheer curtain is a classic interior blind: it breaks the outside view during the day, lets soft light into the room and creates a decorative layer. However, when the interior is lit at night, the sheer becomes transparent and cannot cut sunlight. It provides neither blackout nor heat insulation.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The pleated blind, on the other hand, is a functional sunshade: it directs light, provides full darkness with blackout fabric, contributes to heat insulation with its cellular structure and is mounted on glass without drilling.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Using Them Together"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>These two products are actually not rivals but complements: decorative sheer on the cornice + functional pleated on the glass. Aesthetics plus function is the most common modern combination. The sheer adds warmth and texture. The pleated takes over light and privacy control.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "For Those Who Want a Single-Product Solution"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>For those who don't want to give up the sheer, the pleated blind's daylight (sheer/semi-transparent) fabrics provide a similar soft light effect. Moreover, in top-down models, privacy is preserved while light continues to enter from above.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Pleated Blind Pros"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Uninterrupted day-night privacy",
-      "Full blackout with blackout fabric",
-      "Heat and sun insulation",
-      "Drill-free mounting on glass",
-      "Partial opening with top-down models"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sheer Curtain Pros"
+     "text": "Choosing in Three Questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Three questions sum up a room's needs quickly. They run in order, and the first mismatch rules out a candidate. It is easiest to answer them while standing in front of the window. Think about what you expect by day and by night separately. What you want from the room can differ between the two. Write your answers on a sheet of paper, then look up the matching type. Your notes will also help at the measurement appointment. In one home, the results can differ from room to room; that is normal. If you have several rooms, make a list for each. <u>The living room's answer</u> can differ from the bedroom's.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Classic and warm decorative look",
-      "Soft natural light into the room during the day",
-      "Very affordable prices",
-      "Easy machine washing"
+      "<strong>Is full darkness a must?</strong> If so, a pleated blind with blackout fabric fits; if not, go to the second question.",
+      "<strong>Is the window rectangular?</strong> If not, only the pleated blind fits; if so, move on to the third question.",
+      "<strong>Do you want a semi-transparent look?</strong> If so, the sheer curtain stands out; if not, the pleated blind is enough."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you need blackout or privacy at night"
+     "text": "Filtering or Controlling?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> For night privacy and light control, pleated is the functional choice.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want a classic decorative layer"
+     "text": "<p>A sheer's job is not to block brightness but to soften it. The fine, open weave lets daylight in, and the room stays lively all day. The range of use is wide. The woven texture and stitch density directly affect that range. These two features decide which room it suits. On its own, a sheer does not close off a room at night; that takes an extra layer. A sheer is often paired with a second layer, such as a drape. For rooms that only want a decorative softness, this simplicity may be enough. It is what makes a sheer light and airy.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Sheer Curtain if…</strong> Sheer curtain provides decorative warmth and soft daylight.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want both aesthetics and function"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated and sheer can be used together: sheer on cornice, pleated on glass.</p>"
+     "text": "<p>A pleated blind offers the same softness by a different route. The sheer fabric type calms the daytime atmosphere and reduces visibility from outside. Sunscreen weaves hold back intense sun. Semi-blackout and blackout fabrics belong to the same product family. Top-down bottom-up control lets you keep the lower section closed and open the upper one. That way you keep your privacy and still take in daylight. The honeycomb cellular structure can help with heat and sound insulation. A sheer has a single setting; a pleated blind lets you arrange morning and evening separately. Opening from two directions gives you a flexibility that a sheer does not have.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Texture, Color and Variety"
     },
     {
      "type": "paragraph",
-     "text": "<p>Sheer is for decoration, pleated is for function — the most correct result is using both together. For those wanting a single product, pleated's daylight fabrics offer a similar effect.</p>"
+     "text": "<p>A sheer's real richness lies on its surface. The fabric structures and color options are very varied. Two sheers can give different results in the same room. There are also models that need no ironing, which lightens the work. Hung pleated on a rod, a sheer gives the window a generous drape. With a pleated blind, you choose by fabric series instead. The control type is chosen separately: chain, cordless or motorized. With the motorized option, you choose the remote when you order. If decoration is the priority, a sheer offers more alternatives here. Two textures in the same color can look quite different side by side.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mounting and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A sheer needs a curtain rod or track fixed to the wall or ceiling. Pleated blinds have options that attach without drilling. The hook-on type sits on opening windows; the cordless spring-tension system called Klemmfix makes no holes. The screw-mounted type is for PVC windows and fixed balcony glass. An adhesive option is also available. Measure the inside of the glass. Take the inner measurement, not the outside of the frame. Enter one width-and-height pair per sash, so each pane is calculated independently. A <u>free survey</u> appointment can be booked in service areas. In a rented apartment, this difference is decisive.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Care and Cleaning"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The care load is light for both products. Some sheer models need no ironing, so creases are no longer a concern. Washing instructions for a sheer vary with the weave, so read the label. For a pleated blind, a damp cloth or sponge is enough, whether the blind is open or closed. Do not wipe with harsh products, as they can damage the weave; lukewarm water is enough. In a steamy kitchen, the wiping interval may get shorter. In both cases, a regular, light cleaning routine keeps the job easy. So make a plan if you will be wiping or washing often.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages of the Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fits without drilling the window sash; choose hook-on, screw-mounted or adhesive.",
+      "Cut to measure for triangular or round windows.",
+      "Moves from the bottom and the top; only the section you need opens.",
+      "Blocks most of the light with blackout fabric.",
+      "Wipes clean with a damp cloth and takes little space when gathered."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages of the Sheer Curtain"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Lets daylight through thanks to its fine, open weave.",
+      "The fabric structures and colors are very varied.",
+      "Has a wide range of use.",
+      "Models that need no ironing are available.",
+      "Usually hung pleated on a rod or track, it gives a decorative look."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is a Sheer Curtain the Better Choice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A sheer really is the better fit in some rooms. If you want filtered natural light rather than darkness, look no further. If you want a rich look, sheers offer plenty of alternatives. If the glass is a plain rectangle and the rod is already on the wall, it needs no extra installation. A product that needs no ironing makes care easier. Under these conditions, a pleated blind's blackout or shaped-glass abilities will go unused. Choosing a sheer is then <em>a solid choice</em>. Size sets the price. Not spending budget on extra features is also a criterion. In a simple decor plan, this choice creates harmony.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Three Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The first mistake is expecting darkness from a sheer; this structure is designed to let light through. The second is estimating the glass size by eye. A small error leaves one side of the glass uncovered. Write down the inner size for each sash. The third is choosing the tone by looking at a computer screen; tones change under light. You do not have to place an order for a sample; seeing the texture in your room is the safest way. All three mistakes come from choosing without seeing the product. They can be fixed before you buy. If you know all three in advance, you avoid them at no cost. A short look solves it.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Take it in this order. First, look at textures and light levels in the catalog. Then hang the sample on the window. Finally, arrange the survey visit. The sample lets you watch the tone through the day. The visit is completely free in service areas. If you also want to weigh another option, the <a href=\"/en/comparisons/\">comparisons page</a> helps. None of these three steps commits you to an order on its own. If you live outside the service area, the guide on the site explains measuring step by step. If you are torn between a sheer and a pleated blind, compare the sample in morning and evening light. Anyone who keeps this order has no surprises after buying.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +432,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Is sheer or pleated better?",
-       "answer": "<p>They serve different purposes: sheer provides decorative warmth and soft daylight; pleated provides light control, blackout and insulation. They are not rivals but complements.</p>"
+       "question": "What is the main difference between a pleated blind and a sheer curtain?",
+       "answer": "<p>A sheer curtain lets daylight through its fine, open weave and usually hangs pleated on a rod or track. A pleated blind is a single-layer fabric that folds in creases. It is made to measure, fits differently shaped windows, and some models need no drill.</p>"
       },
       {
-       "question": "Does sheer provide privacy at night?",
-       "answer": "<p>Sheer becomes transparent at night when interior lights are on; it provides no privacy or blackout. Pleated blackout fabric provides full darkness.</p>"
+       "question": "Does a sheer curtain darken a room?",
+       "answer": "<p>No. Because of its fine, open weave, a sheer lets light through. In a place that needs darkness, such as a bedroom, the blackout fabric of a pleated blind works; it comes in three levels: no darkening, semi and full.</p>"
       },
       {
-       "question": "Can they be used together?",
-       "answer": "<p>The most common modern combination: decorative sheer on the cornice + functional pleated on the glass. Sheer adds warmth; pleated handles light and privacy.</p>"
+       "question": "Does a sheer curtain need ironing?",
+       "answer": "<p>Some models need no ironing. Care instructions vary with the weave, so check the product label. The surface of a pleated blind is cleaned with a damp cloth.</p>"
       },
       {
-       "question": "Can pleated replace sheer?",
-       "answer": "<p>Pleated's sheer/semi-transparent fabrics provide similar soft light. Top-down models preserve privacy while letting light in from above.</p>"
+       "question": "How do you choose the fabric type of a sheer curtain?",
+       "answer": "<p>The fabric texture and stitch density directly affect the range of use. Color and structure options are very varied. To see the texture in your own room, simply request a sample.</p>"
+      },
+      {
+       "question": "Can a sheer and a pleated blind be used together on the same window?",
+       "answer": "<p>Technically they serve different functions: a sheer filters daylight, while a pleated blind adjusts it and closes it off when needed. Using them together depends on the shape of the window and the mounting place. Before deciding, request a sample and try the tone in your room.</p>"
+      },
+      {
+       "question": "Which is more suitable in a rented home?",
+       "answer": "<p>If you cannot drill, look at the hook-on, adhesive or Klemmfix types of the pleated blind. A sheer usually hangs on a rod or track, which needs a support fixed to the wall or ceiling.</p>"
       }
      ]
     }
@@ -382,163 +462,195 @@
   "de": {
    "title": "Plissee vs. Stores",
    "slug": "plissee-vs-stores",
-   "summary": "Stores bieten Tag-Privatsphäre und dekorativen Touch. Plissee bietet Lichtsteuerung, Blackout und maßgefertigte Montage. Sie können sich ergänzen statt konkurrieren.",
-   "meta_title": "Plissee vs. Stores: Unterschiede und Kombination",
-   "meta_description": "Plissee vs. Stores: Privatsphäre, Verdunklung, Optik und Nutzung im Vergleich. Entdecken Sie die Vorteile, beide zusammen einzusetzen, und entscheiden Sie.",
+   "summary": "Ein Store filtert das Tageslicht durch feines Gewebe; das Plissee ist verstellbar und maßgefertigt. Tabelle mit acht Kriterien und drei Fragen zur Wahl.",
+   "meta_title": "Plissee vs. Stores: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Stores: Der Store filtert Tageslicht durch feines Gewebe, das Plissee ist verstellbar und maßgefertigt. Acht Kriterien, drei Fragen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Ein Store filtert das Tageslicht durch sein feinmaschiges Gewebe. Ein Plissee ist ein einlagiger Stoff, der sich wie eine Ziehharmonika faltet. Beide können einem Raum eine ruhige Stimmung geben. Der Unterschied liegt in Bedienung und Form. Stores hängen meist als Faltenvorhang an einer Gardinenstange oder Schiene. Plissees werden nach Maß gefertigt und lassen sich auch ohne Bohren anbringen. Das eine überzeugt durch Vielfalt der Stoffe, das andere durch Einstellbarkeit und Passform. Die Tabelle mit acht Zeilen macht den Vergleich greifbar. Denken Sie beim Lesen an einen bestimmten Raum, etwa das Wohnzimmer, in dem Sie die meiste Zeit verbringen. Danach helfen drei Fragen, die passende Lösung zu finden.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plissee und Store im Vergleich nach acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Gardine"
+      "Store",
+      "Vorteil"
      ],
      "rows": [
       [
-       "Tagprivatsphäre",
-       "Ja",
-       "Ja"
+       "Tageslichtdurchlass",
+       "Mit Transparentstoff weich gefiltert, mit Sonnenschutzstoff gedämpft",
+       "Das feinmaschige Gewebe lässt Licht durch",
+       "Unentschieden"
       ],
       [
-       "Nachtprivatsphäre",
-       "Ja",
-       "Nein"
+       "Völlige Dunkelheit",
+       "Mit Verdunkelungsstoff weitgehend möglich",
+       "Verdunkelt nicht",
+       "Plissee"
       ],
       [
-       "Sonne/Abdunklung",
-       "Voll mit Blackout",
-       "Nein"
+       "Sichtschutz am Tag",
+       "Unterer Teil geschlossen, oberer Teil bleibt offen",
+       "Einlagig, nicht verstellbar",
+       "Plissee"
       ],
       [
-       "Wärmedämmung",
-       "Ja",
-       "Nein"
+       "Struktur und Farbe",
+       "Je nach Stoffserie",
+       "Sehr große Auswahl an Strukturen und Farben",
+       "Store"
       ],
       [
-       "Dekorative Schicht",
-       "Teilweise",
-       "Ja"
+       "Einsatzbereich",
+       "Passt zu Fensterflügeln und Sonderformen",
+       "Breiter Einsatzbereich",
+       "Store"
       ],
       [
-       "Montage",
-       "Auf Glas/bohren-frei",
-       "Konsole"
+       "Glasform und Montage",
+       "Dreieckig, trapezförmig, rund, schräg; ohne Bohren montierbar",
+       "Gardinenstange oder Schiene nötig",
+       "Plissee"
       ],
       [
-       "Waschen",
-       "Abwischbar/waschbar",
-       "Maschinenwaschbar"
+       "Pflege",
+       "Mit feuchtem Tuch oder Schwamm abwischen",
+       "Es gibt bügelfreie Modelle",
+       "Unentschieden"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Nein"
+       "Was den Preis bestimmt",
+       "Größe, Stoff, Bedienungsart",
+       "Größe, Struktur, Maschendichte",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Gardine Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Stores und Plissee beantworten unterschiedliche Bedürfnisse"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die Gardine ist ein klassisches Innere-Plissee: Sie bricht die Außenansicht am Tag, lässt weiches Licht in den Raum und erzeugt eine dekorative Schicht. Bei Beleuchtung des Innenraums in der Nacht wird die Gardine jedoch transparent und kann kein Sonnenlicht abschneiden. Sie bietet weder Abdunklung noch Wärmedämmung.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee dagegen ist ein funktionaler Sonnenschutz: Es leitet das Licht, bietet mit Blackout-Stoff volle Dunkelheit, trägt mit seiner Zellstruktur zur Wärmedämmung bei und wird bohren-frei auf das Glas montiert.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Verwendung beider zusammen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Diese beiden Produkte sind tatsächlich keine Konkurrenten, sondern Ergänzungen: dekorative Gardine an der Konsole + funktionales Plissee auf dem Glas. Ästhetik plus Funktion ist die gängigste moderne Kombination. Die Gardine verleiht Wärme und Textur. Das Plissee übernimmt die Licht- und Privatsphärekontrolle.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Für diejenigen, die eine Einprodukt-Lösung wünschen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Für diejenigen, die die Gardine nicht aufgeben möchten, bieten die Tageslicht-Stoffe (sheer/halbtransparent) des Plissees einen ähnlichen weichen Lichteffekt. Zudem bleibt bei Top-down-Modellen die Privatsphäre gewahrt, während das Licht von oben weiter einfällt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Nahtlose Tag-Nacht-Privatsphäre",
-      "Volle Abdunklung mit Blackout-Stoff",
-      "Wärme- und Sonnendämmung",
-      "Bohren-freie Montage auf Glas",
-      "Teilöffnung mit Top-down-Modellen"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Stores Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Drei Fragen fassen den Bedarf eines Raums schnell zusammen. Sie laufen der Reihe nach, und beim ersten Widerspruch scheidet eine Lösung aus. Am leichtesten beantworten Sie sie direkt vor dem Fenster. Denken Sie getrennt an Ihre Erwartungen am Tag und in der Nacht. Was Sie vom Raum verlangen, kann sich dabei ändern. Notieren Sie die Antworten auf einem Blatt und suchen Sie dann die passende Variante. Die Notizen helfen auch beim Aufmaß-Termin. In einer Wohnung können die Ergebnisse von Raum zu Raum abweichen; das ist normal. Haben Sie mehrere Räume, erstellen Sie für jeden eine Liste. <u>Die Antwort für das Wohnzimmer</u> kann anders ausfallen als die für das Schlafzimmer.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Klassischer und warmer dekorativer Look",
-      "Weiches natürliches Licht am Tag in den Raum",
-      "Sehr erschwingliche Preise",
-      "Leicht maschinenwaschbar"
+      "<strong>Ist völlige Dunkelheit ein Muss?</strong> Dann passt ein Plissee mit Verdunkelungsstoff; wenn nicht, weiter zur zweiten Frage.",
+      "<strong>Ist das Fenster rechteckig?</strong> Wenn nicht, passt nur das Plissee; wenn ja, weiter zur dritten Frage.",
+      "<strong>Soll der Look halbtransparent sein?</strong> Dann ist der Store im Vorteil; wenn nicht, genügt das Plissee."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie Nachts Abdunklung oder Privatsphäre benötigen"
+     "text": "Filtern oder steuern?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Für Nachtprivatsphäre und Lichtkontrolle ist Plissee die funktionale Wahl.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie eine klassische dekorative Schicht wünschen"
+     "text": "<p>Ein Store soll die Helligkeit nicht aussperren, sondern abmildern. Das feinmaschige Gewebe lässt das Tageslicht herein, und der Raum bleibt den ganzen Tag lebendig. Der Einsatzbereich ist breit. Struktur und Maschendichte des Gewebes beeinflussen ihn unmittelbar. Diese beiden Merkmale entscheiden, für welchen Raum er sich eignet. Allein verschließt ein Store den Raum nachts nicht; dafür braucht es eine zusätzliche Lage. Häufig wird ein Store mit einer zweiten Lage kombiniert, etwa einem Vorhang. Für Räume, die nur eine dekorative Weichheit wünschen, kann diese Schlichtheit genügen. Sie macht den Store leicht und luftig.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Stores wählen Sie, wenn…</strong> Die Gardine bietet dekorative Wärme und weiches Tageslicht.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie sowohl Ästhetik als auch Funktion möchten"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee und Gardine können zusammen verwendet werden: Gardine an der Konsole, Plissee auf dem Glas.</p>"
+     "text": "<p>Das Plissee bietet dieselbe Weichheit auf anderem Weg. Der Transparentstoff beruhigt die Tagesstimmung und verringert die Einsicht von außen. Sonnenschutzgewebe halten starke Sonne ab. Teilverdunkelnde und verdunkelnde Stoffe gehören zur selben Produktfamilie. Mit der Bedienung von oben und unten bleibt der untere Teil geschlossen, während der obere sich öffnen lässt. So bleibt die Privatsphäre gewahrt, und Tageslicht gelangt dennoch herein. Die Wabenstruktur kann die Wärme- und Schalldämmung unterstützen. Ein Store hat nur eine Einstellung; beim Plissee lassen sich Morgen und Abend getrennt einrichten. Das Öffnen aus zwei Richtungen bringt eine Flexibilität, die ein Store nicht bietet.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Struktur, Farbe und Vielfalt"
     },
     {
      "type": "paragraph",
-     "text": "<p>Die Gardine ist für Dekoration, das Plissee für Funktion — das richtigste Ergebnis ist die gemeinsame Verwendung beider. Für alle, die eine Einprodukt-Lösung wollen, bieten die Tageslicht-Stoffe des Plissees einen ähnlichen Effekt.</p>"
+     "text": "<p>Der eigentliche Reichtum eines Stores liegt in seiner Oberfläche. Gewebestrukturen und Farben sind sehr vielfältig. Zwei Stores können im selben Raum ganz unterschiedlich wirken. Es gibt auch bügelfreie Modelle, das spart Aufwand. Als Faltenvorhang an der Stange gehängt, gibt ein Store dem Fenster einen großzügigen Fall. Beim Plissee wählen Sie dagegen nach Stoffserie. Die Bedienungsart wird gesondert gewählt: Kette, schnurlos oder motorisiert. Bei der motorisierten Variante legen Sie die Fernbedienung bei der Bestellung fest. Steht die Dekoration im Vordergrund, bietet der Store hier mehr Alternativen. Zwei Strukturen in derselben Farbe können nebeneinander völlig verschieden aussehen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Store braucht eine Gardinenstange oder Schiene, die an Wand oder Decke befestigt wird. Beim Plissee gibt es Lösungen, die ohne Bohren halten. Die Variante zum Einhängen passt auf zu öffnende Fenster; das schnurlose, federgespannte System Klemmfix kommt ohne Löcher aus. Die verschraubte Variante eignet sich für PVC-Fenster und feststehende Balkonverglasung. Eine Klebevariante gibt es ebenfalls. Gemessen wird die Innenseite der Scheibe. Nehmen Sie das Innenmaß, nicht die Außenseite des Rahmens. Pro Flügel tragen Sie ein Paar aus Breite und Höhe ein, sodass jede Scheibe einzeln berechnet wird. In den Servicegebieten lässt sich ein <u>kostenloser Aufmaß-Termin</u> buchen. In einer Mietwohnung ist dieser Unterschied ausschlaggebend.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pflege und Reinigung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der Pflegeaufwand ist bei beiden Produkten gering. Es gibt bügelfreie Store-Modelle, Knitterfalten sind dann kein Thema mehr. Die Waschanleitung eines Stores hängt vom Gewebe ab; lesen Sie das Etikett. Beim Plissee genügt ein feuchtes Tuch oder ein Schwamm, ob geöffnet oder geschlossen. Wischen Sie nicht mit scharfen Mitteln, sie können das Gewebe beschädigen; lauwarmes Wasser reicht dafür. In einer dampfigen Küche kann der Abstand zwischen dem Abwischen kürzer werden. In beiden Fällen bleibt der Aufwand mit einer regelmäßigen, leichten Reinigung gering. Planen Sie deshalb ein, wenn Sie häufiger wischen oder waschen wollen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wird ohne Bohren am Fensterflügel angebracht; zur Wahl stehen Einhängen, Verschrauben oder Kleben.",
+      "Wird für dreieckige oder runde Fenster nach Maß zugeschnitten.",
+      "Lässt sich von unten und von oben bewegen; nur der benötigte Teil öffnet sich.",
+      "Hält mit Verdunkelungsstoff den größten Teil des Lichts ab.",
+      "Lässt sich mit einem feuchten Tuch abwischen und braucht zusammengeschoben wenig Platz."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Stores"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Lässt dank des feinmaschigen Gewebes Tageslicht durch.",
+      "Gewebestrukturen und Farben sind sehr vielfältig.",
+      "Hat einen breiten Einsatzbereich.",
+      "Bügelfreie Modelle sind erhältlich.",
+      "Meist als Faltenvorhang an Stange oder Schiene gehängt, sorgt er für eine dekorative Optik."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist ein Store die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In manchen Räumen passt ein Store tatsächlich besser. Wollen Sie gefiltertes Tageslicht statt Dunkelheit, brauchen Sie nicht mehr. Suchen Sie eine reiche Optik, bieten Stores viele Alternativen. Ist die Scheibe ein schlichtes Rechteck und hängt die Stange schon an der Wand, ist keine zusätzliche Montage nötig. Ein bügelfreies Produkt erleichtert die Pflege. Unter diesen Bedingungen bleiben Verdunkelung und Sonderformen des Plissees ungenutzt. Ein Store ist dann <em>eine solide Wahl</em>. Die Größe bestimmt den Preis. Auch das Budget nicht für Zusatzfunktionen auszugeben, ist ein Kriterium. In einem schlichten Einrichtungskonzept sorgt diese Wahl für Harmonie.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der erste Fehler ist, von einem Store Verdunkelung zu erwarten; dieses Gewebe soll Licht durchlassen. Der zweite ist, die Scheibengröße nach Augenmaß zu schätzen. Schon ein kleiner Fehler lässt eine Seite der Scheibe frei. Notieren Sie für jeden Flügel das Innenmaß. Der dritte ist, den Farbton am Bildschirm zu wählen; unter Licht verändert er sich. Für ein Muster müssen Sie nichts bestellen; die Struktur im eigenen Raum zu sehen, ist der sicherste Weg. Alle drei Fehler entstehen, wenn man wählt, ohne das Produkt gesehen zu haben. Sie lassen sich vor dem Kauf beheben. Wer alle drei vorher kennt, vermeidet sie ohne Kosten. Ein kurzer Blick genügt.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gehen Sie am besten in dieser Reihenfolge vor. Sehen Sie sich zuerst im Katalog Strukturen und Lichtstufen an. Hängen Sie dann das Muster ans Fenster. Vereinbaren Sie zuletzt den Besuch zum Aufmaß. Am Muster beobachten Sie den Farbton im Tagesverlauf. Der Besuch ist in den Servicegebieten völlig kostenlos. Wenn Sie noch eine andere Lösung abwägen möchten, hilft die <a href=\"/de/vergleiche/\">Vergleichsseite</a>. Keiner dieser drei Schritte verpflichtet Sie allein zu einer Bestellung. Wohnen Sie außerhalb des Servicegebiets, erklärt die Anleitung auf der Website das Messen Schritt für Schritt. Schwanken Sie zwischen Store und Plissee, vergleichen Sie das Muster im Morgen- und Abendlicht. Wer die Reihenfolge einhält, erlebt nach dem Kauf keine Überraschung.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Buchen Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +661,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Ist Gardine oder Plissee besser?",
-       "answer": "<p>Sie dienen unterschiedlichen Zwecken: Die Gardine bietet dekorative Wärme und weiches Tageslicht; das Plissee bietet Lichtkontrolle, Abdunklung und Dämmung. Sie sind keine Konkurrenten, sondern Ergänzungen.</p>"
+       "question": "Was ist der Hauptunterschied zwischen Plissee und Store?",
+       "answer": "<p>Ein Store lässt das Tageslicht durch sein feinmaschiges Gewebe und hängt meist als Faltenvorhang an Stange oder Schiene. Ein Plissee ist ein einlagiger, in Falten gelegter Stoff. Es wird nach Maß gefertigt, passt zu unterschiedlich geformten Fenstern, und einige Modelle brauchen keinen Bohrer.</p>"
       },
       {
-       "question": "Bietet die Gardine nachts Privatsphäre?",
-       "answer": "<p>Die Gardine wird nachts transparent, wenn die Innenbeleuchtung eingeschaltet ist; sie bietet keine Privatsphäre oder Abdunklung. Plissee-Blackout-Stoff bietet volle Dunkelheit.</p>"
+       "question": "Verdunkelt ein Store den Raum?",
+       "answer": "<p>Nein. Wegen seines feinmaschigen Gewebes lässt ein Store Licht durch. Wo Dunkelheit gewünscht ist, etwa im Schlafzimmer, hilft der Verdunkelungsstoff des Plissees; es gibt drei Stufen: nicht verdunkelnd, teilverdunkelnd und vollständig verdunkelnd.</p>"
       },
       {
-       "question": "Können sie zusammen verwendet werden?",
-       "answer": "<p>Die gängigste moderne Kombination: dekorative Gardine an der Konsole + funktionales Plissee auf dem Glas. Die Gardine verleiht Wärme; das Plissee übernimmt Licht und Privatsphäre.</p>"
+       "question": "Muss man einen Store bügeln?",
+       "answer": "<p>Es gibt bügelfreie Modelle. Die Pflegehinweise hängen vom Gewebe ab, prüfen Sie daher das Etikett. Die Oberfläche des Plissees wird mit einem feuchten Tuch gereinigt.</p>"
       },
       {
-       "question": "Kann das Plissee die Gardine ersetzen?",
-       "answer": "<p>Die Sheer-/halbtransparenten Stoffe des Plissees bieten ähnliches weiches Licht. Top-down-Modelle bewahren die Privatsphäre, während Licht von oben einfällt.</p>"
+       "question": "Wie wählt man die Stoffart eines Stores aus?",
+       "answer": "<p>Gewebestruktur und Maschendichte beeinflussen den Einsatzbereich unmittelbar. Farben und Strukturen sind sehr vielfältig. Um die Struktur im eigenen Raum zu sehen, genügt es, ein Muster anzufordern.</p>"
+      },
+      {
+       "question": "Lassen sich Store und Plissee am selben Fenster kombinieren?",
+       "answer": "<p>Technisch erfüllen sie verschiedene Aufgaben: Der Store filtert das Tageslicht, das Plissee regelt es und schließt bei Bedarf ab. Ob eine Kombination geht, hängt von Fensterform und Montageort ab. Fordern Sie vor der Entscheidung ein Muster an und probieren Sie den Farbton im Raum aus.</p>"
+      },
+      {
+       "question": "Was passt besser in eine Mietwohnung?",
+       "answer": "<p>Wenn Sie nicht bohren dürfen, sehen Sie sich die Varianten des Plissees zum Einhängen, Kleben oder mit Klemmfix an. Ein Store hängt meist an Stange oder Schiene; dafür ist ein fester Träger an Wand oder Decke nötig.</p>"
       }
      ]
     }
@@ -571,163 +691,195 @@
   "fr": {
    "title": "Store plissé vs Store voilage",
    "slug": "store-plisse-vs-store-voilage",
-   "summary": "Le store voilage offre l'intimité diurne et une touche décorative. Le store plissé offre contrôle de la lumière, occultation et pose sur mesure. Ils peuvent être complémentaires plutôt que concurrents.",
-   "meta_title": "Store plissé vs Store voilage : différences et usage",
-   "meta_description": "Store plissé vs Store voilage : intimité, occultation, esthétique et usage comparés. Découvrez les avantages de les utiliser ensemble et choisissez bien.",
+   "summary": "Le voilage filtre la lumière par sa maille fine ; le store plissé se règle et se fait sur mesure. Tableau de huit critères et guide en trois questions.",
+   "meta_title": "Store plissé vs Store voilage: différences et choix",
+   "meta_description": "Store plissé vs Store voilage: le voilage filtre par sa maille fine, le plissé se règle sur mesure. Tableau de huit critères et guide en trois questions.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Un voilage filtre la lumière du jour grâce à sa maille fine et aérée. Un store plissé est un tissu à une seule couche qui se replie comme un accordéon. Tous deux peuvent donner à une pièce une atmosphère calme. La différence tient à la commande et à la forme. Le voilage s’accroche en général à plis sur une tringle ou un rail. Le store plissé est fabriqué sur mesure et peut aussi se poser sans perçage. L’un séduit par la variété des textures, l’autre par son réglage et son adaptation au vitrage. Le tableau de huit lignes rend la comparaison concrète. En le lisant, pensez à une pièce précise, par exemple le salon où vous passez le plus de temps. Trois questions vous aident ensuite à trouver la solution qui vous convient.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du voilage selon huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store voilage"
+      "Voilage",
+      "Avantage"
      ],
      "rows": [
       [
-       "Vie privée diurne",
-       "Oui",
-       "Oui"
+       "Passage de la lumière du jour",
+       "Adoucie avec un tissu voile, atténuée avec un tissu pare-soleil",
+       "La maille fine et aérée laisse passer la lumière",
+       "Égalité"
       ],
       [
-       "Vie privée nocturne",
-       "Oui",
-       "Non"
+       "Obscurité totale",
+       "Largement possible avec un tissu occultant",
+       "N’occulte pas",
+       "Store plissé"
       ],
       [
-       "Soleil/occultant",
-       "Complet avec occultant",
-       "Non"
+       "Intimité en journée",
+       "Partie basse fermée, partie haute ouverte",
+       "Une seule couche, pas de réglage",
+       "Store plissé"
       ],
       [
-       "Isolation thermique",
-       "Oui",
-       "Non"
+       "Texture et couleur",
+       "Selon la série de tissus",
+       "Grande variété de structures et de couleurs",
+       "Voilage"
       ],
       [
-       "Couche décorative",
-       "Partiellement",
-       "Oui"
+       "Domaine d’usage",
+       "S’adapte aux ouvrants et aux vitrages de forme",
+       "Domaine d’usage étendu",
+       "Voilage"
       ],
       [
-       "Montage",
-       "Sur vitre/sans perçage",
-       "Corniche"
+       "Forme du vitrage et pose",
+       "Triangulaire, trapézoïdale, ronde, inclinée ; pose sans perçage possible",
+       "Tringle ou rail nécessaire",
+       "Store plissé"
       ],
       [
-       "Lavage",
-       "Essuyable/lavable",
-       "Lavage machine"
+       "Entretien",
+       "S’essuie avec un chiffon ou une éponge humide",
+       "Certains modèles se passent de repassage",
+       "Égalité"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Non"
+       "Ce qui fixe le prix",
+       "Dimensions, tissu, type de commande",
+       "Dimensions, texture, densité de maille",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store voilage"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Voilage et plissé répondent à des besoins différents"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store voilage est un store intérieur classique : il brise la vue extérieure pendant la journée, laisse une lumière douce entrer dans la pièce et crée une couche décorative. Cependant, lorsque l'intérieur est éclairé la nuit, le voilage devient transparent et ne peut pas couper la lumière du soleil. Il ne fournit ni occultation ni isolation thermique.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé, en revanche, est un pare-soleil fonctionnel : il dirige la lumière, fournit une obscurité complète avec tissu occultant, contribue à l'isolation thermique avec sa structure cellulaire et est monté sur la vitre sans perçage.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Les utiliser ensemble"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Ces deux produits ne sont pas des rivaux mais des compléments : voilage décoratif sur le corniche + plissé fonctionnel sur la vitre. L'esthétique plus la fonction est la combinaison moderne la plus courante. Le voilage ajoute chaleur et texture. Le plissé prend le contrôle de la lumière et de la vie privée.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Pour ceux qui veulent une solution mono-produit"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Pour ceux qui ne veulent pas abandonner le voilage, les tissus lumière du jour (sheer/semi-transparent) du store plissé fournissent un effet de lumière douce similaire. De plus, dans les modèles top-down, la vie privée est préservée tandis que la lumière continue à entrer par le haut.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Vie privée jour-nuit ininterrompue",
-      "Occultation complète avec tissu occultant",
-      "Isolation thermique et solaire",
-      "Montage sans perçage sur la vitre",
-      "Ouverture partielle avec modèles top-down"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store voilage"
+     "text": "Choisir en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Trois questions résument vite les besoins d’une pièce. Elles se suivent dans l’ordre, et au premier désaccord une solution est écartée. Le plus simple est d’y répondre devant la fenêtre. Pensez séparément à vos attentes de jour et de nuit. Ce que vous attendez de la pièce peut différer entre les deux. Notez vos réponses sur une feuille, puis cherchez le type correspondant. Ces notes serviront aussi lors du rendez-vous de mesure. Dans un même logement, les résultats peuvent varier d’une pièce à l’autre ; c’est normal. Si vous avez plusieurs pièces, faites une liste pour chacune. <u>La réponse du salon</u> peut différer de celle de la chambre.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Regard décoratif classique et chaleureux",
-      "Lumière naturelle douce dans la pièce pendant la journée",
-      "Prix très abordables",
-      "Lavage machine facile"
+      "<strong>L’obscurité totale est-elle indispensable ?</strong> Si oui, un store plissé en tissu occultant convient ; sinon, passez à la deuxième question.",
+      "<strong>La vitre est-elle rectangulaire ?</strong> Sinon, seul le store plissé convient ; si oui, passez à la troisième question.",
+      "<strong>Souhaitez-vous un aspect semi-transparent ?</strong> Si oui, le voilage s’impose ; sinon, le store plissé suffit."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez besoin d'occultation ou de vie privée la nuit"
+     "text": "Filtrer ou régler ?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Pour la vie privée nocturne et le contrôle de la lumière, le plissé est le choix fonctionnel.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez une couche décorative classique"
+     "text": "<p>Le rôle d’un voilage n’est pas d’écarter la clarté, mais de l’adoucir. La maille fine et aérée laisse entrer la lumière du jour, et la pièce reste vivante toute la journée. Le domaine d’usage est étendu. La texture du tissu et la densité de maille l’influencent directement. Ces deux caractéristiques décident de la pièce qui lui convient. Seul, un voilage ne ferme pas la pièce la nuit ; il faut pour cela une couche supplémentaire. On l’associe souvent à une seconde couche, comme un rideau. Pour des pièces qui ne cherchent qu’une douceur décorative, cette simplicité peut suffire. C’est ce qui rend le voilage léger et aérien.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store voilage : à choisir si…</strong> Le store voilage fournit chaleur décorative et lumière douce du jour.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez à la fois esthétique et fonction"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé et le voilage peuvent être utilisés ensemble : voilage sur corniche, plissé sur vitre.</p>"
+     "text": "<p>Le store plissé offre la même douceur par un autre chemin. Le tissu voile apaise l’ambiance de jour et réduit la visibilité depuis l’extérieur. Les tissus pare-soleil retiennent le soleil intense. Les tissus mi-occultants et occultants font partie de la même famille de produits. La commande haut-bas permet de garder la partie basse fermée et d’ouvrir la partie haute. Vous préservez ainsi votre intimité tout en laissant entrer la lumière du jour. La structure alvéolée nid d’abeille peut contribuer à l’isolation thermique et phonique. Un voilage n’a qu’un seul réglage ; avec un store plissé, vous organisez séparément le matin et le soir. L’ouverture dans les deux sens apporte une souplesse que le voilage n’a pas.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Texture, couleur et choix"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le voilage est pour la décoration, le plissé est pour la fonction — le résultat le plus correct est d'utiliser les deux ensemble. Pour ceux qui veulent un produit unique, les tissus lumière du jour du plissé offrent un effet similaire.</p>"
+     "text": "<p>La vraie richesse d’un voilage se trouve à sa surface. Les structures de tissu et les coloris sont très variés. Deux voilages peuvent donner des résultats différents dans la même pièce. Il existe aussi des modèles qui se passent de repassage, ce qui allège la tâche. Accroché à plis sur une tringle, le voilage donne à la fenêtre un tombé généreux. Avec un store plissé, on choisit plutôt par série de tissus. Le type de commande se choisit à part : chaînette, sans cordon ou motorisé. Avec l’option motorisée, vous choisissez la télécommande à la commande. Si la décoration passe avant tout, le voilage offre ici plus d’alternatives. Deux textures de même couleur peuvent paraître très différentes côte à côte.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Un voilage demande une tringle ou un rail fixé au mur ou au plafond. Le store plissé propose des solutions qui se fixent sans perçage. Le modèle à crochets se pose sur les fenêtres ouvrantes ; Klemmfix, un système sans cordon à tension par ressort, ne fait aucun trou. Le modèle à visser convient aux fenêtres en PVC et aux vitrages fixes de balcon. Une option adhésive existe aussi. Mesurez l’intérieur de la vitre. Prenez la mesure intérieure, et non l’extérieur du cadre. Saisissez un couple largeur-hauteur par ouvrant, afin que chaque vitre soit calculée séparément. Une <u>visite de relevé gratuite</u> peut être réservée dans les zones de service. Dans un logement loué, cette différence est décisive.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Entretien et nettoyage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’entretien est léger pour les deux produits. Certains voilages se passent de repassage, les faux plis ne posent donc plus de souci. Les consignes de lavage d’un voilage varient selon le tissage ; lisez l’étiquette. Pour un store plissé, un chiffon ou une éponge humide suffit, qu’il soit ouvert ou fermé. N’essuyez pas avec des produits agressifs, ils peuvent abîmer le tissu ; l’eau tiède suffit. Dans une cuisine pleine de vapeur, l’intervalle entre deux essuyages peut raccourcir. Dans les deux cas, un nettoyage régulier et léger garde la tâche simple. Prévoyez donc un rythme si vous essuyez ou lavez souvent.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et inconvénients"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les avantages du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Se pose sans percer l’ouvrant ; au choix à crochets, à visser ou adhésif.",
+      "Découpé sur mesure pour les vitrages triangulaires ou ronds.",
+      "Se déplace par le bas et par le haut ; seule la partie utile s’ouvre.",
+      "Coupe l’essentiel de la lumière avec un tissu occultant.",
+      "S’essuie avec un chiffon humide et prend peu de place une fois replié."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les avantages du voilage"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Laisse passer la lumière du jour grâce à sa maille fine et aérée.",
+      "Les structures de tissu et les coloris sont très variés.",
+      "A un domaine d’usage étendu.",
+      "Des modèles sans repassage existent.",
+      "Souvent accroché à plis sur une tringle ou un rail, il donne un aspect décoratif."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le voilage est-il plus adapté ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans certaines pièces, le voilage convient vraiment mieux. Si vous voulez une lumière naturelle filtrée plutôt que l’obscurité, n’en cherchez pas davantage. Si vous aimez un aspect riche, les voilages offrent de nombreuses alternatives. Si la vitre est un simple rectangle et que la tringle est déjà au mur, aucune pose supplémentaire n’est nécessaire. Un produit sans repassage facilite l’entretien. Dans ces conditions, les atouts du store plissé, occultation et vitrages de forme, resteront inutilisés. Choisir un voilage est alors <em>un choix solide</em>. Les dimensions fixent le prix. Ne pas dépenser son budget en fonctions supplémentaires est aussi un critère. Dans une décoration simple, ce choix crée de l’harmonie.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La première erreur est d’attendre de l’obscurité d’un voilage ; ce tissage est conçu pour laisser passer la lumière. La deuxième est d’estimer la taille de la vitre à l’œil. Une petite erreur laisse un côté de la vitre à découvert. Notez la mesure intérieure pour chaque ouvrant. La troisième est de choisir la teinte devant un écran d’ordinateur ; la teinte change selon la lumière. Vous n’avez pas à commander pour recevoir un échantillon ; voir la texture dans votre pièce est le moyen le plus sûr. Les trois erreurs viennent d’un choix fait sans avoir vu le produit. Elles se corrigent avant l’achat. Si vous les connaissez d’avance, vous les évitez sans frais. Un coup d’œil rapide suffit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Procédez dans cet ordre. Regardez d’abord les textures et les niveaux de lumière dans le catalogue. Accrochez ensuite l’échantillon à la fenêtre. Organisez enfin la visite de relevé. L’échantillon vous laisse observer la teinte tout au long de la journée. La visite est entièrement gratuite dans les zones de service. Si vous souhaitez aussi peser une autre solution, la <a href=\"/fr/comparatifs/\">page des comparatifs</a> vous aide. Aucune de ces trois étapes ne vous engage à elle seule à commander. Si vous habitez hors de la zone de service, le guide du site explique la prise de mesure pas à pas. Si vous hésitez entre voilage et store plissé, comparez l’échantillon à la lumière du matin et du soir. Qui respecte cet ordre n’a pas de surprise après l’achat.</p><ol><li>Consultez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +890,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Le voilage ou le plissé est-il meilleur ?",
-       "answer": "<p>Ils servent des objectifs différents : le voilage fournit chaleur décorative et lumière douce du jour ; le plissé fournit contrôle de la lumière, occultation et isolation. Ce ne sont pas des rivaux mais des compléments.</p>"
+       "question": "Quelle est la différence principale entre un store plissé et un voilage ?",
+       "answer": "<p>Un voilage laisse passer la lumière du jour par sa maille fine et aérée, et s’accroche en général à plis sur une tringle ou un rail. Le store plissé est un tissu à une seule couche, replié en plis. Il est fait sur mesure, s’adapte à des fenêtres de formes variées, et certains modèles se posent sans perceuse.</p>"
       },
       {
-       "question": "Le voilage fournit-il de la vie privée la nuit ?",
-       "answer": "<p>Le store voilage devient transparent la nuit lorsque les lumières intérieures sont allumées ; il ne fournit ni vie privée ni occultation. Le tissu occultant du plissé fournit une obscurité complète.</p>"
+       "question": "Un voilage rend-il la pièce obscure ?",
+       "answer": "<p>Non. Avec sa maille fine et aérée, un voilage laisse passer la lumière. Là où il faut de l’obscurité, comme dans une chambre, le tissu occultant du store plissé convient ; il existe en trois niveaux : sans occultation, mi-occultant et occultant.</p>"
       },
       {
-       "question": "Peuvent-ils être utilisés ensemble ?",
-       "answer": "<p>La combinaison moderne la plus courante : voilage décoratif sur corniche + plissé fonctionnel sur vitre. Le voilage ajoute chaleur ; le plissé gère lumière et vie privée.</p>"
+       "question": "Un voilage demande-t-il du repassage ?",
+       "answer": "<p>Certains modèles se passent de repassage. Les consignes d’entretien varient selon le tissage, vérifiez donc l’étiquette du produit. La surface du store plissé se nettoie avec un chiffon humide.</p>"
       },
       {
-       "question": "Le plissé peut-il remplacer le voilage ?",
-       "answer": "<p>Les tissus sheer/semi-transparents du plissé fournissent une lumière douce similaire. Les modèles top-down préservent la vie privée tout en laissant entrer la lumière par le haut.</p>"
+       "question": "Comment choisit-on le tissu d’un voilage ?",
+       "answer": "<p>La texture du tissu et la densité de maille influencent directement le domaine d’usage. Les coloris et les structures sont très variés. Pour voir la texture dans votre pièce, il suffit de demander un échantillon.</p>"
+      },
+      {
+       "question": "Peut-on associer un voilage et un store plissé à la même fenêtre ?",
+       "answer": "<p>Techniquement, ils remplissent des fonctions différentes : le voilage filtre la lumière du jour, le store plissé la règle et ferme au besoin. L’association dépend de la forme de la fenêtre et de l’emplacement de pose. Avant de décider, demandez un échantillon et essayez la teinte dans votre pièce.</p>"
+      },
+      {
+       "question": "Que choisir dans un logement loué ?",
+       "answer": "<p>Si vous ne pouvez pas percer, regardez les modèles de store plissé à crochets, adhésifs ou Klemmfix. Un voilage s’accroche en général à une tringle ou un rail, ce qui demande un support fixé au mur ou au plafond.</p>"
       }
      ]
     }
@@ -760,163 +920,195 @@
   "nl": {
    "title": "Plisségordijn vs. Stores",
    "slug": "plissegordijn-vs-stores",
-   "summary": "Stores bieden dagprivacy en decoratieve touch. Plissé biedt lichtregeling, blackout en maatwerk-montage. Ze kunnen elkaar aanvullen in plaats van concurreren.",
-   "meta_title": "Plisségordijn vs. Stores: verschillen en combinatie",
-   "meta_description": "Plisségordijn vs. Stores: privacy, verduistering, uiterlijk en gebruik vergeleken. Ontdek de voordelen van beide samen en maak de juiste keuze.",
+   "summary": "Een store filtert daglicht door fijn weefsel; het plisségordijn is verstelbaar en op maat. Tabel met acht criteria en een gids met drie vragen.",
+   "meta_title": "Plisségordijn vs. Stores: verschillen en keuze",
+   "meta_description": "Plisségordijn vs. Stores: een store filtert daglicht door fijn weefsel, plissé is verstelbaar en op maat. Acht criteria en een gids met drie vragen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Een store filtert het daglicht door zijn fijne, open weefsel. Een plisségordijn is een enkellaags stof die als een harmonica opvouwt. Beide kunnen een kamer een rustige sfeer geven. Het verschil zit in de bediening en de vorm. Stores hangen meestal geplooid aan een roede of rail. Plisségordijnen worden op maat gemaakt en zijn ook zonder boren te monteren. Het ene is sterk in de variatie aan structuren, het andere in verstelbaarheid en pasvorm. De tabel met acht rijen maakt de vergelijking concreet. Denk bij het lezen aan één kamer, bijvoorbeeld de woonkamer waar u de meeste tijd doorbrengt. Daarna helpen drie vragen u de passende optie te vinden.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plisségordijn en store vergeleken op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Stores"
+      "Store",
+      "Voordeel"
      ],
      "rows": [
       [
-       "Dagdelijk privacy",
-       "Ja",
-       "Ja"
+       "Doorlaten van daglicht",
+       "Verzacht met transparante stof, gedempt met zonwerende stof",
+       "Het fijne, open weefsel laat licht door",
+       "Gelijk"
       ],
       [
-       "Nachtprivacy",
-       "Ja",
-       "Nee"
+       "Volledige duisternis",
+       "Grotendeels mogelijk met verduisterende stof",
+       "Verduistert niet",
+       "Plisségordijn"
       ],
       [
-       "Zon/blackout",
-       "Volledig met blackout",
-       "Nee"
+       "Privacy overdag",
+       "Onderste deel dicht, bovenste deel blijft open",
+       "Enkele laag, niet verstelbaar",
+       "Plisségordijn"
       ],
       [
-       "Warmte-isolatie",
-       "Ja",
-       "Nee"
+       "Structuur en kleur",
+       "Afhankelijk van de stofserie",
+       "Zeer grote keuze aan structuren en kleuren",
+       "Store"
       ],
       [
-       "Decoratieve laag",
-       "Gedeeltelijk",
-       "Ja"
+       "Toepassingsgebied",
+       "Past op raamvleugels en glas in bijzondere vormen",
+       "Breed toepassingsgebied",
+       "Store"
       ],
       [
-       "Montage",
-       "Op glas/boor-vrij",
-       "Cornice"
+       "Glasvorm en montage",
+       "Driehoekig, trapeziumvormig, rond, schuin; zonder boren te monteren",
+       "Roede of rail nodig",
+       "Plisségordijn"
       ],
       [
-       "Wassen",
-       "Afveegbaar/wasbaar",
-       "Machinewasbaar"
+       "Onderhoud",
+       "Afnemen met een vochtige doek of spons",
+       "Er zijn modellen die niet gestreken hoeven te worden",
+       "Gelijk"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Nee"
+       "Wat de prijs bepaalt",
+       "Afmeting, stof, bedieningstype",
+       "Afmeting, structuur, steekdichtheid",
+       "Gelijk"
       ]
-     ],
-     "caption": "Plissé vs Stores vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Stores en plissé beantwoorden verschillende behoeften"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het stores-gordijn is een klassiek binnenplissé: het breekt het buitenzicht overdag, laat zacht licht de kamer binnen en creëert een decoratieve laag. Echter, wanneer de binnenkant 's nachts is verlicht, wordt het stores doorzichtig en kan het geen zonlicht afsnijden. Het biedt noch blackout noch warmte-isolatie.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het plissé-gordijn daarentegen is een functionele zonwering: het stuurt licht, biedt volledige duisternis met blackout-stof, draagt bij aan warmte-isolatie met zijn cellulaire structuur en wordt boor-vrij op het glas gemonteerd.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ze samen gebruiken"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Deze twee producten zijn eigenlijk geen rivalen maar complementen: decoratief stores op de cornice + functioneel plissé op het glas. Esthetiek plus functie is de meest voorkomende moderne combinatie. Het stores voegt warmte en textuur toe. Het plissé neemt de licht- en privacabeheersing over.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Voor degenen die een één-productoplossing willen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Voor degenen die het stores niet willen opgeven, bieden de daglicht- (sheer/semi-transparent) stoffen van het plissé-gordijn een vergelijkbaar zacht lichteffect. Bovendien blijft bij top-down modellen de privacy behouden terwijl het licht van bovenaf blijft binnenkomen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Ononderbroken dag-nacht privacy",
-      "Volledige blackout met blackout-stof",
-      "Warmte- en zon-isolatie",
-      "Boor-vrije montage op glas",
-      "Gedeeltelijke opening met top-down modellen"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Stores voordelen"
+     "text": "Kiezen met drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Drie vragen vatten de behoefte van een kamer snel samen. Ze volgen elkaar op, en bij de eerste tegenstrijdigheid valt een optie af. Het gemakkelijkst beantwoordt u ze voor het raam. Denk apart na over uw verwachtingen overdag en ’s nachts. Wat u van de kamer verwacht, kan per moment verschillen. Schrijf uw antwoorden op een blad en zoek dan het passende type. Uw notities komen ook van pas bij de opmeetafspraak. In één huis kunnen de uitkomsten per kamer verschillen; dat is normaal. Hebt u meerdere kamers, maak dan voor elke kamer een lijst. <u>Het antwoord voor de woonkamer</u> kan anders zijn dan dat voor de slaapkamer.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Klassieke en warme decoratieve look",
-      "Zacht natuurlijk licht overdag de kamer in",
-      "Zeer betaalbare prijzen",
-      "Eenvoudig machinewasbaar"
+      "<strong>Is volledige duisternis een must?</strong> Dan past een plisségordijn met verduisterende stof; zo niet, ga dan naar de tweede vraag.",
+      "<strong>Is het raam rechthoekig?</strong> Zo niet, dan past alleen het plisségordijn; zo ja, ga dan naar de derde vraag.",
+      "<strong>Wilt u een half doorzichtige uitstraling?</strong> Dan springt de store eruit; zo niet, dan volstaat het plisségordijn."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u 's nachts blackout of privacy nodig heeft"
+     "text": "Filteren of sturen?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Voor nachtprivacy en lichtcontrole is plissé de functionele keuze.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u een klassieke decoratieve laag wilt"
+     "text": "<p>Een store is er niet om helderheid buiten te sluiten, maar om die te verzachten. Het fijne, open weefsel laat daglicht binnen, en de kamer blijft de hele dag levendig. Het toepassingsgebied is breed. De structuur van het weefsel en de steekdichtheid hebben er direct invloed op. Die twee eigenschappen bepalen bij welke kamer hij past. Op zichzelf sluit een store de kamer ’s nachts niet af; daarvoor is een extra laag nodig. Een store wordt vaak samen met een tweede laag gezien, zoals een overgordijn. Voor kamers die alleen decoratieve zachtheid zoeken, kan deze eenvoud genoeg zijn. Daardoor is een store licht en luchtig.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Stores als…</strong> Stores-gordijn biedt decoratieve warmte en zacht daglicht.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u zowel esthetiek als functie wilt"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé en stores kunnen samen worden gebruikt: stores op cornice, plissé op glas.</p>"
+     "text": "<p>Het plisségordijn biedt dezelfde zachtheid op een andere manier. De transparante stof kalmeert de sfeer overdag en vermindert de inkijk van buitenaf. Zonwerende weefsels houden felle zon tegen. Lichtdempende en verduisterende stoffen horen tot dezelfde productfamilie. Met de bediening van boven en van onder blijft het onderste deel dicht terwijl het bovenste opengaat. Zo blijft uw privacy bewaard en komt er toch daglicht binnen. De honingraatstructuur kan helpen bij warmte- en geluidsisolatie. Een store heeft één stand; bij het plisségordijn regelt u ochtend en avond apart. Openen vanuit twee richtingen geeft een flexibiliteit die een store niet heeft.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Structuur, kleur en keuze"
     },
     {
      "type": "paragraph",
-     "text": "<p>Stores is voor decoratie, plissé is voor functie — het meest correcte resultaat is beide samen gebruiken. Voor degenen die één product willen, bieden de daglicht-stoffen van plissé een vergelijkbaar effect.</p>"
+     "text": "<p>De echte rijkdom van een store zit in het oppervlak. De weefselstructuren en kleuropties zijn zeer gevarieerd. Twee stores kunnen in dezelfde kamer verschillend uitpakken. Er zijn ook modellen die niet gestreken hoeven te worden, wat werk scheelt. Geplooid aan een roede geeft een store het raam een ruime val. Bij een plisségordijn kiest u juist op stofserie. Het bedieningstype kiest u apart: ketting, koordloos of gemotoriseerd. Bij de gemotoriseerde uitvoering kiest u de afstandsbediening bij het bestellen. Staat decoratie voorop, dan biedt een store hier meer alternatieven. Twee structuren in dezelfde kleur kunnen naast elkaar heel verschillend ogen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en afmetingen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een store heeft een roede of rail nodig die aan de muur of het plafond is bevestigd. Bij het plisségordijn zijn er oplossingen die zonder boren vastzitten. Het type met haken past op te openen ramen; het koordloze, veergespannen systeem Klemmfix maakt geen gaten. Het type met schroeven is voor pvc-ramen en vast balkonglas. Er is ook een plakoptie. Meet de binnenkant van het glas. Neem de binnenmaat, niet de buitenkant van het kozijn. Voer per vleugel één paar breedte en hoogte in, zodat elke ruit apart wordt berekend. In servicegebieden kunt u een <u>gratis opmeetafspraak</u> maken. In een huurwoning is dit verschil doorslaggevend.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Onderhoud en reiniging"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De onderhoudslast is bij beide producten laag. Er zijn store-modellen die niet gestreken hoeven te worden, dus kreukels zijn geen zorg meer. De wasvoorschriften van een store verschillen per weefsel; lees het label. Bij een plisségordijn volstaat een vochtige doek of spons, open of dicht. Neem niet af met scherpe middelen, want die kunnen het weefsel beschadigen; lauw water is genoeg. In een stomende keuken kan de tijd tussen het afnemen korter worden. In beide gevallen houdt een regelmatige, lichte schoonmaak het werk eenvoudig. Maak dus een plan als u vaak wilt afnemen of wassen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van het plisségordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wordt zonder boren aan de raamvleugel bevestigd; kies uit haken, schroeven of plakken.",
+      "Wordt op maat gesneden voor driehoekige of ronde ramen.",
+      "Beweegt van onder en van boven; alleen het deel dat nodig is gaat open.",
+      "Houdt met verduisterende stof het grootste deel van het licht tegen.",
+      "Is af te nemen met een vochtige doek en neemt opgevouwen weinig plaats in."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van de store"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Laat dankzij het fijne, open weefsel daglicht door.",
+      "De weefselstructuren en kleuren zijn zeer gevarieerd.",
+      "Heeft een breed toepassingsgebied.",
+      "Er zijn modellen die niet gestreken hoeven te worden.",
+      "Meestal geplooid aan een roede of rail gehangen, wat een decoratieve uitstraling geeft."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is een store de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In sommige kamers past een store echt beter. Wilt u gefilterd natuurlijk licht in plaats van duisternis, zoek dan niet verder. Wilt u een rijke uitstraling, dan bieden stores veel alternatieven. Is het glas een gewone rechthoek en hangt de roede al aan de muur, dan is geen extra montage nodig. Een product dat niet gestreken hoeft te worden, maakt het onderhoud makkelijker. Onder deze omstandigheden blijven de verduistering en vormvrijheid van het plisségordijn ongebruikt. Een store is dan <em>een degelijke keuze</em>. De afmeting bepaalt de prijs. Ook het budget niet aan extra functies uitgeven is een criterium. In een eenvoudig decor zorgt deze keuze voor harmonie.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De eerste fout is verduistering verwachten van een store; dit weefsel is bedoeld om licht door te laten. De tweede is de glasmaat op het oog schatten. Een kleine afwijking laat een kant van het glas onbedekt. Noteer voor elke vleugel de binnenmaat. De derde is de tint kiezen op een computerscherm; onder licht verandert de tint. Voor een stofstaal hoeft u niets te bestellen; de structuur in uw eigen kamer zien is de veiligste weg. Alle drie de fouten komen voort uit kiezen zonder het product te hebben gezien. Ze zijn vóór de aankoop te verhelpen. Wie ze van tevoren kent, voorkomt ze zonder kosten. Een korte blik is genoeg.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ga in deze volgorde te werk. Bekijk eerst in de catalogus de structuren en lichtniveaus. Hang daarna het stofstaal voor het raam. Plan ten slotte het opmeetbezoek. Aan het stofstaal ziet u de tint gedurende de dag. Het bezoek is in servicegebieden helemaal gratis. Wilt u ook een andere optie afwegen, dan helpt de <a href=\"/nl/vergelijkingen/\">vergelijkingenpagina</a>. Geen van deze drie stappen verplicht u op zichzelf tot een bestelling. Woont u buiten het servicegebied, dan legt de gids op de site het opmeten stap voor stap uit. Twijfelt u tussen een store en een plisségordijn, vergelijk het stofstaal dan in ochtend- en avondlicht. Wie deze volgorde aanhoudt, beleeft na de aankoop geen verrassingen.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Maak een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1119,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Is stores of plissé beter?",
-       "answer": "<p>Ze dienen verschillende doelen: stores biedt decoratieve warmte en zacht daglicht; plissé biedt lichtcontrole, blackout en isolatie. Ze zijn geen rivalen maar complementen.</p>"
+       "question": "Wat is het belangrijkste verschil tussen een plisségordijn en een store?",
+       "answer": "<p>Een store laat daglicht door zijn fijne, open weefsel en hangt meestal geplooid aan een roede of rail. Een plisségordijn is een enkellaags stof die in plooien is gevouwen. Het wordt op maat gemaakt, past bij ramen in verschillende vormen en sommige modellen hebben geen boor nodig.</p>"
       },
       {
-       "question": "Biedt stores-gordijn 's nachts privacy?",
-       "answer": "<p>Stores-gordijn wordt 's nachts doorzichtig wanneer de binnenverlichting aan staat; het biedt geen privacy of blackout. Plissé-blackout-stof biedt volledige duisternis.</p>"
+       "question": "Verduistert een store de kamer?",
+       "answer": "<p>Nee. Door het fijne, open weefsel laat een store licht door. Waar duisternis nodig is, zoals in een slaapkamer, werkt de verduisterende stof van een plisségordijn; die is er in drie niveaus: niet verduisterend, lichtdempend en volledig verduisterend.</p>"
       },
       {
-       "question": "Kunnen ze samen worden gebruikt?",
-       "answer": "<p>De meest voorkomende moderne combinatie: decoratief stores op cornice + functioneel plissé op glas. Stores voegt warmte toe; plissé beheert licht en privacy.</p>"
+       "question": "Moet een store gestreken worden?",
+       "answer": "<p>Er zijn modellen die niet gestreken hoeven te worden. De onderhoudsvoorschriften verschillen per weefsel, controleer dus het productlabel. Het oppervlak van een plisségordijn maakt u schoon met een vochtige doek.</p>"
       },
       {
-       "question": "Kan plissé stores vervangen?",
-       "answer": "<p>De sheer/semi-transparante stoffen van plissé bieden vergelijkbaar zacht licht. Top-down modellen behouden privacy terwijl licht van bovenaf binnenkomt.</p>"
+       "question": "Hoe kiest u de stofsoort van een store?",
+       "answer": "<p>De weefselstructuur en de steekdichtheid hebben direct invloed op het toepassingsgebied. Kleuren en structuren zijn zeer gevarieerd. Om de structuur in uw eigen kamer te zien, volstaat het een stofstaal aan te vragen.</p>"
+      },
+      {
+       "question": "Kunnen een store en een plisségordijn samen voor hetzelfde raam worden gebruikt?",
+       "answer": "<p>Technisch vervullen ze verschillende functies: de store filtert het daglicht, het plisségordijn regelt het en sluit het zo nodig af. Gebruik samen hangt af van de vorm van het raam en de montageplek. Vraag vóór uw keuze een stofstaal aan en probeer de tint in uw kamer.</p>"
+      },
+      {
+       "question": "Wat past beter in een huurwoning?",
+       "answer": "<p>Mag u niet boren, kijk dan naar de typen met haken, plakbevestiging of Klemmfix van het plisségordijn. Een store hangt meestal aan een roede of rail, en daarvoor is een vaste drager aan de muur of het plafond nodig.</p>"
       }
      ]
     }

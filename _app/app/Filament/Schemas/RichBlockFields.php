@@ -88,7 +88,15 @@ final class RichBlockFields
 
     private static function mediaField(): Select
     {
-        return Select::make('media_id')->label(__('content_block_fields.media'))->helperText(__('content_block_fields.media_hint'))->required()->searchable()
+        return self::mediaSelect('media_id')->required();
+    }
+
+    /**
+     * A picker of the media library images (neither binned nor archived).
+     */
+    public static function mediaSelect(string $name): Select
+    {
+        return Select::make($name)->label(__('content_block_fields.media'))->helperText(__('content_block_fields.media_hint'))->searchable()
             ->getSearchResultsUsing(static fn (string $search): array => app(MediaPicker::class)->search($search))
             ->getOptionLabelUsing(static fn (mixed $value): ?string => app(MediaPicker::class)->label($value))
             ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {

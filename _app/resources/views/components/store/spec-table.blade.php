@@ -1,7 +1,7 @@
 @props(['rows', 'tabular' => []])
 
 {{-- The specification of a product: a label and a value per row, stacked on a phone. tabular names the rows whose value is a bare measure or code and is set with figures of one width (DS-09); a sentence never is. --}}
-<table role="table" {{ $attributes->class('type-body w-full table-fixed border-collapse border-t border-border text-start max-sm:block') }}>
+<table role="table" {{ $attributes->class('type-body w-full table-fixed border-collapse border border-border text-start max-sm:block') }}>
     <tbody role="rowgroup" class="max-sm:block">
         @foreach ($rows as $label => $value)
             <tr role="row" class="border-b border-border max-sm:block">

@@ -9,6 +9,7 @@ use App\Services\Routing\ContentUrl;
 use App\Services\Seo\JsonLdBuilder;
 use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\SeoMetaResolver;
+use App\Services\Store\BreadcrumbMenus;
 use App\ValueObjects\SeoTarget;
 use Illuminate\Contracts\View\View;
 use Illuminate\Support\Carbon;
@@ -48,7 +49,7 @@ final readonly class LegalPageController
             'cards' => $cards,
             'description' => $description,
             'seo' => $seo,
-            'breadcrumbs' => $this->jsonLd->crumbs($trail),
+            'breadcrumbs' => app(BreadcrumbMenus::class)->attach($this->jsonLd->crumbs($trail), 1, $hub === null || $parent === null || $this->pages->groupOpenedBy($parent) === null ? [] : $this->pages->members((string) $this->pages->groupOpenedBy($parent), $locale), (string) parse_url($canonical, PHP_URL_PATH)),
             'code' => $code,
             'page' => $page,
             'title' => $title,

@@ -3,11 +3,7 @@
         <x-store.header :live-search="false" />
     </x-slot:header>
 
-    <x-store.page-header type="search" :schema="false" :title="$query === '' ? __('store.search_page.title') : __('page_header.results_for', ['query' => $query])" :description="__('page_header.descriptions.search')" :meta="$query === '' || $tooShort || ($productCount === 0 && $content !== []) ? null : trans_choice('store.category_count', $productCount, ['count' => $productCount])" :breadcrumbs="[['label' => app(\App\Settings\GeneralSettings::class)->brand_name, 'url' => app(\App\Services\Routing\ContentUrl::class)->home()], ['label' => __('store.search_page.title')]]">
-        @if ($query !== '')
-            <x-store.button variant="secondary" x-data x-on:click="document.getElementById('q')?.focus()">{{ __('page_header.edit_search') }}</x-store.button>
-        @endif
-    </x-store.page-header>
+    <x-store.page-header :schema="false" :title="$query === '' ? __('store.search_page.title') : __('page_header.results_for', ['query' => $query])" :description="__('page_header.descriptions.search')" :breadcrumbs="[['label' => app(\App\Settings\GeneralSettings::class)->brand_name, 'url' => app(\App\Services\Routing\ContentUrl::class)->home()], ['label' => __('store.search_page.title')]]" />
 
     <section class="container-page section-space flex min-w-0 flex-col gap-group">
         <div @if ($query === '') data-search-autofocus @endif>

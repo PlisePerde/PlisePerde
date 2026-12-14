@@ -17,9 +17,12 @@
             {{-- The default page is the same blocks an editor builds with, numbered in the order they appear. --}}
             @php
                 $locale = app()->getLocale();
+                $finderBlock = app(\App\Services\Content\FabricFinderDefaults::class)->block($locale);
+                $finder = $finderBlock === null ? null : app(\App\Services\Store\FabricFinderPicks::class)->resolve($finderBlock, $locale);
                 $defaults = array_values(array_filter([
                     $categories === [] ? null : ['type' => 'categories', 'items' => $categories],
                     $newArrivals === [] ? null : ['type' => 'products', 'cards' => $newArrivals],
+                    $finder === null ? null : ['type' => \App\Services\Content\HomeFabricFinder::TYPE] + $finder,
                     \App\Services\Content\DefaultHomeLayout::steps($locale),
                     \App\Services\Content\DefaultHomeLayout::features($locale),
                     $storeSummary ? ['type' => 'store_reviews', 'reviews' => $storeReviews] : null,
@@ -30,14 +33,10 @@
                 @include('store.home-blocks.'.$block['type'], ['block' => $block, 'number' => sprintf('%02d', $index + 1)])
             @endforeach
         @endif
-        {{-- A built page places the form with its own block. --}}
-        @if ($blocks === null)
-            <livewire:store.newsletter-form lazy />
-        @endif
     </div>
     </div>
 
     <x-slot:footer>
-        <x-store.footer data-no-newsletter />
+        <x-store.footer />
     </x-slot:footer>
 </x-store.layout>

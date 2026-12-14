@@ -3,15 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'steps_label' => 'Sipariş Adımları',
-    'steps' => ['cart' => 'Sepet', 'checkout' => 'Ödeme', 'confirmation' => 'Onay'],
     'measure_guide' => 'Nasıl Ölçerim?',
     'results_for' => '“:query” için sonuçlar',
-    'edit_search' => 'Aramayı Düzenle',
-    'chip_products' => ':count ürün|:count ürün',
-    'chip_production' => ':days iş günü üretim',
-    'chip_sample_free' => 'Ücretsiz Numune',
-    'chip_sample_shipping' => 'Numune: Yalnızca Kargo Ücreti',
     'descriptions' => [
         'cart' => 'Seçtiğiniz perdeleri, ölçülerini ve fiyatlarını son bir kez gözden geçirin; hazır olduğunuzda ödemeye geçin.',
         'checkout' => 'Teslimat ve fatura bilgilerinizi girin, ödeme yönteminizi seçin; perdeniz ölçünüze göre üretilsin.',

@@ -6,6 +6,7 @@ namespace App\Services\Messaging\Mail;
 
 use App\Services\Routing\CustomerPanelPaths;
 use App\Services\Routing\SiteUrl;
+use App\Services\Settings\RasterLogo;
 use App\Services\Store\OpeningHoursText;
 use App\Settings\ContactSettings;
 use App\Settings\GeneralSettings;
@@ -27,7 +28,7 @@ final readonly class MailChrome
         return $this->safe(function (): array {
             $general = app(GeneralSettings::class);
 
-            return ['light' => $this->address($general->logo), 'dark' => $this->address($general->logo_mail)];
+            return ['light' => $this->address(app(RasterLogo::class)->path()), 'dark' => $this->address($general->logo_mail)];
         }, ['light' => null, 'dark' => null]);
     }
 

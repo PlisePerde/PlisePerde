@@ -8,7 +8,6 @@ return [
     'appointment_request' => 'Aufmaß Termin Vermessung Hausbesuch Montage Anfrage Terminvereinbarung',
     'samples' => 'Muster Stoffmuster Farbmuster kostenlose Muster Probe',
     'showroom' => 'Showroom Ausstellung Geschäft Besuch Adresse Anfahrt',
-    'dealer_application' => 'Händler Bewerbung Wiederverkäufer Großhandel Vertriebspartner Händler werden',
     'order_lookup' => 'Bestellung abfragen verfolgen Bestellstatus Sendungsverfolgung Bestellnummer wo ist meine Bestellung',
     'finder' => 'Produktfinder welches Plissee Auswahl Beratung Empfehlung Hilfe',
     'store_reviews' => 'Kundenbewertungen Bewertungen Meinungen Erfahrungen Rezensionen',

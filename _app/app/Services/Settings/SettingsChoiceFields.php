@@ -40,7 +40,7 @@ final readonly class SettingsChoiceFields
     ];
 
     /** @var list<string> brand pictures staff upload instead of typing a path; consumers read a path on the public disk */
-    public const array BRAND_FILES = ['general.logo', 'general.logo_mail', 'general.favicon', 'general.pwa_icon', 'seo.default_og_image', 'legal.etbis_badge_image'];
+    public const array BRAND_FILES = ['general.logo', 'general.logo_mail', 'general.footer_logo', 'general.owner_logo', 'general.owner_logo_dark', 'general.favicon', 'general.pwa_icon', 'seo.default_og_image', 'legal.etbis_badge_image'];
 
     private const string ICON_FILE = 'general.favicon';
 

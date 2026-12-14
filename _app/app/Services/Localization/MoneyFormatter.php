@@ -18,7 +18,8 @@ final class MoneyFormatter
 
     private const string TURKISH_LIRA = 'TRY';
 
-    private const string TURKISH_LIRA_UNIT = 'TL';
+    /** The lira's own sign, written in every language (ICU spells the code `TRY` outside Turkish). */
+    private const string TURKISH_LIRA_SYMBOL = '₺';
 
     private const string NO_BREAK_SPACE = "\u{00A0}";
 
@@ -28,7 +29,7 @@ final class MoneyFormatter
     private array $formatters = [];
 
     /**
-     * @param  bool  $exact  keep a zero fraction in Turkish too (`1.225,00 TL`): a priced document lines its amounts up on the decimal mark
+     * @param  bool  $exact  keep a zero fraction in Turkish too (`₺1.225,00`): a priced document lines its amounts up on the decimal mark
      */
     public function format(Money $money, string $locale, bool $exact = false): string
     {
@@ -51,13 +52,13 @@ final class MoneyFormatter
     }
 
     /**
-     * The unit shown next to an amount of this currency in this language (`TL` for lira in Turkish, otherwise the ICU symbol),
+     * The unit shown next to an amount of this currency in this language (`₺` for lira everywhere, otherwise the ICU symbol),
      * for the suffix of an input that holds a bare amount.
      */
     public function unitSymbol(string $currencyCode, string $locale): string
     {
-        if ($currencyCode === self::TURKISH_LIRA && $this->languageOf($locale) === self::TURKISH_LANGUAGE) {
-            return self::TURKISH_LIRA_UNIT;
+        if ($currencyCode === self::TURKISH_LIRA) {
+            return self::TURKISH_LIRA_SYMBOL;
         }
 
         return $this->formatter($locale.'@currency='.$currencyCode, NumberFormatter::CURRENCY)->getSymbol(NumberFormatter::CURRENCY_SYMBOL);
@@ -130,12 +131,8 @@ final class MoneyFormatter
 
     private function wrapWithCurrency(Money $money, string $locale, string $number): string
     {
-        if ($this->usesTurkishLira($money, $locale)) {
-            return $number.self::NO_BREAK_SPACE.self::TURKISH_LIRA_UNIT;
-        }
-
         $currency = $this->formatter($locale.'@currency='.$money->currencyCode, NumberFormatter::CURRENCY);
-        $symbol = $currency->getSymbol(NumberFormatter::CURRENCY_SYMBOL);
+        $symbol = $money->currencyCode === self::TURKISH_LIRA ? self::TURKISH_LIRA_SYMBOL : $currency->getSymbol(NumberFormatter::CURRENCY_SYMBOL);
         $pattern = explode(';', $currency->getPattern())[0];
 
         $template = preg_replace('/[#,0.]+/', '{number}', $pattern) ?? '{number}';
@@ -145,7 +142,10 @@ final class MoneyFormatter
             $template = str_replace('¤{number}', '¤'.self::NO_BREAK_SPACE.'{number}', $template);
         }
 
-        return str_replace(['{number}', '¤'], [$number, $symbol], $template);
+        // The minus sign leads the whole text (`-₺0,05`), never sits between the sign of the currency and the digits.
+        $negative = str_starts_with($number, '-');
+
+        return ($negative ? '-' : '').str_replace(['{number}', '¤'], [ltrim($number, '-'), $symbol], $template);
     }
 
     private function languageOf(string $locale): string

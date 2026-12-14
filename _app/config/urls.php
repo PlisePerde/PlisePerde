@@ -39,6 +39,12 @@ return [
     // The one fixed segment in front of a brand's address (`/marka/fenetre/`, `/en/brand/fenetre/`); the live site already used it (ADR-0777).
     'brand_segments' => ['tr' => 'marka', 'en' => 'brand', 'de' => 'marke', 'nl' => 'merken', 'fr' => 'marques'],
 
+    // The one fixed segment in front of a blog category's address (`/kategori/genel/`, `/en/category/general/`); the slug is the language's own word (ADR-0803, URL-73).
+    'blog_category_segments' => ['tr' => 'kategori', 'en' => 'category', 'de' => 'kategorie', 'nl' => 'categorie', 'fr' => 'categorie'],
+
+    // The blog feed of a language: this file name after the language prefix (`/feed.xml`, `/en/feed.xml`); a technical file, so no trailing slash (ADR-0803).
+    'blog_feed_path' => '/feed.xml',
+
     // Fixed first segment of the address a workshop sheet's QR code carries: /atolye/{public_id}/ (URL-70).
     'workshop_job_segment' => 'atolye',
 

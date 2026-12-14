@@ -21,7 +21,6 @@ $pages = [
     'compare' => ['view' => 'store.compare', 'slugs' => ['tr' => 'urun-karsilastirma', 'en' => 'compare-products', 'de' => 'produktvergleich', 'fr' => 'comparer-produits', 'nl' => 'producten-vergelijken']],
     'favorites' => ['view' => 'store.favorites', 'slugs' => ['tr' => 'favoriler', 'en' => 'favorites', 'de' => 'favoriten', 'fr' => 'favoris', 'nl' => 'favorieten']],
     'appointment.request' => ['form' => ['view' => 'store.appointment', 'lang' => 'store.appointment'], 'slugs' => ['tr' => 'olcum-randevusu', 'en' => 'measurement-appointment', 'de' => 'aufmass-termin', 'fr' => 'rendez-vous-mesure', 'nl' => 'opmeetafspraak']],
-    'dealer.application' => ['form' => ['view' => 'store.dealer-application', 'lang' => 'store.dealer'], 'slugs' => ['tr' => 'bayi-basvurusu', 'en' => 'dealer-application', 'de' => 'haendler-bewerbung', 'fr' => 'candidature-revendeur', 'nl' => 'dealeraanvraag']],
     'order.lookup' => ['private' => true, 'view' => 'store.order-lookup', 'slugs' => ['tr' => 'siparis-sorgula', 'en' => 'order-lookup', 'de' => 'bestellung-abfragen', 'fr' => 'suivre-commande', 'nl' => 'bestelling-opzoeken']],
     'search' => ['private' => true, 'controller' => 'search', 'slugs' => ['tr' => 'arama', 'en' => 'search', 'de' => 'suche', 'fr' => 'recherche', 'nl' => 'zoeken']],
     'blog.author' => ['controller' => 'blog.author', 'suffix' => '{publicId}', 'slugs' => ['tr' => 'yazar', 'en' => 'author', 'de' => 'autor', 'fr' => 'auteur', 'nl' => 'auteur']],
@@ -34,6 +33,7 @@ $pages = [
     'store.reviews' => ['controller' => 'store-reviews', 'slugs' => ['tr' => 'plise-perde-kullanici-yorumlari', 'en' => 'customer-reviews', 'de' => 'kundenbewertungen', 'fr' => 'avis-clients', 'nl' => 'klantbeoordelingen']],
     'finder' => ['view' => 'store.finder', 'slugs' => ['tr' => 'hangi-plise-bana-uygun', 'en' => 'which-blind-suits-me', 'de' => 'welches-plissee-passt', 'fr' => 'quel-store-choisir', 'nl' => 'welk-gordijn-past']],
     'samples' => ['view' => 'store.samples', 'slugs' => ['tr' => 'kumas-numuneleri', 'en' => 'fabric-samples', 'de' => 'stoffmuster', 'fr' => 'echantillons-de-tissu', 'nl' => 'stofstalen']],
+    'version.history' => ['view' => 'store.version-history', 'slugs' => ['tr' => 'versiyon-gecmisi', 'en' => 'version-history', 'de' => 'versionsverlauf', 'fr' => 'historique-des-versions', 'nl' => 'versiegeschiedenis']],
     'site-map' => ['controller' => 'site-map', 'slugs' => ['tr' => 'site-haritasi', 'en' => 'sitemap', 'de' => 'seitenverzeichnis', 'fr' => 'plan-du-site', 'nl' => 'sitemap']],
     'review.access' => ['private' => true, 'view' => 'store.review-access', 'slugs' => ['tr' => 'degerlendirme-yap', 'en' => 'write-review', 'de' => 'bewertung-abgeben', 'fr' => 'donner-avis', 'nl' => 'beoordeling-schrijven']],
 ];

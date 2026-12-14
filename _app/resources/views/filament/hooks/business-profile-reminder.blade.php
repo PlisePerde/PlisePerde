@@ -1,7 +1,7 @@
 @if (\App\Filament\Pages\Settings\ContactSettingsPage::canAccess() && app(\App\Services\Seo\BusinessProfile\BusinessProfileReminder::class)->isPending())
     <x-filament::callout
         color="warning"
-        icon="heroicon-o-map-pin"
+        icon="heroicon-m-map-pin"
         :heading="__('admin.business_profile.heading')"
         :description="__('admin.business_profile.body')"
     >

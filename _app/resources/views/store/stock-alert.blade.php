@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('store.stock_alert.title')" :description="__('page_header.descriptions.stock_alert')" />
+    <x-store.page-header :title="__('store.stock_alert.title')" :description="__('page_header.descriptions.stock_alert')" />
 
     <section class="container-page section-space flex min-w-0 flex-col gap-group">
         @if ($message)

@@ -28,7 +28,6 @@ use App\Filament\Pages\SearchAnalytics;
 use App\Filament\Pages\Seo\SeoAppointmentPage;
 use App\Filament\Pages\Seo\SeoBlogIndexPage;
 use App\Filament\Pages\Seo\SeoContactPage;
-use App\Filament\Pages\Seo\SeoDealerApplicationPage;
 use App\Filament\Pages\Seo\SeoHomePage;
 use App\Filament\Pages\Seo\SeoSiteMapPage;
 use App\Filament\Pages\SeoReport;
@@ -57,6 +56,7 @@ use App\Filament\Resources\BackInStockSubscriptions\BackInStockSubscriptionResou
 use App\Filament\Resources\BankStatements\BankStatementLineResource;
 use App\Filament\Resources\BankTransfers\BankTransferResource;
 use App\Filament\Resources\Banners\BannerResource;
+use App\Filament\Resources\BlogCategories\BlogCategoryResource;
 use App\Filament\Resources\Brands\BrandResource;
 use App\Filament\Resources\Campaigns\CampaignResource;
 use App\Filament\Resources\CashOnDelivery\CashOnDeliveryResource;
@@ -256,7 +256,7 @@ final class AdminMenuMap
                 ModelsInfoPageResource::class,
                 ReviewsInfoPageResource::class,
                 FaqResource::class,
-                MenuEntry::tabbed('blog', [PostResource::class => 'blog_posts', SeoBlogIndexPage::class => 'blog_seo']),
+                MenuEntry::tabbed('blog', [PostResource::class => 'blog_posts', BlogCategoryResource::class => 'blog_categories', SeoBlogIndexPage::class => 'blog_seo']),
                 MenuEntry::tabbed('home_page', [HomePageEditor::class => 'home_layout', SeoHomePage::class => 'home_seo']),
                 BannerResource::class,
                 MenuResource::class,
@@ -274,7 +274,6 @@ final class AdminMenuMap
                 SeoContactPage::class,
                 SeoSiteMapPage::class,
                 SeoAppointmentPage::class,
-                SeoDealerApplicationPage::class,
             ]),
         ];
     }

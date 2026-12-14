@@ -9,9 +9,11 @@ use App\Models\Page;
 use App\Services\Content\BrandPages;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\RichText;
+use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
 use App\Services\Seo\BlocksMarkdown;
 use App\Services\Seo\SeoMetaResolver;
+use App\Settings\GeneralSettings;
 use App\ValueObjects\SeoTarget;
 
 /**
@@ -20,7 +22,7 @@ use App\ValueObjects\SeoTarget;
  */
 final readonly class BrandMirror
 {
-    public function __construct(private MirrorRenderer $renderer, private BrandPages $brands, private SearchProductCards $products, private SeoMetaResolver $seo) {}
+    public function __construct(private MirrorRenderer $renderer, private BrandPages $brands, private SearchProductCards $products, private SeoMetaResolver $seo, private GeneralSettings $general, private ContentUrl $urls) {}
 
     /**
      * @param  \Closure(string): string  $linkTo  the address of a product by its slug: its mirror when it answers, its page otherwise
@@ -51,11 +53,29 @@ final readonly class BrandMirror
                 'title' => (string) $translation?->title,
                 'summary' => $summary === '' ? null : $summary,
                 'canonical' => $canonical,
+                'trail' => $this->trail((string) $translation?->title, $locale),
                 'facts' => [],
                 'body' => $body,
                 'faq' => array_map(static fn (array $item): array => ['question' => $item['question'], 'answer' => RichText::plain($item['answer'])], [...PageBlocks::faqItems(['blocks' => $blocks]), ...$this->seo->faqOf($this->seo->row(SeoTarget::of($page), $locale))]),
                 'related' => [],
             ]);
         });
+    }
+
+    /**
+     * The path above the brand title: the home page, the brands page when it is published, the brand.
+     */
+    private function trail(string $title, string $locale): string
+    {
+        $steps = ['['.$this->general->brand_name.']('.$this->urls->absolute('', $locale).')'];
+        $hub = $this->brands->hubCrumb($locale);
+
+        if ($hub !== null) {
+            $steps[] = '['.$hub['name'].']('.$hub['url'].')';
+        }
+
+        $steps[] = $title;
+
+        return implode(' › ', $steps);
     }
 }

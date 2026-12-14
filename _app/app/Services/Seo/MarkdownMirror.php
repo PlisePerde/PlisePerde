@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Http\Controllers\Store\PageController;
+use App\Models\BlogCategory;
 use App\Models\Brand;
 use App\Models\Category;
 use App\Models\Page;
@@ -16,9 +17,11 @@ use App\Models\User;
 use App\Services\Cache\FailSoftCache;
 use App\Services\Cache\PublicContentStamp;
 use App\Services\Content\AuthorPages;
+use App\Services\Content\BlogCategoryPages;
 use App\Services\Content\BrandPages;
 use App\Services\Content\FaqItems;
 use App\Services\Content\PageBlocks;
+use App\Services\Content\PublishedPosts;
 use App\Services\Content\RelatedLinks\RelatedLink;
 use App\Services\Content\RelatedLinks\RelatedLinkSets;
 use App\Services\Content\RichText;
@@ -27,9 +30,11 @@ use App\Services\Localization\Locales;
 use App\Services\Localization\ShopClock;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Routing\ContentUrl;
+use App\Services\Routing\StorePages;
 use App\Services\Seo\Freshness\ContentFingerprint;
 use App\Services\Seo\Freshness\ContentFreshnessTracker;
 use App\Services\Seo\Mirror\AuthorMirror;
+use App\Services\Seo\Mirror\BlogCategoryMirror;
 use App\Services\Seo\Mirror\BlogIndexMirror;
 use App\Services\Seo\Mirror\BrandMirror;
 use App\Services\Seo\Mirror\CategoryMirror;
@@ -39,6 +44,7 @@ use App\Services\Seo\Mirror\PageListings;
 use App\Services\Seo\Mirror\ProductMirror;
 use App\Services\Seo\Mirror\StorePageMirror;
 use App\Services\Seo\Mirror\UtilityPages;
+use App\Services\Store\VersionHistory;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
@@ -57,6 +63,8 @@ use Illuminate\Support\Carbon;
  */
 final readonly class MarkdownMirror
 {
+    private const string VERSION_HISTORY = 'version_history';
+
     /** The home page's mirror path is `/index.md` and `/{locale}/index.md`; no content can take this name (Q-73). */
     public const string HOME_SLUG = 'index';
 
@@ -82,6 +90,8 @@ final readonly class MarkdownMirror
         private RouteAlternates $routes,
         private BrandPages $brandPages,
         private BrandMirror $brands,
+        private BlogCategoryPages $blogCategoryPages,
+        private BlogCategoryMirror $blogCategories,
         private BlogIndexMirror $blog,
         private StorePageMirror $storePages,
         private UtilityPages $utility,
@@ -222,6 +232,37 @@ final readonly class MarkdownMirror
     }
 
     /**
+     * The mirror of a blog category page, one level below the root (`/kategori/genel.md`, ADR-0803).
+     *
+     * @return Mirror|null
+     */
+    public function forBlogCategory(string $slug, string $locale): ?array
+    {
+        $found = $this->blogCategoryOf($slug, $locale);
+
+        if ($found === null) {
+            return null;
+        }
+
+        ['page' => $page, 'category' => $category] = $found;
+        $canonical = $this->urls->blogCategoryAbsolute($slug, $locale);
+        $body = $this->cached('blog-category', (int) $page->id, $locale, fn (): string => $this->blogCategories->render($page, $category, $locale, $canonical, fn (string $target): string => $this->addressOf($target, $locale), fn (string $target): string => $this->blogCategoryAddressOf($target, $locale)));
+        $modified = $this->freshness->observe('page', (string) $page->id, $locale, $this->fingerprints->hash([$this->fingerprints->of($page, $locale), $this->blogCategoryPages->postIds($category, $locale)]), $page->getAttribute('updated_at') instanceof CarbonInterface ? $page->getAttribute('updated_at') : null);
+
+        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];
+    }
+
+    public function hasBlogCategory(string $slug, string $locale): bool
+    {
+        return $this->blogCategoryOf($slug, $locale) !== null;
+    }
+
+    public function blogCategoryUrl(string $slug, string $locale): string
+    {
+        return rtrim($this->urls->blogCategoryAbsolute($slug, $locale), '/').'.md';
+    }
+
+    /**
      * Whether the fixed storefront page (a `store_pages` key) has a mirror in the language: for the HTML page's alternate link.
      */
     public function hasPage(string $page, string $locale): bool
@@ -301,7 +342,7 @@ final readonly class MarkdownMirror
             ! $entry instanceof Slug => null,
             $entry->product_id !== null => Product::query()->find($entry->product_id),
             $entry->category_id !== null => Category::query()->find($entry->category_id),
-            $entry->page_id !== null => Page::query()->where('kind', '!=', Page::KIND_BRAND)->find($entry->page_id),
+            $entry->page_id !== null => Page::query()->whereNotIn('kind', [Page::KIND_BRAND, Page::KIND_BLOG_CATEGORY])->find($entry->page_id),
             $entry->post_id !== null => Post::query()->find($entry->post_id),
             default => null,
         };
@@ -336,10 +377,37 @@ final readonly class MarkdownMirror
             [(string) __('contact_page.title', [], $locale), $this->hasPage('contact', $locale) ? $this->pageUrl('contact', $locale) : $this->routes->canonical('contact', $locale)],
             [(string) __('layout.sitemap.title', [], $locale), $this->hasPage('site-map', $locale) ? $this->pageUrl('site-map', $locale) : $this->routes->canonical('site-map', $locale)],
         ];
-        $body = $this->cached('utility-'.$id, 0, $locale, fn (): string => $this->storePages->utility($id, $locale, $canonical, $related));
+        $content = $id === self::VERSION_HISTORY ? $this->releaseSections($locale) : [];
+        $body = $this->cached('utility-'.$id, 0, $locale, fn (): string => $this->storePages->utility($id, $locale, $canonical, $related, $content), $id === self::VERSION_HISTORY ? app(VersionHistory::class)->fingerprint() : '');
         $modified = $this->freshness->observe('route', 'utility-'.$id, $locale, $this->fingerprints->hash([$body]), Carbon::now());
 
         return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified, 'noindex' => $this->utility->noindex($id)];
+    }
+
+    /**
+     * The releases the version history page lists, one section each, as the page shows them.
+     *
+     * @return list<array{0: string, 1: string|null, 2: list<string>}>
+     */
+    private function releaseSections(string $locale): array
+    {
+        $sections = [];
+
+        foreach (app(VersionHistory::class)->releases($locale) as $release) {
+            $changes = [];
+
+            foreach ($release['changes'] as $change) {
+                $changes[] = (string) __('version_history.types.'.$change['type'], [], $locale).': '.$change['text'].($change['link'] === null ? '' : ' ['.$change['link']['label'].']('.$this->addressOfPath($change['link']['url'], $locale).')');
+            }
+
+            $sections[] = [
+                (string) __('version_history.version', ['version' => $release['version']], $locale).' · '.app(VersionHistory::class)->moment($release['released_at'], $locale, 'LL'),
+                trim($release['title'].($release['summary'] !== '' ? "\n\n".$release['summary'] : '')),
+                $changes,
+            ];
+        }
+
+        return $sections;
     }
 
     private function pageVisible(string $page, string $locale): bool
@@ -362,10 +430,9 @@ final readonly class MarkdownMirror
 
         $canonical = $this->routes->canonical($page, $locale);
         $body = $this->cached('page-'.$page, 0, $locale, fn (): string => match ($page) {
-            'blog' => $this->blog->render($locale, $canonical, fn (string $target): string => $this->addressOf($target, $locale)),
+            'blog' => $this->blog->render($locale, $canonical, fn (string $target): string => $this->addressOf($target, $locale), fn (string $target): string => $this->blogCategoryAddressOf($target, $locale)),
             'contact' => $this->storePages->contact($locale, $canonical, $this->routes->canonical('appointment.request', $locale)),
             'appointment.request' => $this->storePages->appointment($locale, $canonical),
-            'dealer.application' => $this->storePages->dealer($locale, $canonical, $canonical),
             default => $this->storePages->siteMap($locale, $canonical, fn (string $path): string => $this->addressOfPath($path, $locale)),
         });
         $modified = $this->freshness->observe('route', $page, $locale, $this->fingerprints->hash([$body]), Carbon::now());
@@ -396,8 +463,28 @@ final readonly class MarkdownMirror
             $segments === [] => $this->has(self::HOME_SLUG, $locale) ? $this->url(self::HOME_SLUG, $locale) : $this->urls->absolute('', $locale),
             count($segments) === 1 => $this->addressOf($segments[0], $locale),
             count($segments) === 2 && $segments[0] === (config('urls.brand_segments')[$locale] ?? null) => $this->brandAddressOf($segments[1], $locale),
+            count($segments) === 2 && $segments[0] === (config('urls.blog_category_segments')[$locale] ?? null) => $this->blogCategoryAddressOf($segments[1], $locale),
             default => rtrim($this->general->site_url, '/').$path,
         };
+    }
+
+    private function blogCategoryAddressOf(string $slug, string $locale): string
+    {
+        return $this->hasBlogCategory($slug, $locale) ? $this->blogCategoryUrl($slug, $locale) : $this->urls->blogCategoryAbsolute($slug, $locale);
+    }
+
+    /**
+     * @return array{page: Page, category: BlogCategory}|null a blog category page that is published, ready, holds a post, is indexable and not switched off
+     */
+    private function blogCategoryOf(string $slug, string $locale): ?array
+    {
+        if (! $this->seo->markdown_mirrors_enabled) {
+            return null;
+        }
+
+        $found = $this->blogCategoryPages->pageFor($slug, $locale);
+
+        return $found !== null && $this->visible($found['page'], $locale) ? $found : null;
     }
 
     private function brandAddressOf(string $slug, string $locale): string
@@ -478,24 +565,29 @@ final readonly class MarkdownMirror
             if ($model instanceof Post) {
                 $clock = app(ShopClock::class);
                 $facts = array_filter([
-                    (string) __('mirror_content.author') => (string) $model->author?->name,
+                    (string) __('mirror_content.author') => app(PublishedPosts::class)->byline($locale),
                     (string) __('mirror_content.published') => $model->published_at === null ? '' : $clock->displayDate($model->published_at),
                     (string) __('mirror.updated') => $model->content_updated_at === null ? '' : $clock->displayDate($model->content_updated_at),
                 ], static fn (string $value): bool => $value !== '');
             }
 
             $body = BlocksMarkdown::render(BlocksMarkdown::withoutFaq($blocks));
+            $trail = $model instanceof Post ? '['.$this->general->brand_name.']('.$this->urls->absolute('', $locale).') › ['.__('store.blog.title', [], $locale).']('.$this->addressOfPath(app(StorePages::class)->path('blog', $locale), $locale).') › '.(string) $translation?->getAttribute('title') : '';
 
             // What the page lists below its text (the cards of a hub, the places around a region) comes from the page's own view data.
             if ($model instanceof Page && $translation instanceof PageTranslation) {
-                $listings = $this->listings->markdown(app(PageController::class)->viewData($model, $translation, $slug, $locale), $locale, fn (string $path): string => $this->addressOfPath($path, $locale));
+                $viewData = app(PageController::class)->viewData($model, $translation, $slug, $locale);
+                $listings = $this->listings->markdown($viewData, $locale, fn (string $path): string => $this->addressOfPath($path, $locale));
                 $body = trim($body."\n\n".$listings);
+                // The path the visitor sees above the title, one line: the same items, in the same order (the page's breadcrumb).
+                $trail = implode(' › ', array_map(fn (array $crumb): string => isset($crumb['url']) ? '['.$crumb['label'].']('.$this->addressOfPath($crumb['url'], $locale).')' : $crumb['label'], $viewData['breadcrumbs']));
             }
 
             return $this->renderer->render('article', $locale, [
                 'title' => (string) $translation?->getAttribute('title'),
                 'summary' => is_string($summary) && $summary !== '' ? trim((string) preg_replace('/\s+/u', ' ', $summary)) : null,
                 'canonical' => $canonical,
+                'trail' => $trail,
                 'facts' => $facts,
                 'body' => $body,
                 'faq' => array_map(static fn (array $item): array => ['question' => $item['question'], 'answer' => RichText::plain($item['answer'])], [...PageBlocks::faqItems(['blocks' => $blocks]), ...$this->resolver->faqOf($this->resolver->row(SeoTarget::of($model), $locale)), ...($model instanceof Page ? $this->faqs->forPage($model->kind, $locale) : [])]),

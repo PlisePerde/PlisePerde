@@ -1,0 +1,47 @@
+{
+  "tr": {
+    "intro": "Plise perdenin ölçüsünden montajına, kumaş seçiminden temizliğine kadar sık sorulan soruların yanıtları burada. Her rehber tek bir konuyu ele alır ve adım adım ilerler. Ölçüye özel perde yaptırmadan önce okuyabilirsiniz.",
+    "trust_title": "Rehberleri Kim Hazırlıyor?",
+    "trust_text": "Rehberleri ölçüye özel plise perde üreten ekibimiz yazar. Ölçü, montaj ve bakım adımlarını üretim deneyimimize dayanarak anlatırız. Bir adım ürününüze uymuyorsa ürünle gelen talimat geçerlidir.",
+    "cta_title": "Ölçüyü Doğru Alın",
+    "cta_text": "Perdenin düzgün oturması ölçüye bağlıdır. Ölçü rehberi pencereyi adım adım nasıl ölçeceğinizi gösterir.",
+    "cta_label": "Ölçü Rehberini Aç",
+    "cta_url": "/olcu-rehberi/"
+  },
+  "en": {
+    "intro": "Here are the answers to common questions, from measuring a pleated blind to fitting it, and from choosing the fabric to cleaning it. Each guide covers one subject and goes step by step. You can read them before you order a made-to-measure blind.",
+    "trust_title": "Who Writes These Guides?",
+    "trust_text": "The team that makes our made-to-measure pleated blinds writes the guides. We describe the measuring, fitting and care steps from our production experience. If a step does not suit your product, the instructions that come with it apply.",
+    "cta_title": "Measure Correctly",
+    "cta_text": "A blind sits well only when the measurement is right. The measuring guide shows how to measure your window step by step.",
+    "cta_label": "Open the Measuring Guide",
+    "cta_url": "/en/measuring-guide/"
+  },
+  "de": {
+    "intro": "Hier finden Sie Antworten auf häufige Fragen, vom Aufmaß über die Montage bis zur Stoffauswahl und Reinigung des Plissees. Jeder Ratgeber behandelt ein Thema und geht Schritt für Schritt vor. Sie können ihn lesen, bevor Sie ein Plissee nach Maß bestellen.",
+    "trust_title": "Wer schreibt diese Ratgeber?",
+    "trust_text": "Die Ratgeber schreibt das Team, das unsere Plissees nach Maß fertigt. Die Schritte für Aufmaß, Montage und Pflege beschreiben wir aus unserer Fertigungserfahrung. Passt ein Schritt nicht zu Ihrem Produkt, gilt die beiliegende Anleitung.",
+    "cta_title": "Richtig messen",
+    "cta_text": "Ein Plissee sitzt nur bei richtigem Aufmaß gut. Die Messanleitung zeigt Schritt für Schritt, wie Sie Ihr Fenster ausmessen.",
+    "cta_label": "Messanleitung öffnen",
+    "cta_url": "/de/messanleitung/"
+  },
+  "fr": {
+    "intro": "Vous trouverez ici les réponses aux questions fréquentes, de la prise de mesures du store plissé à sa pose, du choix du tissu à son nettoyage. Chaque guide traite un seul sujet et avance pas à pas. Vous pouvez les lire avant de commander un store sur mesure.",
+    "trust_title": "Qui rédige ces guides ?",
+    "trust_text": "Les guides sont rédigés par l’équipe qui fabrique nos stores plissés sur mesure. Nous décrivons les étapes de mesure, de pose et d’entretien à partir de notre expérience de fabrication. Si une étape ne convient pas à votre produit, la notice fournie fait foi.",
+    "cta_title": "Mesurez correctement",
+    "cta_text": "Un store ne tombe bien que si la mesure est exacte. Le guide de mesure montre pas à pas comment mesurer votre fenêtre.",
+    "cta_label": "Ouvrir le guide de mesure",
+    "cta_url": "/fr/guide-de-mesure/"
+  },
+  "nl": {
+    "intro": "Hier vindt u antwoorden op veelgestelde vragen, van het opmeten en monteren van een plissé gordijn tot het kiezen van de stof en het reinigen. Elke gids behandelt één onderwerp en gaat stap voor stap. U kunt ze lezen voordat u een plissé gordijn op maat bestelt.",
+    "trust_title": "Wie schrijft deze gidsen?",
+    "trust_text": "De gidsen worden geschreven door het team dat onze plissé gordijnen op maat maakt. De stappen voor opmeten, monteren en onderhoud beschrijven we vanuit onze productie-ervaring. Past een stap niet bij uw product, dan geldt de meegeleverde handleiding.",
+    "cta_title": "Meet correct op",
+    "cta_text": "Een gordijn hangt alleen goed als de maat klopt. De meetgids laat stap voor stap zien hoe u uw raam opmeet.",
+    "cta_label": "Meetgids openen",
+    "cta_url": "/nl/meetgids/"
+  }
+}

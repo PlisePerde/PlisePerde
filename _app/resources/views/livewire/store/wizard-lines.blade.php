@@ -10,7 +10,7 @@
                 </span>
                 <span class="flex shrink-0 items-center gap-1">
                     @if ($row['total'] !== null)
-                        <span class="type-data tabular-nums border border-border px-2 py-1 transition-colors hover:border-action-primary-hover hover:bg-action-primary-hover hover:text-text-inverse">{{ $row['total'] }}</span>
+                        <span class="type-data tabular-nums border border-border px-2 py-1 transition-colors hover:border-action-primary-hover hover:bg-action-primary-hover hover:text-action-primary-fg">{{ $row['total'] }}</span>
                     @endif
                     <x-store.icon-button icon="pencil" label="{{ __('wizard.edit_measure') }}: {{ $row['size'] }}" wire:click="editMeasure({{ $position }})" data-edit-measure />
                     <x-store.icon-button icon="x-mark" label="{{ __('wizard.remove_measure') }}: {{ $row['size'] }}" wire:click="removeMeasure({{ $position }})" data-remove-measure />

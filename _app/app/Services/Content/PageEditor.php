@@ -68,16 +68,22 @@ final readonly class PageEditor
 
             if ($page instanceof Page) {
                 $this->revisions->baseline($page);
+                foreach ($this->cover($data) as $column => $value) {
+                    $page->setAttribute($column, $value);
+                }
+
                 $page->update(['status' => $status, 'published_at' => $publishedAt, 'publish_at' => $publishAt, 'template_key' => $template]);
             } else {
                 $kind = (string) ($data['kind'] ?? 'standard');
-                $page = new Page(['kind' => in_array($kind, [...self::KINDS, Page::KIND_SYSTEM, Page::KIND_COMPARISON_ITEM, Page::KIND_SERVICE_REGION, Page::KIND_USAGE_AREA, Page::KIND_SERVICE_OFFERING, Page::KIND_BRAND, Page::KIND_MOUNTING, Page::KIND_CATALOG], true) ? $kind : 'standard', 'status' => $status, 'published_at' => $publishedAt, 'publish_at' => $publishAt, 'author_user_id' => $actor->id, 'template_key' => $template]);
+                $page = new Page(['kind' => in_array($kind, [...self::KINDS, Page::KIND_SYSTEM, Page::KIND_COMPARISON_ITEM, Page::KIND_SERVICE_REGION, Page::KIND_USAGE_AREA, Page::KIND_SERVICE_OFFERING, Page::KIND_BRAND, Page::KIND_MOUNTING, Page::KIND_CATALOG, Page::KIND_BLOG_CATEGORY], true) ? $kind : 'standard', 'status' => $status, 'published_at' => $publishedAt, 'publish_at' => $publishAt, 'author_user_id' => $actor->id, 'template_key' => $template] + $this->cover($data));
                 $page->save();
             }
 
             foreach ($translations as $locale => $row) {
                 $this->saveTranslation($page, $locale, $row);
             }
+
+            $this->usage->sync($page, 'cover', $page->cover_media_id === null ? [] : [(int) $page->cover_media_id]);
 
             $this->removeEmptied($page, (array) ($data['translations'] ?? []));
             // The texts above are written with the query builder, which fires no model event: the cached pages and mirrors are orphaned here.
@@ -134,6 +140,21 @@ final readonly class PageEditor
             $this->usage->sync($page, 'blocks.'.$locale, []);
             $this->slugs->release($page, $locale);
         }
+    }
+
+    /**
+     * The card picture a comparison page names (a library file, or none); a save that does not mention it keeps the stored one.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array<string, int|null>
+     */
+    private function cover(array $data): array
+    {
+        if (! array_key_exists('cover_media_id', $data)) {
+            return [];
+        }
+
+        return ['cover_media_id' => is_numeric($data['cover_media_id']) && (int) $data['cover_media_id'] > 0 ? (int) $data['cover_media_id'] : null];
     }
 
     private function plain(mixed $value): ?string

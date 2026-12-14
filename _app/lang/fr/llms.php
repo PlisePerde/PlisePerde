@@ -14,5 +14,7 @@ return [
         'address' => 'Adresse',
         'coordinates' => 'Coordonnées',
         'hours' => 'Horaires',
+        'owner' => 'Propriétaire et fabricant',
+        'developer' => 'Développeur',
     ],
 ];

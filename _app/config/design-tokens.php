@@ -50,6 +50,8 @@ $group('primitive', 'color', 'none', [
     '--color-primary-700' => ['Brand blue, pressed', 'The next darker brand step used for hover and pressed.'],
     '--color-primary-800' => ['Brand blue, strong', 'Used by the high-contrast theme for actions and links (white on it passes 8.7:1).'],
     '--color-primary-900' => ['Brand blue, strongest', 'Used by the high-contrast theme for hover and pressed.'],
+    '--color-brand-secondary' => ['Brand slate', 'The dark brand colour: inverse surfaces and the dark action colour take it.'],
+    '--color-brand-secondary-deep' => ['Brand slate, deep', 'A step darker than the brand slate: panels set into an inverse surface take it.'],
     '--color-danger-800' => ['Error red, strong', 'The high-contrast red; passes 7:1 on white.'],
     '--color-success-800' => ['Success green, strong', 'The high-contrast green; passes 7:1 on white.'],
     '--color-warning-800' => ['Warning amber, strong', 'The high-contrast amber; passes 7:1 on white.'],
@@ -63,7 +65,6 @@ $group('primitive', 'color', 'none', [
     '--color-gray-700' => ['Neutral palette step 700', 'Alias of Tailwind neutral-700: body text.'],
     '--color-gray-900' => ['Neutral palette step 900', 'Alias of Tailwind neutral-900: inverse surfaces.'],
     '--color-gray-950' => ['Neutral palette step 950', 'Alias of Tailwind neutral-950: strong text and scrims.'],
-    '--color-blueprint-line' => ['Blueprint grid line', 'The faint 1px line of the blueprint background (5% ink).'],
 ]);
 foreach ([50, 100, 200, 300, 500, 600, 700, 900, 950] as $step) {
     $group('primitive', 'color', 'none', ["--color-neutral-{$step}" => ["Tailwind neutral {$step}", 'The Tailwind neutral palette step the gray aliases point to.']]);
@@ -159,6 +160,7 @@ $group('semantic', 'color', 'none', [
     '--color-surface-hover' => ['Surface on hover', 'A row or card under the pointer.'],
     '--color-surface-active' => ['Surface when pressed', 'A row or tab being pressed.'],
     '--color-surface-inverse' => ['Inverse surface', 'Dark surfaces: toasts, the dark button, the new badge.'],
+    '--color-surface-inverse-sunken' => ['Inverse surface, sunken', 'A panel set into an inverse surface: the Google rating and the opening hours of the footer.'],
     '--color-text-inverse' => ['Text on inverse', 'Text on dark and action surfaces.'],
     '--color-scrim' => ['Scrim ink', 'The ink of the backdrop behind dialogs.'],
     '--color-readonly-bg' => ['Read-only field', 'The background of a field that can be read but not changed.'],

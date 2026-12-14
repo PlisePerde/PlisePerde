@@ -4,580 +4,855 @@
         "tr": {
             "title": "Yapışkanlı Plise Perde",
             "slug": "yapiskanli-plise-perde",
-            "summary": "Yapışkanlı montajda ray profili özel pedlerle doğramaya tutturulur; delik açılmaz, söküldüğünde iz bırakmaz.",
-            "meta_title": "Yapışkanlı Plise Perde Montajı: Delmeden Kurulum",
-            "meta_description": "Yapışkanlı Plise Perde delik açmadan doğramaya tutunur. Hangi yüzeylere uyduğunu, montaj adımlarını ve dikkat edilecek noktaları rehberde öğrenin.",
+            "summary": "Yapışkanlı tipte üst ve alt ray çift taraflı bantla tutturulur. Bandın tuttuğu zeminler, bekleme süresi, sınırlar ve sökümde kalabilecek iz bu sayfada.",
+            "meta_title": "Yapışkanlı Plise Perde: Zemin, Süre ve Söküm",
+            "meta_description": "Yapışkanlı Plise Perde: bandın hangi zeminde tuttuğu, hazırlık, bekleme süresi, sık hatalar ve sökümde iz kalma ihtimali; delmeden kurulum için rehber.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Yapışkanlı Plise Perde Montajı Nedir?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Yapışkanlı montajda ray profili, çift taraflı yapışkan pedlerle pencere doğramasına ya da cama tutturulur. Vida atılmadığı için doğramada, duvarda veya camda delik oluşmaz.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Pürüzsüz ve temiz yüzeylerde çalışır: PVC, alüminyum, cam ve düz lake yüzeyler uygundur. Montaj tipi sipariş sırasında seçilir ya da belirtilir; kararsızsanız hizmet bölgelerinde keşif randevusu veya iletişim kanalları yardımcı olur.</p>"
+                    "text": "<p>Yapışkanlı plise perdede üst ve alt ray çift taraflı bantla zemine tutturulur. Matkap devreye girmez, çerçeve delinmez. Kiracılar, cam balkon kullanıcıları, doğramaya dokunmak istemeyenler bu tipe yönelir. Bu tercihin nedeni basittir: çerçevede delik izi oluşmaz. Ancak tutuşu belirleyen şey, zeminin hazırlığı ile havanın sıcaklığıdır. Temiz, kuru, düz bir cam ya da çıtada tutuş uzun sürer. Tozlu, nemli ya da pürüzlü yerde tutmaz. Aşağıda hazırlık, bekleme süresi ile sınırlar anlatılır. Çıkarma bölümünde bazen iz kalabileceği de <strong>açıkça belirtilir</strong>.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Ne Zaman Tercih Edilir?"
+                    "text": "Bant Hangi Zeminde Tutar?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Yapıştırıcı üreten firmaların ortak şartı aynıdır: zemin temiz, kuru ve yağsız olmalıdır. Çoğu ürün ailesi uygulama için en az on ile on beş derece ister. Soğuk bir odada işe girişmeyin. Pürüzlü, boyası dökülen ya da tozlu yerde köpük tutunamaz. Silikon içeren cam temizleyicisi ince bir yağ filmi bırakır ve tutuşu azaltır. Güneşe dönük, çok ısınan camda köpük yumuşayabilir. Bu koşullardan birinde zorlanıyorsanız vidalı ya da kancalı tipi düşünün. Sıcaklığı küçük bir termometreyle ölçmek, tahminden daha güvenilirdir.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Zemin",
+                        "Durum",
+                        "Not"
+                    ],
+                    "rows": [
+                        [
+                            "Düz, temiz plastik ya da alüminyum çıta",
+                            "Uygun",
+                            "Alkollü bezle silin, kurutun"
+                        ],
+                        [
+                            "Cam",
+                            "Uygun",
+                            "Silikonlu cam temizleyicisi kullanmayın"
+                        ],
+                        [
+                            "Boyası dökülen yer",
+                            "Uygun değil",
+                            "Bant boyayla birlikte kalkar"
+                        ],
+                        [
+                            "Tozlu ya da nemli zemin",
+                            "Uygun değil",
+                            "Önce temizleyin, tam kurutun"
+                        ],
+                        [
+                            "Pürüzlü ya da dokulu zemin",
+                            "Zayıf",
+                            "Bant yüzeye tam temas edemez"
+                        ]
+                    ],
+                    "caption": "Zemine göre bant tutuşu"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başlamadan Önce Hazırlanacaklar"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Kiralık ev ve ofislerde, doğramaya delik açılmak istenmediğinde",
-                        "PVC ve alüminyum doğramalarda",
-                        "Küçük ve orta ölçülü pencerelerde",
-                        "Aletsiz ve hızlı kurulum isteyenlerde",
-                        "Taşınırken perdeyi yeni eve götürmek isteyenlerde"
+                        "Perdenin bantlı profilleri; koruyucu film yerinde kalsın.",
+                        "Alkollü temizlik bezi ya da izopropil alkol ile kuru bez.",
+                        "Kalem ve metre; hiza işaretleri için.",
+                        "Su terazisi; profil düz oturmalı.",
+                        "Bandın dinlenmesi için bir günlük takvim."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Vida başı, braket ya da kanca görünmediği için perde doğramayla bütünleşik durur. Perdeyi taşıdığınız evde yeniden kullanmak da kolaydır.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Yapışkanlı Montaj Nasıl Yapılır?"
+                    "text": "Yapışkanlı Plise Perde Nasıl Takılır?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Doğrama yüzeyini izopropil alkol ya da yağ çözücüyle silin ve tamamen kurumasını bekleyin.",
-                        "Rayın geleceği hizayı kalemle işaretleyin; su terazisiyle düzgünlüğü kontrol edin.",
-                        "Pedlerin koruyucu filmini soyup işaretli noktalara bastırarak yapıştırın.",
-                        "Rayı pedlere hizalayıp kilitlenene kadar bastırın.",
-                        "Yapışkanın tam tutunması için perdeyi ağır kullanımdan koruyun; ardından normal kullanıma geçin."
+                        "Zemini alkollü bezle silin ve tamamen kurumasını bekleyin.",
+                        "Profilleri kuru olarak yerine koyun; hizayı kalemle işaretleyin.",
+                        "Bant filmini çekin ve profili işaretli yere yerleştirin.",
+                        "Profili yaklaşık yirmi saniye sabit basınçla bastırın.",
+                        "Bandın oturması için en az bir gün bekleyin.",
+                        "Perdeyi takın, açıp kapatarak denetleyin."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Şeridin gücü, bastırıldığı anda değil zamanla artar. Üretici verileri tam dayanımı <strong>yaklaşık üç günde</strong> gösterir; <em>bir günlük bekleme</em> çoğu perde için asgari süredir. Bu sürede profile yük bindirmeyin. Bekleme boyunca kanadı sert çarpmayın. Bastırma süresini kısa tutmak da yanlıştır, çünkü tutuş basınçla artar. Geniş ya da ağır perdede ürünün alan sınırına bakın. Bazı sistemlerde bu sınır metrekare olarak yazılıdır. Sınırı aşan açıklıkta şeridi bırakıp vidayı seçmek daha doğrudur. Aceleyle takılan perde ilk günlerde köşeden kalkabilir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Dikkat Edilecekler"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Yüzey Hazırlığı"
+                    "text": "Yaygın Hatalar ve Çözümleri"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Toz ve yağ tutunmayı zayıflatır. Yüzey temiz, kuru ve pürüzsüz olmalıdır. Dokulu, pütürlü ya da nemli yüzeylerde tutunma azalır.</p>"
+                    "text": "<p>Perde birkaç gün sonra aşağı kayıyorsa neden çoğunlukla zemindedir. Tozlu ya da yağlı çıta, şeridin yarısını boşa harcar. Soğuk havada uygulama da aynı sonucu verir. Bir diğer sık hata, filmi çektikten sonra yapışkan yüzeyi parmakla yoklamaktır; parmak izi tutuşu zayıflatır. Tablo belirtileri nedenleriyle eşler. Çözümler basittir, ancak bazıları yeni bant gerektirir. Perde düşmeden önce müdahale etmek hem kumaşı hem çerçeveyi korur. Köşeden kalkan profili fark ettiğiniz anda indirin. Hızlı bir müdahale, kumaşın kıvrılmasını da önler.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Perde Boyutu ve Ağırlığı"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Yapışkanlı tipin taşıma kapasitesi vidalı montajdan düşüktür. Çok geniş ve ağır kumaşlı perdeler için vidalı ya da braketli tipi düşünün.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Nemli Ortamlar ve Sökme"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Sürekli buhar ve su teması yapışkanı zayıflatır; banyo gibi alanlarda kancalı tip ya da cama uygulama daha uygun olabilir. Sökerken ped kalıntısı kalırsa fönle yumuşatıp izopropil alkolle temizleyebilirsiniz.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Belirti",
+                        "Olası neden",
+                        "Çözüm"
+                    ],
+                    "rows": [
+                        [
+                            "Profil köşeden kalkıyor",
+                            "Zemin tozlu ya da yağlı",
+                            "Perdeyi indirin, zemini alkolle silin, yeni bant uygulayın"
+                        ],
+                        [
+                            "Bant hiç tutunmadı",
+                            "Uygulama sırasında hava soğuktu",
+                            "Oda ısınınca yeni bantla yeniden uygulayın"
+                        ],
+                        [
+                            "Perde zamanla aşağı kayıyor",
+                            "Bekleme kısa, perde ağır",
+                            "Profili çıkarın, yeni bantla yapıştırın, daha uzun bekleyin"
+                        ],
+                        [
+                            "Bant yüzeyinde parmak izi var",
+                            "Film çekildikten sonra dokunuldu",
+                            "Bandı yenileyin; yapışkan yüzeye el sürmeyin"
+                        ]
+                    ],
+                    "caption": "Belirti, neden ve çözüm"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Yapışkanlı Perdeyi Sökmek"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Yapışkanlı plise perde zamanla düşer mi?",
-                            "answer": "<p>Doğru yüzeye düzgün uygulandığında yerinde kalır. Önemli olan yüzeyin temiz, kuru ve pürüzsüz olması ve yapışkanın tutunması için beklemektir.</p>"
-                        },
-                        {
-                            "question": "Sökerken iz veya yapışkan kalıntısı kalır mı?",
-                            "answer": "<p>Doğramada delik oluşmaz. Ped kalıntısı kalırsa fönle yumuşatıp izopropil alkolle temizlenebilir.</p>"
-                        },
-                        {
-                            "question": "Yapışkanlı montaj ağır perdeler için uygun mu?",
-                            "answer": "<p>Taşıma kapasitesi sınırlıdır. Geniş ve ağır kumaşlı perdelerde vidalı ya da braketli tip daha uygundur.</p>"
-                        },
-                        {
-                            "question": "Banyo gibi nemli ortamlarda kullanılabilir mi?",
-                            "answer": "<p>Sürekli buhar ve su teması yapışkanı zayıflatır. Bu alanlarda cama yapıştırma ya da kancalı montaj daha uygun bir alternatiftir.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Söküm, takmak kadar sabır ister. Kalıcı köpük şeritlerin veri sayfaları kalıntısız sökülmeyi vaat etmez; izsiz çıkarma sözü bu nedenle doğru olmaz. Isıtmak işi kolaylaştırır: saç kurutma makinesini düşük kademede, uzaktan tutun. Sonra şeridi <u>kırk beş derecelik açıyla</u>, yavaş ve eşit çekin. Kalan yapışkan için izopropil alkol ya da üreticinin çözücüsü kullanılır; önce görünmeyen bir noktada deneyin. Plastik profilde aşırı ısı şekil bozar. Isıtmayı kısa tutun, makineyi sürekli hareket ettirin. Bandı hızlı çekmek boyayı ve çıta yüzeyini kaldırabilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Usta Çağırmalı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Tutuşun garanti edilemediği durumlarda uzman fikri değer kazanır. Yüzey boyalıysa, doku taşıyorsa ya da çok ısınıyorsa deneme yanılma pahalıya gelir; hata, perdeyi de hırpalar. Geniş ve ağır perdenin düşmesi kumaşa da çıtaya da zarar verir. Hizmet bölgesindeyseniz <a href=\"/montaj/\">montaj hizmeti</a> ekibi zemini yerinde değerlendirir. Başka bir ildeyseniz çıtanın yakın fotoğrafını göndererek hangi tipin uyduğunu öğrenebilirsiniz. Boyalı olup olmadığını tırnakla yoklayın; dökülen boya, bandın düşeceğinin habercisidir. Kararsızlıkta <a href=\"/vidali-plise-perde/\">vidalı</a> ya da <a href=\"/kancali-plise-perde/\">kancalı</a> tip, yapışkanın zayıf kaldığı yerde güvenli yoldur.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Yapışkanlı plise perde kiracı için uygun mu?",
+                    "answer": "Delik açmadığı için uygundur. Ancak bant kalıntı bırakabilir; sökümde ısıtma ve yavaş çekme gerekir. Kalıntısız söküm garanti edilemez."
+                },
+                {
+                    "question": "Bant ne kadar sürede tam tutar?",
+                    "answer": "Bant üreticileri tam dayanımı yaklaşık üç günde bildirir. Perdeyi takmadan önce en az bir gün bekleyin; ağır perdede daha uzun bekleyin."
+                },
+                {
+                    "question": "Soğuk havada yapıştırma olur mu?",
+                    "answer": "Önerilmez. Çoğu bant ailesi uygulama için en az on ile on beş derece ister. Oda ve zemin ısınmadan işe girişmeyin."
+                },
+                {
+                    "question": "Yapışkanlı tip her zemine tutunur mu?",
+                    "answer": "Hayır. Tozlu, yağlı, nemli, pürüzlü ya da boyası dökülen yerde tutmaz. Temiz, kuru ve düz çıta ya da cam en uygun zemindir."
                 }
             ]
         },
         "en": {
             "title": "Adhesive Pleated Blind",
             "slug": "adhesive-pleated-blind",
-            "summary": "In adhesive installation, the rail profile is attached to the frame with special pads; no drilling, and no marks when removed.",
-            "meta_title": "Adhesive Pleated Blind Installation: No Drilling",
-            "meta_description": "Adhesive Pleated Blind installation needs no drilling: it sticks to the window frame. Learn which surfaces suit it, the steps and what to watch out for.",
+            "summary": "In the adhesive type, the top and bottom headrails are fixed with double-sided tape. This page covers surfaces, waiting time, limits and possible marks after removal.",
+            "meta_title": "Adhesive Pleated Blind: Surface, Time, Removal",
+            "meta_description": "Adhesive Pleated Blind: which surfaces the tape holds on, preparation, waiting time, common mistakes and marks after removal; a no-drill guide.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What Is Adhesive Pleated Blind Installation?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>In adhesive installation, the rail profile is attached to the window frame or the glass with double-sided adhesive pads. Because no screws are used, no holes are made in the frame, wall or glass.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>It works on smooth, clean surfaces: PVC, aluminum, glass and flat lacquered surfaces are suitable. You choose or specify the installation type when you order; if you are unsure, a survey appointment in our service areas or our contact channels can help.</p>"
+                    "text": "<p>On an adhesive pleated blind, the top and bottom headrails are fixed to the surface with double-sided tape. No drill is involved, and the frame is not drilled. Tenants, glazed balcony users and anyone who does not want to touch the frame turn to this type. The reason is simple: no hole marks appear on the frame. But what decides the hold is the preparation of the surface and the air temperature. On clean, dry, flat glass or bead, the hold lasts long. On dusty, damp or rough surfaces, it fails. Below, preparation, waiting time and limits are explained. The removal section also <strong>states clearly</strong> that marks may sometimes remain.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "When Is It Preferred?"
+                    "text": "Which Surface Will the Tape Hold On?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Adhesive manufacturers share one condition: the surface must be clean, dry and free of grease. Most product families require at least 10 to 15 °C for application. Do not start in a cold room. On rough, flaking or dusty surfaces, the foam cannot grip. Glass cleaner containing silicone leaves a thin film of oil and reduces the hold. On sun-facing glass that gets very hot, the foam may soften. If you struggle with one of these conditions, consider the screwed or hook type. Measuring the temperature with a small thermometer is more reliable than guessing.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Surface",
+                        "Status",
+                        "Note"
+                    ],
+                    "rows": [
+                        [
+                            "Flat, clean plastic or aluminum bead",
+                            "Suitable",
+                            "Wipe with an alcohol cloth, dry"
+                        ],
+                        [
+                            "Glass",
+                            "Suitable",
+                            "Do not use glass cleaner with silicone"
+                        ],
+                        [
+                            "Flaking paint",
+                            "Not suitable",
+                            "The tape lifts off with the paint"
+                        ],
+                        [
+                            "Dusty or damp surface",
+                            "Not suitable",
+                            "Clean first, dry completely"
+                        ],
+                        [
+                            "Rough or textured surface",
+                            "Weak",
+                            "The tape cannot make full contact"
+                        ]
+                    ],
+                    "caption": "Tape hold by surface"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Prepare Before You Start"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "In rentals and offices, when you do not want to drill into the frame",
-                        "On PVC and aluminum frames",
-                        "On small and medium-sized windows",
-                        "For those who want a quick installation without tools",
-                        "For those who want to take the blind with them to a new home when they move"
+                        "The blind's taped profiles; leave the protective film in place.",
+                        "Alcohol cleaning cloth, or isopropyl alcohol with a dry cloth.",
+                        "Pencil and tape measure for the alignment marks.",
+                        "Spirit level; the profile must sit flat.",
+                        "A one-day window in your calendar for the tape to rest."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Because no screw heads, brackets or hooks are visible, the blind blends in with the frame. It is also easy to reuse the blind in the home you move to.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Is an Adhesive Blind Installed?"
+                    "text": "How to Install an Adhesive Pleated Blind"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Wipe the frame surface with isopropyl alcohol or a degreaser and let it dry completely.",
-                        "Mark the line where the rail will go with a pencil; check that it is level with a spirit level.",
-                        "Peel off the protective film from the pads and press them onto the marked points.",
-                        "Align the rail with the pads and press until it locks.",
-                        "Protect the blind from heavy use so the adhesive can bond fully; then return to normal use."
+                        "Wipe the surface with an alcohol cloth and wait until it is completely dry.",
+                        "Place the profiles dry in position; mark the alignment with a pencil.",
+                        "Peel off the tape film and place the profile on the marked spot.",
+                        "Press the profile with steady pressure for about 20 seconds.",
+                        "Wait at least one day for the tape to set.",
+                        "Fit the blind and check it by opening and closing."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The strip's strength grows over time, not at the moment of pressing. Manufacturer data shows full strength in <strong>about three days</strong>; <em>a one-day wait</em> is the minimum for most blinds. Do not load the profile during this time. Do not slam the sash while waiting. Keeping the pressing time short is also a mistake, because the hold increases with pressure. On a wide or heavy blind, check the product's area limit. On some systems, this limit is given in square meters. On an opening beyond the limit, it is better to drop the strip and choose screws. A blind installed in a hurry may lift at a corner in the first days.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "What to Watch Out For"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Surface Preparation"
+                    "text": "Common Mistakes and Fixes"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Dust and grease weaken the bond. The surface must be clean, dry and smooth. On textured, rough or damp surfaces, the grip is reduced.</p>"
+                    "text": "<p>If the blind slides down after a few days, the cause is usually the surface. A dusty or greasy bead wastes half the strip. Applying in cold weather gives the same result. Another common mistake is touching the adhesive surface with a finger after peeling the film; fingerprints weaken the hold. The table matches symptoms with causes. The fixes are simple, but some need new tape. Acting before the blind falls protects both the fabric and the frame. The moment you notice a profile lifting at a corner, take it down. A quick response also prevents the fabric from curling.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Blind Size and Weight"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>The load capacity of the adhesive type is lower than that of screwed installation. For very wide blinds with heavy fabric, consider the screwed or bracket type.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Damp Environments and Removal"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Constant steam and contact with water weaken the adhesive; in areas such as bathrooms, the hook type or application on the glass may be more suitable. If pad residue remains when you remove the blind, you can soften it with a hair dryer and clean it with isopropyl alcohol.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Likely cause",
+                        "Fix"
+                    ],
+                    "rows": [
+                        [
+                            "Profile lifts at a corner",
+                            "Surface is dusty or greasy",
+                            "Take the blind down, wipe the surface with alcohol, apply new tape"
+                        ],
+                        [
+                            "Tape never stuck",
+                            "The air was cold during application",
+                            "Reapply with new tape once the room warms up"
+                        ],
+                        [
+                            "Blind slides down over time",
+                            "Waiting time was short, blind is heavy",
+                            "Remove the profile, stick it with new tape, wait longer"
+                        ],
+                        [
+                            "Fingerprint on the tape surface",
+                            "Touched after the film was peeled",
+                            "Replace the tape; do not touch the adhesive surface"
+                        ]
+                    ],
+                    "caption": "Symptom, cause and fix"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "Removing an Adhesive Blind"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Does an adhesive pleated blind fall off over time?",
-                            "answer": "<p>When it is applied properly to the right surface, it stays in place. What matters is that the surface is clean, dry and smooth, and that you wait for the adhesive to bond.</p>"
-                        },
-                        {
-                            "question": "Does it leave marks or adhesive residue when removed?",
-                            "answer": "<p>No holes are made in the frame. If pad residue remains, it can be softened with a hair dryer and cleaned with isopropyl alcohol.</p>"
-                        },
-                        {
-                            "question": "Is adhesive installation suitable for heavy blinds?",
-                            "answer": "<p>Its load capacity is limited. For wide blinds with heavy fabric, the screwed or bracket type is more suitable.</p>"
-                        },
-                        {
-                            "question": "Can it be used in damp environments such as bathrooms?",
-                            "answer": "<p>Constant steam and contact with water weaken the adhesive. In these areas, sticking it to the glass or hook installation is a more suitable alternative.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Removal takes as much patience as installation. Data sheets for permanent foam strips do not promise residue-free removal; a promise of mark-free removal would therefore be wrong. Heating makes it easier: hold a hair dryer on a low setting at a distance. Then pull the strip slowly and evenly at an <u>angle of 45°</u>. For leftover adhesive, use isopropyl alcohol or the manufacturer's solvent; try it first on a hidden spot. On plastic profile, excess heat deforms the shape. Keep the heating short and keep the dryer moving. Pulling the tape fast can lift paint and the bead surface.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When to Call a Fitter"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Where the hold cannot be guaranteed, an expert's opinion is worth having. If the surface is painted, textured or gets very hot, trial and error is costly; a failure also damages the blind. A wide, heavy blind that falls harms both the fabric and the bead. If you are in the service area, the <a href=\"/en/free-installation/\">installation service</a> team assesses the surface on site. If you are in another province, you can send a close-up photo of the bead to learn which type fits. Check with a fingernail whether it is painted; flaking paint is a sign the tape will fall. When in doubt, the <a href=\"/en/screwed-pleated-blind/\">screwed</a> or <a href=\"/en/hook-pleated-blind/\">hook</a> type is the safe route where adhesive is weak.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Is an adhesive pleated blind suitable for tenants?",
+                    "answer": "Yes, because it needs no holes. However, the tape may leave residue; removal calls for heating and slow pulling. Residue-free removal cannot be guaranteed."
+                },
+                {
+                    "question": "How long does the tape take to hold fully?",
+                    "answer": "Tape manufacturers state full strength in about three days. Wait at least one day before fitting the blind; for a heavy blind, wait longer."
+                },
+                {
+                    "question": "Can I apply it in cold weather?",
+                    "answer": "It is not recommended. Most tape families require at least 10 to 15 °C for application. Do not start until the room and the surface have warmed up."
+                },
+                {
+                    "question": "Does the adhesive type hold on every surface?",
+                    "answer": "No. It does not hold on dusty, greasy, damp, rough or flaking surfaces. A clean, dry, flat bead or glass is the best surface."
                 }
             ]
         },
         "de": {
             "title": "Plissee mit Klebeband",
             "slug": "plissee-mit-klebeband",
-            "summary": "Bei der Montage mit Klebeband wird die Schiene mit speziellen Klebepads am Rahmen befestigt; es wird nicht gebohrt und beim Abnehmen bleibt keine Spur.",
-            "meta_title": "Plissee mit Klebeband: Montage ohne Bohren",
-            "meta_description": "Plissee mit Klebeband haftet ohne Bohren am Fensterrahmen. Erfahren Sie, welche Flächen geeignet sind, wie die Montage klappt und was zu beachten ist.",
+            "summary": "Beim Typ mit Klebeband werden Ober- und Unterschiene mit doppelseitigem Band befestigt. Geeignete Untergründe, Wartezeit, Grenzen und mögliche Spuren beim Abnehmen stehen hier.",
+            "meta_title": "Plissee mit Klebeband: Untergrund, Zeit, Entfernen",
+            "meta_description": "Plissee mit Klebeband: Untergründe, auf denen das Band hält, Vorbereitung, Wartezeit, häufige Fehler und mögliche Spuren beim Abziehen; ohne Bohren.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Was ist die Montage eines Plissees mit Klebeband?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bei der Montage mit Klebeband wird die Schiene mit doppelseitigen Klebepads am Fensterrahmen oder an der Scheibe befestigt. Da nicht geschraubt wird, entstehen im Rahmen, in der Wand oder im Glas keine Löcher.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Sie funktioniert auf glatten, sauberen Flächen: PVC, Aluminium, Glas und glatt lackierte Flächen sind geeignet. Die Montageart wird bei der Bestellung ausgewählt oder angegeben; wenn Sie unsicher sind, helfen ein Besichtigungstermin in den Servicegebieten oder unsere Kontaktkanäle.</p>"
+                    "text": "<p>Beim Plissee mit Klebeband werden Ober- und Unterschiene mit doppelseitigem Band am Untergrund befestigt. Die Bohrmaschine bleibt im Schrank, der Rahmen wird nicht angebohrt. Mieter, Glasbalkonnutzer und alle, die den Rahmen nicht anfassen möchten, greifen zu diesem Typ. Der Grund ist einfach: Am Rahmen entstehen keine Bohrlöcher. Den Halt bestimmen jedoch die Vorbereitung des Untergrunds und die Lufttemperatur. Auf sauberem, trockenem, ebenem Glas oder auf einer Leiste hält das Band lange. Auf staubigem, feuchtem oder rauem Grund haftet es nicht. Unten folgen Vorbereitung, Wartezeit und Grenzen. Im Abschnitt zum Entfernen wird <strong>offen darauf hingewiesen</strong>, dass manchmal Spuren bleiben.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wann wird sie gewählt?"
+                    "text": "Auf welchem Untergrund hält das Band?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hersteller von Klebstoffen nennen dieselbe Bedingung: Der Untergrund muss sauber, trocken und fettfrei sein. Die meisten Produktfamilien verlangen für die Anwendung mindestens 10 bis 15 °C. Beginnen Sie nicht in einem kalten Raum. Auf rauem, abblätterndem oder staubigem Grund findet der Schaumstoff keinen Halt. Glasreiniger mit Silikon hinterlässt einen dünnen Fettfilm und mindert die Haftung. An sonnenzugewandtem, stark erhitztem Glas kann der Schaumstoff weich werden. Bereitet Ihnen eine dieser Bedingungen Probleme, denken Sie an den Typ mit Schrauben oder Haken. Die Temperatur mit einem kleinen Thermometer zu messen ist verlässlicher als Schätzen.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Untergrund",
+                        "Eignung",
+                        "Hinweis"
+                    ],
+                    "rows": [
+                        [
+                            "Ebene, saubere Kunststoff- oder Aluminiumleiste",
+                            "Geeignet",
+                            "Mit Alkoholtuch abwischen, trocknen lassen"
+                        ],
+                        [
+                            "Glas",
+                            "Geeignet",
+                            "Keinen Glasreiniger mit Silikon verwenden"
+                        ],
+                        [
+                            "Abblätternde Farbe",
+                            "Nicht geeignet",
+                            "Das Band löst sich samt Farbe"
+                        ],
+                        [
+                            "Staubiger oder feuchter Untergrund",
+                            "Nicht geeignet",
+                            "Erst reinigen, vollständig trocknen lassen"
+                        ],
+                        [
+                            "Rauer oder strukturierter Untergrund",
+                            "Schwach",
+                            "Das Band kann die Fläche nicht vollständig berühren"
+                        ]
+                    ],
+                    "caption": "Haftung des Bands je nach Untergrund"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Das sollten Sie vorbereiten"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "In Mietwohnungen und Büros, wenn der Rahmen nicht angebohrt werden soll",
-                        "Bei Rahmen aus PVC und Aluminium",
-                        "An kleinen und mittelgroßen Fenstern",
-                        "Wenn eine schnelle Montage ohne Werkzeug gewünscht ist",
-                        "Wenn Sie das Plissee beim Umzug in die neue Wohnung mitnehmen möchten"
+                        "Die Profile des Plissees mit Klebeband; die Schutzfolie bleibt zunächst darauf.",
+                        "Alkoholtuch oder Isopropylalkohol mit trockenem Tuch.",
+                        "Bleistift und Maßband für die Ausrichtungsmarkierungen.",
+                        "Wasserwaage; das Profil muss gerade sitzen.",
+                        "Ein Tag im Kalender, damit das Band ruhen kann."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Da weder Schraubenköpfe noch Halter oder Haken zu sehen sind, wirkt das Plissee wie ein Teil des Rahmens. Auch die Wiederverwendung in der neuen Wohnung nach einem Umzug ist einfach.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "So montieren Sie mit Klebeband"
+                    "text": "So montieren Sie ein Plissee mit Klebeband"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Wischen Sie die Rahmenfläche mit Isopropylalkohol oder einem Fettlöser ab und lassen Sie sie vollständig trocknen.",
-                        "Markieren Sie die Linie, an der die Schiene sitzen soll, mit einem Bleistift und prüfen Sie die Ausrichtung mit einer Wasserwaage.",
-                        "Ziehen Sie die Schutzfolie der Pads ab und drücken Sie die Pads an den markierten Stellen fest an.",
-                        "Richten Sie die Schiene an den Pads aus und drücken Sie sie an, bis sie einrastet.",
-                        "Schonen Sie das Plissee zunächst vor starker Beanspruchung, damit der Kleber vollständig haftet; danach können Sie es normal benutzen."
+                        "Wischen Sie den Untergrund mit dem Alkoholtuch ab und lassen Sie ihn vollständig trocknen.",
+                        "Legen Sie die Profile trocken an und markieren Sie die Ausrichtung mit Bleistift.",
+                        "Ziehen Sie die Bandfolie ab und setzen Sie das Profil an die markierte Stelle.",
+                        "Drücken Sie das Profil etwa 20 Sekunden mit gleichmäßigem Druck an.",
+                        "Warten Sie mindestens einen Tag, damit das Band sich setzt.",
+                        "Setzen Sie das Plissee ein und prüfen Sie es durch Öffnen und Schließen."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Kraft des Streifens wächst nicht im Moment des Andrückens, sondern mit der Zeit. Herstellerdaten zeigen die volle Festigkeit <strong>nach etwa drei Tagen</strong>; <em>ein Tag Wartezeit</em> ist für die meisten Plissees das Minimum. Belasten Sie das Profil in dieser Zeit nicht. Schlagen Sie den Flügel während des Wartens nicht hart zu. Auch ein zu kurzes Andrücken ist falsch, denn der Halt steigt mit dem Druck. Prüfen Sie bei breitem oder schwerem Plissee die Flächengrenze des Produkts. Bei manchen Systemen steht diese Grenze in Quadratmetern. Bei Öffnungen über der Grenze ist es richtiger, auf den Streifen zu verzichten und Schrauben zu wählen. Ein hastig montiertes Plissee kann sich in den ersten Tagen an der Ecke lösen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Was zu beachten ist"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Vorbereitung der Fläche"
+                    "text": "Häufige Fehler und Lösungen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Staub und Fett beeinträchtigen die Haftung. Die Fläche muss sauber, trocken und glatt sein. Auf strukturierten, rauen oder feuchten Flächen lässt die Haftung nach.</p>"
+                    "text": "<p>Rutscht das Plissee nach einigen Tagen nach unten, liegt die Ursache meist im Untergrund. Eine staubige oder fettige Leiste macht den halben Streifen nutzlos. Bei der Anwendung in kalter Luft ist das Ergebnis dasselbe. Ein weiterer häufiger Fehler: Nach dem Abziehen der Folie wird die Klebefläche mit dem Finger geprüft; Fingerabdrücke schwächen den Halt. Die Tabelle ordnet Symptome ihren Ursachen zu. Die Lösungen sind einfach, einige brauchen aber neues Band. Wer eingreift, bevor das Plissee fällt, schützt Stoff und Rahmen. Nehmen Sie ein Profil sofort ab, sobald Sie bemerken, dass es sich an der Ecke löst. Ein schnelles Eingreifen verhindert auch, dass der Stoff sich wellt.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Größe und Gewicht des Plissees"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die Tragfähigkeit der Montage mit Klebeband ist geringer als bei der Montage mit Schrauben. Für sehr breite Plissees mit schwerem Stoff sollten Sie die Montage mit Schrauben oder mit Winkeln in Betracht ziehen.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Feuchte Räume und Abnehmen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Dauerhafter Kontakt mit Dampf und Wasser schwächt den Kleber; in Bereichen wie dem Bad kann die Montage mit Haken oder am Glas besser geeignet sein. Bleiben beim Abnehmen Reste der Pads zurück, können Sie sie mit einem Föhn erwärmen und mit Isopropylalkohol entfernen.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Mögliche Ursache",
+                        "Lösung"
+                    ],
+                    "rows": [
+                        [
+                            "Das Profil löst sich an der Ecke",
+                            "Der Untergrund ist staubig oder fettig",
+                            "Plissee abnehmen, Untergrund mit Alkohol abwischen, neues Band anbringen"
+                        ],
+                        [
+                            "Das Band haftet gar nicht",
+                            "Bei der Anbringung war es kalt",
+                            "Nach dem Aufwärmen des Raums mit neuem Band erneut anbringen"
+                        ],
+                        [
+                            "Das Plissee rutscht mit der Zeit nach unten",
+                            "Wartezeit zu kurz, Plissee schwer",
+                            "Profil abnehmen, mit neuem Band ankleben, länger warten"
+                        ],
+                        [
+                            "Fingerabdruck auf der Bandfläche",
+                            "Nach dem Abziehen der Folie berührt",
+                            "Band erneuern; die Klebefläche nicht anfassen"
+                        ]
+                    ],
+                    "caption": "Symptom, Ursache und Lösung"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Plissee mit Klebeband abnehmen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Fällt ein Plissee mit Klebeband mit der Zeit herunter?",
-                            "answer": "<p>Bei richtiger Anwendung auf der passenden Fläche bleibt es an seinem Platz. Wichtig ist, dass die Fläche sauber, trocken und glatt ist und Sie dem Kleber Zeit zum Haften geben.</p>"
-                        },
-                        {
-                            "question": "Bleiben beim Abnehmen Spuren oder Kleberreste zurück?",
-                            "answer": "<p>Im Rahmen entstehen keine Löcher. Bleiben Reste der Pads zurück, lassen sie sich mit einem Föhn erwärmen und mit Isopropylalkohol entfernen.</p>"
-                        },
-                        {
-                            "question": "Ist die Montage mit Klebeband für schwere Plissees geeignet?",
-                            "answer": "<p>Die Tragfähigkeit ist begrenzt. Bei breiten Plissees mit schwerem Stoff sind die Montage mit Schrauben oder mit Winkeln besser geeignet.</p>"
-                        },
-                        {
-                            "question": "Kann man sie in feuchten Räumen wie dem Bad verwenden?",
-                            "answer": "<p>Dauerhafter Kontakt mit Dampf und Wasser schwächt den Kleber. In diesen Bereichen sind das Aufkleben auf das Glas oder die Montage mit Haken eine geeignetere Alternative.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Das Abnehmen verlangt so viel Geduld wie das Anbringen. Die Datenblätter dauerhafter Schaumstoffstreifen versprechen keine rückstandsfreie Entfernung; ein Versprechen spurenloser Entfernung wäre daher falsch. Wärme erleichtert die Arbeit: Halten Sie den Haartrockner auf niedriger Stufe und mit Abstand. Ziehen Sie den Streifen dann <u>in einem Winkel von 45°</u> langsam und gleichmäßig ab. Für verbliebenen Kleber dient Isopropylalkohol oder das Lösungsmittel des Herstellers; testen Sie zuerst an einer unsichtbaren Stelle. Zu große Hitze verformt Kunststoffprofile. Erwärmen Sie nur kurz und bewegen Sie das Gerät ständig. Wird das Band schnell abgezogen, kann es Farbe und Leistenoberfläche abheben.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann eine Fachkraft sinnvoll ist"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wo der Halt nicht gesichert ist, hat der Rat einer Fachkraft Gewicht. Ist die Oberfläche lackiert, strukturiert oder stark erwärmt, wird Ausprobieren teuer; der Fehler belastet auch das Plissee. Fällt ein breites, schweres Plissee herunter, nehmen Stoff und Leiste Schaden. Im Servicegebiet beurteilt das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a> den Untergrund vor Ort. In einer anderen Provinz erfahren Sie mit einem Nahfoto der Leiste, welcher Typ passt. Prüfen Sie mit dem Fingernagel, ob der Grund lackiert ist; abblätternde Farbe kündigt an, dass das Band fällt. Im Zweifel sind der Typ <a href=\"/de/plissee-mit-schrauben/\">mit Schrauben</a> oder <a href=\"/de/plissee-mit-haken/\">mit Haken</a> der sichere Weg, wo Klebeband zu schwach bleibt.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Passt ein Plissee mit Klebeband für Mieter?",
+                    "answer": "Da nicht gebohrt wird, passt es. Das Band kann jedoch Rückstände hinterlassen; beim Entfernen sind Wärme und langsames Abziehen nötig. Eine rückstandsfreie Entfernung ist nicht garantiert."
+                },
+                {
+                    "question": "Wie lange dauert es, bis das Band voll hält?",
+                    "answer": "Bandhersteller geben die volle Festigkeit nach etwa drei Tagen an. Warten Sie vor dem Einsetzen des Plissees mindestens einen Tag; bei schwerem Plissee länger."
+                },
+                {
+                    "question": "Kann man bei Kälte kleben?",
+                    "answer": "Nicht empfohlen. Die meisten Bandfamilien verlangen für die Anwendung mindestens 10 bis 15 °C. Beginnen Sie erst, wenn Raum und Untergrund warm sind."
+                },
+                {
+                    "question": "Haftet der Typ mit Klebeband auf jedem Untergrund?",
+                    "answer": "Nein. Auf staubigem, fettigem, feuchtem, rauem oder abblätterndem Grund hält er nicht. Saubere, trockene und ebene Leisten oder Glas sind der beste Untergrund."
                 }
             ]
         },
         "nl": {
             "title": "Plisségordijn met tape",
             "slug": "plissegordijn-met-tape",
-            "summary": "Bij montage met tape wordt het railprofiel met speciale kleefpads aan het kozijn bevestigd; er wordt niet geboord en bij verwijdering blijft geen spoor achter.",
-            "meta_title": "Plisségordijn met tape: monteren zonder boren",
-            "meta_description": "Plisségordijn met tape hecht zonder boren aan het kozijn. Lees welke oppervlakken geschikt zijn, welke stappen u volgt en waar u op moet letten.",
+            "summary": "Bij het type met tape worden boven- en onderprofiel met dubbelzijdige tape bevestigd. Ondergronden, wachttijd, grenzen en mogelijke sporen na demontage.",
+            "meta_title": "Plisségordijn met tape: ondergrond, tijd en demontage",
+            "meta_description": "Plisségordijn met tape: op welke ondergrond de tape houdt, voorbereiding, wachttijd, veelgemaakte fouten en sporen bij demontage; montage zonder boren.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wat is montage met tape?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bij montage met tape wordt het railprofiel met dubbelzijdige kleefpads aan het raamkozijn of het glas bevestigd. Omdat er geen schroeven worden gebruikt, ontstaan er geen gaten in het kozijn, de muur of het glas.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het werkt op gladde, schone oppervlakken: pvc, aluminium, glas en vlakke gelakte oppervlakken zijn geschikt. Het montagetype kiest of vermeldt u tijdens het bestellen; bent u er niet zeker van, dan helpen een afspraak voor opmeten in de servicegebieden of onze contactkanalen.</p>"
+                    "text": "<p>Bij een plisségordijn met tape worden boven- en onderprofiel met dubbelzijdige tape aan de ondergrond bevestigd. Er komt geen boormachine aan te pas en het kozijn blijft heel. Huurders, gebruikers van een glazen balkon en wie het kozijn niet wil aanraken kiezen dit type. De reden is simpel: er komen geen boorgaten in het kozijn. Wat de hechting bepaalt, is de voorbereiding van de ondergrond en de temperatuur van de lucht. Op een schoon, droog en vlak glas of een schone, droge lat houdt de tape lang. Op een stoffige, vochtige of ruwe plek houdt hij niet. Hieronder staan voorbereiding, wachttijd en grenzen. In het deel over verwijderen wordt <strong>duidelijk vermeld</strong> dat er soms een spoor achterblijft.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wanneer kiest u dit type?"
+                    "text": "Op welke ondergrond houdt de tape?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Fabrikanten van lijm stellen dezelfde voorwaarde: de ondergrond moet schoon, droog en vetvrij zijn. De meeste productfamilies vragen voor het aanbrengen minimaal 10 tot 15 °C. Begin niet in een koude ruimte. Op een ruwe, afbladderende of stoffige plek hecht het schuim niet. Een glasreiniger met silicone laat een dunne vetfilm achter en vermindert de hechting. Op een zonnig, sterk opwarmend glas kan het schuim zacht worden. Heeft u met een van deze omstandigheden te maken, overweeg dan het type met schroeven of haken. Een klein thermometertje geeft een betrouwbaarder temperatuur dan een schatting.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Ondergrond",
+                        "Situatie",
+                        "Opmerking"
+                    ],
+                    "rows": [
+                        [
+                            "Vlakke, schone kunststof of aluminium lat",
+                            "Geschikt",
+                            "Veeg af met een alcoholdoekje en laat drogen"
+                        ],
+                        [
+                            "Glas",
+                            "Geschikt",
+                            "Gebruik geen glasreiniger met silicone"
+                        ],
+                        [
+                            "Afbladderende verf",
+                            "Niet geschikt",
+                            "De tape komt samen met de verf los"
+                        ],
+                        [
+                            "Stoffige of vochtige ondergrond",
+                            "Niet geschikt",
+                            "Eerst reinigen, volledig laten drogen"
+                        ],
+                        [
+                            "Ruwe of gestructureerde ondergrond",
+                            "Zwak",
+                            "De tape maakt geen volledig contact met het oppervlak"
+                        ]
+                    ],
+                    "caption": "Hechting van de tape per ondergrond"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat u vooraf klaarlegt"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "In huurwoningen en kantoren, wanneer er niet in het kozijn geboord mag worden",
-                        "Bij kozijnen van pvc en aluminium",
-                        "Bij kleine en middelgrote ramen",
-                        "Voor wie snel en zonder gereedschap wil monteren",
-                        "Voor wie het gordijn bij een verhuizing mee wil nemen naar de nieuwe woning"
+                        "De profielen van het gordijn met tape; laat de beschermfolie zitten.",
+                        "Een alcoholdoekje of isopropylalcohol met een droge doek.",
+                        "Potlood en meetlint voor de uitlijnmarkeringen.",
+                        "Een waterpas; het profiel moet recht zitten.",
+                        "Een agenda met een dag wachttijd voor de tape."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Omdat er geen schroefkoppen, beugels of haken zichtbaar zijn, sluit het gordijn mooi aan op het kozijn. Het gordijn hergebruiken in de woning waarnaar u verhuist is ook eenvoudig.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Zo monteert u met tape"
+                    "text": "Een plisségordijn met tape monteren"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Neem het kozijnoppervlak af met isopropylalcohol of een ontvetter en laat het volledig drogen.",
-                        "Markeer met een potlood de lijn waar de rail komt en controleer met een waterpas of die recht is.",
-                        "Haal de beschermfolie van de pads en druk ze op de gemarkeerde punten vast.",
-                        "Lijn de rail uit op de pads en druk aan tot hij vastklikt.",
-                        "Houd het gordijn uit de buurt van zwaar gebruik, zodat de lijm goed kan hechten; ga daarna over op normaal gebruik."
+                        "Veeg de ondergrond af met een alcoholdoekje en laat alles volledig drogen.",
+                        "Houd de profielen droog op hun plek en markeer de uitlijning met potlood.",
+                        "Trek de folie van de tape en plaats het profiel op de markering.",
+                        "Druk het profiel ongeveer 20 seconden met constante druk aan.",
+                        "Wacht minimaal 1 dag zodat de tape kan hechten.",
+                        "Hang het gordijn op en controleer het door te openen en te sluiten."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De kracht van de strook neemt in de loop van de tijd toe, niet op het moment van aandrukken. Gegevens van fabrikanten tonen de volledige sterkte na <strong>ongeveer drie dagen</strong>; <em>een dag wachten</em> is voor de meeste gordijnen het minimum. Belast het profiel in die tijd niet. Sla de vleugel in die periode niet hard dicht. Te kort aandrukken is ook verkeerd, omdat de hechting met de druk toeneemt. Kijk bij een breed of zwaar gordijn naar de oppervlaktegrens van het product. Bij sommige systemen staat die grens in vierkante meters. Bij een opening boven die grens kiest u beter schroeven dan tape. Een haastig opgehangen gordijn kan in de eerste dagen bij de hoek loskomen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Waar u op moet letten"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Voorbereiding van het oppervlak"
+                    "text": "Veelgemaakte fouten en oplossingen"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Stof en vet verzwakken de hechting. Het oppervlak moet schoon, droog en glad zijn. Op gestructureerde, ruwe of vochtige oppervlakken hecht de tape minder goed.</p>"
+                    "text": "<p>Schuift het gordijn na enkele dagen naar beneden, dan ligt de oorzaak meestal bij de ondergrond. Een stoffige of vette lat verspilt de helft van de strook. Aanbrengen bij koud weer geeft hetzelfde resultaat. Een andere veelgemaakte fout is de plakkende kant na het verwijderen van de folie met de vinger aanraken; een vingerafdruk verzwakt de hechting. De tabel koppelt klachten aan oorzaken. De oplossingen zijn eenvoudig, maar een deel vraagt nieuwe tape. Ingrijpen voordat het gordijn valt, beschermt zowel de stof als het kozijn. Haal een profiel dat bij de hoek loskomt direct naar beneden. Snel ingrijpen voorkomt ook dat de stof gaat krullen.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Afmeting en gewicht van het gordijn"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het draagvermogen van het type met tape is lager dan dat van montage met schroeven. Overweeg voor zeer brede gordijnen met zware stof het type met schroeven of beugels.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Vochtige ruimtes en verwijderen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Voortdurend contact met stoom en water verzwakt de lijm; in ruimtes zoals de badkamer kan het type met haken of plaatsing op het glas geschikter zijn. Blijven er bij het verwijderen restanten van de pads achter, dan kunt u die met een föhn zacht maken en met isopropylalcohol verwijderen.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Klacht",
+                        "Mogelijke oorzaak",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "Het profiel komt bij de hoek los",
+                            "De ondergrond is stoffig of vettig",
+                            "Haal het gordijn naar beneden, veeg de ondergrond af met alcohol en breng nieuwe tape aan"
+                        ],
+                        [
+                            "De tape heeft helemaal niet gehecht",
+                            "Het was koud bij het aanbrengen",
+                            "Breng opnieuw nieuwe tape aan zodra de ruimte warm is"
+                        ],
+                        [
+                            "Het gordijn zakt na verloop van tijd",
+                            "Te korte wachttijd, zwaar gordijn",
+                            "Haal het profiel los, plak met nieuwe tape en wacht langer"
+                        ],
+                        [
+                            "Vingerafdruk op de tape",
+                            "Na het verwijderen van de folie aangeraakt",
+                            "Vervang de tape; raak de plakkende kant niet aan"
+                        ]
+                    ],
+                    "caption": "Klacht, oorzaak en oplossing"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Het gordijn met tape verwijderen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Valt een plisségordijn met tape na verloop van tijd naar beneden?",
-                            "answer": "<p>Als het op het juiste oppervlak correct is aangebracht, blijft het zitten. Belangrijk is dat het oppervlak schoon, droog en glad is en dat u de lijm de tijd geeft om te hechten.</p>"
-                        },
-                        {
-                            "question": "Blijven er sporen of lijmresten achter bij het verwijderen?",
-                            "answer": "<p>Er ontstaan geen gaten in het kozijn. Blijven er restanten van de pads achter, dan kunt u die met een föhn zacht maken en met isopropylalcohol verwijderen.</p>"
-                        },
-                        {
-                            "question": "Is montage met tape geschikt voor zware gordijnen?",
-                            "answer": "<p>Het draagvermogen is beperkt. Bij brede gordijnen met zware stof zijn het type met schroeven of beugels geschikter.</p>"
-                        },
-                        {
-                            "question": "Kan het in vochtige ruimtes zoals een badkamer worden gebruikt?",
-                            "answer": "<p>Voortdurend contact met stoom en water verzwakt de lijm. In deze ruimtes zijn plakken op het glas of montage met haken een beter alternatief.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Verwijderen vraagt evenveel geduld als monteren. De gegevensbladen van permanente schuimstroken beloven geen verwijdering zonder resten; een belofte van sporenloos verwijderen klopt daarom niet. Verwarmen maakt het werk gemakkelijker: houd de föhn op een lage stand en op afstand. Trek de strook daarna langzaam en gelijkmatig onder <u>een hoek van 45°</u> los. Voor achtergebleven lijm gebruikt u isopropylalcohol of het oplosmiddel van de fabrikant; test eerst op een niet zichtbare plek. Bij een kunststof profiel vervormt te veel warmte het materiaal. Verwarm kort en blijf de föhn bewegen. Snel lostrekken kan verf en het oppervlak van de lat meenemen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer schakelt u een vakman in?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Is de hechting niet te garanderen, dan is het oordeel van een vakman waardevol. Is het oppervlak geverfd, gestructureerd of erg warm, dan wordt proberen duur; een fout beschadigt ook het gordijn. Een vallend breed, zwaar gordijn beschadigt zowel de stof als de lat. Woont u in het servicegebied, dan beoordeelt het team van de <a href=\"/nl/gratis-montage/\">montageservice</a> de ondergrond ter plaatse. Woont u in een andere provincie, stuur dan een foto van de lat van dichtbij om te horen welk type past. Controleer met uw nagel of er verf is; afbladderende verf kondigt aan dat de tape zal vallen. Bij twijfel is het type <a href=\"/nl/plissegordijn-met-schroeven/\">met schroeven</a> of <a href=\"/nl/plissegordijn-met-haken/\">met haken</a> de veilige weg waar tape tekortschiet.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Is een plisségordijn met tape geschikt voor huurders?",
+                    "answer": "Omdat er niet wordt geboord, is het geschikt. De tape kan wel resten achterlaten; bij het verwijderen zijn verwarmen en langzaam trekken nodig. Verwijderen zonder resten kan niet worden gegarandeerd."
+                },
+                {
+                    "question": "Hoe lang duurt het voordat de tape volledig hecht?",
+                    "answer": "Tapefabrikanten geven de volledige sterkte na ongeveer drie dagen aan. Wacht minimaal een dag voordat u het gordijn ophangt; bij een zwaar gordijn wacht u langer."
+                },
+                {
+                    "question": "Kan ik bij koud weer plakken?",
+                    "answer": "Dat wordt niet aangeraden. De meeste tapefamilies vragen voor het aanbrengen minimaal 10 tot 15 °C. Begin niet voordat ruimte en ondergrond zijn opgewarmd."
+                },
+                {
+                    "question": "Houdt het type met tape op elke ondergrond?",
+                    "answer": "Nee. Op een stoffige, vette, vochtige, ruwe of afbladderende plek houdt het niet. Een schone, droge en vlakke lat of glasvlak is de beste ondergrond."
                 }
             ]
         },
         "fr": {
             "title": "Store plissé adhésif",
             "slug": "store-plisse-adhesif",
-            "summary": "Avec le montage adhésif, le rail se fixe sur le dormant par des plots spéciaux : aucun perçage et aucune trace après dépose.",
-            "meta_title": "Store plissé adhésif : pose sans percer",
-            "meta_description": "Store plissé adhésif : il se colle sans percer sur le dormant. Découvrez les surfaces adaptées, les étapes de pose et les points d’attention à connaître.",
+            "summary": "Dans le type adhésif, les rails haut et bas se fixent avec un ruban double face. Supports adaptés, temps d'attente, limites et traces possibles à la dépose sont détaillés ici.",
+            "meta_title": "Store plissé adhésif : support, délai et dépose",
+            "meta_description": "Store plissé adhésif : supports où le ruban tient, préparation, temps d'attente, erreurs fréquentes et traces à la dépose ; pose sans perçage.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Qu’est-ce que le montage adhésif d’un store plissé ?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Avec le montage adhésif, le profilé de rail se fixe sur le dormant de la fenêtre ou sur la vitre à l’aide de plots autocollants double face. Comme on ne visse pas, aucun trou n’est fait dans le dormant, le mur ou la vitre.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Il fonctionne sur les surfaces lisses et propres : le PVC, l’aluminium, le verre et les surfaces laquées planes conviennent. Le type de montage se choisit ou s’indique lors de la commande. Si vous hésitez, le rendez-vous de visite dans nos zones de service ou nos moyens de contact vous aident.</p>"
+                    "text": "<p>Sur un store plissé adhésif, les rails haut et bas se fixent au support avec un ruban double face. La perceuse n'intervient pas et le cadre n'est pas percé. Locataires, utilisateurs de balcon vitré et personnes qui ne veulent pas toucher au châssis se tournent vers ce type. La raison est simple : le cadre ne garde aucune trace de perçage. Mais la préparation du support et la température de l'air déterminent la tenue. Sur une vitre ou une parclose propre, sèche et plate, l'adhérence dure longtemps. Sur une surface poussiéreuse, humide ou rugueuse, elle ne tient pas. Vous trouverez ci-dessous la préparation, le temps d'attente et les limites. La section sur la dépose <strong>indique clairement</strong> que des traces peuvent rester.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Quand le choisir ?"
+                    "text": "Sur quel support le ruban tient-il ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les fabricants d'adhésifs posent tous la même condition : le support doit être propre, sec et exempt de graisse. La plupart des familles de produits demandent au moins 10 à 15 °C pour la pose. N'entreprenez rien dans une pièce froide. Sur une surface rugueuse, écaillée ou poussiéreuse, la mousse n'adhère pas. Un nettoyant pour vitres à base de silicone laisse un film gras fin et réduit la tenue. Sur une vitre exposée au soleil qui chauffe beaucoup, la mousse peut ramollir. Si l'une de ces conditions vous gêne, envisagez le type vissé ou à crochets. Mesurer la température avec un petit thermomètre est plus fiable que de l'estimer.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Support",
+                        "État",
+                        "Remarque"
+                    ],
+                    "rows": [
+                        [
+                            "Parclose plate et propre en plastique ou aluminium",
+                            "Adapté",
+                            "Essuyez avec un chiffon alcoolisé, séchez"
+                        ],
+                        [
+                            "Verre",
+                            "Adapté",
+                            "N'utilisez pas de nettoyant à base de silicone"
+                        ],
+                        [
+                            "Zone à peinture écaillée",
+                            "Inadapté",
+                            "Le ruban se détache avec la peinture"
+                        ],
+                        [
+                            "Support poussiéreux ou humide",
+                            "Inadapté",
+                            "Nettoyez d'abord, séchez complètement"
+                        ],
+                        [
+                            "Support rugueux ou texturé",
+                            "Médiocre",
+                            "Le ruban ne peut pas toucher toute la surface"
+                        ]
+                    ],
+                    "caption": "Tenue du ruban selon le support"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "À préparer avant de commencer"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Dans un logement ou un bureau loué, quand on ne veut pas percer le dormant",
-                        "Sur les dormants en PVC et en aluminium",
-                        "Pour les fenêtres de petite et moyenne taille",
-                        "Pour ceux qui veulent une pose rapide et sans outils",
-                        "Pour emporter le store dans son nouveau logement en déménageant"
+                        "Les profilés du store avec leur ruban ; le film protecteur doit rester en place.",
+                        "Une lingette alcoolisée, ou de l'alcool isopropylique avec un chiffon sec.",
+                        "Un crayon et un mètre, pour les repères d'alignement.",
+                        "Un niveau à bulle ; le profilé doit être posé à plat.",
+                        "Un jour dans votre calendrier pour que le ruban se stabilise."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Aucune tête de vis, console ou crochet n’étant visible, le store se fond dans le dormant. Il est aussi facile de le réutiliser dans le logement où vous emménagez.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment réaliser le montage adhésif ?"
+                    "text": "Comment poser un store plissé adhésif ?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Essuyez la surface du dormant avec de l’alcool isopropylique ou un dégraissant et attendez qu’elle soit complètement sèche.",
-                        "Marquez au crayon l’alignement du rail et vérifiez qu’il est droit au niveau à bulle.",
-                        "Retirez le film de protection des plots et collez-les en appuyant sur les points marqués.",
-                        "Alignez le rail sur les plots et appuyez jusqu’au verrouillage.",
-                        "Pour que l’adhésif prenne bien, évitez toute utilisation intensive du store, puis reprenez un usage normal."
+                        "Essuyez le support avec un chiffon alcoolisé et attendez qu'il sèche complètement.",
+                        "Présentez les profilés à sec ; repérez l'alignement au crayon.",
+                        "Retirez le film du ruban et placez le profilé sur le repère.",
+                        "Appuyez sur le profilé environ 20 secondes, d'une pression constante.",
+                        "Attendez au moins un jour pour que le ruban se fixe.",
+                        "Posez le store, ouvrez et fermez-le pour le contrôler."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La force du ruban augmente avec le temps, pas au moment de la pression. Les données des fabricants situent la résistance maximale <strong>vers trois jours</strong> ; <em>un jour d'attente</em> est le minimum pour la plupart des stores. Pendant ce temps, ne chargez pas le profilé. Pendant l'attente, ne claquez pas l'ouvrant. Raccourcir la durée d'appui est aussi une erreur, car la tenue croît avec la pression. Pour un store large ou lourd, consultez la limite de surface du produit. Sur certains systèmes, cette limite est indiquée en mètres carrés. Au-delà, mieux vaut abandonner le ruban et choisir la vis. Un store posé dans la hâte peut se décoller par l'angle dès les premiers jours.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Points d’attention"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Préparation de la surface"
+                    "text": "Erreurs fréquentes et solutions"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>La poussière et la graisse affaiblissent l’adhérence. La surface doit être propre, sèche et lisse. Sur les surfaces texturées, rugueuses ou humides, l’adhérence diminue.</p>"
+                    "text": "<p>Si le store glisse vers le bas après quelques jours, la cause se trouve le plus souvent dans le support. Une parclose poussiéreuse ou grasse gaspille la moitié du ruban. Une pose par temps froid donne le même résultat. Autre erreur courante : toucher la surface adhésive du doigt après avoir retiré le film ; l'empreinte réduit la tenue. Le tableau associe les symptômes à leurs causes. Les solutions sont simples, mais certaines exigent un nouveau ruban. Intervenir avant la chute du store protège le tissu comme le cadre. Dès que vous voyez un profilé se décoller par l'angle, descendez-le. Une intervention rapide évite aussi que le tissu ne se plie.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Taille et poids du store"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>La capacité de charge du type adhésif est inférieure à celle du montage vissé. Pour les stores très larges et à tissu lourd, envisagez le type vissé ou à consoles.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Pièces humides et dépose"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Un contact permanent avec la vapeur et l’eau affaiblit l’adhésif : dans une salle de bains, le type à crochets ou une pose sur la vitre peut mieux convenir. À la dépose, si des résidus de plots subsistent, vous pouvez les ramollir au sèche-cheveux et les nettoyer à l’alcool isopropylique.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Symptôme",
+                        "Cause probable",
+                        "Solution"
+                    ],
+                    "rows": [
+                        [
+                            "Le profilé se décolle par l'angle",
+                            "Support poussiéreux ou gras",
+                            "Descendez le store, essuyez le support à l'alcool, posez un nouveau ruban"
+                        ],
+                        [
+                            "Le ruban n'a jamais adhéré",
+                            "L'air était froid pendant la pose",
+                            "Quand la pièce est chaude, reposez avec un nouveau ruban"
+                        ],
+                        [
+                            "Le store glisse vers le bas avec le temps",
+                            "Attente courte, store lourd",
+                            "Retirez le profilé, recollez avec un nouveau ruban, attendez plus longtemps"
+                        ],
+                        [
+                            "Empreinte de doigt sur le ruban",
+                            "Contact après le retrait du film",
+                            "Remplacez le ruban ; ne touchez pas la surface adhésive"
+                        ]
+                    ],
+                    "caption": "Symptôme, cause et solution"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Déposer un store adhésif"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Un store plissé adhésif finit-il par tomber ?",
-                            "answer": "<p>Posé correctement sur la bonne surface, il reste en place. L’essentiel est que la surface soit propre, sèche et lisse, et de patienter pour que l’adhésif prenne.</p>"
-                        },
-                        {
-                            "question": "Reste-t-il des traces ou des résidus d’adhésif à la dépose ?",
-                            "answer": "<p>Le dormant n’est pas percé. S’il reste des résidus de plots, on peut les ramollir au sèche-cheveux et les nettoyer à l’alcool isopropylique.</p>"
-                        },
-                        {
-                            "question": "Le montage adhésif convient-il aux stores lourds ?",
-                            "answer": "<p>Sa capacité de charge est limitée. Pour les stores larges et à tissu lourd, le type vissé ou à consoles est plus adapté.</p>"
-                        },
-                        {
-                            "question": "Peut-on l’utiliser dans les pièces humides comme la salle de bains ?",
-                            "answer": "<p>Un contact permanent avec la vapeur et l’eau affaiblit l’adhésif. Dans ces pièces, un collage sur la vitre ou le montage à crochets constitue une meilleure solution.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>La dépose demande autant de patience que la pose. Les fiches techniques des rubans de mousse permanents ne promettent pas un retrait sans résidu ; une promesse de dépose sans trace serait donc inexacte. Chauffer facilite le travail : tenez un sèche-cheveux à faible puissance, à distance. Tirez ensuite le ruban lentement et régulièrement, <u>à un angle de 45°</u>. Pour le reste d'adhésif, on utilise de l'alcool isopropylique ou le solvant du fabricant ; essayez d'abord sur un point caché. Sur un profilé plastique, une chaleur excessive déforme la pièce. Chauffez brièvement et déplacez sans cesse l'appareil. Tirer le ruban trop vite peut arracher la peinture et la surface de la parclose.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand faire appel à un professionnel ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Quand la tenue ne peut pas être garantie, l'avis d'un spécialiste prend de la valeur. Si la surface est peinte, texturée ou très chaude, l'essai-erreur coûte cher ; une erreur abîme aussi le store. La chute d'un store large et lourd abîme le tissu et la parclose. Dans la zone de service, l'équipe de <a href=\"/fr/pose-gratuite/\">pose gratuite</a> évalue le support sur place. Dans un autre département, vous pouvez envoyer une photo rapprochée de la parclose pour savoir quel type convient. Grattez la surface à l'ongle pour savoir si elle est peinte ; une peinture qui s'écaille annonce la chute du ruban. En cas de doute, le type <a href=\"/fr/store-plisse-visse/\">vissé</a> ou <a href=\"/fr/store-plisse-a-crochets/\">à crochets</a> est la voie sûre là où l'adhésif est trop faible.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Un store plissé adhésif convient-il à un locataire ?",
+                    "answer": "Oui, car il ne perce pas. Le ruban peut toutefois laisser des résidus ; la dépose demande de la chaleur et une traction lente. Un retrait sans résidu ne peut pas être garanti."
+                },
+                {
+                    "question": "Au bout de combien de temps le ruban tient-il pleinement ?",
+                    "answer": "Les fabricants de rubans indiquent la résistance maximale vers trois jours. Attendez au moins un jour avant de poser le store ; davantage pour un store lourd."
+                },
+                {
+                    "question": "Peut-on coller par temps froid ?",
+                    "answer": "Ce n'est pas recommandé. La plupart des familles de rubans demandent au moins 10 à 15 °C pour la pose. N'entreprenez rien avant que la pièce et le support aient chauffé."
+                },
+                {
+                    "question": "Le type adhésif tient-il sur tous les supports ?",
+                    "answer": "Non. Il ne tient pas sur un support poussiéreux, gras, humide, rugueux ou à peinture écaillée. Une parclose ou une vitre propre, sèche et plate offre le meilleur support."
                 }
             ]
         }

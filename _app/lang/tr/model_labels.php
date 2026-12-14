@@ -41,6 +41,7 @@ return [
     'service_offering' => 'Hizmet',
     'brand' => 'Marka',
     'mounting' => 'Montaj Tipi',
+    'blog_category' => 'Blog Kategorisi',
     'catalog' => 'Katalog',
     'corporate' => 'Kurumsal Sayfa',
     'post' => 'Blog Yazısı',

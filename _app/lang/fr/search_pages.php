@@ -8,7 +8,6 @@ return [
     'appointment_request' => 'prise de mesures rendez-vous visite à domicile pose installation demande',
     'samples' => 'échantillons tissu coloris échantillon gratuit nuancier',
     'showroom' => 'showroom magasin visite adresse exposition itinéraire',
-    'dealer_application' => 'revendeur candidature distributeur grossiste devenir revendeur',
     'order_lookup' => 'suivre commande suivi statut numéro de commande où est ma commande colis',
     'finder' => 'guide de choix quel store sélection conseil recommandation aide',
     'store_reviews' => 'avis clients évaluations notes témoignages expériences',

@@ -203,6 +203,9 @@
 <div class="sg-long" data-specimen="long" data-specimen-of="rating-distribution" id="sg-l-rating-distribution">
     <x-store.rating-distribution :counts="$sgCommerceCounts" average="4.9" :urls="$sgCommerceUrls" :selected="5" clear-url="#main" />
 </div>
+<div class="sg-long on-inverse bg-surface-inverse p-4" data-specimen="long" data-specimen-of="google-rating" id="sg-l-google-rating">
+    <x-store.google-rating />
+</div>
 <div class="sg-long" data-specimen="long" data-specimen-of="store-rating" id="sg-l-store-rating">
     <x-store.store-rating />
 </div>

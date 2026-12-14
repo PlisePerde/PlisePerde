@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use App\Models\Category;
 use App\Models\Option;
+use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
 use App\Services\Media\OptionPathGenerator;
@@ -142,6 +143,7 @@ return [
     'custom_path_generators' => [
         Category::class => ReadableFolderPathGenerator::class,
         Option::class => OptionPathGenerator::class,
+        Page::class => ReadableFolderPathGenerator::class,
         Post::class => ReadableFolderPathGenerator::class,
         Product::class => ReadableFolderPathGenerator::class,
         // or

@@ -4,276 +4,419 @@
         "tr": {
             "title": "Motorlu Plise Perde",
             "slug": "motorlu-plise-perde",
-            "summary": "Motorlu seçenekte perde kumandayla ya da uygulamayla açılıp kapanır; kordon ve zincir gerekmez. Yüksek ve ulaşılması zor camlar için uygundur.",
-            "meta_title": "Motorlu Plise Perde: Kumandalı Sistem",
-            "meta_description": "Motorlu Plise Perde kumanda veya telefonla açılıp kapanır; kordon ve zincir gerekmez. Güç seçenekleri, kurulum adımları ve dikkat edilecek noktalar.",
+            "summary": "Motorlu tipte açma ve kapama rayın içindeki motora bırakılır. Güç yolu seçimi, hat ve priz planı, uç ayarı ve çocuk güvenliği bu sayfada.",
+            "meta_title": "Motorlu Plise Perde: Güç, Hat ve Uç Ayarı",
+            "meta_description": "Motorlu Plise Perde: pil, şarj, adaptör ve güneş paneli seçenekleri, hat ve priz planı, yön ile uç ayarı, kumanda uyumu ve çocuk güvenliği standardı.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Motorlu Plise Perde Nedir?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Motorlu seçenekte perdenin açılıp kapanmasını kordon ya da zincir yerine bir motor sağlar. Perdeyi uzaktan kumandayla, uygun sistemlerde telefon uygulamasıyla istediğiniz konuma getirirsiniz.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Motorlu seçenek, mekanizma seçeneklerinden biridir; zincirli ve ipsiz seçeneklerle birlikte sipariş sırasında seçilir. Motorlu mekanizmada kumanda seçenekleri de aynı aşamada belirlenir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Mekanizma kordonsuz çalıştığı için perde kolay erişilemeyen yerlerde de rahatça kullanılır. Güç, pilli ya da şebeke bağlantılı olarak seçilebilir; hangisinin uygun olduğu mekânın elektrik düzenine ve kullanım alışkanlığınıza bağlıdır. Pilli modellerde kablo çekmek gerekmez.</p>"
+                    "text": "<p>Motorlu plise perde, açma ve kapamayı rayın içindeki motora bırakır. Konu burada motorun kendisi değil, düzenidir: güç nereden gelecek, ray nasıl oturacak, kumanda nasıl eşleşecek. Ray, vidalı ya da braketli bir tipte takılır; motor bu yolun üzerine eklenir. Sayfa; güç yolunu, hat planını, uç ayarını ve güvenliği anlatır. Kumaşın tanıtımı ayrı yerlerde durur. İş, güce göre sıradan bir takmadan <strong>elektrikçi isteyen bir işe</strong> dönüşebilir. Pil ile çalışan modellerde bu dönüşüm hiç yaşanmaz. Kuruluma başlamadan önce bu ayrım netleşmelidir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Ne Zaman Tercih Edilir?"
+                    "text": "Güç Kaynağı Nasıl Seçilir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pek çok plise motoru düşük gerilimli doğru akımla çalışır. Yaygın örneklerde bu değer on iki ya da yirmi dört volttur. Pil ve şarjla çalışanlarda hat yoktur, kurulum sade kalır. Adaptörlü düzen, bir priz ve bir hat yolu ister. Güneş panelli ürünler, camın gün ışığı almasına bağlıdır. Kuzeye bakan ya da gölgede kalan pencerede şarj yetersiz kalabilir. Seçimi, yakında priz bulunup bulunmadığı ile pili şarj etmeye hazır olup olmadığınız belirler. Tablo dört yolu yan yana koyar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Güç yolu",
+                        "Kurulum",
+                        "Dikkat"
+                    ],
+                    "rows": [
+                        [
+                            "Pil",
+                            "Kablo gerekmez",
+                            "Pil bitince değiştirilir; ömrü kullanıma bağlıdır"
+                        ],
+                        [
+                            "Şarjlı pil",
+                            "Kablo gerekmez",
+                            "Düzenli şarj ister"
+                        ],
+                        [
+                            "Adaptörlü hat",
+                            "Priz ve kablo yolu planlanır",
+                            "Uzatma kablosu kullanılmaz"
+                        ],
+                        [
+                            "Güneş paneli",
+                            "Kablosuz",
+                            "Panel gün ışığı almalı; gölgede şarj düşer"
+                        ]
+                    ],
+                    "caption": "Güç yoluna göre kurulum"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başlamadan Önce Hazırlanacaklar"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Elinizin ulaşmadığı yüksek camlar ve tavan pencereleri",
-                        "Sarkan kordon ya da zincir istemeyen çocuk odaları ve evler",
-                        "Birden fazla perdeyi birlikte yönetmek isteyenler",
-                        "Akıllı ev düzeni kuranlar",
-                        "Perdeyi elle çekmekte zorlanan kullanıcılar"
+                        "Perdeyle gelen motor, kumanda ve güç parçaları.",
+                        "Pil, adaptör ya da güneş paneli kararı; kurulumdan önce verilmiş olsun.",
+                        "Adaptörlü hat için kablo kanalı ya da kelepçe.",
+                        "Vidalı ya da braketli yöntemin parçaları ve aletleri.",
+                        "Üreticinin eşleştirme ve uç ayarı kılavuzu."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Zamanlama ve senaryo ayarları, kullandığınız kumanda ve sistemin desteklediği ölçüde yapılabilir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Motorlu Perde Nasıl Takılır?"
+                    "text": "Motorlu Plise Perde Nasıl Takılır?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Motoru pilli ya da şebeke bağlantılı olarak kullanacağınıza mekânın elektrik düzenine göre karar verin.",
-                        "Rayı taşıyacak braketleri duvara veya doğramaya braketli montaj adımlarıyla sabitleyin.",
-                        "Motorlu rayı braketlere oturtun; motor ray içinde yer alır.",
-                        "Kumandayı motorla eşleştirin ve üst ile alt duruş konumlarını ayarlayın.",
-                        "İsterseniz uygulamadan zamanlama ve senaryo ayarlarını yapın."
+                        "Güç yolunu seçin; adaptörlü hatta priz yerini önceden belirleyin.",
+                        "Rayı vidalı ya da braketli yöntemle camın üstüne takın.",
+                        "Pil ünitesini ya da adaptör kablosunu bağlayın; kabloyu hareketli parçalardan uzak tutun.",
+                        "Önce yönü deneyin; perde ters gidiyorsa yönü değiştirin.",
+                        "Alt ve üst uçları kaydedin.",
+                        "Kumandayı eşleştirin; birkaç kez çalıştırarak deneyin."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hat konusunda ilk kural basittir: <u>uzatma kablosu</u> kullanılmaz. Üretici kılavuzları, güç kablosu kısaysa yetkili elektrikçinin motorun yanına priz kurmasını ister. Kabloya küçük bir halka vermek, damlayan suyun motora ulaşmasını önler. Sabit 230 volt bağlantısı gereken hat, <strong>yetkili ustanın işidir</strong>; pilli üründe elektrik bilgisi aranmaz. Banyo ve mutfak gibi nemli yerlerde motorun ve adaptörün su koruma sınıfı belirleyicidir. Islak bölgelerde yalnız düşük gerilimli, uygun sınıfta cihaz kullanılır. Bu sınıf, ürün etiketinde IP harfleriyle başlayan bir kodla verilir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Dikkat Edilecekler"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Genişlik Sınırı"
+                    "text": "Kumanda ve Akıllı Ev"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Motorlu mekanizmanın en az genişlik sınırı vardır. Ölçülerinizi girdiğinizde sipariş sihirbazı bu sınırı gösterir.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Güç ve Uyumluluk"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Pilli modellerde kablo çekmeniz gerekmez; şebeke bağlantılı modellerde elektrik hattı hazır olmalıdır. Akıllı ev sistemiyle uyum için kullandığınız protokolü sipariş sırasında belirtin.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Kararsızsanız iletişim kanalları ya da hizmet bölgelerindeki keşif randevusu en uygun kurulumu seçmenize yardımcı olur.</p>"
+                    "text": "<p>Uzaktan kumanda ya da duvar anahtarı çoğu üründe standarttır. Akıllı ev uyumu ürün serisine ve protokole bağlıdır. Sistemler RTS, Zigbee, Matter gibi farklı protokoller kullanır. Bir motorun hangi sisteme açıldığını, almadan önce uyumluluk listesinden doğrulayın. Eşleştirme adımları firmadan firmaya değişir; ürünle gelen kılavuz esastır. Aynı ailede bile nesiller arasında fark olabilir. Eski yazılımlı bir motor, yeni bir köprüyle konuşmayabilir. Köprü isteyen sistemlerde köprü de aynı ağa katılmalıdır. Otomatik programlar pilin hızla boşalmasına yol açabilir. Sıklığı ihtiyaca göre ayarlamak ömrü uzatır.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Yaygın Hatalar ve Çözümleri"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Motorlu plise perde elektrik kesintisinde çalışır mı?",
-                            "answer": "<p>Pilli modeller kesintiden etkilenmez. Şebeke bağlantılı modellerde perde son konumunda kalır ve elektrik gelince yeniden çalışır.</p>"
-                        },
-                        {
-                            "question": "Pilli motor nasıl şarj edilir?",
-                            "answer": "<p>Şarj edilebilir pilli modellerde pil, perde yerinden çıkarılmadan şarj edilebilir. Ayrıntılar seçtiğiniz motorun kullanım bilgisinde yer alır.</p>"
-                        },
-                        {
-                            "question": "Akıllı ev sistemimle uyumlu mu?",
-                            "answer": "<p>Uyum, motorun desteklediği protokole bağlıdır. Kullandığınız sistemi sipariş sırasında belirtin; uygun kumanda ve motor seçeneği birlikte belirlenir.</p>"
-                        },
-                        {
-                            "question": "Her ölçüde motorlu perde yapılabilir mi?",
-                            "answer": "<p>Motorlu mekanizmanın en az genişlik sınırı vardır. Sipariş sihirbazı ölçünüze göre bu seçeneğin uygun olup olmadığını gösterir.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Perde ters yöne gidiyorsa yön ayarı yapılmamıştır. <em>Önce yön, sonra uçlar</em> ayarlanır; sıra değişirse uçlar yanlış kaydolur. Perde sonuna dek inmiyor ya da çarpıyorsa uç kaydı yenilenir. Eşleşme tutmuyorsa uyumluluk listesine bakın. Destek hattından yazılım sürümünü sorabilirsiniz. Pil çabuk bitiyorsa çok sık tetiklenen bir program neden olabilir. Cihazın pili zayıfsa komut gitmeyebilir; önce pili yenileyin. Ayar sırasında perdeyi yarıda bırakmayın. Tablo belirtileri sıralar. Çözümlerin hiçbiri hat çekmeyi gerektirmez; ayarlar uzaktan yapılır. Yedek pil bulundurmak da işe yarar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Belirti",
+                        "Olası neden",
+                        "Çözüm"
+                    ],
+                    "rows": [
+                        [
+                            "Perde ters yöne gidiyor",
+                            "Yön ayarı yapılmamış",
+                            "Önce yönü değiştirin, sonra uçları ayarlayın"
+                        ],
+                        [
+                            "Perde sonuna kadar inmiyor ya da çarpıyor",
+                            "Uç ayarı yanlış",
+                            "Uçları yeniden kaydedin"
+                        ],
+                        [
+                            "Kumanda eşleşmiyor",
+                            "Uyumsuz kumanda ya da eski yazılım",
+                            "Üreticinin uyumluluk listesine bakın"
+                        ],
+                        [
+                            "Pil çabuk bitiyor",
+                            "Program çok sık çalışıyor",
+                            "Program sıklığını azaltın ya da şarjlı modele geçin"
+                        ]
+                    ],
+                    "caption": "Belirti, neden ve çözüm"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Çocuk Güvenliği ve Standart"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Motorlu ürün, işletme ipi taşımadığı için kordonsuz sayılır; Amerikan standardı ANSI/WCMA A100.1 bu tanımı açıkça yazar. İç perdeler için Avrupa standardı EN 13120, elle de motorla da işleyen ürünleri kapsar. Türkiye'de TS EN 13120, Bazı Tüketici Ürünlerinde Uygunluk Denetimi Tebliği'nin ekinde iç güneşlikler için sayılır. Çocukların kumandayla ve duvar anahtarıyla oynamasına izin verilmez; bu, kılavuzların ortak uyarısıdır. Bakımdan önce pil devreden çıkarılır. Küçük parçalar yutulabilir, bu yüzden pil bölmesi kapalı kalmalıdır. Ayrıntılar <a href=\"/cocuk-guvenligi/\">çocuk güvenliği sayfasında</a> yer alır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ne Zaman Usta Çağırmalı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sabit 230 volt bağlantı, çok pencereli hat ya da duvarın içinden geçen tesisat uzman işidir. Bu işleri deneme yanılmayla yapmayın. Rayı takmak ise kolaydır; <a href=\"/vidali-plise-perde/\">vidalı</a> ile <a href=\"/braketli-plise-perde/\">braketli</a> tip sayfaları adımları gösterir. Hizmet bölgesindeyseniz <a href=\"/montaj/\">montaj hizmeti</a> ekibi kurulumu üstlenir. Başka bir ildeyseniz pilli ya da şarjlı modeli tercih etmek usta ihtiyacını ortadan kaldırır. Güç yoluna karar vermeden perdeyi sipariş etmeyin. Pilli bir ürünü sonradan adaptörlü hatta çevirmek mümkün olmayabilir; satıcıya sorun. Fotoğraf ve konum bilgisi, güç planını kolaylaştırır.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Motorlu plise perdeyi kendim takabilir miyim?",
+                    "answer": "Pilli ve şarjlı modeller kablosuzdur; ray takıldıktan sonra motor devreye alınır. Sabit 230 volt bağlantı gerekiyorsa yetkili elektrikçi çağırın."
+                },
+                {
+                    "question": "Motorlu perdede kablo uzatılır mı?",
+                    "answer": "Uzatma kablosu önerilmez. Hat kısaysa yetkili elektrikçi motorun yanına priz kurmalıdır."
+                },
+                {
+                    "question": "Banyoda motorlu plise perde kullanılır mı?",
+                    "answer": "Nemli hacimde yalnız düşük gerilimli ve uygun su koruma sınıfındaki ürün kullanılır. Ürünün IP sınıfına ve bölge koşuluna bakın."
+                },
+                {
+                    "question": "Motorlu perde kordonsuz sayılır mı?",
+                    "answer": "Çalıştırma ipi taşımadığı için standart tanımına göre kordonsuz sayılır. Yine de kumandanın ve duvar anahtarının çocuklardan uzak tutulması gerekir."
                 }
             ]
         },
         "en": {
             "title": "Motorized Pleated Blind",
             "slug": "motorised-pleated-blind",
-            "summary": "With the motorized option, the blind opens and closes by remote or app; no cord or chain is needed. Suits high, hard-to-reach windows.",
-            "meta_title": "Motorized Pleated Blind: Remote-Controlled System",
-            "meta_description": "Motorized Pleated Blind installation opens and closes by remote or phone, with no cord or chain. See power options, steps and what to watch for.",
+            "summary": "In the motorized type, opening and closing are left to a motor inside the headrail. This page covers power choice, cable and outlet planning, end-position setting and child safety.",
+            "meta_title": "Motorized Pleated Blind: Power, Cable, Limits",
+            "meta_description": "Motorized Pleated Blind: battery, charging, adapter and solar options, cable and outlet plan, direction and limit setting, remote and child safety.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What Is a Motorized Pleated Blind?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>With the motorized option, a motor opens and closes the blind instead of a cord or chain. You bring the blind to the position you want with a remote control or, on suitable systems, with a phone app.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>The motorized option is one of the mechanism options; you choose it when you order, alongside the chain and cordless options. With the motorized mechanism, the control options are also chosen at the same stage.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Because the mechanism works without a cord, the blind is easy to use even in places that are hard to reach. Power can be chosen as battery-powered or mains-connected; which one suits you depends on the electrical setup of the space and how you use the blind. Battery-powered models need no wiring.</p>"
+                    "text": "<p>A motorized pleated blind leaves opening and closing to a motor inside the headrail. The subject here is not the motor itself but the setup: where the power will come from, how the headrail will sit, how the remote will pair. The headrail is fitted with the screwed or bracket type; the motor is added on top of that route. The page covers the power route, cable plan, end-position setting and safety. Fabric details are on other pages. Depending on power, the job can turn from an ordinary installation into <strong>one that calls for an electrician</strong>. With battery models, this change never happens. This distinction should be clear before you start installation.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "When Is It Preferred?"
+                    "text": "How to Choose the Power Source"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Many pleated blind motors run on low-voltage direct current. In common examples, this value is 12 or 24 volts. Battery and rechargeable models have no cable, and the installation stays simple. A powered setup with an adapter needs an outlet and a cable route. Solar panel products depend on the window getting daylight. On a north-facing or shaded window, charging may fall short. The choice comes down to whether an outlet is nearby and whether you are ready to recharge the battery. The table puts the four routes side by side.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Power route",
+                        "Installation",
+                        "Watch out for"
+                    ],
+                    "rows": [
+                        [
+                            "Battery",
+                            "No cable needed",
+                            "Replaced when empty; life depends on use"
+                        ],
+                        [
+                            "Rechargeable battery",
+                            "No cable needed",
+                            "Needs regular charging"
+                        ],
+                        [
+                            "Wired supply with a power adapter",
+                            "Outlet and cable route are planned",
+                            "Do not use an extension cord"
+                        ],
+                        [
+                            "Solar panel",
+                            "Wireless",
+                            "Panel must get daylight; charging drops in shade"
+                        ]
+                    ],
+                    "caption": "Installation by power route"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Prepare Before You Start"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "High windows and skylights that your hand cannot reach",
-                        "Children's rooms and homes that do not want a dangling cord or chain",
-                        "For those who want to control several blinds together",
-                        "For those setting up a smart home",
-                        "For users who find it hard to pull the blind by hand"
+                        "The motor, remote and power parts supplied with the blind.",
+                        "The decision on battery, adapter or solar panel, made before installation.",
+                        "For a wired supply, cable duct or clips.",
+                        "Parts and tools for the screwed or bracket method.",
+                        "The manufacturer's pairing and end-position setting guide."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Timer and scene settings can be made to the extent that the remote you use and the system support them.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Is a Motorized Blind Installed?"
+                    "text": "How to Install a Motorized Pleated Blind"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Decide whether to use the motor as battery-powered or mains-connected, based on the electrical setup of the space.",
-                        "Fix the brackets that will carry the rail to the wall or frame, following the bracket installation steps.",
-                        "Seat the motorized rail onto the brackets; the motor is housed inside the rail.",
-                        "Pair the remote with the motor and set the upper and lower stop positions.",
-                        "If you like, set up timers and scenes from the app."
+                        "Choose the power route; for a wired supply, decide the outlet position beforehand.",
+                        "Fit the headrail above the glass with the screwed or bracket method.",
+                        "Connect the battery unit or the adapter cable; keep the cable away from moving parts.",
+                        "Test the direction first; if the blind moves the wrong way, reverse the direction.",
+                        "Save the bottom and top end positions.",
+                        "Pair the remote; test it by running the blind a few times."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The first rule on cables is simple: an <u>extension cord</u> is not used. Manufacturer guides say that if the power cable is short, a qualified electrician should install an outlet next to the motor. Giving the cable a small loop keeps dripping water from reaching the motor. A line that needs a fixed 230 V connection is <strong>a job for a qualified tradesperson</strong>; a battery product needs no electrical knowledge. In damp places such as bathrooms and kitchens, the ingress protection rating of the motor and adapter is decisive. In wet areas, only low-voltage devices of a suitable rating are used. This rating is given on the product label as a code starting with the letters IP.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "What to Watch Out For"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Width Limit"
+                    "text": "Remote and Smart Home"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>The motorized mechanism has a minimum width limit. When you enter your measurements, the order wizard shows this limit.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Power and Compatibility"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>You do not need to run wiring for battery-powered models; for mains-connected models, the electrical line must be ready. For compatibility with a smart home system, specify the protocol you use when you order.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>If you are unsure, our contact channels or a survey appointment in our service areas will help you choose the most suitable setup.</p>"
+                    "text": "<p>A remote control or wall switch is standard on most products. Smart home compatibility depends on the product line and the protocol. Systems use different protocols such as RTS, Zigbee and Matter. Before buying, confirm from the compatibility list which system a motor opens to. Pairing steps vary from company to company; the guide supplied with the product takes precedence. Even within the same family, there may be differences between generations. A motor with old software may not talk to a new bridge. In systems that need a bridge, the bridge must also join the same network. Automatic schedules can drain the battery quickly. Adjusting the frequency to need extends its life.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "Common Mistakes and Fixes"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Does a motorized pleated blind work during a power outage?",
-                            "answer": "<p>Battery-powered models are not affected by an outage. With mains-connected models, the blind stays in its last position and works again when the power returns.</p>"
-                        },
-                        {
-                            "question": "How is a battery-powered motor charged?",
-                            "answer": "<p>On models with a rechargeable battery, the battery can be charged without removing the blind from its place. Details are in the usage information for the motor you choose.</p>"
-                        },
-                        {
-                            "question": "Is it compatible with my smart home system?",
-                            "answer": "<p>Compatibility depends on the protocol the motor supports. Specify the system you use when you order; the suitable remote and motor option are decided together.</p>"
-                        },
-                        {
-                            "question": "Can a motorized blind be made in every size?",
-                            "answer": "<p>The motorized mechanism has a minimum width limit. The order wizard shows whether this option is suitable for your measurements.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>If the blind moves the wrong way, the direction has not been set. <em>Direction first, then end positions</em> are set; if the order changes, the ends are saved wrongly. If the blind does not come all the way down or hits, the end-position setting is renewed. If pairing does not hold, check the compatibility list. You can ask the support line for the software version. If the battery drains fast, a schedule triggered too often may be the cause. If the device battery is weak, the command may not go through; replace the battery first. Do not leave the blind halfway during setup. The table lists the symptoms. None of the fixes needs a cable run; settings are made remotely. Keeping a spare battery also helps.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Likely cause",
+                        "Fix"
+                    ],
+                    "rows": [
+                        [
+                            "Blind moves the wrong way",
+                            "Direction has not been set",
+                            "Reverse the direction first, then set the end positions"
+                        ],
+                        [
+                            "Blind does not come all the way down or hits",
+                            "End-position setting is wrong",
+                            "Save the end positions again"
+                        ],
+                        [
+                            "Remote does not pair",
+                            "Incompatible remote or old software",
+                            "Check the manufacturer's compatibility list"
+                        ],
+                        [
+                            "Battery drains fast",
+                            "Schedule runs too often",
+                            "Reduce the schedule frequency or switch to a rechargeable model"
+                        ]
+                    ],
+                    "caption": "Symptom, cause and fix"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Child Safety and the Standard"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A motorized product carries no operating cord, so it counts as cordless; the American standard ANSI/WCMA A100.1 states this definition explicitly. For interior blinds, the European standard EN 13120 covers products operated by hand and by motor. In Turkey, TS EN 13120 is listed for interior sun-shading products in the annex of the Conformity Inspection Communiqué on Certain Consumer Products. Children are not allowed to play with the remote and the wall switch; this is a shared warning in guides. The battery is taken out before maintenance. Small parts can be swallowed, so the battery compartment must stay closed. Details are on the <a href=\"/en/child-safety/\">child safety page</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "When to Call a Fitter"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A fixed 230 V connection, a multi-window line or wiring that passes inside a wall is expert work. Do not do these jobs by trial and error. Fitting the headrail, however, is easy; the <a href=\"/en/screwed-pleated-blind/\">screwed</a> and <a href=\"/en/bracket-pleated-blind/\">bracket</a> type pages show the steps. If you are in the service area, the <a href=\"/en/free-installation/\">installation service</a> team takes on the installation. If you are in another province, choosing a battery or rechargeable model removes the need for a fitter. Do not order the blind before deciding on the power route. Converting a battery product to a wired supply later may not be possible; ask the seller. Photos and location details make power planning easier.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Can I install a motorized pleated blind myself?",
+                    "answer": "Battery and rechargeable models are wireless; once the headrail is fitted, the motor is brought into service. If a fixed 230 V connection is needed, call a qualified electrician."
+                },
+                {
+                    "question": "Can the cable be extended on a motorized blind?",
+                    "answer": "An extension cord is not recommended. If the line is short, a qualified electrician should install an outlet next to the motor."
+                },
+                {
+                    "question": "Can a motorized pleated blind be used in a bathroom?",
+                    "answer": "In a damp room, only a low-voltage product with a suitable ingress protection rating is used. Check the product's IP rating and the zone requirements."
+                },
+                {
+                    "question": "Does a motorized blind count as cordless?",
+                    "answer": "Because it carries no operating cord, it counts as cordless under the standard's definition. Even so, the remote and the wall switch must be kept away from children."
                 }
             ]
         },
         "de": {
             "title": "Motorisiertes Plissee",
             "slug": "motorisiertes-plissee",
-            "summary": "Bei der motorisierten Option öffnet und schließt sich das Plissee per Fernbedienung oder App; Schnur und Kette entfallen. Sie eignet sich für hohe Scheiben.",
-            "meta_title": "Motorisiertes Plissee: System mit Fernbedienung",
-            "meta_description": "Motorisiertes Plissee öffnet und schließt per Fernbedienung oder Smartphone, ohne Schnur und Kette. Stromoptionen, Schritte für die Montage und Hinweise.",
+            "summary": "Beim motorisierten Typ übernimmt ein Motor in der Schiene das Öffnen und Schließen. Wahl der Stromquelle, Leitungs- und Steckdosenplanung, Endlageneinstellung und Kindersicherheit stehen hier.",
+            "meta_title": "Motorisiertes Plissee: Strom, Leitung, Endlage",
+            "meta_description": "Motorisiertes Plissee: Batterie, Akku, Netzteil, Solarpanel, Leitungs- und Steckdosenplanung, Richtung, Endlage, Fernbedienung und Kindersicherheitsnorm.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Was ist ein motorisiertes Plissee?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bei der motorisierten Option übernimmt ein Motor das Öffnen und Schließen des Plissees anstelle von Schnur oder Kette. Sie bringen das Plissee per Fernbedienung und bei geeigneten Systemen per Smartphone-App in die gewünschte Position.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die motorisierte Option ist eine der Mechanik-Optionen; sie wird zusammen mit den Optionen Kettenzug und ohne Schnur bei der Bestellung ausgewählt. Beim motorisierten Mechanismus werden auch die Optionen für die Bedienung im selben Schritt festgelegt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Da der Mechanismus ohne Schnur arbeitet, lässt sich das Plissee auch an schwer erreichbaren Stellen bequem bedienen. Die Stromversorgung kann per Akku oder Netzanschluss gewählt werden; welche geeignet ist, hängt von der Elektroinstallation des Raums und Ihren Nutzungsgewohnheiten ab. Bei Akku-Modellen müssen keine Kabel verlegt werden.</p>"
+                    "text": "<p>Beim motorisierten Plissee übernimmt ein Motor in der Schiene das Öffnen und Schließen. Es geht hier nicht um den Motor selbst, sondern um die Anordnung: Woher kommt der Strom, wie sitzt die Schiene, wie wird die Fernbedienung gekoppelt? Die Schiene wird mit Schrauben oder Winkeln befestigt; der Motor kommt zu diesem Weg hinzu. Die Seite beschreibt Stromweg, Leitungsplan, Endlageneinstellung und Sicherheit. Die Vorstellung des Stoffs steht an anderer Stelle. Je nach Strom wird aus einer gewöhnlichen Montage <strong>ein Auftrag für den Elektriker</strong>. Bei batteriebetriebenen Modellen tritt dieser Wandel nie ein. Klären Sie diese Unterscheidung, bevor Sie mit der Installation beginnen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wann wird sie gewählt?"
+                    "text": "Wie wählt man die Stromquelle?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Viele Plisseemotoren laufen mit Niederspannungs-Gleichstrom. Bei gängigen Beispielen beträgt dieser Wert 12 oder 24 Volt. Bei Batterie- und Akkubetrieb gibt es keine Leitung, die Montage bleibt schlicht. Eine Lösung mit Netzteil braucht eine Steckdose und einen Leitungsweg. Produkte mit Solarpanel hängen davon ab, dass das Fenster Tageslicht erhält. An einem Nordfenster oder im Schatten kann die Ladung nicht ausreichen. Die Wahl bestimmen die Frage, ob eine Steckdose in der Nähe ist, und Ihre Bereitschaft, den Akku zu laden. Die Tabelle stellt vier Wege nebeneinander.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Stromweg",
+                        "Einrichtung",
+                        "Hinweis"
+                    ],
+                    "rows": [
+                        [
+                            "Batterie",
+                            "Kein Kabel nötig",
+                            "Bei leerer Batterie wird sie getauscht; die Lebensdauer hängt von der Nutzung ab"
+                        ],
+                        [
+                            "Akku",
+                            "Kein Kabel nötig",
+                            "Verlangt regelmäßiges Laden"
+                        ],
+                        [
+                            "Leitung mit Netzteil",
+                            "Steckdose und Kabelweg werden geplant",
+                            "Kein Verlängerungskabel verwenden"
+                        ],
+                        [
+                            "Solarpanel",
+                            "Kabellos",
+                            "Das Panel braucht Tageslicht; im Schatten sinkt die Ladung"
+                        ]
+                    ],
+                    "caption": "Einrichtung je nach Stromweg"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Das sollten Sie vorbereiten"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Hohe Scheiben und Deckenfenster, die Sie mit der Hand nicht erreichen",
-                        "Kinderzimmer und Haushalte, in denen keine herabhängende Schnur oder Kette gewünscht ist",
-                        "Wenn Sie mehrere Plissees gemeinsam steuern möchten",
-                        "Wer ein Smart Home einrichtet",
-                        "Nutzer, denen das Bedienen von Hand schwerfällt"
+                        "Die mit dem Plissee gelieferten Motor-, Fernbedienungs- und Stromteile.",
+                        "Entscheidung für Batterie, Netzteil oder Solarpanel; sie sollte vor der Montage fallen.",
+                        "Kabelkanal oder Kabelschelle für die Leitung mit Netzteil.",
+                        "Teile und Werkzeug für die Montage mit Schrauben oder Winkeln.",
+                        "Anleitung des Herstellers zu Kopplung und Endlageneinstellung."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Zeitsteuerung und Szenarien lassen sich in dem Umfang einrichten, den die verwendete Fernbedienung und das System unterstützen.</p>"
                 },
                 {
                     "type": "heading",
@@ -284,295 +427,452 @@
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Entscheiden Sie anhand der Elektroinstallation des Raums, ob Sie den Motor mit Akku oder mit Netzanschluss betreiben.",
-                        "Befestigen Sie die Halter, die die Schiene tragen, nach den Schritten der Montage mit Winkeln an Wand oder Rahmen.",
-                        "Setzen Sie die Schiene mit dem Motor auf die Halter; der Motor sitzt in der Schiene.",
-                        "Koppeln Sie die Fernbedienung mit dem Motor und stellen Sie die obere und die untere Endlage ein.",
-                        "Auf Wunsch richten Sie in der App Zeitsteuerung und Szenarien ein."
+                        "Wählen Sie den Stromweg; legen Sie bei der Leitung mit Netzteil den Steckdosenplatz vorher fest.",
+                        "Befestigen Sie die Schiene mit Schrauben oder Winkeln oberhalb des Glases.",
+                        "Schließen Sie Batterieeinheit oder Netzteilkabel an; führen Sie das Kabel von beweglichen Teilen weg.",
+                        "Testen Sie zuerst die Richtung; läuft das Plissee verkehrt, ändern Sie die Richtung.",
+                        "Speichern Sie die untere und obere Endlage.",
+                        "Koppeln Sie die Fernbedienung; testen Sie sie durch mehrmaliges Bedienen."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die erste Regel zur Leitung ist einfach: <u>Verlängerungskabel</u> werden nicht verwendet. Ist das Stromkabel kurz, verlangen Herstellerhandbücher, dass ein qualifizierter Elektriker neben dem Motor eine Steckdose setzt. Eine kleine Schlaufe im Kabel verhindert, dass Tropfwasser den Motor erreicht. Eine Leitung, die einen festen 230-V-Anschluss braucht, ist <strong>Sache eines qualifizierten Fachmanns</strong>; für batteriebetriebene Produkte ist kein Elektrowissen nötig. In feuchten Räumen wie Bad und Küche entscheidet die Schutzart gegen Wasser von Motor und Netzteil. In Nassbereichen wird nur ein Niederspannungsgerät in passender Klasse verwendet. Diese Klasse steht auf dem Produktetikett als Code, der mit den Buchstaben IP beginnt.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Was zu beachten ist"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Mindestbreite"
+                    "text": "Fernbedienung und Smart Home"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Der motorisierte Mechanismus hat eine Mindestbreite. Wenn Sie Ihre Maße eingeben, zeigt der Bestellassistent diese Grenze an.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Stromversorgung und Kompatibilität"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bei Akku-Modellen müssen Sie keine Kabel verlegen; bei Modellen mit Netzanschluss muss die Stromleitung bereitliegen. Für die Kompatibilität mit einem Smart-Home-System geben Sie das verwendete Protokoll bei der Bestellung an.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Wenn Sie unsicher sind, helfen Ihnen unsere Kontaktkanäle oder der Besichtigungstermin in den Servicegebieten bei der Wahl der passenden Installation.</p>"
+                    "text": "<p>Fernbedienung oder Wandschalter gehören bei den meisten Produkten zur Ausstattung. Die Smart-Home-Kompatibilität hängt von Produktserie und Protokoll ab. Systeme nutzen unterschiedliche Protokolle wie RTS, Zigbee oder Matter. Prüfen Sie vor dem Kauf anhand der Kompatibilitätsliste, mit welchem System ein Motor arbeitet. Die Schritte zur Kopplung unterscheiden sich von Firma zu Firma; maßgeblich ist die Anleitung des Produkts. Selbst innerhalb einer Familie kann es Unterschiede zwischen Generationen geben. Ein Motor mit alter Software spricht womöglich nicht mit einer neuen Bridge. Bei Systemen mit Bridge muss auch die Bridge im selben Netz sein. Automatische Programme können die Batterie schnell leeren. Die Häufigkeit dem Bedarf anzupassen verlängert die Lebensdauer.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Häufige Fehler und Lösungen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Funktioniert ein motorisiertes Plissee bei Stromausfall?",
-                            "answer": "<p>Akku-Modelle sind von einem Ausfall nicht betroffen. Bei Modellen mit Netzanschluss bleibt das Plissee in seiner letzten Position und funktioniert wieder, sobald der Strom zurück ist.</p>"
-                        },
-                        {
-                            "question": "Wie wird der Akku-Motor aufgeladen?",
-                            "answer": "<p>Bei Modellen mit wiederaufladbarem Akku kann der Akku aufgeladen werden, ohne das Plissee abzunehmen. Einzelheiten finden Sie in den Hinweisen zur Nutzung des gewählten Motors.</p>"
-                        },
-                        {
-                            "question": "Ist es mit meinem Smart-Home-System kompatibel?",
-                            "answer": "<p>Die Kompatibilität hängt vom Protokoll ab, das der Motor unterstützt. Geben Sie das verwendete System bei der Bestellung an; passende Fernbedienung und passender Motor werden gemeinsam bestimmt.</p>"
-                        },
-                        {
-                            "question": "Kann ein motorisiertes Plissee in jedem Maß gefertigt werden?",
-                            "answer": "<p>Der motorisierte Mechanismus hat eine Mindestbreite. Der Bestellassistent zeigt anhand Ihres Maßes, ob diese Option geeignet ist.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Fährt das Plissee in die falsche Richtung, wurde die Richtung nicht eingestellt. <em>Erst die Richtung, dann die Endlagen</em> werden eingestellt; ändert sich die Reihenfolge, werden die Endlagen falsch gespeichert. Fährt das Plissee nicht ganz herunter oder stößt es an, wird die Endlage neu gespeichert. Koppelt sich die Fernbedienung nicht, schauen Sie in die Kompatibilitätsliste. Über die Support-Hotline können Sie die Softwareversion erfragen. Ist die Batterie schnell leer, kann ein zu oft ausgelöstes Programm die Ursache sein. Bei schwacher Geräte-Batterie kommt der Befehl womöglich nicht an; tauschen Sie zuerst die Batterie. Lassen Sie das Plissee beim Einstellen nicht auf halbem Weg stehen. Die Tabelle listet die Symptome auf. Keine der Lösungen verlangt eine Leitung; Einstellungen erfolgen mit der Fernbedienung. Auch eine Ersatzbatterie hilft.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Symptom",
+                        "Mögliche Ursache",
+                        "Lösung"
+                    ],
+                    "rows": [
+                        [
+                            "Das Plissee fährt in die falsche Richtung",
+                            "Richtung nicht eingestellt",
+                            "Erst die Richtung ändern, dann die Endlagen einstellen"
+                        ],
+                        [
+                            "Das Plissee fährt nicht ganz herunter oder stößt an",
+                            "Endlage falsch eingestellt",
+                            "Endlagen neu speichern"
+                        ],
+                        [
+                            "Die Fernbedienung koppelt nicht",
+                            "Inkompatible Fernbedienung oder alte Software",
+                            "Kompatibilitätsliste des Herstellers prüfen"
+                        ],
+                        [
+                            "Die Batterie ist schnell leer",
+                            "Das Programm läuft zu oft",
+                            "Programmhäufigkeit verringern oder auf ein Akkumodell wechseln"
+                        ]
+                    ],
+                    "caption": "Symptom, Ursache und Lösung"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kindersicherheit und Norm"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein motorisiertes Produkt trägt keine Bedienschnur und gilt daher als schnurlos; die amerikanische Norm ANSI/WCMA A100.1 legt diese Definition ausdrücklich fest. Für innen liegende Abschlüsse deckt die europäische Norm EN 13120 sowohl handbediente als auch motorisierte Produkte ab. In der Türkei wird TS EN 13120 im Anhang der Mitteilung (Tebliğ) zur Konformitätskontrolle bestimmter Verbraucherprodukte für Innensonnenschutz aufgeführt. Kinder dürfen nicht mit Fernbedienung und Wandschalter spielen; das ist die gemeinsame Warnung der Handbücher. Vor Wartungsarbeiten wird die Batterie abgetrennt. Kleinteile können verschluckt werden, daher muss das Batteriefach geschlossen bleiben. Einzelheiten stehen auf der Seite <a href=\"/de/kindersicherheit/\">Kindersicherheit</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wann eine Fachkraft sinnvoll ist"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein fester 230-V-Anschluss, eine Leitung für mehrere Fenster oder Installation in der Wand ist Fachsache. Probieren Sie solche Arbeiten nicht durch Versuch und Irrtum. Die Schiene zu montieren ist dagegen leicht; die Seiten zu den Typen <a href=\"/de/plissee-mit-schrauben/\">mit Schrauben</a> und <a href=\"/de/plissee-mit-winkel/\">mit Winkel</a> zeigen die Schritte. Im Servicegebiet übernimmt das Team der <a href=\"/de/kostenlose-montage/\">kostenlosen Montage</a> die Installation. In einer anderen Provinz erspart ein Modell mit Batterie oder Akku den Fachmann. Bestellen Sie das Plissee nicht, bevor der Stromweg feststeht. Ein Produkt mit Batterie lässt sich womöglich nicht nachträglich auf eine Leitung mit Netzteil umrüsten; fragen Sie den Händler. Foto und Standortangaben erleichtern die Stromplanung.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Kann ich ein motorisiertes Plissee selbst montieren?",
+                    "answer": "Modelle mit Batterie und Akku sind kabellos; nach der Schiene wird der Motor in Betrieb genommen. Wird ein fester 230-V-Anschluss gebraucht, rufen Sie einen qualifizierten Elektriker."
+                },
+                {
+                    "question": "Darf man bei einem motorisierten Plissee das Kabel verlängern?",
+                    "answer": "Ein Verlängerungskabel wird nicht empfohlen. Ist die Leitung kurz, sollte ein qualifizierter Elektriker neben dem Motor eine Steckdose setzen."
+                },
+                {
+                    "question": "Darf ein motorisiertes Plissee im Bad verwendet werden?",
+                    "answer": "In feuchten Räumen wird nur ein Niederspannungsprodukt mit passender Schutzart gegen Wasser verwendet. Beachten Sie die IP-Klasse des Produkts und die Bedingungen des Bereichs."
+                },
+                {
+                    "question": "Gilt ein motorisiertes Plissee als schnurlos?",
+                    "answer": "Da es keine Bedienschnur hat, gilt es nach der Normdefinition als schnurlos. Fernbedienung und Wandschalter müssen dennoch von Kindern ferngehalten werden."
                 }
             ]
         },
         "nl": {
             "title": "Gemotoriseerd plisségordijn",
             "slug": "gemotoriseerd-plissegordijn",
-            "summary": "Bij de motorversie opent en sluit het gordijn met een afstandsbediening of app; koord en ketting zijn niet nodig. Geschikt voor hoge, moeilijk bereikbare ramen.",
-            "meta_title": "Gemotoriseerd plisségordijn: bediening op afstand",
-            "meta_description": "Gemotoriseerd plisségordijn opent en sluit met afstandsbediening of telefoon, zonder koord of ketting. Voedingsopties, stappen en aandachtspunten.",
+            "summary": "Bij het gemotoriseerde type nemen een motor in het profiel het openen en sluiten over. Keuze van voeding, plan voor kabel en stopcontact, eindstanden en kindveiligheid.",
+            "meta_title": "Gemotoriseerd plisségordijn: voeding en eindstanden",
+            "meta_description": "Gemotoriseerd plisségordijn: opties met batterij, adapter en zonnepaneel, plan voor kabel en stopcontact, richting, eindstanden, bediening en veiligheid.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wat is een gemotoriseerd plisségordijn?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bij de motorversie zorgt een motor voor het openen en sluiten van het gordijn, in plaats van een koord of ketting. U brengt het gordijn met een afstandsbediening, of bij geschikte systemen met een telefoonapp, in de gewenste stand.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>De motorversie is een van de mechanismeopties; u kiest haar tijdens het bestellen, samen met de opties met ketting en zonder koord. Bij het gemotoriseerde mechanisme bepaalt u in dezelfde stap ook de bedieningsopties.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Omdat het mechanisme zonder koord werkt, is het gordijn ook op moeilijk bereikbare plekken gemakkelijk te gebruiken. De voeding kunt u op batterijen of op het lichtnet kiezen; welke geschikt is, hangt af van de elektrische installatie van de ruimte en van uw gebruiksgewoonten. Bij modellen op batterijen hoeft u geen kabel te trekken.</p>"
+                    "text": "<p>Een gemotoriseerd plisségordijn laat het openen en sluiten over aan een motor in het profiel. Het gaat hier niet om de motor zelf, maar om de opzet: waar komt de stroom vandaan, hoe wordt het profiel bevestigd en hoe wordt de bediening gekoppeld. Het profiel wordt volgens een type met schroeven of beugels gemonteerd; de motor komt daar bovenop. De pagina beschrijft de voeding, het kabelplan, de eindstanden en de veiligheid. De presentatie van de stof staat elders. Afhankelijk van de voeding kan de klus een gewone montage zijn of <strong>werk voor een elektricien</strong>. Bij modellen op batterij speelt dat nooit. Deze scheiding moet duidelijk zijn voordat u met de installatie begint.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wanneer kiest u dit type?"
+                    "text": "Hoe kiest u de voeding?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Veel plissémotoren werken op laagspanning gelijkstroom. Bij gangbare voorbeelden is dat 12 of 24 volt. Bij modellen met batterij en oplader is er geen kabel en blijft de installatie eenvoudig. Een opstelling met adapter vraagt een stopcontact en een kabelroute. Producten met een zonnepaneel hangen af van het daglicht op het glas. Bij een raam op het noorden of in de schaduw kan het opladen tekortschieten. De keuze hangt af van de vraag of er een stopcontact in de buurt is en of u bereid bent de batterij op te laden. De tabel zet vier opties naast elkaar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Voeding",
+                        "Installatie",
+                        "Let op"
+                    ],
+                    "rows": [
+                        [
+                            "Batterij",
+                            "Geen kabel nodig",
+                            "Wordt vervangen als hij leeg is; de levensduur hangt van het gebruik af"
+                        ],
+                        [
+                            "Oplaadbare batterij",
+                            "Geen kabel nodig",
+                            "Vraagt regelmatig opladen"
+                        ],
+                        [
+                            "Bedrade voeding met adapter",
+                            "Stopcontact en kabelroute worden gepland",
+                            "Gebruik geen verlengsnoer"
+                        ],
+                        [
+                            "Zonnepaneel",
+                            "Zonder kabel",
+                            "Het paneel moet daglicht krijgen; in de schaduw daalt het opladen"
+                        ]
+                    ],
+                    "caption": "Installatie per voedingsoptie"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat u vooraf klaarlegt"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Hoge ramen en plafondramen die u niet kunt bereiken",
-                        "Kinderkamers en woningen waar geen hangend koord of ketting gewenst is",
-                        "Wie meerdere gordijnen samen wil bedienen",
-                        "Wie een slimme woning inricht",
-                        "Gebruikers die moeite hebben om het gordijn met de hand te bewegen"
+                        "De motor, de afstandsbediening en de voedingsonderdelen uit de verpakking.",
+                        "De keuze voor batterij, adapter of zonnepaneel; maak die vóór de installatie.",
+                        "Bij een bedrade voeding een kabelgoot of klemmetjes.",
+                        "De onderdelen en het gereedschap voor de methode met schroeven of beugels.",
+                        "De handleiding van de fabrikant voor koppelen en instellen van eindstanden."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Instellingen voor timers en scenario’s zijn mogelijk voor zover de bediening die u gebruikt en het systeem dat ondersteunen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Zo monteert u een gemotoriseerd gordijn"
+                    "text": "Een gemotoriseerd plisségordijn monteren"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Bepaal aan de hand van de elektrische installatie van de ruimte of u de motor op batterijen of op het lichtnet gebruikt.",
-                        "Bevestig de beugels die de rail dragen aan de muur of het kozijn volgens de stappen voor montage met beugels.",
-                        "Plaats de gemotoriseerde rail op de beugels; de motor zit in de rail.",
-                        "Koppel de afstandsbediening aan de motor en stel de stopstanden boven en onder in.",
-                        "Stel desgewenst timers en scenario’s in via de app."
+                        "Kies de voeding; bepaal bij een bedrade voeding vooraf de plek van het stopcontact.",
+                        "Monteer het profiel met schroeven of beugels boven het glas.",
+                        "Sluit de batterijeenheid of adapterkabel aan; houd de kabel uit de buurt van bewegende delen.",
+                        "Test eerst de richting; gaat het gordijn de verkeerde kant op, wijzig dan de richting.",
+                        "Sla de onderste en bovenste eindstand op.",
+                        "Koppel de afstandsbediening en test door het gordijn enkele keren te laten lopen."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De eerste regel voor de kabel is eenvoudig: <u>een verlengsnoer</u> wordt niet gebruikt. Handleidingen van fabrikanten vragen dat een erkende elektricien een stopcontact naast de motor aanlegt als de stroomkabel te kort is. Een kleine lus in de kabel voorkomt dat druppelend water de motor bereikt. Een lijn die een vaste aansluiting van 230 volt vraagt, is <strong>werk voor een erkende vakman</strong>; bij een product met batterij is geen elektrische kennis nodig. In vochtige ruimtes zoals badkamer en keuken is de beschermingsklasse tegen water van motor en adapter bepalend. In natte zones gebruikt u alleen laagspanningsapparatuur in de juiste klasse. Die klasse staat op het etiket in een code die met de letters IP begint.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Waar u op moet letten"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Breedtegrens"
+                    "text": "Bediening en slimme woning"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Het gemotoriseerde mechanisme heeft een minimale breedte. Zodra u uw maten invoert, toont de bestelwizard deze grens.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Voeding en compatibiliteit"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bij modellen op batterijen hoeft u geen kabel te trekken; bij modellen op het lichtnet moet de elektrische aansluiting klaarliggen. Geef voor de compatibiliteit met een slimme woning tijdens het bestellen aan welk protocol u gebruikt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bent u er niet zeker van, dan helpen onze contactkanalen of de afspraak voor opmeten in de servicegebieden u bij het kiezen van de meest geschikte opstelling.</p>"
+                    "text": "<p>Een afstandsbediening of wandschakelaar is bij de meeste producten standaard. Compatibiliteit met een slimme woning hangt af van de productserie en het protocol. Systemen gebruiken uiteenlopende protocollen zoals RTS, Zigbee en Matter. Controleer vóór de aankoop in de compatibiliteitslijst op welk systeem een motor werkt. De koppelstappen verschillen per bedrijf; de handleiding bij het product is leidend. Zelfs binnen dezelfde familie kunnen generaties verschillen. Een motor met oude software praat misschien niet met een nieuwe bridge. Bij systemen die een bridge vragen, moet ook de bridge in hetzelfde netwerk zitten. Automatische programma's kunnen de batterij snel leegmaken. Stelt u de frequentie af op uw behoefte, dan gaat de batterij langer mee.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Veelgemaakte fouten en oplossingen"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Werkt een gemotoriseerd plisségordijn bij stroomuitval?",
-                            "answer": "<p>Modellen op batterijen worden niet door een storing beïnvloed. Bij modellen op het lichtnet blijft het gordijn in de laatste stand staan en werkt het weer zodra de stroom terugkeert.</p>"
-                        },
-                        {
-                            "question": "Hoe laad ik een motor op batterijen op?",
-                            "answer": "<p>Bij modellen met oplaadbare batterij kan de batterij worden opgeladen zonder het gordijn te verwijderen. De details staan in de gebruiksinformatie van de motor die u kiest.</p>"
-                        },
-                        {
-                            "question": "Is het compatibel met mijn slimme woning?",
-                            "answer": "<p>De compatibiliteit hangt af van het protocol dat de motor ondersteunt. Geef tijdens het bestellen aan welk systeem u gebruikt; de geschikte bediening en motoroptie worden samen bepaald.</p>"
-                        },
-                        {
-                            "question": "Kan een gemotoriseerd gordijn in elke maat worden gemaakt?",
-                            "answer": "<p>Het gemotoriseerde mechanisme heeft een minimale breedte. De bestelwizard laat aan de hand van uw maat zien of deze optie geschikt is.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Gaat het gordijn de verkeerde kant op, dan is de richting niet ingesteld. <em>Eerst de richting, dan de eindstanden</em>; wijzigt de volgorde, dan worden de eindstanden verkeerd opgeslagen. Daalt het gordijn niet helemaal of stoot het ergens tegen, dan slaat u de eindstanden opnieuw op. Lukt het koppelen niet, kijk dan in de compatibiliteitslijst. Via de ondersteuning kunt u naar de softwareversie vragen. Loopt de batterij snel leeg, dan kan een te vaak geactiveerd programma de oorzaak zijn. Is de batterij van het apparaat zwak, dan komt het commando mogelijk niet aan; vervang eerst de batterij. Laat het gordijn tijdens het instellen niet halverwege staan. De tabel somt de klachten op. Geen enkele oplossing vraagt een kabel; instellingen gaan op afstand. Een reservebatterij in huis is ook handig.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Klacht",
+                        "Mogelijke oorzaak",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "Het gordijn gaat de verkeerde kant op",
+                            "De richting is niet ingesteld",
+                            "Wijzig eerst de richting en stel daarna de eindstanden in"
+                        ],
+                        [
+                            "Het gordijn daalt niet helemaal of stoot ergens tegen",
+                            "De eindstand is verkeerd",
+                            "Sla de eindstanden opnieuw op"
+                        ],
+                        [
+                            "De afstandsbediening koppelt niet",
+                            "Niet-compatibele bediening of oude software",
+                            "Raadpleeg de compatibiliteitslijst van de fabrikant"
+                        ],
+                        [
+                            "De batterij is snel leeg",
+                            "Het programma draait te vaak",
+                            "Verlaag de frequentie van het programma of kies een oplaadbaar model"
+                        ]
+                    ],
+                    "caption": "Klacht, oorzaak en oplossing"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kindveiligheid en norm"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een gemotoriseerd product heeft geen bedieningskoord en geldt daarom als koordloos; de Amerikaanse norm ANSI/WCMA A100.1 schrijft deze definitie uitdrukkelijk op. De Europese norm EN 13120 voor binnenzonwering omvat producten die met de hand of met een motor werken. In Turkije wordt TS EN 13120 in de bijlage van de Mededeling over conformiteitscontrole van bepaalde consumentenproducten genoemd voor binnenzonwering. Kinderen mogen niet met de afstandsbediening of wandschakelaar spelen; dat is de gemeenschappelijke waarschuwing van handleidingen. Voor onderhoud wordt de batterij losgekoppeld. Kleine onderdelen kunnen worden ingeslikt; het batterijvak moet daarom gesloten blijven. Details staan op de <a href=\"/nl/kindveiligheid/\">pagina over kindveiligheid</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wanneer schakelt u een vakman in?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een vaste aansluiting van 230 volt, een lijn voor meerdere ramen of installatie door een muur heen is werk voor een deskundige. Probeer deze klussen niet met uitproberen te doen. Het profiel monteren is daarentegen gemakkelijk; de pagina's over het type <a href=\"/nl/plissegordijn-met-schroeven/\">met schroeven</a> en <a href=\"/nl/plissegordijn-met-beugels/\">met beugels</a> tonen de stappen. Woont u in het servicegebied, dan neemt het team van de <a href=\"/nl/gratis-montage/\">montageservice</a> de installatie over. Woont u in een andere provincie, dan neemt een model op batterij of met oplader de behoefte aan een vakman weg. Bestel het gordijn niet voordat u over de voeding heeft besloten. Een product op batterij later omzetten naar een bedrade adapter is misschien niet mogelijk; vraag het de verkoper. Foto's en locatiegegevens vergemakkelijken het stroomplan.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Kan ik een gemotoriseerd plisségordijn zelf monteren?",
+                    "answer": "Modellen met batterij en oplader zijn draadloos; na het plaatsen van het profiel wordt de motor in gebruik genomen. Is een vaste aansluiting van 230 volt nodig, schakel dan een erkende elektricien in."
+                },
+                {
+                    "question": "Mag de kabel van een gemotoriseerd gordijn worden verlengd?",
+                    "answer": "Een verlengsnoer wordt niet aangeraden. Is de kabel te kort, dan moet een erkende elektricien een stopcontact naast de motor aanleggen."
+                },
+                {
+                    "question": "Mag een gemotoriseerd plisségordijn in de badkamer?",
+                    "answer": "In een vochtige ruimte wordt alleen een product met laagspanning en een geschikte beschermingsklasse tegen water gebruikt. Kijk naar de IP-klasse van het product en de omstandigheden in de ruimte."
+                },
+                {
+                    "question": "Geldt een gemotoriseerd gordijn als koordloos?",
+                    "answer": "Omdat het geen bedieningskoord heeft, geldt het volgens de definitie van de norm als koordloos. Afstandsbediening en wandschakelaar moeten toch buiten het bereik van kinderen blijven."
                 }
             ]
         },
         "fr": {
             "title": "Store plissé motorisé",
             "slug": "store-plisse-motorise",
-            "summary": "Avec l’option motorisée, le store s’ouvre et se ferme par télécommande ou application, sans cordon ni chaînette. Idéal pour les vitrages hauts ou difficiles d’accès.",
-            "meta_title": "Store plissé motorisé : système avec télécommande",
-            "meta_description": "Store plissé motorisé : il s’ouvre et se ferme par télécommande ou téléphone, sans cordon ni chaînette. Alimentation, étapes de pose et conseils utiles.",
+            "summary": "Dans le type motorisé, l'ouverture et la fermeture sont confiées au moteur placé dans le rail. Choix de l'alimentation, plan de câblage, réglage des fins de course et sécurité des enfants sont détaillés ici.",
+            "meta_title": "Store plissé motorisé : énergie, câble et réglage",
+            "meta_description": "Store plissé motorisé : piles, recharge, adaptateur et panneau solaire, plan de câble et de prise, réglage du sens et des fins de course, sécurité.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Qu’est-ce qu’un store plissé motorisé ?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Avec l’option motorisée, c’est un moteur, et non un cordon ou une chaînette, qui assure l’ouverture et la fermeture du store. Vous amenez le store à la position souhaitée avec une télécommande ou, sur les systèmes compatibles, avec une application sur téléphone.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>L’option motorisée est l’un des choix de mécanisme : elle se sélectionne lors de la commande, au même titre que les options à chaînette et sans cordon. Pour le mécanisme motorisé, les options de commande se déterminent à la même étape.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le mécanisme fonctionnant sans cordon, le store s’utilise aisément même dans les endroits difficiles d’accès. L’alimentation peut se faire sur piles ou sur secteur : le choix dépend de l’installation électrique de la pièce et de vos habitudes d’usage. Avec les modèles à piles, il n’est pas nécessaire de tirer un câble.</p>"
+                    "text": "<p>Un store plissé motorisé confie l'ouverture et la fermeture au moteur placé dans le rail. Le sujet n'est pas le moteur lui-même, mais son agencement : d'où vient l'énergie, comment le rail se pose, comment la commande s'appaire. Le rail se fixe selon un type vissé ou à consoles ; le moteur s'ajoute à cette voie. Cette page présente l'alimentation, le plan de câblage, le réglage des fins de course et la sécurité. La présentation du tissu se trouve ailleurs. Selon l'alimentation, le travail peut passer d'une pose ordinaire à <strong>une intervention d'électricien</strong>. Avec les modèles à piles, ce passage n'a jamais lieu. Cette distinction doit être claire avant de commencer.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Quand le choisir ?"
+                    "text": "Comment choisir l'alimentation ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beaucoup de moteurs de plissé fonctionnent en courant continu basse tension. Dans les exemples courants, cette valeur est de 12 ou 24 volts. Avec piles et recharge, il n'y a pas de câble et l'installation reste simple. Le montage avec adaptateur demande une prise et un passage de câble. Les produits à panneau solaire dépendent de la lumière du jour reçue par la vitre. Sur une fenêtre orientée au nord ou à l'ombre, la recharge peut être insuffisante. Le choix dépend de la présence d'une prise à proximité et de votre disposition à recharger la pile. Le tableau met les quatre voies côte à côte.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Alimentation",
+                        "Installation",
+                        "Attention"
+                    ],
+                    "rows": [
+                        [
+                            "Piles",
+                            "Aucun câble nécessaire",
+                            "Les piles se remplacent une fois vides ; la durée dépend de l'usage"
+                        ],
+                        [
+                            "Pile rechargeable",
+                            "Aucun câble nécessaire",
+                            "Demande une recharge régulière"
+                        ],
+                        [
+                            "Alimentation filaire avec adaptateur",
+                            "Prévoir la prise et le passage du câble",
+                            "Pas de rallonge électrique"
+                        ],
+                        [
+                            "Panneau solaire",
+                            "Sans fil",
+                            "Le panneau doit recevoir la lumière du jour ; la recharge baisse à l'ombre"
+                        ]
+                    ],
+                    "caption": "Installation selon l'alimentation"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "À préparer avant de commencer"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Pour les vitrages hauts hors de portée et les fenêtres de plafond",
-                        "Pour les chambres d’enfants et les logements où l’on ne veut ni cordon ni chaînette pendants",
-                        "Pour ceux qui veulent commander plusieurs stores ensemble",
-                        "Pour ceux qui installent une maison connectée",
-                        "Pour les utilisateurs qui ont du mal à manœuvrer un store à la main"
+                        "Le moteur, la télécommande et les pièces d'alimentation fournis avec le store.",
+                        "Le choix entre piles, adaptateur et panneau solaire, fait avant l'installation.",
+                        "Pour une alimentation filaire, une goulotte ou des colliers pour le câble.",
+                        "Les pièces et outils de la méthode vissée ou à consoles.",
+                        "Le guide d'appairage et de réglage des fins de course du fabricant."
                     ]
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Les réglages de programmation et de scénarios sont possibles dans la mesure où la télécommande que vous utilisez et le système les prennent en charge.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment poser un store motorisé ?"
+                    "text": "Comment poser un store plissé motorisé ?"
                 },
                 {
                     "type": "list",
                     "ordered": true,
                     "items": [
-                        "Décidez d’utiliser le moteur sur piles ou sur secteur selon l’installation électrique de la pièce.",
-                        "Fixez au mur ou au dormant les consoles qui porteront le rail, en suivant les étapes du montage à consoles.",
-                        "Placez le rail motorisé sur les consoles : le moteur se trouve à l’intérieur du rail.",
-                        "Associez la télécommande au moteur et réglez les positions d’arrêt haute et basse.",
-                        "Si vous le souhaitez, configurez la programmation et les scénarios depuis l’application."
+                        "Choisissez l'alimentation ; pour une alimentation filaire, repérez d'avance l'emplacement de la prise.",
+                        "Fixez le rail en haut de la vitre, par la méthode vissée ou à consoles.",
+                        "Branchez le bloc de piles ou le câble de l'adaptateur ; gardez le câble loin des pièces mobiles.",
+                        "Essayez d'abord le sens ; si le store va à l'envers, inversez le sens.",
+                        "Enregistrez les fins de course bas et haut.",
+                        "Appairez la télécommande ; testez en la faisant fonctionner plusieurs fois."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La première règle de câblage est simple : <u>pas de rallonge électrique</u>. Les notices des fabricants demandent que, si le câble d'alimentation est court, un électricien qualifié installe une prise près du moteur. Donner une petite boucle au câble empêche l'eau qui goutte d'atteindre le moteur. Une ligne exigeant un raccordement fixe de 230 volts <strong>relève d'un électricien qualifié</strong> ; pour un produit à piles, aucune connaissance en électricité n'est requise. Dans les pièces humides, comme la salle de bains ou la cuisine, l'indice de protection contre l'eau du moteur et de l'adaptateur est déterminant. En zone humide, on n'utilise qu'un appareil basse tension de classe adaptée. Cet indice figure sur l'étiquette du produit, sous un code commençant par les lettres IP.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Points d’attention"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Largeur minimale"
+                    "text": "Commande et maison connectée"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le mécanisme motorisé a une largeur minimale. Quand vous saisissez vos mesures, l’assistant de commande affiche cette limite.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 3,
-                    "text": "Alimentation et compatibilité"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Avec les modèles à piles, il n’est pas nécessaire de tirer un câble. Pour les modèles sur secteur, la ligne électrique doit être prête. Pour la compatibilité avec une maison connectée, indiquez le protocole que vous utilisez lors de la commande.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Si vous hésitez, nos moyens de contact ou le rendez-vous de visite dans nos zones de service vous aident à choisir l’installation la plus adaptée.</p>"
+                    "text": "<p>Une télécommande ou un interrupteur mural est standard sur la plupart des produits. La compatibilité avec la maison connectée dépend de la gamme et du protocole. Les systèmes utilisent différents protocoles, comme RTS, Zigbee ou Matter. Avant l'achat, vérifiez dans la liste de compatibilité à quel système un moteur s'ouvre. Les étapes d'appairage varient d'un fabricant à l'autre ; la notice fournie fait foi. Même dans une famille, des différences peuvent exister entre générations. Un moteur au logiciel ancien peut ne pas dialoguer avec un nouveau pont. Pour les systèmes qui exigent un pont, celui-ci doit rejoindre le même réseau. Des programmes automatiques peuvent vider vite la pile. Ajuster la fréquence selon le besoin prolonge sa durée de vie.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Erreurs fréquentes et solutions"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Un store plissé motorisé fonctionne-t-il en cas de coupure de courant ?",
-                            "answer": "<p>Les modèles à piles ne sont pas touchés par la coupure. Sur les modèles sur secteur, le store reste dans sa dernière position et refonctionne au retour du courant.</p>"
-                        },
-                        {
-                            "question": "Comment recharge-t-on un moteur à piles ?",
-                            "answer": "<p>Sur les modèles à piles rechargeables, la pile peut se recharger sans retirer le store de son emplacement. Les détails figurent dans la notice d’utilisation du moteur choisi.</p>"
-                        },
-                        {
-                            "question": "Est-il compatible avec ma maison connectée ?",
-                            "answer": "<p>La compatibilité dépend du protocole pris en charge par le moteur. Indiquez le système que vous utilisez lors de la commande : la télécommande et le moteur adaptés sont alors déterminés ensemble.</p>"
-                        },
-                        {
-                            "question": "Peut-on fabriquer un store motorisé à toutes les dimensions ?",
-                            "answer": "<p>Le mécanisme motorisé a une largeur minimale. L’assistant de commande indique, selon votre mesure, si cette option est possible.</p>"
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Si le store va dans le mauvais sens, le réglage du sens n'a pas été fait. <em>D'abord le sens, ensuite les fins de course</em> ; si l'ordre change, les fins de course s'enregistrent mal. Si le store ne descend pas jusqu'au bout ou heurte, il faut renouveler l'enregistrement des fins de course. Si l'appairage échoue, consultez la liste de compatibilité. Vous pouvez demander la version du logiciel à la ligne d'assistance. Si la pile se vide vite, un programme trop fréquent peut en être la cause. Avec une pile faible, la commande peut ne pas partir ; remplacez d'abord la pile. Ne laissez pas le store à mi-course pendant le réglage. Le tableau liste les symptômes. Aucune solution n'exige de tirer un câble ; les réglages se font à distance. Prévoir une pile de rechange est aussi utile.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Symptôme",
+                        "Cause probable",
+                        "Solution"
+                    ],
+                    "rows": [
+                        [
+                            "Le store va dans le mauvais sens",
+                            "Réglage du sens non fait",
+                            "Inversez d'abord le sens, puis réglez les fins de course"
+                        ],
+                        [
+                            "Le store ne descend pas jusqu'au bout ou heurte",
+                            "Mauvais réglage des fins de course",
+                            "Enregistrez de nouveau les fins de course"
+                        ],
+                        [
+                            "La télécommande ne s'apparie pas",
+                            "Télécommande incompatible ou logiciel ancien",
+                            "Consultez la liste de compatibilité du fabricant"
+                        ],
+                        [
+                            "La pile se vide vite",
+                            "Le programme se déclenche trop souvent",
+                            "Réduisez la fréquence du programme ou passez à un modèle rechargeable"
+                        ]
+                    ],
+                    "caption": "Symptôme, cause et solution"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sécurité des enfants et norme"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un produit motorisé est dit sans cordon, faute de cordon de manœuvre ; la norme américaine ANSI/WCMA A100.1 l'écrit expressément. Pour les stores intérieurs, la norme européenne EN 13120 couvre les produits à manœuvre manuelle comme motorisée. En Turquie, la TS EN 13120 figure en annexe du communiqué sur le contrôle de conformité de certains produits de consommation, pour les protections solaires intérieures. Les enfants ne doivent pas jouer avec la télécommande ni l'interrupteur mural ; c'est l'avertissement commun des notices. Avant tout entretien, la pile est retirée. Les petites pièces peuvent être avalées ; le compartiment de la pile doit rester fermé. Les détails figurent sur la page <a href=\"/fr/securite-des-enfants/\">sécurité des enfants</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quand faire appel à un professionnel ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un raccordement fixe de 230 volts, une ligne desservant plusieurs fenêtres ou une installation passant dans le mur relèvent d'un spécialiste. Ne tentez pas ces travaux par essai-erreur. Fixer le rail est en revanche facile ; les pages des types <a href=\"/fr/store-plisse-visse/\">vissé</a> et <a href=\"/fr/store-plisse-a-consoles/\">à consoles</a> montrent les étapes. Dans la zone de service, l'équipe de <a href=\"/fr/pose-gratuite/\">pose gratuite</a> se charge de l'installation. Dans un autre département, choisir un modèle à piles ou rechargeable supprime le besoin d'un professionnel. Ne commandez pas le store avant d'avoir décidé de l'alimentation. Transformer plus tard un produit à piles en ligne avec adaptateur peut être impossible ; demandez au vendeur. Une photo et l'emplacement facilitent le plan d'alimentation.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Puis-je poser moi-même un store plissé motorisé ?",
+                    "answer": "Les modèles à piles et rechargeables sont sans fil ; le moteur se met en service une fois le rail posé. Si un raccordement fixe de 230 volts est nécessaire, faites appel à un électricien qualifié."
+                },
+                {
+                    "question": "Peut-on rallonger le câble d'un store motorisé ?",
+                    "answer": "La rallonge électrique n'est pas recommandée. Si le câble est court, un électricien qualifié doit installer une prise près du moteur."
+                },
+                {
+                    "question": "Peut-on utiliser un store plissé motorisé dans une salle de bains ?",
+                    "answer": "Dans une pièce humide, on n'utilise qu'un produit basse tension et d'un indice de protection contre l'eau adapté. Vérifiez l'indice IP du produit et les conditions de la zone."
+                },
+                {
+                    "question": "Un store motorisé est-il considéré comme sans cordon ?",
+                    "answer": "Faute de cordon de manœuvre, il est sans cordon selon la définition de la norme. La télécommande et l'interrupteur mural doivent tout de même rester hors de portée des enfants."
                 }
             ]
         }

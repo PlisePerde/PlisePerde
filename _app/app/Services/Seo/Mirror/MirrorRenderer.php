@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Mirror;
 
+use App\Services\Routing\ContentUrl;
 use App\Services\Seo\BusinessInfo;
 use App\Services\Seo\MarkdownEscape;
+use App\Settings\GeneralSettings;
 
 /**
  * Renders one Markdown mirror template (`resources/views/mirror/*.blade.php`, AI-06) in the page's language and tidies the blank
@@ -29,6 +31,8 @@ final readonly class MirrorRenderer
                 'sections' => view('mirror.sections'),
                 default => throw new \InvalidArgumentException('Unknown mirror template '.$template),
             };
+            // A page with no parent page (the blog list, the contact page, the sitemap) has a two-step path: the home page and itself.
+            $data += ['trail' => $template === 'sections' ? '['.app(GeneralSettings::class)->brand_name.']('.app(ContentUrl::class)->absolute('', $locale).') › '.(string) ($data['title'] ?? '') : ''];
             $text = $view->with(['faq' => [], 'withContact' => true, ...$data, 'contact' => $this->business->lines($locale)])->render();
 
             // The files hold no HTML: a tag typed into a title or a setting stays literal text.

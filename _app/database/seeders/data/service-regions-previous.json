@@ -1,0 +1,473 @@
+{
+    "hizmet-bolgeleri": [
+        "802a1ddd0c0bb41ef5f46fd7e9b2283f32833930"
+    ],
+    "turkiye-plise-perde": [
+        "09be954510206a81bc769050e55b8f0bc9cab904"
+    ],
+    "adana-plise-perde": [
+        "44b1696de727615af4b3594e814835d8b6fbb0f9"
+    ],
+    "adiyaman-plise-perde": [
+        "2ee821d789fa7a6b5924d7f78dc5857fcf3da433"
+    ],
+    "afyonkarahisar-plise-perde": [
+        "8ade485ade81262a665e32de236ad312e6e0b59c"
+    ],
+    "agri-plise-perde": [
+        "447524f694cf4be67db8bf157f71665ef9191cb6"
+    ],
+    "aksaray-plise-perde": [
+        "9aefde5c06b585940fc9f77c4c99dc983cc27c32"
+    ],
+    "amasya-plise-perde": [
+        "9f048f0381e1129647ce634f9e738531825f7481"
+    ],
+    "ankara-plise-perde": [
+        "031ad9e2c2593a0859a35b0a98eb21f9451107dd"
+    ],
+    "antalya-plise-perde": [
+        "b45e8727c3ecbab8dd4f5ac07e3f02a5a6ed3cff"
+    ],
+    "ardahan-plise-perde": [
+        "365625fbff2e43ce647c331e762bb35007462cda"
+    ],
+    "artvin-plise-perde": [
+        "2ff6c82feb30df1cd0e1d6e5d986091692d6041c"
+    ],
+    "aydin-plise-perde": [
+        "7fa802773d0e51a0c73ee32a9b8c544f46b959d8"
+    ],
+    "balikesir-plise-perde": [
+        "086c0e75c0a4f7becc98e902e4674404626587b5"
+    ],
+    "bartin-plise-perde": [
+        "d8417faa3f3b815af4379e9f3b0f0e906c26b846"
+    ],
+    "batman-plise-perde": [
+        "fa4b086982726d4e3ce39a553c5ab7c34beb3c5f"
+    ],
+    "bayburt-plise-perde": [
+        "a81da9da3e0db4bbbf4560e2522e1e232c4f9579"
+    ],
+    "bilecik-plise-perde": [
+        "5c1d2f3727aabf9efd6d2950620d42c6589869eb"
+    ],
+    "bingol-plise-perde": [
+        "c9256c15cde021bff51d24655fb8ad3d3ae55f67"
+    ],
+    "bitlis-plise-perde": [
+        "139f3040621d20f61b654aaa2e8331136d9c77ca"
+    ],
+    "bolu-plise-perde": [
+        "48ad2db5497cc33167120b842600f49a00b1eaa0"
+    ],
+    "burdur-plise-perde": [
+        "61c31a3b477cd45b0481ec3cae7d6813d6a166a1"
+    ],
+    "bursa-plise-perde": [
+        "b79fbdbef66ca14b3cc750219182b08fe67993f8"
+    ],
+    "canakkale-plise-perde": [
+        "e1d5a5e7379291073716da9c86e8859f8b29ddb1"
+    ],
+    "cankiri-plise-perde": [
+        "19ebd934c98b16e67eeb368fb75a157eccf9070f"
+    ],
+    "corum-plise-perde": [
+        "3ee0d43ab67ad50442a6aca2595703ff047ab608"
+    ],
+    "denizli-plise-perde": [
+        "9e67c346886100c06d5d9f6955dfa36fa284a593"
+    ],
+    "diyarbakir-plise-perde": [
+        "793b35e57e3ebc0ab793b6acd1c5b8bcbd6f96aa"
+    ],
+    "duzce-plise-perde": [
+        "dabf02c58a13ca281d50b1ae571cabbc26b7a9b5"
+    ],
+    "edirne-plise-perde": [
+        "6c293b4dbdcb55cb87947bb3534224088c78ec3d"
+    ],
+    "elazig-plise-perde": [
+        "8707f72c4a1796a2406256c820f8f042896744ac"
+    ],
+    "erzincan-plise-perde": [
+        "1e8f7a670e49982bb78dfd657971e2dfac831167"
+    ],
+    "erzurum-plise-perde": [
+        "e84e522dd709699022bfc0e76f610565e52b29b5"
+    ],
+    "eskisehir-plise-perde": [
+        "8a0e0cb83ba48ec13d703b2326a32a68e4f1a5ef"
+    ],
+    "gaziantep-plise-perde": [
+        "b77b1ee99ed75d03d9fcdf98c5abb21c30822a2d"
+    ],
+    "giresun-plise-perde": [
+        "4b2c8892cfca0d573a74f0b9d6b786e9d53b5a83"
+    ],
+    "gumushane-plise-perde": [
+        "825c1c8c4e559acd0f313c3573c50bcc46def041"
+    ],
+    "hakkari-plise-perde": [
+        "aa356e65d170096318096b3e2d2e1ae43f46a2e8"
+    ],
+    "hatay-plise-perde": [
+        "147e3af216c4f26fe12ce7d6ada58481960f09f4"
+    ],
+    "igdir-plise-perde": [
+        "084c466463f778ffd5640ad867f0741900bff566"
+    ],
+    "isparta-plise-perde": [
+        "9c464cb745e4dc4028bf97ae5bc67cc9c58157a3"
+    ],
+    "istanbul-plise-perde": [
+        "e1e74b21992aa3747452fa222a22ef483ec327e5"
+    ],
+    "anadolu-yakasi-plise-perde": [
+        "a6d5659ca695cb119c1a126197fb7e24819b65a3"
+    ],
+    "adalar-plise-perde": [
+        "5b64e2173eb5fce0e83f9bc6617655da6d34b7f7"
+    ],
+    "atasehir-plise-perde": [
+        "a1f0595158eff98c0cb7b4c74cc531854a766684"
+    ],
+    "beykoz-plise-perde": [
+        "4e1b3cb85d7060ee8f0c06f518fc98129ac99599"
+    ],
+    "cekmekoy-plise-perde": [
+        "f5e7d80bfcf94bfb26ce4c199b7ec07f10a4c2b0"
+    ],
+    "kadikoy-plise-perde": [
+        "7f885e5786c0f7dc82e07f40dcc0bc4db580d771"
+    ],
+    "kartal-plise-perde": [
+        "49a7c548d5287de506ebaed3569d233fe227ae81"
+    ],
+    "maltepe-plise-perde": [
+        "f08d1bf144769c0eeed376d11cdf4c14a4add5e0"
+    ],
+    "pendik-plise-perde": [
+        "d256c0393a87c0ad9e41e8f83f5f514aefb5f762"
+    ],
+    "sancaktepe-plise-perde": [
+        "afe8b54e2698d80e2fab08a84c443b4f3adf6ffa"
+    ],
+    "sultanbeyli-plise-perde": [
+        "d3492308f1942e99ad903ff476b9b67f2d8da2a9"
+    ],
+    "sile-plise-perde": [
+        "bd0bbaa9b16cf2d36071f5ff1d003f8b11df9436"
+    ],
+    "tuzla-plise-perde": [
+        "b792b1035000f12caa6bc4f69fa970e2d82c2284"
+    ],
+    "umraniye-plise-perde": [
+        "213c0c10c1316e902975a6922d2df013fbab9ae0"
+    ],
+    "uskudar-plise-perde": [
+        "4cb71d98813d48bd9f6de4f0407a2df7e66df462"
+    ],
+    "avrupa-yakasi-plise-perde": [
+        "ecb19611a72290d79cec513b3dc673a4a95898da"
+    ],
+    "arnavutkoy-plise-perde": [
+        "721d92283f7558cdef11c4f0dfac699cbc31f065"
+    ],
+    "avcilar-plise-perde": [
+        "c9905b3162138323e49d07644cf844e056675a2b"
+    ],
+    "bagcilar-plise-perde": [
+        "9dc0a1ff7db573ceb03992e27b26d9860d7f7c99"
+    ],
+    "bahcelievler-plise-perde": [
+        "60ae899e2795545edee80d03c6e34607071ded99"
+    ],
+    "bakirkoy-plise-perde": [
+        "c41aafa77d6311468f04942bae891ac223bfc7da"
+    ],
+    "basaksehir-plise-perde": [
+        "b17e3abeb9b79720ef271bb0f53c440f64217873"
+    ],
+    "bayrampasa-plise-perde": [
+        "97b0e373b6d33438f9f751f7974aad8c7348684d"
+    ],
+    "besiktas-plise-perde": [
+        "09d6ca10e1eab05ea23a26e71258456d044983e2"
+    ],
+    "beylikduzu-plise-perde": [
+        "0352fa436ff83307582a09741521f612f1a58dca"
+    ],
+    "beyoglu-plise-perde": [
+        "8d0af2cdbca8c26b6f3f7a8f563e1c5389747a1e"
+    ],
+    "buyukcekmece-plise-perde": [
+        "05b6e1e8b6bc8583e77931d8a662ec370f545b3c"
+    ],
+    "catalca-plise-perde": [
+        "9e7b281d4f1c6ca3cd4ef3899ccbde1e00846e84"
+    ],
+    "esenler-plise-perde": [
+        "5c1aa723db9a409ea721fca4e51896aedc914627"
+    ],
+    "esenyurt-plise-perde": [
+        "88fef2a1928e7a996d5cfd62dbdfc75e5a1d0bc6"
+    ],
+    "eyupsultan-plise-perde": [
+        "6edb9ba95464adb329ba265628bfe3ce892ee06f"
+    ],
+    "fatih-plise-perde": [
+        "7edbbc26cf96d6d80e10803e47e98b285261c036"
+    ],
+    "gaziosmanpasa-plise-perde": [
+        "d4c696411c76e0f4d54bd7e43685d44e8568a344"
+    ],
+    "gungoren-plise-perde": [
+        "455c262cf3555993374209aa0812a306c656bbae"
+    ],
+    "kucukcekmece-plise-perde": [
+        "64e70621be16a4c390fd0ce7620232ec42d9dc9f"
+    ],
+    "kagithane-plise-perde": [
+        "e238477b818513d48d53698f81b345fe48f47d3a"
+    ],
+    "sariyer-plise-perde": [
+        "0acef56411d7ce09b33d3b02dbac55fdd027c95a"
+    ],
+    "silivri-plise-perde": [
+        "c4dadcf711b5561c9226b1ca96e5c5dca7c7f3c8"
+    ],
+    "sultangazi-plise-perde": [
+        "fe1c771d3f9025190d6c887168471b5c0f45415f"
+    ],
+    "sisli-plise-perde": [
+        "9df6cd2bcc14e41c5cfb7379703551e6982f95b3"
+    ],
+    "zeytinburnu-plise-perde": [
+        "01f6a942215d2e2b262de51f6df92513bac75caf"
+    ],
+    "izmir-plise-perde": [
+        "b39ae1a5d2ffcbb47b521665718f97c4087e6df4"
+    ],
+    "kahramanmaras-plise-perde": [
+        "774824bbf9127ada16857eec3c7754dd1a9a0330"
+    ],
+    "karabuk-plise-perde": [
+        "68f0989b4aa7fd134ee3c5de329392ed758b8d5d"
+    ],
+    "karaman-plise-perde": [
+        "94f8458ee2f1d2245d1e921a38f77c5196824a3a"
+    ],
+    "kars-plise-perde": [
+        "2792c2b5172d3c694e62a660011a63d279dd0988"
+    ],
+    "kastamonu-plise-perde": [
+        "4d3313ec71ade490000220e76ef2356f2a551f73"
+    ],
+    "kayseri-plise-perde": [
+        "8887a70971c428d9fc327008a030b237789c8fa8"
+    ],
+    "kirikkale-plise-perde": [
+        "5997815b6a883619a537ecb26a4dfaf766b619ca"
+    ],
+    "kirklareli-plise-perde": [
+        "528f4f62bbdde51851c779501a0306a39a49796b"
+    ],
+    "kirsehir-plise-perde": [
+        "c27a24718e8848f76bfd81cf1ce4643762e2d8f2"
+    ],
+    "kilis-plise-perde": [
+        "3b3857e2b2ede926d2fde491109c3e4af1c8bdfd"
+    ],
+    "kocaeli-plise-perde": [
+        "2c8e5baf91903b198bbd00fb2165dd5f274bbe07"
+    ],
+    "basiskele-plise-perde": [
+        "ca04a97e6a30bf466494486254a20aa038c2735e"
+    ],
+    "cayirova-plise-perde": [
+        "04220f54b6f9c42459fba1c3997ce7dfe541803b"
+    ],
+    "darica-plise-perde": [
+        "75ef6dc24c9a6a81b4a0f11cdf2c3da42ed8027e"
+    ],
+    "derince-plise-perde": [
+        "507388dae3bfb4043be0661a290fafa489457593"
+    ],
+    "dilovasi-plise-perde": [
+        "4ca5fd2e8982b9e8f264057afcb6fba5070d5ae9"
+    ],
+    "gebze-plise-perde": [
+        "4c338dff3ca649847f3aa2346b1d8fc5af9293fd"
+    ],
+    "golcuk-plise-perde": [
+        "6efd1a4cfd4c2c5356f31d7bc8b6855f8e4d2ff5"
+    ],
+    "izmit-plise-perde": [
+        "3060505b037f8a1bc9ea5a8e186defee87a02aa0"
+    ],
+    "kandira-plise-perde": [
+        "153d2fc9d965a7425332fc1b55005f586205fdc1"
+    ],
+    "karamursel-plise-perde": [
+        "d2a2929c88770092170782171b3e985db5c3ea2f"
+    ],
+    "kartepe-plise-perde": [
+        "309df66c69a4ddf63b7de3e0b5122c95d0673fd8"
+    ],
+    "korfez-plise-perde": [
+        "6ff70d40d504a3035abea4de3dfb6d106af39a29"
+    ],
+    "konya-plise-perde": [
+        "f39b1ac4f779ba52123cf4afc7b8c0c8c53b0645"
+    ],
+    "kutahya-plise-perde": [
+        "6961b18c0c92681a777f30a9e0dcaeda94e28515"
+    ],
+    "malatya-plise-perde": [
+        "fa0085ccd20d648fa4c47d3c3845e5d175e20985"
+    ],
+    "manisa-plise-perde": [
+        "2492dffb8c39f2dc1472646d0a1b61d7fdf6f9a1"
+    ],
+    "mardin-plise-perde": [
+        "6c7da37298d6e677ee7e3fd73124270d376d12ae"
+    ],
+    "mersin-plise-perde": [
+        "7ab82c12e27f9e827739848683c650150c1a01a9"
+    ],
+    "mugla-plise-perde": [
+        "9f4b22e4245ad6a7d52856f1deb30d6c1f379681"
+    ],
+    "mus-plise-perde": [
+        "a0b86e0b995d0c60c4f91a998b81c5727142619f"
+    ],
+    "nevsehir-plise-perde": [
+        "0c120ef50af2a1b504548c67f762f03b2066d0f4"
+    ],
+    "nigde-plise-perde": [
+        "199d3ad64f1bd16392580044a2f4845976b8fe89"
+    ],
+    "ordu-plise-perde": [
+        "47a408f98049ae8cac69dd99cf907ed1c2fadf3d"
+    ],
+    "osmaniye-plise-perde": [
+        "08f1018126fb45acb0cd98271039a01be8acd926"
+    ],
+    "rize-plise-perde": [
+        "989a14a2d31de7cf1da30e491f604da8e659269c"
+    ],
+    "sakarya-plise-perde": [
+        "4698a9d55e8c77e3f6309b64a192e88a2b06b66c"
+    ],
+    "adapazari-plise-perde": [
+        "7526fba2d1a77a90269373e53ea07b39c6049fed"
+    ],
+    "akyazi-plise-perde": [
+        "29417ffd67aba2ec1170dc670b1d3767a3571f1a"
+    ],
+    "arifiye-plise-perde": [
+        "3d555a5c9e5c224c9e0cbbfb823058f1b55abaf7"
+    ],
+    "erenler-plise-perde": [
+        "4aab988d021fa80401c28dea986582d4bf048572"
+    ],
+    "ferizli-plise-perde": [
+        "2f910ca56752261fe750836397dd1d1d80b1280f"
+    ],
+    "geyve-plise-perde": [
+        "4a97a098bb1c4f1bfafe2cd2d60425bc64db7913"
+    ],
+    "hendek-plise-perde": [
+        "a6eaee909df69180727c85a880b329645f58bb2e"
+    ],
+    "karapurcek-plise-perde": [
+        "3698a3583b5caebe8530cb8b3cee89585ac91ea8"
+    ],
+    "karasu-plise-perde": [
+        "d3c262d7a8fd2fb548898f90b2cfa0c5d85b0044"
+    ],
+    "kaynarca-plise-perde": [
+        "937c701d075d1aef562f57559e692a7974ed0bf8"
+    ],
+    "kocaali-plise-perde": [
+        "0dee2632ce9cef498506cef8d1a11d936c55a572"
+    ],
+    "pamukova-plise-perde": [
+        "78d4e084a33d3498a373c5b1817f5ed2ed9719e9"
+    ],
+    "sapanca-plise-perde": [
+        "cbcea747e83c1eb7d43b435c0e6fec85c110d5ff"
+    ],
+    "serdivan-plise-perde": [
+        "634eb456e6f51b239993ee92f6b9b643b0ed753b"
+    ],
+    "sogutlu-plise-perde": [
+        "74e864b79455f285d8950b3fee400c002d423ed2"
+    ],
+    "tarakli-plise-perde": [
+        "85557684c32b3e4d3bd18afb241b8e3257c85bc7"
+    ],
+    "samsun-plise-perde": [
+        "77e0230b45d113a295009d49a2412f140af088e7"
+    ],
+    "siirt-plise-perde": [
+        "3b1914d644787d7715699e638b011690c87ee081"
+    ],
+    "sinop-plise-perde": [
+        "886ef1df53a43ce590fdcbbf0260831a38b41ab4"
+    ],
+    "sivas-plise-perde": [
+        "d530e649b02b79cb695326dacc9e5119b73d15e5"
+    ],
+    "sanliurfa-plise-perde": [
+        "a9ac29e170ef43e4bf25b46dab2e0e618a38eb53"
+    ],
+    "sirnak-plise-perde": [
+        "0e85dedd376987df3a5bf3e30899b1cc94a9415f"
+    ],
+    "tekirdag-plise-perde": [
+        "89f282911dbe02f15d38e41df7c2f196440c5563"
+    ],
+    "tokat-plise-perde": [
+        "3bf7bf70cf62d9d362b363a5e845f38fd4c9e336"
+    ],
+    "trabzon-plise-perde": [
+        "731a611c440bf8b1d3f1de5d5c082a4362faec42"
+    ],
+    "tunceli-plise-perde": [
+        "964543fe10a2bbc5204035deb43ee7fe2f006af4"
+    ],
+    "usak-plise-perde": [
+        "9f075ae69de5111c4f58bd4f72bfca86f608b9d2"
+    ],
+    "van-plise-perde": [
+        "ac739c8b2e0757c54887020e583b47edfa16efd4"
+    ],
+    "yalova-plise-perde": [
+        "64bed6f0a2886842f5f260822116ea4a4708a9b8"
+    ],
+    "altinova-plise-perde": [
+        "4368f96b7ad2b637e23bdb1ff83fa73e8c77f999"
+    ],
+    "armutlu-plise-perde": [
+        "e215cf5fcab2166c4b45b9d490e688efff4dcb78"
+    ],
+    "cinarcik-plise-perde": [
+        "47b28622d4655be604b3f4e9d80b67753553e7e4"
+    ],
+    "ciftlikkoy-plise-perde": [
+        "fb9c2b238b9923a11adb3db4a570d93f7cbd8d1f"
+    ],
+    "termal-plise-perde": [
+        "18c597ebfb99eed4a65f825cd29f09365f20a4ac"
+    ],
+    "yozgat-plise-perde": [
+        "22d4784acaceca40119f22eec22a6ba4b25cea09"
+    ],
+    "zonguldak-plise-perde": [
+        "eec9a8a7ce76212434622840e9e62380ae0bd527"
+    ]
+}

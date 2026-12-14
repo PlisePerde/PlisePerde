@@ -4,24 +4,24 @@ declare(strict_types=1);
 
 return [
     /** Browser chrome colour; must equal the primary-600 token in resources/css/app.css (DS-07). */
-    'theme_color' => '#2563eb',
+    'theme_color' => '#83bd81',
 
     /*
     | The primary palette of both Filament panels (DS-07). Shades 50, 600 and 700 are the storefront's `@theme --color-primary-*`
     | tokens in resources/css/app.css; `ThemeColourTest` keeps the two equal.
     */
     'primary_palette' => [
-        50 => '#eff6ff',
-        100 => '#dbeafe',
-        200 => '#bfdbfe',
-        300 => '#93c5fd',
-        400 => '#60a5fa',
-        500 => '#3b82f6',
-        600 => '#2563eb',
-        700 => '#1d4ed8',
-        800 => '#1e40af',
-        900 => '#1e3a8a',
-        950 => '#172554',
+        50 => '#f6faf6',
+        100 => '#ecf5ec',
+        200 => '#dceddc',
+        300 => '#c3dfc3',
+        400 => '#a9d1a8',
+        500 => '#93c691',
+        600 => '#83bd81',
+        700 => '#6d9d6b',
+        800 => '#598158',
+        900 => '#476646',
+        950 => '#2d402c',
     ],
     'background_color' => '#ffffff',
 
@@ -45,6 +45,9 @@ return [
 
     /** The header bell: how many notifications its panel lists, when the badge stops counting, how often the count is read. */
     'notifications' => ['limit' => 10, 'badge_cap' => 99, 'poll_seconds' => 30],
+
+    /** The footer hours say "closing" or "opening" when the shop shuts or opens within this many minutes. */
+    'hours_soon_minutes' => 60,
 
     /** Default Retry-After for 429 and 503 responses when none is given (ERR-13). */
     'retry_after_seconds' => 3600,

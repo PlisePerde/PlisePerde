@@ -4,10 +4,12 @@ declare(strict_types=1);
 
 namespace App\Services\Catalog;
 
+use App\Data\Media\ResponsiveImage;
 use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Product;
 use App\Services\Routing\ContentUrl;
+use App\Services\Store\StoreMenu;
 use Illuminate\Database\Query\JoinClause;
 
 /**
@@ -26,6 +28,25 @@ final readonly class ProductCategories
         $category = $this->shown($product, $locale);
 
         return $category === null ? null : ['name' => $category['name'], 'url' => $this->urls->absolute($category['slug'], $locale)];
+    }
+
+    /**
+     * The categories next to the one the product's breadcrumb names (its parent's children, the root categories for a root one), for the
+     * menu of that breadcrumb item.
+     *
+     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     */
+    public function neighbours(Product $product, string $locale): array
+    {
+        $category = $this->shown($product, $locale);
+
+        if ($category === null) {
+            return [];
+        }
+
+        $menu = app(StoreMenu::class);
+
+        return $category['parent_id'] === null ? $menu->rootsIn($locale, 50) : $menu->childrenOf($category['parent_id'], $locale);
     }
 
     /**
@@ -51,7 +72,7 @@ final readonly class ProductCategories
     /**
      * One query: the first published category, the primary one before the others, that has a name and an address in this language.
      *
-     * @return array{name: string, slug: string}|null
+     * @return array{name: string, slug: string, id: int, parent_id: int|null}|null
      */
     private function shown(Product $product, string $locale): ?array
     {
@@ -60,8 +81,8 @@ final readonly class ProductCategories
             ->join('slugs as shown_address', static fn (JoinClause $join) => $join->on('shown_address.category_id', '=', 'categories.id')->where('shown_address.locale', $locale))
             ->where('status', PublicationStatus::Published->value)
             ->orderByPivot('is_primary', 'desc')->orderByPivot('sort_order')->orderBy('categories.id')
-            ->toBase()->where('shown_text.name', '!=', '')->first(['shown_text.name', 'shown_address.slug']);
+            ->toBase()->where('shown_text.name', '!=', '')->first(['shown_text.name', 'shown_address.slug', 'categories.id', 'categories.parent_id']);
 
-        return $row === null ? null : ['name' => (string) $row->name, 'slug' => (string) $row->slug];
+        return $row === null ? null : ['name' => (string) $row->name, 'slug' => (string) $row->slug, 'id' => (int) $row->id, 'parent_id' => $row->parent_id === null ? null : (int) $row->parent_id];
     }
 }

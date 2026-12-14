@@ -1,4 +1,4 @@
-@props(['title', 'description' => null, 'canonical' => null, 'robots' => 'index, follow', 'pageType' => 'page', 'alternates' => [], 'hideTabBar' => false, 'jsComponents' => null, 'seo' => null, 'markdownUrl' => null, 'jsonLd' => null, 'storePage' => null, 'article' => null, 'head' => null, 'keywords' => null])
+@props(['title', 'description' => null, 'canonical' => null, 'robots' => 'index, follow', 'pageType' => 'page', 'alternates' => [], 'hideTabBar' => false, 'jsComponents' => null, 'seo' => null, 'markdownUrl' => null, 'jsonLd' => null, 'storePage' => null, 'article' => null, 'head' => null, 'keywords' => null, 'feedUrl' => null])
 
 @php
     $general = app(\App\Settings\GeneralSettings::class);
@@ -55,6 +55,9 @@
     @endforeach
     @if ($markdownUrl)
         <link rel="alternate" type="text/markdown" href="{{ $markdownUrl }}">
+    @endif
+    @if ($feedUrl)
+        <link rel="alternate" type="application/rss+xml" title="{{ $title }}" href="{{ $feedUrl }}">
     @endif
     @php
         $currentTag = $storeHead->languageTag(app()->getLocale());
@@ -124,7 +127,7 @@
     $homeUrl = app(\App\Services\Routing\ContentUrl::class)->home();
     $contact = app(\App\Settings\ContactSettings::class);
     $currentPath = \App\Services\Routing\CurrentPath::get();
-    $showTabs = ! (\App\Enums\PageHeaderType::tryFrom($pageType)?->hidesTabBar() ?? false);
+    $showTabs = $pageType !== 'checkout';
     $tabs = app(\App\Services\Store\ShellTabs::class)->for($pageType, $categories, $cartCount);
     $allCategories = app(\App\Services\Store\StoreMenu::class)->categories(50);
     $activeTab = array_key_first(array_filter($tabs, static fn (array $tab): bool => $tab['active'] ?? false));
@@ -153,8 +156,10 @@
         {{ $slot }}
         {{-- Every page whose product cards offer a quick view and comparison gets both here, so no such page can miss them. --}}
         @if (array_intersect([$pageType, $storePage ?? null], config('store.compare_page_types')) !== [])
-            <livewire:store.quick-view-panel />
-            <x-store.compare-bar :url="app(\App\Services\Routing\StorePages::class)->path('compare', app()->getLocale())" />
+            <div class="contents" data-main-overlay>
+                <livewire:store.quick-view-panel />
+                <x-store.compare-bar :url="app(\App\Services\Routing\StorePages::class)->path('compare', app()->getLocale())" />
+            </div>
         @endif
     </main>
     {{-- Announces the new page after wire:navigate moved the focus (accessibility.md). --}}

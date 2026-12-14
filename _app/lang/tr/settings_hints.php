@@ -60,6 +60,10 @@ return [
     'appearance' => [
         'menu_products_enabled' => 'Ana menüde bir kategorinin üzerine gelince (veya odaklanınca) o kategorinin ürünleri, kategori sayfasındaki sırayla altında açılır. Dokunmatik ekranlarda kategori sayfası doğrudan açılır. Elle alt öğe tanımlanmış menü öğeleri kendi listesini gösterir.',
         'menu_products_limit' => 'Adet (1–12). Menüde bir kategorinin altında en çok bu kadar ürün listelenir; kalanı için “Tümünü gör” bağlantısı vardır.',
+        'google_review_count' => 'Adet. Google işletme profilindeki yorum sayısı; altbilgideki Google puan kartında görünür.',
+        'app_store_link' => 'Uygulamanın App Store sayfası (https). Doluysa altbilgide App Store rozeti görünür (uygulama yayına çıkana dek # yazılabilir); boşsa görünmez.',
+        'google_play_link' => 'Uygulamanın Google Play sayfası (https). Doluysa altbilgide Google Play rozeti görünür (uygulama yayına çıkana dek # yazılabilir); boşsa görünmez.',
+        'locale_countries' => 'Ziyaretçi bölge seçmediyse sayfa dilinin başladığı ülke (ISO kodu): fiyatlar o ülkenin bölgesinin para biriminde görünür. Ziyaretçinin kendi seçimi ve teslimat adresi bunun önüne geçer.',
         'low_stock_threshold' => 'Adet. Üretilebilecek adet bu sayıya veya altına düşünce ürün sayfasında stok durumu “Sınırlı Stok” yazar. 0 yazarsanız gösterilmez.',
         'recently_viewed_count' => 'Adet. Ziyaretçinin cihazında tutulan ve “Son Görüntülenenler” listesinde gösterilen en fazla ürün sayısı.',
         'similar_products_count' => 'Adet. Ürün sayfasında benzer ve tamamlayıcı bölümde en çok bu kadar ürün.',

@@ -3,15 +3,8 @@
 declare(strict_types=1);
 
 return [
-    'steps_label' => 'Order steps',
-    'steps' => ['cart' => 'Cart', 'checkout' => 'Checkout', 'confirmation' => 'Confirmation'],
     'measure_guide' => 'How do I measure?',
     'results_for' => 'Results for “:query”',
-    'edit_search' => 'Edit search',
-    'chip_products' => ':count product|:count products',
-    'chip_production' => ':days working days to make',
-    'chip_sample_free' => 'Free sample',
-    'chip_sample_shipping' => 'Sample: shipping cost only',
     'descriptions' => [
         'cart' => 'Take a last look at your blinds, their sizes and prices, then move on to payment when you are ready.',
         'checkout' => 'Enter your delivery and billing details and choose how to pay; your blind is then made to your size.',

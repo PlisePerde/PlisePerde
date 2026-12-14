@@ -4,7 +4,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="cart" :title="__('store.cart.title')" :description="__('page_header.descriptions.cart')" />
+    <x-store.page-header :title="__('store.cart.title')" :description="__('page_header.descriptions.cart')" />
 
     <section class="container-page section-space">
         <livewire:store.cart-page />

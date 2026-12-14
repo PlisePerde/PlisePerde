@@ -3,7 +3,7 @@
         <x-store.header />
     </x-slot:header>
 
-    <x-store.page-header type="form" :title="__('privacy_request.verified.title')" />
+    <x-store.page-header :title="__('privacy_request.verified.title')" />
 
     <section class="container-page section-space">
         @if ($state === 'ask')

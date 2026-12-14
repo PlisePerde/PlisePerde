@@ -41,6 +41,7 @@ return [
         'Ihre Bewerbung wird geprüft, und wir melden uns so bald wie möglich bei Ihnen.',
     ],
     'form_page' => 'Formularseite',
+    'dealer_form_on_page' => 'Das Bewerbungsformular steht am Ende dieser Seite; es lässt sich nur auf der Webseite ausfüllen.',
     'form_page_text' => 'Das Formular lässt sich nur auf der Webseite ausfüllen: :url',
     'other_brands' => 'Weitere Marken',
     'sitemap_note' => 'Jeder Link führt zum Markdown-Spiegel der Seite, falls es einen gibt, sonst zur Webseite.',

@@ -19,7 +19,7 @@
         <div class="store-header-frame">
             <div @class(['store-header-bar' => ! $minimal, 'flex min-h-header flex-wrap items-center gap-x-8 gap-y-2 py-2' => $minimal])>
                 <x-store.link :href="$homeUrl" class="store-header-brand tap type-page-title flex min-w-0 items-center gap-2 break-words">
-                    <x-store.brand-mark />
+                    <x-store.brand-mark class="h-12 max-w-56" />
                 </x-store.link>
                 @if ($minimal)
                     {{-- Checkout: a plain bar, no menu to leave the form by accident (accessibility.md landmarks). --}}

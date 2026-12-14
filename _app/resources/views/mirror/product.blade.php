@@ -12,6 +12,9 @@
 
 @endif
 - {!! __('mirror.url') !!}: {!! $canonical !!}
+@if (($trail ?? '') !== '')
+- {!! __('store.breadcrumb') !!}: {!! $trail !!}
+@endif
 @if ($category !== null)
 - {!! __('mirror_rich.category') !!}: [{!! $category['name'] !!}]({!! $category['url'] !!})
 @endif

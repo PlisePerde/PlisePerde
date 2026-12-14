@@ -1,0 +1,546 @@
+{
+    "attic": {
+        "tr": [
+            "b918976d32e7b409ba344c42d2ec3f12af6c2074"
+        ],
+        "en": [
+            "173fbfad29165eaeccd3a7b95d24f5fd5f1fd4cb"
+        ],
+        "de": [
+            "865d7a3d4bcbd9a0b92cc5cf4026a12c320e3478"
+        ],
+        "fr": [
+            "1615546474c4456a0c074309528b3d8caffda146"
+        ],
+        "nl": [
+            "2862934b60e373d2739b0814f9cb7c34181a22c3"
+        ]
+    },
+    "bathroom-and-wc": {
+        "tr": [
+            "7802338e37266f323311b42bdbb37daa0b3040c7"
+        ],
+        "en": [
+            "50c156a6d72c231a968aefb42b20f71a9bd97e64"
+        ],
+        "de": [
+            "332687a52fd4e96bf873948300fd48c59811d7e5"
+        ],
+        "fr": [
+            "27df493a295c219717993e140b0a69ff8091ab80"
+        ],
+        "nl": [
+            "47c9392333f352c423c22fb6f4cc4585fe4d99db"
+        ]
+    },
+    "bedroom": {
+        "tr": [
+            "43042d5b74cfa50b559c2754cd75cf182e2c1776"
+        ],
+        "en": [
+            "992f24978fa48b93783af6f86c5664d1032034c0"
+        ],
+        "de": [
+            "e086f1aec0c56a17a0c755ccf93520e44c37acc4"
+        ],
+        "fr": [
+            "9c1296206e118fe2d34b5d92a674d9ff57ec26fd"
+        ],
+        "nl": [
+            "6d3b8aee386dbe9bf3f419e0d087a7897d647b05"
+        ]
+    },
+    "boat-and-yacht": {
+        "tr": [
+            "b602ac51a572ae55ca44ca02c33eebffc2403cc1"
+        ],
+        "en": [
+            "6002d60a52dfdbc32b8ed21f6e57ec555481b016"
+        ],
+        "de": [
+            "fc847d1e02a6ff9d93e24ef64ec3d51742347c9d"
+        ],
+        "fr": [
+            "b2cecaa3cdba2ee0dd1b5836f8e7a27859ca3ac2"
+        ],
+        "nl": [
+            "799f449740fb9982ddd57fc906953a1f7057e15f"
+        ]
+    },
+    "cafe-and-restaurant": {
+        "tr": [
+            "f599d98b5c2f21a8b4d70ffacb2e38611411f817"
+        ],
+        "en": [
+            "2c9c6406dcd5ef297c5a7d17b4b8fddadb804a77"
+        ],
+        "de": [
+            "c426d25fb8a5132c32359af13c39b8b1df877684"
+        ],
+        "fr": [
+            "1d0dd78fc27d395ec02a11a35d690e5cca137102"
+        ],
+        "nl": [
+            "13159dc06b12cd607fea62b1933d1bd521070bea"
+        ]
+    },
+    "caravan": {
+        "tr": [
+            "192a97f27bcd4936ed523f6332facfe8db937bef"
+        ],
+        "en": [
+            "7175cbdf83ba01513e60db122eb1c247f9144b8f"
+        ],
+        "de": [
+            "b921a88177cf0c1182af219d2efe395952daee27"
+        ],
+        "fr": [
+            "a281655941e513039426a58a587dba32654c5064"
+        ],
+        "nl": [
+            "a7aeda66d9fed3136bb96349c55d73786037a5e2"
+        ]
+    },
+    "clinic": {
+        "tr": [
+            "596ee7a24808f12e225d6409fdc46cd54d26924f"
+        ],
+        "en": [
+            "42e54666cedf399ce85322f6e12dd53c93b94e49"
+        ],
+        "de": [
+            "9c2920a8d0e2556e82be3d1a68d0bdf083958795"
+        ],
+        "fr": [
+            "52ace7d05b4c9eed1d8c1a968c485029a8dd584a"
+        ],
+        "nl": [
+            "1015b59032a966b4381ad192b27420559515bde1"
+        ]
+    },
+    "conservatory": {
+        "tr": [
+            "51407c4227b2848febca129e3f0f70aed855d0ed"
+        ],
+        "en": [
+            "b7c1c06b42493aa08d0c414dc7155596cb43766e"
+        ],
+        "de": [
+            "0e405cf2eed8dde6da3494c1f2adee129e558d71"
+        ],
+        "fr": [
+            "2788a66e1cfaed58e69bfe19579d212e02dcc301"
+        ],
+        "nl": [
+            "4ab55ff70d0cd02d0661565b9b610ba737f8bdd0"
+        ]
+    },
+    "entryway": {
+        "tr": [
+            "03d0c26b7e2110573d0ae11bd13aefb21078f22c"
+        ],
+        "en": [
+            "e8896706af0f81c38e163f2978edac457c10d867"
+        ],
+        "de": [
+            "79e5eb5b5679ed98be03330991c1d2193f344e23"
+        ],
+        "fr": [
+            "67614e04d85758276f678cda56c38ec395c88136"
+        ],
+        "nl": [
+            "bbdeb5ef07691f05760e52a9b388196d95733725"
+        ]
+    },
+    "glazed-balcony": {
+        "tr": [
+            "22fdb82179652c2cb97c1bafd92b555652d6dee7"
+        ],
+        "en": [
+            "ebf21eacc1797c6e327e759506ef6f28a2215568"
+        ],
+        "de": [
+            "bf1b58f32c4b00ddfe4439ff90f49b5c5fcdc5c2"
+        ],
+        "fr": [
+            "bd958f70a50dc56751076145423f580b1e85109c"
+        ],
+        "nl": [
+            "f17fdb0fc5943d566c972d583dc1d08f6e79d071"
+        ]
+    },
+    "gym": {
+        "tr": [
+            "46c0172b375a40285df2e78e04a3c921e9080532"
+        ],
+        "en": [
+            "2e1315f202a868b4611aa6930d38988faee85be8"
+        ],
+        "de": [
+            "4e57341c7aa898995bc8ed282b49723ed17dc095"
+        ],
+        "fr": [
+            "fe9d430da9d15187b6eecda2a84f13d2b62039d2"
+        ],
+        "nl": [
+            "464731aef08cd91495e5ab1dc47a2402b69dec10"
+        ]
+    },
+    "hospital": {
+        "tr": [
+            "5c9cbe80abf60123b17f001d6eb0abbbad2a0881"
+        ],
+        "en": [
+            "5038a1b4a9b1426dae87c6009eeac62013d7f577"
+        ],
+        "de": [
+            "fef0cb99ab449502f0706443d090fba2ef97ae1a"
+        ],
+        "fr": [
+            "9a5fbbc3ee735353409e5b441960ad6b4dd2bb68"
+        ],
+        "nl": [
+            "8905a6b42f406a1bdec8e5377b04e17b05f0f5e7"
+        ]
+    },
+    "hotel": {
+        "tr": [
+            "5c22e4b59addbaec92f685a945198e947fec6de6"
+        ],
+        "en": [
+            "ac3b48ebc9cf0c2d8097107925b1d8df93776349"
+        ],
+        "de": [
+            "b0d74e43486f21a062c6da939b5e22e0fe20a8b0"
+        ],
+        "fr": [
+            "ef91900b6c27c3dd8037ea1860e1be2f03b83cc1"
+        ],
+        "nl": [
+            "9bfda6d0057b711f77e09559c7b78daac8a1b268"
+        ]
+    },
+    "hub": {
+        "tr": [
+            "b5c4c8b914c5f882e90cc716a51272a0c35b6714"
+        ],
+        "en": [
+            "97a8bb51d1e9e5f2dcc76debf0cf2f1828a85d90"
+        ],
+        "de": [
+            "2762ec9d4eb582c1db370a1c31e72128fd516297"
+        ],
+        "fr": [
+            "2bae8709c38b8b5af02bc10fac52ffe3dc00f211"
+        ],
+        "nl": [
+            "84382810108ea950d289c191fa12a6673d51b594"
+        ]
+    },
+    "kids-room": {
+        "tr": [
+            "745ee5967c3e78ff1814ee48fa6dee20b5db176d"
+        ],
+        "en": [
+            "8a65714d3be4e44777704b349f3abee0cff992c6"
+        ],
+        "de": [
+            "f7087c2dee90045517f3f32cf5032336dfbedfa0"
+        ],
+        "fr": [
+            "9acd4b9e663e48ba130970adf1e64d1431d597de"
+        ],
+        "nl": [
+            "31125ae93bb60a09d75c75677289c5d8efd49c5f"
+        ]
+    },
+    "kindergarten": {
+        "tr": [
+            "c21497f6911e9e4059569ab994f7c437c7f85597"
+        ],
+        "en": [
+            "30a08457dee452d693ccc51d7e997a9d8a27eb50"
+        ],
+        "de": [
+            "312a5b758c63c0a63dbeb54c045e02c5d2075b61"
+        ],
+        "fr": [
+            "02d23c65844b4a489f9778809f0ddb24554a5a79"
+        ],
+        "nl": [
+            "3b8c2e1a0d13513cd34268c22c5412b01b9ee45b"
+        ]
+    },
+    "kitchen": {
+        "tr": [
+            "d6b37edcadb921940275469937aeacbcaf81c96a"
+        ],
+        "en": [
+            "7299d987252cfd2ac2a5ad3a364fad1bffc3d311"
+        ],
+        "de": [
+            "5b35878f4b19f18b165cffb88e8c2a3baa5b53cb"
+        ],
+        "fr": [
+            "27fcc930f3b07dfc826f9a600c990c5ad5a71310"
+        ],
+        "nl": [
+            "74dca8232a7feeed4db42d6ea7c4684bb087f2a0"
+        ]
+    },
+    "laboratory": {
+        "tr": [
+            "e33ef703e2e976f3e53d370bdc3d155e323867e0"
+        ],
+        "en": [
+            "a8fb4b35c50bf9bbe7f4589b26a9fdaf93cc8491"
+        ],
+        "de": [
+            "d7dfabf0fd712383565f1ef930d831e38634250a"
+        ],
+        "fr": [
+            "dcb98fae86d08721236bba57e973bfe6edd41e7b"
+        ],
+        "nl": [
+            "08464c362f5306da04710a8555caaea9a78d6022"
+        ]
+    },
+    "living-room": {
+        "tr": [
+            "0a217ab975e65ae95a0b5286b2402c294ef0a9ec"
+        ],
+        "en": [
+            "6cff56d493452438a0e72462ec3207e4b6cb7a40"
+        ],
+        "de": [
+            "2a1ade88762be94898f11d75cea96d4c7afe107f"
+        ],
+        "fr": [
+            "4e52d55656d365e52bfade6381a287476dbb780c"
+        ],
+        "nl": [
+            "1d09e30784fb3c9bf475e0e313d9c46d990d7c41"
+        ]
+    },
+    "office": {
+        "tr": [
+            "3248470b6e5d911526a09b24d3d77bb848574540"
+        ],
+        "en": [
+            "35a137b825b50d3bb422a7d6e7b9b76bd6cf09fc"
+        ],
+        "de": [
+            "8c48aeff7af9ddebd802465ca9bed17dab7d1849"
+        ],
+        "fr": [
+            "c42c0b4733e4a779f7830ef0a30a9bbf3cade668"
+        ],
+        "nl": [
+            "ce9e324b846b73e8206a1b1f8f5a637db2597aae"
+        ]
+    },
+    "prefab-house": {
+        "tr": [
+            "03af6a93e1af68e716221f060b0aa0b1bbb0cfec"
+        ],
+        "en": [
+            "5c8d927891c3272dab7263e1385df66401eebe9e"
+        ],
+        "de": [
+            "fb6dca14cdc2b6be0d5f3c9308332f3a8205420d"
+        ],
+        "fr": [
+            "be1fe68be0a72883593071939f28d572a5d35afe"
+        ],
+        "nl": [
+            "2f9ecac2da3201fafdfe09d1699e7b4298fe7904"
+        ]
+    },
+    "ship": {
+        "tr": [
+            "624d6ebe9722c829c6d8e474bcc0f091d2ef9af7"
+        ],
+        "en": [
+            "b2fc77eabf776f9b6fe42e429141e62f32c277bd"
+        ],
+        "de": [
+            "31bfa09de146a7938e079a0b1d7888674b639524"
+        ],
+        "fr": [
+            "8d6c84234cc2ab450c13f89a32211c1078b5ed31"
+        ],
+        "nl": [
+            "9246b4048453cbb878318cd0a7b0715bd926a8ff"
+        ]
+    },
+    "shop": {
+        "tr": [
+            "ec17d44ef19dbc7323fa74a2c65f59f7bb3cdab0"
+        ],
+        "en": [
+            "e758249a3a8d0cae9b58c385ae4b880fc86bcc0d"
+        ],
+        "de": [
+            "de0c393346e2d644dda4fdba8ba1567b74e9b988"
+        ],
+        "fr": [
+            "a67a8d5e5e54ec9adaba23dd350360678b281688"
+        ],
+        "nl": [
+            "51ae90f7869785b9e456882d88d5a6ec07f8bc68"
+        ]
+    },
+    "skylight": {
+        "tr": [
+            "5376250ef32cf69e096d98ed813a853a566b9017"
+        ],
+        "en": [
+            "0b45a9df6e0db05da14a94a9cba5868bb229dd67"
+        ],
+        "de": [
+            "2f183ced7827fc2a430d7e0527e8fceb43b2d26d"
+        ],
+        "fr": [
+            "308337ec9b61dc199f2387760dd0fd509d817fc3"
+        ],
+        "nl": [
+            "a716a51cc78f63e5e9375e83fe18df0fe2662ec5"
+        ]
+    },
+    "sloped-window": {
+        "tr": [
+            "b183fa7d30a0b2a3639aa0f242bb7957132979af"
+        ],
+        "en": [
+            "85781fe728e443e3654095d26cb4ee3a07d61bec"
+        ],
+        "de": [
+            "c111c0ddc27af42fd2d687cf51dd5b8967d26c2b"
+        ],
+        "fr": [
+            "79d2a8a122fec6b2e17dc11cdbce0bcb8801b9a1"
+        ],
+        "nl": [
+            "171006bfd0f12c2ba2e0ea783e065579765a9392"
+        ]
+    },
+    "study-room": {
+        "tr": [
+            "74d61e23e44ae580ad420c518793ebe738605dee"
+        ],
+        "en": [
+            "49fa8fda741f798c604d580cdc0918627226f426"
+        ],
+        "de": [
+            "8ccb4a14c71e93f68a7a3d9c311836cd66ec4e8c"
+        ],
+        "fr": [
+            "f8697d8ca08e3f7b57c1425565f710c58c6f04a5"
+        ],
+        "nl": [
+            "fb7de03a46eaf184be43c0cead02c15454ccc0b7"
+        ]
+    },
+    "teen-room": {
+        "tr": [
+            "ef83e9a573cd743c0da9414015cbeb8968c596b8"
+        ],
+        "en": [
+            "019cfb919bee9dbe84c7da7dd6985df8227c5909"
+        ],
+        "de": [
+            "556515f1dd017478f1a717c4b6e4266af8c6676f"
+        ],
+        "fr": [
+            "75f32cce10cca1a787adcb503dbf440ff25da6d4"
+        ],
+        "nl": [
+            "cdc4820d32e37c89e55106a9d405b52941b50e74"
+        ]
+    },
+    "thermal-insulated": {
+        "tr": [
+            "33265b53abac7c1454b4783768294a749374652b"
+        ],
+        "en": [
+            "f5270370883eead2b6141d6f00943347050b2e69"
+        ],
+        "de": [
+            "f89822c2a4a96c0e9614ecbdf3d996f87875ed3c"
+        ],
+        "fr": [
+            "962d7643936a426fe2fb23e5c35333d0f0d7c200"
+        ],
+        "nl": [
+            "4010f5881c17968004b87c9889134b5037123e36"
+        ]
+    },
+    "tiny-house": {
+        "tr": [
+            "551b204f0e4b681b641b2ea0d7c8f74277e211ad"
+        ],
+        "en": [
+            "ea92cf9ae6a25e3769a4a78e3c13801e84d0d1b6"
+        ],
+        "de": [
+            "f74e8c28a713b513c9f322a302a235222f837dce"
+        ],
+        "fr": [
+            "4c160e7664c31aff1e3378708d3df33083c7c098"
+        ],
+        "nl": [
+            "e793e6a29d90c887d5e160ea989a20f19435cd4b"
+        ]
+    },
+    "triangle-trapezoid-window": {
+        "tr": [
+            "21dc8877e9fbec0ab1f1549033e4daa8c8d2b85c"
+        ],
+        "en": [
+            "e37c12b3d2f575bbd914d9c8e72a0de7257c33c8"
+        ],
+        "de": [
+            "85bba13a42378df174c2568c6b0fc1f3eb94edb7"
+        ],
+        "fr": [
+            "5311e561c8d3cb65d044cd4fe1a53f853de4ce32"
+        ],
+        "nl": [
+            "b8a66bfd786e5da6ec90da3c9d9df45a0362ffe7"
+        ]
+    },
+    "veranda": {
+        "tr": [
+            "543c8f630fc692833d7f80213c3e2b8821138db1"
+        ],
+        "en": [
+            "b3fb7ccb3fb3a012616bde75ea27c0e00d43576e"
+        ],
+        "de": [
+            "1f3f9f39fa39f8b74abbae31c65ad72e537a35d5"
+        ],
+        "fr": [
+            "2cb203f9941afe42839ac4682e7e8e79c853f3d4"
+        ],
+        "nl": [
+            "8ecd0b71bfdf1553d810d72203476b4085384fa5"
+        ]
+    },
+    "villa": {
+        "tr": [
+            "f8f7eaa6f3089c7cfad079d08b77c2dbb3563c50"
+        ],
+        "en": [
+            "1ec2a384b4b2333c1e2316e7b2048b28aa27313a"
+        ],
+        "de": [
+            "83516f2aff9958bd6b383a040b80864a7d799e32"
+        ],
+        "fr": [
+            "4e986436f240beaefe9ae2f567e543ab303423c3"
+        ],
+        "nl": [
+            "c0c905edb75798654283b31e5e8adc918e4d3374"
+        ]
+    }
+}

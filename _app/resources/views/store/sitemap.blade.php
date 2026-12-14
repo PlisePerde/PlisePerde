@@ -3,7 +3,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header type="content" :title="$title" :description="__('layout.sitemap.intro')" :breadcrumbs="$breadcrumbs" :schema="false" />
+    <x-store.page-header :title="$title" :description="__('layout.sitemap.intro')" :breadcrumbs="$breadcrumbs" :schema="false" />
 
     <x-store.sitemap-list :sections="$sections" class="container-page section-space" />
 

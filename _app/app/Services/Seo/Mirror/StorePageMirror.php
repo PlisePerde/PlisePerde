@@ -14,7 +14,7 @@ use App\Settings\ContactSettings;
 
 /**
  * The Markdown mirrors of the fixed storefront pages that are made of settings and a form: the contact page, the measurement and
- * appointment request and the dealer application. Every line is a setting or the page's own text in the mirror's language (AI-01);
+ * appointment request. Every line is a setting or the page's own text in the mirror's language (AI-01);
  * the forms themselves can only be filled on the web page, so the mirror says what they ask and where they are.
  */
 final readonly class StorePageMirror
@@ -104,43 +104,16 @@ final readonly class StorePageMirror
         });
     }
 
-    public function dealer(string $locale, string $canonical, string $pageUrl): string
-    {
-        return $this->renderer->inLocale($locale, function () use ($locale, $canonical, $pageUrl): string {
-            $optional = ' ('.(string) __('mirror_pages.optional').')';
-
-            return $this->renderer->render('sections', $locale, [
-                'title' => (string) __('store.dealer.title'),
-                'summary' => (string) __('store.dealer.intro'),
-                'canonical' => $canonical,
-                'facts' => [],
-                'sections' => SectionList::of([
-                    [(string) __('mirror_pages.asked_info'), null, [
-                        (string) __('store.form.company'),
-                        (string) __('store.form.contact'),
-                        (string) __('store.checkout.email'),
-                        (string) __('store.checkout.phone'),
-                        (string) __('store.dealer.tax_number').$optional,
-                        (string) __('store.dealer.city').$optional,
-                        (string) __('store.dealer.message').$optional,
-                    ]],
-                    [(string) __('mirror_pages.dealer_process'), null, array_map(strval(...), (array) __('mirror_pages.dealer_steps'))],
-                    [(string) __('mirror_pages.form_page'), (string) __('mirror_pages.form_page_text', ['url' => $pageUrl]), []],
-                ]),
-                'withContact' => true,
-            ]);
-        });
-    }
-
     /**
      * A public page without personal data that crawlers must not index (the cart, the search, the sign-in …): what it is for and what
      * a visitor can do there, never anything of the visitor's own.
      *
      * @param  list<array{string, string}>  $related  label and address of the pages it links
+     * @param  list<array{0: string|null, 1: string|null, 2: list<string>}>  $content  sections the page itself shows, placed before its actions
      */
-    public function utility(string $id, string $locale, string $canonical, array $related): string
+    public function utility(string $id, string $locale, string $canonical, array $related, array $content = []): string
     {
-        return $this->renderer->inLocale($locale, function () use ($id, $locale, $canonical, $related): string {
+        return $this->renderer->inLocale($locale, function () use ($id, $locale, $canonical, $related, $content): string {
             $lines = array_map(strval(...), (array) __('mirror_utility.'.$id.'.lines'));
             $purpose = array_shift($lines);
 
@@ -150,6 +123,7 @@ final readonly class StorePageMirror
                 'canonical' => $canonical,
                 'facts' => [],
                 'sections' => SectionList::of([
+                    ...$content,
                     [(string) __('mirror_pages.utility_actions'), null, $lines],
                     [(string) __('mirror_pages.utility_related'), null, array_map(static fn (array $link): string => '['.$link[0].']('.$link[1].')', $related)],
                     [null, (string) __('mirror_pages.utility_note'), []],

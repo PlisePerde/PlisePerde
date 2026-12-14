@@ -5,570 +5,590 @@
   "tr": {
    "title": "Kafe ve Restoran Plise Perde",
    "slug": "kafe-ve-restoran-plise-perde",
-   "summary": "Pencere kenarı en değerli masadır ama güneş geldiğinde en rahatsız noktadır. Plise perde ışığı kademeli ayarlar.",
-   "meta_title": "Kafe ve Restoran Plise Perde | Işık ve Ambiyans",
-   "meta_description": "Kafe ve Restoran Plise Perde: kafe ve restoranlarda masa parlamasını kesen, akşam ambiyansını koruyan ve kolay silinen ölçüye özel plise perde seçimi.",
+   "summary": "Pencere kenarı en çok istenen masadır, güneş geldiğinde de en rahatsız eden yerdir. Katlı örtü yalnız güneşli bölümü örtüp salonu aydınlık bırakır.",
+   "meta_title": "Kafe ve Restoran Plise Perde: Masa ve Salon",
+   "meta_description": "Kafe ve Restoran Plise Perde: pencere kenarı masalarını güneşten koruyan, akşam atmosferini bozmayan, ölçüye üretilen katlı örtü. Işık sınıfı rehberi.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Kafe ve Restoranda Plise Perde Neden Uygun?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Öğle güneşi pencere kenarındaki masaları kullanılmaz hâle getirebilir; akşam ise sıcak bir iç mekân görünümü beklenir. Bütün cam kapatılırsa salon loşlaşır, açık bırakılırsa misafir rahatsız olur.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde cam hizasında <strong>kademeli</strong> çalışır; yalnız güneşli bölümü indirerek salonu aydınlık tutarsınız. Alt bölümü kapalı bırakıp üstten ışık alan model sokaktan bakışı keserken salon atmosferini korur.</p>"
+     "text": "<p>Kafe ve Restoran Plise Perde, pencere kenarındaki masayı koruyan, akşam atmosferini bozmayan, ölçüye üretilen katlı örtüdür. Cam kenarı en çok istenen oturma noktasıdır; güneş geldiğinde de en rahatsız eden yerdir. Öğle ışığı tabağa, bardağa, yüzlere vurur. Camın tümünü kapatmak içeriyi loşlaştırır. Açık bırakmak ise misafiri bunaltır. Üstelik sorun, masaların en dolu olduğu saatte büyür. Çözüm bütün camı tek hamlede kapatmak değildir. <strong>Kademeli çalışan katlar</strong> iki uç arasında üçüncü bir yol açar: yalnız güneşli kısmı örtmek.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kafe ve Restoran İçin Hangi Kumaş ve Model?"
+     "text": "Kahvaltıdan Kapanışa Işığın Seyri"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cephenin yönü günün ritmini belirler, o yüzden önce hangi saatte nereye güneş vurduğuna bakılır. Doğuya bakan cephede kahvaltı sırasında parlama olur; batıda öğleden sonra yemekleri etkiler. Aynı salon, gün boyu birkaç farklı düzen yaşar. Yarı saydam kumaş salonu ferah hissettirir, yarı karartma masa üstündeki kamaşmayı alır. Alt yarısı ayrı inen modeller de bulunur. <em>Alttaki bölüm kapalıyken</em> sokaktan bakışlar kesilir, üst şerit içeri aydınlık taşır. Bar arkasındaki ya da kasaya bakan camda denge başka kurulur. Orada ekran ve etiketlerin okunması öne çıkar.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Pencere durumu",
+      "Seçilecek ışık ve açılış",
+      "Dikkat noktası"
+     ],
+     "rows": [
+      [
+       "Güneş alan masa kenarı",
+       "Yarı karartma; yalnız güneşli kısım kapalı",
+       "Güneşin gün içinde yer değiştirmesi"
+      ],
+      [
+       "Sokağa bakan alçak cam",
+       "Alt yarısı bağımsız inen model",
+       "Üst şerit açıkken içeri giren ışık"
+      ],
+      [
+       "Mutfak ve servis geçişi",
+       "Tam karartma",
+       "Kenar hattında kalan ışık"
+      ],
+      [
+       "Bar ve kasa arkası",
+       "Tül; kasa ekranı için yarı karartma",
+       "Ekran ve etiketlerde parlama"
+      ]
+     ],
+     "caption": "Kafe ve restoranda pencere durumuna göre seçim"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Masa Kenarı ve Parlama"
+     "level": 2,
+     "text": "Mutfağa Açılan Cam"
     },
     {
      "type": "paragraph",
-     "text": "<p>Gün ışığı ya da screen kumaş güneşi süzerken dışarıyı görünür bırakır. Güneşin doğrudan geldiği saatlerde yarı karartma kumaş masayı daha rahat hâle getirir.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Aynı camın bir bölümünde güneş, diğerinde gölge olabilir. Kanat bazlı kullanımda her bölüm ayrı yönetilir; salonun tümünü loşlaştırmak gerekmez.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Mutfak ve Servis Alanı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Mutfak, depo ya da servis koridoruna bakan camlarda tam karartma kumaş görüntüyü saklar. Yağ ve buhar yoğun olduğundan düz yüzeyli, nemli bezle silinebilen kumaşı tercih edin.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Kasa ya da depo kapısı pencereden görünüyorsa bu camlarda perdeyi gün boyu kapalı tutabilirsiniz.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Akşam Atmosferi"
+     "text": "<p>Mutfak kapısı masalardan seçiliyorsa atmosfer bozulur. Servis geçişine bakan yüzeyde tam karartma o manzarayı saklar. Ocağın yanındaki yüzey sıcak ve nemli havaya açıktır; genel bir fiziksel gerçek budur. Perde buradan uzak planlanır, bazen yalnız oturma tarafındaki camlara takılır. <em>Hangi cama hangi örtünün gideceği</em> mekân planına bakılarak seçilir. Kapı açıldığı an görünen kısım ayrıca düşünülür. Orada tek bir kısmın kapalı tutulması yeterli olabilir. Böylece kapı açıldığında mutfak kalabalığı gözlere çarpmaz. Geri kalan alan gün boyu aydınlık kalır.</p>"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Akşam alt bölümü kapatıp iç aydınlatmayı öne çıkarabilirsiniz",
-      "Kablosuz mekanizmada sarkan kordon yoktur",
-      "Motorlu seçenek geniş salonda birden fazla camı tek kumandayla yönetir"
+      "Kahvaltı: doğu cephesinde yarı karartma, alt parça açık.",
+      "Öğle servisi: güneşli masa kenarında kısmi kapanış.",
+      "Akşam: alt bölümü kapatıp iç aydınlatmayı öne çıkarmak.",
+      "Kapanış sonrası: servis geçişi camında tam karartma."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kafe ve Restoran Camları İçin Ölçü ve Montaj"
+     "text": "Servis Sırasında Perde"
     },
     {
      "type": "paragraph",
-     "text": "<p>Kafe camlarının önü çoğunlukla masa ve sandalyeyle çevrilidir. Ölçü alırken mobilyaların pencereye ne kadar yaklaştığını not edin.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Masaların yerini değiştirmeniz gerekmez. Perde cam hizasında durduğu için oturma düzenine yer açmak zorunda kalmazsınız.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Salon camları genellikle geniştir; her kanada ayrı perde takılır. Delmeden cam kanadına montaj, kiralık işletmede çerçeveye iz bırakmaz. Teras ve kış bahçesi bağlantılı camlarda kanat ölçüsünü ayrı alın. Çok şubeli işletmeler için toplu sipariş ve kurumsal teklifi satış ekibimizden alabilirsiniz.</p>"
+     "text": "<p>Garson perdeyle uzun uzun uğraşamaz; hareket tek dokunuşla bitmelidir. <u>Kordonsuz yapıda</u> tek dokunuş yeter: el alt uca değer, perde yer değiştirir. Motor seçeneği de bulunabilir; geniş mekânlarda yüksekteki camlara ulaşmayı kolaylaştırır. Sunulan seçenekleri ürün sayfası listeler. Masalar arasında koşan minikler düşünülünce kordonlu modelin boğulma riski akla gelir. Kordonsuz yapı bu açıdan öne çıkar. Sarkan bir ucun kalmaması, salonun çizgisini de sadeleştirir. <strong>Yoğun saatlerde</strong> bu basitlik personelin zamanını korur. Yeni gelen çalışan, ilk gün aynı dokunuşu uygular; ayrı bir eğitim gerekmez.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sık Sorulan Sorular"
+     "text": "Camınızı Tartın"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Öğle güneşinde masa parlamasını keser mi?",
-       "answer": "<p>Gün ışığı, screen ya da yarı karartma kumaş parlamayı belirgin biçimde azaltır. Yalnız güneş gelen bölümü indirmeniz yeterlidir.</p>"
-      },
-      {
-       "question": "Günlük yoğun kullanımda temizlik kolay mı?",
-       "answer": "<p>Düz yüzeyli ve nemli bezle silinebilen kumaşlar günlük bakımı kolaylaştırır. Sipariş sırasında kumaşın bu özelliğini kontrol edin.</p>"
-      },
-      {
-       "question": "Mutfağa bakan camda ne kullanılır?",
-       "answer": "<p>Tam karartma ya da yarı karartma kumaş görüntüyü saklar. Yağlı ortam için silinebilen kumaş seçin.</p>"
-      },
-      {
-       "question": "Teras ve kış bahçesi camlarına da takılır mı?",
-       "answer": "<p>Cam kanadına takılabildiği sürece evet. Cam türüne göre ölçü rehberimizden yararlanabilirsiniz.</p>"
-      },
-      {
-       "question": "Birden fazla şube için tek tip perde yapılır mı?",
-       "answer": "<p>Evet. Toplu sipariş ve kurumsal teklif için satış ekibimizle iletişime geçebilirsiniz.</p>"
-      }
+      "Pencereniz öğle servisinde doğrudan güneş alan masaların yanında mı? Evetse yarı karartma yalnız o kısımda kullanılır.",
+      "Yoldan geçenlerin bakışına açık bir cephede mi duruyorsunuz? Öyleyse üst ve alt bölümü ayrı açılan model uygulanır.",
+      "Cam mutfağa ya da servis geçişine mi bakıyor? Öyleyse koyu sınıf içerideki hareketi gizler.",
+      "Akşam dışarıya iç mekânı gösteriyor mu? Öyleyse alttaki bölüm kapalı, üstteki açık düzen denenir."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Rengin masa örtüsüyle, duvarla, ahşapla nasıl durduğunu görmek için <a href=\"/kumas-numuneleri/\">kumaş numuneleri</a> alınır. Numuneye akşam lambalarının altında da bakmak gerekir; renk aydınlatmaya göre değişir. Pencere yüksekliği genişliğinden fazlaysa <a href=\"/yatay-plise-perde/\">yatay sistem</a> doğaldır. Teras kapısı gibi yana açılan geniş yüzeylerde <a href=\"/dikey-plise-perde/\">dikey sistem</a> geçişi serbest tutar. Misafir ağırlayan benzer bir düzen <a href=\"/otel-plise-perde/\">otel</a> sayfasında, sokağa dönük sergi alanı <a href=\"/magaza-plise-perde/\">mağaza</a> sayfasında işlenir. Çok camlı bir cephe de tek camlı bir kafe de aynı titizlikle değerlendirilir. Numune, akşam lambası ve gün ışığı altında denenir.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Kafe camında parlama için hangi ışık sınıfı seçilir?",
+     "answer": "Güneşin doğrudan geldiği masa kenarında yarı karartma kamaşmayı alır. Aydınlığın korunması gereken camda tül ya da gün ışığı geçiren kumaş düşünülür. Yalnız güneşli parça kapatılabilir."
+    },
+    {
+     "question": "Sokaktan bakışları kesip salonu aydınlık tutmak mümkün mü?",
+     "answer": "Alt yarısı bağımsız inen modelde alttaki parça kapalı, üstteki şerit açık bırakılır. Bu açılış bazı modellerde bulunur; ürün sayfası kontrol edilmelidir."
+    },
+    {
+     "question": "Mutfağa bakan camda hangi sınıf uygundur?",
+     "answer": "Görüntüyü saklamak için tam karartma düşünülür; kenarlarda ışık kalabilir. Ocak yakınındaki yüzey sıcak ve nemli havaya açıktır, bu yüzden perde o noktadan uzak planlanır."
+    },
+    {
+     "question": "Yoğun serviste perde nasıl kullanılır?",
+     "answer": "Kordonsuz yapıda perde alt uca dokunularak oynatılır. Yüksek camlar için motor seçeneği bulunabilir. Sunulan mekanizma ürüne göre değişir; küçük çocukların geldiği salonlarda kordonsuz seçenek sorulur."
     }
    ]
   },
   "en": {
    "title": "Pleated Blind for Cafe and Restaurant",
    "slug": "pleated-blind-for-cafe-and-restaurant",
-   "summary": "The window seat is the best table, but it is also the most uncomfortable spot when the sun comes in. A pleated blind adjusts light in steps.",
-   "meta_title": "Pleated Blind for Cafe and Restaurant | Light, Ambiance",
-   "meta_description": "Pleated Blind for Cafe and Restaurant: made-to-measure blinds for cafes and restaurants that cut glare on the tables and keep the evening ambiance.",
+   "summary": "The window seat is the most requested table and the one the sun bothers most. A pleated blind can cover only the sunny section and leave the dining room bright.",
+   "meta_title": "Pleated Blind for Cafe and Restaurant: Tables",
+   "meta_description": "Pleated Blind for Cafe and Restaurant: a made-to-measure blind that shields window tables from sun without spoiling the evening mood. Light class guide.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Why Are Pleated Blinds a Good Fit for a Cafe or Restaurant?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Midday sun can make the tables by the window unusable, while in the evening a warm interior look is expected. If the whole window is covered, the dining room turns dim, and if it is left open, guests are uncomfortable.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>A pleated blind works <strong>in steps</strong> at window level, so you can lower just the sunny section and keep the room bright. With a model that keeps the lower part closed and lets light in from the top, you block views from the street while keeping the atmosphere of the room.</p>"
+     "text": "<p>A Pleated Blind for Cafe and Restaurant is a made-to-measure blind that protects the window table without spoiling the evening atmosphere. The seat by the glass is the most requested spot, and the one the sun bothers most. Midday light hits plates, glasses and faces. Closing the whole window makes the room dim. Leaving it open overwhelms the guest. The problem also peaks at the hour when the tables are fullest. The answer is not to cover the whole window in one move. <strong>Sections that work in stages</strong> open a third way between the two extremes: covering only the sunny part.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Fabric and Model for a Cafe or Restaurant?"
+     "text": "The Course of Light From Breakfast to Closing"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The direction of the facade sets the rhythm of the day, so first look at what hour the sun hits where. On an east-facing facade there is glare at breakfast; in the west it affects afternoon meals. The same dining room goes through several arrangements over the day. A semi-sheer fabric makes the room feel airy, and room-darkening takes the glare off the tabletop. There are also models whose lower half lowers separately. <em>With the lower section closed</em>, looks from the street are cut off, while the top strip carries light inside. Behind the bar or on a window facing the register, the balance is set differently. There, readability of screens and labels comes first.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Window situation",
+      "Light class and operation to choose",
+      "Point to watch"
+     ],
+     "rows": [
+      [
+       "Table edge that gets sun",
+       "Room-darkening; only the sunny part closed",
+       "The sun moving through the day"
+      ],
+      [
+       "Low window facing the street",
+       "Model whose lower half lowers independently",
+       "The light entering while the top strip is open"
+      ],
+      [
+       "Kitchen and service passage",
+       "Blackout",
+       "Light left along the edge line"
+      ],
+      [
+       "Behind the bar and register",
+       "Sheer; room-darkening for the register screen",
+       "Glare on screens and labels"
+      ]
+     ],
+     "caption": "Choosing by window situation in a cafe or restaurant"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Window Tables and Glare"
+     "level": 2,
+     "text": "The Window That Opens Onto the Kitchen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Light-filtering or screen fabric filters the sun while keeping the outside visible. During the hours when the sun comes in directly, room-darkening fabric makes the table more comfortable.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>One part of the same window may be in the sun and another in shade. With sash-by-sash use, each section is managed separately, so you do not have to dim the whole room.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Kitchen and Service Area"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>On windows facing the kitchen, storeroom or service corridor, blackout fabric hides the view. Because grease and steam are heavy there, choose a smooth fabric that can be wiped with a damp cloth.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>If the cash register or the storeroom door is visible through the window, you can keep the blind closed all day on those windows.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Evening Atmosphere"
+     "text": "<p>If the kitchen door can be seen from the tables, the atmosphere suffers. On a surface facing the service passage, blackout hides that view. A surface next to the stove is exposed to hot, humid air; that is a general physical fact. The blind is planned away from there, and sometimes fitted only to the windows on the seating side. <em>Which window gets which covering</em> is chosen by looking at the floor plan. The part that shows the moment a door opens is considered separately. Keeping just one section closed there may be enough. That way, when the door opens, the bustle of the kitchen does not catch the eye. The rest of the space stays bright all day.</p>"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "In the evening you can close the lower section and let the interior lighting stand out",
-      "The cordless mechanism has no hanging cord",
-      "The motorized option controls several windows in a large dining room with a single remote"
+      "Breakfast: room-darkening on the east facade, lower part open.",
+      "Lunch service: partial closing at the sunny table edge.",
+      "Evening: closing the lower section to bring the interior lighting forward.",
+      "After closing: blackout on the service passage window."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Measuring and Installing for Cafe and Restaurant Windows"
+     "text": "The Blind During Service"
     },
     {
      "type": "paragraph",
-     "text": "<p>The area in front of cafe windows is usually crowded with tables and chairs. When measuring, note how close the furniture comes to the window.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>You do not need to move the tables. Because the blind sits at window level, you do not have to make room for it in the seating layout.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Dining room windows are usually wide, so a separate blind is fitted to each sash. No-drill mounting on the sash leaves no marks on the frame in a leased business. For windows connected to a terrace or winter garden, measure the sash separately. For multi-location businesses, you can get a bulk order and a corporate quote from our sales team.</p>"
+     "text": "<p>A server cannot fuss with a blind for long; the movement has to end with one touch. <u>A cordless build</u> needs a single touch: the hand meets the bottom end and the blind moves. A motor option may also be available; in large venues it makes high windows easier to reach. The product page lists the options offered. With little ones running between the tables, the strangulation risk of a corded model comes to mind. A cordless build stands out in this respect. With no hanging end, the line of the dining room is also simpler. <strong>In busy hours</strong> this simplicity protects staff time. A new employee applies the same touch on the first day; no separate training is needed.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Frequently Asked Questions"
+     "text": "Weigh Up Your Window"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Does it cut table glare in the midday sun?",
-       "answer": "<p>Light-filtering, screen or room-darkening fabric reduces glare noticeably. You only need to lower the section that gets the sun.</p>"
-      },
-      {
-       "question": "Is cleaning easy with heavy daily use?",
-       "answer": "<p>Smooth fabrics that wipe clean with a damp cloth make daily upkeep easier. Check that the fabric has this feature when you order.</p>"
-      },
-      {
-       "question": "What should I use on a window facing the kitchen?",
-       "answer": "<p>Blackout or room-darkening fabric hides the view. For a greasy environment, choose wipeable fabric.</p>"
-      },
-      {
-       "question": "Can it also be fitted to terrace and winter garden windows?",
-       "answer": "<p>Yes, as long as it can be mounted on the window sash. You can use our measuring guide for each glass type.</p>"
-      },
-      {
-       "question": "Can the same blind be made for several locations?",
-       "answer": "<p>Yes. For bulk orders and a corporate quote, you can contact our sales team.</p>"
-      }
+      "Is your window next to tables that get direct sun at lunch service? If yes, room-darkening is used only on that section.",
+      "Is your facade open to the gaze of people passing by? If so, a model whose top and bottom sections open separately is used.",
+      "Does the window face the kitchen or the service passage? If so, a dark class hides the movement inside.",
+      "Does the evening show the interior to the outside? If so, try the arrangement with the lower section closed and the upper open."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>To see how the color sits with the tablecloth, the wall and the wood, take <a href=\"/kumas-numuneleri/\">fabric samples</a>. Look at the sample under the evening lamps as well; color changes with the lighting. If the window is taller than it is wide, a <a href=\"/yatay-plise-perde/\">horizontal system</a> is natural. On wide surfaces that open sideways, such as a terrace door, a <a href=\"/dikey-plise-perde/\">vertical system</a> leaves the passage free. A similar setup that hosts guests is covered on the <a href=\"/otel-plise-perde/\">hotel</a> page, and a street-facing display area on the <a href=\"/magaza-plise-perde/\">shop</a> page. A facade with many windows and a cafe with a single window are assessed with the same care. Try the sample under the evening lamp and in daylight.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Which light class should you choose against glare in a cafe window?",
+     "answer": "At a table edge where the sun comes in directly, room-darkening takes the glare off. For a window where brightness must be kept, consider a sheer or a fabric that lets daylight through. Only the sunny part can be closed."
+    },
+    {
+     "question": "Is it possible to cut looks from the street and keep the dining room bright?",
+     "answer": "On a model whose lower half lowers independently, the lower part is left closed and the upper strip open. This opening is available on some models; the product page should be checked."
+    },
+    {
+     "question": "Which class suits a window facing the kitchen?",
+     "answer": "Blackout is considered to hide the view; light may remain at the edges. A surface near the stove is exposed to hot, humid air, so the blind is planned away from that point."
+    },
+    {
+     "question": "How is the blind used during busy service?",
+     "answer": "On a cordless build the blind is moved by touching the bottom end. A motor option may be available for high windows. The mechanism offered varies by product; for dining rooms where small children come, ask about the cordless option."
     }
    ]
   },
   "de": {
    "title": "Plissee für Café und Restaurant",
    "slug": "plissee-fuer-cafe-und-restaurant",
-   "summary": "Der Fensterplatz ist der beste Tisch, aber bei Sonne der unangenehmste. Ein Plissee reguliert das Licht stufenweise.",
-   "meta_title": "Plissee für Café und Restaurant | Licht, Ambiente",
-   "meta_description": "Plissee für Café und Restaurant: Plissee nach Maß für Cafés und Restaurants: nimmt die Blendung an den Tischen und bewahrt die Atmosphäre am Abend.",
+   "summary": "Der Platz am Fenster ist der begehrteste Tisch und bei Sonne der störendste. Ein Faltbehang deckt nur den sonnigen Abschnitt ab und lässt den Saal hell.",
+   "meta_title": "Plissee für Café und Restaurant: Tisch & Saal",
+   "meta_description": "Plissee für Café und Restaurant: Der Faltbehang nach Maß schützt Fensterplätze vor Sonne und stört die Abendstimmung nicht. Mit Lichtklassen-Ratgeber.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Warum ist ein Plissee im Café und Restaurant geeignet?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Die Mittagssonne kann die Tische am Fenster unbrauchbar machen, am Abend wird dagegen ein warmer, einladender Innenraum erwartet. Wird das ganze Fenster verhängt, wirkt der Raum düster; bleibt es offen, fühlen sich die Gäste gestört.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee arbeitet in Fensterhöhe <strong>stufenweise</strong>; indem Sie nur den sonnigen Abschnitt herunterlassen, bleibt der Gastraum hell. Das Modell, bei dem der untere Teil geschlossen bleibt und oben Licht hereinkommt, hält Blicke von der Straße ab und bewahrt zugleich die Atmosphäre im Raum.</p>"
+     "text": "<p>Ein Plissee für Café und Restaurant ist ein nach Maß gefertigter Faltbehang, der den Fensterplatz schützt und die Abendstimmung nicht stört. Der Platz am Glas ist der begehrteste Sitzplatz, bei einfallender Sonne aber auch der störendste. Das Mittagslicht trifft Teller, Gläser und Gesichter. Das ganze Fenster zu schließen, macht den Raum düster. Es offen zu lassen, überfordert die Gäste. Dazu wächst das Problem in der Zeit, in der die Tische am vollsten sind. Die Lösung ist nicht, das gesamte Fenster auf einmal zu schließen. <strong>Stufenweise arbeitende Lagen</strong> eröffnen zwischen den beiden Extremen einen dritten Weg: nur den sonnigen Teil abzudecken.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches Gewebe und welches Modell für Café und Restaurant?"
+     "text": "Der Lichtverlauf vom Frühstück bis zum Feierabend"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Ausrichtung der Fassade bestimmt den Rhythmus des Tages; zuerst sieht man also, zu welcher Stunde die Sonne wohin fällt. Bei einer Fassade nach Osten blendet es beim Frühstück, nach Westen betrifft es die Mahlzeiten am Nachmittag. Derselbe Saal erlebt über den Tag mehrere verschiedene Anordnungen. Halbtransparenter Stoff lässt den Saal luftig wirken, abdunkelnder Stoff nimmt die Blendung auf dem Tisch. Es gibt auch Modelle, deren untere Hälfte getrennt herabfährt. <em>Bei geschlossenem unterem Teil</em> sind die Blicke von der Straße abgeschnitten, der obere Streifen trägt Helligkeit herein. Beim Fenster hinter der Bar oder zur Kasse hin stellt sich das Gleichgewicht anders ein. Dort stehen die Lesbarkeit von Bildschirm und Etiketten im Vordergrund.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Fensterlage",
+      "Licht und Öffnung",
+      "Worauf Sie achten sollten"
+     ],
+     "rows": [
+      [
+       "Tisch am sonnigen Fenster",
+       "Abdunkelnd; nur der sonnige Teil geschlossen",
+       "Die Sonne wandert im Tagesverlauf"
+      ],
+      [
+       "Niedriges Fenster zur Straße",
+       "Modell, dessen untere Hälfte unabhängig herabfährt",
+       "Licht, das bei geöffnetem oberen Streifen hereinkommt"
+      ],
+      [
+       "Küche und Servicedurchgang",
+       "Verdunkelnd",
+       "Licht, das am Rand bleibt"
+      ],
+      [
+       "Hinter Bar und Kasse",
+       "Transparent; abdunkelnd für den Kassenbildschirm",
+       "Blendung auf Bildschirm und Etiketten"
+      ]
+     ],
+     "caption": "Auswahl im Café und Restaurant je nach Fensterlage"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Tischkante und Blendung"
+     "level": 2,
+     "text": "Das Fenster zur Küche"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Tageslicht- oder Screen-Gewebe filtert die Sonne und lässt den Blick nach draußen frei. In den Stunden mit direkter Sonne macht ein Gewebe mit Verdunkelung (Dimout) den Tisch angenehmer.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>An demselben Fenster kann in einem Abschnitt Sonne und im anderen Schatten sein. Bei flügelweiser Nutzung wird jeder Abschnitt einzeln gesteuert; der gesamte Raum muss nicht abgedunkelt werden.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Küche und Servicebereich"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>An Fenstern zur Küche, zum Lager oder zum Servicegang verbirgt ein Blackout-Gewebe den Einblick. Da dort viel Fett und Dampf anfallen, wählen Sie ein Gewebe mit glatter Oberfläche, das sich feucht abwischen lässt.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Wenn Kasse oder Lagertür vom Fenster aus zu sehen sind, können Sie das Plissee an diesen Fenstern den ganzen Tag geschlossen halten.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Abendatmosphäre"
+     "text": "<p>Sieht man von den Tischen aus die Küchentür, leidet die Atmosphäre. An der Fläche zum Servicedurchgang verbirgt Verdunkelung diesen Anblick. Die Fläche neben dem Herd ist heißer und feuchter Luft ausgesetzt; das ist eine allgemeine physikalische Tatsache. Das Plissee wird deshalb weit davon entfernt geplant, manchmal nur an den Fenstern auf der Sitzseite. <em>Welches Fenster welchen Behang bekommt</em>, entscheidet man anhand des Raumplans. Der Teil, der beim Öffnen der Tür sichtbar wird, wird gesondert bedacht. Dort kann es genügen, nur einen Abschnitt geschlossen zu halten. So fällt das Küchengewühl beim Öffnen der Tür nicht ins Auge. Der Rest der Fläche bleibt den ganzen Tag hell.</p>"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Am Abend können Sie den unteren Teil schließen und die Innenbeleuchtung in den Vordergrund rücken",
-      "Beim kabellosen System gibt es keine herabhängende Kordel",
-      "Bei der motorisierten Variante werden in einem großen Gastraum mehrere Fenster mit einer Fernbedienung gesteuert"
+      "Frühstück: an der Ostfassade abdunkelnd, unterer Teil offen.",
+      "Mittagsservice: teilweises Schließen am sonnigen Tischrand.",
+      "Abend: den unteren Teil schließen und die Innenbeleuchtung zur Geltung bringen.",
+      "Nach Feierabend: Verdunkelung am Fenster zum Servicedurchgang."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Aufmaß und Montage für Café- und Restaurantfenster"
+     "text": "Der Vorhang im Service"
     },
     {
      "type": "paragraph",
-     "text": "<p>Vor den Fenstern von Cafés stehen meist Tische und Stühle. Notieren Sie beim Aufmaß, wie nah die Möbel ans Fenster heranreichen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sie müssen die Tische nicht umstellen. Da das Plissee in Fensterhöhe hängt, müssen Sie für die Sitzordnung keinen Platz freimachen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Gastraumfenster sind meist breit; für jeden Flügel wird ein eigenes Plissee angebracht. Die Montage am Fensterflügel ohne Bohren hinterlässt in gemieteten Räumen keine Spuren am Rahmen. Bei Fenstern zur Terrasse oder zum Wintergarten messen Sie die Flügelmaße gesondert. Für Betriebe mit mehreren Filialen erhalten Sie Sammelbestellungen und Firmenangebote von unserem Vertriebsteam.</p>"
+     "text": "<p>Servicekräfte können sich nicht lange mit einem Plissee aufhalten; die Bewegung muss mit einer Berührung erledigt sein. <u>Bei der Ausführung ohne Kordel</u> genügt ein Griff: Die Hand berührt die Unterschiene, das Plissee verschiebt sich. Es kann auch eine Motoroption geben; in weiträumigen Lokalen erleichtert sie den Zugang zu hohen Fenstern. Welche Optionen angeboten werden, listet die Produktseite auf. Denkt man an die Kleinen, die zwischen den Tischen rennen, kommt beim Modell mit Kordel das Strangulationsrisiko in den Sinn. Die Ausführung ohne Kordel ist in dieser Hinsicht im Vorteil. Dass kein Ende herabhängt, macht auch die Linie des Saals ruhiger. <strong>In Stoßzeiten</strong> schont diese Einfachheit die Zeit des Personals. Neue Mitarbeitende wenden am ersten Tag denselben Griff an; eine eigene Einweisung ist nicht nötig.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Häufige Fragen"
+     "text": "Prüfen Sie Ihr Fenster"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Nimmt es bei Mittagssonne die Blendung am Tisch?",
-       "answer": "<p>Ein Tageslicht-, Screen- oder Dimout-Gewebe verringert die Blendung deutlich. Es genügt, nur den Abschnitt herunterzulassen, in den die Sonne fällt.</p>"
-      },
-      {
-       "question": "Ist die Reinigung bei starker täglicher Nutzung einfach?",
-       "answer": "<p>Gewebe mit glatter Oberfläche, die sich feucht abwischen lassen, erleichtern die tägliche Pflege. Prüfen Sie diese Eigenschaft bei der Bestellung.</p>"
-      },
-      {
-       "question": "Was eignet sich für ein Fenster zur Küche?",
-       "answer": "<p>Ein Blackout- oder Dimout-Gewebe verbirgt den Einblick. Für fettige Umgebung wählen Sie ein abwischbares Gewebe.</p>"
-      },
-      {
-       "question": "Lässt es sich auch an Fenstern zur Terrasse und zum Wintergarten anbringen?",
-       "answer": "<p>Ja, solange es am Fensterflügel befestigt werden kann. Je nach Glasart hilft Ihnen unsere Anleitung zum Aufmaß weiter.</p>"
-      },
-      {
-       "question": "Wird für mehrere Filialen ein einheitliches Plissee gefertigt?",
-       "answer": "<p>Ja. Für Sammelbestellungen und Firmenangebote wenden Sie sich bitte an unser Vertriebsteam.</p>"
-      }
+      "Steht Ihr Fenster neben Tischen, die beim Mittagsservice direkte Sonne bekommen? Dann wird abdunkelnder Stoff nur in diesem Abschnitt eingesetzt.",
+      "Liegt Ihre Fassade im Blickfeld der Passanten? Dann kommt das Modell mit getrennt öffnender oberer und unterer Hälfte zum Einsatz.",
+      "Blickt das Fenster auf die Küche oder den Servicedurchgang? Dann verbirgt die dunkle Klasse die Bewegung im Inneren.",
+      "Zeigt das Fenster abends den Innenraum nach außen? Dann probiert man die Anordnung mit geschlossenem unteren und offenem oberen Teil."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wie die Farbe zu Tischdecke, Wand und Holz steht, sehen Sie an den <a href=\"/de/stoffmuster/\">Stoffmustern</a>. Das Muster sollte man auch unter den Abendlampen ansehen; die Farbe verändert sich mit der Beleuchtung. Ist das Fenster höher als breit, ist das <a href=\"/de/horizontales-plissee/\">horizontale System</a> naheliegend. Bei breiten, seitlich zu öffnenden Flächen wie einer Terrassentür hält das <a href=\"/de/vertikales-plissee/\">vertikale System</a> den Durchgang frei. Eine ähnliche Anordnung für Gäste behandelt die Seite <a href=\"/de/plissee-fuer-hotel/\">Hotel</a>, den zur Straße gerichteten Schaubereich die Seite <a href=\"/de/plissee-fuer-geschaeft/\">Geschäft</a>. Eine Fassade mit vielen Fenstern wird mit derselben Sorgfalt betrachtet wie ein Café mit nur einem. Das Muster wird unter Abendlampen und Tageslicht ausprobiert.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Welche Lichtklasse eignet sich gegen Blendung am Caféfenster?",
+     "answer": "Am Tischrand mit direkter Sonne nimmt ein abdunkelnder Stoff die Blendung. Am Fenster, an dem die Helligkeit erhalten bleiben soll, kommt ein transparenter oder tageslichtdurchlässiger Stoff in Frage. Man kann nur den sonnigen Abschnitt schließen."
+    },
+    {
+     "question": "Kann man Blicke von der Straße abhalten und den Saal hell lassen?",
+     "answer": "Beim Modell, dessen untere Hälfte unabhängig herabfährt, bleibt der untere Teil geschlossen und der obere Streifen offen. Diese Öffnung gibt es bei manchen Modellen; die Produktseite sollte geprüft werden."
+    },
+    {
+     "question": "Welche Klasse eignet sich für ein Fenster zur Küche?",
+     "answer": "Um den Anblick zu verbergen, kommt Verdunkelung in Frage; an den Rändern kann Licht bleiben. Die Fläche neben dem Herd ist heißer und feuchter Luft ausgesetzt, deshalb wird das Plissee weit davon entfernt geplant."
+    },
+    {
+     "question": "Wie bedient man das Plissee im vollen Service?",
+     "answer": "Bei der Ausführung ohne Kordel wird das Plissee durch Berühren der Unterschiene bewegt. Für hohe Fenster kann es eine Motoroption geben. Welcher Mechanismus angeboten wird, hängt vom Produkt ab; für Säle, in die kleine Kinder kommen, fragen Sie nach der Ausführung ohne Kordel."
     }
    ]
   },
   "fr": {
    "title": "Store plissé pour café et restaurant",
    "slug": "store-plisse-pour-cafe-et-restaurant",
-   "summary": "La table près de la vitre est la plus prisée, mais aussi la plus gênée par le soleil. Le store plissé règle la lumière par paliers.",
-   "meta_title": "Store plissé pour café et restaurant | Lumière",
-   "meta_description": "Store plissé pour café et restaurant : store sur mesure pour cafés et restaurants : il coupe l’éblouissement sur les tables et préserve l’ambiance du soir.",
+   "summary": "La table près de la fenêtre est la plus demandée et la plus gênante quand le soleil arrive. Le store plissé ne couvre que la partie ensoleillée et laisse la salle lumineuse.",
+   "meta_title": "Store plissé pour café et restaurant | Tables, salle",
+   "meta_description": "Store plissé pour café et restaurant : sur mesure, il protège du soleil les tables près des vitres sans gâcher l’ambiance du soir. Guide des classes.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Pourquoi le store plissé convient-il aux cafés et restaurants ?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>Le soleil de midi peut rendre inutilisables les tables près des vitres, alors que le soir on attend une atmosphère chaleureuse. Si toute la vitre est fermée, la salle devient sombre. Si elle reste ouverte, le client est gêné.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé fonctionne <strong>par paliers</strong> au niveau de la vitre : en baissant seulement la partie ensoleillée, vous gardez la salle claire. Le modèle dont la partie basse reste fermée et qui laisse entrer la lumière par le haut coupe les regards de la rue tout en préservant l’atmosphère de la salle.</p>"
+     "text": "<p>Le store plissé pour café et restaurant est un store sur mesure qui protège la table près de la fenêtre sans gâcher l’ambiance du soir. Le côté vitré est la place la plus demandée ; c’est aussi la plus gênante quand le soleil arrive. La lumière de midi frappe les assiettes, les verres, les visages. Fermer toute la vitre rend la salle sombre. La laisser ouverte accable les clients. En plus, le problème grandit à l’heure où les tables sont le plus remplies. La solution n’est pas de tout fermer d’un geste. <strong>Les plis réglables par étapes</strong> ouvrent une troisième voie entre les deux extrêmes : ne couvrir que la partie ensoleillée.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Quel tissu et quel modèle pour un café ou un restaurant ?"
+     "text": "Le trajet de la lumière, du petit-déjeuner à la fermeture"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>L’orientation de la façade règle le rythme de la journée ; on regarde donc d’abord à quelle heure le soleil frappe et où. Sur une façade orientée à l’est, l’éblouissement survient au petit-déjeuner ; à l’ouest, il touche les repas de l’après-midi. Une même salle connaît, au fil de la journée, plusieurs dispositions différentes. Un tissu translucide donne à la salle une impression d’aération, un tamisant retire l’éblouissement au-dessus de la table. Il existe aussi des modèles dont la moitié basse descend séparément. <em>Quand la partie basse est fermée</em>, les regards de la rue sont coupés, et la bande du haut apporte de la clarté. Pour une vitre derrière le bar ou face à la caisse, l’équilibre est autre : la lecture de l’écran et des étiquettes passe au premier plan.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Situation de la fenêtre",
+      "Lumière et ouverture à choisir",
+      "Point d’attention"
+     ],
+     "rows": [
+      [
+       "Bord de table au soleil",
+       "Tamisant ; seule la partie ensoleillée fermée",
+       "Le déplacement du soleil dans la journée"
+      ],
+      [
+       "Vitre basse sur la rue",
+       "Modèle dont la moitié basse descend séparément",
+       "La lumière qui entre quand la bande du haut est ouverte"
+      ],
+      [
+       "Passage cuisine et service",
+       "Occultant",
+       "La lumière restant sur la ligne des bords"
+      ],
+      [
+       "Derrière le bar et la caisse",
+       "Transparent ; tamisant pour l’écran de caisse",
+       "Éblouissement sur l’écran et les étiquettes"
+      ]
+     ],
+     "caption": "Choix selon la situation de la fenêtre dans un café ou un restaurant"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Bord de table et éblouissement"
+     "level": 2,
+     "text": "La vitre qui s’ouvre sur la cuisine"
     },
     {
      "type": "paragraph",
-     "text": "<p>Un tissu tamisant ou screen filtre le soleil tout en laissant voir l’extérieur. Aux heures de soleil direct, un tissu semi-occultant rend la table plus confortable.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sur une même vitre, une partie peut être au soleil et l’autre à l’ombre. Avec une commande par vantail, chaque section se gère séparément : inutile d’assombrir toute la salle.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Cuisine et zone de service"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Sur les vitres donnant sur la cuisine, la réserve ou le couloir de service, un tissu blackout cache la vue. Comme la graisse et la vapeur sont intenses, préférez un tissu lisse, lavable à l’éponge humide.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Si la caisse ou la porte de la réserve est visible depuis la fenêtre, vous pouvez garder le store fermé toute la journée sur ces vitres.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ambiance du soir"
+     "text": "<p>Si l’on distingue la porte de la cuisine depuis les tables, l’ambiance en souffre. Sur la surface qui donne sur le passage du service, un occultant cache cette vue. La surface près des fourneaux est exposée à un air chaud et humide ; c’est un fait physique général. Le store y est prévu loin de cet endroit, parfois posé seulement sur les vitres côté salle. <em>Quel store va sur quelle vitre</em> se décide d’après le plan du lieu. La partie visible à l’instant où la porte s’ouvre se pense à part. Il peut suffire d’y garder une seule section fermée. Ainsi, quand la porte s’ouvre, l’agitation de la cuisine ne saute pas aux yeux. Le reste de l’espace reste lumineux toute la journée.</p>"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "Le soir, vous pouvez fermer la partie basse pour mettre en valeur l’éclairage intérieur",
-      "Le mécanisme sans fil n’a aucun cordon pendant",
-      "L’option motorisée commande plusieurs vitres d’une grande salle avec une seule télécommande"
+      "Petit-déjeuner : tamisant sur la façade est, partie basse ouverte.",
+      "Service de midi : fermeture partielle au bord de la table ensoleillée.",
+      "Soir : fermer la partie basse et mettre l’éclairage intérieur en avant.",
+      "Après la fermeture : occultant sur la vitre du passage de service."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Mesure et pose pour les vitres de cafés et de restaurants"
+     "text": "Le store pendant le service"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le devant des vitres de café est le plus souvent entouré de tables et de chaises. Lors de la prise de mesures, notez à quelle distance les meubles se trouvent de la fenêtre.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Vous n’avez pas à déplacer les tables. Comme le store reste au niveau de la vitre, vous n’avez pas à libérer de place dans la disposition des places assises.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Les vitres des salles sont généralement larges : un store distinct se pose sur chaque vantail. La pose sans perçage sur l’ouvrant ne laisse aucune trace sur le cadre d’un local loué. Pour les vitres reliées à une terrasse ou à une véranda, relevez séparément les dimensions de l’ouvrant. Pour les établissements à plusieurs sites, vous pouvez obtenir une commande groupée et une offre professionnelle auprès de notre équipe commerciale.</p>"
+     "text": "<p>Le serveur ne peut pas s’attarder sur le store ; le geste doit tenir en une seule touche. <u>Avec le dispositif sans cordon</u>, un seul toucher suffit : la main touche la barre du bas, le store se déplace. Une option motorisée peut exister ; dans les grandes salles, elle facilite l’accès aux vitres hautes. La page du produit liste les options proposées. Quand on pense aux petits qui courent entre les tables, le risque d’étranglement du modèle à cordon vient à l’esprit. Le dispositif sans cordon se distingue sur ce point. Ne plus avoir de bout qui pend simplifie aussi la ligne de la salle. <strong>Aux heures de pointe</strong>, cette simplicité préserve le temps du personnel. Le nouvel employé applique le même geste dès le premier jour ; aucune formation à part n’est nécessaire.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Questions fréquentes"
+     "text": "Évaluez votre vitre"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Coupe-t-il l’éblouissement des tables au soleil de midi ?",
-       "answer": "<p>Un tissu tamisant, screen ou semi-occultant réduit nettement l’éblouissement. Il suffit de baisser la seule partie qui reçoit le soleil.</p>"
-      },
-      {
-       "question": "Le nettoyage est-il facile en usage quotidien intensif ?",
-       "answer": "<p>Les tissus lisses, lavables à l’éponge humide, facilitent l’entretien quotidien. Vérifiez cette caractéristique du tissu lors de la commande.</p>"
-      },
-      {
-       "question": "Que choisir pour une vitre donnant sur la cuisine ?",
-       "answer": "<p>Un tissu blackout ou semi-occultant cache la vue. Pour un lieu gras, choisissez un tissu lavable.</p>"
-      },
-      {
-       "question": "Peut-on aussi en poser sur les vitres de terrasse et de véranda ?",
-       "answer": "<p>Oui, tant qu’il peut se fixer sur l’ouvrant. Notre guide de mesure vous aide selon le type de vitre.</p>"
-      },
-      {
-       "question": "Fait-on des stores identiques pour plusieurs sites ?",
-       "answer": "<p>Oui. Pour une commande groupée et une offre professionnelle, contactez notre équipe commerciale.</p>"
-      }
+      "Votre fenêtre est-elle à côté de tables qui reçoivent directement le soleil au service de midi ? Si oui, le tamisant s’utilise sur cette seule partie.",
+      "Êtes-vous sur une façade exposée au regard des passants ? Alors on applique le modèle dont les parties haute et basse s’ouvrent séparément.",
+      "La vitre donne-t-elle sur la cuisine ou sur le passage de service ? Alors la classe sombre cache les mouvements à l’intérieur.",
+      "Le soir, la vitre montre-t-elle l’intérieur à l’extérieur ? Alors on essaie la disposition partie basse fermée, partie haute ouverte."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pour voir comment la couleur se tient avec la nappe, le mur et le bois, on prend des <a href=\"/fr/echantillons-de-tissu/\">échantillons de tissu</a>. Il faut aussi regarder l’échantillon sous les lampes du soir ; la couleur change avec l’éclairage. Si la fenêtre est plus haute que large, le <a href=\"/fr/store-plisse-horizontal/\">système horizontal</a> est naturel. Sur les grandes surfaces qui s’ouvrent sur le côté, comme une porte de terrasse, le <a href=\"/fr/store-plisse-vertical/\">système vertical</a> laisse le passage libre. Une disposition semblable qui accueille des clients est traitée à la page <a href=\"/fr/store-plisse-pour-hotel/\">hôtel</a> ; la vitrine donnant sur la rue, à la page <a href=\"/fr/store-plisse-pour-magasin/\">magasin</a>. Une façade à nombreuses vitres comme un café à vitre unique se jugent avec la même rigueur. L’échantillon s’essaie sous la lampe du soir et à la lumière du jour.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Quelle classe de lumière choisir contre l’éblouissement sur la vitre d’un café ?",
+     "answer": "Sur le bord de table qui reçoit directement le soleil, un tamisant retire l’éblouissement. Pour une vitre qui doit rester lumineuse, on envisage un tissu transparent ou qui laisse passer la lumière du jour. On peut ne fermer que la partie ensoleillée."
+    },
+    {
+     "question": "Peut-on couper les regards de la rue tout en gardant la salle lumineuse ?",
+     "answer": "Avec le modèle dont la moitié basse descend séparément, la partie du bas reste fermée et la bande du haut ouverte. Cette ouverture existe sur certains modèles ; il faut vérifier la page du produit."
+    },
+    {
+     "question": "Quelle classe convient sur une vitre donnant sur la cuisine ?",
+     "answer": "Pour cacher la vue, on envisage l’occultant ; de la lumière peut rester sur les bords. La surface près des fourneaux est exposée à un air chaud et humide ; le store est donc prévu loin de ce point."
+    },
+    {
+     "question": "Comment utiliser le store pendant un service chargé ?",
+     "answer": "Sur un dispositif sans cordon, on déplace le store en touchant la barre du bas. Une option motorisée peut exister pour les vitres hautes. Le mécanisme proposé varie selon le produit ; dans les salles où viennent de petits enfants, on demande l’option sans cordon."
     }
    ]
   },
   "nl": {
    "title": "Plisségordijn voor Café en Restaurant",
    "slug": "plissegordijn-voor-cafe-en-restaurant",
-   "summary": "De tafel bij het raam is de mooiste plek, maar bij zonlicht ook de lastigste. Een plisségordijn regelt het licht stap voor stap.",
-   "meta_title": "Plisségordijn voor Café en Restaurant | Licht en sfeer",
-   "meta_description": "Plisségordijn voor Café en Restaurant: plisségordijn op maat voor café en restaurant: weert schittering op de tafels en behoudt de sfeer in de avond.",
+   "summary": "De tafel bij het raam is de meest gevraagde plek en bij zon ook de meest hinderlijke. Een plisségordijn dekt alleen het zonnige deel af en houdt de zaal licht.",
+   "meta_title": "Plisségordijn voor Café en Restaurant: zon",
+   "meta_description": "Plisségordijn voor Café en Restaurant: op maat, houdt de tafels bij het raam uit de zon en laat de sfeer 's avonds intact. Met lichtklassegids.",
    "blocks": [
     {
-     "type": "heading",
-     "level": 2,
-     "text": "Waarom is een plisségordijn geschikt voor een café of restaurant?"
-    },
-    {
      "type": "paragraph",
-     "text": "<p>De middagzon kan tafels bij het raam onbruikbaar maken, terwijl 's avonds een warme sfeer wordt verwacht. Sluit u het hele raam af, dan wordt de zaal schemerig; laat u het open, dan hebben gasten last van het licht.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Een plisségordijn werkt op raamhoogte <strong>stapsgewijs</strong>: u laat alleen het zonnige deel zakken en houdt de zaal licht. Het model dat onderin gesloten blijft en bovenin licht binnenlaat, weert blikken van de straat en behoudt de sfeer in de zaal.</p>"
+     "text": "<p>Een plisségordijn voor café en restaurant beschermt de tafel bij het raam, laat de sfeer 's avonds intact en wordt op maat gemaakt. De plek bij het glas is het meest gevraagde zitplekje; bij zon is het ook de meest hinderlijke. Het middaglicht valt op bord, glas en gezichten. Het hele raam afsluiten maakt de ruimte schemerig. Het open laten overweldigt de gast. Bovendien groeit het probleem op het uur waarop de tafels het vol zitten. De oplossing is niet het hele raam in één keer te sluiten. <strong>Plooien die in stappen werken</strong> openen tussen die twee uitersten een derde weg: alleen het zonnige deel afdekken.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke stof en welk model voor een café of restaurant?"
+     "text": "Het licht van ontbijt tot sluitingstijd"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De richting van de gevel bepaalt het ritme van de dag; kijk daarom eerst wanneer en waar de zon invalt. Op een gevel naar het oosten is er tijdens het ontbijt weerkaatsing, op het westen beïnvloedt ze de lunch en de middagmaaltijden. Dezelfde zaal beleeft de dag door meerdere opstellingen. Doorschijnende stof maakt de zaal ruim, semi-verduisterend neemt de verblinding boven de tafel weg. Er bestaan ook modellen waarvan de onderste helft apart omlaag gaat. <em>Terwijl het onderste deel gesloten is</em>, worden blikken van de straat tegengehouden en brengt de bovenste strook licht naar binnen. Bij een raam achter de bar of naar de kassa ligt het evenwicht anders. Daar gaat het om het lezen van het scherm en de labels.</p>"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Situatie van het raam",
+      "Te kiezen licht en bediening",
+      "Aandachtspunt"
+     ],
+     "rows": [
+      [
+       "Zonnige tafel bij het raam",
+       "Semi-verduisterend; alleen het zonnige deel gesloten",
+       "De zon verplaatst zich in de loop van de dag"
+      ],
+      [
+       "Laag raam aan de straatkant",
+       "Model waarvan de onderste helft onafhankelijk zakt",
+       "Licht dat binnenkomt bij een open bovenstrook"
+      ],
+      [
+       "Doorgang naar keuken en bediening",
+       "Volledig verduisterend",
+       "Licht dat langs de randen overblijft"
+      ],
+      [
+       "Bar en kassa",
+       "Transparant; semi-verduisterend voor het kassascherm",
+       "Weerkaatsing op scherm en labels"
+      ]
+     ],
+     "caption": "Keuze naar de situatie van het raam in café en restaurant"
     },
     {
      "type": "heading",
-     "level": 3,
-     "text": "Tafels bij het raam en schittering"
+     "level": 2,
+     "text": "Het raam dat op de keuken uitkomt"
     },
     {
      "type": "paragraph",
-     "text": "<p>Lichtfilterende of screenstof filtert de zon en laat het uitzicht naar buiten zichtbaar. Op uren dat de zon direct binnenvalt, maakt verduisterende stof (dimout) de tafel prettiger.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Op één raam kan een deel in de zon en een ander deel in de schaduw liggen. Bij bediening per raamvleugel wordt elk deel apart geregeld; u hoeft niet de hele zaal te verduisteren.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Keuken en bedieningsruimte"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bij ramen die uitkijken op de keuken, het magazijn of de bedieningsgang verbergt blackout-stof het zicht. Omdat er veel vet en stoom is, kiest u het best stof met een gladde structuur die met een vochtige doek kan worden afgenomen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Is de kassa of de magazijndeur door het raam te zien, dan kunt u het gordijn bij deze ramen de hele dag gesloten houden.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Sfeer 's avonds"
+     "text": "<p>Is de keukendeur vanaf de tafels te zien, dan wordt de sfeer verstoord. Op het vlak dat op de bedieningsdoorgang uitkomt, verbergt volledig verduisterend dat beeld. Het vlak naast het fornuis staat bloot aan warme en vochtige lucht; dat is een algemeen natuurkundig gegeven. Het gordijn wordt daar ver vandaan gepland en soms alleen voor de ramen aan de zitkant besteld. <em>Welk gordijn bij welk raam hoort</em>, kiest men aan de hand van de plattegrond. Het deel dat zichtbaar wordt zodra de deur opengaat, wordt apart overwogen. Daar kan het volstaan één deel gesloten te houden. Zo valt de drukte van de keuken niet in het oog als de deur opengaat. De rest van de ruimte blijft de hele dag licht.</p>"
     },
     {
      "type": "list",
      "ordered": false,
      "items": [
-      "'s Avonds sluit u het onderste deel en laat u de binnenverlichting goed uitkomen",
-      "Bij het koordloze mechanisme hangt er geen koord",
-      "De gemotoriseerde uitvoering bedient in een grote zaal meerdere ramen met één afstandsbediening"
+      "Ontbijt: semi-verduisterend op de oostgevel, onderdeel open.",
+      "Lunchservice: gedeeltelijk sluiten bij de zonnige tafel.",
+      "Avond: het onderste deel sluiten en de binnenverlichting laten spreken.",
+      "Na sluitingstijd: volledig verduisterend voor het raam bij de doorgang."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Maat en montage voor ramen van café en restaurant"
+     "text": "Het gordijn tijdens de service"
     },
     {
      "type": "paragraph",
-     "text": "<p>Vóór de ramen van een café staan meestal tafels en stoelen. Noteer bij het opmeten hoe dicht het meubilair bij het raam staat.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>U hoeft geen tafels te verplaatsen. Omdat het gordijn op raamhoogte blijft, hoeft u geen ruimte vrij te maken in de zithoek.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Zaalramen zijn meestal breed; per raamvleugel wordt een apart gordijn geplaatst. Montage zonder boren op de raamvleugel laat in een gehuurd pand geen sporen op het kozijn na. Meet bij ramen die aansluiten op een terras of wintertuin de vleugelmaat apart op. Voor ketens met meerdere vestigingen kunt u bij ons verkoopteam een bulkbestelling en een zakelijke offerte aanvragen.</p>"
+     "text": "<p>Een ober kan niet lang met een gordijn bezig zijn; de beweging moet met één aanraking klaar zijn. Bij een <u>koordloze uitvoering</u> is één aanraking genoeg: de hand raakt de onderkant en het gordijn verplaatst zich. Er kan ook een motoroptie zijn, die in ruime zalen het bereiken van hoge ramen makkelijker maakt. De productpagina somt de aangeboden opties op. Denkt u aan kleintjes die tussen de tafels rennen, dan komt het verstikkingsrisico van een model met koord in beeld. Een koordloze uitvoering valt in dat opzicht op. Dat er niets hangt, maakt ook de lijn van de zaal rustiger. <strong>In drukke uren</strong> spaart deze eenvoud de tijd van het personeel. Een nieuwe medewerker past de aanraking op de eerste dag al toe; er is geen aparte training nodig.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Veelgestelde vragen"
+     "text": "Weeg uw raam"
     },
     {
-     "type": "faq",
+     "type": "list",
+     "ordered": true,
      "items": [
-      {
-       "question": "Weert het schittering op tafel in de middagzon?",
-       "answer": "<p>Lichtfilterende stof, screenstof of verduisterende stof (dimout) vermindert de schittering merkbaar. Het volstaat om alleen het deel waar de zon binnenvalt te laten zakken.</p>"
-      },
-      {
-       "question": "Is het bij intensief dagelijks gebruik gemakkelijk schoon te houden?",
-       "answer": "<p>Stoffen met een gladde structuur die met een vochtige doek kunnen worden afgenomen, maken het dagelijks onderhoud gemakkelijk. Controleer bij het bestellen of de stof deze eigenschap heeft.</p>"
-      },
-      {
-       "question": "Wat gebruik ik bij een raam dat op de keuken uitkijkt?",
-       "answer": "<p>Blackout- of verduisterende stof (dimout) verbergt het zicht. Kies voor een vette omgeving een afneembare stof.</p>"
-      },
-      {
-       "question": "Kan het ook op de ramen van terras en wintertuin?",
-       "answer": "<p>Ja, zolang het op de raamvleugel kan worden bevestigd. Voor de maat kunt u onze meetwijzer per raamtype gebruiken.</p>"
-      },
-      {
-       "question": "Kunnen voor meerdere vestigingen dezelfde gordijnen worden gemaakt?",
-       "answer": "<p>Ja. Neem voor een bulkbestelling en een zakelijke offerte contact op met ons verkoopteam.</p>"
-      }
+      "Staat uw raam bij tafels die tijdens de lunch direct zon krijgen? Dan gebruikt u semi-verduisterend alleen op dat deel.",
+      "Staat u op een gevel waar voorbijgangers naar binnen kunnen kijken? Dan past het model waarvan het boven- en onderdeel apart opengaan.",
+      "Kijkt het raam uit op de keuken of de bedieningsdoorgang? Dan verbergt een donkere klasse de beweging binnen.",
+      "Toont het raam 's avonds de binnenkant aan de buitenwereld? Probeer dan de opstelling met gesloten onderdeel en open bovenste deel."
      ]
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Om te zien hoe de kleur zich verhoudt tot tafelkleed, muur en hout, neemt men <a href=\"/nl/stofstalen/\">stofstalen</a>. Het staal moet ook onder de avondlampen worden bekeken; kleur verandert met de verlichting. Is het raam hoger dan breed, dan is een <a href=\"/nl/horizontaal-plissegordijn/\">horizontaal systeem</a> vanzelfsprekend. Bij brede vlakken die zijwaarts opengaan, zoals een terrasdeur, houdt een <a href=\"/nl/verticaal-plissegordijn/\">verticaal systeem</a> de doorgang vrij. Een vergelijkbare opzet met gasten staat op de pagina <a href=\"/nl/plissegordijn-voor-hotel/\">hotel</a>, de etalageruimte aan de straat op de pagina <a href=\"/nl/plissegordijn-voor-winkel/\">winkel</a>. Een gevel met veel glas en een café met één raam worden met dezelfde nauwkeurigheid beoordeeld. Het staal wordt onder de avondlamp en bij daglicht geprobeerd.</p>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Welke lichtklasse kies ik tegen weerkaatsing bij een caférraam?",
+     "answer": "Aan de tafel waar de zon direct invalt, neemt semi-verduisterend de verblinding weg. Bij een raam waar het licht moet blijven, denkt men aan transparante of daglicht doorlatende stof. Alleen het zonnige deel kan worden gesloten."
+    },
+    {
+     "question": "Kan ik blikken van de straat tegenhouden en toch de zaal licht houden?",
+     "answer": "Bij een model waarvan de onderste helft onafhankelijk zakt, blijft het onderste deel gesloten en de bovenste strook open. Deze opening bestaat bij sommige modellen; controleer de productpagina."
+    },
+    {
+     "question": "Welke klasse past bij een raam naar de keuken?",
+     "answer": "Om het beeld te verbergen denkt men aan volledig verduisterend; langs de randen kan licht blijven. Het vlak bij het fornuis staat bloot aan warme en vochtige lucht, daarom wordt het gordijn daar ver vandaan gepland."
+    },
+    {
+     "question": "Hoe gebruik ik het gordijn bij drukke service?",
+     "answer": "Bij een koordloze uitvoering beweegt het gordijn door de onderkant aan te raken. Voor hoge ramen kan er een motoroptie zijn. Het aangeboden mechanisme verschilt per product; in zalen waar kleine kinderen komen, vraagt u naar de koordloze optie."
     }
    ]
   }

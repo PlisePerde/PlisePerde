@@ -4,163 +4,186 @@
   "tr": {
    "title": "Plise Perde vs Honeycomb (Petek) Perde",
    "slug": "plise-perde-vs-honeycomb-perde",
-   "summary": "Honeycomb plisenin çift hücreli kuzeni. Petek yapısı üstün yalıtım sağlar. Plise ise daha kompakt, ekonomik ve geniş ölçüde üretilir.",
-   "meta_title": "Plise Perde vs Honeycomb (Petek) Perde",
-   "meta_description": "Plise Perde vs Honeycomb (Petek) Perde: ısı yalıtımı, fiyat, toplanma yüksekliği ve temizlik farkları. Petek yapılı perdeyle karşılaştırın, seçin.",
+   "summary": "Honeycomb perde hava boşluklarıyla ısıyı tutar, plise perde ise camın biçimine uyar. Sekiz ölçütlü tablo, üç soruluk rehber ve dürüst bir karar bölümü.",
+   "meta_title": "Plise Perde vs Honeycomb (Petek) Perde: Farklar",
+   "meta_description": "Plise Perde vs Honeycomb (Petek) Perde: Petek hava boşluklarıyla ısıyı tutar, plise camın biçimine uyar. Sekiz ölçütlü tablo ve üç soruluk rehber.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>İki ürün birbirine yakındır. İçeriden bakınca ikisi de net kıvrımlar sergiler. Asıl fark yapıdadır. Honeycomb, en az iki katmandan kurulur; aradaki paralel boşluklar ısıyı tutar. Plise tek katlı harmonika örgüdür, yine de seçenekleri arasında petek hücreli bir doku vardır. Soğuk cephede ısı kaybı öncelikliyse honeycomb mantığı ön plana geçer. Şekilli camda plise ölçüye özel yapılır. Delik açamayan kiracı için klemmfix düzenek vardır. Aşağıdaki tabloda sekiz ölçüt yer alır; ardından gelen üç soru tercihi daraltır. Seçim öncesi odanın ihtiyacını bir kâğıda yazın.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile honeycomb perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Honeycomb Perde"
+      "Honeycomb Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
+       "Kumaş yapısı",
+       "Tek katlı harmonika; petek hücreli kumaş seçeneği de var",
+       "Paralel hava boşluklu, en az iki katlı",
+       "Honeycomb"
+      ],
+      [
        "Isı yalıtımı",
-       "Kısmen",
-       "En yüksek (hücreli)"
+       "Petek hücreli kumaşla yardımcı olabilir",
+       "İki kat ve aradaki alüminyum kumaş etkili",
+       "Honeycomb"
       ],
       [
-       "Toplanma yüksekliği",
-       "En kompakt",
-       "Kısmen"
+       "Işık ayarı",
+       "Tül, güneşlik, yarı karartma, blackout",
+       "Işık geçirgenliği geniş aralıkta ayarlanır",
+       "Berabere"
       ],
       [
-       "Fiyat",
-       "Daha ekonomik",
-       "Üst segment"
+       "Tam karanlık",
+       "Blackout dokuyla mümkün",
+       "Blackout modeller bulunur",
+       "Berabere"
       ],
       [
-       "Karartma",
-       "Blackout ile tam",
-       "Blackout ile tam"
+       "Cam balkon",
+       "Açılmayan cam balkon camına vidalı model",
+       "Cam balkon için de satılır",
+       "Berabere"
       ],
       [
-       "Temizlik",
-       "Evet",
-       "Hücre içi hassas"
+       "Şekilli cam",
+       "Üçgen, trapez, yuvarlak, eğimli yüzeye uygun",
+       "Şekilli camda üreticiden teyit gerekir",
+       "Plise"
       ],
       [
-       "Şekilli pencere",
-       "Evet",
-       "Kısmen"
+       "Delmeden montaj",
+       "Kancalı, yapışkanlı ya da klemmfix",
+       "Ürüne göre değişir, doğrulanmalı",
+       "Plise"
       ],
       [
-       "Görünüm",
-       "İnce profil",
-       "Petek görünümü"
-      ],
-      [
-       "Ses yalıtımı",
-       "Kısmen",
-       "Evet"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, kumaş katmanı, model",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Honeycomb Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Teknik Olarak Aynı Ailenin İki Ürünü"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Honeycomb (petek/hücreli) perde aslında plise perdenin gelişmiş bir varyantı: iki kumaş katmanı birbirine petek formunda birleştirilerek içinde hava hücresi oluşturur. Bu hücre, camla oda arasında yalıtım bariyeri görevi görür.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise perde ise tek kat katlanan kumaş kullanır. Daha kompakt katlanır, daha ince profil görür ve genellikle daha ekonomik. Görsel olarak iki ürün yan yana neredeyse aynı. Fark kesitte ve performans değerlerinde.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Yalıtım Farkı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Honeycomb hücre yapısıyla yazın sıcağı, kışın soğuğu cama hapseder. Enerji tasarrufunda en güçlü iç perde tipi. Çift hücreli (double cell) versiyonları yalıtımı daha da artırır. Plise tek katmanlı olduğu için yalıtımı daha düşük. Ancak petekli plise kumaşları da mevcut.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Pratik Farklar"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise daha kısa toplama yüksekliğine sahip ve çok dar camlarda bile çalışır. Honeycomb'un hücre yapısı içine zamanla toz/böcek girebilir. Temizliği hassaslık ister... Ayrıca honeycomb genellikle daha dar ölçü aralığında ve daha yüksek fiyatla üretilir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Daha kompakt toplanır, camı neredeyse kapatmaz",
-      "Daha ekonomik fiyat",
-      "Geniş ölçü aralığında üretilir",
-      "Şekilli pencerelerde daha esnek uygulama",
-      "Hücre içi tozlanma sorunu yoktur"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Honeycomb Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Tercihi hangi ölçüt belirleyecek? Cevap çoğunlukla odanın derdinde saklıdır. Soğuk bir cephe, geç ısınan bir oda ya da dar bir balkon, sıralamayı değiştirir. Aşağıdaki üç soruyu pencerenin önünde, telefonu elinize alıp işaretleyin. Her seçim sizi bir ürüne yaklaştırır; çelişen sonuç çıkarsa iki ürüne de kumaş örneği isteyin. Pencerenin kaç bölmeden oluştuğunu da sayın. Telefonunuzda not tutmak yeter. Notlarınızı saklarsanız sipariş ekranında duraksamazsınız. İlk sorunun karşılığı diğerlerinin ağırlığını belirler. Bu sıra çoğu evde birkaç dakikada <u>net bir yön</u> verir.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Hava hücresiyle en iyi ısı yalıtımı",
-      "Enerji tasarrufunda en güçlü iç perde",
-      "Ses sönümlemesinde avantaj",
-      "Çift hücreli versiyonlarla ekstra performans"
+      "<strong>Isı kaybı birincil dert mi?</strong> Evetse honeycomb ya da petek hücreli plise kumaşa bakın.",
+      "<strong>Cam şekilli ya da balkon camı mı?</strong> Öyleyse plise ölçüye özel üretildiği için daha güvenlidir.",
+      "<strong>Delik açabilir misiniz?</strong> Açamıyorsanız kancalı, yapışkanlı ya da klemmfix plise çözer."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Enerji tasarrufu ve yalıtım birinci önceliğinizse"
+     "text": "Hava Boşlukları ve Isı Tutma"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Honeycomb Perde seçin eğer…</strong> Özellikle kuzey cepheli veya çok soğuk/sıcak bölgelerde honeycomb fark yaratır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Bütçe ve kompakt görünüm önemliyse"
+     "text": "<p>Honeycomb perdenin kesitinde arı kovanını andıran gözler görülür. Gözler paralel dizilir, içlerinde hava hapsolur. Hareketsiz hava ısıyı kötü iletir; cama yakın bölgede soğuğu ya da sıcağı yavaşlatan bu tabakadır. Araya alüminyum kaplı bir yüzey girerse etki güçlenir. Kışın pencere önündeki üşüme azalır, yazın içeri sızan sıcak dengelenir. Isı korunumu denince akla ilk gelen perde türlerinden biri budur. Tek katlı bir malzeme aynı kalınlıkta boşluk oluşturamaz. Kesiti ışığa tuttuğunuzda bu iç düzen kolayca fark edilir. Bu katman kıpırdamadığı sürece ısı geçişi yavaşlar.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise aynı estetiği daha düşük fiyat ve daha ince profille sunar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Çok dar veya şekilli pencereniz varsa"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise küçük ölçülerde ve özel formlarda daha esnektir.</p>"
+     "text": "<p>Plise cephesinde durum şöyledir: dokuların çoğu tek kat halindedir, fakat honeycomb dokulu çeşit de bulunur. Bu kumaş, ısı ile sesin geçişini yavaşlatmaya katkı verebilir. Ölçülü test verisi bulunmadığından kıyas rakamı yoktur. Yalnız yön bellidir. Asıl işiniz ısı tutmaksa honeycomb perde bu iş için tasarlanmıştır. Plisenin petek dokusu ise <em>katlanma biçimini</em> koruyarak aynı fikri paylaşır. Seçerken örneği cama tutup ışığın gözlerden nasıl geçtiğini bizzat izleyin. Fotoğraf bu farkı aktarmaz. Toplanmış plise camın bir ucunda küçük bir paket olur, çerçeveyi açıkta bırakır.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Işık ve Karartma"
     },
     {
      "type": "paragraph",
-     "text": "<p>Aynı aileden gelen bu iki üründe karar yalıtım bütçesine bağlıdır: maksimum enerji tasarrufu için honeycomb, daha ekonomik ve kompakt çözüm için plise. Petekli plise kumaşları iki dünyanın ortasıdır.</p>"
+     "text": "<p>Honeycomb perdede ışık geçirgenliği geniş bir aralıkta ayarlanabilir. Yarı saydam bir malzeme odayı yumuşakça aydınlatır, koyu olan ışığı keser. Blackout modeller de vardır. Bir örnekte çift kanat, polyester ve 25 mm alüminyum belirtilmiş. Bu, tek modelin özelliğidir; genel kural sayılmaz. Plise tarafında seçenekler şöyledir. Tül ışığı yumuşatır, dışarıdan görünürlüğü azaltır. Güneşlik, fazla parlaklığı kısmak içindir. Yarı karartma ve blackout karanlığı artırır. İki ailede de koyu bir yatak odası kurulabilir. Karartma düzeyi ürün sayfasında yazılır; satın almadan önce okuyun.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Cam balkonda hangisi daha rahat takılır? Honeycomb perde balkon kullanımı için de satılır. Plise ise açılmayan balkon camına vidalı modelle ya da delmeyen klemmfix sistemle bağlanır. Açılır camlarda kancalı çeşit işi görür; sökmek kolaydır. Düz olmayan camlarda, yani üçgen, trapez, yuvarlak ve eğimli olanlarda, plise sipariş ölçüsüne göre hazırlanır. Honeycomb için bu biçimlerde doğrulanmış bilgi yok, üreticiye danışın. Ölçü bölme bölme alınır: her açılır parçanın iç cam eni ve boyu ayrıca not edilir. Keşif randevusu hizmet bölgelerinde ücretsizdir. Rehber sitede mevcuttur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Üçgen, trapez, yuvarlak ve eğimli camlara göre sipariş üzerine hazırlanır.",
+      "Kancalı, yapışkanlı ve klemmfix seçeneklerle delmeden takılabilir.",
+      "Hem yukarıdan hem aşağıdan açıldığı için perdenin yalnız gereken kısmı hareket eder.",
+      "Zincirli, ipsiz ve motorlu mekanizma seçenekleri bulunur.",
+      "Temizlik için nemli bir sünger yeterlidir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Honeycomb Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "En az iki kumaş katı ve hava boşluklarıyla yalıtım sağlar.",
+      "Aradaki alüminyum kumaş ısı yalıtımında etkilidir.",
+      "Işık geçirgenliği geniş bir aralıkta ayarlanır.",
+      "Blackout modelleri bulunur.",
+      "Cam balkon kullanımı için de satılır."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Honeycomb Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Isı tutma sizin için ilk sıradaysa honeycomb daha doğrudur. Kuzeye bakan, geç ısınan bir odada ya da çatı katında bu yapı işe yarar. İki katmanlı iç yapı aranırsa plisenin tek katmanlı dokusu yetmeyebilir. Petek hücreli plise bir ara çözümdür, ancak aynı derinliği sağlamaz. Camınız standart dikdörtgense ya da delik açmak sorun değilse plisenin üstünlükleri devreye girmez. Bu durumda honeycomb <em>makul bir tercihtir</em>. İki ürünün ücreti de ebada, dokuya ve kontrol tipine bağlı kalır. Burada ağır basan etken odanın yönüdür.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>İlk yanlış, iki ürünü aynı sanmaktır. Görünüş benzese de kesitler farklıdır, beklenti buna göre kurulmalıdır. İkincisi, ölçüyü çerçevenin dışından almaktır. İç ölçü esastır ve her kanat ayrı yazılır. Üçüncüsü, ısı beklentisini tek bir tanıtım cümlesine dayandırmaktır. Üreticilerin verdiği değerler laboratuvar koşuluna göre değişir, evinizdeki cam ise başka koşullar sunar. Numune isteyip malzemeyi odanızın ışığında görmek, üçünü de azaltır. Örnek istemek için alışveriş şartı yoktur. Üç yanlışın hiçbiri pahalı bir ders gerektirmez; hepsi önceden görülebilir. Küçük kalırlar, ancak yanlış ürüne yol açarlar.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Seçiminiz netleştiyse katalogdan başlayın. Petek hücreli kumaş ve diğer dokular yan yana durur. Numune, tonu ve ışığın geçişini kendi odanızda gösterir. Randevu ise ölçüdeki sapmayı küçültür. Diğer perde türleriyle kıyas için <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasını</a> açın. Üç adımı sırayla atmak, yanlış sipariş riskini azaltır. Fotoğrafta aynı görünen iki doku odada farklı davranabilir. Son söz, numunenin odanızda nasıl durduğuna aittir. Katalogda iki dokuyu yan yana koymak, tahmini ortadan kaldırır. Bu sıra, hatalı alımı baştan önler. Ölçü rehberi sitede, adım adım yazılıdır.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +194,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Honeycomb ve plise aynı şey mi?",
-       "answer": "<p>Hayır, aynı ailedendirler. Plise tek katmanlı katlanır kumaş; honeycomb iki kumaş katmanının petek hücreleri oluşturacak şekilde birleştirilmiş halidir. Honeycomb daha iyi yalıtır, plise daha kompakt ve ekonomiktir.</p>"
+       "question": "Honeycomb perde ile plise perde aynı şey mi?",
+       "answer": "<p>Hayır, ama yakındırlar. Honeycomb en az iki katlı, paralel hava boşluklu bir kumaştır. Plise tek katmanlı harmonika dokudur; plise seçenekleri arasında petek hücreli bir kumaş da bulunur.</p>"
       },
       {
-       "question": "Honeycomb perde ısı yalıtımı gerçekten işe yarıyor mu?",
-       "answer": "<p>Evet, hücre içindeki hava katmanı cam-oda arasında bariyer oluşturur; bağımsız testlerde ciddi enerji tasarrufu ölçülmüştür. Plise tek katmanlı olduğu için yalıtımı daha düşüktür.</p>"
+       "question": "Honeycomb perde ısı yalıtımı sağlar mı?",
+       "answer": "<p>Evet. En az iki kumaş katı ve aradaki hava boşlukları ısıyı tutar. Aradaki alüminyum kumaş ısı yalıtımında etkilidir. Ölçülü performans değeri için ürün sayfasına ve üretici verisine bakın.</p>"
       },
       {
-       "question": "Honeycomb perde temizliği zor mu?",
-       "answer": "<p>Hücre içine toz ve küçük böcek girebilir; saç kurutma makinesiyle (soğuk) veya özel yöntemlerle temizlenir. Plise düz kumaş olduğu için nemli bezle kolayca silinir.</p>"
+       "question": "Honeycomb perde tam karartma yapar mı?",
+       "answer": "<p>Blackout modelleri vardır. Işık geçirgenliği kumaşa göre geniş bir aralıkta ayarlanır; her model tam karartma sağlamaz. Plisede de blackout doku bulunur, seçimi ürün sayfasından doğrulayın.</p>"
       },
       {
-       "question": "Hangisi daha uzun ömürlü?",
-       "answer": "<p>İkisi de benzer mekanizma kullanır ve uzun ömürlüdür. Honeycomb'un yapıştırılmış hücre birleşimleri çok sıcak cephelerde teorik olarak risk taşır; plise tek parça kumaşla daha basittir.</p>"
+       "question": "Cam balkonda plise mi honeycomb mu kullanılmalı?",
+       "answer": "<p>İkisi de cam balkonda kullanılır. Plise, açılmayan cam balkon camına vidalı modelle ya da delmeyen klemmfix sistemle bağlanır. Isı yalıtımı öncelikliyse honeycomb mantığı daha uygundur.</p>"
+      },
+      {
+       "question": "Şekilli camlara honeycomb takılır mı?",
+       "answer": "<p>Bu konuda doğrulanmış bir bilgi yok; üreticiye sorulmalıdır. Plisede cam biçimi fark etmez; ölçüyü siz girersiniz, üçgen, trapez, yuvarlak ve eğimli camlar da kapsamdadır.</p>"
+      },
+      {
+       "question": "Plisede honeycomb kumaş seçilebilir mi?",
+       "answer": "<p>Evet. Plise seçenekleri arasında petek hücreli kumaş bulunur; ısı ve ses yalıtımına yardımcı olabilir. Katlanma düzeni plisede kalır, hücre yapısı kumaşta sağlanır.</p>"
       }
      ]
     }
@@ -193,163 +224,186 @@
   "en": {
    "title": "Pleated Blind vs Honeycomb Blind",
    "slug": "pleated-blind-vs-honeycomb-blind",
-   "summary": "Honeycomb is the cellular cousin of pleated. The honeycomb structure provides superior insulation. Pleated is produced more compactly, economically and in wider sizes.",
-   "meta_title": "Pleated Blind vs Honeycomb Blind: Insulation and Price",
-   "meta_description": "Pleated Blind vs Honeycomb Blind: heat insulation, price, stacking height and cleaning compared. See which of the two suits your window and budget.",
+   "summary": "A honeycomb blind holds heat with its air cells; a pleated blind fits the shape of the glass. Eight-criteria table, a three-question guide and an honest verdict.",
+   "meta_title": "Pleated Blind vs Honeycomb Blind: Differences",
+   "meta_description": "Pleated Blind vs Honeycomb Blind: Air cells hold heat, while pleats fit the glass shape. Eight-criteria table, a guide and an honest verdict.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>The two products are close relatives. From the inside, both show crisp folds. The real difference is in the structure. A honeycomb blind is built from at least two layers, and the parallel cells between them hold heat. A pleated blind is a single-layer accordion weave, though its options include a honeycomb-cell fabric. If heat loss on a cold facade is your priority, the honeycomb logic comes first. For shaped glass, a pleated blind is made to measure. For a renter who cannot drill, there is the Klemmfix mount. The table below lists eight criteria; the three questions that follow narrow the choice. Before choosing, write the room's needs on a sheet of paper.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Pleated blind and honeycomb blind compared on eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Honeycomb Blind"
+      "Honeycomb Blind",
+      "Stands Out"
      ],
      "rows": [
       [
-       "Heat insulation",
-       "Partly",
-       "Highest (cellular)"
+       "Fabric structure",
+       "Single-layer accordion; a honeycomb-cell fabric option too",
+       "At least two layers with parallel air cells",
+       "Honeycomb"
       ],
       [
-       "Gathering height",
-       "Most compact",
-       "Partly"
+       "Thermal insulation",
+       "Can help with a honeycomb-cell fabric",
+       "Two layers and the aluminum fabric between them are effective",
+       "Honeycomb"
       ],
       [
-       "Price",
-       "More economical",
-       "Upper segment"
+       "Light control",
+       "Sheer, sunscreen, semi-blackout, blackout",
+       "Light transmission adjustable over a wide range",
+       "Tie"
       ],
       [
-       "Blackout",
-       "Full with blackout",
-       "Full with blackout"
+       "Full darkness",
+       "Possible with blackout fabric",
+       "Blackout models are available",
+       "Tie"
       ],
       [
-       "Cleaning",
-       "Yes",
-       "Sensitive inside cells"
+       "Glass balcony",
+       "Screw-mounted model on non-opening glass",
+       "Also sold for glass balconies",
+       "Tie"
       ],
       [
-       "Shaped window",
-       "Yes",
-       "Partly"
+       "Shaped glass",
+       "Suits triangular, trapezoid, round and sloped surfaces",
+       "Needs confirmation from the manufacturer for shaped glass",
+       "Pleated blind"
       ],
       [
-       "Appearance",
-       "Thin profile",
-       "Honeycomb look"
+       "Mounting without drilling",
+       "Hook-on, adhesive or Klemmfix",
+       "Varies by product, needs verifying",
+       "Pleated blind"
       ],
       [
-       "Sound insulation",
-       "Partly",
-       "Yes"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, fabric layer, model",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Honeycomb Blind comparison table"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Two Products of the Same Family Technically"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The honeycomb (cellular) blind is actually an advanced variant of the pleated blind: two fabric layers are joined in a honeycomb form creating an air cell inside. This cell acts as an insulation barrier between the glass and the room.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The pleated blind, on the other hand, uses a single-layer folding fabric. It folds more compactly, looks thinner and is generally more economical. Visually, the two products look almost identical side by side. The difference is in the cross-section and performance values.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Insulation Difference"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The honeycomb cell structure traps summer heat and winter cold against the glass. It is the strongest interior blind type for energy savings. Double-cell versions further increase insulation. Since pleated is single-layered, its insulation is lower. However, cellular pleated fabrics also exist.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Practical Differences"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Pleated has a shorter gathering height and works even on very narrow glass. Dust/insects can enter the honeycomb's cell structure over time. Cleaning requires care. Also, honeycomb is generally produced in a narrower measurement range and at a higher price.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Pleated Blind Pros"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Gathers more compactly, barely covers the glass",
-      "More economical price",
-      "Produced in a wide measurement range",
-      "More flexible application on shaped windows",
-      "No dust accumulation inside cells"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Honeycomb Blind Pros"
+     "text": "Choosing in Three Questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Which criterion will decide the choice? The answer usually lies in the room's main problem. A cold facade, a room that is slow to warm up or a narrow balcony changes the ranking. Mark the three questions below in front of the window, phone in hand. Each choice moves you closer to one product; if the results conflict, request fabric samples for both. Also count how many panes the window has. Keeping notes on your phone is enough. If you save your notes, you will not hesitate on the order screen. The answer to the first question sets the weight of the others. In most homes, this order gives <u>a clear direction</u> in a few minutes.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Best heat insulation with air cells",
-      "Strongest interior blind for energy savings",
-      "Advantage in sound dampening",
-      "Extra performance with double-cell versions"
+      "<strong>Is heat loss the main concern?</strong> If so, look at honeycomb or a honeycomb-cell pleated fabric.",
+      "<strong>Is the glass shaped, or a balcony pane?</strong> If so, the pleated blind is the safer choice because it is made to measure.",
+      "<strong>Can you drill?</strong> If not, a hook-on, adhesive or Klemmfix pleated blind solves it."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want maximum insulation"
+     "text": "Air Cells and Heat Retention"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Honeycomb Blind if…</strong> If energy savings is critical, honeycomb's cell structure is superior.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want a more economical and compact option"
+     "text": "<p>In the cross-section of a honeycomb blind you see cells that resemble a beehive. The cells run parallel, and air is trapped inside them. Still air conducts heat poorly; it is this layer near the glass that slows the cold or the heat. If a surface with an aluminum coating is added between them, the effect grows stronger. In winter, the chill by the window is reduced; in summer, the heat that seeps in is balanced. It is one of the first blind types that come to mind when people think of heat retention. A single-layer material cannot form a gap of the same depth. Hold a cross-section up to the light and you can easily see this inner order. As long as this layer stays still, heat transfer slows.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated offers the same folding aesthetic at a lower price with wider size range.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you have triangular, round or sloped windows"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated works on shaped windows where honeycomb is limited.</p>"
+     "text": "<p>On the pleated side, it works like this: most fabrics are single-layer, but a honeycomb-textured option exists. This fabric can help slow the passage of heat and sound. Since there is no measured test data, there is no figure to compare. Only the direction is clear. If your main job is keeping heat in, the honeycomb blind is designed for that job. The honeycomb texture of a pleated blind shares the idea while keeping <em>its folding form</em>. When choosing, hold the sample up to the window and watch for yourself how light passes through the cells. A photo does not convey this difference. Gathered, a pleated blind becomes a small bundle at one end of the glass and leaves the frame uncovered.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Light and Darkening"
     },
     {
      "type": "paragraph",
-     "text": "<p>For these two products from the same family, the decision depends on the insulation budget: honeycomb for maximum energy savings, pleated for price-performance balance and shape flexibility.</p>"
+     "text": "<p>With a honeycomb blind, light transmission can be adjusted over a wide range. A semi-transparent material lights the room gently, and a dark one cuts the light. Blackout models exist too. One example lists double wing, polyester and 25 mm aluminum. This is a feature of a single model, not a general rule. On the pleated side, the options are these. A sheer softens light and reduces visibility from outside. A sunscreen fabric is for taming excess brightness. Semi-blackout and blackout add darkness. A dark bedroom can be set up with either family. The darkening level is stated on the product page; read it before buying.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mounting and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Which is easier to mount on a glass balcony? A honeycomb blind is also sold for balcony use. A pleated blind attaches to non-opening balcony glass with the screw-mounted model or the Klemmfix system, which does not drill. On opening windows the hook-on type does the job; it is easy to remove. For glass that is not rectangular, meaning triangular, trapezoid, round and sloped, a pleated blind is made to your order size. For honeycomb, there is no verified information for these shapes; ask the manufacturer. Measure pane by pane: note the inner glass width and height of each opening part separately. The survey appointment is free in service areas. The guide is available on the site.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages of the Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Made to order for triangular, trapezoid, round and sloped glass.",
+      "Can be fitted without drilling with hook-on, adhesive and Klemmfix options.",
+      "Opens from both the top and the bottom, so only the part of the blind you need moves.",
+      "Chain, cordless and motorized mechanism options are available.",
+      "A damp sponge is enough for cleaning."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages of the Honeycomb Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Provides insulation with at least two fabric layers and air cells.",
+      "The aluminum fabric between the layers is effective for thermal insulation.",
+      "Light transmission is adjustable over a wide range.",
+      "Blackout models are available.",
+      "Also sold for glass balcony use."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is a Honeycomb Blind the Better Choice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If heat retention comes first for you, a honeycomb blind is the better fit. In a north-facing room that is slow to warm up, or in an attic, this structure pays off. If you want a two-layer inner structure, the single-layer fabric of a pleated blind may not be enough. A honeycomb-cell pleated fabric is a middle path, but it does not give the same depth. If your glass is a standard rectangle, or drilling is not a problem, the advantages of the pleated blind do not come into play. In that case, a honeycomb blind is <em>a reasonable choice</em>. The price of both products still depends on size, fabric and control type. Here the deciding factor is the direction the room faces.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Three Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The first mistake is thinking the two products are the same. Though they look alike, the cross-sections differ, and your expectations should be set accordingly. The second is measuring from the outside of the frame. The inner measurement is what counts, and each sash is written down separately. The third is basing your heat expectations on a single promotional sentence. Values given by manufacturers vary with laboratory conditions, while the glass in your home presents other conditions. Requesting a sample and seeing the material in your room's light reduces all three. You do not have to buy to request a sample. None of the three mistakes calls for an expensive lesson; all can be seen in advance. They stay small, but they can lead to the wrong product.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If your choice is clear, start with the catalog. Honeycomb-cell fabric and other textures sit side by side. A sample shows the tone and how light passes through in your own room. An appointment, in turn, reduces measurement error. To compare with other blind types, open the <a href=\"/en/comparisons/\">comparisons page</a>. Taking the three steps in order lowers the risk of a wrong order. Two textures that look the same in a photo can behave differently in a room. The last word belongs to how the sample looks in your room. Placing two textures side by side in the catalog removes guesswork. This order prevents a faulty purchase from the start. The measuring guide is on the site, written step by step.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +414,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "What is the difference between honeycomb and pleated?",
-       "answer": "<p>Honeycomb consists of dual-layer cellular fabric and leads in insulation; pleated is single-layer folding fabric, more compact and economical. They look very similar.</p>"
+       "question": "Are honeycomb and pleated blinds the same thing?",
+       "answer": "<p>No, but they are close. A honeycomb blind is a fabric with at least two layers and parallel air cells. A pleated blind is a single-layer accordion weave; among the pleated options there is also a honeycomb-cell fabric.</p>"
       },
       {
-       "question": "Does honeycomb fit shaped windows?",
-       "answer": "<p>Limited. Honeycomb's cellular fabric is not as flexible as pleated in special shapes; on triangular, round and sloped windows, pleated is the safer choice.</p>"
+       "question": "Does a honeycomb blind provide thermal insulation?",
+       "answer": "<p>Yes. At least two fabric layers and the air cells between them hold heat. The aluminum fabric between the layers is effective for thermal insulation. For a measured performance value, check the product page and the manufacturer's data.</p>"
       },
       {
-       "question": "Which insulates better?",
-       "answer": "<p>Honeycomb. The air spaces inside cells cut the heat bridge. Pleated is single-layered; however, cellular pleated fabrics offer a middle solution.</p>"
+       "question": "Does a honeycomb blind give full darkness?",
+       "answer": "<p>Blackout models exist. Light transmission is adjustable over a wide range depending on the fabric; not every model gives full darkness. Pleated blinds also have a blackout fabric; verify your choice on the product page.</p>"
       },
       {
-       "question": "How much is the price difference?",
-       "answer": "<p>Honeycomb is generally priced in the upper segment compared to pleated. It varies by measurement and fabric type; for a definitive comparison, a custom-size quote should be obtained.</p>"
+       "question": "Should I use a pleated or a honeycomb blind on a glass balcony?",
+       "answer": "<p>Both are used on glass balconies. A pleated blind attaches to non-opening balcony glass with the screw-mounted model or the Klemmfix system, which does not drill. If thermal insulation is the priority, the honeycomb logic is more suitable.</p>"
+      },
+      {
+       "question": "Can a honeycomb blind be fitted to shaped glass?",
+       "answer": "<p>There is no verified information on this; the manufacturer should be asked. With a pleated blind, the glass shape does not matter: you enter the measurements, and triangular, trapezoid, round and sloped glass are covered.</p>"
+      },
+      {
+       "question": "Can I choose a honeycomb fabric in a pleated blind?",
+       "answer": "<p>Yes. Among the pleated options there is a honeycomb-cell fabric; it can help with heat and sound insulation. The folding order stays with the pleated blind, and the cell structure comes from the fabric.</p>"
       }
      ]
     }
@@ -382,163 +444,186 @@
   "de": {
    "title": "Plissee vs. Wabenplissee",
    "slug": "plissee-vs-wabenplissee",
-   "summary": "Waben ist der zellige Verwandte des Plissees. Die Wabenstruktur bietet überlegenen Schutz. Plissee wird kompakter, wirtschaftlicher und in größeren Maßen produziert.",
-   "meta_title": "Plissee vs. Wabenplissee: Dämmung und Preis",
-   "meta_description": "Plissee vs. Wabenplissee: Wärmedämmung, Preis, Stapelhöhe und Reinigung im Vergleich. Sehen Sie, welches System zu Ihrem Fenster und Budget passt.",
+   "summary": "Das Wabenplissee hält Wärme mit Lufträumen; das Plissee passt sich der Scheibenform an. Tabelle mit acht Kriterien, drei Fragen und ein ehrliches Fazit.",
+   "meta_title": "Plissee vs. Wabenplissee: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Wabenplissee: Das Wabenplissee hält Wärme mit Lufträumen, das Plissee passt sich der Scheibe an. Acht Kriterien, drei Fragen, Fazit.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Die beiden Produkte sind eng verwandt. Von innen betrachtet zeigen beide klare Falten. Der eigentliche Unterschied liegt im Aufbau. Ein Wabenplissee besteht aus mindestens zwei Lagen, und die parallelen Hohlräume dazwischen halten die Wärme. Ein Plissee ist ein einlagiges Faltengewebe, unter seinen Optionen gibt es aber einen Stoff mit Wabenzellen. Steht der Wärmeverlust an einer kalten Fassade im Vordergrund, rückt die Logik des Wabenplissees nach vorn. Bei Sonderformen wird das Plissee nach Maß gefertigt. Für Mieter, die nicht bohren können, gibt es die Klemmfix-Halterung. Die Tabelle unten nennt acht Kriterien; die drei Fragen danach grenzen die Wahl ein. Schreiben Sie vor der Entscheidung auf ein Blatt, was der Raum braucht.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plissee und Wabenplissee im Vergleich nach acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Wabenplissee"
+      "Wabenplissee",
+      "Vorteil"
      ],
      "rows": [
       [
+       "Stoffaufbau",
+       "Einlagiges Faltengewebe; auch ein Stoff mit Wabenzellen wählbar",
+       "Mindestens zwei Lagen mit parallelen Lufträumen",
+       "Wabenplissee"
+      ],
+      [
        "Wärmedämmung",
-       "Teilweise",
-       "Höchste (zellulär)"
+       "Mit Wabenstoff kann es helfen",
+       "Zwei Lagen und der Aluminiumstoff dazwischen sind wirksam",
+       "Wabenplissee"
       ],
       [
-       "Sammelhöhe",
-       "Kompakteste",
-       "Teilweise"
+       "Lichtsteuerung",
+       "Transparent, Sonnenschutz, teilverdunkelnd, verdunkelnd",
+       "Lichtdurchlass in weitem Bereich einstellbar",
+       "Unentschieden"
       ],
       [
-       "Preis",
-       "Wirtschaftlicher",
-       "Obere Kategorie"
+       "Völlige Dunkelheit",
+       "Mit Verdunkelungsstoff möglich",
+       "Verdunkelnde Modelle sind erhältlich",
+       "Unentschieden"
       ],
       [
-       "Abdunklung",
-       "Voll mit Blackout",
-       "Voll mit Blackout"
+       "Glasbalkon",
+       "Verschraubtes Modell an nicht zu öffnendem Glas",
+       "Wird auch für Glasbalkone verkauft",
+       "Unentschieden"
       ],
       [
-       "Reinigung",
-       "Ja",
-       "Sensibel in Zellen"
+       "Sonderformen",
+       "Passt zu dreieckigen, trapezförmigen, runden und schrägen Flächen",
+       "Für Sonderformen ist eine Bestätigung des Herstellers nötig",
+       "Plissee"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Teilweise"
+       "Montage ohne Bohren",
+       "Einhängen, Kleben oder Klemmfix",
+       "Je nach Produkt unterschiedlich, muss geprüft werden",
+       "Plissee"
       ],
       [
-       "Erscheinungsbild",
-       "Dünnes Profil",
-       "Wabenoptik"
-      ],
-      [
-       "Schalldämmung",
-       "Teilweise",
-       "Ja"
+       "Was den Preis bestimmt",
+       "Größe, Stoff, Bedienungsart",
+       "Größe, Stofflage, Modell",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Wabenplissee Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Technisch zwei Produkte derselben Familie"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Wabenplissee ist tatsächlich eine fortgeschrittene Variante des Plissees: Zwei Stoffschichten werden in Wabenform verbunden und bilden innen eine Luftzelle. Diese Zelle dient als Dämmbarriere zwischen Glas und Raum.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee dagegen verwendet einen einlagigen faltenden Stoff. Es faltet sich kompakter, wirkt dünner und ist im Allgemeinen wirtschaftlicher. Visuell sehen die beiden Produkte nebeneinander fast identisch aus. Der Unterschied liegt im Querschnitt und den Leistungswerten.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Dämmungsunterschied"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die Wabenzellstruktur hält Sommerhitze und Winterkälte am Glas. Es ist der stärkste Innere-Plissee-Typ für Energieeinsparungen. Doppelzellen-Versionen erhöhen die Dämmung weiter. Da das Plissee einlagig ist, ist seine Dämmung geringer. Zelluläre Plissee-Stoffe existieren jedoch ebenfalls.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Praktische Unterschiede"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee hat eine geringere Sammelhöhe und funktioniert selbst an sehr schmalen Verglasungen. Staub/Insekten können mit der Zeit in die Zellstruktur des Wabenplissees eindringen. Die Reinigung erfordert Sorgfalt. Außerdem wird das Wabenplissee im Allgemeinen in einem engeren Maßbereich und zu einem höheren Preis gefertigt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Sammelt sich kompakter, bedeckt das Glas kaum",
-      "Wirtschaftlicherer Preis",
-      "Wird in einem breiten Maßbereich gefertigt",
-      "Flexiblere Anwendung an Formfenstern",
-      "Kein Staubanfall innerhalb der Zellen"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wabenplissee Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Welches Kriterium entscheidet die Wahl? Die Antwort liegt meist im Hauptproblem des Raums. Eine kalte Fassade, ein Raum, der sich spät erwärmt, oder ein schmaler Balkon verändert die Rangfolge. Kreuzen Sie die drei Fragen unten vor dem Fenster an, das Handy in der Hand. Jede Entscheidung bringt Sie einem Produkt näher; widersprechen sich die Ergebnisse, fordern Sie für beide Stoffmuster an. Zählen Sie auch, aus wie vielen Feldern das Fenster besteht. Notizen auf dem Handy genügen. Wenn Sie Ihre Notizen aufbewahren, zögern Sie auf der Bestellseite nicht. Die Antwort auf die erste Frage bestimmt das Gewicht der übrigen. In den meisten Wohnungen ergibt diese Reihenfolge in wenigen Minuten <u>eine klare Richtung</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Beste Wärmedämmung mit Luftzellen",
-      "Stärkstes Innere-Plissee für Energieeinsparungen",
-      "Vorteil bei Schalldämpfung",
-      "Zusätzliche Leistung mit Doppelzellen-Versionen"
+      "<strong>Ist der Wärmeverlust das Hauptproblem?</strong> Dann sehen Sie sich Wabenplissee oder ein Plissee mit Wabenstoff an.",
+      "<strong>Ist die Scheibe eine Sonderform oder eine Balkonscheibe?</strong> Dann ist das Plissee die sicherere Wahl, weil es nach Maß gefertigt wird.",
+      "<strong>Können Sie bohren?</strong> Wenn nicht, löst ein Plissee zum Einhängen, Kleben oder mit Klemmfix das Problem."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie maximale Dämmung wünschen"
+     "text": "Lufträume und Wärmehaltung"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Wabenplissee wählen Sie, wenn…</strong> Wenn Energieeinsparung kritisch ist, ist die Zellstruktur des Wabenplissees überlegen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie eine wirtschaftlichere und kompaktere Option wollen"
+     "text": "<p>Im Querschnitt eines Wabenplissees sehen Sie Zellen, die an einen Bienenstock erinnern. Die Zellen liegen parallel, in ihnen bleibt Luft eingeschlossen. Ruhende Luft leitet Wärme schlecht; diese Schicht nahe der Scheibe bremst Kälte oder Hitze. Kommt eine aluminiumbeschichtete Fläche dazwischen, wird die Wirkung stärker. Im Winter lässt das Frösteln am Fenster nach, im Sommer wird die eindringende Wärme ausgeglichen. Es ist eine der Behangarten, die einem als Erstes einfallen, wenn es um Wärmeschutz geht. Ein einlagiges Material kann keinen Hohlraum gleicher Tiefe bilden. Halten Sie einen Querschnitt gegen das Licht, erkennen Sie diesen inneren Aufbau leicht. Solange diese Schicht ruht, verlangsamt sich der Wärmedurchgang.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee bietet dieselbe Falt-Ästhetik zu einem niedrigeren Preis mit breiterem Größenbereich.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie dreieckige, runde oder schräge Fenster haben"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee funktioniert an Formfenstern, wo das Wabenplissee eingeschränkt ist.</p>"
+     "text": "<p>Beim Plissee sieht es so aus: Die meisten Stoffe sind einlagig, es gibt aber auch einen Stoff mit Wabenstruktur. Dieser Stoff kann helfen, den Durchgang von Wärme und Schall zu verlangsamen. Da keine gemessenen Testdaten vorliegen, gibt es keine Vergleichszahl. Nur die Richtung ist klar. Geht es Ihnen vor allem um Wärmehaltung, ist das Wabenplissee genau dafür gebaut. Die Wabenstruktur des Plissees teilt den Gedanken, behält aber <em>seine Faltform</em>. Halten Sie bei der Auswahl das Muster ans Fenster und beobachten Sie selbst, wie das Licht durch die Zellen fällt. Ein Foto vermittelt diesen Unterschied nicht. Zusammengeschoben wird ein Plissee zu einem kleinen Paket an einem Ende der Scheibe und lässt den Rahmen frei.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Licht und Abdunklung"
     },
     {
      "type": "paragraph",
-     "text": "<p>Bei diesen beiden Produkten derselben Familie hängt die Entscheidung vom Dämmungsbudget ab: Wabenplissee für maximale Energieeinsparungen, Plissee für Preis-Leistungs-Balance und Formflexibilität.</p>"
+     "text": "<p>Beim Wabenplissee lässt sich der Lichtdurchlass in einem weiten Bereich einstellen. Ein halbtransparentes Material beleuchtet den Raum sanft, ein dunkles hält das Licht ab. Verdunkelnde Modelle gibt es ebenfalls. Bei einem Beispiel sind Doppelflügel, Polyester und 25 mm Aluminium angegeben. Das ist eine Eigenschaft eines einzelnen Modells, keine allgemeine Regel. Beim Plissee sind die Optionen diese. Transparent mildert das Licht und verringert die Einsicht von außen. Ein Sonnenschutzstoff dämpft zu viel Helligkeit. Teilverdunkelnd und verdunkelnd bringen mehr Dunkelheit. Ein dunkles Schlafzimmer lässt sich mit beiden Familien einrichten. Die Abdunklungsstufe steht auf der Produktseite; lesen Sie sie vor dem Kauf.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Was lässt sich am Glasbalkon leichter anbringen? Das Wabenplissee wird auch für den Balkon verkauft. Ein Plissee wird an nicht zu öffnender Balkonverglasung mit dem verschraubten Modell oder dem bohrfreien Klemmfix-System befestigt. An zu öffnenden Fenstern erledigt die Variante zum Einhängen die Aufgabe; sie lässt sich leicht abnehmen. Für nicht rechteckiges Glas, also dreieckig, trapezförmig, rund und schräg, wird ein Plissee nach Ihrem Bestellmaß gefertigt. Für das Wabenplissee gibt es zu diesen Formen keine geprüfte Angabe; fragen Sie den Hersteller. Gemessen wird Feld für Feld: Notieren Sie Innenbreite und Innenhöhe jedes zu öffnenden Teils einzeln. Der Aufmaß-Termin ist in den Servicegebieten kostenlos. Die Anleitung steht auf der Website bereit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Wird für dreieckiges, trapezförmiges, rundes und schräges Glas auf Bestellung gefertigt.",
+      "Lässt sich mit den Optionen Einhängen, Kleben und Klemmfix ohne Bohren anbringen.",
+      "Öffnet sich von oben und von unten, sodass sich nur der benötigte Teil des Behangs bewegt.",
+      "Mechanismen mit Kette, schnurlos und motorisiert stehen zur Wahl.",
+      "Zur Reinigung genügt ein feuchter Schwamm."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Wabenplissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Dämmt mit mindestens zwei Stofflagen und Lufträumen.",
+      "Der Aluminiumstoff dazwischen ist für die Wärmedämmung wirksam.",
+      "Der Lichtdurchlass ist in einem weiten Bereich einstellbar.",
+      "Verdunkelnde Modelle sind erhältlich.",
+      "Wird auch für Glasbalkone verkauft."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist ein Wabenplissee die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Steht für Sie die Wärmehaltung an erster Stelle, passt das Wabenplissee besser. In einem Raum nach Norden, der sich spät erwärmt, oder unter dem Dach zahlt sich dieser Aufbau aus. Suchen Sie einen zweilagigen Innenaufbau, genügt der einlagige Stoff des Plissees womöglich nicht. Ein Plissee mit Wabenstoff ist ein Mittelweg, bietet aber nicht dieselbe Tiefe. Ist Ihre Scheibe ein normales Rechteck oder Bohren kein Problem, kommen die Vorzüge des Plissees nicht zum Tragen. Dann ist ein Wabenplissee <em>eine vernünftige Wahl</em>. Der Preis beider Produkte hängt weiter von Größe, Stoff und Bedienungsart ab. Hier gibt die Himmelsrichtung des Raums den Ausschlag.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Der erste Fehler ist, beide Produkte für gleich zu halten. Sie sehen sich ähnlich, doch die Querschnitte unterscheiden sich, und die Erwartungen sollten danach ausgerichtet sein. Der zweite ist, außen am Rahmen zu messen. Maßgeblich ist das Innenmaß, und jeder Flügel wird einzeln notiert. Der dritte ist, die Wärmeerwartung auf einen einzigen Werbesatz zu stützen. Herstellerangaben hängen von den Laborbedingungen ab, während die Scheibe in Ihrer Wohnung andere Bedingungen bietet. Wer ein Muster anfordert und das Material im Licht seines Raums sieht, verringert alle drei. Zum Anfordern eines Musters müssen Sie nichts kaufen. Keiner der drei Fehler verlangt eine teure Lehre; alle lassen sich vorher erkennen. Sie bleiben klein, können aber zum falschen Produkt führen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ist Ihre Wahl klar, beginnen Sie im Katalog. Wabenstoff und andere Strukturen liegen nebeneinander. Ein Muster zeigt Farbton und Lichtdurchgang in Ihrem eigenen Raum. Ein Termin wiederum verkleinert die Abweichung beim Messen. Für den Vergleich mit anderen Behangarten öffnen Sie die <a href=\"/de/vergleiche/\">Vergleichsseite</a>. Wer die drei Schritte der Reihe nach geht, senkt das Risiko einer Fehlbestellung. Zwei Strukturen, die auf dem Foto gleich aussehen, können sich im Raum verschieden verhalten. Das letzte Wort hat, wie das Muster in Ihrem Raum wirkt. Zwei Strukturen im Katalog nebeneinanderzulegen, nimmt das Raten weg. Diese Reihenfolge verhindert einen Fehlkauf von Anfang an. Die Anleitung zum Messen steht auf der Website, Schritt für Schritt geschrieben.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Buchen Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +634,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Was ist der Unterschied zwischen Waben- und Plissee?",
-       "answer": "<p>Das Wabenplissee besteht aus zweilagigem zellulärem Stoff und führt bei der Dämmung; das Plissee ist einlagiger faltender Stoff, kompakter und wirtschaftlicher. Sie sehen sehr ähnlich aus.</p>"
+       "question": "Sind Wabenplissee und Plissee dasselbe?",
+       "answer": "<p>Nein, aber sie sind verwandt. Das Wabenplissee ist ein Stoff mit mindestens zwei Lagen und parallelen Lufträumen. Das Plissee ist ein einlagiges Faltengewebe; unter den Plissee-Optionen gibt es auch einen Stoff mit Wabenzellen.</p>"
       },
       {
-       "question": "Passt das Wabenplissee an Formfenster?",
-       "answer": "<p>Begrenzt. Der zelluläre Stoff des Wabenplissees ist nicht so flexibel wie das Plissee bei Sonderformen; an dreieckigen, runden und schrägen Fenstern ist das Plissee die sicherere Wahl.</p>"
+       "question": "Bietet ein Wabenplissee Wärmedämmung?",
+       "answer": "<p>Ja. Mindestens zwei Stofflagen und die Lufträume dazwischen halten die Wärme. Der Aluminiumstoff dazwischen ist für die Wärmedämmung wirksam. Für einen gemessenen Leistungswert sehen Sie auf der Produktseite und in den Herstellerdaten nach.</p>"
       },
       {
-       "question": "Was dämmt besser?",
-       "answer": "<p>Wabenplissee. Die Lufträume in den Zellen unterbrechen die Wärmebrücke. Das Plissee ist einlagig; jedoch bieten zelluläre Plissee-Stoffe eine mittlere Lösung.</p>"
+       "question": "Verdunkelt ein Wabenplissee vollständig?",
+       "answer": "<p>Verdunkelnde Modelle gibt es. Der Lichtdurchlass ist je nach Stoff in einem weiten Bereich einstellbar; nicht jedes Modell verdunkelt vollständig. Auch beim Plissee gibt es einen Verdunkelungsstoff; prüfen Sie Ihre Wahl auf der Produktseite.</p>"
       },
       {
-       "question": "Wie groß ist die Preisdifferenz?",
-       "answer": "<p>Das Wabenplissee wird im Allgemeinen im Vergleich zum Plissee in der oberen Kategorie bepreist. Es variiert nach Maß und Stofftyp; für einen endgültigen Vergleich sollte ein Angebot auf Maß eingeholt werden.</p>"
+       "question": "Sollte man am Glasbalkon ein Plissee oder ein Wabenplissee verwenden?",
+       "answer": "<p>Beide werden am Glasbalkon eingesetzt. Ein Plissee wird an nicht zu öffnender Balkonverglasung mit dem verschraubten Modell oder dem bohrfreien Klemmfix-System befestigt. Steht die Wärmedämmung im Vordergrund, passt die Logik des Wabenplissees besser.</p>"
+      },
+      {
+       "question": "Lässt sich ein Wabenplissee an Sonderformen anbringen?",
+       "answer": "<p>Dazu gibt es keine geprüfte Angabe; der Hersteller sollte gefragt werden. Beim Plissee spielt die Glasform keine Rolle: Sie geben die Maße ein, und dreieckige, trapezförmige, runde und schräge Scheiben sind abgedeckt.</p>"
+      },
+      {
+       "question": "Kann man beim Plissee einen Wabenstoff wählen?",
+       "answer": "<p>Ja. Unter den Plissee-Optionen gibt es einen Stoff mit Wabenzellen; er kann die Wärme- und Schalldämmung unterstützen. Die Faltordnung bleibt beim Plissee, die Zellstruktur kommt vom Stoff.</p>"
       }
      ]
     }
@@ -571,163 +664,186 @@
   "fr": {
    "title": "Store plissé vs Store plissé nid d'abeille",
    "slug": "store-plisse-vs-store-plisse-nid-d-abeille",
-   "summary": "Le nid d'abeille est le cousin cellulaire du plissé. La structure nid d'abeille offre une isolation supérieure. Le plissé est produit plus compactement, économiquement et en tailles plus larges.",
-   "meta_title": "Store plissé vs Store plissé nid d'abeille",
-   "meta_description": "Store plissé vs Store plissé nid d'abeille : isolation thermique, prix, hauteur de ramassage et nettoyage comparés. Lequel vous convient le mieux ?",
+   "summary": "Le store nid d’abeille retient la chaleur par ses alvéoles ; le store plissé épouse la forme de la vitre. Huit critères, trois questions et un avis honnête.",
+   "meta_title": "Store plissé vs Store plissé nid d'abeille: avis",
+   "meta_description": "Store plissé vs Store plissé nid d'abeille: les alvéoles retiennent la chaleur, le plissé épouse la forme de la vitre. Huit critères et un avis honnête.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Les deux produits sont proches. Vus de l’intérieur, tous deux montrent des plis nets. La vraie différence tient à la structure. Le store nid d’abeille est composé d’au moins deux couches, et les alvéoles parallèles qui les séparent retiennent la chaleur. Le store plissé est un tissu plié en accordéon à une seule couche, mais ses options comprennent un tissu à alvéoles en nid d’abeille. Si la perte de chaleur sur une façade froide est votre priorité, la logique du nid d’abeille passe en premier. Pour un vitrage de forme, le store plissé est fait sur mesure. Pour un locataire qui ne peut pas percer, il existe la fixation Klemmfix. Le tableau ci-dessous compte huit critères ; les trois questions qui suivent resserrent le choix. Avant de choisir, notez sur une feuille les besoins de la pièce.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du store nid d’abeille selon huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Store plissé nid d'abeille"
+      "Store nid d’abeille",
+      "Avantage"
      ],
      "rows": [
       [
+       "Structure du tissu",
+       "Une seule couche en accordéon ; option de tissu à alvéoles aussi",
+       "Au moins deux couches avec des alvéoles d’air parallèles",
+       "Nid d’abeille"
+      ],
+      [
        "Isolation thermique",
-       "Partiellement",
-       "Le plus haut (cellulaire)"
+       "Peut aider avec un tissu à alvéoles",
+       "Deux couches et le tissu aluminium intercalé sont efficaces",
+       "Nid d’abeille"
       ],
       [
-       "Hauteur de pliage",
-       "Le plus compact",
-       "Partiellement"
+       "Réglage de la lumière",
+       "Voile, pare-soleil, mi-occultant, occultant",
+       "Passage de la lumière réglable sur une large plage",
+       "Égalité"
       ],
       [
-       "Prix",
-       "Plus économique",
-       "Segment supérieur"
+       "Obscurité totale",
+       "Possible avec un tissu occultant",
+       "Des modèles occultants existent",
+       "Égalité"
       ],
       [
-       "Occultation",
-       "Complet avec occultant",
-       "Complet avec occultant"
+       "Balcon vitré",
+       "Modèle à visser sur le vitrage non ouvrant",
+       "Vendu aussi pour les balcons vitrés",
+       "Égalité"
       ],
       [
-       "Nettoyage",
-       "Oui",
-       "Sensible à l'intérieur des cellules"
+       "Vitrage de forme",
+       "Convient aux surfaces triangulaires, trapézoïdales, rondes et inclinées",
+       "Confirmation du fabricant nécessaire pour les vitrages de forme",
+       "Store plissé"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Partiellement"
+       "Pose sans perçage",
+       "À crochets, adhésive ou Klemmfix",
+       "Varie selon le produit, à vérifier",
+       "Store plissé"
       ],
       [
-       "Apparence",
-       "Profil fin",
-       "Aspect nid d'abeille"
-      ],
-      [
-       "Isolation phonique",
-       "Partiellement",
-       "Oui"
+       "Ce qui fixe le prix",
+       "Dimensions, tissu, type de commande",
+       "Dimensions, couche de tissu, modèle",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Store plissé nid d abeille"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Techniquement deux produits de la même famille"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé nid d'abeille est en fait une variante avancée du store plissé : deux couches de tissu sont jointes en forme de nid d'abeille créant une cellule d'air à l'intérieur. Cette cellule agit comme une barrière d'isolation entre la vitre et la pièce.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé, en revanche, utilise un tissu de pliage monocouche. Il se plie plus compactement, a l'air plus fin et est généralement plus économique. Visuellement, les deux produits se ressemblent presque à l'identique côte à côte. La différence est dans la section transversale et les valeurs de performance.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Différence d'isolation"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>La structure cellulaire du nid d'abeille retient la chaleur d'été et le froid d'hiver contre la vitre. C'est le type de store intérieur le plus fort pour les économies d'énergie. Les versions double-cellule augmentent encore l'isolation. Comme le plissé est monocouche, son isolation est inférieure. Cependant, des tissus plissés cellulaires existent également.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Différences pratiques"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le plissé a une hauteur de pliage plus courte et fonctionne même sur des vitrages très étroits. Poussière/insectes peuvent pénétrer dans la structure cellulaire du nid d'abeille avec le temps. Le nettoyage nécessite de la prudence. De plus, le nid d'abeille est généralement fabriqué dans une plage de mesure plus étroite et à un prix plus élevé.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Se replie plus compactement, couvre à peine la vitre",
-      "Prix plus économique",
-      "Fabriqué dans une large plage de mesures",
-      "Application plus flexible sur fenêtres à forme",
-      "Pas d'accumulation de poussière à l'intérieur des cellules"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Store plissé nid d'abeille"
+     "text": "Choisir en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Quel critère fera le choix ? La réponse tient le plus souvent au principal souci de la pièce. Une façade froide, une pièce lente à chauffer ou un balcon étroit changent le classement. Cochez les trois questions ci-dessous devant la fenêtre, téléphone en main. Chaque choix vous rapproche d’un produit ; si les résultats se contredisent, demandez des échantillons de tissu pour les deux. Comptez aussi de combien de parties se compose la fenêtre. Prendre des notes sur votre téléphone suffit. Si vous gardez vos notes, vous n’hésiterez pas sur l’écran de commande. La réponse à la première question fixe le poids des autres. Dans la plupart des logements, cet ordre donne en quelques minutes <u>une direction nette</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Meilleure isolation thermique avec cellules d'air",
-      "Store intérieur le plus fort pour économies d'énergie",
-      "Avantage dans l'amortissement sonore",
-      "Performance supplémentaire avec versions double-cellule"
+      "<strong>La perte de chaleur est-elle le souci principal ?</strong> Si oui, regardez le store nid d’abeille ou un tissu plissé à alvéoles.",
+      "<strong>Le vitrage est-il de forme ou s’agit-il d’une vitre de balcon ?</strong> Dans ce cas, le store plissé est plus sûr, car il est fait sur mesure.",
+      "<strong>Pouvez-vous percer ?</strong> Si non, un store plissé à crochets, adhésif ou Klemmfix règle la question."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez une isolation maximale"
+     "text": "Alvéoles d’air et rétention de chaleur"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé nid d'abeille : à choisir si…</strong> Si les économies d'énergie sont critiques, la structure cellulaire du nid d'abeille est supérieure.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez une option plus économique et compacte"
+     "text": "<p>Sur la coupe d’un store nid d’abeille, on voit des alvéoles qui rappellent une ruche. Les alvéoles sont parallèles, et l’air y reste prisonnier. L’air immobile conduit mal la chaleur ; c’est cette couche près de la vitre qui ralentit le froid ou la chaleur. Si une surface revêtue d’aluminium s’intercale, l’effet se renforce. En hiver, la sensation de froid près de la fenêtre diminue ; en été, la chaleur qui s’infiltre est équilibrée. C’est l’un des premiers types de stores auxquels on pense pour conserver la chaleur. Un matériau à une seule couche ne peut pas former un vide de même profondeur. Tenez une coupe à la lumière, et cette organisation intérieure se remarque facilement. Tant que cette couche reste immobile, le transfert de chaleur ralentit.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé offre la même esthétique de pliage à un prix inférieur avec une plage de tailles plus large.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous avez des fenêtres triangulaires, rondes ou inclinées"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé fonctionne sur fenêtres à forme où le nid d'abeille est limité.</p>"
+     "text": "<p>Côté store plissé, la situation est la suivante : la plupart des tissus sont à une seule couche, mais il existe aussi une variante à structure nid d’abeille. Ce tissu peut aider à ralentir le passage de la chaleur et du bruit. Faute de données d’essai mesurées, il n’y a pas de chiffre de comparaison. Seule la direction est claire. Si votre but principal est de garder la chaleur, le store nid d’abeille est conçu pour cela. La structure alvéolée du store plissé partage l’idée tout en gardant <em>sa forme pliée</em>. Au moment de choisir, tenez l’échantillon contre la vitre et observez vous-même comment la lumière traverse les alvéoles. Une photo ne rend pas cette différence. Replié, un store plissé devient un petit paquet à une extrémité de la vitre et laisse le cadre à découvert.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Lumière et occultation"
     },
     {
      "type": "paragraph",
-     "text": "<p>Pour ces deux produits de la même famille, la décision dépend du budget d'isolation : nid d'abeille pour économies d'énergie maximales, plissé pour équilibre prix-performance et flexibilité de forme.</p>"
+     "text": "<p>Avec un store nid d’abeille, le passage de la lumière se règle sur une large plage. Un matériau semi-transparent éclaire doucement la pièce, un matériau foncé coupe la lumière. Des modèles occultants existent aussi. Un exemple mentionne double couche, polyester et aluminium de 25 mm. C’est la caractéristique d’un seul modèle, non une règle générale. Côté store plissé, les options sont les suivantes. Le voile adoucit la lumière et réduit la visibilité depuis l’extérieur. Un tissu pare-soleil sert à atténuer l’excès de luminosité. Le mi-occultant et l’occultant ajoutent de l’obscurité. Une chambre sombre peut se faire avec les deux familles. Le niveau d’occultation est indiqué sur la page produit ; lisez-le avant d’acheter.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Qu’est-ce qui se pose le plus facilement sur un balcon vitré ? Le store nid d’abeille est aussi vendu pour le balcon. Un store plissé se fixe sur un vitrage de balcon non ouvrant avec le modèle à visser ou avec le système Klemmfix, sans perçage. Sur les fenêtres ouvrantes, le modèle à crochets fait l’affaire ; il se retire facilement. Pour les vitrages qui ne sont pas rectangulaires, c’est-à-dire triangulaires, trapézoïdaux, ronds et inclinés, le store plissé est préparé selon vos dimensions de commande. Pour le nid d’abeille, il n’y a pas d’information vérifiée sur ces formes ; interrogez le fabricant. Mesurez partie par partie : notez séparément la largeur et la hauteur intérieures de chaque partie ouvrante. Le rendez-vous de relevé est gratuit dans les zones de service. Le guide est disponible sur le site.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et inconvénients"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les avantages du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Fait sur commande pour les vitrages triangulaires, trapézoïdaux, ronds et inclinés.",
+      "Se pose sans percer avec les options à crochets, adhésive et Klemmfix.",
+      "S’ouvre par le haut comme par le bas, si bien que seule la partie utile du store bouge.",
+      "Des mécanismes à chaînette, sans cordon et motorisés sont proposés.",
+      "Une éponge humide suffit pour le nettoyage."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les avantages du store nid d’abeille"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Isole grâce à au moins deux couches de tissu et à des alvéoles d’air.",
+      "Le tissu aluminium intercalé est efficace pour l’isolation thermique.",
+      "Le passage de la lumière se règle sur une large plage.",
+      "Des modèles occultants existent.",
+      "Vendu aussi pour les balcons vitrés."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le store nid d’abeille est-il plus adapté ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si la rétention de chaleur passe pour vous en premier, le store nid d’abeille convient mieux. Dans une pièce orientée au nord et lente à chauffer, ou sous les combles, cette structure est utile. Si vous cherchez une structure intérieure à deux couches, le tissu à une seule couche du store plissé peut ne pas suffire. Un tissu plissé à alvéoles est une solution intermédiaire, mais n’offre pas la même profondeur. Si votre vitre est un rectangle standard, ou si percer ne pose aucun problème, les atouts du store plissé n’entrent pas en jeu. Le store nid d’abeille est alors <em>un choix raisonnable</em>. Le prix des deux produits dépend toujours des dimensions, du tissu et du type de commande. Ici, c’est l’orientation de la pièce qui l’emporte.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La première erreur est de croire les deux produits identiques. Malgré une apparence proche, les coupes diffèrent, et les attentes doivent s’y adapter. La deuxième est de mesurer à l’extérieur du cadre. La mesure intérieure fait foi, et chaque ouvrant est noté séparément. La troisième est de fonder son attente de chaleur sur une seule phrase publicitaire. Les valeurs données par les fabricants varient selon les conditions de laboratoire, alors que la vitre de votre logement offre d’autres conditions. Demander un échantillon et voir le matériau à la lumière de votre pièce réduit les trois. Il n’est pas nécessaire d’acheter pour demander un échantillon. Aucune des trois erreurs ne demande une leçon coûteuse ; toutes se voient d’avance. Elles restent petites, mais peuvent conduire au mauvais produit.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si votre choix est clair, commencez par le catalogue. Le tissu à alvéoles et les autres textures sont côte à côte. Un échantillon montre la teinte et le passage de la lumière dans votre propre pièce. Un rendez-vous, lui, réduit l’écart de mesure. Pour comparer avec d’autres types de stores, ouvrez la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. Suivre les trois étapes dans l’ordre réduit le risque de mauvaise commande. Deux textures qui paraissent identiques sur une photo peuvent se comporter différemment dans une pièce. Le dernier mot revient à l’aspect de l’échantillon dans votre pièce. Placer deux textures côte à côte dans le catalogue supprime la supposition. Cet ordre évite un mauvais achat dès le départ. Le guide de mesure est sur le site, écrit pas à pas.</p><ol><li>Consultez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +854,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Quelle est la différence entre nid d'abeille et plissé ?",
-       "answer": "<p>Le nid d'abeille se compose d'un tissu cellulaire bicouche et mène en isolation ; le plissé est un tissu de pliage monocouche, plus compact et économique. Ils se ressemblent beaucoup.</p>"
+       "question": "Le store nid d’abeille et le store plissé, est-ce la même chose ?",
+       "answer": "<p>Non, mais ils sont proches. Le store nid d’abeille est un tissu à au moins deux couches avec des alvéoles d’air parallèles. Le store plissé est un tissu plié en accordéon à une seule couche ; parmi ses options figure aussi un tissu à alvéoles en nid d’abeille.</p>"
       },
       {
-       "question": "Le nid d'abeille convient-il aux fenêtres à forme ?",
-       "answer": "<p>Limitée. Le tissu cellulaire du nid d'abeille n'est pas aussi flexible que le plissé dans les formes spéciales ; sur fenêtres triangulaires, rondes et inclinées, le plissé est le choix le plus sûr.</p>"
+       "question": "Un store nid d’abeille isole-t-il thermiquement ?",
+       "answer": "<p>Oui. Au moins deux couches de tissu et les alvéoles d’air intercalées retiennent la chaleur. Le tissu aluminium intercalé est efficace pour l’isolation thermique. Pour une valeur de performance mesurée, consultez la page produit et les données du fabricant.</p>"
       },
       {
-       "question": "Lequel isole mieux ?",
-       "answer": "<p>Nid d'abeille. Les espaces d'air à l'intérieur des cellules coupent le pont thermique. Le plissé est monocouche ; cependant, des tissus plissés cellulaires offrent une solution intermédiaire.</p>"
+       "question": "Un store nid d’abeille occulte-t-il totalement ?",
+       "answer": "<p>Des modèles occultants existent. Le passage de la lumière se règle sur une large plage selon le tissu ; tous les modèles n’occultent pas totalement. Le store plissé propose aussi un tissu occultant ; vérifiez votre choix sur la page produit.</p>"
       },
       {
-       "question": "Quelle est la différence de prix ?",
-       "answer": "<p>Le nid d'abeille est généralement prixé dans le segment supérieur par rapport au plissé. Cela varie selon la mesure et le type de tissu ; pour une comparaison définitive, un devis sur mesure doit être obtenu.</p>"
+       "question": "Faut-il choisir un store plissé ou un nid d’abeille pour un balcon vitré ?",
+       "answer": "<p>Les deux s’utilisent sur un balcon vitré. Le store plissé se fixe sur un vitrage de balcon non ouvrant avec le modèle à visser ou avec le système Klemmfix, sans perçage. Si l’isolation thermique passe en premier, la logique du nid d’abeille convient mieux.</p>"
+      },
+      {
+       "question": "Peut-on poser un store nid d’abeille sur un vitrage de forme ?",
+       "answer": "<p>Il n’existe pas d’information vérifiée sur ce point ; il faut interroger le fabricant. Avec le store plissé, la forme du vitrage n’importe pas : vous saisissez les dimensions, et les vitres triangulaires, trapézoïdales, rondes et inclinées sont couvertes.</p>"
+      },
+      {
+       "question": "Peut-on choisir un tissu nid d’abeille pour un store plissé ?",
+       "answer": "<p>Oui. Parmi les options du store plissé figure un tissu à alvéoles en nid d’abeille ; il peut contribuer à l’isolation thermique et phonique. L’ordre des plis reste celui du store plissé, la structure alvéolée vient du tissu.</p>"
       }
      ]
     }
@@ -760,163 +884,186 @@
   "nl": {
    "title": "Plisségordijn vs. Honingraat-plissé",
    "slug": "plissegordijn-vs-honingraat-plisse",
-   "summary": "Honingraat is de cellulaire verwant van plissé. De honingraatstructuur biedt superieure isolatie. Plissé wordt compacter, economischer en in grotere maten geproduceerd.",
-   "meta_title": "Plisségordijn vs. Honingraat-plissé: isolatie en prijs",
-   "meta_description": "Plisségordijn vs. Honingraat-plissé: warmte-isolatie, prijs, stapelhoogte en reiniging vergeleken. Zie welke van de twee het best bij uw raam past.",
+   "summary": "Een honingraat-plissé houdt warmte vast met luchtcellen; het plisségordijn volgt de vorm van het glas. Tabel met acht criteria, drie vragen en een eerlijk oordeel.",
+   "meta_title": "Plisségordijn vs. Honingraat-plissé: isolatie en keuze",
+   "meta_description": "Plisségordijn vs. Honingraat-plissé: luchtcellen houden warmte vast, plissé volgt de glasvorm. Acht criteria, drie vragen en een eerlijk oordeel.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>De twee producten zijn nauw verwant. Van binnenuit tonen beide scherpe plooien. Het echte verschil zit in de opbouw. Een honingraat-plissé bestaat uit minstens twee lagen, en de parallelle cellen ertussen houden warmte vast. Een plisségordijn is een enkellaags harmonicaweefsel, maar onder de opties zit ook een stof met honingraatcellen. Staat warmteverlies bij een koude gevel voorop, dan komt de logica van het honingraat-plissé eerst. Voor glas in bijzondere vormen wordt het plisségordijn op maat gemaakt. Voor een huurder die niet kan boren is er de Klemmfix-bevestiging. De tabel hieronder noemt acht criteria; de drie vragen daarna beperken de keuze. Schrijf vóór het kiezen op een blad wat de kamer nodig heeft.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plisségordijn en honingraat-plissé vergeleken op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Honingraat-plissé"
+      "Honingraat-plissé",
+      "Voordeel"
      ],
      "rows": [
       [
+       "Stofopbouw",
+       "Enkellaags harmonica; ook een stof met honingraatcellen te kiezen",
+       "Minstens twee lagen met parallelle luchtcellen",
+       "Honingraat"
+      ],
+      [
        "Warmte-isolatie",
-       "Gedeeltelijk",
-       "Hoogste (cellulair)"
+       "Kan helpen met een stof met honingraatcellen",
+       "Twee lagen en de aluminiumstof ertussen zijn effectief",
+       "Honingraat"
       ],
       [
-       "Verzamelhoogte",
-       "Meest compact",
-       "Gedeeltelijk"
+       "Lichtregeling",
+       "Transparant, zonwerend, lichtdempend, verduisterend",
+       "Lichtdoorlating in een breed bereik instelbaar",
+       "Gelijk"
       ],
       [
-       "Prijs",
-       "Economischer",
-       "Bovenste segment"
+       "Volledige duisternis",
+       "Mogelijk met verduisterende stof",
+       "Verduisterende modellen zijn verkrijgbaar",
+       "Gelijk"
       ],
       [
-       "Blackout",
-       "Volledig met blackout",
-       "Volledig met blackout"
+       "Glazen balkon",
+       "Model met schroeven op glas dat niet opengaat",
+       "Ook verkocht voor glazen balkons",
+       "Gelijk"
       ],
       [
-       "Schoonmaak",
-       "Ja",
-       "Gevoelig binnen cellen"
+       "Glas in bijzondere vormen",
+       "Past op driehoekige, trapeziumvormige, ronde en schuine vlakken",
+       "Bevestiging van de fabrikant nodig voor glas in bijzondere vormen",
+       "Plisségordijn"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Gedeeltelijk"
+       "Montage zonder boren",
+       "Haken, plakken of Klemmfix",
+       "Verschilt per product, te controleren",
+       "Plisségordijn"
       ],
       [
-       "Uiterlijk",
-       "Dun profiel",
-       "Honingraat-uiterlijk"
-      ],
-      [
-       "Geluid-isolatie",
-       "Gedeeltelijk",
-       "Ja"
+       "Wat de prijs bepaalt",
+       "Afmeting, stof, bedieningstype",
+       "Afmeting, stoflaag, model",
+       "Gelijk"
       ]
-     ],
-     "caption": "Plissé vs Honingraat-plissé vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Technisch twee producten van dezelfde familie"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het honingraat-plissé is eigenlijk een geavanceerde variant van het plissé-gordijn: twee stoflagen worden in honingraatvorm verbonden en creëren een luchtcel binnenin. Deze cel fungeert als isolatiebarrière tussen glas en kamer.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het plissé-gordijn daarentegen gebruikt een eenlaags vouwende stof. Het vouwt compacter, ziet er dunner uit en is over het algemeen economischer. Visueel zien de twee producten er naast elkaar bijna identiek uit. Het verschil zit in de dwarsdoorsnede en prestatiewaarden.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Isolatieverschil"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>De honingraatcelstructuur houdt zomerse warmte en winterse kou tegen het glas. Het is het sterkste binnenplissé-type voor energiebesparing. Dubbele-cel versies verhogen de isolatie verder. Aangezien plissé eenlaags is, is zijn isolatie lager. Cellulaire plissé-stoffen bestaan echter ook.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Praktische verschillen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plissé heeft een kortere verzamelhoogte en werkt zelfs op zeer smal glas. Stof/insecten kunnen in de loop van de tijd in de honingraatcelstructuur binnendringen. Het schoonmaken vereist zorg. Ook wordt honingraat-plissé over het algemeen in een smaller meetbereik en tegen een hogere prijs gemaakt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Verzamelt compacter, bedekt het glas nauwelijks",
-      "Economischere prijs",
-      "Gemaakt in een breed meetbereik",
-      "Flexibelere toepassing op vormramen",
-      "Geen stofophoping binnen cellen"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Honingraat-plissé voordelen"
+     "text": "Kiezen met drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Welk criterium beslist de keuze? Het antwoord ligt meestal in het grootste probleem van de kamer. Een koude gevel, een kamer die laat warm wordt of een smal balkon verandert de rangorde. Kruis de drie vragen hieronder aan voor het raam, telefoon in de hand. Elke keuze brengt u dichter bij één product; spreken de uitkomsten elkaar tegen, vraag dan voor beide een stofstaal aan. Tel ook uit hoeveel delen het raam bestaat. Notities bijhouden op uw telefoon volstaat. Bewaart u uw notities, dan aarzelt u niet op het bestelscherm. Het antwoord op de eerste vraag bepaalt het gewicht van de rest. In de meeste huizen geeft deze volgorde in een paar minuten <u>een duidelijke richting</u>.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Beste warmte-isolatie met luchtcellen",
-      "Sterkste binnenplissé voor energiebesparing",
-      "Voordeel bij geluidsdemping",
-      "Extra prestatie met dubbele-cel versies"
+      "<strong>Is warmteverlies het grootste probleem?</strong> Zo ja, kijk dan naar honingraat-plissé of een plisségordijn met honingraatstof.",
+      "<strong>Is het glas in een bijzondere vorm, of een balkonruit?</strong> Dan is het plisségordijn veiliger, omdat het op maat wordt gemaakt.",
+      "<strong>Kunt u boren?</strong> Zo niet, dan lost een plisségordijn met haken, plakbevestiging of Klemmfix het op."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u maximale isolatie wilt"
+     "text": "Luchtcellen en warmtebehoud"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Honingraat-plissé als…</strong> Als energiebesparing kritiek is, is de celstructuur van honingraat-plissé superieur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u een economischer en compacterere optie wilt"
+     "text": "<p>In de doorsnede van een honingraat-plissé ziet u cellen die aan een bijenkorf doen denken. De cellen liggen parallel, en er blijft lucht in opgesloten. Stilstaande lucht geleidt warmte slecht; het is deze laag vlak bij het glas die kou of hitte afremt. Komt er een met aluminium bekleed oppervlak tussen, dan wordt het effect sterker. In de winter neemt de kilte bij het raam af; in de zomer wordt de binnendringende hitte gebalanceerd. Het is een van de eerste soorten raambekleding waaraan men denkt bij warmtebehoud. Een enkellaags materiaal kan geen ruimte van dezelfde diepte vormen. Houd een doorsnede tegen het licht en u ziet deze innerlijke ordening makkelijk. Zolang deze laag stilstaat, vertraagt de warmteoverdracht.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé biedt dezelfde vouwworstesthetiek tegen een lagere prijs met breder maatbereik.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u driehoekige, ronde of schuine ramen heeft"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé werkt op vormramen waar honingraat-plissé beperkt is.</p>"
+     "text": "<p>Aan de kant van het plisségordijn ligt het zo: de meeste stoffen zijn enkellaags, maar er is ook een stof met honingraatstructuur. Deze stof kan helpen de doorgang van warmte en geluid te vertragen. Omdat er geen gemeten testgegevens zijn, is er geen vergelijkingscijfer. Alleen de richting is duidelijk. Gaat het u vooral om warmtebehoud, dan is het honingraat-plissé daarvoor ontworpen. De honingraatstructuur van het plisségordijn deelt het idee en behoudt <em>zijn plooivorm</em>. Houd bij het kiezen het staal tegen het raam en bekijk zelf hoe het licht door de cellen valt. Een foto brengt dit verschil niet over. Opgevouwen wordt een plisségordijn een klein pakketje aan één kant van het glas en laat het kozijn vrij.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Licht en verduistering"
     },
     {
      "type": "paragraph",
-     "text": "<p>Voor deze twee producten van dezelfde familie hangt de beslissing af van het isolatiebudget: honingraat-plissé voor maximale energiebesparing, plissé voor prijs-prestatieratio en vormflexibiliteit.</p>"
+     "text": "<p>Bij een honingraat-plissé is de lichtdoorlating in een breed bereik in te stellen. Een half doorzichtig materiaal verlicht de kamer zacht, een donker materiaal houdt het licht tegen. Er zijn ook verduisterende modellen. Een voorbeeld noemt dubbel, polyester en 25 mm aluminium. Dat is een eigenschap van één model, geen algemene regel. Bij het plisségordijn zijn de opties als volgt. Transparant verzacht het licht en vermindert de inkijk van buitenaf. Een zonwerende stof dempt te veel helderheid. Lichtdempend en verduisterend voegen duisternis toe. Een donkere slaapkamer is met beide families in te richten. Het verduisteringsniveau staat op de productpagina; lees het vóór de aankoop.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en afmetingen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wat is makkelijker te monteren op een glazen balkon? Het honingraat-plissé wordt ook voor balkons verkocht. Een plisségordijn wordt op glas van een balkon dat niet opengaat bevestigd met het model met schroeven of met het systeem Klemmfix, dat niet boort. Op te openen ramen doet het type met haken het werk; het is makkelijk te verwijderen. Voor glas dat niet rechthoekig is, dus driehoekig, trapeziumvormig, rond en schuin, wordt een plisségordijn volgens uw bestelmaat gemaakt. Voor honingraat is er over deze vormen geen geverifieerde informatie; vraag het de fabrikant. Meet deel voor deel: noteer de binnenbreedte en binnenhoogte van elk te openen deel apart. De opmeetafspraak is in servicegebieden gratis. De gids is beschikbaar op de site.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van het plisségordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Op bestelling gemaakt voor driehoekig, trapeziumvormig, rond en schuin glas.",
+      "Zonder boren te monteren met de opties haken, plakken en Klemmfix.",
+      "Gaat van boven en van onder open, zodat alleen het benodigde deel van de bekleding beweegt.",
+      "Mechanismen met ketting, koordloos en gemotoriseerd zijn beschikbaar.",
+      "Voor het schoonmaken volstaat een vochtige spons."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van het honingraat-plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Isoleert met minstens twee stoflagen en luchtcellen.",
+      "De aluminiumstof ertussen is effectief voor warmte-isolatie.",
+      "De lichtdoorlating is in een breed bereik instelbaar.",
+      "Verduisterende modellen zijn verkrijgbaar.",
+      "Ook verkocht voor glazen balkons."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is een honingraat-plissé de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Gaat warmtebehoud voor u voor, dan past het honingraat-plissé beter. In een kamer op het noorden die laat warm wordt, of onder het dak, loont deze opbouw. Zoekt u een tweelaagse binnenopbouw, dan is de enkellaagse stof van het plisségordijn misschien niet genoeg. Een plisségordijn met honingraatstof is een tussenoplossing, maar geeft niet dezelfde diepte. Is uw glas een gewone rechthoek, of is boren geen probleem, dan komen de voordelen van het plisségordijn niet tot hun recht. Dan is een honingraat-plissé <em>een redelijke keuze</em>. De prijs van beide producten hangt nog steeds af van afmeting, stof en bedieningstype. Hier geeft de ligging van de kamer de doorslag.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De eerste fout is de twee producten voor gelijk houden. Ze lijken op elkaar, maar de doorsneden verschillen, en uw verwachtingen moeten daarop worden afgestemd. De tweede is aan de buitenkant van het kozijn meten. De binnenmaat telt, en elke vleugel wordt apart genoteerd. De derde is uw warmteverwachting baseren op één reclamezin. Waarden van fabrikanten verschillen per laboratoriumomstandigheid, terwijl het glas in uw huis andere omstandigheden biedt. Een stofstaal aanvragen en het materiaal in het licht van uw kamer zien, vermindert alle drie. U hoeft niets te kopen om een stofstaal aan te vragen. Geen van de drie fouten vraagt om een dure les; alle zijn van tevoren te zien. Ze blijven klein, maar kunnen tot het verkeerde product leiden.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is uw keuze duidelijk, begin dan bij de catalogus. Stof met honingraatcellen en andere structuren liggen naast elkaar. Een stofstaal toont de tint en de lichtdoorgang in uw eigen kamer. Een afspraak verkleint op haar beurt de meetafwijking. Voor een vergelijking met andere soorten raambekleding opent u de <a href=\"/nl/vergelijkingen/\">vergelijkingenpagina</a>. De drie stappen op volgorde zetten verkleint het risico op een verkeerde bestelling. Twee structuren die op een foto hetzelfde lijken, kunnen zich in een kamer anders gedragen. Het laatste woord is aan hoe het staal in uw kamer staat. Twee structuren in de catalogus naast elkaar leggen haalt het gokken weg. Deze volgorde voorkomt een misser vanaf het begin. De meetgids staat op de site, stap voor stap beschreven.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Maak een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1074,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Wat is het verschil tussen honingraat- en plissé?",
-       "answer": "<p>Honingraat-plissé bestaat uit tweelaags cellulair stof en leidt bij isolatie; plissé is eenlaags vouwende stof, compacter en economischer. Ze zien er erg vergelijkbaar uit.</p>"
+       "question": "Zijn honingraat-plissé en plisségordijn hetzelfde?",
+       "answer": "<p>Nee, maar ze zijn verwant. Een honingraat-plissé is een stof met minstens twee lagen en parallelle luchtcellen. Het plisségordijn is een enkellaags harmonicaweefsel; onder de opties van het plisségordijn zit ook een stof met honingraatcellen.</p>"
       },
       {
-       "question": "Past honingraat-plissé op vormramen?",
-       "answer": "<p>Beperkt. Het cellulaire stof van honingraat-plissé is niet zo flexibel als plissé bij speciale vormen; op driehoekige, ronde en schuine ramen is plissé de veiligere keuze.</p>"
+       "question": "Geeft een honingraat-plissé warmte-isolatie?",
+       "answer": "<p>Ja. Minstens twee stoflagen en de luchtcellen ertussen houden warmte vast. De aluminiumstof ertussen is effectief voor warmte-isolatie. Kijk voor een gemeten prestatiewaarde op de productpagina en in de gegevens van de fabrikant.</p>"
       },
       {
-       "question": "Wat isoleert beter?",
-       "answer": "<p>Honingraat-plissé. De luchtruimtes binnen cellen doorsnijden de warmtebrug. Plissé is eenlaags; echter bieden cellulaire plissé-stoffen een middensegmentoplossing.</p>"
+       "question": "Verduistert een honingraat-plissé volledig?",
+       "answer": "<p>Er zijn verduisterende modellen. De lichtdoorlating is afhankelijk van de stof in een breed bereik instelbaar; niet elk model verduistert volledig. Ook het plisségordijn heeft een verduisterende stof; controleer uw keuze op de productpagina.</p>"
       },
       {
-       "question": "Hoe groot is het prijsverschil?",
-       "answer": "<p>Honingraat-plissé wordt over het algemeen geprijsd in het bovenste segment vergeleken met plissé. Het varieert naar maat en stoftype; voor een definitieve vergelijking moet een offerte op maat worden verkregen.</p>"
+       "question": "Moet ik op een glazen balkon een plisségordijn of een honingraat-plissé gebruiken?",
+       "answer": "<p>Beide worden op glazen balkons gebruikt. Een plisségordijn wordt op glas van een balkon dat niet opengaat bevestigd met het model met schroeven of met het systeem Klemmfix, dat niet boort. Staat warmte-isolatie voorop, dan past de logica van het honingraat-plissé beter.</p>"
+      },
+      {
+       "question": "Kan een honingraat-plissé op glas in bijzondere vormen?",
+       "answer": "<p>Daarover is geen geverifieerde informatie; de fabrikant moet worden gevraagd. Bij het plisségordijn maakt de glasvorm niet uit: u voert de maten in, en driehoekige, trapeziumvormige, ronde en schuine ruiten vallen eronder.</p>"
+      },
+      {
+       "question": "Kan ik bij een plisségordijn een honingraatstof kiezen?",
+       "answer": "<p>Ja. Onder de opties van het plisségordijn zit een stof met honingraatcellen; die kan helpen bij warmte- en geluidsisolatie. De plooiordening blijft bij het plisségordijn, de celstructuur komt van de stof.</p>"
       }
      ]
     }

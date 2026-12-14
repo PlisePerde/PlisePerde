@@ -20,7 +20,7 @@ final class StyleguidePages
     /** Route names of the storefront pages that need no data to open. */
     private const array STATIC_ROUTES = [
         'home', 'search', 'blog', 'contact', 'cart', 'checkout', 'compare', 'favorites', 'finder', 'samples',
-        'appointment.request', 'dealer.application', 'order.lookup', 'privacy.request', 'cookie.preferences', 'review.access',
+        'appointment.request', 'order.lookup', 'privacy.request', 'cookie.preferences', 'review.access',
         'store.reviews', 'site-map', 'pwa.offline',
         'legal.privacy_policy.tr', 'legal.kvkk_notice.tr', 'legal.cookie_policy.tr', 'legal.distance_sales_contract.tr',
         'legal.preliminary_information_form.tr', 'legal.return_policy.tr', 'legal.delivery_policy.tr', 'legal.terms_of_use.tr',

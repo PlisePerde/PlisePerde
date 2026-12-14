@@ -4,163 +4,195 @@
   "tr": {
    "title": "Plise Perde vs Fon Perde",
    "slug": "plise-perde-vs-fon-perde",
-   "summary": "Fon perde hacimli ve dekoratif. Plise perde minimal ve fonksiyonel. Stil ve işlev karşılaştırmasıyla birlikte kombinasyon önerileri.",
-   "meta_title": "Plise Perde vs Fon Perde: Minimal mi Klasik mi?",
-   "meta_description": "Plise Perde vs Fon Perde: estetik, yer kaplaması, karartma ve küçük oda uyumu. İkisini birlikte kullanma önerileriyle karşılaştırmayı inceleyin.",
+   "summary": "Fon perde tülü tamamlayan dekoratif bir perdedir, plise perde ise camın içinde ayarlanır. Sekiz ölçütlü tablo, üç soruluk rehber ve fonun öne çıktığı durumlar.",
+   "meta_title": "Plise Perde vs Fon Perde: Farklar ve Seçim",
+   "meta_description": "Plise Perde vs Fon Perde: Fon tülü tamamlayan dekoratif perdedir, plise camın içinde ayarlanır. Sekiz ölçütlü tablo, üç soruluk rehber ve fonun güçlü yanı.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Fon perde, pencerenin iki yanına asılan dekoratif bir perdedir. Tülle birlikte kullanılır, tülü bütünler. Plise perde ise camın içinde, harmonika gibi katlanan tek katmanlı bir yapı kurar. İkisi bu yüzden birbirinin rakibi olmaktan çok, farklı işler görür. Fonun gücü malzeme, renk ve desen çeşididir. Plisenin gücü ayar, ölçü ve montajdır. İki ürün, aşağıdaki sekiz satırda sırayla sınanır. Ardından üç soru yönünüzü belirler. Tabloda her satırın kazananı açıkça yazılıdır; berabere satırlar da belirtilir. Bir yandan evinizdeki salonu hayal edin; yargınız kolaylaşır.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plise perde ile fon perdenin sekiz ölçütte karşılaştırması",
      "columns": [
       "Ölçüt",
       "Plise Perde",
-      "Fon Perde"
+      "Fon Perde",
+      "Öne Çıkan"
      ],
      "rows": [
       [
-       "Estetik etki",
-       "Minimal, modern",
-       "Görkemli, klasik"
+       "Dekoratif etki",
+       "Sade, camı çerçevesiyle öne çıkarır",
+       "Kumaş, renk ve desen zenginliği",
+       "Fon"
       ],
       [
-       "Yer kaplaması",
-       "Sıfır (cam üzeri)",
-       "Duvar + derinlik"
+       "Kumaş, renk, desen",
+       "Kumaş serisine göre",
+       "Seçenekleri çok",
+       "Fon"
+      ],
+      [
+       "Tülle birlikte kullanım",
+       "Tül kumaş seçeneği var",
+       "Tülü tamamlar",
+       "Fon"
+      ],
+      [
+       "Işık ayarı",
+       "Üst-alt çift yönlü, kademeli",
+       "Kumaşa göre",
+       "Plise"
       ],
       [
        "Karartma",
-       "Blackout ile tam",
-       "Blackout kumaşla (kenar sızdırır)"
+       "Karartmasız, yarı ve tam karartmalı",
+       "Kumaşa göre",
+       "Plise"
       ],
       [
-       "Kısmi örtme",
-       "Evet",
-       "Kısmen"
+       "Yerleşim",
+       "Camın içinde, toplandığında az yer kaplar",
+       "Pencerenin iki yanında",
+       "Plise"
       ],
       [
-       "Yıkama",
-       "Silinir/yıkanır",
-       "Kumaşa göre kuru temizleme"
+       "Montaj",
+       "Kancalı, vidalı, yapışkanlı ya da klemmfix",
+       "Ürüne göre değişir",
+       "Plise"
       ],
       [
-       "Şekilli pencere",
-       "Evet",
-       "Hayır"
-      ],
-      [
-       "Fiyat",
-       "Orta",
-       "Kumaşa göre değişken"
-      ],
-      [
-       "Küçük oda uyumu",
-       "Evet",
-       "Kısmen"
+       "Fiyatı belirleyenler",
+       "Ebat, kumaş, kontrol tipi",
+       "Ebat, kumaş, dikim tipi",
+       "Berabere"
       ]
-     ],
-     "caption": "Plise Perde ile Fon Perde karşılaştırma tablosu"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "İki Zıt Estetik Anlayış"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Fon perde kornişe takılan, hacimli ve dekoratif bir klasik iç perde: kadife, keten, saten gibi kalın kumaşlarla mekâna ağırlık ve sıcaklık katar. Plise perde ise cam üzerine takılan, katlandığında neredeyse görünmez olan minimal bir güneşlik.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Bu iki ürün zıt anlayışları temsil eder: fon perde \"doku ve görkem\" sunar. Plise perde \"temiz hat ve fonksiyon\" sunar.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Fonksiyonel Karşılaştırma"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Fon perde kumaş kalınlığına göre karartma sağlayabilir (blackout fon).. Ancak ayar kademesiz — ya açık ya kapalı ve kenarlardan ışık sızar. Plise cam üzerinde çalıştığı için kenar sızdırmazlığı iyidir, kısmi konumlarda durabilir ve camla birlikte hareket eder.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Yer Kullanımı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Fon perde duvar genişliği ve derinlik ister. Küçük odalarda ve mobilya önünde sorun olur. Plise perde cam düzleminde kalır, sıfır yer kaplar — küçük odalar, mutfak, banyo ve şekilli pencerelerde tek seçenek.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perde Artıları"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Sıfır yer kaplar, cam düzleminde kalır",
-      "Kısmi konumda durabilir (top-down)",
-      "Kenarlardan ışık sızdırmaz",
-      "Şekilli ve dar pencerelere uyar",
-      "Modern minimal estetik"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fon Perde Artıları"
+     "text": "Üç Soruda Tercih"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Önce odanın rolünü düşünün. Salon şıklık ister, çalışma odası denge ister. Rol belli olunca üç soru işi hızla çözer. Sorular tek tek ilerler, her yanıt bir adayı eler. Cevaplarınızı not defterine geçirin; sipariş sırasında bu notlara dönersiniz. Pencerenin iki yanında boş duvar payı olup olmadığına da bakın. Fon yanlara asılacağı için bu boşluk önem taşır. Rol netleşmeden ürün listelerine bakmak vakit kaybettirir. <u>Boş alan</u> dar ise plise daha rahat yerleşir. Notlarınız tamamlanınca seçenekleri aynı listede karşılaştırın.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Mekâna sıcaklık ve görkem katar",
-      "Kalın kumaşla ses ve kısmi ısı yalıtımı",
-      "Tül ile klasik kombinasyon",
-      "Kumaş zenginliği: kadife, keten, saten"
+      "<strong>Yanlarda duvar payı var mı?</strong> Yoksa plise uygundur; varsa ikinci soruya geçin.",
+      "<strong>Süs önde mi?</strong> Evetse fon öne çıkar; hayırsa üçüncü soruya bakın.",
+      "<strong>Aydınlığı kademeli mi ayarlayacaksınız?</strong> Evetse plise gidin; hayırsa fon yeterli olabilir."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Hangisini Seçmelisiniz?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Klasik veya görkemli dekorasyon anlayışınız varsa"
+     "text": "Süs Rolü: Fon Neyi Taşır?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Fon Perde seçin eğer…</strong> Fon perde tül ile birlikte mekânı tamamlar; plise tek başına o sıcaklığı vermez.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Küçük oda veya minimal tarz istiyorsanız"
+     "text": "<p>Fon, perdenin süs yönünü taşır. Tülle birlikte asıldığında onu bütünler. İki yana açılan örtü, çerçeveyi iki yandan kuşatır. Kumaş, renk ve desen seçenekleri çoktur. Pilesiz modelleri de bulunur; bir üründe pilesiz dikim ile kadife görünümlü kumaş birleşir. Bu birleşim düz, sade bir akış arayanlara uyar. Pilesiz dikim kumaşı düz bırakır, pileli dikim bollaştırır. Kadife görünümlü yüzey odaya ağırlık katar. Böylece pencere önü iki katmanlı bir düzene kavuşur. Dekoru perdeyle kurmak isteyen için fon ana oyuncudur, ortamın tonunu belirler.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise yer kaplamaz, temiz hat sunar; dar alanlarda fon hacmi boğucu olur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Pencereyi sık açıyor veya cam üzeri çözüm istiyorsanız"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plise Perde seçin eğer…</strong> Plise kanatla birlikte hareket eder; fon perde camdan bağımsız asılı kalır.</p>"
+     "text": "<p>Plise dekoru başka yoldan kurar. Tek yüzey hâlinde katlanır, toplandığında dar bir alan tutar, çerçeveyi açıkta tutar. Süs, dokuma serisinden gelir; sade bir çizgi ister. Tül türü gün ışığını yumuşatır. Güneşlik yoğun parlaklığı keser. Yarı karartma ile blackout, ışığı büyük ölçüde engeller. Honeycomb dokuma ısıyı ve sesi tutmaya yardımcı olabilir. Üst-alt çift yönlü kontrol, alt bölümü kapalı tutarken üst bölümü açar. Fon süs getirir; plise ise süsü ayarla birleştirir. Boşluğu fonla doldurmak şart değildir; cam kendi başına bir çerçeve sunar.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sonuç"
+     "text": "Işık ve Yerleşim"
     },
     {
      "type": "paragraph",
-     "text": "<p>Stil kararıdır: klasik görkem için fon, minimal fonksiyon için plise. En dengeli sonuç ikisinin kombinasyonudur — fon dekorasyonu, plise ışık ve mahremiyet kontrolünü üstlenir.</p>"
+     "text": "<p>Fon yan taraflara asıldığından cam açık bırakılabilir, örtü kenarlara çekilir. Cam bu durumda tamamen ortada kalır. Tül aynı anda süzme görevini üstlenir. Plisede perde camın içinde kalır ve ışığı kısım kısım ayarlar. Toplandığında az yer kaplar. Mobilya yakınındaki ya da dar duvarlı bir cam için bu fark işlevseldir. Balkon kapısı yanındaki yer çoğu zaman eşyayla dolu olur. Fonun ihtiyaç duyduğu yan boşluk plisede aranmaz; bu da küçük odalarda yer kazandırır. Plise ise cam hizasında durur.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montaj ve Boyut"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plisede delmeden takılan seçenekler vardır. Açılır camlarda kancalı tip iş görür. Sabit balkon camı ile PVC doğrama için vidalı tip vardır. Yapışkanlı olanı da mevcuttur. Yay gergili klemmfix sistemde kablo yoktur, cam kanadı delinmez. Fonun asılma biçimi ürüne göre değişir; ayrıntıyı sayfasından öğrenin. Boyutu iç cam boyu tayin eder; açılır kanatların her biri ayrı ölçülür. Dış ölçü değil, cam boyu esas alınır. <u>Keşif randevusu</u> alırsanız hizmet bölgelerinde bedelsizdir. Rehber sitede hazırdır. Delik açmadan çözmek isteyenler önce klemmfix ile kancalı tiplere bakabilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Bakım ve Temizlik"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Plise nemli bezle ya da süngerle temizlenir, bunun için perdeyi kaldırmak gerekmez. Sert ürünler yüzeye zarar verebilir; ılık su ile yumuşak bez yeterlidir. Fon için bakım talimatı malzemeye bağlıdır. Alırken etiketi ve sayfadaki notu okuyun. Dokulu örtülerde bu bilgi özellikle işe yarar. İki perde türünde de toz gün geçtikçe birikir. Düzenli ve hafif bir silme, bakımı ağırlaştırmadan sürdürmenizi sağlar. Güneşin vurduğu kenarları arada kontrol etmek de iyi bir alışkanlıktır. Kolaylık, günlük kullanımda sık unutulan bir ölçüttür.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Artı ve Eksiler"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Plise Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Matkap istemeyen çeşitleri vardır: kancalı, vidalı, yapışkanlı.",
+      "Biçimi düzensiz camlara özel ölçüyle uyarlanır.",
+      "Hem alttan hem üstten açılabilir; camın bir bölümü örtülü kalır.",
+      "Işığı hiç kesmeyen, kısmen kesen ve tamamen kesen çeşitler sunulur.",
+      "Dar yer tutar; yüzeyi nemli bezle temizlenebilir."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Fon Perdenin Artıları"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Tülü tamamlayan, dekoratif bir perdedir.",
+      "Pencerenin iki yanına asılarak çerçeveyi kumaşla çevreler.",
+      "Kumaş, renk ve desen seçenekleri çoktur.",
+      "Pilesiz modelleri de bulunur.",
+      "Bir üründe pilesiz dikim ve kadife görünümlü kumaş bir arada sunulur."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Fon Perde Ne Zaman Daha Doğru?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Fon bazı odalarda çok açıkça daha yerindedir. Salonda perdeyi dekorun merkezine koymak istiyorsanız fon bu rolü üstlenir. Yanlarda yeterli bir duvar payı varsa yerleşim sorun yaratmaz. Tülle birlikte kurulacak katmanlı bir düzen düşünüyorsanız fon bu bütünü pekiştirir. Kadife görünümlü ya da desenli bir örtü istiyorsanız alternatif boldur. Düz akışlı bir kesim sade dekorasyonlara uyar. Bu koşullarda fona yönelmek <em>isabetli bir seçimdir</em>. Fiyat ebada, malzemeye ve kesim tipine göre değişir. Bu odalarda plisenin ek yetenekleri devreye girmeyebilir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sık Yapılan Üç Hata"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Aşağıdaki üç yanlış sık tekrarlanır. İlki, fonu tülden ayrı düşünmektir; ikisi birbirini bütünler, tonların uyumu önemlidir. İkincisi, ölçüyü göz kararı almaktır. Birkaç santimlik hata perdeyi dar bırakır. İç ölçü cam bazında alınır; ortalama almayın. Üçüncüsü, örtüyü fotoğrafa bakarak almaktır; güneşte ton başka algılanır. Numune bir siparişe bağlı olmadığından, dokuyu kendi evinizde görmek en güvenli yoldur. Üçü de ürüne bakmadan seçim yapmaktan doğar. Basit kontrollerle giderilir; hepsi önlenebilir, hiçbiri maliyet doğurmaz. Hatalar basittir; çözümleri de basit ve anlaşılırdır.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Sonraki Adım"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Eğilimleriniz belli olduysa üç basamak kalır. Katalogda plise dokuları ışık düzeyine göre gruplanır. Numune tonu evinizde sınatır; fonu da hesaba katıyorsanız mevcut perdenizin yanına tutun. Ölçüm ziyareti keşfi hizmet bölgelerinde ücretsiz yapar. Diğer perde türlerini görmek için <a href=\"/karsilastirmalar/\">karşılaştırmalar sayfasına</a> geçin. Bu adımların hiçbiri satın almaya bağlı değildir. Bölge dışındaysanız sitedeki rehber yol gösterir. Kıyası gözle yapmak, ekrandaki fotoğraftan daha sağlam bir temel verir. Kararı ertelemek de bir yoldur; numune ve ziyaret, bu süreyi verimli kullanmanızı sağlar.</p><ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
     },
     {
      "type": "heading",
@@ -171,20 +203,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Fon perde yerine plise kullanılır mı?",
-       "answer": "<p>Evet, minimal tarzda plise tek başına yeterlidir. Ancak klasik dekorasyonda fonun verdiği hacim ve sıcaklığı plise sağlayamaz; bu durumda ikisi birlikte kullanılır.</p>"
+       "question": "Plise perde ile fon perde arasındaki temel fark nedir?",
+       "answer": "<p>Fon perde tülle birlikte kullanılan, pencerenin iki yanına asılan dekoratif bir perdedir. Plise, camın içinde kalan ve kıvrılarak toplanan tek katmanlı bir perdedir. Ölçüye göre hazırlanır, düzensiz camlara uyar, bazı tipleri delik açmadan takılır.</p>"
       },
       {
-       "question": "Fon perde mi plise mi daha iyi karartır?",
-       "answer": "<p>Blackout fon kumaş kalınlığıyla iyi karartır ama kenarlardan ışık sızar. Blackout plise cam üzerinde çalıştığı için kenar sızdırmazlığı daha iyidir.</p>"
+       "question": "Fon perde tülün yerini tutar mı?",
+       "answer": "<p>Hayır. Fon, tülü tamamlayan dekoratif bir perdedir ve tülle birlikte kullanılır. Işığı süzmek isterseniz tül ya da plisenin tül kumaş seçeneği bu görevi üstlenir.</p>"
       },
       {
-       "question": "Küçük odada hangisi uygun?",
-       "answer": "<p>Plise perde. Fon perde duvar ve derinlik ister; küçük odada hacmi boğucu olur ve mobilya yerleşimini kısıtlar.</p>"
+       "question": "Pilesiz fon perde var mı?",
+       "answer": "<p>Evet. Fon perdenin pilesiz modelleri bulunur. Bir üründe pilesiz dikim ile kadife görünümlü kumaş birlikte sunulur. Sade ve düz akışlı bir görünüm arayanlar için uygun bir seçenektir.</p>"
       },
       {
-       "question": "Fon + plise kombinasyonu nasıl yapılır?",
-       "answer": "<p>Kornişe dekoratif fon+tül, cam üzerine fonksiyonel plise takılır. Plise gündüz ışık ve mahremiyet yönetir; fon gece karartma ve görkem katar.</p>"
+       "question": "Plise perde fonun yerini alabilir mi?",
+       "answer": "<p>Dekoratif etki açısından farklı çalışırlar. Plise sade, çerçeveli ve ayarlanabilir bir görünüm sunar; fon ise kumaş, renk ve desen çeşidiyle odanın süsünü üstlenir. Seçim odanın amacına göre yapılır.</p>"
+      },
+      {
+       "question": "Dar duvarlı pencerede hangisi uygundur?",
+       "answer": "<p>Fon pencerenin iki yanına asıldığı için yanlarda boş duvar payı gerektirir. Plise camın içinde kalır ve toplandığında az yer kaplar. Yan boşluk sınırlıysa plise daha rahat yerleşir.</p>"
+      },
+      {
+       "question": "Kiralık evde hangisi daha uygun?",
+       "answer": "<p>Ev sahibi izin vermiyorsa plisenin kancalı, yapışkanlı ya da klemmfix tipleri çözümdür. Fonun asılma yöntemi üründen ürüne farklıdır; sayfasındaki açıklamaya bakın.</p>"
       }
      ]
     }
@@ -193,163 +233,195 @@
   "en": {
    "title": "Pleated Blind vs Curtain",
    "slug": "pleated-blind-vs-curtain",
-   "summary": "Curtain is voluminous and decorative. Pleated blind is minimal and functional. Aesthetic and function comparison with combination suggestions.",
-   "meta_title": "Pleated Blind vs Curtain: Minimal or Classic?",
-   "meta_description": "Pleated Blind vs Curtain: look, space use, blackout and fit in small rooms compared, with ideas for using the two together in the same window.",
+   "summary": "A curtain is a decorative panel that completes the sheer; a pleated blind adjusts inside the glass. Eight-criteria table and a three-question guide.",
+   "meta_title": "Pleated Blind vs Curtain: Differences and Choice",
+   "meta_description": "Pleated Blind vs Curtain: A decorative panel completes the sheer; pleats adjust inside the glass. Eight-criteria table and a three-question guide.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>A curtain is a decorative covering hung on both sides of the window. It is used together with a sheer and completes it. A pleated blind, by contrast, builds a single-layer structure inside the glass that folds like an accordion. So the two are less rivals than tools for different jobs. A curtain's strength is the variety of material, color and pattern. A pleated blind's strength is adjustment, fit and mounting. The eight rows below test the two products in turn. Then three questions set your direction. In the table, the winner of each row is stated clearly, and ties are marked too. As you read, picture the living room in your home; judging gets easier.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Pleated blind and curtain compared on eight criteria",
      "columns": [
       "Criterion",
       "Pleated Blind",
-      "Curtain"
+      "Curtain",
+      "Stands Out"
      ],
      "rows": [
       [
-       "Aesthetic effect",
-       "Minimal, modern",
-       "Grand, classic"
+       "Decorative effect",
+       "Plain, shows off the glass with its frame",
+       "Richness of fabric, color and pattern",
+       "Curtain"
       ],
       [
-       "Space usage",
-       "Zero (on glass)",
-       "Wall + depth"
+       "Fabric, color, pattern",
+       "Depends on the fabric series",
+       "Many options",
+       "Curtain"
       ],
       [
-       "Blackout",
-       "Full with blackout",
-       "With blackout fabric (leaks at edges)"
+       "Use together with a sheer",
+       "A sheer fabric option is available",
+       "Completes the sheer",
+       "Curtain"
       ],
       [
-       "Partial coverage",
-       "Yes",
-       "Partly"
+       "Light control",
+       "Top-down bottom-up, in steps",
+       "Depends on the fabric",
+       "Pleated blind"
       ],
       [
-       "Washing",
-       "Wipeable/washable",
-       "Dry clean depending on fabric"
+       "Darkening",
+       "No darkening, semi and full blackout",
+       "Depends on the fabric",
+       "Pleated blind"
       ],
       [
-       "Shaped window",
-       "Yes",
-       "No"
+       "Placement",
+       "Inside the glass, takes little space when gathered",
+       "On both sides of the window",
+       "Pleated blind"
       ],
       [
-       "Price",
-       "Partly",
-       "Variable by fabric"
+       "Mounting",
+       "Hook-on, screw-mounted, adhesive or Klemmfix",
+       "Varies by product",
+       "Pleated blind"
       ],
       [
-       "Small room compatibility",
-       "Yes",
-       "Partly"
+       "What sets the price",
+       "Size, fabric, control type",
+       "Size, fabric, stitching type",
+       "Tie"
       ]
-     ],
-     "caption": "Pleated Blind vs Curtain comparison table"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Two Opposite Aesthetic Approaches"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The curtain is a classic interior blind mounted on a cornice: thick fabrics like velvet, linen, satin add weight and warmth to the space. The pleated blind, on the other hand, is a minimal sunshade mounted on glass that becomes almost invisible when folded.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>These two products represent opposite approaches: the curtain offers \"texture and grandeur\". The pleated blind offers \"clean lines and function\".</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Functional Comparison"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The curtain can provide blackout depending on fabric thickness (blackout curtain). However, adjustment is not stepless — either open or closed and light leaks from the edges. Since pleated works on glass, edge sealing is good, it can stop at partial positions and moves with the glass.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Space Usage"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The curtain requires wall width and depth. It becomes a problem in small rooms and in front of furniture. The pleated blind stays on the glass plane, takes up zero space — the only option in small rooms, kitchens, bathrooms and shaped windows.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Pleated Blind Pros"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Takes up zero space, stays on glass plane",
-      "Can stop at partial position (top-down)",
-      "No light leakage from edges",
-      "Fits shaped and narrow windows",
-      "Modern minimal aesthetic"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Curtain Pros"
+     "text": "Choosing in Three Questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>First think about the room's role. A living room wants elegance, a study wants balance. Once the role is clear, three questions settle the matter quickly. They go one by one, and each answer rules out a candidate. Write your answers in a notebook; you will come back to them when ordering. Also check whether there is free wall space on both sides of the window. This gap matters because a curtain hangs at the sides. Looking at product lists before the role is clear wastes time. If the <u>free space</u> is narrow, a pleated blind fits more easily. When your notes are complete, compare the options in one list.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Adds warmth and grandeur to space",
-      "Partial heat and sound insulation with thick fabric",
-      "Classic combination with sheer",
-      "Fabric richness: velvet, linen, satin"
+      "<strong>Is there wall space at the sides?</strong> If not, a pleated blind fits; if so, go to the second question.",
+      "<strong>Is decoration the priority?</strong> If so, the curtain stands out; if not, look at the third question.",
+      "<strong>Will you adjust the light in steps?</strong> If so, choose the pleated blind; if not, a curtain may be enough."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Which Should You Choose?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you prefer traditional decoration"
+     "text": "The Decorative Role: What Does a Curtain Carry?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Curtain if…</strong> If you want classic grandeur and warm texture, curtain is the choice.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If space is limited"
+     "text": "<p>A curtain carries the decorative side of the window. Hung together with a sheer, it completes it. The panels that open to both sides frame the window from either side. Fabric, color and pattern options are plentiful. There are also unpleated models; in one product, unpleated stitching is combined with a velvet-look fabric. This combination suits anyone who wants a plain, straight flow. Unpleated stitching leaves the fabric flat, while pleated stitching adds fullness. The velvet-look surface adds weight to the room. That gives the window a two-layer arrangement. For someone who wants to build the decor with curtains, the curtain is the lead player and sets the tone of the space.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated is the only option for small rooms, kitchens and shaped windows.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "If you want both looks"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Choose Pleated Blind if…</strong> Pleated and curtain can be combined: curtain for decoration, pleated for function.</p>"
+     "text": "<p>A pleated blind builds the decor another way. It folds into a single surface, takes a narrow space when gathered, and leaves the frame uncovered. The decoration comes from the weave series and calls for a plain line. The sheer type softens daylight. The sunscreen fabric cuts intense brightness. Semi-blackout and blackout block most of the light. The honeycomb weave can help hold heat and sound. Top-down bottom-up control keeps the lower section closed while opening the upper one. A curtain brings decoration; a pleated blind combines decoration with adjustment. You do not have to fill the gap with a curtain; the glass offers a frame of its own.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Light and Placement"
     },
     {
      "type": "paragraph",
-     "text": "<p>It is a style decision: curtain for classic grandeur, pleated for minimal function. The most balanced result is the combination of both.</p>"
+     "text": "<p>Because a curtain hangs at the sides, the glass can be left open and the panels drawn to the edges. The glass then stays fully in the middle. A sheer takes on the filtering job at the same time. With a pleated blind, the blind stays inside the glass and adjusts the light section by section. When gathered, it takes little space. For a window near furniture or with narrow walls, this difference is practical. The space beside a balcony door is often full of things. The side room a curtain needs is not needed with a pleated blind, which saves space in small rooms. A pleated blind stays level with the glass.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Mounting and Size"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pleated blinds have options that attach without drilling. The hook-on type works on opening windows. For fixed balcony glass and PVC frames there is a screw-mounted type. An adhesive version is also available. The spring-tension Klemmfix system has no cord and does not drill the window sash. How a curtain is hung varies by product; check the details on its page. The size is set by the inner glass measurement; each opening sash is measured separately. Use the glass measurement, not the outer one. If you book a <u>survey appointment</u>, it is free in service areas. The guide is ready on the site. If you want to solve it without drilling, first look at the Klemmfix and hook-on types.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Care and Cleaning"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind is cleaned with a damp cloth or sponge, and you do not need to take it down for this. Harsh products can damage the surface; lukewarm water and a soft cloth are enough. For a curtain, care instructions depend on the material. Read the label and the note on the product page when buying. This information is especially useful for textured fabrics. With both types of blind or curtain, dust builds up as days go by. Regular, light wiping lets you keep up the care without making it heavy. It is also a good habit to check the edges the sun hits now and then. Ease of care is a criterion often forgotten in daily use.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pros and Cons"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages of the Pleated Blind"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Some types need no drill: hook-on, screw-mounted, adhesive.",
+      "It is adapted with custom sizing to irregularly shaped windows.",
+      "It can open from both bottom and top, so part of the glass stays covered.",
+      "Types are offered that do not cut light, that cut it partly, and that cut it fully.",
+      "It takes little space, and its surface can be cleaned with a damp cloth."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Advantages of the Curtain"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "It is a decorative curtain that completes the sheer.",
+      "Hung on both sides of the window, it surrounds the frame with fabric.",
+      "Fabric, color and pattern options are plentiful.",
+      "Unpleated models are also available.",
+      "One product offers unpleated stitching and a velvet-look fabric together."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "When Is a Curtain the Better Choice?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In some rooms, a curtain is clearly the better fit. If you want the curtain at the center of the living room decor, a curtain takes that role. If there is enough wall space at the sides, placement is no problem. If you plan a layered arrangement together with a sheer, a curtain strengthens the whole. If you want a velvet-look or patterned panel, the alternatives are plentiful. A straight, flowing cut suits plain decor. Under these conditions, turning to a curtain is <em>a sound choice</em>. The price varies with size, material and cut. In these rooms, the extra abilities of a pleated blind may not come into play.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Three Common Mistakes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The three mistakes below are often repeated. The first is to think of a curtain apart from a sheer; the two complete each other, so matching tones matters. The second is to measure by eye. An error of a few centimeters leaves the curtain too narrow. Take the inner measurement glass by glass; do not average. The third is to buy a panel by looking at a photo; the tone is perceived differently in sunlight. Since a sample is not tied to an order, seeing the texture in your own home is the safest way. All three come from choosing without seeing the product. Simple checks fix them; all can be avoided, and none costs anything. The mistakes are simple, and so are their solutions.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Next Step"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>If your leanings are clear, three steps remain. In the catalog, pleated textures are grouped by light level. The sample lets you test the tone at home; if you are also considering a curtain, hold it next to your current one. The measurement visit does the survey free of charge in service areas. To see other types of blinds, go to the <a href=\"/en/comparisons/\">comparisons page</a>. None of these steps depends on a purchase. If you are outside the service area, the guide on the site shows the way. Comparing by eye gives a firmer basis than a photo on a screen. Putting off the decision is also a path; the sample and the visit let you use that time well.</p><ol><li>Browse the <a href=\"/en/catalog/\">pleated blinds in the catalog</a>.</li><li>Request a <a href=\"/en/fabric-samples/\">fabric sample</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -360,20 +432,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Is curtain or pleated better?",
-       "answer": "<p>They serve different purposes: curtain provides decorative warmth and grandeur; pleated provides light control, blackout and space efficiency. They can be used together.</p>"
+       "question": "What is the main difference between a pleated blind and a curtain?",
+       "answer": "<p>A curtain is a decorative covering used together with a sheer and hung on both sides of the window. A pleated blind is a single-layer blind that stays inside the glass and gathers in folds. It is made to measure, fits irregularly shaped windows, and some types are fitted without drilling.</p>"
       },
       {
-       "question": "Does curtain or pleated blackout better?",
-       "answer": "<p>Blackout curtain fabric provides good blackout but light leaks from edges. Blackout pleated works on glass so edge sealing is better.</p>"
+       "question": "Does a curtain replace a sheer?",
+       "answer": "<p>No. A curtain is a decorative covering that completes the sheer and is used together with it. If you want to filter light, a sheer or the sheer fabric option of a pleated blind takes on that job.</p>"
       },
       {
-       "question": "Which is suitable for small rooms?",
-       "answer": "<p>Pleated. Curtain requires wall and depth; in small rooms its volume becomes suffocating and restricts furniture placement.</p>"
+       "question": "Are there unpleated curtains?",
+       "answer": "<p>Yes. Curtains come in unpleated models. One product offers unpleated stitching together with a velvet-look fabric. It is a suitable option for anyone who wants a plain, straight-flowing look.</p>"
       },
       {
-       "question": "How is the curtain + pleated combination done?",
-       "answer": "<p>Decorative curtain+sheer on cornice, functional pleated on glass. Pleated manages daytime light and privacy; curtain adds nighttime blackout and grandeur.</p>"
+       "question": "Can a pleated blind replace a curtain?",
+       "answer": "<p>They work differently in terms of decorative effect. A pleated blind offers a plain, framed and adjustable look; a curtain takes on the room's decoration with its range of fabric, color and pattern. The choice depends on the purpose of the room.</p>"
+      },
+      {
+       "question": "Which suits a window with narrow walls?",
+       "answer": "<p>Because a curtain hangs on both sides of the window, it needs free wall space at the sides. A pleated blind stays inside the glass and takes little space when gathered. If side space is limited, a pleated blind fits more easily.</p>"
+      },
+      {
+       "question": "Which is more suitable in a rented home?",
+       "answer": "<p>If the landlord does not allow it, the hook-on, adhesive or Klemmfix types of the pleated blind are the answer. How a curtain is hung differs from product to product; see the explanation on its page.</p>"
       }
      ]
     }
@@ -382,163 +462,195 @@
   "de": {
    "title": "Plissee vs. Gardine",
    "slug": "plissee-vs-gardine",
-   "summary": "Gardine ist voluminös und dekorativ. Plissee ist minimal und funktional. Ästhetik- und Funktionsvergleich mit Kombinationstipps.",
-   "meta_title": "Plissee vs. Gardine: minimal oder klassisch?",
-   "meta_description": "Plissee vs. Gardine: Optik, Platzbedarf, Verdunklung und Eignung für kleine Räume im Vergleich, mit Ideen für die Kombination beider Lösungen.",
+   "summary": "Die Gardine ergänzt den Store als dekorativer Vorhang; das Plissee regelt das Licht in der Scheibe. Tabelle mit acht Kriterien und drei Fragen zur Wahl.",
+   "meta_title": "Plissee vs. Gardine: Unterschiede und Auswahl",
+   "meta_description": "Plissee vs. Gardine: Die Gardine ergänzt den Store als Dekovorhang, das Plissee regelt Licht in der Scheibe. Acht Kriterien und drei Fragen zur Wahl.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Eine Gardine ist ein dekorativer Vorhang, der zu beiden Seiten des Fensters hängt. Sie wird zusammen mit einem Store verwendet und ergänzt ihn. Ein Plissee dagegen bildet innerhalb der Scheibe eine einlagige Fläche, die sich wie eine Ziehharmonika faltet. Die beiden sind deshalb weniger Rivalen als Lösungen für verschiedene Aufgaben. Die Stärke der Gardine liegt in der Vielfalt an Material, Farbe und Muster. Die Stärken des Plissees liegen in Einstellung, Passform und Montage. Die acht Zeilen unten prüfen beide Produkte der Reihe nach. Danach bestimmen drei Fragen Ihre Richtung. In der Tabelle steht für jede Zeile klar, wer vorn liegt; auch Gleichstände sind vermerkt. Stellen Sie sich beim Lesen das Wohnzimmer Ihres Hauses vor; das Urteil fällt dann leichter.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plissee und Gardine im Vergleich nach acht Kriterien",
      "columns": [
       "Kriterium",
       "Plissee",
-      "Gardine"
+      "Gardine",
+      "Vorteil"
      ],
      "rows": [
       [
-       "Ästhetische Wirkung",
-       "Minimal, modern",
-       "Prunkvoll, klassisch"
+       "Dekorative Wirkung",
+       "Schlicht, bringt die Scheibe samt Rahmen zur Geltung",
+       "Reichtum an Stoff, Farbe und Muster",
+       "Gardine"
       ],
       [
-       "Platzausnutzung",
-       "Null (auf Glas)",
-       "Wand + Tiefe"
+       "Stoff, Farbe, Muster",
+       "Je nach Stoffserie",
+       "Viele Optionen",
+       "Gardine"
+      ],
+      [
+       "Kombination mit einem Store",
+       "Ein Transparentstoff ist wählbar",
+       "Ergänzt den Store",
+       "Gardine"
+      ],
+      [
+       "Lichtsteuerung",
+       "Bedienung von oben und unten, stufenweise",
+       "Je nach Stoff",
+       "Plissee"
       ],
       [
        "Abdunklung",
-       "Voll mit Blackout",
-       "Mit Blackout-Stoff (tritt an Rändern aus)"
+       "Nicht verdunkelnd, teilverdunkelnd und vollständig verdunkelnd",
+       "Je nach Stoff",
+       "Plissee"
       ],
       [
-       "Teilabdeckung",
-       "Ja",
-       "Teilweise"
+       "Platzierung",
+       "Innerhalb der Scheibe, braucht zusammengeschoben wenig Platz",
+       "Zu beiden Seiten des Fensters",
+       "Plissee"
       ],
       [
-       "Waschen",
-       "Abwischbar/waschbar",
-       "Chemisch zu reinigen je nach Stoff"
+       "Montage",
+       "Einhängen, Verschrauben, Kleben oder Klemmfix",
+       "Je nach Produkt unterschiedlich",
+       "Plissee"
       ],
       [
-       "Formfenster",
-       "Ja",
-       "Nein"
-      ],
-      [
-       "Preis",
-       "Mittel",
-       "Variabel nach Stoff"
-      ],
-      [
-       "Kleinraum-Kompatibilität",
-       "Ja",
-       "Teilweise"
+       "Was den Preis bestimmt",
+       "Größe, Stoff, Bedienungsart",
+       "Größe, Stoff, Nähart",
+       "Unentschieden"
       ]
-     ],
-     "caption": "Plissee vs Gardine Vergleichstabelle"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Zwei entgegengesetzte ästhetische Ansätze"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die Gardine ist ein klassisches Innere-Plissee, das an einer Konsole montiert wird: Dicke Stoffe wie Samt, Leinen, Satin verleihen dem Raum Gewicht und Wärme. Das Plissee dagegen ist ein minimaler Sonnenschutz, der auf das Glas montiert wird und gefaltet fast unsichtbar wird.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Diese beiden Produkte repräsentieren entgegengesetzte Ansätze: Die Gardine bietet „Textur und Pracht“. Das Plissee bietet „saubere Linien und Funktion“.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Funktionaler Vergleich"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die Gardine kann je nach Stoffdicke Abdunklung bieten (Blackout-Gardine). Die Einstellung ist jedoch nicht stufenlos — entweder offen oder geschlossen und Licht tritt an den Rändern aus. Da das Plissee auf dem Glas arbeitet, ist die Kantendichtung gut, es kann an Teilpositionen anhalten und bewegt sich mit dem Glas.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Platzausnutzung"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Die Gardine erfordert Wandbreite und -tiefe. In kleinen Räumen und vor Möbeln wird es zum Problem. Das Plissee bleibt auf der Glasfläche, nimmt null Platz ein — die einzige Option in kleinen Räumen, Küchen, Badezimmern und Formfenstern.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissee-Vorteile"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Nimmt null Platz ein, bleibt auf Glasfläche",
-      "Kann an Teilposition anhalten (Top-down)",
-      "Kein Lichteinfall an Rändern",
-      "Passt an Form- und schmale Fenster",
-      "Moderne minimalistische Ästhetik"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Gardine Vorteile"
+     "text": "Die Wahl in drei Fragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Überlegen Sie zuerst, welche Rolle der Raum spielt. Ein Wohnzimmer verlangt Eleganz, ein Arbeitszimmer Ausgewogenheit. Ist die Rolle klar, klären drei Fragen die Sache schnell. Sie laufen nacheinander, und jede Antwort scheidet eine Lösung aus. Halten Sie Ihre Antworten in einem Notizbuch fest; bei der Bestellung greifen Sie darauf zurück. Prüfen Sie auch, ob zu beiden Seiten des Fensters freie Wand bleibt. Dieser Platz ist wichtig, weil eine Gardine seitlich hängt. Produktlisten anzusehen, bevor die Rolle feststeht, kostet nur Zeit. Ist der <u>freie Platz</u> schmal, lässt sich ein Plissee leichter unterbringen. Sind Ihre Notizen vollständig, vergleichen Sie die Optionen in einer Liste.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Verleiht dem Raum Wärme und Pracht",
-      "Teilweise Wärme- und Schalldämmung mit dickem Stoff",
-      "Klassische Kombination mit Gardine",
-      "Stoffreichtum: Samt, Leinen, Satin"
+      "<strong>Gibt es seitlich freie Wand?</strong> Wenn nicht, passt das Plissee; wenn ja, weiter zur zweiten Frage.",
+      "<strong>Steht die Dekoration im Vordergrund?</strong> Dann ist die Gardine im Vorteil; wenn nicht, sehen Sie sich die dritte Frage an.",
+      "<strong>Wollen Sie das Licht stufenweise regeln?</strong> Dann wählen Sie das Plissee; wenn nicht, kann eine Gardine genügen."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welches sollten Sie wählen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie traditionelle Dekoration bevorzugen"
+     "text": "Die dekorative Rolle: Was leistet die Gardine?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Gardine wählen Sie, wenn…</strong> Wenn Sie klassische Pracht und warme Textur wollen, ist die Gardine die Wahl.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn der Platz begrenzt ist"
+     "text": "<p>Die Gardine trägt die dekorative Seite des Fensters. Zusammen mit einem Store aufgehängt, ergänzt sie ihn. Die Bahnen, die sich nach beiden Seiten öffnen, rahmen das Fenster von den Seiten ein. Stoffe, Farben und Muster gibt es reichlich. Es gibt auch Modelle ohne Falten; bei einem Produkt verbindet sich eine faltenlose Naht mit einem samtartigen Stoff. Diese Kombination passt zu allen, die einen schlichten, geraden Fall suchen. Die faltenlose Naht lässt den Stoff glatt, die Faltenbildung macht ihn voller. Die samtartige Oberfläche gibt dem Raum Gewicht. So erhält das Fenster einen zweilagigen Aufbau. Wer die Einrichtung mit Vorhängen gestalten will, für den ist die Gardine die Hauptdarstellerin und bestimmt den Ton des Raums.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee ist die einzige Option für kleine Räume, Küchen und Formfenster.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Wenn Sie beide Looks wollen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Plissee wählen Sie, wenn…</strong> Plissee und Gardine können kombiniert werden: Gardine für Dekoration, Plissee für Funktion.</p>"
+     "text": "<p>Das Plissee gestaltet die Einrichtung auf anderem Weg. Es faltet sich zu einer einzigen Fläche, braucht zusammengeschoben wenig Platz und lässt den Rahmen frei. Die Dekoration kommt aus der Stoffserie und verlangt eine schlichte Linie. Der Transparentstoff mildert das Tageslicht. Der Sonnenschutzstoff hält starke Helligkeit ab. Teilverdunkelnde und verdunkelnde Stoffe halten den größten Teil des Lichts zurück. Das Wabengewebe kann helfen, Wärme und Schall zu halten. Mit der Bedienung von oben und unten bleibt der untere Teil geschlossen, während der obere sich öffnet. Die Gardine bringt Dekoration; das Plissee verbindet Dekoration mit Einstellbarkeit. Die Lücke müssen Sie nicht mit einer Gardine füllen; die Scheibe bildet ihren eigenen Rahmen.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Fazit"
+     "text": "Licht und Platzierung"
     },
     {
      "type": "paragraph",
-     "text": "<p>Es ist eine Stilentscheidung: Gardine für klassische Pracht, Plissee für minimale Funktion. Das ausgewogenste Ergebnis ist die Kombination beider.</p>"
+     "text": "<p>Da die Gardine seitlich hängt, kann die Scheibe offen bleiben, und die Bahnen werden an die Ränder gezogen. Die Scheibe liegt dann ganz in der Mitte. Ein Store übernimmt gleichzeitig die Filterung. Beim Plissee bleibt der Behang innerhalb der Scheibe und regelt das Licht abschnittsweise. Zusammengeschoben braucht es wenig Platz. Bei einem Fenster nahe an Möbeln oder mit schmalen Wänden ist dieser Unterschied praktisch. Der Platz neben einer Balkontür ist oft zugestellt. Den seitlichen Platz, den eine Gardine braucht, braucht ein Plissee nicht, was in kleinen Räumen Raum spart. Das Plissee bleibt auf Höhe der Scheibe.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage und Maße"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Beim Plissee gibt es Lösungen, die ohne Bohren halten. Die Variante zum Einhängen funktioniert auf zu öffnenden Fenstern. Für feststehende Balkonverglasung und PVC-Rahmen gibt es eine verschraubte Variante. Eine Klebevariante ist ebenfalls erhältlich. Das federgespannte Klemmfix-System hat keine Schnur und bohrt den Fensterflügel nicht an. Wie eine Gardine aufgehängt wird, hängt vom Produkt ab; Einzelheiten stehen auf der Produktseite. Das Maß bestimmt die Innenseite der Scheibe; jeder zu öffnende Flügel wird einzeln gemessen. Maßgeblich ist das Glasmaß, nicht das Außenmaß. Buchen Sie einen <u>Aufmaß-Termin</u>, ist er in den Servicegebieten kostenlos. Die Anleitung steht auf der Website bereit. Wer ohne Bohren auskommen möchte, sieht sich zuerst die Varianten Klemmfix und zum Einhängen an.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pflege und Reinigung"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Plissee wird mit einem feuchten Tuch oder Schwamm gereinigt, dafür müssen Sie es nicht abnehmen. Scharfe Mittel können die Oberfläche beschädigen; lauwarmes Wasser und ein weiches Tuch genügen. Bei einer Gardine hängt die Pflegeanleitung vom Material ab. Lesen Sie beim Kauf das Etikett und den Hinweis auf der Produktseite. Bei strukturierten Stoffen ist diese Information besonders nützlich. Bei beiden Arten sammelt sich mit den Tagen Staub an. Regelmäßiges, leichtes Abwischen hält die Pflege mühelos. Es ist auch eine gute Gewohnheit, die Kanten, auf die die Sonne trifft, hin und wieder zu prüfen. Pflegeleichtigkeit ist ein Kriterium, das im Alltag oft vergessen wird.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Vor- und Nachteile"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile des Plissees"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Es gibt Varianten ohne Bohrer: zum Einhängen, Verschrauben oder Kleben.",
+      "Es wird durch Maßanfertigung an unregelmäßig geformte Fenster angepasst.",
+      "Es lässt sich von unten und von oben öffnen, sodass ein Teil der Scheibe bedeckt bleibt.",
+      "Angeboten werden Varianten, die das Licht gar nicht, teilweise oder vollständig abhalten.",
+      "Es braucht wenig Platz, und die Oberfläche lässt sich mit einem feuchten Tuch reinigen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Vorteile der Gardine"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Sie ist ein dekorativer Vorhang, der den Store ergänzt.",
+      "An beiden Seiten des Fensters aufgehängt, umgibt sie den Rahmen mit Stoff.",
+      "Stoffe, Farben und Muster gibt es reichlich.",
+      "Auch Modelle ohne Falten sind erhältlich.",
+      "Ein Produkt bietet eine faltenlose Naht und einen samtartigen Stoff zugleich."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wann ist eine Gardine die bessere Wahl?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In manchen Räumen passt eine Gardine eindeutig besser. Wollen Sie den Vorhang im Wohnzimmer ins Zentrum der Einrichtung stellen, übernimmt die Gardine diese Rolle. Ist seitlich genug Wand vorhanden, macht die Platzierung keine Probleme. Planen Sie einen Aufbau in Lagen zusammen mit einem Store, stärkt die Gardine das Ganze. Wünschen Sie eine samtartige oder gemusterte Bahn, ist die Auswahl groß. Ein gerader, fließender Schnitt passt zu schlichter Einrichtung. Unter diesen Bedingungen ist die Gardine <em>eine treffende Wahl</em>. Der Preis richtet sich nach Größe, Material und Schnitt. In diesen Räumen kommen die zusätzlichen Fähigkeiten des Plissees womöglich nicht zum Tragen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drei häufige Fehler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die folgenden drei Fehler wiederholen sich oft. Der erste ist, die Gardine getrennt vom Store zu denken; beide ergänzen sich, deshalb kommt es auf zueinander passende Töne an. Der zweite ist, nach Augenmaß zu messen. Ein Fehler von wenigen Zentimetern macht die Gardine zu schmal. Nehmen Sie das Innenmaß Scheibe für Scheibe; bilden Sie keinen Durchschnitt. Der dritte ist, eine Bahn nach einem Foto zu kaufen; in der Sonne wirkt der Farbton anders. Da ein Muster nicht an eine Bestellung gebunden ist, ist es der sicherste Weg, die Struktur zu Hause zu sehen. Alle drei entstehen, wenn man wählt, ohne das Produkt gesehen zu haben. Einfache Kontrollen beheben sie; alle lassen sich vermeiden, keine verursacht Kosten. Die Fehler sind simpel, ihre Lösungen ebenso.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Nächster Schritt"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Wenn Ihre Neigung klar ist, bleiben drei Schritte. Im Katalog sind die Plissee-Stoffe nach Lichtstufe gruppiert. Das Muster lässt Sie den Farbton zu Hause prüfen; ziehen Sie auch eine Gardine in Betracht, halten Sie es neben Ihre vorhandene. Beim Besuch zum Aufmaß erfolgt die Besichtigung in den Servicegebieten kostenlos. Weitere Arten von Sonnenschutz finden Sie auf der <a href=\"/de/vergleiche/\">Vergleichsseite</a>. Keiner dieser Schritte hängt von einem Kauf ab. Wohnen Sie außerhalb des Servicegebiets, weist Ihnen die Anleitung auf der Website den Weg. Mit eigenen Augen zu vergleichen, gibt eine festere Grundlage als ein Foto auf dem Bildschirm. Die Entscheidung aufzuschieben ist ebenfalls ein Weg; Muster und Besuch helfen, die Zeit gut zu nutzen.</p><ol><li>Sehen Sie sich die <a href=\"/de/katalog/\">Plissees im Katalog</a> an.</li><li>Fordern Sie ein <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Buchen Sie einen <a href=\"/de/aufmass-termin/\">Aufmaß-Termin</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -549,20 +661,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Ist Gardine oder Plissee besser?",
-       "answer": "<p>Sie dienen unterschiedlichen Zwecken: Die Gardine bietet dekorative Wärme und Pracht; das Plissee bietet Lichtkontrolle, Abdunklung und Platzeffizienz. Sie können zusammen verwendet werden.</p>"
+       "question": "Was ist der Hauptunterschied zwischen Plissee und Gardine?",
+       "answer": "<p>Die Gardine ist ein dekorativer Vorhang, der zusammen mit einem Store verwendet und zu beiden Seiten des Fensters aufgehängt wird. Das Plissee ist ein einlagiger Behang, der innerhalb der Scheibe bleibt und sich in Falten zusammenschiebt. Es wird nach Maß gefertigt, passt zu unregelmäßig geformten Fenstern, und einige Varianten werden ohne Bohren angebracht.</p>"
       },
       {
-       "question": "Dunkelt die Gardine oder das Plissee besser ab?",
-       "answer": "<p>Blackout-Gardinenstoff bietet gute Abdunklung, aber Licht tritt an den Rändern aus. Blackout-Plissee arbeitet auf dem Glas, daher ist die Kantendichtung besser.</p>"
+       "question": "Ersetzt eine Gardine den Store?",
+       "answer": "<p>Nein. Die Gardine ist ein dekorativer Vorhang, der den Store ergänzt und zusammen mit ihm verwendet wird. Wenn Sie das Licht filtern möchten, übernehmen ein Store oder der Transparentstoff des Plissees diese Aufgabe.</p>"
       },
       {
-       "question": "Was ist für kleine Räume geeignet?",
-       "answer": "<p>Plissee. Die Gardine erfordert Wand und Tiefe; in kleinen Räumen wird ihr Volumen erstickend und schränkt die Möbelaufstellung ein.</p>"
+       "question": "Gibt es Gardinen ohne Falten?",
+       "answer": "<p>Ja. Es gibt Gardinen in faltenlosen Modellen. Ein Produkt bietet eine faltenlose Naht zusammen mit einem samtartigen Stoff. Sie ist eine passende Wahl für alle, die einen schlichten, geraden Fall suchen.</p>"
       },
       {
-       "question": "Wie wird die Gardine + Plissee-Kombination gemacht?",
-       "answer": "<p>Dekorative Gardine+Stores an der Konsole, funktionales Plissee auf dem Glas. Plissee verwaltet Tageslicht und Privatsphäre; Gardine verleiht nächtliche Abdunklung und Pracht.</p>"
+       "question": "Kann ein Plissee eine Gardine ersetzen?",
+       "answer": "<p>In der dekorativen Wirkung arbeiten sie unterschiedlich. Das Plissee bietet einen schlichten, gerahmten und einstellbaren Auftritt; die Gardine übernimmt mit ihrer Vielfalt an Stoff, Farbe und Muster die Dekoration des Raums. Die Wahl richtet sich nach dem Zweck des Raums.</p>"
+      },
+      {
+       "question": "Was passt zu einem Fenster mit schmalen Wänden?",
+       "answer": "<p>Da die Gardine zu beiden Seiten des Fensters hängt, braucht sie seitlich freie Wand. Das Plissee bleibt innerhalb der Scheibe und braucht zusammengeschoben wenig Platz. Ist der Platz an den Seiten begrenzt, lässt sich das Plissee leichter unterbringen.</p>"
+      },
+      {
+       "question": "Was passt besser in eine Mietwohnung?",
+       "answer": "<p>Erlaubt der Vermieter kein Bohren, sind die Varianten des Plissees zum Einhängen, Kleben oder mit Klemmfix die Lösung. Wie eine Gardine aufgehängt wird, unterscheidet sich von Produkt zu Produkt; lesen Sie die Erklärung auf der Produktseite.</p>"
       }
      ]
     }
@@ -571,163 +691,195 @@
   "fr": {
    "title": "Store plissé vs Rideau",
    "slug": "store-plisse-vs-rideau",
-   "summary": "Le rideau est volumineux et décoratif. Le store plissé est minimal et fonctionnel. Comparaison esthétique et fonction avec suggestions de combinaison.",
-   "meta_title": "Store plissé vs Rideau : minimal ou classique ?",
-   "meta_description": "Store plissé vs Rideau : esthétique, encombrement, occultation et adaptation aux petites pièces, avec des idées pour les associer dans une même fenêtre.",
+   "summary": "Le rideau est un habillage décoratif qui complète le voilage ; le store plissé se règle dans la vitre. Tableau de huit critères et guide en trois questions.",
+   "meta_title": "Store plissé vs Rideau: différences et choix",
+   "meta_description": "Store plissé vs Rideau: le rideau décore et complète le voilage, le plissé se règle dans la vitre. Tableau de huit critères et guide en trois questions.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Le rideau est un habillage décoratif accroché de part et d’autre de la fenêtre. Il s’utilise avec un voilage et le complète. Le store plissé, lui, forme à l’intérieur du vitrage une surface à une seule couche qui se replie comme un accordéon. Les deux sont donc moins des rivaux que des solutions pour des tâches différentes. La force du rideau tient à la variété des matières, des couleurs et des motifs. Celle du store plissé tient au réglage, à l’adaptation et à la pose. Les huit lignes ci-dessous mettent les deux produits à l’épreuve, l’un après l’autre. Trois questions fixent ensuite votre direction. Dans le tableau, le gagnant de chaque ligne est indiqué clairement ; les égalités aussi. En lisant, imaginez le salon de votre logement ; le jugement en sera plus facile.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Comparaison du store plissé et du rideau selon huit critères",
      "columns": [
       "Critère",
       "Store plissé",
-      "Rideau"
+      "Rideau",
+      "Avantage"
      ],
      "rows": [
       [
-       "Effet esthétique",
-       "Minimaliste, moderne",
-       "Grandiose, classique"
+       "Effet décoratif",
+       "Sobre, met en valeur le vitrage avec son cadre",
+       "Richesse de tissu, de couleur et de motif",
+       "Rideau"
       ],
       [
-       "Utilisation de l'espace",
-       "Zéro (sur vitre)",
-       "Mur + profondeur"
+       "Tissu, couleur, motif",
+       "Selon la série de tissus",
+       "Nombreuses options",
+       "Rideau"
+      ],
+      [
+       "Usage avec un voilage",
+       "Une option de tissu voile existe",
+       "Complète le voilage",
+       "Rideau"
+      ],
+      [
+       "Réglage de la lumière",
+       "Commande haut-bas, par paliers",
+       "Selon le tissu",
+       "Store plissé"
       ],
       [
        "Occultation",
-       "Complet avec occultant",
-       "Avec tissu occultant (fuite aux bords)"
+       "Sans occultation, mi-occultant et occultant",
+       "Selon le tissu",
+       "Store plissé"
       ],
       [
-       "Couverture partielle",
-       "Oui",
-       "Partiellement"
+       "Emplacement",
+       "À l’intérieur du vitrage, peu encombrant une fois replié",
+       "De part et d’autre de la fenêtre",
+       "Store plissé"
       ],
       [
-       "Lavage",
-       "Essuyable/lavable",
-       "Nettoyage à sec selon tissu"
+       "Pose",
+       "À crochets, à visser, adhésive ou Klemmfix",
+       "Varie selon le produit",
+       "Store plissé"
       ],
       [
-       "Fenêtre à forme",
-       "Oui",
-       "Non"
-      ],
-      [
-       "Prix",
-       "Moyen",
-       "Variable selon tissu"
-      ],
-      [
-       "Compatibilité petite pièce",
-       "Oui",
-       "Partiellement"
+       "Ce qui fixe le prix",
+       "Dimensions, tissu, type de commande",
+       "Dimensions, tissu, type de couture",
+       "Égalité"
       ]
-     ],
-     "caption": "Tableau comparatif plissé vs Rideau"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Deux approches esthétiques opposées"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le rideau est un store intérieur classique monté sur un corniche : les tissus épais comme le velours, le lin, le satin ajoutent du poids et de la chaleur à l'espace. Le store plissé, en revanche, est un pare-soleil minimaliste monté sur la vitre qui devient presque invisible une fois plié.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Ces deux produits représentent des approches opposées : le rideau offre \"texture et grandeur\". Le store plissé offre \"lignes épurées et fonction\".</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Comparaison fonctionnelle"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le rideau peut fournir occultation selon l'épaisseur du tissu (rideau occultant). Cependant, l'ajustement n'est pas progressif — soit ouvert soit fermé et la lumière fuit des bords. Comme le plissé travaille sur la vitre, l'étanchéité des bords est bonne, il peut s'arrêter à des positions partielles et bouge avec la vitre.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Utilisation de l'espace"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le rideau nécessite de la largeur et de la profondeur de mur. Il devient un problème dans les petites pièces et devant les meubles. Le store plissé reste sur le plan de la vitre, n'occupe aucun espace — la seule option dans les petites pièces, cuisines, salles de bain et fenêtres à forme.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Avantages : Store plissé"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "N'occupe aucun espace, reste sur le plan de la vitre",
-      "Peut s'arrêter à une position partielle (top-down)",
-      "Pas de fuite de lumière des bords",
-      "S'adapte aux fenêtres à forme et étroites",
-      "Esthétique moderne minimaliste"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Avantages : Rideau"
+     "text": "Choisir en trois questions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Pensez d’abord au rôle de la pièce. Un salon demande de l’élégance, un bureau de l’équilibre. Une fois le rôle défini, trois questions règlent vite l’affaire. Elles se suivent une à une, et chaque réponse écarte une solution. Notez vos réponses dans un carnet ; vous y reviendrez au moment de commander. Regardez aussi s’il reste de la place libre au mur de chaque côté de la fenêtre. Cet espace compte, car un rideau s’accroche sur les côtés. Consulter des listes de produits avant d’avoir défini le rôle fait perdre du temps. Si l’<u>espace libre</u> est étroit, le store plissé s’installe plus facilement. Quand vos notes sont complètes, comparez les options dans une même liste.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Ajoute chaleur et grandeur à l'espace",
-      "Isolation thermique et phonique partielle avec tissu épais",
-      "Combinaison classique avec voilage",
-      "Richesse des tissus : velours, lin, satin"
+      "<strong>Y a-t-il de la place au mur sur les côtés ?</strong> Sinon, le store plissé convient ; si oui, passez à la deuxième question.",
+      "<strong>La décoration passe-t-elle avant tout ?</strong> Si oui, le rideau s’impose ; sinon, regardez la troisième question.",
+      "<strong>Réglerez-vous la lumière par paliers ?</strong> Si oui, choisissez le store plissé ; sinon, un rideau peut suffire."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Lequel choisir ?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous préférez la décoration traditionnelle"
+     "text": "Le rôle décoratif : que porte le rideau ?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Rideau : à choisir si…</strong> Si vous voulez grandeur classique et texture chaude, le rideau est le choix.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si l'espace est limité"
+     "text": "<p>Le rideau porte le côté décoratif de la fenêtre. Accroché avec un voilage, il le complète. Les panneaux qui s’ouvrent de chaque côté encadrent la fenêtre par les deux flancs. Les tissus, les couleurs et les motifs sont nombreux. Il existe aussi des modèles sans plis ; dans un produit, une couture sans plis s’associe à un tissu d’aspect velours. Cette association convient à qui cherche un tombé simple et droit. La couture sans plis laisse le tissu plat, la couture à plis le rend plus ample. La surface d’aspect velours donne du poids à la pièce. La fenêtre gagne ainsi un habillage à deux couches. Pour qui veut construire le décor avec des rideaux, le rideau est le premier rôle et donne le ton de l’espace.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé est la seule option pour petites pièces, cuisines et fenêtres à forme.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Si vous voulez les deux looks"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Store plissé : à choisir si…</strong> Le plissé et le rideau peuvent être combinés : rideau pour décoration, plissé pour fonction.</p>"
+     "text": "<p>Le store plissé construit le décor autrement. Il se replie en une seule surface, occupe peu de place une fois replié et laisse le cadre à découvert. Le décor vient de la série de tissus et demande une ligne sobre. Le type voile adoucit la lumière du jour. Le tissu pare-soleil coupe la forte luminosité. Les tissus mi-occultants et occultants retiennent l’essentiel de la lumière. Le tissu nid d’abeille peut aider à retenir la chaleur et le bruit. La commande haut-bas garde la partie basse fermée tout en ouvrant la partie haute. Le rideau apporte le décor ; le store plissé allie décor et réglage. Inutile de combler le vide avec un rideau ; la vitre offre son propre cadre.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Verdict"
+     "text": "Lumière et emplacement"
     },
     {
      "type": "paragraph",
-     "text": "<p>C'est une décision de style : rideau pour grandeur classique, plissé pour fonction minimaliste. Le résultat le plus équilibré est la combinaison des deux.</p>"
+     "text": "<p>Comme le rideau est accroché sur les côtés, la vitre peut rester dégagée, les panneaux tirés vers les bords. La vitre reste alors entièrement au centre. Un voilage se charge en même temps du filtrage. Avec un store plissé, le store reste dans la vitre et règle la lumière par sections. Replié, il occupe peu de place. Pour une fenêtre proche de meubles ou aux murs étroits, cette différence est pratique. La place à côté d’une porte de balcon est souvent encombrée. La place latérale dont a besoin un rideau n’est pas nécessaire au store plissé, ce qui fait gagner de la place dans les petites pièces. Le store plissé reste à hauteur de la vitre.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pose et dimensions"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé propose des solutions qui se fixent sans perçage. Le modèle à crochets convient aux fenêtres ouvrantes. Pour un vitrage fixe de balcon et les cadres en PVC, il existe un modèle à visser. Une version adhésive est aussi disponible. Le système Klemmfix, à tension par ressort, n’a pas de cordon et ne perce pas l’ouvrant. La façon d’accrocher un rideau varie selon le produit ; consultez le détail sur sa page. Les dimensions sont fixées par la mesure intérieure du vitrage ; chaque ouvrant est mesuré séparément. On retient la mesure du vitrage, non la mesure extérieure. Si vous prenez un <u>rendez-vous de relevé</u>, il est gratuit dans les zones de service. Le guide est prêt sur le site. Pour éviter de percer, regardez d’abord les modèles Klemmfix et à crochets.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Entretien et nettoyage"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé se nettoie avec un chiffon ou une éponge humide, sans qu’il soit nécessaire de le décrocher. Les produits agressifs peuvent abîmer la surface ; l’eau tiède et un chiffon doux suffisent. Pour un rideau, la consigne d’entretien dépend de la matière. À l’achat, lisez l’étiquette et la note de la page produit. Cette information est surtout utile pour les tissus texturés. Avec les deux types, la poussière s’accumule au fil des jours. Un essuyage régulier et léger permet de poursuivre l’entretien sans l’alourdir. Il est aussi bon de vérifier de temps en temps les bords frappés par le soleil. La facilité d’entretien est un critère souvent oublié à l’usage quotidien.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Avantages et inconvénients"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les avantages du store plissé"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Certains modèles se passent de perceuse : à crochets, à visser, adhésifs.",
+      "Il s’adapte sur mesure aux fenêtres de forme irrégulière.",
+      "Il peut s’ouvrir par le bas comme par le haut, une partie de la vitre reste couverte.",
+      "On trouve des modèles qui ne coupent pas la lumière, la coupent en partie ou la coupent entièrement.",
+      "Il tient peu de place, et sa surface se nettoie avec un chiffon humide."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Les avantages du rideau"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "C’est un rideau décoratif qui complète le voilage.",
+      "Accroché de part et d’autre de la fenêtre, il entoure le cadre de tissu.",
+      "Les tissus, les couleurs et les motifs sont nombreux.",
+      "Des modèles sans plis existent aussi.",
+      "Un produit réunit couture sans plis et tissu d’aspect velours."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Quand le rideau est-il plus adapté ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Dans certaines pièces, le rideau convient nettement mieux. Si vous voulez placer le rideau au centre du décor du salon, le rideau tient ce rôle. S’il y a assez de place au mur sur les côtés, l’emplacement ne pose pas de problème. Si vous pensez à un habillage en couches avec un voilage, le rideau renforce l’ensemble. Si vous aimez un panneau d’aspect velours ou à motifs, les alternatives sont nombreuses. Une coupe droite et fluide convient à un décor sobre. Dans ces conditions, se tourner vers le rideau est <em>un choix judicieux</em>. Le prix varie selon les dimensions, la matière et la coupe. Dans ces pièces, les capacités supplémentaires du store plissé peuvent ne pas servir.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Trois erreurs fréquentes"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Les trois erreurs suivantes reviennent souvent. La première est de penser le rideau séparément du voilage ; les deux se complètent, l’accord des teintes compte donc. La deuxième est de mesurer à l’œil. Une erreur de quelques centimètres rend le rideau trop étroit. Prenez la mesure intérieure vitre par vitre ; ne faites pas de moyenne. La troisième est d’acheter un panneau d’après une photo ; au soleil, la teinte se perçoit autrement. Comme un échantillon n’est pas lié à une commande, voir la texture chez vous est le moyen le plus sûr. Les trois viennent d’un choix fait sans avoir vu le produit. De simples vérifications les corrigent ; toutes peuvent être évitées, aucune ne coûte rien. Les erreurs sont simples, leurs solutions aussi.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Étape suivante"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Si vos préférences sont claires, il reste trois étapes. Dans le catalogue, les tissus plissés sont regroupés par niveau de lumière. L’échantillon vous laisse essayer la teinte chez vous ; si vous envisagez aussi un rideau, tenez-le à côté de celui que vous avez. La visite de mesure fait le relevé gratuitement dans les zones de service. Pour voir d’autres types de stores, passez à la <a href=\"/fr/comparatifs/\">page des comparatifs</a>. Aucune de ces étapes ne dépend d’un achat. Si vous êtes hors de la zone de service, le guide du site vous montre le chemin. Comparer à l’œil donne une base plus solide qu’une photo sur un écran. Reporter la décision est aussi une voie ; l’échantillon et la visite vous permettent de bien employer ce temps.</p><ol><li>Consultez les <a href=\"/fr/catalogue/\">stores plissés du catalogue</a>.</li><li>Demandez un <a href=\"/fr/echantillons-de-tissu/\">échantillon de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -738,20 +890,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Le rideau ou le plissé est-il meilleur ?",
-       "answer": "<p>Ils servent des objectifs différents : le rideau fournit chaleur décorative et grandeur ; le plissé fournit contrôle de la lumière, occultation et efficacité d'espace. Ils peuvent être utilisés ensemble.</p>"
+       "question": "Quelle est la différence principale entre un store plissé et un rideau ?",
+       "answer": "<p>Le rideau est un habillage décoratif utilisé avec un voilage et accroché de part et d’autre de la fenêtre. Le store plissé est un habillage à une seule couche qui reste dans le vitrage et se replie en plis. Il est fait sur mesure, s’adapte aux fenêtres de forme irrégulière, et certains modèles se posent sans percer.</p>"
       },
       {
-       "question": "Le rideau ou le plissé occulte-t-il mieux ?",
-       "answer": "<p>Le tissu occultant du rideau fournit une bonne occultation mais la lumière fuit des bords. Le plissé occultant travaille sur la vitre donc l'étanchéité des bords est meilleure.</p>"
+       "question": "Le rideau remplace-t-il le voilage ?",
+       "answer": "<p>Non. Le rideau est un habillage décoratif qui complète le voilage et s’utilise avec lui. Si vous voulez filtrer la lumière, un voilage ou l’option de tissu voile du store plissé se charge de cette tâche.</p>"
       },
       {
-       "question": "Lequel est adapté aux petites pièces ?",
-       "answer": "<p>Plissé. Le rideau nécessite mur et profondeur ; dans les petites pièces son volume devient étouffant et restreint le placement des meubles.</p>"
+       "question": "Existe-t-il des rideaux sans plis ?",
+       "answer": "<p>Oui. Les rideaux existent en modèles sans plis. Un produit propose une couture sans plis avec un tissu d’aspect velours. C’est une option adaptée à qui cherche un tombé simple et droit.</p>"
       },
       {
-       "question": "Comment se fait la combinaison rideau + plissé ?",
-       "answer": "<p>Rideau+voilage décoratif sur corniche, plissé fonctionnel sur vitre. Le plissé gère lumière du jour et vie privée ; le rideau ajoute occultation nocturne et grandeur.</p>"
+       "question": "Un store plissé peut-il remplacer un rideau ?",
+       "answer": "<p>Ils n’agissent pas de la même façon sur l’effet décoratif. Le store plissé offre un aspect sobre, encadré et réglable ; le rideau assure la décoration de la pièce par sa variété de tissus, de couleurs et de motifs. Le choix dépend de l’usage de la pièce.</p>"
+      },
+      {
+       "question": "Que choisir pour une fenêtre aux murs étroits ?",
+       "answer": "<p>Comme le rideau s’accroche de part et d’autre de la fenêtre, il demande de la place libre au mur sur les côtés. Le store plissé reste dans le vitrage et occupe peu de place une fois replié. Si la place latérale est limitée, le store plissé s’installe plus facilement.</p>"
+      },
+      {
+       "question": "Que choisir dans un logement loué ?",
+       "answer": "<p>Si le propriétaire ne l’autorise pas, les modèles de store plissé à crochets, adhésifs ou Klemmfix sont la solution. La façon d’accrocher un rideau diffère d’un produit à l’autre ; voyez l’explication sur sa page.</p>"
       }
      ]
     }
@@ -760,163 +920,195 @@
   "nl": {
    "title": "Plisségordijn vs. Gordijnen",
    "slug": "plissegordijn-vs-gordijnen",
-   "summary": "Gordijnen zijn volumineus en decoratief. Plissé is minimalistisch en functioneel. Esthetiek- en functie-vergelijking met combinatietips.",
-   "meta_title": "Plisségordijn vs. Gordijnen: minimaal of klassiek?",
-   "meta_description": "Plisségordijn vs. Gordijnen: uiterlijk, ruimtegebruik, verduistering en geschiktheid voor kleine kamers vergeleken, met ideeën om beide te combineren.",
+   "summary": "Een gordijn is decoratieve raambekleding die de store aanvult; het plisségordijn regelt het licht in het glas. Tabel met acht criteria en drie vragen.",
+   "meta_title": "Plisségordijn vs. Gordijnen: verschillen en keuze",
+   "meta_description": "Plisségordijn vs. Gordijnen: decoratieve raambekleding naast de store, of licht regelen in het glas. Acht criteria en een gids met drie vragen.",
    "blocks": [
     {
+     "type": "paragraph",
+     "text": "<p>Een gordijn is een decoratieve raambekleding die aan beide zijden van het raam hangt. Het wordt samen met een store gebruikt en vult die aan. Een plisségordijn vormt daarentegen binnen het glas één enkele laag die als een harmonica opvouwt. De twee zijn dus minder concurrenten dan oplossingen voor verschillende taken. De kracht van het gordijn is de variatie in materiaal, kleur en motief. De kracht van het plisségordijn is afstelling, pasvorm en montage. De acht rijen hieronder toetsen beide producten om beurten. Daarna bepalen drie vragen uw richting. In de tabel staat per rij duidelijk wie voorop ligt; ook gelijke stand is vermeld. Stel u bij het lezen de woonkamer van uw huis voor; dan oordeelt u makkelijker.</p>"
+    },
+    {
      "type": "table",
+     "caption": "Plisségordijn en gordijn vergeleken op acht criteria",
      "columns": [
       "Criterium",
       "Plisségordijn",
-      "Gordijnen"
+      "Gordijn",
+      "Voordeel"
      ],
      "rows": [
       [
-       "Esthetisch effect",
-       "Minimaal, modern",
-       "Grootse, klassiek"
+       "Decoratief effect",
+       "Strak, laat het glas met het kozijn goed uitkomen",
+       "Rijkdom aan stof, kleur en motief",
+       "Gordijn"
       ],
       [
-       "Ruimtegebruik",
-       "Nul (op glas)",
-       "Wand + diepte"
+       "Stof, kleur, motief",
+       "Afhankelijk van de stofserie",
+       "Veel opties",
+       "Gordijn"
       ],
       [
-       "Blackout",
-       "Volledig met blackout",
-       "Met blackout-stof (lekt uit randen)"
+       "Samen met een store",
+       "Een transparante stof is te kiezen",
+       "Vult de store aan",
+       "Gordijn"
       ],
       [
-       "Gedeeltelijke dekking",
-       "Ja",
-       "Gedeeltelijk"
+       "Lichtregeling",
+       "Bediening van boven en van onder, in stappen",
+       "Afhankelijk van de stof",
+       "Plisségordijn"
       ],
       [
-       "Wassen",
-       "Afveegbaar/wasbaar",
-       "Stomerij afhankelijk van stof"
+       "Verduistering",
+       "Niet verduisterend, lichtdempend en volledig verduisterend",
+       "Afhankelijk van de stof",
+       "Plisségordijn"
       ],
       [
-       "Vormraam",
-       "Ja",
-       "Nee"
+       "Plaatsing",
+       "Binnen het glas, neemt opgevouwen weinig plaats in",
+       "Aan beide zijden van het raam",
+       "Plisségordijn"
       ],
       [
-       "Prijs",
-       "Midden",
-       "Variabel naar stof"
+       "Montage",
+       "Haken, schroeven, plakken of Klemmfix",
+       "Verschilt per product",
+       "Plisségordijn"
       ],
       [
-       "Kleinruimte-compatibiliteit",
-       "Ja",
-       "Gedeeltelijk"
+       "Wat de prijs bepaalt",
+       "Afmeting, stof, bedieningstype",
+       "Afmeting, stof, naaiwijze",
+       "Gelijk"
       ]
-     ],
-     "caption": "Plissé vs Gordijnen vergelijkingstabel"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Twee tegengestelde esthetische benaderingen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het gordijnen-gordijn is een klassiek binnenplissé gemonteerd op een cornice: dikke stoffen zoals fluweel, linnen, satijn voegen gewicht en warmte toe aan de ruimte. Het plissé-gordijn daarentegen is een minimale zonwering gemonteerd op glas dat bijna onzichtbaar wordt wanneer gevouwen.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Deze twee producten vertegenwoordigen tegengestelde benaderingen: het gordijn biedt \"textuur en pracht\". Het plissé-gordijn biedt \"schone lijnen en functie\".</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Functionele vergelijking"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het gordijn kan blackout bieden afhankelijk van stofdikte (blackout gordijn). Echter is de aanpassing niet stufenlos — ofwel open ofwel gesloten en licht lekt uit de randen. Aangezien plissé op het glas werkt, is de randafdichting goed, het kan stoppen op gedeeltelijke posities en beweegt mee met het glas.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Ruimtegebruik"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het gordijn vereist wandbreedte en -diepte. Het wordt een probleem in kleine kamers en voor meubels. Het plissé-gordijn blijft op het glasvlak, neemt nul ruimte in — de enige optie in kleine kamers, keukens, badkamers en vormramen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plissé-voordelen"
-    },
-    {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "Nemt nul ruimte in, blijft op glasvlak",
-      "Kan stoppen op gedeeltelijke positie (top-down)",
-      "Geen lichtlekken uit randen",
-      "Past op vorm- en smalle ramen",
-      "Moderne minimalistische esthetiek"
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Gordijnen voordelen"
+     "text": "Kiezen met drie vragen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Denk eerst aan de rol van de kamer. Een woonkamer vraagt om elegantie, een werkkamer om evenwicht. Is de rol duidelijk, dan beslechten drie vragen de zaak snel. Ze volgen elkaar op, en elk antwoord laat een optie afvallen. Noteer uw antwoorden in een notitieboekje; bij het bestellen komt u daarop terug. Kijk ook of er aan beide zijden van het raam vrije muur is. Die ruimte is belangrijk, omdat een gordijn aan de zijkanten hangt. Productlijsten bekijken voordat de rol vaststaat, kost alleen tijd. Is de <u>vrije ruimte</u> smal, dan past een plisségordijn gemakkelijker. Zijn uw notities compleet, vergelijk dan de opties in één lijst.</p>"
     },
     {
      "type": "list",
-     "ordered": false,
+     "ordered": true,
      "items": [
-      "Voegt warmte en pracht toe aan ruimte",
-      "Gedeeltelijke warmte- en geluid-isolatie met dikke stof",
-      "Klassieke combinatie met stores",
-      "Stofrijkdom: fluweel, linnen, satijn"
+      "<strong>Is er aan de zijkanten vrije muur?</strong> Zo niet, dan past het plisségordijn; zo ja, ga dan naar de tweede vraag.",
+      "<strong>Staat decoratie voorop?</strong> Dan springt het gordijn eruit; zo niet, kijk dan naar de derde vraag.",
+      "<strong>Regelt u het licht in stappen?</strong> Dan kiest u het plisségordijn; zo niet, dan kan een gordijn volstaan."
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Welke moet u kiezen?"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u traditionele decoratie prefereert"
+     "text": "De decoratieve rol: wat draagt het gordijn?"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Gordijnen als…</strong> Als u klassieke pracht en warme textuur wilt, is het gordijn de keuze.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als de ruimte beperkt is"
+     "text": "<p>Het gordijn draagt de decoratieve kant van het raam. Samen met een store opgehangen vult het die aan. De banen die naar beide kanten open schuiven, omlijsten het raam vanaf de zijkanten. Er is veel keuze in stoffen, kleuren en motieven. Er zijn ook modellen zonder plooien; bij één product wordt een plooiloze naaiwijze met een fluweelachtige stof gecombineerd. Die combinatie past bij wie een strakke, rechte val zoekt. De plooiloze naaiwijze laat de stof vlak, de geplooide naaiwijze maakt hem voller. Het fluweelachtige oppervlak geeft de kamer gewicht. Zo krijgt het raam een tweelaagse opbouw. Wie de inrichting met gordijnen wil opbouwen, vindt in het gordijn de hoofdrolspeler die de toon van de ruimte zet.</p>"
     },
     {
      "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé is de enige optie voor kleine kamers, keukens en vormramen.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 3,
-     "text": "Als u beide looks wilt"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p><strong>Kies Plisségordijn als…</strong> Plissé en gordijn kunnen worden gecombineerd: gordijn voor decoratie, plissé voor functie.</p>"
+     "text": "<p>Het plisségordijn bouwt de inrichting op een andere manier op. Het vouwt tot één vlak, neemt opgevouwen weinig ruimte in en laat het kozijn vrij. De decoratie komt uit de weefselserie en vraagt om een strakke lijn. De transparante stof verzacht het daglicht. De zonwerende stof houdt felle helderheid tegen. Lichtdempende en verduisterende stoffen houden het grootste deel van het licht tegen. Het honingraatweefsel kan helpen warmte en geluid vast te houden. Met de bediening van boven en van onder blijft het onderste deel dicht terwijl het bovenste opengaat. Het gordijn brengt decoratie; het plisségordijn combineert decoratie met afstelling. De leegte hoeft u niet met een gordijn te vullen; het glas biedt zelf een kader.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Conclusie"
+     "text": "Licht en plaatsing"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het is een stijlbeslissing: gordijn voor klassieke pracht, plissé voor minimale functie. Het meest evenwichtige resultaat is de combinatie van beide.</p>"
+     "text": "<p>Omdat het gordijn aan de zijkanten hangt, kan het glas open blijven en worden de banen naar de randen geschoven. Het glas blijft dan helemaal in het midden. Een store neemt tegelijk het filteren op zich. Bij een plisségordijn blijft de bekleding binnen het glas en regelt het licht per deel. Opgevouwen neemt het weinig plaats in. Voor een raam bij meubels of met smalle muren is dit verschil praktisch. De ruimte naast een balkondeur staat vaak vol spullen. De zijruimte die een gordijn nodig heeft, is bij een plisségordijn niet nodig, wat in kleine kamers ruimte scheelt. Het plisségordijn blijft op gelijke hoogte met het glas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Montage en afmetingen"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Bij het plisségordijn zijn er oplossingen die zonder boren vastzitten. Het type met haken werkt op te openen ramen. Voor vast balkonglas en pvc-kozijnen is er een type met schroeven. Een plakversie is er ook. Het veergespannen systeem Klemmfix heeft geen koord en boort de raamvleugel niet aan. Hoe een gordijn wordt opgehangen, verschilt per product; zie de details op de productpagina. De afmeting wordt bepaald door de binnenmaat van het glas; elke te openen vleugel wordt apart gemeten. Uitgangspunt is de glasmaat, niet de buitenmaat. Maakt u een <u>opmeetafspraak</u>, dan is die in servicegebieden gratis. De gids staat klaar op de site. Wilt u het zonder boren oplossen, kijk dan eerst naar de typen Klemmfix en met haken.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Onderhoud en reiniging"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn maakt u schoon met een vochtige doek of spons, u hoeft het er niet voor op te hangen. Scherpe middelen kunnen het oppervlak beschadigen; lauw water en een zachte doek volstaan. Bij een gordijn hangt het onderhoudsvoorschrift van het materiaal af. Lees bij aankoop het label en de opmerking op de productpagina. Deze informatie is vooral nuttig bij gestructureerde stoffen. Bij beide soorten hoopt zich met de dagen stof op. Regelmatig, licht afnemen houdt het onderhoud licht. Het is ook een goede gewoonte om de randen waar de zon op valt af en toe te controleren. Gemak van onderhoud is een criterium dat in het dagelijks gebruik vaak wordt vergeten.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Voor- en nadelen"
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van het plisségordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Er zijn typen zonder boor: met haken, schroeven of plakken.",
+      "Het wordt op maat aangepast aan onregelmatig gevormde ramen.",
+      "Het kan van onder en van boven open, zodat een deel van het glas bedekt blijft.",
+      "Er zijn typen die het licht niet, gedeeltelijk of volledig tegenhouden.",
+      "Het neemt weinig plaats in en het oppervlak is met een vochtige doek schoon te maken."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 3,
+     "text": "Voordelen van het gordijn"
+    },
+    {
+     "type": "list",
+     "ordered": false,
+     "items": [
+      "Het is een decoratief gordijn dat de store aanvult.",
+      "Aan beide zijden van het raam opgehangen omringt het het kozijn met stof.",
+      "Er is veel keuze in stoffen, kleuren en motieven.",
+      "Ook modellen zonder plooien zijn verkrijgbaar.",
+      "Eén product biedt een plooiloze naaiwijze en een fluweelachtige stof samen."
+     ]
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wanneer is een gordijn de betere keuze?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>In sommige kamers past een gordijn duidelijk beter. Wilt u het gordijn in het midden van de inrichting van de woonkamer zetten, dan neemt het gordijn die rol op zich. Is er aan de zijkanten genoeg muur, dan geeft de plaatsing geen probleem. Denkt u aan een gelaagde opbouw samen met een store, dan versterkt het gordijn het geheel. Wilt u een fluweelachtige of gedessineerde baan, dan zijn er volop alternatieven. Een rechte, vloeiende snit past bij een strakke inrichting. Onder deze omstandigheden is kiezen voor een gordijn <em>een verstandige keuze</em>. De prijs hangt af van afmeting, materiaal en snit. In deze kamers komen de extra mogelijkheden van het plisségordijn mogelijk niet van pas.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Drie veelgemaakte fouten"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De drie fouten hieronder komen vaak voor. De eerste is het gordijn los van de store te zien; de twee vullen elkaar aan, dus de afstemming van de tinten telt. De tweede is op het oog meten. Een afwijking van enkele centimeters maakt het gordijn te smal. Neem de binnenmaat per ruit; middel niet. De derde is een baan kopen op basis van een foto; in de zon ziet de tint er anders uit. Omdat een stofstaal niet aan een bestelling vastzit, is de structuur bij u thuis zien de veiligste weg. Alle drie komen voort uit kiezen zonder het product te hebben gezien. Eenvoudige controles verhelpen ze; alle zijn te voorkomen en geen kost iets. De fouten zijn simpel, de oplossingen ook.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Volgende stap"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Is uw voorkeur duidelijk, dan blijven er drie stappen over. In de catalogus zijn de geplisseerde stoffen per lichtniveau gegroepeerd. Met het stofstaal toetst u de tint thuis; overweegt u ook een gordijn, houd het dan naast uw huidige. Het opmeetbezoek doet de opname in servicegebieden gratis. Voor andere soorten raambekleding gaat u naar de <a href=\"/nl/vergelijkingen/\">vergelijkingenpagina</a>. Geen van deze stappen hangt van een aankoop af. Bent u buiten het servicegebied, dan wijst de gids op de site de weg. Op het oog vergelijken geeft een steviger basis dan een foto op een scherm. De beslissing uitstellen is ook een weg; stofstaal en bezoek helpen u die tijd goed te gebruiken.</p><ol><li>Bekijk de <a href=\"/nl/catalogus/\">plisségordijnen in de catalogus</a>.</li><li>Vraag een <a href=\"/nl/stofstalen/\">stofstaal</a> aan.</li><li>Maak een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
     },
     {
      "type": "heading",
@@ -927,20 +1119,28 @@
      "type": "faq",
      "items": [
       {
-       "question": "Is gordijn of plissé beter?",
-       "answer": "<p>Ze dienen verschillende doelen: gordijn biedt decoratieve warmte en pracht; plissé biedt lichtcontrole, blackout en ruimte-efficiëntie. Ze kunnen samen worden gebruikt.</p>"
+       "question": "Wat is het belangrijkste verschil tussen een plisségordijn en een gordijn?",
+       "answer": "<p>Het gordijn is een decoratieve raambekleding die samen met een store wordt gebruikt en aan beide zijden van het raam hangt. Het plisségordijn is een enkellaagse bekleding die binnen het glas blijft en in plooien opvouwt. Het wordt op maat gemaakt, past bij onregelmatig gevormde ramen en sommige modellen worden zonder boren bevestigd.</p>"
       },
       {
-       "question": "Dekt het gordijn of plissé beter af?",
-       "answer": "<p>Blackout gordijn-stof biedt goede blackout maar licht lekt uit de randen. Blackout plissé werkt op het glas dus randafdichting is beter.</p>"
+       "question": "Vervangt een gordijn de store?",
+       "answer": "<p>Nee. Het gordijn is een decoratieve raambekleding die de store aanvult en er samen mee wordt gebruikt. Wilt u het licht filteren, dan neemt een store of de transparante stof van het plisségordijn die taak op zich.</p>"
       },
       {
-       "question": "Wat is geschikt voor kleine kamers?",
-       "answer": "<p>Plissé. Het gordijn vereist wand en diepte; in kleine kamers wordt zijn volume verstikkend en beperkt de meubilairplaatsing.</p>"
+       "question": "Zijn er gordijnen zonder plooien?",
+       "answer": "<p>Ja. Gordijnen zijn er in modellen zonder plooien. Eén product biedt een plooiloze naaiwijze samen met een fluweelachtige stof. Het is een geschikte keuze voor wie een strakke, rechte val zoekt.</p>"
       },
       {
-       "question": "Hoe wordt de gordijn + plissé-combinatie gemaakt?",
-       "answer": "<p>Decoratief gordijn+stores op cornice, functioneel plissé op glas. Plissé beheert daglicht en privacy; gordijn voegt nachtblackout en pracht toe.</p>"
+       "question": "Kan een plisségordijn een gordijn vervangen?",
+       "answer": "<p>Qua decoratief effect werken ze anders. Het plisségordijn biedt een strakke, omkaderde en verstelbare uitstraling; het gordijn neemt met zijn variatie in stof, kleur en motief de decoratie van de kamer op zich. De keuze hangt af van het doel van de kamer.</p>"
+      },
+      {
+       "question": "Wat past bij een raam met smalle muren?",
+       "answer": "<p>Omdat het gordijn aan beide zijden van het raam hangt, heeft het aan de zijkanten vrije muur nodig. Het plisségordijn blijft binnen het glas en neemt opgevouwen weinig plaats in. Is de ruimte aan de zijkanten beperkt, dan past het plisségordijn gemakkelijker.</p>"
+      },
+      {
+       "question": "Wat past beter in een huurwoning?",
+       "answer": "<p>Staat de verhuurder het niet toe, dan zijn de typen met haken, plakbevestiging of Klemmfix van het plisségordijn de oplossing. Hoe een gordijn wordt opgehangen, verschilt per product; zie de uitleg op de productpagina.</p>"
       }
      ]
     }

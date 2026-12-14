@@ -8,6 +8,7 @@ use App\Services\Localization\Locales;
 use App\Services\Pwa\PwaIcons;
 use App\Services\Seo\OfferPolicies;
 use App\Services\Seo\StoreHead;
+use App\Services\Settings\RasterLogo;
 use App\Services\Store\SocialProfiles;
 use App\Settings\ContactSettings;
 use App\Settings\GeneralSettings;
@@ -55,14 +56,63 @@ final readonly class OrganizationNode
             '@type' => 'Organization',
             '@id' => $this->context->organizationId(),
             'name' => $this->general->brand_name,
-            'legalName' => trim((string) $this->legal->company_title),
+            'legalName' => $this->legalName(),
             'url' => $this->general->site_url,
             'logo' => $this->logo(),
             'hasShippingService' => $withShipping ? $this->policies->shippingService((string) __('listing.shipping_service')) : null,
             'sameAs' => $sameAs,
             'contactPoint' => isset($contactPoint['telephone']) || isset($contactPoint['email']) ? $contactPoint : null,
             'taxID' => $this->legal->show_tax_id_in_schema ? trim((string) $this->legal->tax_number) : null,
+            'parentOrganization' => $this->owner(),
         ], static fn (mixed $value): bool => ! in_array($value, ['', null, []], true));
+    }
+
+    /**
+     * The short card the pages other than home, contact and about carry: enough for every `@id` reference on the page to resolve; the full
+     * card (contact point, profiles, parent organisation) is stated once, where Google looks for it.
+     *
+     * @return array<string, mixed>
+     */
+    public function compact(): array
+    {
+        return array_filter([
+            '@type' => 'Organization',
+            '@id' => $this->context->organizationId(),
+            'name' => $this->general->brand_name,
+            'url' => $this->general->site_url,
+            'logo' => $this->logo(),
+        ], static fn (mixed $value): bool => ! in_array($value, ['', null, []], true));
+    }
+
+    /**
+     * The shop's registered name, only when it is a name of its own: a title that merely repeats the brand says nothing new.
+     */
+    private function legalName(): ?string
+    {
+        $title = trim((string) $this->legal->company_title);
+
+        return $title === '' || $title === trim($this->general->brand_name) ? null : $title;
+    }
+
+    /**
+     * The company that owns the shop and makes its products (general.owner_*), as a separate organisation under the shop, so the shop
+     * stays the entity the site is about. Left out while its name or address is not set.
+     *
+     * @return array<string, string>|null
+     */
+    private function owner(): ?array
+    {
+        $name = trim((string) $this->general->owner_name);
+        $url = trim((string) $this->general->owner_url);
+
+        if ($name === '' || ! str_starts_with($url, 'https://')) {
+            return null;
+        }
+
+        $logo = $this->head->brandFileUrl($this->general->owner_logo_dark);
+        $logo = $logo === null ? '' : (str_starts_with($logo, 'http') ? $logo : $this->context->site().'/'.ltrim($logo, '/'));
+
+        return array_filter(['@type' => 'Organization', 'name' => $name, 'legalName' => trim((string) $this->general->owner_legal_name), 'url' => $url, 'logo' => $logo], static fn (string $value): bool => $value !== '');
     }
 
     /**
@@ -73,7 +123,8 @@ final readonly class OrganizationNode
      */
     private function logo(): ?array
     {
-        $uploaded = $this->image((string) $this->general->logo, $this->head->brandFileUrl($this->general->logo));
+        $raster = app(RasterLogo::class)->path();
+        $uploaded = $this->image((string) $raster, $this->head->brandFileUrl($raster));
 
         if ($uploaded !== null) {
             return $uploaded;

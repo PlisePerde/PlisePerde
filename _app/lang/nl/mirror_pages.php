@@ -41,6 +41,7 @@ return [
         'Uw aanvraag wordt beoordeeld en wij nemen zo snel mogelijk contact met u op.',
     ],
     'form_page' => 'Formulierpagina',
+    'dealer_form_on_page' => 'Het aanmeldformulier staat onderaan deze pagina; het kan alleen op de webpagina worden ingevuld.',
     'form_page_text' => 'Het formulier kunt u alleen op de webpagina invullen: :url',
     'other_brands' => 'Andere merken',
     'sitemap_note' => 'Elke link gaat naar de Markdown-spiegel van de pagina als die bestaat, anders naar de webpagina.',

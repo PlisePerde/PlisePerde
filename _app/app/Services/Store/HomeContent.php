@@ -9,9 +9,11 @@ use App\Models\Category;
 use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\Product;
+use App\Models\SeoMetadata;
 use App\Services\Catalog\SoldQuantities;
 use App\Services\Content\ContentBlockData;
 use App\Services\Content\HomeBlocks;
+use App\Services\Content\HomeFabricFinder;
 use App\Services\Content\HomeSectionBlocks;
 use App\Services\Content\HomeSliderBlock;
 use App\Services\Content\PageBlocks;
@@ -28,15 +30,14 @@ use Illuminate\Database\Eloquent\Builder;
  * Turns the home page blocks of a language into what the storefront renders (ICR-15, ICR-16). A block without anything to show
  * (no products, no posts, no feed, no campaign) is dropped. Null means the language has no ready blocks and the home page keeps
  * its default layout.
+ *
+ * @phpstan-import-type FinderResult from FabricFinderPicks
  */
 final readonly class HomeContent
 {
-    private const int CATEGORY_LIMIT = 8;
-
     public function __construct(
         private HomeTicker $ticker,
         private HomeCampaign $campaign,
-        private StoreMenu $menu,
         private NewArrivals $arrivals,
         private PublishedPosts $posts,
         private InstagramFeed $instagram,
@@ -47,6 +48,8 @@ final readonly class HomeContent
         private CustomerPhotos $photos,
         private HomeSlides $slides,
         private CategoryDescriptions $descriptions,
+        private FabricFinderPicks $finder,
+        private HomeModelRail $rail,
     ) {}
 
     /**
@@ -62,6 +65,45 @@ final readonly class HomeContent
         }
 
         return $this->resolveAll((array) ($translation->content_blocks['blocks'] ?? []), $locale);
+    }
+
+    /**
+     * The fabric finder of the home page in a language as the page shows it, or null while the page has none to show.
+     *
+     * @return FinderResult|null
+     */
+    public function fabricFinder(string $locale): ?array
+    {
+        $page = Page::query()->withTranslationIn($locale)->where('kind', Page::KIND_HOME)->first();
+        $translation = $page?->translation($locale);
+
+        if (! $translation instanceof PageTranslation || ! $translation->is_ready) {
+            return null;
+        }
+
+        foreach ((array) ($translation->content_blocks['blocks'] ?? []) as $block) {
+            if (is_array($block) && ($block['type'] ?? null) === HomeFabricFinder::TYPE) {
+                return $this->finder->resolve($block, $locale);
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * The category block of the home page in a language as the page shows it, or null while the page has none.
+     *
+     * @return array<string, mixed>|null
+     */
+    public function modelRail(string $locale): ?array
+    {
+        foreach ($this->blocks($locale) ?? [] as $block) {
+            if ($block['type'] === 'categories') {
+                return $block;
+            }
+        }
+
+        return null;
     }
 
     /**
@@ -96,20 +138,20 @@ final readonly class HomeContent
         $data = match ($type) {
             HomeSliderBlock::TYPE => $this->slides->fromBlock($block, $locale),
             'campaign' => $this->wrap('campaign', $this->campaign->for($locale)),
-            'categories' => $this->wrap('items', $this->descriptions->attach($this->shownCategories($block), $locale)),
+            'categories' => $this->rail->resolve($block, $locale),
             'products' => (($block['source'] ?? null) === HomeBlocks::SOURCE_CATEGORY_TABS) ? $this->tabbedProducts($block, $locale) : $this->wrap('cards', $this->products($block, $locale)),
             'blog' => $this->wrap('posts', $this->posts->latest($locale, max(1, min(HomeBlocks::MAX_BLOG_ITEMS, (int) ($block['count'] ?? HomeBlocks::DEFAULT_BLOG_ITEMS))))),
             'instagram' => $this->instagramStrip($locale),
             'text' => is_string($block['text'] ?? null) && trim($block['text']) !== '' ? ['text' => $block['text']] : null,
             'faq' => $this->wrap('items', PageBlocks::faqItems(['blocks' => [$block]])),
             'contact' => $this->blockData->contactCard(),
-            'newsletter' => ['form' => true],
             'image_text' => $this->blockData->fill([$block], $locale)[0],
             'steps', 'features' => $this->wrap('items', $block['items'] ?? null),
             'ticker' => $this->wrap('items', $this->ticker->items(array_values((array) ($block['items'] ?? [])), $locale)),
             'tiles' => $this->wrap('items', $this->blockData->tiles(array_values((array) ($block['items'] ?? [])))),
             'store_reviews' => $this->wrap('reviews', $this->storeReviews->latest((int) ($block['count'] ?? HomeSectionBlocks::DEFAULT_REVIEWS), $locale)),
             'customer_photos' => $this->wrap('photos', $this->photos->latest((int) ($block['count'] ?? HomeSectionBlocks::DEFAULT_PHOTOS), $locale)),
+            HomeFabricFinder::TYPE => $this->finder->resolve($block, $locale),
             'cta' => ['eyebrow' => $block['eyebrow'] ?? null, 'button_label' => (string) ($block['button_label'] ?? ''), 'button_url' => (string) ($block['button_url'] ?? '')],
             default => null,
         };
@@ -132,47 +174,54 @@ final readonly class HomeContent
     }
 
     /**
-     * An empty value drops the block (ICR-16).
-     *
-     * @return array<string, mixed>|null
-     */
-    /**
-     * The category cards of the block, without the categories its editor hid from the home page.
-     *
-     * @param  array<string, mixed>  $block
-     * @return list<array<string, mixed>>
-     */
-    private function shownCategories(array $block): array
-    {
-        $hidden = array_map(strval(...), (array) ($block['hidden_category_ids'] ?? []));
-
-        return array_values(array_filter($this->menu->categories(self::CATEGORY_LIMIT), static fn (array $category): bool => ! in_array($category['category'], $hidden, true)));
-    }
-
-    /**
      * The newest buyable products of each category card of the home page, one tab for each; a category with none keeps its tab and says so.
      *
      * @param  array<string, mixed>  $block
-     * @return array{tabs: list<array{id: string, label: string, cards: list<array<string, mixed>>}>}|null
+     * @return array{tabs: list<array{id: string, label: string, name: string, url: string, cards: list<array<string, mixed>>}>, intro: string}|null
      */
     private function tabbedProducts(array $block, string $locale): ?array
     {
         $count = max(1, min(HomeBlocks::MAX_ITEMS, (int) ($block['count'] ?? HomeBlocks::DEFAULT_ITEMS)));
         $tabs = [];
+        $categories = $this->descriptions->attach($this->rail->shown($block), $locale);
+        $searchNames = $this->searchNames(array_column($categories, 'category'), $locale);
 
-        foreach ($this->descriptions->attach($this->shownCategories($block), $locale) as $category) {
+        foreach ($categories as $category) {
             $candidates = Product::query()->where('status', PublicationStatus::Published)
                 ->whereHas('categories', static fn (Builder $categories): Builder => $categories->where('public_id', $category['category']))
                 ->newestFirst()->limit($count * 4)->get();
             $cards = $this->arrivals->buyable($candidates, $locale, $count);
 
-            $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'cards' => $cards];
+            $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'name' => $searchNames[$category['category']] ?? (string) $category['name'], 'url' => (string) $category['url'], 'cards' => $cards];
         }
 
-        return $tabs === [] ? null : ['tabs' => $tabs];
+        $intro = is_string($block['intro'] ?? null) && trim($block['intro']) !== '' ? trim($block['intro']) : (string) __('store.home.new_description', [], $locale);
+
+        return $tabs === [] ? null : ['tabs' => $tabs, 'intro' => $intro];
     }
 
     /**
+     * The name search engines read for each category: the head of its SEO title in the panel, before the first ":" or "|" (the
+     * part after it is a selling line). A category without an SEO title keeps its own name.
+     *
+     * @param  list<string>  $publicIds
+     * @return array<string, string>
+     */
+    private function searchNames(array $publicIds, string $locale): array
+    {
+        return SeoMetadata::query()->join('categories', 'categories.id', '=', 'seo_metadata.category_id')
+            ->whereIn('categories.public_id', $publicIds)->where('seo_metadata.locale', $locale)->whereNotNull('seo_metadata.meta_title')
+            ->pluck('seo_metadata.meta_title', 'categories.public_id')
+            ->map(static fn (mixed $title): string => trim((string) preg_split('/\s*[:|]\s*/u', (string) $title, 2)[0]))
+            ->filter(static fn (string $name): bool => $name !== '')->all();
+    }
+
+    /**
+     * @return array<string, mixed>|null
+     */
+    /**
+     * An empty value drops the block (ICR-16).
+     *
      * @return array<string, mixed>|null
      */
     private function wrap(string $key, mixed $value): ?array

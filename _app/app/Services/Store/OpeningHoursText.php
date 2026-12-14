@@ -59,6 +59,16 @@ final readonly class OpeningHoursText
     }
 
     /**
+     * Every day of the week in order, closed days included (hours empty), for the footer list.
+     *
+     * @return list<array{key: string, name: string, hours: string}>
+     */
+    public function week(string $locale): array
+    {
+        return array_map(fn (string $day): array => ['key' => $day, 'name' => $this->dayName($day, $locale), 'hours' => $this->ofDay($day, $locale)], array_keys(self::DAYS));
+    }
+
+    /**
      * Open days only, consecutive days with the same hours on one line ("Pazartesi–Cuma: 09:00–18:00").
      *
      * @return list<string>
