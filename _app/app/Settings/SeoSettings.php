@@ -35,6 +35,8 @@ final class SeoSettings extends Settings
 
     public ?string $bing_site_verification = null;
 
+    public ?string $ahrefs_site_verification = null;
+
     public bool $indexnow_enabled;
 
     public string $local_business_type;

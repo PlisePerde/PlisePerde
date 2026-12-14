@@ -53,7 +53,7 @@ final class SettingsSectionLayout
         ],
         'seo' => [
             'titles' => ['title_template', 'page_type_title_templates', 'default_meta_description', 'default_og_image', 'previous_brand_names'],
-            'indexing' => ['indexable_locales', 'x_default_locale', 'indexnow_enabled', 'google_site_verification', 'bing_site_verification'],
+            'indexing' => ['indexable_locales', 'x_default_locale', 'indexnow_enabled', 'google_site_verification', 'bing_site_verification', 'ahrefs_site_verification'],
             'content' => ['local_business_type', 'html_budget_kilobytes', 'min_content_words', 'price_valid_days'],
             'ai' => ['markdown_mirrors_enabled', 'llms_txt_enabled'],
             'merchant' => ['merchant_center_enabled', 'merchant_feed_interval_hours', 'merchant_custom_labels'],

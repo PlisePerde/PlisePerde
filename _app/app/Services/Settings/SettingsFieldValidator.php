@@ -81,7 +81,7 @@ final readonly class SettingsFieldValidator
     private const string PAGE_TEMPLATES_KEY = 'seo.page_type_title_templates';
 
     /** Only the code itself belongs in the tag: a pasted tag or a quote would break the page head (CV-03). */
-    private const array VERIFICATION_KEYS = ['seo.google_site_verification', 'seo.bing_site_verification'];
+    private const array VERIFICATION_KEYS = ['seo.google_site_verification', 'seo.bing_site_verification', 'seo.ahrefs_site_verification'];
 
     private const string VERIFICATION_PATTERN = '/^[^<>"\'\s]{1,200}$/D';
 

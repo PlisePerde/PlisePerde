@@ -453,6 +453,7 @@ return [
         'llms_txt_enabled' => 'llms.txt Açık',
         'google_site_verification' => 'Google Site Doğrulaması',
         'bing_site_verification' => 'Bing Site Doğrulaması',
+        'ahrefs_site_verification' => 'Ahrefs Site Doğrulaması',
         'indexnow_enabled' => 'IndexNow Açık',
         'local_business_type' => 'Yerel İşletme Türü',
         'price_valid_days' => 'Fiyat Geçerlilik Süresi (Gün)',
