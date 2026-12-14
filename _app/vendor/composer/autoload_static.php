@@ -2816,6 +2816,7 @@ class ComposerStaticInit7180b39c7c7f888cb7fa69f7fae99734
         'App\\Services\\Cache\\PageCache\\PageCacheStore' => __DIR__ . '/../..' . '/app/Services/Cache/PageCache/PageCacheStore.php',
         'App\\Services\\Cache\\PageCache\\PageCacheWarmer' => __DIR__ . '/../..' . '/app/Services/Cache/PageCache/PageCacheWarmer.php',
         'App\\Services\\Cache\\PublicContentStamp' => __DIR__ . '/../..' . '/app/Services/Cache/PublicContentStamp.php',
+        'App\\Services\\Cache\\ReleaseCacheFlush' => __DIR__ . '/../..' . '/app/Services/Cache/ReleaseCacheFlush.php',
         'App\\Services\\Cache\\RequestMemo' => __DIR__ . '/../..' . '/app/Services/Cache/RequestMemo.php',
         'App\\Services\\Cart\\CartAmounts' => __DIR__ . '/../..' . '/app/Services/Cart/CartAmounts.php',
         'App\\Services\\Cart\\CartLineCopier' => __DIR__ . '/../..' . '/app/Services/Cart/CartLineCopier.php',

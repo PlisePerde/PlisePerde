@@ -1986,6 +1986,7 @@ return array(
     'App\\Services\\Cache\\PageCache\\PageCacheStore' => $baseDir . '/app/Services/Cache/PageCache/PageCacheStore.php',
     'App\\Services\\Cache\\PageCache\\PageCacheWarmer' => $baseDir . '/app/Services/Cache/PageCache/PageCacheWarmer.php',
     'App\\Services\\Cache\\PublicContentStamp' => $baseDir . '/app/Services/Cache/PublicContentStamp.php',
+    'App\\Services\\Cache\\ReleaseCacheFlush' => $baseDir . '/app/Services/Cache/ReleaseCacheFlush.php',
     'App\\Services\\Cache\\RequestMemo' => $baseDir . '/app/Services/Cache/RequestMemo.php',
     'App\\Services\\Cart\\CartAmounts' => $baseDir . '/app/Services/Cart/CartAmounts.php',
     'App\\Services\\Cart\\CartLineCopier' => $baseDir . '/app/Services/Cart/CartLineCopier.php',
