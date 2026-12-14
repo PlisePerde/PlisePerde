@@ -65,10 +65,12 @@ return [
      * integration settings (App\Services\Security\AnalyticsCspSources).
      */
     'csp_analytics' => [
+        // Google's published policy for GA4 and Tag Manager: GA4 also reports to analytics.google.com, www.google.com and
+        // stats.g.doubleclick.net (and the visitor's country Google host for audiences); without them no hit is ever received.
         'google' => [
-            'script-src' => ['https://www.googletagmanager.com'],
-            'connect-src' => ['https://www.googletagmanager.com', 'https://www.google-analytics.com', 'https://*.google-analytics.com', 'https://*.analytics.google.com'],
-            'img-src' => ['https://www.googletagmanager.com', 'https://www.google-analytics.com', 'https://*.google-analytics.com'],
+            'script-src' => ['https://*.googletagmanager.com'],
+            'connect-src' => ['https://*.googletagmanager.com', 'https://*.google-analytics.com', 'https://analytics.google.com', 'https://*.analytics.google.com', 'https://*.g.doubleclick.net', 'https://*.google.com', 'https://*.google.com.tr'],
+            'img-src' => ['https://*.googletagmanager.com', 'https://*.google-analytics.com', 'https://*.g.doubleclick.net', 'https://*.google.com', 'https://*.google.com.tr'],
         ],
         'meta' => [
             'script-src' => ['https://connect.facebook.net'],
