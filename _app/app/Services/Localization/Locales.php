@@ -28,12 +28,20 @@ final readonly class Locales
         // Asked dozens of times while one page is built: read and built into models once per request (RequestMemo; a write empties it).
         $version = $this->versions->current(CacheVersions::LOCALES);
         $locales = app(RequestMemo::class)->remember('locales:v'.$version.':active', function () use ($version): array {
-            /** @var list<array<string, mixed>> $rows plain arrays: the cache must never hold model objects (cache.serializable_classes) */
-            $rows = app(FailSoftCache::class)->remember(
-                'locales:v'.$version.':active',
-                self::TTL_SECONDS,
-                static fn (): array => Locale::query()->where('is_active', true)->orderBy('sort_order')->get()->toArray(),
-            );
+            // Plain arrays: the cache must never hold model objects (cache.serializable_classes). An empty list is never stored: a
+            // request that lands while a database is being imported would otherwise keep the whole site without languages for an hour.
+            $cache = app(FailSoftCache::class);
+            $key = 'locales:v'.$version.':active';
+            /** @var list<array<string, mixed>>|null $rows */
+            $rows = $cache->get($key);
+
+            if (! is_array($rows) || $rows === []) {
+                $rows = Locale::query()->where('is_active', true)->orderBy('sort_order')->get()->toArray();
+
+                if ($rows !== []) {
+                    $cache->put($key, $rows, self::TTL_SECONDS);
+                }
+            }
 
             return Locale::hydrate($rows)->all();
         });
