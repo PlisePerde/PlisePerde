@@ -52,6 +52,8 @@ final class CookieConsent extends Component
             'ga4' => $integrations->ga4_measurement_id,
             'gtm' => $integrations->gtm_container_id,
             'pixel' => $integrations->meta_pixel_id,
+            'ahrefs' => $integrations->ahrefs_analytics_key,
+            'appAgent' => config()->string('app_shell.agent_token'),
             'cookies' => config()->array('cookies.cookies'),
         ]);
     }

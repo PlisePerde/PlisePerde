@@ -14,6 +14,9 @@ final class IntegrationSettings extends Settings
 
     public ?string $meta_pixel_id = null;
 
+    /** Ahrefs Web Analytics site key: a cookieless count of visits, loaded without a consent choice. */
+    public ?string $ahrefs_analytics_key = null;
+
     public ?string $meta_capi_access_token = null;
 
     public ?string $instagram_user_id = null;

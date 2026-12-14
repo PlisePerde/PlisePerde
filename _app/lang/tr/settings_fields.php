@@ -184,6 +184,7 @@ return [
     'integrations' => [
         'ga4_measurement_id' => 'GA4 Ölçüm Kimliği',
         'gtm_container_id' => 'GTM Kapsayıcı Kimliği',
+        'ahrefs_analytics_key' => 'Ahrefs Web Analytics Anahtarı',
         'meta_pixel_id' => 'Meta Piksel Kimliği',
         'meta_capi_access_token' => 'Meta Conversions API Erişim Anahtarı',
         'instagram_user_id' => 'Instagram Kullanıcı Kimliği',

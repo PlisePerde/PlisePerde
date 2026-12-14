@@ -118,6 +118,9 @@
         <script type="application/ld+json">{!! json_encode(\App\Services\Seo\Schema\SchemaOverrideMerger::merge($jsonLd, $seo?->schemaOverride), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_THROW_ON_ERROR) !!}</script>
     @endif
     @vite(['resources/js/app.js'])
+    @if (filled($ga4Tag = app(\App\Settings\IntegrationSettings::class)->ga4_measurement_id) && blank(app(\App\Settings\IntegrationSettings::class)->gtm_container_id))
+        <script async src="https://www.googletagmanager.com/gtag/js?id={{ $ga4Tag }}" nonce="{{ Vite::cspNonce() }}"></script>
+    @endif
     {!! \App\Services\Seo\LivewireHead::styles(Vite::cspNonce()) !!}
     {{ $head }}
 </head>

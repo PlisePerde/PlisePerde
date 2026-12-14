@@ -25,6 +25,7 @@ return [
     'identifiers' => [
         'ga4_measurement_id' => 'Google Analytics 4 ölçüm kimliği "G-" ile başlar (ör. G-AB12CD34EF).',
         'gtm_container_id' => 'Etiket Yöneticisi kapsayıcı kimliği "GTM-" ile başlar (ör. GTM-AB12CD3).',
+        'ahrefs_analytics_key' => 'Ahrefs kurulum kodundaki data-key değeridir; yalnız harf, rakam, tire ve alt çizgi içerir.',
         'meta_pixel_id' => 'Meta piksel kimliği yalnız rakamlardan oluşur.',
         'sms_sender_header' => 'SMS başlığı 3 ile 11 karakter arasında olmalıdır.',
     ],

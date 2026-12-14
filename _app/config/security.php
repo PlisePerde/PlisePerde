@@ -72,6 +72,10 @@ return [
             'connect-src' => ['https://*.googletagmanager.com', 'https://*.google-analytics.com', 'https://analytics.google.com', 'https://*.analytics.google.com', 'https://*.g.doubleclick.net', 'https://*.google.com', 'https://*.google.com.tr'],
             'img-src' => ['https://*.googletagmanager.com', 'https://*.google-analytics.com', 'https://*.g.doubleclick.net', 'https://*.google.com', 'https://*.google.com.tr'],
         ],
+        'ahrefs' => [
+            'script-src' => ['https://analytics.ahrefs.com'],
+            'connect-src' => ['https://analytics.ahrefs.com'],
+        ],
         'meta' => [
             'script-src' => ['https://connect.facebook.net'],
             'connect-src' => ['https://connect.facebook.net', 'https://www.facebook.com'],

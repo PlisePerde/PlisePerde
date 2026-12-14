@@ -43,6 +43,10 @@ final readonly class AnalyticsCspSources
             $enabled[] = 'google';
         }
 
+        if ($this->filled($integrations->ahrefs_analytics_key)) {
+            $enabled[] = 'ahrefs';
+        }
+
         if ($this->filled($integrations->meta_pixel_id)) {
             $enabled[] = 'meta';
         }
