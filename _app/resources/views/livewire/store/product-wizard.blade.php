@@ -297,7 +297,7 @@
     @if ($this->measuringGuide)
         <x-store.drawer name="measuring-guide" :title="$this->measuringGuide['title']">
             <div class="flex min-w-0 flex-col gap-stack" data-measuring-guide>
-                <x-store.content-blocks :blocks="$this->measuringGuide['blocks']" :level="2" />
+                <x-store.content-blocks :blocks="$this->measuringGuide['blocks']" :level="3" :base="3" />
                 <p><x-store.link :href="$this->measuringGuide['url']" standalone class="type-body underline">{{ __('store.wizard.how_to_measure') }}</x-store.link></p>
             </div>
         </x-store.drawer>

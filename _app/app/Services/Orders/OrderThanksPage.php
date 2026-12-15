@@ -97,7 +97,8 @@ final readonly class OrderThanksPage
             'cardPaymentUrl' => $cardPaymentUrl,
             'declinedActions' => $cardPaymentUrl === null ? [] : $this->declinedActions($cardPaymentUrl, $whatsappUrl),
             'paymentDueAt' => $payable ? $order->payment_due_at?->toIso8601String() : null,
-            'promised' => ($promised = $order->getAttribute('promised_delivery_date')) === null ? null : Carbon::parse((string) $promised)->settings(['locale' => app()->getLocale()])->isoFormat('LL'),
+            // The promised day as a date: the delivery-estimate component writes it like every other delivery surface (MSF-26).
+            'promisedOn' => ($promised = $order->getAttribute('promised_delivery_date')) === null ? null : Carbon::parse((string) $promised)->toDateString(),
             'deadline' => $transfer === null ? null : app(ShopClock::class)->deadline($transfer->expires_at),
             'deadlineAt' => $transfer?->expires_at->toIso8601String(),
         ];

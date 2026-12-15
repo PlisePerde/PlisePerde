@@ -9,6 +9,7 @@ use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Product;
 use App\Models\Slug;
+use App\Services\Content\HomeSliderBlock;
 use App\Services\Content\PublishedPosts;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Pricing\StartingPrice;
@@ -63,6 +64,7 @@ final readonly class HomeMirror
             'serviceArea' => $this->header->summary($locale) ?: null,
             'canonical' => $canonical,
             'campaign' => $this->campaignOf($locale),
+            'slides' => $this->slides($locale),
             'steps' => array_values((array) trans('mirror_rich.order_steps', [], $locale)),
             'finder' => $this->finder($locale),
             'categories' => $this->categories($locale),
@@ -93,6 +95,34 @@ final readonly class HomeMirror
             'body' => $card['body'] === null ? null : $this->text->plain($card['body']),
             'buttons' => array_map(fn (array $button): array => ['label' => $button['label'], 'url' => $button['external'] ? $button['url'] : $this->absolute($button['url'])], $card['buttons']),
         ];
+    }
+
+    /**
+     * The slides of the home page slider as the page shows them; the first one carries the page's h1 (SEO-05c). A slide that repeats
+     * the campaign is left out, because the campaign has its own section.
+     *
+     * @return list<array{eyebrow: ?string, title: string, text: ?string, buttons: list<array{label: string, url: string}>}>
+     */
+    private function slides(string $locale): array
+    {
+        $slider = collect($this->home->blocks($locale) ?? [])->first(static fn (array $block): bool => ($block['type'] ?? null) === HomeSliderBlock::TYPE);
+        $campaign = $this->campaign->for($locale)['title'] ?? null;
+        $slides = [];
+
+        foreach ((array) ($slider['slides'] ?? []) as $slide) {
+            if (! is_array($slide) || ! is_string($slide['title'] ?? null) || $slide['title'] === $campaign) {
+                continue;
+            }
+
+            $slides[] = [
+                'eyebrow' => is_string($slide['eyebrow'] ?? null) ? $slide['eyebrow'] : null,
+                'title' => $slide['title'],
+                'text' => is_string($slide['text'] ?? null) ? $this->text->plain($slide['text']) : null,
+                'buttons' => array_values(array_map(fn (array $button): array => ['label' => (string) $button['label'], 'url' => ($button['external'] ?? false) ? (string) $button['url'] : $this->absolute((string) $button['url'])], array_filter((array) ($slide['buttons'] ?? []), is_array(...)))),
+            ];
+        }
+
+        return $slides;
     }
 
     /**
@@ -194,15 +224,15 @@ final readonly class HomeMirror
         }
 
         $mirror = fn (string $path): string => rtrim($this->absolute($path), '/').'.md';
-        $groups = array_map(fn (array $tab): array => [
+        $groups = array_values(array_map(fn (array $tab): array => [
             'name' => (string) $tab['name'],
             'url' => $mirror((string) $tab['url']),
-            'products' => array_map(fn (array $card): array => [
+            'products' => array_values(array_map(fn (array $card): array => [
                 'name' => (string) $card['name'],
                 'url' => $mirror((string) $card['url']),
                 'price' => ($card['price'] ?? null) instanceof Money ? $this->money->format($card['price'], $locale) : null,
-            ], $tab['cards']),
-        ], $block['tabs']);
+            ], $tab['cards'])),
+        ], $block['tabs']));
 
         return ['title' => (string) ($block['title'] ?? __('store.home.new_title', [], $locale)), 'intro' => (string) $block['intro'], 'groups' => $groups];
     }

@@ -16,7 +16,7 @@ return [
         'delivery' => 'Teslimat',
         'payment' => 'Ödeme',
         'consent' => 'Notlar ve Onaylar',
-        'summary' => 'Özet ve Kupon',
+        'summary' => 'Özet',
     ],
     'neighbourhood' => 'Mahalle',
     'directions' => 'Adres Tarifi (isteğe bağlı)',

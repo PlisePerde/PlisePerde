@@ -18,7 +18,7 @@ declare(strict_types=1);
 
 return [
     // The fingerprint of views, styles and routes at the last release; `php artisan version:check --stamp` writes it (after a new record, or when no record is needed).
-    'structure_hash' => '3c8711ae0b17486b',
+    'structure_hash' => 'b5f91099b0b943a7',
 
     'types' => ['new', 'improvement', 'fix', 'content'],
 
@@ -558,7 +558,7 @@ return [
             ],
         ],
         [
-            'released_at' => '2026-12-15 23:00',
+            'released_at' => '2026-12-14 23:00',
             'title' => [
                 'tr' => 'Yeni Modeller ve Düzenlemeler',
                 'en' => 'New Models and Refinements',
@@ -609,6 +609,60 @@ return [
                     'fr' => 'La page de l’historique des versions s’ouvre de nouveau, et les liens des thèmes du blog mènent à la bonne page dans chaque langue.',
                     'nl' => 'De pagina met de versiegeschiedenis opent weer, en links in blogonderwerpen leiden in elke taal naar de juiste pagina.',
                 ]],
+            ],
+        ],
+        [
+            'released_at' => '2026-12-15 14:00',
+            'title' => [
+                'tr' => 'Kumaş Numunesi ve Yeni Ödeme Düzeni',
+                'en' => 'Fabric Samples and a New Checkout',
+                'de' => 'Stoffmuster und neue Kasse',
+                'fr' => 'Échantillons de tissu et nouveau paiement',
+                'nl' => 'Stofstalen en een nieuwe kassa',
+            ],
+            'summary' => [
+                'tr' => 'Kumaş numuneleri ücretsiz istenebilir; ödeme ve sipariş sayfaları yeni bir düzene geçti.',
+                'en' => 'Fabric samples are free to request. The checkout and order pages have a new layout.',
+                'de' => 'Stoffmuster sind kostenlos erhältlich, Kasse und Bestellseite haben ein neues Layout.',
+                'fr' => 'Les échantillons de tissu sont gratuits. Les pages de paiement et de commande ont une nouvelle mise en page.',
+                'nl' => 'Stofstalen zijn gratis aan te vragen. De kassa en de bestelpagina hebben een nieuwe indeling.',
+            ],
+            'changes' => [
+                ['type' => 'new', 'text' => [
+                    'tr' => 'Otuz bir kumaşın numunesi ücretsiz istenir; numune zarfı kargoyla adrese gelir.',
+                    'en' => 'Samples of thirty-one fabrics are free to request, and the sample envelope arrives by courier.',
+                    'de' => 'Muster von einunddreißig Stoffen sind kostenlos, der Musterumschlag kommt per Paketdienst.',
+                    'fr' => 'Les échantillons de trente et un tissus sont gratuits, et l’enveloppe arrive par transporteur.',
+                    'nl' => 'Stalen van eenendertig stoffen zijn gratis aan te vragen, en de envelop komt per koerier.',
+                ], 'link' => ['route' => 'samples', 'title' => 'samples.title']],
+                ['type' => 'new', 'text' => [
+                    'tr' => 'Tavan tipi perde çubuğu, cam balkon kancası ve bant sökücü sprey yedek parça olarak satışta.',
+                    'en' => 'New spare parts: a ceiling control rod, a glass balcony hook and tape remover spray.',
+                    'de' => 'Ein Bedienstab für Deckenplissees, ein Glasbalkon-Haken und ein Klebebandentferner-Spray sind jetzt als Ersatzteile erhältlich.',
+                    'fr' => 'Nouvelles pièces détachées : canne de manœuvre pour plafond, crochet pour balcon vitré et spray dissolvant.',
+                    'nl' => 'Nieuwe onderdelen: een bedieningsstang voor plafondplissés, een haak voor glazen balkons en tape-verwijderspray.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Geniş ekranda ödeme özeti yanda sabit kalır; havale seçilince banka hesabı siparişten önce görünür.',
+                    'en' => 'Wide screens keep the checkout summary at the side. A bank transfer shows the account before ordering.',
+                    'de' => 'Auf breiten Bildschirmen bleibt die Übersicht seitlich stehen. Bei Überweisung erscheint das Konto vor der Bestellung.',
+                    'fr' => 'Sur grand écran, le récapitulatif reste sur le côté. Le virement affiche le compte avant la commande.',
+                    'nl' => 'Op brede schermen blijft het overzicht aan de zijkant. Bij overschrijving staat de rekening al vóór de bestelling.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Sipariş sayfası, siparişin bulunduğu aşamayı numaralı bir şeritte gösterir; belgeler tek listeden indirilir.',
+                    'en' => 'The order page marks the current stage on a numbered strip. Documents download from one list.',
+                    'de' => 'Die Bestellseite zeigt den aktuellen Schritt auf einer nummerierten Leiste. Dokumente stehen in einer Liste zum Download.',
+                    'fr' => 'La page de commande montre l’étape en cours sur une frise numérotée. Les documents se téléchargent depuis une seule liste.',
+                    'nl' => 'De bestelpagina toont de huidige stap op een genummerde balk, en documenten staan in één downloadlijst.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Sepette ücretsiz kargoya kalan tutar bir ölçü çizgisinde görünür.',
+                    'en' => 'In the cart, the amount left for free shipping appears on a measuring line.',
+                    'de' => 'Im Warenkorb erscheint der Betrag bis zum kostenlosen Versand auf einer Maßlinie.',
+                    'fr' => 'Dans le panier, le montant restant pour la livraison gratuite s’affiche sur une ligne graduée.',
+                    'nl' => 'In de winkelwagen staat het bedrag tot gratis verzending op een meetlijn.',
+                ], 'link' => ['route' => 'cart', 'title' => 'store.cart.title']],
             ],
         ],
     ],

@@ -4,7 +4,7 @@
 @if ($lines !== [])
     <x-filament::callout
         color="warning"
-        icon="heroicon-m-exclamation-triangle"
+        icon="heroicon-o-exclamation-triangle"
         :heading="__('integration_warnings.title')"
     >
         <x-slot name="footer">

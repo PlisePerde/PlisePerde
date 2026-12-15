@@ -20,7 +20,7 @@ use Livewire\Attributes\Locked;
 use Livewire\Component;
 
 /**
- * "Create my account" on the order page (MUS-18): the member picks only a password. The order id is locked, so the browser cannot
+ * "Create my account" on the order page (MUS-18): the member picks only a password, typed once: the eye button shows it, so no second box asks for it again. The order id is locked, so the browser cannot
  * point the action at someone else's order; the page that renders this offer has already checked the order link.
  */
 final class CreateAccountOffer extends Component
@@ -29,8 +29,6 @@ final class CreateAccountOffer extends Component
     public int $orderId = 0;
 
     public string $password = '';
-
-    public string $passwordConfirmation = '';
 
     public bool $acceptTerms = false;
 
@@ -42,7 +40,7 @@ final class CreateAccountOffer extends Component
         // The same agreement box and proof as registration (YSL-17): asked only while a text is published in this language.
         $versionId = app(MembershipAcceptances::class)->currentVersionId(app()->getLocale());
         $this->validate(
-            ['password' => ['required', 'same:passwordConfirmation', Password::defaults()], 'passwordConfirmation' => ['required'], 'acceptTerms' => $versionId === null ? [] : ['accepted']],
+            ['password' => ['required', Password::defaults()], 'acceptTerms' => $versionId === null ? [] : ['accepted']],
             attributes: ['acceptTerms' => (string) __('store.legal.documents.'.MembershipAcceptances::DOCUMENT)],
         );
 

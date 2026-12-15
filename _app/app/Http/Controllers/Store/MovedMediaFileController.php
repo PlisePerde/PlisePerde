@@ -9,8 +9,9 @@ use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Storage;
 
 /**
- * Library files are served straight from disk; this runs only when the address misses. After a rename the old address of a file
- * or of one of its conversions answers 301 to the current name inside the same uuid folder (ICR-45); anything else is 404.
+ * Files are served straight from disk; this runs only when an old uuid address misses. Every file left its uuid folder for a
+ * readable one (ADR-0812, `MediaFolderMover`), so the old address of a file or of one of its conversions answers 301 to where the
+ * file sits now (ICR-37); anything else is 404.
  */
 final class MovedMediaFileController
 {

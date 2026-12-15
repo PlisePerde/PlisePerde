@@ -19,7 +19,7 @@
     <div x-ref="track" x-on:scroll.debounce.100ms="scrolled" x-bind:aria-live="live" tabindex="0" role="group" aria-label="{{ $label }}" class="relative flex overflow-x-auto focus-visible:focus-ring-inset" data-carousel-track>
         @foreach ($slides as $i => $slide)
             <figure role="group" aria-roledescription="{{ __('media.slide_role') }}" aria-label="{{ __('media.slide_position', ['current' => $i + 1, 'total' => $total]) }}" class="m-0 flex flex-col gap-2">
-                <img src="{{ $slide['url'] }}" alt="{{ $slide['alt'] ?? '' }}" width="{{ $slide['width'] ?? 960 }}" height="{{ $slide['height'] ?? 540 }}" @if ($i > 0) loading="lazy" @endif decoding="async" class="h-auto w-full object-cover">
+                <img src="{{ $slide['url'] }}" alt="{{ $slide['alt'] ?? '' }}" @if (filled($slide['alt'] ?? '')) title="{{ $slide['alt'] ?? '' }}" @endif width="{{ $slide['width'] ?? 960 }}" height="{{ $slide['height'] ?? 540 }}" @if ($i > 0) loading="lazy" @endif decoding="async" class="h-auto w-full object-cover">
                 @isset($slide['caption'])
                     <figcaption class="type-body break-words">{{ $slide['caption'] }}</figcaption>
                 @endisset

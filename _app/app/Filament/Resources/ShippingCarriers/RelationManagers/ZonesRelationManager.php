@@ -79,7 +79,7 @@ final class ZonesRelationManager extends RelationManager
     /**
      * @return array<int, string>
      */
-    private static function zoneNames(): array
+    public static function zoneNames(): array
     {
         // Read once per request however many rows and the form ask for it.
         return app(RequestMemo::class)->remember('shipping-carrier-zone-names', static fn (): array => DB::table('zones')->orderBy('sort_order')->pluck('code_key', 'id')->map(static fn (string $code): string => self::label($code))->all());

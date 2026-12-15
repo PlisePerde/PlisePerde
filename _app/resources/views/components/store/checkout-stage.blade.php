@@ -4,7 +4,7 @@
     $state = ! $open ? 'locked' : ($done ? 'done' : 'current');
     $lines = array_values(array_filter((array) $summary, static fn (mixed $line): bool => filled($line)));
     // The heading is the legend of the group, so assistive technology hears the stage's name once.
-    $heading = new \Illuminate\Support\HtmlString('<h2 id="checkout-stage-'.(int) $number.'" tabindex="-1" class="flex min-w-0 flex-wrap items-baseline gap-x-action border-b border-border pb-title-desc"><span class="type-eyebrow">'.(int) $number.'/'.\App\Livewire\Store\CheckoutPage::STAGES.'</span><span class="type-section-title min-w-0 break-words">'.e($title).'</span></h2>');
+    $heading = new \Illuminate\Support\HtmlString('<h2 id="checkout-stage-'.(int) $number.'" tabindex="-1" class="flex min-w-0 flex-wrap items-baseline gap-x-action border-b border-border pb-title-desc"><span class="type-eyebrow border border-border bg-surface-muted px-2 py-1" data-stage-counter>'.(int) $number.'/'.\App\Livewire\Store\CheckoutPage::STAGES.'</span><span class="type-section-title min-w-0 break-words">'.e($title).'</span></h2>');
 @endphp
 
 {{-- One of the five stages of the payment page (SPT-17). Every stage is on the page in order. A locked stage shows its heading only, a finished one folds into what was chosen with a way to change it, and the current one shows its fields and the way to the next. The fields of a locked stage can neither be used nor sent. --}}
@@ -28,7 +28,7 @@
         <div @class(['min-w-0 flex-col gap-stack pt-stack', 'flex' => $state === 'current', 'hidden' => $state !== 'current']) data-stage-fields>
             {{ $slot }}
             @if ($state === 'current' && $continueLabel !== null)
-                <x-store.button type="button" variant="primary" class="w-full sm:w-auto sm:self-start" wire:click="completeStage({{ (int) $number }})" data-focus-errors data-stage-continue>{{ $continueLabel }}</x-store.button>
+                <x-store.button type="button" variant="primary" class="w-full" wire:click="completeStage({{ (int) $number }})" data-focus-errors data-stage-continue>{{ $continueLabel }}</x-store.button>
             @endif
         </div>
     </x-store.fieldset>

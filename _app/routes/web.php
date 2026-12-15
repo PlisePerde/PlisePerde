@@ -50,6 +50,7 @@ use App\Http\Controllers\Store\PrivacyRequestVerifyController;
 use App\Http\Controllers\Store\PwaController;
 use App\Http\Controllers\Store\RecoverCartController;
 use App\Http\Controllers\Store\RegionController;
+use App\Http\Controllers\Store\RenamedMediaFileController;
 use App\Http\Controllers\Store\ResolveContentController;
 use App\Http\Controllers\Store\ReviewFormController;
 use App\Http\Controllers\Store\ReviewPhotoController;
@@ -65,6 +66,7 @@ use App\Http\Controllers\Workshop\JobLinkController;
 use App\Http\Middleware\ApplySessionLifetime;
 use App\Http\Middleware\PublicApi;
 use App\Http\Middleware\ServeGuestPageCache;
+use App\Services\Media\ReadableFolders;
 use App\Services\Newsletter\NewsletterConfirmUrl;
 use App\Services\Privacy\PersonalDataDownloadUrl;
 use App\Services\Production\WorkshopJobLink;
@@ -273,8 +275,10 @@ foreach (config()->array('urls.blog_category_segments') as $categoryLocale => $c
 Route::get('/media/reviews/{fileName}', ReviewPhotoController::class)->where('fileName', '[a-z0-9][a-z0-9-]*\.webp')->middleware('throttle:review-photo')->name('review.photo');
 Route::get('/review-photos/{publicId}', LegacyReviewPhotoController::class)->where('publicId', '[0-9A-Za-z]{26}')->name('review.photo.legacy');
 
-// A renamed library file keeps its old address through a 301 (ICR-45); existing files are served by the web server before this.
+// A file that sat in a uuid folder before ADR-0812 keeps that address through a 301 (ICR-37); existing files are served by the web server before this.
 Route::get('/media/{uuid}/{path}', MovedMediaFileController::class)->where(['uuid' => '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', 'path' => '(conversions/)?[a-z0-9\-]+\.[a-z0-9]+'])->middleware('throttle:moved-media')->name('media.moved');
+// A renamed file keeps its old address inside its readable folder through a 301 (ICR-45).
+Route::get('/media/{folder}/{path}', RenamedMediaFileController::class)->where(['folder' => implode('|', array_map(preg_quote(...), app(ReadableFolders::class)->all())), 'path' => '((conversions|responsive)/)?[a-z0-9\-]+\.[a-z0-9]+'])->middleware('throttle:moved-media')->name('media.renamed');
 
 // A brand page's mirror sits one level below the root like the page itself (ADR-0777, AI-01).
 foreach (config()->array('urls.brand_segments') as $mirrorBrandLocale => $mirrorBrandSegment) {

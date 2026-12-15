@@ -17,5 +17,6 @@ final readonly class ResponsiveImage
         public int $width,
         public int $height,
         public string $alt = '',
+        public string $title = '',
     ) {}
 }

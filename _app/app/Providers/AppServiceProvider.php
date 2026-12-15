@@ -26,6 +26,7 @@ use App\Filament\Support\FilamentCustomerPanelPageSlugs;
 use App\Filament\Support\FilamentResetLinkSender;
 use App\Filament\Support\FilamentStaffInbox;
 use App\Filament\Support\LivewireCallGuard;
+use App\Filament\Support\OutlineIcons;
 use App\Http\Controllers\Auth\PanelLogoutController;
 use App\Http\Middleware\SetLocaleFromUrl;
 use App\Http\Responses\AdminAwareLogoutResponse;
@@ -282,6 +283,10 @@ final class AppServiceProvider extends ServiceProvider
         FilamentAsset::register([Js::make('scrollable-tables', resource_path('js/filament/scrollable-tables.js'))]);
         // The server writes the Turkish refusals; the browser's own balloon in another language must not pre-empt them.
         FilamentAsset::register([Js::make('panel-novalidate', resource_path('js/filament/panel-novalidate.js'))]);
+        // Filament's own icons in the outline style the rest of the project uses.
+        OutlineIcons::register();
+        // The admin's sales bell rings in the browser with Web Audio (no sound file); the server only says when to ring.
+        FilamentAsset::register([Js::make('sales-bell', resource_path('js/filament/sales-bell.js'))]);
         // The panel is Turkish only: the upload field's refusals are rewritten from the project's own sentences (TD-230, TD-236).
         FilamentAsset::register([Js::make('filepond-messages', resource_path('js/filament/filepond-messages.js'))]);
         FilamentAsset::registerScriptData(['filepond-messages' => __('media_admin.filepond', [], 'tr')]);

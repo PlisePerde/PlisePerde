@@ -16,6 +16,7 @@ use App\Filament\Pages\Settings\ContactSettingsPage;
 use App\Filament\PanelIds;
 use App\Filament\Resources\ActivityLogs\AuditLogResource;
 use App\Filament\Support\AdminMultiFactor;
+use App\Http\Controllers\Admin\BankTransferReceiptController;
 use App\Http\Controllers\Admin\BannerPreviewController;
 use App\Http\Controllers\Admin\ContentPreviewController;
 use App\Http\Controllers\Admin\ReturnPhotoController;
@@ -55,6 +56,7 @@ use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Routing\Middleware\SubstituteBindings;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\Route;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Rmsramos\Activitylog\ActivitylogPlugin;
@@ -126,6 +128,8 @@ final class AdminPanelProvider extends PanelProvider
             ->renderHook(PanelsRenderHook::PAGE_START, static fn (): string => Auth::check() && Filament::getCurrentPanel()?->getId() === 'admin' ? view('filament.hooks.business-profile-reminder')->render() : '', scopes: [Dashboard::class, ContactSettingsPage::class])
             ->renderHook(PanelsRenderHook::PAGE_START, static fn (): string => Auth::check() && Filament::getCurrentPanel()?->getId() === 'admin' ? view('filament.hooks.maintenance-warning')->render() : '')
             // The developer credit of the shop (VIS-03), from the settings; admin only, like the warning above.
+            // The sales bell (new orders, reported bank transfers) sits beside the notifications in the top bar of every admin page.
+            ->renderHook(PanelsRenderHook::USER_MENU_BEFORE, static fn (): string => Auth::check() && Filament::getCurrentPanel()?->getId() === 'admin' ? Blade::render('<livewire:panels.sales-bell />') : '')
             ->renderHook(PanelsRenderHook::FOOTER, static fn (): string => Filament::getCurrentPanel()?->getId() === 'admin' ? view('filament.hooks.developer-credit')->render() : '')
             ->unsavedChangesAlerts()
             // Sidebar links swap the page without a full reload, and a link is prepared while the pointer is over it (ADR-0785).
@@ -143,6 +147,8 @@ final class AdminPanelProvider extends PanelProvider
                 Route::get('service-photo/{publicId}/', ServicePhotoController::class)->where('publicId', '[0-9A-Za-z]{26}')->name('service.photo')
                     ->middleware($panel->isMultiFactorAuthenticationRequired() ? [$panel->getMultiFactorAuthenticationRequiredMiddlewareName()] : []);
                 Route::get('banner-preview/{publicId}/{locale}/', BannerPreviewController::class)->where(['publicId' => '[0-9A-Za-z]{26}', 'locale' => '[a-z]{2}'])->name('banners.preview')
+                    ->middleware($panel->isMultiFactorAuthenticationRequired() ? [$panel->getMultiFactorAuthenticationRequiredMiddlewareName()] : []);
+                Route::get('bank-transfer-receipt/{publicId}/', BankTransferReceiptController::class)->where('publicId', '[0-9A-Za-z]{26}')->name('bank-transfers.receipt')
                     ->middleware($panel->isMultiFactorAuthenticationRequired() ? [$panel->getMultiFactorAuthenticationRequiredMiddlewareName()] : []);
                 Route::get('return-photo/{publicId}/', ReturnPhotoController::class)->where('publicId', '[0-9A-Za-z]{26}')->name('returns.photo')
                     ->middleware($panel->isMultiFactorAuthenticationRequired() ? [$panel->getMultiFactorAuthenticationRequiredMiddlewareName()] : []);

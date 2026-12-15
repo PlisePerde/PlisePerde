@@ -12,12 +12,12 @@
 {{-- The footer newsletter strip (IYS-08): a title and a line of text, an address and one button; the privacy notice is named under the form and the permission itself is given by the confirmation link (double opt-in). It is a real form, so it works without JavaScript. --}}
 <section id="newsletter" aria-labelledby="newsletter-heading" class="min-w-0" data-footer-newsletter>
     @if ($sent)
-        <h3 id="newsletter-heading" class="sr-only">{{ __('newsletter.form.title') }}</h3>
+        <p id="newsletter-heading" class="sr-only">{{ __('newsletter.form.title') }}</p>
         <x-store.alert variant="success" data-form-done>{{ __('newsletter.form.sent') }}</x-store.alert>
     @else
         <div class="grid min-w-0 items-center gap-x-6 gap-y-stack lg:grid-cols-2">
             <div class="flex min-w-0 flex-col gap-title-desc">
-                <h3 id="newsletter-heading" class="type-section-title break-words">{{ __('newsletter.form.title') }}</h3>
+                <p id="newsletter-heading" class="type-section-title break-words">{{ __('newsletter.form.title') }}</p>
                 <p class="type-description">{{ __('newsletter.form.intro') }}</p>
             </div>
             <form method="post" action="{{ route('newsletter.subscribe') }}" {{ $form->class('flex min-w-0 flex-col gap-title-desc') }} novalidate>

@@ -12,7 +12,7 @@
     </div>
     @if ($categories !== [])
         <nav aria-labelledby="blog-sidebar-categories" class="group-rule flex min-w-0 flex-col gap-title-desc pb-stack" data-blog-categories>
-            <h2 class="type-label break-words text-text-strong" id="blog-sidebar-categories">{{ __('blog.topics') }}</h2>
+            <p class="type-label break-words text-text-strong" id="blog-sidebar-categories">{{ __('blog.topics') }}</p>
             <ul role="list" class="flex min-w-0 flex-col">
                 @if ($allUrl !== null)
                     <li class="min-w-0"><x-store.link :href="$allUrl" class="tap type-body flex items-center justify-between gap-action px-2 hover:bg-surface-muted hover:text-action-primary">{{ __('blog.all_posts') }}</x-store.link></li>

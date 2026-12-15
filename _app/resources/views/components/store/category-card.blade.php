@@ -5,7 +5,7 @@
     <x-store.link :href="$url" {{ $attributes->class('tap group relative flex aspect-4/5 min-w-0 flex-col justify-end') }}>
         <span class="absolute inset-0 overflow-hidden">
             @if ($image !== null)
-                <x-store.responsive-image :image="$image" alt="" :sizes="$sizes" loading="lazy" class="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105" />
+                <x-store.responsive-image :image="$image" :alt="$image->alt" aria-hidden="true" :sizes="$sizes" loading="lazy" class="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105" />
             @endif
             {{-- A faint veil that deepens under the pointer, so the tile in use reads as the chosen one. --}}
             <span aria-hidden="true" class="pointer-events-none absolute inset-0 bg-surface-inverse/0 motion-safe:transition-colors motion-safe:duration-300 group-hover:bg-surface-inverse/15 group-focus-within:bg-surface-inverse/15"></span>
@@ -37,7 +37,7 @@
 <x-store.link :href="$url" {{ $attributes->class('group relative block min-w-0') }}>
     <span class="blueprint-lg block aspect-square overflow-hidden">
         @if ($image !== null)
-            <x-store.responsive-image :image="$image" alt="" sizes="(min-width: 1024px) 17vw, (min-width: 768px) 33vw, 50vw" loading="lazy" class="size-full object-cover" />
+            <x-store.responsive-image :image="$image" :alt="$image->alt" aria-hidden="true" sizes="(min-width: 1024px) 17vw, (min-width: 768px) 33vw, 50vw" loading="lazy" class="size-full object-cover" />
         @endif
     </span>
     <span class="flex min-w-0 items-center justify-between gap-2 py-card-compact">

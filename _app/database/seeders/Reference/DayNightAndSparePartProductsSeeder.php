@@ -23,8 +23,8 @@ use Illuminate\Support\Str;
  * The owner's products of 15.12.2026, in his order and at his prices: five day-night double pleated blinds (a fabric and a sheer on
  * separate rails) and three spare parts. Texts, search fields and tags come from `data/day-night-and-spare-parts/products.json`.
  * A day-night blind takes the size limits, packaging, options, tax class and brand of the honeycomb product the shop already sells and
- * is published without photos (owner's decision). A spare part is a ready-made product at a fixed price; it stays a draft until its
- * package sizes and weight are entered, because a cart cannot quote a shipment without them (publication condition 9). A product that
+ * is published without photos (owner's decision). A spare part is a ready-made product at a fixed price, published without package sizes and
+ * weight on the owner's word (15.12.2026, M516); a cart holding one is quoted the special shipping fallback until they are entered. A product that
  * already has its Turkish address is left alone, so a repeat changes nothing and an editor's changes stay.
  */
 final class DayNightAndSparePartProductsSeeder extends Seeder
@@ -103,8 +103,8 @@ final class DayNightAndSparePartProductsSeeder extends Seeder
         $readyMade = $definition['kind'] === ProductType::Standard->value;
         $now = now();
         $values = [...array_diff_key($reference, array_flip(self::OWN_COLUMNS)), ...($readyMade ? self::READY_MADE : [])];
-        $status = $readyMade ? PublicationStatus::Draft : PublicationStatus::Published;
-        $id = DB::table('products')->insertGetId([...$values, 'public_id' => (string) Str::ulid(), 'status' => $status->value, 'published_at' => $readyMade ? null : $now, 'price_version' => 1, 'created_at' => $now, 'updated_at' => $now]);
+        $status = PublicationStatus::Published;
+        $id = DB::table('products')->insertGetId([...$values, 'public_id' => (string) Str::ulid(), 'status' => $status->value, 'published_at' => $now, 'price_version' => 1, 'created_at' => $now, 'updated_at' => $now]);
         $product = Product::query()->whereKey($id)->firstOrFail();
         /** @var array<string, string> $safety */
         $safety = $definition['safety_warning'] ?? $data['safety_warning'];

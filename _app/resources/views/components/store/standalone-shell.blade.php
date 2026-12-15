@@ -28,7 +28,7 @@
         <div class="container-page flex items-center justify-between gap-4 py-2">
             <a href="{{ $homePath }}" class="tap type-card-title inline-flex min-h-11 min-w-0 items-center gap-2 break-words">
                 @if ($logo !== null)
-                    <img src="{{ $logo }}" alt="{{ $brand }}" width="192" height="32" class="h-9.5 w-auto max-w-48 object-contain">
+                    <img src="{{ $logo }}" alt="{{ $brand }}" @if (filled($brand)) title="{{ $brand }}" @endif width="192" height="32" class="h-9.5 w-auto max-w-48 object-contain">
                 @else
                     <span aria-hidden="true" class="size-3 shrink-0 bg-action-primary"></span>{{ $brand }}
                 @endif

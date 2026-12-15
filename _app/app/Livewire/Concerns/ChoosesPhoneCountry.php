@@ -19,7 +19,10 @@ trait ChoosesPhoneCountry
 
     public function mountChoosesPhoneCountry(): void
     {
-        $this->phoneCountry = app(PhoneDefaultCountry::class)->code();
+        // Livewire runs this hook after the component's own mount; a country that mount already put back (a saved draft) is kept.
+        if ($this->phoneCountry === '') {
+            $this->phoneCountry = app(PhoneDefaultCountry::class)->code();
+        }
     }
 
     /**
@@ -27,7 +30,14 @@ trait ChoosesPhoneCountry
      */
     public function phoneCountryOptions(): array
     {
-        return app(PhoneCountries::class)->options();
+        $countries = app(PhoneCountries::class);
+        $options = $countries->options();
+
+        foreach ($options as $region => $label) {
+            $options[$region] = trim($countries->flag($region).' '.$label);
+        }
+
+        return $options;
     }
 
     protected function phoneE164(string $number): ?string

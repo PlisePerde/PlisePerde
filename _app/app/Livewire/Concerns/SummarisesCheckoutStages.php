@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Livewire\Concerns;
 
 use App\Data\Shipping\ShippingOffer;
+use App\Services\Identity\PhoneDisplay;
 
 /**
  * What the payment page says about itself: the lines of a finished stage, and the field behind a notice that stops a stage.
@@ -20,7 +21,7 @@ trait SummarisesCheckoutStages
         $lines = match ($stage) {
             1 => [
                 trim($this->firstName.' '.$this->lastName),
-                implode(' · ', array_filter([$this->phone, $this->email])),
+                implode(' · ', array_filter([is_string($e164 = $this->checkoutPhone()) ? app(PhoneDisplay::class)->format($e164) : $this->phone, $this->email])),
                 implode(', ', array_filter([$this->addressLine, $this->placeName()])),
             ],
             2 => [$this->chosenOffer(), $this->requestedDate === '' ? '' : __('store.checkout.requested_date').': '.$this->requestedDate],

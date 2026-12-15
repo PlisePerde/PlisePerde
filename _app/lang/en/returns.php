@@ -126,9 +126,9 @@ return [
     ],
     'documents' => [
         'title' => 'Documents',
-        'confirmation' => 'Download order confirmation',
-        'warranty' => 'Download warranty certificate',
-        'delivery_receipt' => 'Download delivery receipt',
+        'confirmation' => 'Order confirmation',
+        'warranty' => 'Warranty certificate',
+        'delivery_receipt' => 'Delivery receipt',
         'unavailable' => 'This document is not available yet.',
     ],
     'paid_work' => [

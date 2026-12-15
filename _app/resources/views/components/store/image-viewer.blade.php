@@ -14,7 +14,7 @@
     </div>
     <div x-ref="stage" class="relative min-h-0 flex-1 touch-none overflow-hidden bg-surface-muted select-none" x-bind:class="scale > 1 ? 'cursor-grab active:cursor-grabbing' : 'cursor-zoom-in'" x-on:wheel.prevent="wheel($event)" x-on:dblclick="toggleZoom($event)" x-on:pointerdown="press($event)" x-on:pointermove="drag($event)" x-on:pointerup="release($event)" x-on:pointercancel="release($event)" data-viewer-stage>
         @foreach ($images as $i => $image)
-            <img src="{{ $image['url'] }}" alt="{{ $image['alt'] }}" width="{{ $image['width'] }}" height="{{ $image['height'] }}" loading="lazy" decoding="async" draggable="false" class="absolute inset-0 size-full object-contain" x-bind:hidden="viewerIndex !== {{ $i }}" x-on:load="viewerIndex === {{ $i }} && paint()" @if ($i > 0) hidden @endif>
+            <img src="{{ $image['url'] }}" alt="{{ $image['alt'] }}" @if (filled($image['alt'])) title="{{ $image['alt'] }}" @endif width="{{ $image['width'] }}" height="{{ $image['height'] }}" loading="lazy" decoding="async" draggable="false" class="absolute inset-0 size-full object-contain" x-bind:hidden="viewerIndex !== {{ $i }}" x-on:load="viewerIndex === {{ $i }} && paint()" @if ($i > 0) hidden @endif>
         @endforeach
         @if (count($images) > 1)
             <x-store.icon-button icon="chevron-left" label="{{ __('ds2_commerce.viewer_previous') }}" class="absolute inset-s-2 top-1/2 -translate-y-1/2 border border-border bg-surface" x-on:click="stepViewer(-1)" x-on:dblclick.stop="" data-viewer-previous />

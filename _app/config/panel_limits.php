@@ -74,6 +74,12 @@ return [
         'photo_url_minutes' => 10,
     ],
 
+    // How long the address that opens a bank transfer receipt in the panel stays valid.
+    'bank_transfer' => ['receipt_url_minutes' => 10],
+
+    // How often an open admin page asks whether a new order or bank transfer report came in, to ring the sales bell.
+    'sales_bell' => ['poll_seconds' => 15],
+
     // A product question waiting longer than this is shown as late.
     'questions' => ['answer_target_hours' => 24],
 

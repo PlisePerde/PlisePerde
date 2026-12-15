@@ -24,6 +24,12 @@ final class SeoMetaResolver
 {
     public const int DESCRIPTION_LIMIT = 155;
 
+    /** A cut description is not made shorter than this many characters, however wide its letters print. */
+    private const int DESCRIPTION_SHORTEST_CUT = 70;
+
+    /** Characters taken off per try while a cut description is still too wide. */
+    private const int DESCRIPTION_STEP = 5;
+
     private const string INDEX_PREVIEW = 'max-image-preview:large';
 
     private const string TEMPLATE_SEPARATORS = " \t—–|-·:";
@@ -125,7 +131,7 @@ final class SeoMetaResolver
         $slogan = trim((string) ($this->general()->brand_slogan[$locale] ?? '')) ?: (string) __('seo.default_description_tail', [], $locale);
         $head = FoldedText::of($title, $locale) === FoldedText::of($brand, $locale) || $brand === '' ? $title : $title.' — '.$brand;
 
-        return WordLimit::of($head.'. '.$slogan, self::DESCRIPTION_LIMIT);
+        return $this->fitDescription($head.'. '.$slogan);
     }
 
     /**
@@ -352,12 +358,52 @@ final class SeoMetaResolver
                 $plain = trim((string) preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($paragraph), ENT_QUOTES | ENT_HTML5, 'UTF-8')));
 
                 if ($plain !== '') {
-                    return mb_strlen($plain) <= self::DESCRIPTION_LIMIT ? $plain : WordLimit::of($plain, self::DESCRIPTION_LIMIT);
+                    return $this->fitDescription($plain);
                 }
             }
         }
 
         return null;
+    }
+
+    /**
+     * A generated description that fits the result both in characters (SEO-11) and in pixels (SEO-11a). Whole sentences come first,
+     * so the snippet ends on a full stop, while they reach the rule's least length (SEO-10); otherwise the text is cut on a word
+     * boundary with an ellipsis, shorter until it prints inside the result.
+     */
+    private function fitDescription(string $plain): string
+    {
+        $width = app(SerpTitleWidth::class);
+        $fits = static fn (string $text): bool => mb_strlen($text) <= self::DESCRIPTION_LIMIT && $width->descriptionFits($text);
+
+        if ($fits($plain)) {
+            return $plain;
+        }
+
+        $kept = '';
+
+        foreach (preg_split('/(?<=[.!?])\s+/u', $plain) ?: [] as $sentence) {
+            $longer = trim($kept.' '.$sentence);
+
+            if (! $fits($longer)) {
+                break;
+            }
+
+            $kept = $longer;
+        }
+
+        if (mb_strlen($kept) >= FocusKeywordAnalyzer::DESCRIPTION_MIN) {
+            return $kept;
+        }
+
+        $limit = self::DESCRIPTION_LIMIT;
+
+        do {
+            $cut = WordLimit::of($plain, $limit);
+            $limit -= self::DESCRIPTION_STEP;
+        } while (! $width->descriptionFits($cut) && $limit > self::DESCRIPTION_SHORTEST_CUT);
+
+        return $cut;
     }
 
     /**

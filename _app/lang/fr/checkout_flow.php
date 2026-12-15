@@ -16,7 +16,7 @@ return [
         'delivery' => 'Livraison',
         'payment' => 'Paiement',
         'consent' => 'Notes et accords',
-        'summary' => 'Récapitulatif et code promo',
+        'summary' => 'Récapitulatif',
     ],
     'neighbourhood' => 'Quartier',
     'directions' => 'Indications d’accès (facultatif)',

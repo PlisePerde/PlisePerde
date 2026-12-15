@@ -3,6 +3,12 @@
 declare(strict_types=1);
 
 return [
+    /**
+     * Cancel, return and service requests on the order page. Off while the shop handles these by phone and WhatsApp; the
+     * panels, their actions and the admin screens stay in place, so turning this on brings them back unchanged.
+     */
+    'order_page_requests' => false,
+
     /** Browser chrome colour; must equal the primary-600 token in resources/css/app.css (DS-07). */
     'theme_color' => '#83bd81',
 

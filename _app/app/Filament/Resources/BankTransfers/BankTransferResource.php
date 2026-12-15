@@ -20,6 +20,7 @@ use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\ShopClock;
 use App\Services\Payments\BankTransferPayer;
 use App\Services\Payments\BankTransferPayments;
+use App\Services\Payments\ReceiptViewer;
 use App\Services\Payments\ReusedReceipts;
 use App\Services\Payments\TransferReviewDeadline;
 use App\Services\Regions\BaseCurrency;
@@ -43,7 +44,9 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Components\Callout;
 use Filament\Schemas\Components\Section;
 use Filament\Schemas\Components\Utilities\Get;
+use Filament\Schemas\Components\Utilities\Set;
 use Filament\Schemas\Schema;
+use Filament\Support\Enums\FontWeight;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\Filter;
@@ -166,7 +169,10 @@ final class BankTransferResource extends Resource
             Section::make(__('receipts.admin.receipts_count'))->schema([
                 self::reusedWarning(),
                 RepeatableEntry::make('receipts')->hiddenLabel()->contained(false)->columns(2)->maxItemsForProcessing(50)->schema([
-                    TextEntry::make('original_name')->label(__('bank_transfer_infolist.file')),
+                    TextEntry::make('original_name')->label(__('bank_transfer_infolist.file'))
+                        ->icon(Heroicon::OutlinedDocumentText)->color('primary')->weight(FontWeight::Medium)
+                        ->url(static fn (BankTransferReceipt $record): ?string => ($payment = BankTransferPayment::query()->find($record->bank_transfer_payment_id)) instanceof BankTransferPayment ? app(ReceiptViewer::class)->url(self::actor(), $payment, $record) : null)
+                        ->openUrlInNewTab(),
                     TextEntry::make('uploaded_at')->label(__('bank_transfer_infolist.uploaded_at'))->dateTime(),
                 ]),
             ]),
@@ -292,6 +298,13 @@ final class BankTransferResource extends Resource
             });
     }
 
+    private static function actor(): ?User
+    {
+        $user = Auth::user();
+
+        return $user instanceof User ? $user : null;
+    }
+
     private static function receiptDownload(): Action
     {
         return Action::make('downloadReceipt')
@@ -393,9 +406,13 @@ final class BankTransferResource extends Resource
     private static function movementFields(BankTransferPayment $record, bool $prefill = true): array
     {
         return [
-            // The amount is never filled in: it must be read from the bank movement, not assumed from the order.
+            // The amount is never filled in on its own: it is read from the bank movement. When the movement shows the whole amount,
+            // "All" writes the expected amount in one click; a short payment is still typed by hand.
             TextInput::make('received_amount')->label(__('payments_admin.bank.received_amount'))->required()
                 ->suffix($record->currency_code)->live(onBlur: true)
+                ->hintAction(Action::make('fillExpectedAmount')->label(__('payments_admin.bank.fill_expected'))->link()
+                    ->visible(static fn (): bool => (bool) Auth::user()?->can('view_prices'))
+                    ->action(static fn (Set $set): mixed => $set('received_amount', str_replace('.', ',', MinorUnits::format((int) $record->amount_minor)))))
                 ->helperText(static fn (): ?string => Auth::user()?->can('view_prices') ? (string) __('order_ops.bank.expected', ['amount' => app(MoneyFormatter::class)->formatMinor((int) $record->amount_minor, (string) $record->currency_code, app()->getLocale())]) : null)
                 ->rule('regex:'.MinorUnits::INPUT_RULE_PATTERN),
             Toggle::make('add_earlier')->label(__('payments_admin.bank.add_earlier'))->live()

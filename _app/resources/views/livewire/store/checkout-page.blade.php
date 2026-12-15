@@ -1,36 +1,53 @@
 <div @class(['flex min-w-0 flex-col gap-group', 'pb-buy-bar lg:pb-0' => $this->count > 0]) x-data="checkoutSession" x-on:session-expired.window="expire" x-on:cart-coupon-changed.window="afterCoupon()" data-error-title-prefix="{{ __('ds2_checkout.error_title_prefix') }}">
     <template x-if="expired">
-        <x-store.session-expired-panel :restore-url="app(\App\Services\Routing\StorePages::class)->url('checkout')" :sign-in-url="auth()->check() ? null : app(\App\Services\Routing\CustomerPanelPaths::class)->signIn()" />
+        <div class="container-page">
+            <x-store.session-expired-panel :restore-url="app(\App\Services\Routing\StorePages::class)->url('checkout')" :sign-in-url="auth()->check() ? null : app(\App\Services\Routing\CustomerPanelPaths::class)->signIn()" />
+        </div>
     </template>
     @if ($groupChanged)
-        <x-store.alert data-group-changed>{{ __('customer_identity.group_changed') }}</x-store.alert>
+        <div class="container-page">
+            <x-store.alert data-group-changed>{{ __('customer_identity.group_changed') }}</x-store.alert>
+        </div>
     @endif
     @if ($this->count === 0)
-        <x-store.empty-state :title="__('ds2_pages.empty_title.checkout')" :description="__('store.checkout.empty')" :level="2">
-            <x-store.empty-cart-actions />
-        </x-store.empty-state>
+        <div class="container-page">
+            <x-store.empty-state :title="__('ds2_pages.empty_title.checkout')" :description="__('store.checkout.empty')" :level="2">
+                <x-store.empty-cart-actions />
+            </x-store.empty-state>
+        </div>
     @else
         @php $calculated = $this->calculatedTotals(); @endphp
         @php $totals = $this->totals(); @endphp
         @php $subtotal = $this->subtotal(); @endphp
-        @php $payable = $calculated['total'] ?? $totals['total'] ?? $subtotal; @endphp
+        {{-- Until a carrier is chosen the summary reads like the cart: the amount, the VAT, the amount with VAT; the carrier's price joins it at the delivery stage. --}}
+        @php $vat = $totals === null ? $this->vatSummary() : null; @endphp
+        @php $payable = $calculated['total'] ?? $totals['total'] ?? $vat['total'] ?? $subtotal; @endphp
+        @php $payableLabel = $totals !== null || $calculated !== null ? __('store.checkout.total') : ($vat !== null ? __('store.tax.total_with_vat') : __('store.cart.subtotal')); @endphp
         @php $blocked = $this->blockedField(); @endphp
         @php $fieldError = static fn (string $field): ?string => $errors->first($field) ?: ($blocked === $field ? $formError : null); @endphp
         @php $box = 'border border-border p-panel'; @endphp
         @php $continueLabels = [1 => __('ds2_checkout.continue_to.delivery'), 2 => __('ds2_checkout.continue_to.payment'), 3 => __('ds2_checkout.continue_to.consent'), 4 => __('ds2_checkout.continue_to.summary')]; @endphp
-        <div class="grid grid-cols-1 gap-group lg:grid-cols-3 lg:items-start">
-            {{-- The summary comes first on a phone, folded with the amount in view; on a wide screen it stands beside the form and stays in sight. --}}
-            <div class="checkout-summary min-w-0 lg:col-start-3 lg:row-start-1">
+        {{-- On a phone the amount to pay follows the top of the screen once the summary has scrolled away; it waits while the summary is in view. --}}
+        <div class="sticky top-0 z-(--z-sticky) border-b border-border bg-surface lg:hidden" x-data="{ away: false }" x-show="away" x-cloak x-on:checkout-summary-view.window="away = ! $event.detail" data-checkout-total-strip>
+            <div class="container-page flex min-w-0 flex-wrap items-baseline justify-between gap-x-4 py-action">
+                <p class="type-section-title min-w-0 break-words">{{ $payableLabel }}</p>
+                <p class="type-price-lg ms-auto min-w-0 text-end tabular-nums break-words">{{ $payable }}</p>
+            </div>
+        </div>
+        <div class="checkout-split-grid">
+            {{-- The summary comes first on a phone, folded with the amount in view; on a wide screen it stands in the right half, against the middle line, and stays in sight. --}}
+            <div class="checkout-column checkout-summary-column">
+            <div class="checkout-summary flex min-w-0 flex-col gap-group">
                 @php
-                    $summaryRows = $totals === null ? [] : array_values(array_filter([
+                    $summaryRows = $totals === null ? ($vat === null ? [] : [['label' => __('store.cart.subtotal'), 'value' => $subtotal], ['label' => __('store.tax.vat_row'), 'value' => $vat['vat'], 'data' => 'cart-vat']]) : array_values(array_filter([
                         $totals['services'] === null ? null : ['label' => __('store.checkout.services_included'), 'value' => $totals['services'], 'data' => 'services-total'],
                         ['label' => __('store.checkout.shipping'), 'value' => $totals['shipping']],
                         $totals['vat'] === null ? null : ['label' => $totals['vatIncluded'] ? __('store.checkout.vat_included') : __('store.checkout.vat'), 'value' => $totals['vat'], 'data' => 'vat-total'],
                     ]));
                     $subtotalRows = [['label' => __('store.cart.subtotal'), 'value' => $subtotal]];
                 @endphp
-                <x-store.order-summary :title="__('store.checkout.summary')" :collapsible="true" :keep-open="true" :total="$totals['total'] ?? $subtotal" :total-label="$totals === null ? __('store.cart.subtotal') : __('store.checkout.total')" :rows="$summaryRows"
-                    x-data="summaryFold" wire:loading.attr="aria-busy" wire:target="shippingQuote,applyCoupon,removeCoupon">
+                <x-store.order-summary :title="__('store.checkout.summary')" :collapsible="true" :keep-open="true" :total="$totals['total'] ?? $vat['total'] ?? $subtotal" :total-label="$payableLabel" :rows="$summaryRows"
+                    x-data="summaryFold" x-intersect:enter="$dispatch('checkout-summary-view', true)" x-intersect:leave="$dispatch('checkout-summary-view', false)" wire:loading.attr="aria-busy" wire:target="shippingQuote,applyCoupon,removeCoupon">
                     <x-slot:items>
                         <ul role="list" class="flex min-w-0 flex-col divide-y divide-border">
                             @foreach ($this->lines() as $line)
@@ -53,12 +70,15 @@
                             <x-store.summary-list :rows="$subtotalRows" />
                         @endif
                         <x-store.discount-rows :rows="$this->discountRows()" />
+                        @php $couponApplied = $this->couponApplied(); @endphp
+                        <x-store.coupon-field data-checkout-coupon :collapsed="true" name="couponInput" model="couponInput" submit="applyCoupon" remove="removeCoupon" :state="$couponApplied ? 'applied' : ($errors->has('couponInput') ? 'invalid' : 'idle')" :code="$couponApplied ? \App\Services\Promotions\CouponCodeNormalizer::normalize($coupon) : null" :message="$couponApplied ? $couponNotice : null" :error="$errors->first('couponInput') ?: null" />
                     </x-slot:items>
                     <x-slot:notes>
                         @php $taxLabel = $this->taxLabel(); @endphp
                         @php $currencyNotice = $this->currencyNotice(); @endphp
                         @php $delivery = $this->deliveryRange(); @endphp
-                        @if ($taxLabel)
+                        {{-- Once a VAT row stands in the summary it says the tax itself; the "+ VAT" line would contradict a total that already holds it. --}}
+                        @if ($taxLabel && $vat === null && ($totals['vat'] ?? null) === null)
                             <p class="type-caption" data-tax-label>{{ $taxLabel }}</p>
                         @endif
                         @if ($currencyNotice)
@@ -76,9 +96,9 @@
                     </x-slot:notes>
                 </x-store.order-summary>
             </div>
-            <form id="checkout-form" wire:submit="submit" class="flex min-w-0 flex-col gap-form-section lg:col-span-2 lg:col-start-1 lg:row-start-1" novalidate>
-                <x-store.error-summary />
-                <p class="type-caption">{{ __('ds2_checkout.required_note') }}</p>
+                <p class="checkout-credit type-caption hidden lg:block" data-checkout-credit>{!! __('ds2_checkout.powered_by', ['name' => '<strong>'.e(app(\App\Settings\GeneralSettings::class)->developer_name).'</strong>']) !!}</p>
+            </div>
+            <form id="checkout-form" wire:submit="submit" class="checkout-column checkout-form-column flex min-w-0 flex-col gap-form-section" novalidate>
                 @if ($priceChanges !== [])
                     <x-store.alert variant="warning" data-price-changes>
                         <p class="type-card-title">{{ __('store.checkout.prices_changed_title') }}</p>
@@ -125,26 +145,30 @@
 
                 <x-store.checkout-stage :number="1" :title="__('checkout_flow.stages.address')" :open="$this->stageOpen(1)" :done="$stage > 1" :summary="$stage > 1 ? $this->stageSummary(1) : []" :continue-label="$continueLabels[1]">
                 <x-store.fieldset :legend="__('store.checkout.contact')" legend-class="type-section-title px-2" :class="$box">
-                    <div class="grid gap-4 sm:grid-cols-2">
-                        <x-store.field name="firstName" :label="__('store.checkout.first_name')" :error="$errors->first('firstName') ?: null" required>
-                            <x-store.input name="firstName" wire:model="firstName" autocomplete="given-name" enterkeyhint="next" :error="$errors->first('firstName') ?: null" />
-                        </x-store.field>
-                        <x-store.field name="lastName" :label="__('store.checkout.last_name')" :error="$errors->first('lastName') ?: null" required>
-                            <x-store.input name="lastName" wire:model="lastName" autocomplete="family-name" enterkeyhint="next" :error="$errors->first('lastName') ?: null" />
-                        </x-store.field>
-                        <x-store.field name="email" :label="__('store.checkout.email')" :error="$errors->first('email') ?: null" required>
-                            <x-store.input name="email" type="email" wire:model.blur="email" inputmode="email" autocomplete="email" enterkeyhint="next" :error="$errors->first('email') ?: null" />
-                        </x-store.field>
-                        <x-store.field name="phone" :label="__('store.checkout.phone')" :hint="__('ds2_checkout.phone_hint')" :error="$fieldError('phone')" required>
-                            <x-store.input name="phone" type="tel" wire:model.blur="phone" inputmode="tel" autocomplete="tel" enterkeyhint="next" :hint="__('ds2_checkout.phone_hint')" :error="$fieldError('phone')" />
-                        </x-store.field>
-                    </div>
+                    <x-store.field name="email" :label="__('store.checkout.email')" :error="$errors->first('email') ?: null" required hide-label>
+                        <div class="relative">
+                            <x-store.input :placeholder="__('store.checkout.email') . ' *'" name="email" type="email" wire:model.blur="email" inputmode="email" autocomplete="email" enterkeyhint="next" class="pe-12" :error="$errors->first('email') ?: null" />
+                            <div class="absolute inset-y-0 end-0 flex items-center" data-email-tip>
+                                <x-store.tooltip id="email-tip" :text="__('ds2_checkout.email_tip')">
+                                    <x-store.button variant="link" type="button" aria-describedby="email-tip" :aria-label="__('ds2_checkout.email_tip_label')" class="min-w-11 justify-center no-underline"><span aria-hidden="true" class="type-eyebrow inline-flex size-5 items-center justify-center border border-border-strong text-text-muted">?</span></x-store.button>
+                                </x-store.tooltip>
+                            </div>
+                        </div>
+                    </x-store.field>
                 </x-store.fieldset>
 
                 <x-store.fieldset :legend="__('store.checkout.address')" legend-class="type-section-title px-2" :class="$box">
+                    <div class="grid gap-4 sm:grid-cols-2">
+                        <x-store.field name="firstName" :label="__('store.checkout.first_name')" :error="$errors->first('firstName') ?: null" required hide-label>
+                            <x-store.input :placeholder="__('store.checkout.first_name') . ' *'" name="firstName" wire:model="firstName" autocomplete="given-name" enterkeyhint="next" :error="$errors->first('firstName') ?: null" />
+                        </x-store.field>
+                        <x-store.field name="lastName" :label="__('store.checkout.last_name')" :error="$errors->first('lastName') ?: null" required hide-label>
+                            <x-store.input :placeholder="__('store.checkout.last_name') . ' *'" name="lastName" wire:model="lastName" autocomplete="family-name" enterkeyhint="next" :error="$errors->first('lastName') ?: null" />
+                        </x-store.field>
+                    </div>
                     @php $saved = $this->savedAddresses(); @endphp
                     @if ($saved !== [])
-                        <x-store.field name="savedAddress" :label="__('store.checkout.saved_address')">
+                        <x-store.field name="savedAddress" :label="__('store.checkout.saved_address')" hide-label>
                             <x-store.select name="savedAddress" wire:model.live="savedAddress" :selected="$savedAddress">
                                 <option value="">{{ __('store.checkout.new_address') }}</option>
                                 @foreach ($saved as $publicId => $label)
@@ -153,9 +177,12 @@
                             </x-store.select>
                         </x-store.field>
                     @endif
+                    <x-store.field name="addressLine" :label="__('store.checkout.address_line')" :error="$errors->first('addressLine') ?: null" required hide-label>
+                        <x-store.input :placeholder="__('store.checkout.address_line') . ' *'" name="addressLine" wire:model.blur="addressLine" autocomplete="street-address" enterkeyhint="next" :error="$errors->first('addressLine') ?: null" />
+                    </x-store.field>
                     @php $countries = $this->countries(); @endphp
                     @if ($countries !== [])
-                        <x-store.field name="countryCode" :label="__('product_extras.region.country')" :error="$errors->first('countryCode') ?: null" required>
+                        <x-store.field name="countryCode" :label="__('product_extras.region.country')" :error="$errors->first('countryCode') ?: null" required hide-label>
                             <x-store.select name="countryCode" wire:model.live="countryCode" autocomplete="country" :error="$errors->first('countryCode') ?: null" :selected="$countryCode">
                                 @foreach ($countries as $code => $name)
                                     <option value="{{ $code }}" @selected($code === $countryCode)>{{ $name }}</option>
@@ -182,19 +209,18 @@
                         </x-store.alert>
                     @endif
                     @if ($this->isDomestic())
-                    @include('store.checkout.place-search', ['box' => 'deliveryPlace'])
                     <div class="grid gap-4 sm:grid-cols-2">
-                        <x-store.field name="provinceId" :label="__('store.checkout.province')" :error="$errors->first('provinceId') ?: null" required>
+                        <x-store.field name="provinceId" :label="__('store.checkout.province')" :error="$errors->first('provinceId') ?: null" required hide-label>
                             <x-store.select name="provinceId" wire:model.live="provinceId" autocomplete="address-level1" :error="$errors->first('provinceId') ?: null" :selected="$provinceId">
-                                <option value="">{{ __('store.checkout.choose') }}</option>
+                                <option value="">{{ __('store.checkout.province') . ' *' }}</option>
                                 @foreach ($this->provinces() as $id => $name)
                                     <option value="{{ $id }}" @selected((string) $id === $provinceId)>{{ $name }}</option>
                                 @endforeach
                             </x-store.select>
                         </x-store.field>
-                        <x-store.field name="districtId" :label="__('store.checkout.district')" :error="$errors->first('districtId') ?: null" required>
+                        <x-store.field name="districtId" :label="__('store.checkout.district')" :error="$errors->first('districtId') ?: null" required hide-label>
                             <x-store.select name="districtId" wire:model="districtId" autocomplete="address-level2" :error="$errors->first('districtId') ?: null" :selected="$districtId">
-                                <option value="">{{ __('store.checkout.choose') }}</option>
+                                <option value="">{{ __('store.checkout.district') . ' *' }}</option>
                                 @foreach ($this->districts($provinceId) as $id => $name)
                                     <option value="{{ $id }}" @selected((string) $id === $districtId)>{{ $name }}</option>
                                 @endforeach
@@ -203,24 +229,21 @@
                     </div>
                     @else
                     <div class="grid gap-4 sm:grid-cols-2">
-                        <x-store.field name="foreignProvince" :label="__('store.checkout.province')" :error="$errors->first('foreignProvince') ?: null" required>
-                            <x-store.input name="foreignProvince" wire:model="foreignProvince" autocomplete="address-level1" :error="$errors->first('foreignProvince') ?: null" />
+                        <x-store.field name="foreignProvince" :label="__('store.checkout.province')" :error="$errors->first('foreignProvince') ?: null" required hide-label>
+                            <x-store.input :placeholder="__('store.checkout.province') . ' *'" name="foreignProvince" wire:model="foreignProvince" autocomplete="address-level1" :error="$errors->first('foreignProvince') ?: null" />
                         </x-store.field>
-                        <x-store.field name="foreignDistrict" :label="__('store.checkout.district')" :error="$errors->first('foreignDistrict') ?: null" required>
-                            <x-store.input name="foreignDistrict" wire:model="foreignDistrict" autocomplete="address-level2" :error="$errors->first('foreignDistrict') ?: null" />
+                        <x-store.field name="foreignDistrict" :label="__('store.checkout.district')" :error="$errors->first('foreignDistrict') ?: null" required hide-label>
+                            <x-store.input :placeholder="__('store.checkout.district') . ' *'" name="foreignDistrict" wire:model="foreignDistrict" autocomplete="address-level2" :error="$errors->first('foreignDistrict') ?: null" />
                         </x-store.field>
                     </div>
                     @endif
-                    @if ($this->isDomestic())
-                        <x-store.field name="neighbourhood" :label="__('checkout_flow.neighbourhood')" :error="$errors->first('neighbourhood') ?: null" class="sm:max-w-md">
-                            <x-store.input name="neighbourhood" wire:model="neighbourhood" autocomplete="address-level3" enterkeyhint="next" :error="$errors->first('neighbourhood') ?: null" />
+                    @unless ($this->isDomestic())
+                        <x-store.field name="postalCode" :optional="true" :label="__('store.checkout.postal_code')" :error="$errors->first('postalCode') ?: null" hide-label>
+                            <x-store.input :placeholder="__('store.checkout.postal_code') . ' '.__('store.optional')" name="postalCode" wire:model="postalCode" autocomplete="postal-code" :inputmode="$this->isDomestic() ? 'numeric' : 'text'" enterkeyhint="next" :error="$errors->first('postalCode') ?: null" />
                         </x-store.field>
-                    @endif
-                    <x-store.field name="addressLine" :label="__('store.checkout.address_line')" :error="$errors->first('addressLine') ?: null" required>
-                        <x-store.input name="addressLine" wire:model.blur="addressLine" autocomplete="street-address" enterkeyhint="next" :error="$errors->first('addressLine') ?: null" />
-                    </x-store.field>
-                    <x-store.field name="postalCode" :optional="true" :label="__('store.checkout.postal_code')" :error="$errors->first('postalCode') ?: null" class="sm:max-w-xs">
-                        <x-store.input name="postalCode" wire:model="postalCode" autocomplete="postal-code" :inputmode="$this->isDomestic() ? 'numeric' : 'text'" enterkeyhint="next" :error="$errors->first('postalCode') ?: null" />
+                    @endunless
+                    <x-store.field name="phone" :label="__('store.checkout.phone')" :error="$fieldError('phone')" required hide-label>
+                        <x-store.phone-input :inline="true" :countries="$this->phoneCountryOptions()" :country="$phoneCountry" :placeholder="__('store.checkout.phone') . ' *'" :error="$fieldError('phone')" />
                     </x-store.field>
                     @auth
                         @if ($savedAddress === '' && $this->isDomestic())
@@ -239,32 +262,34 @@
                     </x-store.fieldset>
                     @if ($billingType === 'corporate')
                         <div class="grid gap-4 sm:grid-cols-2">
-                            <x-store.field name="billingCompany" :label="__('store.checkout.company')" :error="$errors->first('billingCompany') ?: null" required class="sm:col-span-2">
-                                <x-store.input name="billingCompany" wire:model="billingCompany" autocomplete="organization" :error="$errors->first('billingCompany') ?: null" />
+                            <x-store.field name="billingCompany" :label="__('store.checkout.company')" :error="$errors->first('billingCompany') ?: null" required class="sm:col-span-2" hide-label>
+                                <x-store.input :placeholder="__('store.checkout.company') . ' *'" name="billingCompany" wire:model="billingCompany" autocomplete="organization" :error="$errors->first('billingCompany') ?: null" />
                             </x-store.field>
-                            <x-store.field name="billingTaxOffice" :label="__('store.checkout.tax_office')" :error="$errors->first('billingTaxOffice') ?: null" :required="$this->isDomestic()">
-                                <x-store.input name="billingTaxOffice" wire:model="billingTaxOffice" :error="$errors->first('billingTaxOffice') ?: null" />
+                            <x-store.field name="billingTaxOffice" :label="__('store.checkout.tax_office')" :error="$errors->first('billingTaxOffice') ?: null" :required="$this->isDomestic()" hide-label>
+                                <x-store.input :placeholder="__('store.checkout.tax_office') . ($this->isDomestic() ? ' *' : '')" name="billingTaxOffice" wire:model="billingTaxOffice" :error="$errors->first('billingTaxOffice') ?: null" />
                             </x-store.field>
-                            <x-store.field name="billingTaxNumber" :label="__('store.checkout.tax_number')" :error="$errors->first('billingTaxNumber') ?: null" required>
-                                <x-store.input name="billingTaxNumber" :inputmode="$this->isDomestic() ? 'numeric' : 'text'" wire:model="billingTaxNumber" :error="$errors->first('billingTaxNumber') ?: null" />
+                            <x-store.field name="billingTaxNumber" :label="__('store.checkout.tax_number')" :error="$errors->first('billingTaxNumber') ?: null" required hide-label>
+                                <x-store.input :placeholder="__('store.checkout.tax_number') . ' *'" name="billingTaxNumber" :inputmode="$this->isDomestic() ? 'numeric' : 'text'" wire:model="billingTaxNumber" :error="$errors->first('billingTaxNumber') ?: null" />
                             </x-store.field>
                         </div>
                     @endif
                     @unless ($billingSame)
+                        <x-store.field name="billingAddressLine" :label="__('store.checkout.address_line')" :error="$errors->first('billingAddressLine') ?: null" required hide-label>
+                            <x-store.input :placeholder="__('store.checkout.address_line') . ' *'" name="billingAddressLine" wire:model="billingAddressLine" autocomplete="street-address" :error="$errors->first('billingAddressLine') ?: null" />
+                        </x-store.field>
                         @if ($this->isDomestic())
-                        @include('store.checkout.place-search', ['box' => 'billingPlace'])
                         <div class="grid gap-4 sm:grid-cols-2">
-                            <x-store.field name="billingProvinceId" :label="__('store.checkout.province')" :error="$errors->first('billingProvinceId') ?: null" required>
+                            <x-store.field name="billingProvinceId" :label="__('store.checkout.province')" :error="$errors->first('billingProvinceId') ?: null" required hide-label>
                             <x-store.select name="billingProvinceId" wire:model.live="billingProvinceId" autocomplete="address-level1" :error="$errors->first('billingProvinceId') ?: null" :selected="$billingProvinceId">
-                                <option value="">{{ __('store.checkout.choose') }}</option>
+                                <option value="">{{ __('store.checkout.province') . ' *' }}</option>
                                 @foreach ($this->provinces() as $id => $name)
                                     <option value="{{ $id }}" @selected((string) $id === $billingProvinceId)>{{ $name }}</option>
                                 @endforeach
                             </x-store.select>
                             </x-store.field>
-                            <x-store.field name="billingDistrictId" :label="__('store.checkout.district')" :error="$errors->first('billingDistrictId') ?: null" required>
+                            <x-store.field name="billingDistrictId" :label="__('store.checkout.district')" :error="$errors->first('billingDistrictId') ?: null" required hide-label>
                             <x-store.select name="billingDistrictId" wire:model="billingDistrictId" autocomplete="address-level2" :error="$errors->first('billingDistrictId') ?: null" :selected="$billingDistrictId">
-                                <option value="">{{ __('store.checkout.choose') }}</option>
+                                <option value="">{{ __('store.checkout.district') . ' *' }}</option>
                                 @foreach ($this->districts($billingProvinceId) as $id => $name)
                                     <option value="{{ $id }}" @selected((string) $id === $billingDistrictId)>{{ $name }}</option>
                                 @endforeach
@@ -273,20 +298,19 @@
                         </div>
                         @else
                         <div class="grid gap-4 sm:grid-cols-2">
-                            <x-store.field name="billingProvince" :label="__('store.checkout.province')" :error="$errors->first('billingProvince') ?: null" required>
-                                <x-store.input name="billingProvince" wire:model="billingProvince" autocomplete="address-level1" :error="$errors->first('billingProvince') ?: null" />
+                            <x-store.field name="billingProvince" :label="__('store.checkout.province')" :error="$errors->first('billingProvince') ?: null" required hide-label>
+                                <x-store.input :placeholder="__('store.checkout.province') . ' *'" name="billingProvince" wire:model="billingProvince" autocomplete="address-level1" :error="$errors->first('billingProvince') ?: null" />
                             </x-store.field>
-                            <x-store.field name="billingDistrict" :label="__('store.checkout.district')" :error="$errors->first('billingDistrict') ?: null" required>
-                                <x-store.input name="billingDistrict" wire:model="billingDistrict" autocomplete="address-level2" :error="$errors->first('billingDistrict') ?: null" />
+                            <x-store.field name="billingDistrict" :label="__('store.checkout.district')" :error="$errors->first('billingDistrict') ?: null" required hide-label>
+                                <x-store.input :placeholder="__('store.checkout.district') . ' *'" name="billingDistrict" wire:model="billingDistrict" autocomplete="address-level2" :error="$errors->first('billingDistrict') ?: null" />
                             </x-store.field>
                         </div>
                         @endif
-                        <x-store.field name="billingAddressLine" :label="__('store.checkout.address_line')" :error="$errors->first('billingAddressLine') ?: null" required>
-                            <x-store.input name="billingAddressLine" wire:model="billingAddressLine" autocomplete="street-address" :error="$errors->first('billingAddressLine') ?: null" />
-                        </x-store.field>
-                        <x-store.field name="billingPostalCode" :optional="true" :label="__('store.checkout.postal_code')" :error="$errors->first('billingPostalCode') ?: null" class="sm:max-w-xs">
-                            <x-store.input name="billingPostalCode" wire:model="billingPostalCode" autocomplete="postal-code" :inputmode="$this->isDomestic() ? 'numeric' : 'text'" enterkeyhint="next" :error="$errors->first('billingPostalCode') ?: null" />
-                        </x-store.field>
+                        @unless ($this->isDomestic())
+                            <x-store.field name="billingPostalCode" :optional="true" :label="__('store.checkout.postal_code')" :error="$errors->first('billingPostalCode') ?: null" hide-label>
+                                <x-store.input :placeholder="__('store.checkout.postal_code') . ' '.__('store.optional')" name="billingPostalCode" wire:model="billingPostalCode" autocomplete="postal-code" :inputmode="$this->isDomestic() ? 'numeric' : 'text'" enterkeyhint="next" :error="$errors->first('billingPostalCode') ?: null" />
+                            </x-store.field>
+                        @endunless
                     @endunless
                 </x-store.fieldset>
                 </x-store.checkout-stage>
@@ -306,10 +330,9 @@
                             @endif
                         @endforelse
                         @if ($bar = $this->freeShippingBar())
-                            <x-store.free-shipping-progress :threshold-minor="$bar['thresholdMinor']" :current-minor="$bar['currentMinor']" :currency="$bar['currency']" />
-                        @endif
-                        @if ($freeShippingCondition = $this->freeShippingCondition())
-                            <p class="type-caption" data-free-shipping-condition>{{ $freeShippingCondition }}</p>
+                            <x-store.free-shipping-progress :threshold-minor="$bar['thresholdMinor']" :current-minor="$bar['currentMinor']" :currency="$bar['currency']" :condition="$this->freeShippingCondition()" class="border-t border-border-subtle pt-action" />
+                        @elseif ($freeShippingCondition = $this->freeShippingCondition())
+                            <p class="type-caption break-words text-text-muted" data-free-shipping-condition>{{ $freeShippingCondition }}</p>
                         @endif
                     </x-store.fieldset>
                 @endif
@@ -343,19 +366,47 @@
                     @if ($shownTotalMinor === 0)
                         <p data-zero-total>{{ __('checkout_flow.nothing_to_pay') }}</p>
                     @else
+                    @php $transferAccount = $this->transferAccount(); @endphp
                     @forelse ($this->methods() as $value => $label)
-                        <x-store.radio name="paymentMethod" :value="$value" :label="$label" wire:model.live="paymentMethod" :invalid="$errors->has('paymentMethod')" :aria-describedby="$errors->has('paymentMethod') ? 'paymentMethod-error' : null" />
-                        {{-- Installments are offered only once the surcharge is accepted; until then the providers take one payment and the page says so (ADR-0204, MSF-24). --}}
-                        @if (\App\Enums\PaymentMethod::tryFrom($value)?->isCard())
-                            @if (config('payment_installments.accept_hosted_surcharge'))
-                                <p class="type-caption" data-installment-hint>{{ __('store.checkout.installment_hint') }}</p>
-                            @else
-                                <p class="type-caption" data-single-payment-hint>{{ __('store.checkout.single_payment_hint') }}</p>
+                        @php
+                            $method = \App\Enums\PaymentMethod::tryFrom($value);
+                            $chosen = $paymentMethod === $value;
+                            $description = match (true) { (bool) $method?->isCard() => __('store.checkout.card_description'), $method === \App\Enums\PaymentMethod::BankTransfer => __('store.checkout.transfer_description'), default => null };
+                        @endphp
+                        {{-- One card per way to pay; the chosen one is marked like a chosen option card and opens what that way needs: where the money goes, or that the card is typed on the provider's page. --}}
+                        <div wire:key="method-{{ $value }}" @class([
+                            'flex min-w-0 flex-col border bg-surface px-card-compact sm:px-card',
+                            'border-action-primary outline-2 -outline-offset-2 outline-selected-indicator' => $chosen,
+                            'border-border-subtle hover:border-border-emphasis' => ! $chosen,
+                        ]) data-payment-option="{{ $value }}">
+                            <x-store.radio name="paymentMethod" :value="$value" :label="$label" :description="$description" wire:model.live="paymentMethod" :invalid="$errors->has('paymentMethod')" :aria-describedby="$errors->has('paymentMethod') ? 'paymentMethod-error' : null" />
+                            @if ($chosen && $method?->isCard())
+                                <div class="flex min-w-0 flex-col gap-title-desc border-t border-border-subtle py-action" data-card-details>
+                                    <p class="type-body flex min-w-0 items-start gap-2 text-text-strong"><x-store.icon name="lock-closed" size="sm" class="mt-0.5 text-action-primary" />{{ __('store.checkout.card_secure') }}</p>
+                                    {{-- Installments are offered only once the surcharge is accepted; until then the providers take one payment and the page says so (ADR-0204, MSF-24). --}}
+                                    @if (config('payment_installments.accept_hosted_surcharge'))
+                                        <p class="type-caption" data-installment-hint>{{ __('store.checkout.installment_hint') }}</p>
+                                    @else
+                                        <p class="type-caption" data-single-payment-hint>{{ __('store.checkout.single_payment_hint') }}</p>
+                                    @endif
+                                </div>
                             @endif
-                        @endif
-                        @if ($value === \App\Enums\PaymentMethod::BankTransfer->value)
-                            <p class="type-caption">{{ trans_choice('store.checkout.bank_transfer_hint', app(\App\Settings\PaymentSettings::class)->bank_transfer_timeout_hours, ['hours' => app(\App\Settings\PaymentSettings::class)->bank_transfer_timeout_hours]) }}</p>
-                        @endif
+                            @if ($chosen && $method === \App\Enums\PaymentMethod::BankTransfer)
+                                @php $hours = app(\App\Settings\PaymentSettings::class)->bank_transfer_timeout_hours; @endphp
+                                <div class="flex min-w-0 flex-col gap-stack border-t border-border-subtle py-action" data-transfer-details>
+                                    @if ($transferAccount !== null)
+                                        @php $iban = preg_replace('/\s+/', '', $transferAccount['iban']); @endphp
+                                        <div role="list" class="flex min-w-0 flex-col divide-y divide-border-subtle">
+                                            @include('store.order.copy-row', ['marker' => 'iban', 'label' => __('store.order_thanks.iban'), 'value' => trim(chunk_split((string) $iban, 4, ' ')), 'copy' => $iban, 'strong' => true, 'ltr' => true])
+                                            @include('store.order.copy-row', ['marker' => 'holder', 'label' => __('store.order_thanks.holder'), 'value' => $transferAccount['account_holder'], 'copy' => $transferAccount['account_holder'], 'strong' => false, 'ltr' => false])
+                                            @include('store.order.copy-row', ['marker' => 'bank', 'label' => __('store.order_thanks.bank'), 'value' => $transferAccount['bank_name'], 'copy' => null, 'strong' => false, 'ltr' => false])
+                                        </div>
+                                    @endif
+                                    <p class="type-body flex min-w-0 items-start gap-2 text-text-strong"><x-store.icon name="clock" size="sm" class="mt-0.5 text-action-primary" />{{ trans_choice('store.checkout.bank_transfer_hint', $hours, ['hours' => $hours]) }}</p>
+                                    <p class="type-caption">{{ __('store.checkout.transfer_copy_note') }}</p>
+                                </div>
+                            @endif
+                        </div>
                     @empty
                         <p role="alert" class="text-danger">{{ __('store.checkout.no_methods') }}</p>
                     @endforelse
@@ -438,7 +489,6 @@
                 </x-store.checkout-stage>
 
                 <x-store.checkout-stage :number="5" :title="__('checkout_flow.stages.summary')" :open="$this->stageOpen(5)">
-                <x-store.coupon-field data-checkout-coupon :collapsed="true" name="coupon" model="coupon" apply="applyCoupon" remove="removeCoupon" :state="$errors->has('coupon') ? 'invalid' : ($couponNotice !== null && $coupon !== '' ? 'applied' : 'idle')" :code="$couponNotice === null ? null : \App\Services\Promotions\CouponCodeNormalizer::normalize($coupon)" :message="$couponNotice" :error="$errors->first('coupon') ?: null" />
                 @if ($calculated !== null)
                     @php
                         $orderRows = array_values(array_filter([
@@ -449,10 +499,10 @@
                     @endphp
                     <x-store.summary-list class="border border-border p-panel" data-order-total aria-live="polite" :rows="$orderRows" />
                 @else
-                    @php $knownRows = [['label' => $totals === null ? __('store.cart.subtotal') : __('store.checkout.total'), 'value' => $totals['total'] ?? $subtotal, 'total' => true]]; @endphp
+                    @php $knownRows = [['label' => $payableLabel, 'value' => $payable, 'total' => true]]; @endphp
                     <div class="flex min-w-0 flex-col gap-title-desc border border-border p-panel" data-known-total>
                         <x-store.summary-list :rows="$knownRows" />
-                        @if ($knownTax = $this->taxLabel())
+                        @if ($vat === null && $knownTax = $this->taxLabel())
                             <p class="type-caption">{{ $knownTax }}</p>
                         @endif
                     </div>
@@ -478,9 +528,11 @@
             </form>
 
         </div>
-        <x-store.offer-list :offers="$this->upsellOffers()" placement="checkout" />
+        <div class="container-page">
+            <x-store.offer-list :offers="$this->upsellOffers()" placement="checkout" />
+        </div>
         <x-store.bottom-bar :label="__('ds2_checkout.bar.checkout')" data-bar-twin="[data-checkout-stage] [data-stage-continue], #submit-order" data-checkout-bar>
-            <p class="type-caption">{{ $totals === null && $calculated === null ? __('store.cart.subtotal') : __('store.checkout.total') }}</p>
+            <p class="type-caption">{{ $payableLabel }}</p>
             <p class="type-price-lg" data-checkout-bar-total>{{ $payable }}</p>
             @if ($stage >= \App\Livewire\Store\CheckoutPage::STAGES)
                 <p class="type-caption" role="status" wire:loading.delay.longest wire:target="submit" data-submit-slow>{{ __('ds2_checkout.still_processing') }}</p>

@@ -53,6 +53,8 @@ return [
         'copy' => 'Kopiëren',
         'copied' => 'Gekopieerd',
         'whatsapp' => 'Betaalbewijs via WhatsApp sturen',
+        'title' => 'Overboekingsgegevens',
+        'amount_due' => 'Te betalen bedrag',
         'whatsapp_message' => 'Hierbij het betaalbewijs van mijn bestelling :number.',
     ],
     'last_movement' => 'Laatste update: :date',
@@ -64,7 +66,11 @@ return [
         'date' => 'Besteldatum',
         'quantity' => 'Aantal: :count',
         'contact' => 'Contact opnemen',
-        'documents' => 'Overeenkomst en informatiedocumenten',
+        'payment_methods' => [
+            'card' => 'Debet- of creditcard',
+            'bank_transfer' => 'Bankoverschrijving',
+            'cash_on_delivery' => 'Betalen bij levering',
+        ],
         'totals' => [
             'subtotal' => 'Subtotaal',
             'discount' => 'Korting',
@@ -76,6 +82,7 @@ return [
         'addresses' => [
             'shipping' => 'Afleveradres',
             'billing' => 'Factuuradres',
+            'shipping_billing' => 'Aflever- en factuuradres',
         ],
     ],
     'delivered_on' => 'Geleverd op :date',

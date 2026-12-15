@@ -15,10 +15,10 @@ use App\Exceptions\Production\RecipeException;
 use App\Exceptions\Promotions\CouponException;
 use App\Models\Cart;
 use App\Services\Cart\CartService;
+use App\Services\Checkout\CartDiscountSummary;
 use App\Services\Checkout\DeliveryAddressFactory;
 use App\Services\Checkout\DeliveryFieldRules;
 use App\Services\Checkout\LegalPreview;
-use App\Services\Identity\PhoneNormalizer;
 use App\Services\Legal\LegalAcceptances;
 use App\Services\Promotions\CouponAttempts;
 use App\Services\Promotions\CouponCodeNormalizer;
@@ -93,76 +93,83 @@ trait PreviewsLegalDocuments
     }
 
     /**
-     * Checks the typed code now, on the summary stage, instead of waiting for the order (SPT-32).
+     * Checks the typed code on its own, like the cart does: the order summary takes a code before any detail is filled in. A code
+     * that holds is kept where a coupon link keeps it; the per buyer limits are checked again with the buyer's details at the order.
      */
     public function applyCoupon(): void
     {
-        $this->resetErrorBag('coupon');
-        $this->couponNotice = null;
+        $this->resetErrorBag('couponInput');
         $cart = $this->cart;
+        $code = CouponCodeNormalizer::normalize($this->couponInput);
 
-        if (! $cart instanceof Cart || trim($this->coupon) === '') {
+        if (! $cart instanceof Cart) {
             return;
         }
 
-        if (app(CouponAttempts::class)->exhausted((string) request()->ip(), session()->getId())) {
-            $this->addError('coupon', app(CouponAttempts::class)->refusalMessage((string) request()->ip(), session()->getId()));
-
-            return;
-        }
-
-        if (Validator::make($this->all(), $this->checkoutRules())->fails()) {
-            $this->addError('coupon', (string) __('checkout_flow.coupon_needs_details'));
+        if ($code === '') {
+            $this->addError('couponInput', (string) __('store.coupon.empty'));
 
             return;
         }
 
-        if ($this->refusedPreviewCoupon === $this->couponAttemptKey($cart) && $this->refusedPreviewMessage !== null) {
-            $this->addError('coupon', $this->refusedPreviewMessage);
+        $attempts = app(CouponAttempts::class);
+        $visitor = [(string) request()->ip(), session()->getId()];
+
+        if ($attempts->exhausted(...$visitor)) {
+            $this->addError('couponInput', $attempts->refusalMessage(...$visitor));
 
             return;
         }
+
+        $previous = $this->coupon;
 
         try {
-            $this->buildLegalPreview($cart);
+            if (! app(CartDiscountSummary::class)->check($cart, $code)) {
+                $this->addError('couponInput', (string) __('store.checkout.unavailable'));
+
+                return;
+            }
+
+            $this->coupon = $code;
+            $holds = $this->reductions()->usesCode($code);
         } catch (CouponException $exception) {
-            $this->addError('coupon', $this->couponMessage($exception));
-
-            return;
-        } catch (CartNotReadyException $exception) {
-            $this->reportNotReady($exception, $cart);
-
-            return;
-        } catch (LegalFillException|InvalidConfigurationException|RecipeException) {
-            $this->addError('coupon', (string) __('store.checkout.unavailable'));
+            $this->coupon = $previous;
+            $attempts->record(...$visitor);
+            $this->addError('couponInput', $this->couponMessage($exception));
 
             return;
         }
 
-        if (! $this->reductions()->usesCode(CouponCodeNormalizer::normalize($this->coupon))) {
-            $this->addError('coupon', (string) __('store.coupon.not_applied'));
+        // A code that holds but loses to a better campaign takes nothing off: keeping it as "applied" would mislead the buyer.
+        if (! $holds) {
+            $this->coupon = $previous;
+            $this->addError('couponInput', (string) __('store.coupon.not_applied'));
 
             return;
         }
 
+        session()->put(config()->string('coupons.link_session_key'), $code);
+        $this->couponInput = '';
         $this->couponNotice = (string) __('checkout_flow.coupon_applied');
+        $this->dispatch('cart-coupon-changed');
+    }
+
+    /**
+     * Whether the code the order is priced with takes something off; a code that ended or lost to a better campaign shows as none.
+     */
+    public function couponApplied(): bool
+    {
+        return $this->coupon !== '' && $this->reductions()->usesCode(CouponCodeNormalizer::normalize($this->coupon));
     }
 
     public function removeCoupon(): void
     {
         session()->forget(config()->string('coupons.link_session_key'));
         $this->coupon = '';
+        $this->couponInput = '';
         $this->couponNotice = null;
-        $this->resetErrorBag('coupon');
+        $this->resetErrorBag('couponInput');
         $this->dispatch('cart-coupon-changed');
-    }
-
-    /**
-     * A code typed anew has not been checked yet.
-     */
-    public function updatedCoupon(): void
-    {
-        $this->couponNotice = null;
     }
 
     /**
@@ -292,7 +299,8 @@ trait PreviewsLegalDocuments
             return null;
         }
 
-        return app(PhoneNormalizer::class)->toE164($this->phone, $this->isDomestic() ? null : $this->countryCode) ?? false;
+        // The country picker beside the field reads a number written without a country code; a leading + or 00 always wins.
+        return $this->phoneE164($this->phone) ?? false;
     }
 
     /**

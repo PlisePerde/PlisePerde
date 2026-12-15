@@ -18,6 +18,8 @@ return [
         'number' => 'Takip no: :number',
         'track' => 'Kargoyu Takip Et',
         'empty' => 'Henüz takip bilgisi yok.',
+        'progress' => 'Adım :current / :total',
+        'all' => 'Tüm Aşamalar',
     ],
     'size_guide' => [
         'open' => 'Ölçü Rehberi',

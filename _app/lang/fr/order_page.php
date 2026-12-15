@@ -53,6 +53,8 @@ return [
         'copy' => 'Copier',
         'copied' => 'Copié',
         'whatsapp' => 'Envoyer le justificatif par WhatsApp',
+        'title' => 'Coordonnées du virement',
+        'amount_due' => 'Montant à payer',
         'whatsapp_message' => 'Voici le justificatif de paiement de ma commande :number.',
     ],
     'last_movement' => 'Dernière mise à jour : :date',
@@ -64,7 +66,11 @@ return [
         'date' => 'Date de commande',
         'quantity' => 'Quantité : :count',
         'contact' => 'Nous contacter',
-        'documents' => 'Contrat et documents d’information',
+        'payment_methods' => [
+            'card' => 'Carte de débit ou de crédit',
+            'bank_transfer' => 'Virement bancaire',
+            'cash_on_delivery' => 'Paiement à la livraison',
+        ],
         'totals' => [
             'subtotal' => 'Sous-total',
             'discount' => 'Remise',
@@ -76,6 +82,7 @@ return [
         'addresses' => [
             'shipping' => 'Adresse de livraison',
             'billing' => 'Adresse de facturation',
+            'shipping_billing' => 'Adresse de livraison et de facturation',
         ],
     ],
     'delivered_on' => 'Livrée le :date',

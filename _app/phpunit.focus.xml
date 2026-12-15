@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+         bootstrap="vendor/autoload.php"
+         colors="true"
+>
+    <testsuites><testsuite name="Focus"><file>tests/Feature/Customers/CustomerGroupPricingTest.php</file><file>tests/Feature/Customers/B2bRulesTest.php</file><file>tests/Feature/AdrCoverage/Adr02CheckoutRequestedDateTest.php</file><file>tests/Feature/Settings/CheckoutAndSearchSettingsTest.php</file><file>tests/Feature/Regions/ForeignCurrencyDisplayTest.php</file><file>tests/Feature/Regions/CheckoutNotSoldLineMarkTest.php</file><file>tests/Feature/Regions/RegionRulesTest.php</file><file>tests/Feature/Storefront/ShoppingAdoptionTest.php</file><file>tests/Feature/Storefront/StorefrontExtrasTest.php</file><file>tests/Feature/Storefront/PhoneCountryPickerTest.php</file><file>tests/Feature/Storefront/PriceSliderAndPlaceSearchTest.php</file><file>tests/Feature/Storefront/DesignSystemV2/Forms/FormsAndOverlaysDesignTest.php</file><file>tests/Feature/Storefront/DesignSystemV2/Checkout/CartAndCheckoutPagesTest.php</file><file>tests/Feature/Storefront/CheckoutPageTest.php</file><file>tests/Feature/Shipping/CheckoutShippingTest.php</file><file>tests/Feature/Shipping/CheckoutCashOnDeliveryTest.php</file><file>tests/Feature/Checkout/CheckoutRulesTest.php</file><file>tests/Feature/Checkout/OrderAddressNationalIdTest.php</file><file>tests/Feature/Checkout/CardPaymentFlowTest.php</file><file>tests/Feature/Checkout/CheckoutComplianceTest.php</file><file>tests/Feature/Audit/TdSmallFixesRoundThreeTest.php</file><file>tests/Feature/Cart/CartLineDetailsTest.php</file><file>tests/Feature/Cart/OfferPlacementsTest.php</file><file>tests/Feature/Cart/CartRulesTest.php</file><file>tests/Feature/Cart/CartExtrasTest.php</file><file>tests/Feature/Production/DeliverySurfacesTest.php</file><file>tests/Feature/Production/StockDeliveryRangeTest.php</file><file>tests/Feature/Automations/AbandonedCartTest.php</file><file>tests/Feature/Automations/AbandonedCartRecoveryTest.php</file><file>tests/Feature/Legal/CheckoutLegalPreviewTest.php</file><file>tests/Feature/Legal/LegalComplianceEvidenceTest.php</file><file>tests/Feature/Legal/LegalLanguageGateTest.php</file><file>tests/Feature/Legal/CheckoutLegalTest.php</file><file>tests/Feature/Legal/WithdrawalNoticeVisibilityTest.php</file><file>tests/Feature/Messaging/ConsentPreferencesTest.php</file><file>tests/Feature/Services/ServiceLinesTest.php</file><file>tests/Feature/Customer/CustomerPanelTest.php</file><file>tests/Feature/Customer/MemberIdentityAcceptanceTest.php</file><file>tests/Feature/ConsumerRights/LateDeliveryAndFinalDateTest.php</file></testsuite></testsuites>
+    <source>
+        <include>
+            <directory>app</directory>
+        </include>
+    </source>
+    <php>
+        <ini name="memory_limit" value="14G"/>
+        <env name="ADMIN_MFA_REQUIRED" value="true"/>
+        <env name="APP_ENV" value="testing"/>
+        <!-- Fixed here so a developer .env or the CI copy of .env.example cannot change what pages render. -->
+        <env name="APP_DEBUG" value="false"/>
+        <env name="APP_LOCALE" value="en"/>
+        <env name="APP_URL" value="http://localhost"/>
+        <!-- "Down" stays inside one test process: the file driver is one file that every parallel process reads. -->
+        <env name="APP_MAINTENANCE_DRIVER" value="cache"/>
+        <env name="APP_MAINTENANCE_STORE" value="array"/>
+        <env name="BCRYPT_ROUNDS" value="4"/>
+        <env name="BROADCAST_CONNECTION" value="null"/>
+        <!-- A test run never writes into the development logs: they would bury real errors and trip ops:log-scan. -->
+        <env name="LOG_CHANNEL" value="discard"/>
+        <env name="LOG_STACK" value="discard"/>
+        <env name="CACHE_STORE" value="array"/>
+        <env name="PAGE_CACHE_ENABLED" value="false"/>
+        <env name="DB_CONNECTION" value="sqlite"/>
+        <env name="DB_DATABASE" value=":memory:"/>
+        <env name="DB_URL" value=""/>
+        <env name="FACTORY_USER_PASSWORD" value="password"/>
+        <env name="MAIL_MAILER" value="array"/>
+        <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="SESSION_DRIVER" value="array"/>
+        <env name="PULSE_ENABLED" value="false"/>
+        <env name="TELESCOPE_ENABLED" value="false"/>
+        <env name="NIGHTWATCH_ENABLED" value="false"/>
+    </php>
+</phpunit>

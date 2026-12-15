@@ -8,14 +8,14 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * The five carrier drivers (KRG-01), inactive until an admin sets zones and rates. Existing rows are never overwritten.
+ * The carriers (KRG-01): five drivers and a plain Kargo without an API,, inactive until an admin sets zones and rates. Existing rows are never overwritten.
  */
 final class ShippingCarrierSeeder extends Seeder
 {
     /**
      * @var array<string, string>
      */
-    private const array CARRIERS = ['aras' => 'Aras Kargo', 'yurtici' => 'Yurtiçi Kargo', 'mng' => 'MNG Kargo', 'ups' => 'UPS', 'custom' => 'Özel Kargo'];
+    private const array CARRIERS = ['aras' => 'Aras Kargo', 'yurtici' => 'Yurtiçi Kargo', 'mng' => 'MNG Kargo', 'ups' => 'UPS', 'custom' => 'Özel Kargo', 'cargo' => 'Kargo'];
 
     public function run(): void
     {

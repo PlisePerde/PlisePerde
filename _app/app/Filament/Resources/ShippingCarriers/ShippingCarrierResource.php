@@ -18,9 +18,10 @@ use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Resources\Resource;
+use Filament\Schemas\Components\Callout;
 use Filament\Schemas\Schema;
+use Filament\Support\Enums\FontWeight;
 use Filament\Support\Icons\Heroicon;
-use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
@@ -49,6 +50,8 @@ final class ShippingCarrierResource extends Resource
     public static function form(Schema $schema): Schema
     {
         return FormLayout::single($schema, [
+            Callout::make(static fn (?ShippingCarrier $record): string => (string) __($record instanceof ShippingCarrier && self::readiness($record) === 'no_rate' ? 'admin.shipping.activation_needs_rate' : 'admin.shipping.activation_needs_rows'))
+                ->warning()->visible(static fn (?ShippingCarrier $record): bool => $record instanceof ShippingCarrier && in_array(self::readiness($record), ['no_zone', 'no_rate'], true)),
             FormLayout::card(__('form_layout.cards.general'), [
                 TextInput::make('name')->label(__('admin.shipping.name'))->required()->maxLength(100),
                 TextInput::make('code_key')->label(__('admin.shipping.code'))->disabled()->dehydrated(false),
@@ -93,11 +96,21 @@ final class ShippingCarrierResource extends Resource
     {
         return $table
             ->columns([
-                TextColumn::make('name')->label(__('admin.shipping.name'))->searchable(),
-                TextColumn::make('code_key')->label(__('admin.shipping.code'))->badge(),
-                IconColumn::make('is_active')->label(__('admin.shipping.active'))->boolean(),
-                TextColumn::make('zones_count')->label(__('admin.shipping.zones'))->counts('zones'),
+                TextColumn::make('name')->label(__('admin.shipping.name'))->searchable()->weight(FontWeight::Medium)
+                    ->description(static fn (ShippingCarrier $record): string => implode(' · ', array_filter([$record->code_key, $record->supports_cod ? (string) __('admin.shipping.cod_short') : null]))),
+                TextColumn::make('readiness')->label(__('admin.shipping.status'))->badge()
+                    ->state(static fn (ShippingCarrier $record): string => self::readiness($record))
+                    ->formatStateUsing(static fn (string $state): string => (string) __('admin.shipping.states.'.$state))
+                    ->color(static fn (string $state): string => match ($state) {
+                        'active' => 'success',
+                        'ready' => 'info',
+                        default => 'warning',
+                    }),
+                TextColumn::make('zone_names')->label(__('admin.shipping.zones'))->badge()->color('gray')->placeholder('—')
+                    ->state(static fn (ShippingCarrier $record): array => array_values(array_intersect_key(ZonesRelationManager::zoneNames(), array_flip(self::activeZoneIds($record))))),
+                TextColumn::make('rates_count')->label(__('admin.shipping.rate_rows'))->counts('rates')->numeric(),
             ])
+            ->reorderable('sort_order')
             ->defaultSort('sort_order')
             ->filters([
                 TernaryFilter::make('is_active')->label(__('admin.shipping.active')),
@@ -106,12 +119,49 @@ final class ShippingCarrierResource extends Resource
     }
 
     /**
+     * What the list says about a carrier: live, ready to be switched on, or what it still lacks. The custom carrier needs no
+     * price table (KRG-13), so it never lacks a rate.
+     *
+     * @return 'active'|'ready'|'no_zone'|'no_rate'
+     */
+    public static function readiness(ShippingCarrier $carrier): string
+    {
+        if ($carrier->is_active) {
+            return 'active';
+        }
+
+        if (self::activeZoneIds($carrier) === []) {
+            return 'no_zone';
+        }
+
+        return self::canBeActivated($carrier) ? 'ready' : 'no_rate';
+    }
+
+    /**
+     * The order of the carriers is the order the payment page offers them in (ShippingQuoter); whoever may edit a carrier may set it,
+     * no separate reorder permission is granted for six seeded rows.
+     */
+    public static function canReorder(): bool
+    {
+        return auth()->user()?->can('Update:ShippingCarrier') === true;
+    }
+
+    /**
+     * @return list<int>
+     */
+    private static function activeZoneIds(ShippingCarrier $carrier, ?int $exceptZoneId = null): array
+    {
+        return array_values(DB::table('shipping_carrier_zones')->where('carrier_id', $carrier->id)->where('is_active', true)
+            ->when($exceptZoneId !== null, static fn ($query) => $query->where('zone_id', '!=', $exceptZoneId))->pluck('zone_id')->map(static fn (mixed $id): int => (int) $id)->all());
+    }
+
+    /**
      * A carrier may go live once it serves at least one zone and has a price there; the custom carrier needs no price table
      * because its fee is the "oversize fee" setting (KRG-13). `$exceptZoneId` asks whether it still could once that zone is closed.
      */
     public static function canBeActivated(ShippingCarrier $carrier, ?int $exceptZoneId = null): bool
     {
-        $zones = DB::table('shipping_carrier_zones')->where('carrier_id', $carrier->id)->where('is_active', true)->when($exceptZoneId !== null, static fn ($query) => $query->where('zone_id', '!=', $exceptZoneId))->pluck('zone_id')->all();
+        $zones = self::activeZoneIds($carrier, $exceptZoneId);
 
         if ($zones === []) {
             return false;

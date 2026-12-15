@@ -15,7 +15,7 @@ return [
     /*
     | Carriers without an API, where an operator confirms delivery by hand (SPR-17). Test carriers are added only outside production.
     */
-    'manual_delivery_carriers' => ['custom'],
+    'manual_delivery_carriers' => ['custom', 'cargo'],
 
     'test_carriers' => ['fake'],
 

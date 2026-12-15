@@ -40,7 +40,7 @@ final class HtmlSourcePlugin implements RichContentPlugin
 
     public function getEditorTools(): array
     {
-        return [RichEditorTool::make(self::TOOL)->label(__('content_block_fields.editor.html'))->action()->icon(Heroicon::CodeBracket)];
+        return [RichEditorTool::make(self::TOOL)->label(__('content_block_fields.editor.html'))->action()->icon(Heroicon::OutlinedCodeBracket)];
     }
 
     public function getEditorActions(): array

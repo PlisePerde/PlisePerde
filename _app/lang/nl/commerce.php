@@ -18,6 +18,8 @@ return [
         'number' => 'Trackingnummer: :number',
         'track' => 'Zending volgen',
         'empty' => 'Nog geen trackinginformatie.',
+        'progress' => 'Stap :current van :total',
+        'all' => 'Alle stappen',
     ],
     'size_guide' => [
         'open' => 'Meetgids',

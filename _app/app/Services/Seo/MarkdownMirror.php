@@ -615,6 +615,8 @@ final readonly class MarkdownMirror
         $cards = $group === null ? [] : $this->legal->members($group, $locale);
         $text = $group === null ? $page['body'] : (string) preg_replace('/^[^\n<]+\n\n/u', '', $page['body']);
         $list = implode("\n", array_map(fn (array $card): string => '- ['.MarkdownEscape::inline($card['label']).']('.$this->addressOfPath($card['url'], $locale).')'.($card['description'] === '' ? '' : ': '.$card['description']), $cards));
+        // The list keeps the heading the page shows above its cards.
+        $list = $list === '' ? '' : '## '.MarkdownEscape::inline((string) __('store.legal.group_headings.'.$code, [], $locale))."\n\n".$list;
         $body = $this->cached('legal-'.$code, $page['version_no'], $locale, fn (): string => $this->renderer->inLocale($locale, fn (): string => $this->renderer->render('article', $locale, [
             'title' => (string) __('store.legal.documents.'.$code),
             'summary' => null,

@@ -1,4 +1,4 @@
-@props(['name', 'title', 'variant' => 'modal', 'size' => 'md', 'close' => null, 'heading' => true])
+@props(['name', 'title', 'variant' => 'modal', 'size' => 'md', 'close' => null, 'heading' => false])
 
 @php
     $modalWidths = ['sm' => 'max-w-sm', 'md' => 'max-w-lg', 'lg' => 'max-w-2xl', 'xl' => 'max-w-4xl'];

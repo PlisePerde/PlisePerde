@@ -53,6 +53,8 @@ return [
         'copy' => 'Kopyala',
         'copied' => 'Kopyalandı',
         'whatsapp' => 'Dekontu WhatsApp ile Gönderin',
+        'title' => 'Havale Bilgileri',
+        'amount_due' => 'Ödenecek Tutar',
         'whatsapp_message' => ':number numaralı siparişimin dekontunu gönderiyorum.',
     ],
     'last_movement' => 'Son Hareket: :date',
@@ -64,7 +66,11 @@ return [
         'date' => 'Sipariş Tarihi',
         'quantity' => ':count adet',
         'contact' => 'Bize Ulaşın',
-        'documents' => 'Sözleşme ve Bilgilendirme Metinleri',
+        'payment_methods' => [
+            'card' => 'Banka veya Kredi Kartı',
+            'bank_transfer' => 'Havale/EFT',
+            'cash_on_delivery' => 'Kapıda Ödeme',
+        ],
         'totals' => [
             'subtotal' => 'Ara Toplam',
             'discount' => 'İndirim',
@@ -76,6 +82,7 @@ return [
         'addresses' => [
             'shipping' => 'Teslimat Adresi',
             'billing' => 'Fatura Adresi',
+            'shipping_billing' => 'Teslimat ve Fatura Adresi',
         ],
     ],
     'delivered_on' => 'Teslim Tarihi: :date',

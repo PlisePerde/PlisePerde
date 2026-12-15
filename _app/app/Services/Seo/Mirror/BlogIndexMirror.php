@@ -43,7 +43,7 @@ final readonly class BlogIndexMirror
             }
 
             return $this->renderer->render('sections', $locale, [
-                'title' => (string) __('store.blog.title'),
+                'title' => (string) __('store.blog.heading'),
                 'summary' => $summary,
                 'canonical' => $canonical,
                 'facts' => array_filter([

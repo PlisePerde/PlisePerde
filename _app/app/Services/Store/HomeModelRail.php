@@ -25,7 +25,7 @@ final readonly class HomeModelRail
 
     /**
      * @param  array<string, mixed>  $block  the stored block (HomeBlocks::categories)
-     * @return Rail|null  null when no card is left to show
+     * @return Rail|null null when no card is left to show
      */
     public function resolve(array $block, string $locale): ?array
     {

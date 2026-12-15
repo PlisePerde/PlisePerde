@@ -17,7 +17,10 @@ final readonly class FreeShippingMessage
     public function __construct(private MoneyFormatter $formatter) {}
 
     /**
-     * @return array{achieved: bool, percent: int, message: string}|null null without a threshold: an unset one never promises free shipping
+     * Null without a threshold: an unset one never promises free shipping. remaining, threshold and start are the formatted amounts
+     * the sentence and the bar's scale show.
+     *
+     * @return array{achieved: bool, percent: int, message: string, remaining: string, threshold: string, start: string}|null
      */
     public function for(int $thresholdMinor, int $currentMinor, string $currencyCode): ?array
     {
@@ -29,12 +32,18 @@ final readonly class FreeShippingMessage
         $current = max(0, $currentMinor);
         $achieved = $current >= $threshold;
 
+        $locale = app()->getLocale();
+        $remaining = $this->formatter->formatMinor(max(0, $threshold - $current), $currencyCode, $locale);
+
         return [
             'achieved' => $achieved,
+            'remaining' => $remaining,
+            'threshold' => $this->formatter->formatMinor($threshold, $currencyCode, $locale),
+            'start' => $this->formatter->formatMinor(0, $currencyCode, $locale),
             'percent' => $achieved ? self::FULL_PERCENT : intdiv($current * self::FULL_PERCENT, $threshold),
             'message' => $achieved
                 ? __('commerce.shipping.achieved')
-                : __('commerce.shipping.remaining', ['amount' => $this->formatter->formatMinor($threshold - $current, $currencyCode, app()->getLocale())]),
+                : __('commerce.shipping.remaining', ['amount' => $remaining]),
         ];
     }
 }

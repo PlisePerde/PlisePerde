@@ -51,7 +51,7 @@ final readonly class ProfileCompletionSection
     private static function step(array $step, bool $isNext): Group
     {
         return Group::make([
-            Icon::make($step['done'] ? Heroicon::CheckCircle : Heroicon::OutlinedPlusCircle)->color($step['done'] ? 'success' : 'primary'),
+            Icon::make($step['done'] ? Heroicon::OutlinedCheckCircle : Heroicon::OutlinedPlusCircle)->color($step['done'] ? 'success' : 'primary'),
             Group::make([
                 Text::make($step['label'])->weight($step['done'] ? null : FontWeight::Medium)->color($step['done'] ? 'gray' : null),
                 ...($step['done']

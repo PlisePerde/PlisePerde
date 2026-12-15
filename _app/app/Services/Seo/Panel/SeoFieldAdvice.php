@@ -63,11 +63,11 @@ final readonly class SeoFieldAdvice
 
     public function descriptionHint(string $description): string
     {
-        return $this->source($description).' · '.__('seo_panel.characters', ['count' => mb_strlen($description), 'max' => FocusKeywordAnalyzer::DESCRIPTION_MAX]);
+        return $this->source($description).' · '.__('seo_panel.title_width', ['count' => mb_strlen($description), 'max' => FocusKeywordAnalyzer::DESCRIPTION_MAX, 'pixels' => $this->width->descriptionPixels($description), 'max_pixels' => $this->width->descriptionMaxPixels()]);
     }
 
     /**
-     * Gray while the field is empty (the template applies), green inside the target range, otherwise a warning.
+     * Gray while the field is empty (the template applies), green inside the target range and the result's width (SEO-11a), otherwise a warning.
      */
     public function descriptionColor(string $description): string
     {
@@ -75,7 +75,7 @@ final readonly class SeoFieldAdvice
 
         return match (true) {
             $length === 0 => 'gray',
-            $length >= FocusKeywordAnalyzer::DESCRIPTION_MIN && $length <= FocusKeywordAnalyzer::DESCRIPTION_MAX => 'success',
+            $length >= FocusKeywordAnalyzer::DESCRIPTION_MIN && $length <= FocusKeywordAnalyzer::DESCRIPTION_MAX && $this->width->descriptionFits(trim($description)) => 'success',
             default => 'warning',
         };
     }

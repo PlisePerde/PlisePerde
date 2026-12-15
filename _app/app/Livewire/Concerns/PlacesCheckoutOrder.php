@@ -302,6 +302,7 @@ trait PlacesCheckoutOrder
         $this->orderPlaced = true;
         $this->noteMeasurementConfirmation($order, $confirmationAsked, $confirmationText);
         session()->forget(config()->string('coupons.link_session_key'));
+        $this->forgetCheckoutDraft();
 
         if ($this->offersConsent() && filter_var($this->email, FILTER_VALIDATE_EMAIL) !== false) {
             $this->recordConsent(Auth::user() instanceof User ? Auth::user() : null, $this->email);

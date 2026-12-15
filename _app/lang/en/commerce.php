@@ -18,6 +18,8 @@ return [
         'number' => 'Tracking number: :number',
         'track' => 'Track Shipment',
         'empty' => 'No tracking information yet.',
+        'progress' => 'Step :current of :total',
+        'all' => 'All Stages',
     ],
     'size_guide' => [
         'open' => 'Size Guide',

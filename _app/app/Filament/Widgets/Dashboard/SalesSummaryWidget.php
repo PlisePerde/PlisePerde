@@ -67,7 +67,7 @@ final class SalesSummaryWidget extends StatsOverviewWidget
         $up = $now > $before;
 
         return $stat->description((string) __($up ? 'order_ops.trend.up' : 'order_ops.trend.down', ['percent' => app(MoneyFormatter::class)->percent($basisPoints, app()->getLocale())]))
-            ->descriptionIcon($up ? Heroicon::ArrowTrendingUp : Heroicon::ArrowTrendingDown)
+            ->descriptionIcon($up ? Heroicon::OutlinedArrowTrendingUp : Heroicon::OutlinedArrowTrendingDown)
             ->color($up ? 'success' : 'danger');
     }
 

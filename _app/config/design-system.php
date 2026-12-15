@@ -22,7 +22,7 @@ foreach (glob(__DIR__.'/design-system-components/*.php') ?: [] as $file) {
 }
 
 $registry = [
-    'version' => '2.2.0',
+    'version' => '2.4.0',
 
     'statuses' => [
         'stable' => 'Production ready, covered by tests and the styleguide, changes follow the versioning policy.',
@@ -830,7 +830,7 @@ $registry = [
             'status' => 'stable',
             'since' => '1.0.0',
             'category' => 'Layout',
-            'anatomy' => ['h1', 'description', 'breadcrumbs'],
+            'anatomy' => ['h1', 'description', 'breadcrumbs', 'aside (optional)'],
             'use_when' => 'The one header of every storefront page, with the single h1: blueprint ground, corner marks, title, description (folds to two lines, opens under the pointer), path. No types, no extras.',
             'avoid_when' => 'Section headings (use section-heading).',
             'a11y' => 'Single h1, the whole description is in the source and read by assistive technology; it opens under a mouse, on a tap and on Enter or Space.',
@@ -860,7 +860,7 @@ $registry = [
             'status' => 'stable',
             'since' => '1.0.0',
             'category' => 'Forms',
-            'anatomy' => ['country select', 'number input', 'hint', 'error'],
+            'anatomy' => ['country select', 'number input', 'hint', 'error', 'inline: flag and code in the box'],
             'use_when' => 'Phone entry with country code.',
             'avoid_when' => 'Other text.',
             'a11y' => 'Both parts labelled, errors linked.',
@@ -1587,8 +1587,8 @@ $registry = [
             'status' => 'stable',
             'since' => '1.4.0',
             'category' => 'Commerce',
-            'anatomy' => ['ordered steps', 'date', 'state'],
-            'use_when' => 'Order status history.',
+            'anatomy' => ['ordered steps', 'date', 'state', 'rail (stepper)', 'progress segments and fold (stepper on a phone)'],
+            'use_when' => 'Order status history; layout="stepper" where the path is the focus of the page (the order page).',
             'avoid_when' => 'Setup flows.',
             'a11y' => 'Ordered list, current step marked, dates in text.',
             'related' => ['progress-indicator'],
@@ -1785,6 +1785,20 @@ $registry = [
     ],
 
     'changelog' => [
+        [
+            'version' => '2.4.0',
+            'date' => '2026-12-15',
+            'added' => ['order-timeline layout="stepper": one row of steps joined by a rail from the medium breakpoint up; on a phone the progress in segments, the step the order is at and every step behind a fold that opens without JavaScript. It replaces the grid layout, which only the order page used.', 'order-summary takes boxed (default true); boxed false drops the frame where a column already draws one, so no box sits in a box.'],
+            'changed' => ['order-timeline: the step the order is at is the strongest mark (dark square with its number, bold label) and no longer shows an ellipsis, which reads as a menu; a reached step steps back (light green square with a check, plain label).', 'order-confirmation-summary: the order number reads a step under the page title (section-title role) and is copied with one tap.'],
+            'deprecated' => [],
+        ],
+        [
+            'version' => '2.3.0',
+            'date' => '2026-12-15',
+            'added' => ['order-confirmation-summary: the order number is the page-sized line of an identity strip; the documents jump is no longer passed by the order page.', 'free-shipping-progress is drawn as a dimension line (notched ends, 0 and threshold scale, the missing amount strong) and takes an optional condition line.', 'phone-input takes an optional placeholder, and inline draws flag, code and number in one box (the payment page).', 'page-header takes an optional aside slot: one short line beside the title on a wide screen, under the description on a phone (the payment page puts "already have an account?" there).'],
+            'changed' => [],
+            'deprecated' => [],
+        ],
         [
             'version' => '2.2.0',
             'date' => '2026-12-05',

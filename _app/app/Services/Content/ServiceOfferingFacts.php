@@ -38,7 +38,7 @@ final readonly class ServiceOfferingFacts
         $key = $offering->offering_key;
 
         return [
-            'title' => (string) __('store.service_offerings.facts.title'),
+            'title' => (string) __('store.service_offerings.facts.title', ['service' => (string) __('store.service_offerings.keys.'.$key->value)]),
             'lines' => match ($key) {
                 ServiceOfferingKey::Sample => $this->sample($locale),
                 ServiceOfferingKey::Survey => [(string) __('store.service_offerings.facts.survey.free'), ...$this->where()],

@@ -8,6 +8,7 @@ use App\Actions\Checkout\PlaceOrder;
 use App\Data\Checkout\CartReductions;
 use App\Data\Shipping\ShippingOffer;
 use App\Enums\CustomerType;
+use App\Livewire\Concerns\ChoosesPhoneCountry;
 use App\Livewire\Concerns\ConfirmsCheckoutTotals;
 use App\Livewire\Concerns\ConfirmsLateDelivery;
 use App\Livewire\Concerns\ConfirmsMeasurements;
@@ -20,6 +21,7 @@ use App\Livewire\Concerns\ManagesCheckoutConsent;
 use App\Livewire\Concerns\ManagesCheckoutStages;
 use App\Livewire\Concerns\PlacesCheckoutOrder;
 use App\Livewire\Concerns\PreviewsLegalDocuments;
+use App\Livewire\Concerns\RemembersCheckoutDraft;
 use App\Livewire\Concerns\SchedulesInstallationVisit;
 use App\Livewire\Concerns\SearchesAddressPlaces;
 use App\Livewire\Concerns\ShowsCheckoutOffer;
@@ -53,6 +55,7 @@ use Livewire\Component;
  */
 final class CheckoutPage extends Component
 {
+    use ChoosesPhoneCountry;
     use ConfirmsCheckoutTotals;
     use ConfirmsLateDelivery;
     use ConfirmsMeasurements;
@@ -67,6 +70,7 @@ final class CheckoutPage extends Component
     use ManagesCheckoutStages;
     use PlacesCheckoutOrder;
     use PreviewsLegalDocuments;
+    use RemembersCheckoutDraft;
     use SchedulesInstallationVisit;
     use SearchesAddressPlaces;
     use ShowsCheckoutOffer;
@@ -148,7 +152,11 @@ final class CheckoutPage extends Component
 
     public string $requestedDate = '';
 
+    /** The code the order is priced with; set only by a code that held (the box in the summary) or by a coupon link. */
     public string $coupon = '';
+
+    /** What the buyer is typing in the summary's coupon box. */
+    public string $couponInput = '';
 
     public string $paymentMethod = '';
 
@@ -209,6 +217,7 @@ final class CheckoutPage extends Component
         $this->prefillDealerBilling();
         $this->openCart();
         $this->prefillServicePlace();
+        $this->restoreCheckoutDraft();
     }
 
     /**

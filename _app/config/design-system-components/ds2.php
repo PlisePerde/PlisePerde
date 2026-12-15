@@ -54,7 +54,7 @@ return [
         'A description list keeps every label with its value; tone is never the only cue because the value carries its sign.',
         ['order-summary', 'structured-list']),
     'order-summary' => $entry('Commerce', ['title', 'lines', 'rows', 'total', 'footer actions'],
-        'The summary of an order or a cart beside the checkout and on confirmation pages.',
+        'The summary of an order or a cart beside the checkout and on confirmation pages; boxed false inside a column that already draws its frame.',
         'A single price (use price).',
         'A section named by its title; when it folds, the total stays visible in the summary line.',
         ['summary-list', 'cart-line']),

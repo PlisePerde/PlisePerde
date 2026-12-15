@@ -16,7 +16,7 @@ return [
         'delivery' => 'Levering',
         'payment' => 'Betaling',
         'consent' => 'Opmerkingen en akkoord',
-        'summary' => 'Overzicht en kortingscode',
+        'summary' => 'Overzicht',
     ],
     'neighbourhood' => 'Wijk',
     'directions' => 'Routebeschrijving (optioneel)',

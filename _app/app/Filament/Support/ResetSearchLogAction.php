@@ -19,7 +19,7 @@ final class ResetSearchLogAction
 {
     public static function make(): Action
     {
-        return Action::make('reset')->label(__('admin.search_analytics.reset.label'))->color('danger')->icon('heroicon-m-trash')
+        return Action::make('reset')->label(__('admin.search_analytics.reset.label'))->color('danger')->icon('heroicon-o-trash')
             ->visible(static fn (): bool => self::allowed())
             ->requiresConfirmation()
             ->modalHeading(__('admin.search_analytics.reset.heading'))

@@ -9,6 +9,8 @@ return [
         'label' => 'Informations produit',
         'description' => 'Description',
         'specs' => 'Caractéristiques',
+        'description_heading' => 'Présentation : :name',
+        'specs_heading' => 'Caractéristiques techniques : :name',
         'reviews' => 'Avis',
         'questions' => 'Questions',
     ],

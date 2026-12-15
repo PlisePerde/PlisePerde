@@ -18,7 +18,8 @@ use App\Services\Customers\AddressBook;
 use App\Services\Customers\AddressFormats;
 use App\Services\Customers\AddressPlaces;
 use App\Services\Customers\MemberContact;
-use App\Services\Identity\PhoneNormalizer;
+use App\Services\Identity\PhoneCountries;
+use App\Services\Identity\PhoneDisplay;
 use App\Services\Messaging\WhatsAppChatLink;
 use App\Services\Regions\CartDeliveryCountry;
 use App\Services\Regions\CountryZones;
@@ -109,7 +110,7 @@ trait ManagesCheckoutAddress
         $this->foreignDistrict = $home ? '' : (string) $address->city_text;
         $this->firstName = $address->first_name;
         $this->lastName = $address->last_name;
-        $this->phone = $address->phone;
+        $this->fillPhone($address->phone);
         $this->provinceId = (string) $address->province_id;
         $this->districtId = (string) $address->district_id;
         $this->addressLine = $address->address_line1.($address->address_line2 !== null ? ' '.$address->address_line2 : '');
@@ -133,7 +134,10 @@ trait ManagesCheckoutAddress
         $this->firstName = $this->firstName !== '' ? $this->firstName : $contact['first_name'];
         $this->lastName = $this->lastName !== '' ? $this->lastName : $contact['last_name'];
         $this->email = $this->email !== '' ? $this->email : $contact['email'];
-        $this->phone = $this->phone !== '' ? $this->phone : $contact['phone'];
+
+        if ($this->phone === '') {
+            $this->fillPhone($contact['phone']);
+        }
     }
 
     public function updatedProvinceId(): void
@@ -153,7 +157,7 @@ trait ManagesCheckoutAddress
     private function rememberAddress(): void
     {
         $user = Auth::user();
-        $phone = $this->phone === '' ? null : app(PhoneNormalizer::class)->toE164($this->phone, $this->isDomestic() ? null : $this->countryCode);
+        $phone = $this->phone === '' ? null : $this->phoneE164($this->phone);
 
         if (! $this->saveToBook || ! $user instanceof User || $phone === null) {
             return;
@@ -292,6 +296,20 @@ trait ManagesCheckoutAddress
     public function updatedCountryCode(): void
     {
         $this->reconcileRegion();
+
+        // Until a number is typed, the phone's country code follows the country the goods go to.
+        if ($this->phone === '' && array_key_exists($this->countryCode, $this->phoneCountryOptions())) {
+            $this->phoneCountry = $this->countryCode;
+        }
+    }
+
+    /**
+     * A stored number (E.164) goes into the field the way the picker reads it: its country chosen, its national digits typed.
+     */
+    private function fillPhone(?string $e164): void
+    {
+        $this->phone = app(PhoneDisplay::class)->forField($e164);
+        $this->phoneCountry = app(PhoneCountries::class)->of($e164);
     }
 
     private function reconcileRegion(): void

@@ -18,6 +18,8 @@ return [
         'number' => 'Numéro de suivi : :number',
         'track' => 'Suivre le colis',
         'empty' => 'Aucune information de suivi pour le moment.',
+        'progress' => 'Étape :current sur :total',
+        'all' => 'Toutes les étapes',
     ],
     'size_guide' => [
         'open' => 'Guide des mesures',

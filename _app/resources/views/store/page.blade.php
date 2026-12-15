@@ -14,7 +14,7 @@
 
     @if ($region !== null)
         <section class="container-page section-space-bottom" aria-labelledby="region-status-title" data-region-status="{{ $region['mode'] }}">
-            <x-store.info-panel id="region-status" :title="__('store.service_regions.status.'.$region['mode'].'.title')" :variant="$region['mode'] === 'cargo' ? 'neutral' : 'highlight'" icon="map-pin" :level="2">
+            <x-store.info-panel id="region-status" :title="__('store.service_regions.status.'.$region['mode'].'.title', ['place' => $region['place']])" :variant="$region['mode'] === 'cargo' ? 'neutral' : 'highlight'" icon="map-pin" :level="2">
                 <p>{{ __('store.service_regions.status.'.$region['mode'].'.body') }}</p>
                 @if ($region['mode'] !== 'mixed')
                     <p><strong>{{ __('store.service_regions.delivery', ['days' => $region['days']]) }}</strong></p>

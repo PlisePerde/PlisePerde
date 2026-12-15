@@ -13,10 +13,13 @@ use App\Services\Localization\MoneyFormatter;
 use App\Services\Offers\OfferService;
 use App\Services\Orders\ImportCharges;
 use App\Services\Payments\AvailablePaymentMethods;
+use App\Services\Payments\BankTransferPayments;
 use App\Services\Payments\CashOnDeliveryRules;
+use App\Services\Pricing\PriceDisplay;
 use App\Services\Production\DeliveryDateEstimator;
 use App\Services\Production\RequestedDelivery;
 use App\Services\Regions\BaseCurrency;
+use App\Services\Shipping\ShippingCharge;
 use App\Services\Shipping\ShippingQuoter;
 use App\ValueObjects\Money;
 use Carbon\CarbonImmutable;
@@ -48,6 +51,20 @@ trait ShowsCheckoutOffer
         }
 
         return $labels;
+    }
+
+    /**
+     * The account a bank transfer of this cart goes to, shown before the order is placed (user decision 15.12.2026): the same
+     * account the order will name, picked by the cart's currency. Null when the cart has no such account.
+     *
+     * @return array{bank_name: string, account_holder: string, iban: string}|null
+     */
+    public function transferAccount(): ?array
+    {
+        $cart = $this->cart;
+        $payments = app(BankTransferPayments::class);
+
+        return $cart instanceof Cart && $payments->hasAccountIn($cart->currency_code) ? $payments->accountFor($cart->currency_code) : null;
     }
 
     /**
@@ -194,9 +211,16 @@ trait ShowsCheckoutOffer
      */
     public function offerPrice(ShippingOffer $offer): string
     {
-        return $offer->free
-            ? (string) __('store.checkout.free_shipping')
-            : app(MoneyFormatter::class)->format(Money::ofMinor($offer->amountMinor, $offer->currencyCode, 2), app()->getLocale());
+        if ($offer->free) {
+            return (string) __('store.checkout.free_shipping');
+        }
+
+        $cart = $this->cart;
+        $display = app(PriceDisplay::class);
+        // Where prices are listed without VAT the row shows the carrier's price without it too, the same figure the summary adds up.
+        $amount = $cart instanceof Cart && ! $display->includesTax($display->zone($cart)) ? app(ShippingCharge::class)->forCart($cart, $offer->amountMinor)['ex_tax'] : $offer->amountMinor;
+
+        return app(MoneyFormatter::class)->format(Money::ofMinor($amount, $offer->currencyCode, 2), app()->getLocale());
     }
 
     /**

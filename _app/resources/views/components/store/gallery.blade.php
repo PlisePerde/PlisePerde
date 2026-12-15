@@ -28,7 +28,7 @@
         {{-- Without JavaScript the strip still scrolls; with it the thumbnails and arrow keys move the same strip (PWA-27). --}}
         <div x-ref="track" data-gallery-track x-on:scroll.debounce.100ms="scrolled()" tabindex="0" role="group" aria-label="{{ $productName }}" class="flex size-full snap-x snap-mandatory overflow-x-auto overscroll-x-contain focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus">
             @foreach ($images as $i => $image)
-                <img src="{{ $image['url'] }}" @if (($image['srcset'] ?? '') !== '') srcset="{{ $image['srcset'] }}" sizes="(min-width: 1024px) 40vw, 100vw" @endif alt="{{ ($image['alt'] ?? '') ?: $productName }}" width="{{ $image['width'] ?? 960 }}" height="{{ $image['height'] ?? 960 }}" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif decoding="async" class="size-full shrink-0 snap-center object-cover">
+                <img src="{{ $image['url'] }}" @if (($image['srcset'] ?? '') !== '') srcset="{{ $image['srcset'] }}" sizes="(min-width: 1024px) 40vw, 100vw" @endif alt="{{ ($image['alt'] ?? '') ?: $productName }}" @if (filled(($image['alt'] ?? '') ?: $productName)) title="{{ ($image['alt'] ?? '') ?: $productName }}" @endif width="{{ $image['width'] ?? 960 }}" height="{{ $image['height'] ?? 960 }}" @if ($i === 0) fetchpriority="high" @else loading="lazy" @endif decoding="async" class="size-full shrink-0 snap-center object-cover">
             @endforeach
             @if ($video !== null)
                 <div class="relative size-full shrink-0 snap-center bg-scrim" data-gallery-video="{{ $video['kind'] }}" x-data="{ playing: false }" x-effect="if (index !== {{ $pictures }}) { playing = false; $refs.clip?.pause() }">

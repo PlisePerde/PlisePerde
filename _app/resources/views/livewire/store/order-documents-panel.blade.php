@@ -1,15 +1,14 @@
-<div class="flex min-w-0 flex-col gap-title-desc border-t border-border pt-stack" data-order-documents>
-    <h2 class="type-section-title break-words">{{ __('returns.documents.title') }}</h2>
+<div class="min-w-0" data-order-documents>
     @if ($message)
         <x-store.alert variant="danger">{{ $message }}</x-store.alert>
     @endif
-    <div class="flex flex-wrap gap-action">
-        <x-store.button type="button" variant="secondary" class="max-sm:w-full" wire:click="downloadConfirmation">{{ __('returns.documents.confirmation') }}</x-store.button>
+    <ul role="list" class="flex min-w-0 flex-col">
+        @include('partials.order-document-row', ['action' => 'downloadConfirmation', 'label' => __('returns.documents.confirmation')])
         @if ($delivered)
-            <x-store.button type="button" variant="secondary" class="max-sm:w-full" wire:click="downloadWarranty">{{ __('returns.documents.warranty') }}</x-store.button>
+            @include('partials.order-document-row', ['action' => 'downloadWarranty', 'label' => __('returns.documents.warranty')])
         @endif
         @if ($hasReceipt)
-            <x-store.button type="button" variant="secondary" class="max-sm:w-full" wire:click="downloadDeliveryReceipt">{{ __('returns.documents.delivery_receipt') }}</x-store.button>
+            @include('partials.order-document-row', ['action' => 'downloadDeliveryReceipt', 'label' => __('returns.documents.delivery_receipt')])
         @endif
-    </div>
+    </ul>
 </div>

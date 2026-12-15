@@ -211,7 +211,7 @@ final readonly class SettingsFormBuilder
     {
         foreach ($fields as $name => $field) {
             if ($field instanceof Field && $this->locks->isLocked($group.'.'.$name)) {
-                $field->disabled()->dehydrated(false)->hint((string) __('settings_rules.locked_badge'))->hintIcon(Heroicon::LockClosed)->helperText((string) __(match (true) {
+                $field->disabled()->dehydrated(false)->hint((string) __('settings_rules.locked_badge'))->hintIcon(Heroicon::OutlinedLockClosed)->helperText((string) __(match (true) {
                     $name === 'dealer_code_previous_prefixes' => 'settings_rules.locked_system_hint',
                     DeveloperCredit::isCredit($group.'.'.$name) => 'settings_rules.locked_developer_hint',
                     default => 'settings_rules.locked_hint',

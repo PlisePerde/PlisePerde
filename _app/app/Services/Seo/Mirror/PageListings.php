@@ -62,7 +62,7 @@ final class PageListings
                 $text[] = $trans('store.service_regions.delivery', ['days' => $region['days']]);
             }
 
-            $sections[] = $this->section($trans('store.service_regions.status.'.$region['mode'].'.title'), [], $text);
+            $sections[] = $this->section($trans('store.service_regions.status.'.$region['mode'].'.title', ['place' => (string) ($region['place'] ?? '')]), [], $text);
         }
 
         $offering = is_array($view['offering'] ?? null) ? $view['offering'] : null;

@@ -19,7 +19,7 @@
 
         @if ($page['previous'] !== [])
             <section aria-labelledby="previous-versions" class="mt-section flex flex-col gap-title-desc border-t border-border pt-stack">
-                <h2 id="previous-versions" class="type-section-title">{{ __('store.legal.previous_versions') }}</h2>
+                <h2 id="previous-versions" class="type-section-title">{{ __('store.legal.previous_versions', ['title' => $title]) }}</h2>
                 <ul class="type-body flex flex-col gap-list-item">
                     @foreach ($page['previous'] as $previous)
                         <li>{{ __('store.legal.version_line', ['version' => $previous['version_no'], 'date' => $previous['effective_at'] ? app(\App\Services\Localization\ShopClock::class)->displayDate($previous['effective_at']) : '—']) }}</li>

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Media;
 
 use App\Data\Media\ResponsiveImage;
+use App\Models\Media as LibraryMedia;
 use Spatie\MediaLibrary\MediaCollections\Models\Media;
 
 /**
@@ -53,6 +54,9 @@ final class ResponsiveImages
             implode(', ', $candidates),
             $width,
             $height,
+            // The alt text and the title the editor wrote in the library for the page's language; empty while there is none (never borrowed).
+            $media instanceof LibraryMedia ? ($media->localizedText('alt', app()->getLocale()) ?? '') : '',
+            $media instanceof LibraryMedia ? ($media->localizedText('title', app()->getLocale()) ?? '') : '',
         );
     }
 

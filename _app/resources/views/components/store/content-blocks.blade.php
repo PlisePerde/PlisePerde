@@ -1,4 +1,4 @@
-@props(['blocks', 'anchored' => false, 'level' => 1])
+@props(['blocks', 'anchored' => false, 'level' => 1, 'base' => 2])
 
 @php
     // Headings, paragraphs and lists that follow each other share one prose column, so editor text keeps its own rhythm.
@@ -7,6 +7,8 @@
     $anchorIndex = 0;
     // The last heading above a block (level: the heading of the place the blocks sit in): a question list sits one level under it.
     $headingLevel = $level;
+    // base: the tag of a main heading block; a dialog passes 3 so its text stays out of the page's h2 outline (SEO-05c).
+    $base = max(2, min(5, (int) $base));
 
     foreach ($blocks as $block) {
         $textual = in_array($block['type'], ['heading', 'paragraph', 'list'], true);
@@ -27,11 +29,11 @@
                 @foreach ($group['blocks'] as $block)
                     @if ($block['type'] === 'heading')
                         @php($anchor = $anchors[$anchorIndex++] ?? null)
-                        @php($headingLevel = $block['level'] === 3 ? 3 : 2)
+                        @php($headingLevel = $block['level'] === 3 ? $base + 1 : $base)
                         @if ($block['level'] === 3)
-                            <h3 class="type-card-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h3>
+                            <h{{ $headingLevel }} class="type-card-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h{{ $headingLevel }}>
                         @else
-                            <h2 class="type-section-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h2>
+                            <h{{ $headingLevel }} class="type-section-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h{{ $headingLevel }}>
                         @endif
                     @elseif ($block['type'] === 'paragraph')
                         {{ \App\Services\Content\RichText::render($block['text']) }}
@@ -69,8 +71,8 @@
                     @break
                 @case('contact')
                     @isset($block['title'])
-                        <h2 class="type-section-title">{{ $block['title'] }}</h2>
-                        @php($headingLevel = 2)
+                        <h{{ $base }} class="type-section-title">{{ $block['title'] }}</h{{ $base }}>
+                        @php($headingLevel = $base)
                     @endisset
                     <x-store.contact-card :card="$block" />
                     @break

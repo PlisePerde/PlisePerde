@@ -23,13 +23,13 @@
 @endforeach
 
 @if ($description !== null)
-## {!! __('mirror.description') !!}
+## {!! __('product_page.tabs.description_heading', ['name' => $name]) !!}
 
 {!! $description !!}
 
 @endif
 @if ($specifications !== '')
-## {!! __('mirror.specifications') !!}
+## {!! __('product_page.tabs.specs_heading', ['name' => $name]) !!}
 
 {!! $specifications !!}
 

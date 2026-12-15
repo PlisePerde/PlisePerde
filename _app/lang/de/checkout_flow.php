@@ -16,7 +16,7 @@ return [
         'delivery' => 'Lieferung',
         'payment' => 'Zahlung',
         'consent' => 'Hinweise und Zustimmungen',
-        'summary' => 'Übersicht und Gutschein',
+        'summary' => 'Übersicht',
     ],
     'neighbourhood' => 'Ortsteil',
     'directions' => 'Wegbeschreibung (optional)',

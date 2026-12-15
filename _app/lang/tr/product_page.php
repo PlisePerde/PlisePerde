@@ -9,6 +9,8 @@ return [
         'label' => 'Ürün Bilgileri',
         'description' => 'Açıklama',
         'specs' => 'Özellikler',
+        'description_heading' => ':name Hakkında',
+        'specs_heading' => ':name Teknik Özellikleri',
         'reviews' => 'Değerlendirmeler',
         'questions' => 'Sorular',
     ],

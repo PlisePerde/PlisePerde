@@ -30,15 +30,16 @@ final class SanitizingFileAdder extends FileAdder
     public function toMediaCollection(string $collectionName = 'default', string $diskName = ''): Media
     {
         $folder = $this->subject instanceof HasMedia ? app(ReadableFolders::class)->for($this->subject->getMorphClass(), $collectionName) : null;
+        $source = $this->readSource();
+        $isImage = $source !== null && str_starts_with((string) new \finfo(FILEINFO_MIME_TYPE)->buffer($source), self::IMAGE_PREFIX);
 
-        if ($folder !== null) {
-            // Every picture is stored as WebP, so the free name is looked for under the name it will really have.
-            $this->fileName = app(ReadableFolders::class)->freeName($this->subject->getMorphClass(), $collectionName, pathinfo($this->fileName, PATHINFO_FILENAME).'.webp');
+        if ($this->subject instanceof HasMedia) {
+            // Every file shares a readable folder (ICR-37); a picture is stored as WebP, so its free name is looked for under the name it will really have.
+            $name = $isImage ? pathinfo($this->fileName, PATHINFO_FILENAME).'.webp' : $this->fileName;
+            $this->fileName = app(ReadableFolders::class)->freeName($this->subject->getMorphClass(), $collectionName, $name);
         }
 
-        $source = $this->readSource();
-
-        if ($source === null || ! str_starts_with((string) new \finfo(FILEINFO_MIME_TYPE)->buffer($source), self::IMAGE_PREFIX)) {
+        if (! $isImage) {
             return parent::toMediaCollection($collectionName, $diskName);
         }
 

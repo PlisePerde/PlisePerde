@@ -62,7 +62,7 @@
                             @endforeach
                         </ul>
                     @endif
-                    <h2 class="type-section-title min-w-0 break-words" data-product-name>{{ $name }}</h2>
+                    <p class="type-section-title min-w-0 break-words" data-product-name>{{ $name }}</p>
                     @if ($ratingSummary)
                         <p class="type-data min-w-0 md:ms-auto" data-product-rating>
                             <a href="#panel-reviews" data-open-tab="reviews" class="tap flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 md:justify-end"><span class="sr-only">{{ __('product_page.facts.rating_label') }}:</span>
@@ -212,7 +212,7 @@
     <section class="container-page section-space-bottom min-w-0" aria-label="{{ __('product_page.tabs.label') }}">
         <x-store.tabs :tabs="$tabs" :folded="$sectionsFolded">
             @if ($description || $descriptionBlocks !== [])
-                <x-store.tab-panel id="description" :title="__('product_page.tabs.description')">
+                <x-store.tab-panel id="description" :title="__('product_page.tabs.description')" :heading="__('product_page.tabs.description_heading', ['name' => $name])">
                     @if ($descriptionHtml)
                         <x-store.prose>{{ \App\Services\Content\RichText::render($descriptionHtml) }}</x-store.prose>
                     @endif
@@ -222,7 +222,7 @@
                 </x-store.tab-panel>
             @endif
             @if ($specifications !== [])
-                <x-store.tab-panel id="specs" :title="__('store.specs.title')">
+                <x-store.tab-panel id="specs" :title="__('store.specs.title')" :heading="__('product_page.tabs.specs_heading', ['name' => $name])">
                     <x-store.spec-table :rows="$specifications" :tabular="[__('store.specs.width'), __('store.specs.height')]" />
                     <x-store.fabric-table :columns="$fabricTable['columns']" :rows="$fabricTable['rows']" class="pt-stack" />
                 </x-store.tab-panel>

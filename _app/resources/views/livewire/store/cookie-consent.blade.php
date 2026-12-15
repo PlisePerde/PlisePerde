@@ -27,7 +27,7 @@
     <section wire:ignore data-consent-preferences @unless ($inline) hidden @endunless role="dialog" aria-modal="true" aria-labelledby="cookie-preferences-title{{ $suffix }}" @class(['cookie-dialog' => ! $inline, 'break-words hyphens-auto'])>
         <div @class(['cookie-dialog-panel corner-card' => ! $inline, 'min-w-0'])>
             <div @class(['flex min-w-0 items-center justify-between gap-action', 'cookie-dialog-head' => ! $inline])>
-                <h2 id="cookie-preferences-title{{ $suffix }}" tabindex="-1" @class(['type-section-title min-w-0', 'sr-only' => $inline])>{{ __('store.cookies.preferences') }}</h2>
+                <p id="cookie-preferences-title{{ $suffix }}" tabindex="-1" @class(['type-section-title min-w-0', 'sr-only' => $inline])>{{ __('store.cookies.preferences') }}</p>
                 @unless ($inline)
                     <x-store.icon-button icon="x-mark" label="{{ __('store.close') }}" data-close-cookie-preferences />
                 @endunless

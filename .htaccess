@@ -50,4 +50,18 @@ Options -Indexes
     <If "%{REQUEST_URI} =~ m#^/storage/(pwa/icons|branding)/#">
         Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
     </If>
+
+    # Files the web server sends by itself never reach the application, so they get the application's security
+    # headers here (HST-12a). Values equal config/security.php (hsts_max_age_seconds, referrer_policy); "set"
+    # replaces rather than doubles; StaticFileSecurityHeadersTest keeps the two in step.
+    <FilesMatch "\.(avif|css|gif|ico|jpe?g|js|pdf|png|svg|webp|woff2?)$">
+        Header set X-Content-Type-Options "nosniff"
+        Header set Referrer-Policy "strict-origin-when-cross-origin"
+        Header set Strict-Transport-Security "max-age=31536000"
+    </FilesMatch>
+
+    # An SVG opened on its own address runs no script and loads nothing (HST-12a).
+    <FilesMatch "\.svg$">
+        Header set Content-Security-Policy "default-src 'none'; img-src data:; style-src 'unsafe-inline'; sandbox"
+    </FilesMatch>
 </IfModule>

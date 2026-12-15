@@ -9,7 +9,7 @@
 {{-- The shop's Google rating (13.12.2026): the score and the number of reviews come from the contact settings, the link goes to the business profile. It is written on the page only; structured data never carries it (Google ignores a shop's own reviews there). --}}
 @if ($shown)
     <x-store.link :href="$url" :mark="false" {{ $attributes->class('tap group flex min-w-0 max-w-full items-center gap-stack border border-text-inverse/20 bg-surface-inverse-sunken p-card-compact hover:border-action-primary focus-visible:border-action-primary') }} data-google-rating>
-        <span class="flex size-12 shrink-0 items-center justify-center rounded-full bg-surface"><img src="{{ asset('images/google-g.svg') }}" alt="" width="24" height="24" class="size-6" loading="lazy" decoding="async"></span>
+        <span class="flex size-12 shrink-0 items-center justify-center rounded-full bg-surface"><x-store.google-mark /></span>
         <span class="flex min-w-0 flex-1 flex-col gap-1">
             <span class="flex flex-wrap items-center gap-x-2">
                 <span class="type-section-title tabular-nums">{{ \App\Services\Reviews\RatingAverage::display($rating, app()->getLocale()) }}<span class="sr-only"> / 5</span></span>

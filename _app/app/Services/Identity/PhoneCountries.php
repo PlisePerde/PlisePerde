@@ -48,6 +48,18 @@ final readonly class PhoneCountries
     }
 
     /**
+     * The flag of a region as the two regional indicator letters every phone and Mac draws as a flag; no picture is loaded.
+     */
+    public function flag(string $region): string
+    {
+        $letters = str_split(strtoupper($region));
+
+        return count($letters) === 2 && ctype_alpha($region)
+            ? implode('', array_map(static fn (string $letter): string => mb_chr(0x1F1E6 + ord($letter) - ord('A')), $letters))
+            : '';
+    }
+
+    /**
      * The country of a stored E.164 number, else the site's default phone country.
      */
     public function of(?string $e164): string

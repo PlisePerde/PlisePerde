@@ -12,9 +12,9 @@
                     <ul @class(['grid h-full grid-cols-1 gap-(--spacing-grid-gap)', 'lg:grid-cols-5' => $pair]) aria-label="{{ __('store.home.finder_results') }}">
                         @foreach ($need['picks'] as $index => $pick)
                             <li @class(['min-w-0', 'lg:col-span-3' => $pair && $index === 0, 'lg:col-span-2' => $pair && $index > 0])>
-                                <x-store.link :href="$pick['url']" data-finder-pick="{{ $loop->parent->iteration }}-{{ $loop->iteration }}" :aria-label="__('store.home.finder_view', ['name' => $pick['name']])" class="{{ \Illuminate\Support\Arr::toCssClasses(['tap group relative isolate flex h-full min-w-0 flex-col justify-end overflow-hidden bg-surface-inverse lg:min-h-96', 'min-h-112' => $index === 0, 'min-h-80' => $index > 0]) }}">
+                                <x-store.link :href="$pick['path']" :prefetch="$pick['url'] === $pick['path']" :data-filtered-href="$pick['url'] === $pick['path'] ? null : $pick['url']" data-finder-pick="{{ $loop->parent->iteration }}-{{ $loop->iteration }}" :aria-label="__('store.home.finder_view', ['name' => $pick['name']])" class="{{ \Illuminate\Support\Arr::toCssClasses(['tap group relative isolate flex h-full min-w-0 flex-col justify-end overflow-hidden bg-surface-inverse lg:min-h-96', 'min-h-112' => $index === 0, 'min-h-80' => $index > 0]) }}">
                                     @if ($pick['picture'] !== null)
-                                        <x-store.responsive-image :image="$pick['picture']" alt="" sizes="(min-width: 1024px) 40vw, 100vw" loading="lazy" class="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105" />
+                                        <x-store.responsive-image :image="$pick['picture']" :alt="$pick['picture']->alt" aria-hidden="true" sizes="(min-width: 1024px) 40vw, 100vw" loading="lazy" class="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-700 motion-safe:group-hover:scale-105" />
                                     @else
                                         <span aria-hidden="true" class="absolute inset-0 grid place-items-center text-text-inverse/15"><x-store.icon :name="$need['icon']" size="xl" class="size-24" /></span>
                                     @endif

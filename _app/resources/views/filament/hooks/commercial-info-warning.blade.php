@@ -10,7 +10,7 @@
 @if ($problems !== [])
     <x-filament::callout
         color="danger"
-        icon="heroicon-m-exclamation-triangle"
+        icon="heroicon-o-exclamation-triangle"
         :heading="__('admin.commercial_info.warning_title')"
         :description="__('admin.commercial_info.warning_body', ['fields' => implode(', ', $fields)])"
     >
@@ -26,7 +26,7 @@
 @if ($closed !== [])
     <x-filament::callout
         color="warning"
-        icon="heroicon-m-document-text"
+        icon="heroicon-o-document-text"
         :heading="__('admin.commercial_info.legal_closed_title')"
         :description="$closedBody"
     >

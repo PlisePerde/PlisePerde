@@ -1,11 +1,18 @@
 @props(['number', 'email' => null, 'nextSteps' => [], 'deliveryEstimate' => null, 'documents' => []])
 
-{{-- The blocks of the "order received" screen as one presentational unit: the order number, the confirmation e-mail note, what the buyer has to do now (the action slot: state, transfer or card payment), what happens next, the delivery estimate (a delivery-estimate component or text) and links to the documents. --}}
+{{-- The blocks of the "order received" screen as one presentational unit: the order number (copied with one tap, a step under the page title), the confirmation e-mail note, what the buyer has to do now (the action slot: state, transfer or card payment), what happens next, the delivery estimate (a delivery-estimate component or text) and links to the documents. --}}
 <div {{ $attributes->class('flex min-w-0 flex-col gap-group') }} data-order-confirmation>
-    <div class="flex min-w-0 flex-col gap-title-desc-tight">
+    <div class="flex min-w-0 flex-col gap-title-desc-tight border-b border-border pb-stack" data-order-identity>
         <p class="type-eyebrow">{{ __('shopping.order_confirmation.number') }}</p>
-        <p class="type-section-title break-words wrap-anywhere" data-order-number><bdi dir="ltr">{{ $number }}</bdi></p>
-        <p class="type-body break-words wrap-anywhere" data-confirmation-email>{{ $email === null ? __('shopping.order_confirmation.email_pending') : __('shopping.order_confirmation.email_sent', ['email' => $email]) }}</p>
+        <div class="flex min-w-0 flex-wrap items-center gap-x-action" x-data="copyText(@js($number))">
+            <p class="type-section-title min-w-0 tabular-nums wrap-anywhere" data-order-number><bdi dir="ltr">{{ $number }}</bdi></p>
+            <x-store.button variant="ghost" size="sm" class="shrink-0 gap-1.5" x-on:click="copy()" data-number-copy>
+                <x-store.icon name="document-duplicate" size="sm" x-show="! copied" />
+                <x-store.icon name="check" size="sm" x-show="copied" x-cloak />
+                <span x-text="copied ? {{ \Illuminate\Support\Js::from(__('order_page.transfer.copied')) }} : {{ \Illuminate\Support\Js::from(__('order_page.transfer.copy')) }}">{{ __('order_page.transfer.copy') }}</span><span class="sr-only">: {{ __('shopping.order_confirmation.number') }}</span>
+            </x-store.button>
+        </div>
+        <p class="type-body break-words wrap-anywhere text-text-muted" data-confirmation-email>{{ $email === null ? __('shopping.order_confirmation.email_pending') : __('shopping.order_confirmation.email_sent', ['email' => $email]) }}</p>
     </div>
     @isset($action)
         <div class="flex min-w-0 flex-col gap-stack" data-confirmation-action>{{ $action }}</div>

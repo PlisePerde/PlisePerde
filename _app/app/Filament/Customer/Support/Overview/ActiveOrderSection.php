@@ -55,8 +55,8 @@ final readonly class ActiveOrderSection
     {
         return Group::make([
             Icon::make(match ($step['state']) {
-                'done' => Heroicon::CheckCircle,
-                'current' => Heroicon::Truck,
+                'done' => Heroicon::OutlinedCheckCircle,
+                'current' => Heroicon::OutlinedTruck,
                 default => Heroicon::OutlinedClock,
             })->color(match ($step['state']) {
                 'done' => 'success',

@@ -38,7 +38,7 @@
                 <div class="min-h-0 flex-1 bg-surface-muted" x-bind:data-zoomed="zoomAttribute" data-lightbox-stage>
                     @foreach ($images as $i => $image)
                         <figure class="m-0 size-full" x-show="shown({{ $i }})">
-                            <img src="{{ $image['url'] }}" @if (($image['srcset'] ?? '') !== '') srcset="{{ $image['srcset'] }}" sizes="96vw" @endif alt="{{ $image['alt'] ?? '' }}" width="{{ $image['width'] ?? 1200 }}" height="{{ $image['height'] ?? 800 }}" loading="lazy" decoding="async">
+                            <img src="{{ $image['url'] }}" @if (($image['srcset'] ?? '') !== '') srcset="{{ $image['srcset'] }}" sizes="96vw" @endif alt="{{ $image['alt'] ?? '' }}" @if (filled($image['alt'] ?? '')) title="{{ $image['alt'] ?? '' }}" @endif width="{{ $image['width'] ?? 1200 }}" height="{{ $image['height'] ?? 800 }}" loading="lazy" decoding="async">
                         </figure>
                     @endforeach
                 </div>

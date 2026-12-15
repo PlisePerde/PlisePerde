@@ -7,7 +7,7 @@
 
     <section class="container-page section-space min-w-0" aria-labelledby="legal-group-heading" data-legal-group>
         <div class="flex min-w-0 flex-col gap-group">
-            <x-store.title-block :title="__('store.legal.group_heading')" :level="2" id="legal-group-heading" />
+            <x-store.title-block :title="__('store.legal.group_headings.'.$code)" :level="2" id="legal-group-heading" />
             <x-store.grid>
                 @foreach ($cards as $card)
                     <li class="flex min-w-0 *:flex-1"><x-store.service-card :title="$card['label']" :summary="$card['description']" :href="$card['url']" :link-label="__('store.legal.group_open')" /></li>

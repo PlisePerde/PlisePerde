@@ -24,7 +24,7 @@
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Hangisinden Başlamalısınız?"
+                    "text": "Hangi Katalogla Başlamalı?"
                 },
                 {
                     "type": "list",
@@ -99,7 +99,7 @@
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Which One Should You Start With?"
+                    "text": "Which Catalog Should You Start With?"
                 },
                 {
                     "type": "list",
@@ -174,7 +174,7 @@
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Womit sollten Sie beginnen?"
+                    "text": "Mit welchem Katalog beginnen?"
                 },
                 {
                     "type": "list",
@@ -249,7 +249,7 @@
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Waarmee kunt u het best beginnen?"
+                    "text": "Met welke catalogus begint u het best?"
                 },
                 {
                     "type": "list",
@@ -324,7 +324,7 @@
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Par lequel commencer ?"
+                    "text": "Par quel catalogue commencer ?"
                 },
                 {
                     "type": "list",

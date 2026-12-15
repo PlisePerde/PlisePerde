@@ -11,7 +11,8 @@ use Illuminate\Support\Facades\DB;
 
 /**
  * The steps of the order-timeline component for one order: the stages that really happened (from the status history), the one the
- * order is in now and the stages still ahead. A stage the order skipped is not listed; a cancelled order ends in a failed step.
+ * order is in now and the stages still ahead. A stage the order skipped is not listed; a cancelled order ends in a failed step,
+ * and a payment that arrived is named so instead of "awaiting payment".
  */
 final readonly class OrderTimelineSteps
 {
@@ -57,7 +58,7 @@ final readonly class OrderTimelineSteps
             }
 
             if ($state !== null) {
-                $steps[] = ['label' => (string) __('order_statuses.'.$stage->value), 'state' => $state, 'at' => $reached[$stage->value] ?? null];
+                $steps[] = ['label' => $this->label($stage, $state), 'state' => $state, 'at' => $reached[$stage->value] ?? null];
             }
         }
 
@@ -66,6 +67,16 @@ final readonly class OrderTimelineSteps
         }
 
         return $steps;
+    }
+
+    /**
+     * The name of a stage; the waiting for the payment, once over, reads as the payment that arrived.
+     */
+    private function label(OrderStatus $stage, string $state): string
+    {
+        return $stage === OrderStatus::PendingPayment && $state === 'complete'
+            ? (string) __('order_page.payment_state.received')
+            : (string) __('order_statuses.'.$stage->value);
     }
 
     /**

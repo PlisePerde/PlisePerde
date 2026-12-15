@@ -7,9 +7,9 @@ use App\Models\Option;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
+use App\Services\Media\NamedFolderPathGenerator;
 use App\Services\Media\OptionPathGenerator;
 use App\Services\Media\ReadableFolderPathGenerator;
-use App\Services\Media\UuidPathGenerator;
 use Spatie\ImageOptimizer\Optimizers\Avifenc;
 use Spatie\ImageOptimizer\Optimizers\Cwebp;
 use Spatie\ImageOptimizer\Optimizers\Gifsicle;
@@ -130,7 +130,7 @@ return [
     /*
      * The class that contains the strategy for determining a media file's path.
      */
-    'path_generator' => UuidPathGenerator::class,
+    'path_generator' => NamedFolderPathGenerator::class,
 
     /*
      * The class that contains the strategy for determining how to remove files.

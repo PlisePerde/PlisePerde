@@ -9,6 +9,8 @@ return [
         'label' => 'Productinformatie',
         'description' => 'Beschrijving',
         'specs' => 'Kenmerken',
+        'description_heading' => ':name in het kort',
+        'specs_heading' => 'Technische gegevens: :name',
         'reviews' => 'Beoordelingen',
         'questions' => 'Vragen',
     ],

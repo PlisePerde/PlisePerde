@@ -15,6 +15,22 @@
 {!! __('mirror_rich.about_text', ['brand' => $brand]) !!}@if ($serviceArea !== null) {!! $serviceArea !!}@endif
 
 
+@foreach ($slides as $slide)
+## {!! $slide['title'] !!}
+
+@if ($slide['eyebrow'] !== null)
+{!! $slide['eyebrow'] !!}
+
+@endif
+@if ($slide['text'] !== null)
+{!! $slide['text'] !!}
+
+@endif
+@foreach ($slide['buttons'] as $button)
+- [{!! $button['label'] !!}]({!! $button['url'] !!})
+@endforeach
+
+@endforeach
 @if ($campaign !== null)
 ## {!! $campaign['title'] !!}
 

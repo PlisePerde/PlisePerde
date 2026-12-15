@@ -18,6 +18,8 @@ return [
         'number' => 'Sendungsnummer: :number',
         'track' => 'Sendung verfolgen',
         'empty' => 'Noch keine Tracking-Informationen.',
+        'progress' => 'Schritt :current von :total',
+        'all' => 'Alle Schritte',
     ],
     'size_guide' => [
         'open' => 'Maßanleitung',

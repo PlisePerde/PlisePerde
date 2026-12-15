@@ -16,7 +16,7 @@ return [
         'delivery' => 'Delivery',
         'payment' => 'Payment',
         'consent' => 'Notes and consent',
-        'summary' => 'Summary and coupon',
+        'summary' => 'Summary',
     ],
     'neighbourhood' => 'Neighborhood',
     'directions' => 'Directions (optional)',

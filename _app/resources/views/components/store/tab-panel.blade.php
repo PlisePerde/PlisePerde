@@ -1,5 +1,6 @@
 @aware(['folded' => false])
-@props(['id', 'title' => null])
+@props(['id', 'title' => null, 'heading' => null])
+{{-- heading: the panel's own h2 when it should say more than the short tab label, e.g. the product name, so pages do not share one h2 (SEO-05c). --}}
 
 @if ($folded)
     <details id="panel-{{ $id }}" class="group/panel border-b border-border" @if ($id === 'description') open @endif {{ $attributes }}>
@@ -10,7 +11,7 @@
 
 <section role="tabpanel" id="panel-{{ $id }}" aria-labelledby="tab-{{ $id }}" tabindex="0" x-bind:hidden="active !== '{{ $id }}'" {{ $attributes }}>
     @if ($title !== null)
-        <h2 class="type-section-title break-words pb-stack group-data-[tabs-ready]/tabs:sr-only">{{ $title }}</h2>
+        <h2 class="type-section-title break-words pb-stack group-data-[tabs-ready]/tabs:sr-only">{{ $heading ?? $title }}</h2>
     @endif
     {{ $slot }}
 </section>

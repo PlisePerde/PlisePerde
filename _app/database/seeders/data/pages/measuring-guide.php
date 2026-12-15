@@ -17,7 +17,7 @@ return [
             'summary' => 'Ölçüye özel perde için pencerenizi adım adım nasıl ölçeceğinizi, cam içi ve cam dışı montaj farkını ve sık yapılan hataları öğrenin.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Perdeniz ölçünüze göre üretildiği için doğru ölçü en önemli adımdır. Bu rehber genel uygulamayı anlatır; ürüne özgü ölçü sınırları ve notlar ürün sayfasında yer alır.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Başlamadan Önce'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Ölçü Almadan Önce'],
                 ['type' => 'list', 'ordered' => false, 'items' => [
                     'Kumaş mezura yerine metal şerit metre kullanın.',
                     'Ölçüleri milimetre ya da santimetre cinsinden, ondalığı atlamadan yazın.',
@@ -56,7 +56,7 @@ return [
             'summary' => 'Learn how to measure your window step by step for a made-to-measure blind, the difference between inside and outside mounts and common mistakes.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Because your blind is made to your size, an accurate measurement is the most important step. This guide describes general practice; size limits and notes specific to a product are on its product page.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Before You Start'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Before You Measure'],
                 ['type' => 'list', 'ordered' => false, 'items' => [
                     'Use a metal tape measure rather than a cloth one.',
                     'Write down measurements in millimetres or centimetres, keeping every decimal.',
@@ -95,7 +95,7 @@ return [
             'summary' => 'So messen Sie Ihr Fenster Schritt für Schritt für ein Maßplissee aus, den Unterschied zwischen Glasleisten- und Wandmontage und häufige Fehler.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Da Ihr Plissee nach Maß gefertigt wird, ist ein genaues Aufmaß der wichtigste Schritt. Diese Anleitung beschreibt die allgemeine Vorgehensweise; produktspezifische Maßgrenzen und Hinweise stehen auf der Produktseite.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Bevor Sie beginnen'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Bevor Sie messen'],
                 ['type' => 'list', 'ordered' => false, 'items' => [
                     'Verwenden Sie ein Metallmaßband statt eines Schneidermaßbands.',
                     'Notieren Sie die Maße in Millimetern oder Zentimetern und lassen Sie keine Nachkommastelle weg.',
@@ -134,7 +134,7 @@ return [
             'summary' => 'Apprenez à mesurer votre fenêtre pas à pas pour un store sur mesure, la différence entre pose en tableau et en applique, et les erreurs courantes.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Votre store étant fabriqué à vos dimensions, une prise de mesures précise est l\'étape la plus importante. Ce guide décrit la pratique générale ; les limites de dimensions et les remarques propres à un produit figurent sur sa fiche.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Avant de commencer'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Avant de prendre les mesures'],
                 ['type' => 'list', 'ordered' => false, 'items' => [
                     'Utilisez un mètre ruban en métal plutôt qu\'un mètre de couturière.',
                     'Notez les mesures en millimètres ou en centimètres, sans omettre les décimales.',
@@ -173,7 +173,7 @@ return [
             'summary' => 'Lees stap voor stap hoe u uw raam opmeet voor een maatgemaakt plissé, wat het verschil is tussen montage in en op het kozijn en veelgemaakte fouten.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Omdat uw plissé op maat wordt gemaakt, is nauwkeurig meten de belangrijkste stap. Deze gids beschrijft de algemene werkwijze; productspecifieke maatgrenzen en opmerkingen staan op de productpagina.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Voordat u begint'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Voordat u gaat meten'],
                 ['type' => 'list', 'ordered' => false, 'items' => [
                     'Gebruik een metalen rolmaat in plaats van een lintmeter.',
                     'Noteer de maten in millimeters of centimeters en laat geen decimalen weg.',

@@ -126,9 +126,9 @@ return [
     ],
     'documents' => [
         'title' => 'Documents',
-        'confirmation' => 'Télécharger la confirmation de commande',
-        'warranty' => 'Télécharger le certificat de garantie',
-        'delivery_receipt' => 'Télécharger le procès-verbal de livraison',
+        'confirmation' => 'Confirmation de commande',
+        'warranty' => 'Certificat de garantie',
+        'delivery_receipt' => 'Procès-verbal de livraison',
         'unavailable' => 'Ce document n’est pas encore disponible.',
     ],
     'paid_work' => [

@@ -15,7 +15,7 @@
     {{-- Below lg the sidebar is a bottom sheet with the dialog contract (LST-16, LST-17): the title and the actions stand still and the filters scroll between them, except on a very short screen. From lg it is a plain form. --}}
     <form wire:submit.prevent aria-label="{{ __('store.filters.title') }}" class="flex w-full min-w-0 shrink-0 basis-64 flex-col gap-form-section max-lg:hidden lg:w-64 lg:max-w-64" x-bind:class="{ 'max-lg:hidden': ! filters, 'max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-(--z-sheet) max-lg:max-h-(--sheet-max-height) max-lg:gap-0 max-lg:overscroll-contain max-lg:border-t max-lg:border-border max-lg:bg-surface max-lg:shadow-overlay short:max-lg:overflow-y-auto': filters }" x-bind:role="filters ? 'dialog' : null" x-bind:aria-modal="filters ? 'true' : null" x-bind:aria-labelledby="filters ? 'filter-panel-title' : null" x-trap.noscroll.inert="filters" data-filter-panel>
         <div class="flex shrink-0 items-center justify-between gap-action border-b border-border px-card py-2 lg:hidden">
-            <h2 id="filter-panel-title" x-ref="filterTitle" tabindex="-1" class="type-card-title min-w-0 break-words">{{ __('store.filters.title') }}</h2>
+            <p id="filter-panel-title" x-ref="filterTitle" tabindex="-1" class="type-card-title min-w-0 break-words">{{ __('store.filters.title') }}</p>
             <x-store.icon-button icon="x-mark" :label="__('store.close')" x-on:click="closeFilters()" />
         </div>
 

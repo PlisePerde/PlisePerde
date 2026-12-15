@@ -27,13 +27,12 @@
     ], static fn (?string $value): bool => $value !== null && trim($value) !== '');
 @endphp
 
-<footer {{ $attributes->merge(['aria-labelledby' => 'footer-heading'])->class('footer-deferred') }}>
-    <h2 id="footer-heading" class="sr-only">{{ __('store.footer_heading') }}</h2>
+<footer {{ $attributes->class('footer-deferred') }}>
     <div class="on-inverse bg-surface-inverse">
         <div class="container-wide grid gap-x-4 gap-y-6 py-section md:gap-x-6 footer-body">
             <div class="flex min-w-0 flex-col gap-stack" data-footer-brand>
                 @if (($footerLogo = app(\App\Services\Seo\StoreHead::class)->brandFileUrl($general->footer_logo)) !== null)
-                    <p><x-store.link :href="$homePath" :mark="false" class="tap inline-flex max-w-full" :aria-label="$brand"><img src="{{ $footerLogo }}" alt="{{ $brand }}" width="2190" height="500" class="h-auto w-full max-w-63 object-contain" loading="lazy" decoding="async"></x-store.link></p>
+                    <p><x-store.link :href="$homePath" :mark="false" class="tap inline-flex max-w-full" :aria-label="$brand"><img src="{{ $footerLogo }}" alt="{{ $brand }}" @if (filled($brand)) title="{{ $brand }}" @endif width="2190" height="500" class="h-auto w-full max-w-63 object-contain" loading="lazy" decoding="async"></x-store.link></p>
                 @else
                     <p class="type-section-title break-words"><x-store.link :href="$homePath" :mark="false" class="tap inline-flex max-w-full" :aria-label="$brand"><x-store.brand-mark class="brightness-0 invert" /></x-store.link></p>
                 @endif
@@ -88,31 +87,31 @@
                         <p class="sr-only">{{ __('store.footer_app_title') }}</p>
                         <ul role="list" class="grid min-w-0 grid-cols-2 place-items-center gap-3">
                             @if ($appStoreUrl !== '')
-                                <li class="flex w-full justify-center"><x-store.link :href="$appStoreUrl" :mark="false" class="tap flex aspect-151/40 w-full items-center justify-center" data-app-store><img src="{{ asset('images/store-badges/app-store-'.(in_array($locale, ['tr', 'en', 'de', 'fr', 'nl'], true) ? $locale : 'en').'.svg') }}" alt="{{ __('store.footer_app_store') }}" width="151" height="40" class="size-full object-contain" loading="lazy" decoding="async"></x-store.link></li>
+                                <li class="flex w-full justify-center"><x-store.link :href="$appStoreUrl" :mark="false" class="tap flex aspect-151/40 w-full items-center justify-center" data-app-store><img src="{{ asset('images/store-badges/app-store-'.(in_array($locale, ['tr', 'en', 'de', 'fr', 'nl'], true) ? $locale : 'en').'.svg') }}" alt="{{ __('store.footer_app_store') }}" @if (filled(__('store.footer_app_store'))) title="{{ __('store.footer_app_store') }}" @endif width="151" height="40" class="size-full object-contain" loading="lazy" decoding="async"></x-store.link></li>
                             @endif
                             @if ($googlePlayUrl !== '')
-                                <li class="flex w-full justify-center"><x-store.link :href="$googlePlayUrl" :mark="false" class="tap flex aspect-151/40 w-full items-center justify-center" data-google-play><img src="{{ asset('images/store-badges/google-play-'.(in_array($locale, ['tr', 'en', 'de', 'fr', 'nl'], true) ? $locale : 'en').'.png') }}" alt="{{ __('store.footer_google_play') }}" width="135" height="40" class="size-full object-contain" loading="lazy" decoding="async"></x-store.link></li>
+                                <li class="flex w-full justify-center"><x-store.link :href="$googlePlayUrl" :mark="false" class="tap flex aspect-151/40 w-full items-center justify-center" data-google-play><img src="{{ asset('images/store-badges/google-play-'.(in_array($locale, ['tr', 'en', 'de', 'fr', 'nl'], true) ? $locale : 'en').'.png') }}" alt="{{ __('store.footer_google_play') }}" @if (filled(__('store.footer_google_play'))) title="{{ __('store.footer_google_play') }}" @endif width="135" height="40" class="size-full object-contain" loading="lazy" decoding="async"></x-store.link></li>
                             @endif
                         </ul>
                     </div>
                 @endif
             </div>
             @if ($columns !== [] || $contactChannels !== [])
-                <nav aria-labelledby="footer-heading" class="grid min-w-0 content-start gap-x-4 gap-y-6 md:gap-x-6 lg:grid-cols-6" data-footer-links>
+                <nav aria-label="{{ __('store.footer_heading') }}" class="grid min-w-0 content-start gap-x-4 gap-y-6 md:gap-x-6 lg:grid-cols-6" data-footer-links>
                     @foreach ($columns as $column)
                         @if ($column['spacer'] ?? false)
                             <div class="hidden lg:block" aria-hidden="true"></div>
                             @continue
                         @endif
                         <div class="flex min-w-0 flex-col gap-title-desc" data-footer-group x-data="footerGroup">
-                            <h3 class="type-card-title flex min-h-11 items-center justify-between gap-2 break-words">
+                            <p class="type-card-title flex min-h-11 items-center justify-between gap-2 break-words">
                                 @if (($column['url'] ?? null) !== null)
                                     <x-store.link :href="$column['url']" class="">{{ $column['title'] }}</x-store.link>
                                 @else
                                     {{ $column['title'] }}
                                 @endif
                                 <button type="button" hidden x-bind:hidden="false" class="tap inline-flex w-11 shrink-0 items-center justify-center lg:hidden" aria-controls="footer-group-{{ $loop->index }}" aria-expanded="false" x-bind:aria-expanded="open" x-on:click="open = ! open" aria-label="{{ __('store.footer_group_toggle', ['name' => $column['title']]) }}" data-footer-group-toggle><x-store.icon name="chevron-down" size="sm" x-bind:class="open && 'rotate-180'" /></button>
-                            </h3>
+                            </p>
                             <ul role="list" id="footer-group-{{ $loop->index }}" class="flex flex-col" x-bind:class="open ? '' : 'max-lg:hidden'">
                                 @foreach ($column['links'] as $link)
                                     <li><x-store.link :href="$link['url']" :target="($link['new_tab'] ?? false) ? '_blank' : null" :rel="($link['external'] ?? false) ? 'noopener' : null" class="footer-link footer-link-arrow hover:text-text-inverse focus-visible:text-text-inverse tap min-h-0 pointer-coarse:min-h-11 py-1.25 inline-flex max-w-full min-w-11 items-center type-caption wrap-anywhere">{{ $link['label'] }}</x-store.link></li>
@@ -122,7 +121,7 @@
                     @endforeach
                     @if ($contactChannels !== [])
                         <div class="flex min-w-0 flex-col gap-title-desc lg:col-start-6 lg:row-start-2" data-footer-contact>
-                            <h3 class="type-card-title flex min-h-11 items-center break-words">{{ __('store.footer_contact.title') }}</h3>
+                            <p class="type-card-title flex min-h-11 items-center break-words">{{ __('store.footer_contact.title') }}</p>
                             <address class="not-italic">
                                 <ul role="list" class="flex flex-col">
                                     @foreach ($contactChannels as $channel)
@@ -170,13 +169,13 @@
         @if ($regionStrip !== null)
             <div class="border-t border-text-inverse/20">
                 <div class="container-wide flex min-w-0 flex-col gap-title-desc py-stack" data-footer-regions>
-                    <h3 class="type-card-title flex min-h-11 items-center break-words">
+                    <p class="type-card-title flex min-h-11 items-center break-words">
                         @if ($regionStrip['url'] !== null)
                             <x-store.link :href="$regionStrip['url']" class="">{{ $regionStrip['title'] }}</x-store.link>
                         @else
                             {{ $regionStrip['title'] }}
                         @endif
-                    </h3>
+                    </p>
                     <ul role="list" class="flex min-w-0 flex-wrap gap-x-6">
                         @foreach ($regionStrip['links'] as $link)
                             <li><x-store.link :href="$link['url']" class="footer-link footer-link-arrow hover:text-text-inverse focus-visible:text-text-inverse tap min-h-0 pointer-coarse:min-h-11 py-1.25 inline-flex max-w-full items-center type-caption wrap-anywhere">{{ $link['label'] }}</x-store.link></li>
@@ -205,7 +204,7 @@
                         <x-store.tooltip id="footer-owner-hint" :text="__('store.footer_owner')">
                             <x-store.link :href="$owner['url']" :mark="$owner['logo'] === null" class="tap inline-flex items-center type-caption" aria-describedby="footer-owner-hint">
                                 @if ($owner['logo'] !== null)
-                                    <img src="{{ $owner['logo'] }}" alt="{{ $owner['name'] }}" width="200" height="40" class="h-6.5 w-auto max-w-full object-contain" loading="lazy" decoding="async">
+                                    <img src="{{ $owner['logo'] }}" alt="{{ $owner['name'] }}" @if (filled($owner['name'])) title="{{ $owner['name'] }}" @endif width="200" height="40" class="h-6.5 w-auto max-w-full object-contain" loading="lazy" decoding="async">
                                 @else
                                     {{ $owner['name'] }}
                                 @endif

@@ -26,7 +26,7 @@ return [
             'summary' => 'Step by step fitting for each mounting type.',
             'blocks' => [
                 '<p>A pleated blind can be fitted with screws, with adhesive or in a frame that sits on the window sash. If instructions came with your product, follow them first; this page describes the general method.</p>',
-                '## Before You Start',
+                '## Preparing for Installation',
                 "<ul>\n<li>Open the package carefully and do not cut the cords while removing the tape.</li>\n<li>Compare the parts and the size of the blind with your order.</li>\n<li>Make sure the mounting surface is clean, dry and sound.</li>\n<li>Check that window handles and hinges will not get in the way.</li>\n</ul>",
                 '## Tools You Need',
                 "<ul>\n<li>Steel tape measure and pencil</li>\n<li>For screw fitting: a drill or electric screwdriver and a screwdriver</li>\n<li>For adhesive fitting: an alcohol-based cleaner and a clean cloth</li>\n</ul>",
@@ -60,7 +60,7 @@ return [
             'summary' => 'La pose pas à pas selon le type de fixation.',
             'blocks' => [
                 '<p>Un store plissé se pose par vis, par adhésif ou dans un cadre placé sur l’ouvrant. Si une notice accompagne votre produit, suivez-la en priorité ; cette page décrit la méthode générale.</p>',
-                '## Avant de commencer',
+                '## Préparer la pose',
                 "<ul>\n<li>Ouvrez le colis avec soin sans couper les cordons en retirant les adhésifs.</li>\n<li>Comparez les pièces et les dimensions avec votre commande.</li>\n<li>La surface de pose doit être propre, sèche et solide.</li>\n<li>Vérifiez que poignée et paumelles ne gênent pas le store.</li>\n</ul>",
                 '## Outils nécessaires',
                 "<ul>\n<li>Mètre à ruban métallique et crayon</li>\n<li>Pose vissée : perceuse ou visseuse et tournevis</li>\n<li>Pose adhésive : nettoyant à base d’alcool et chiffon propre</li>\n</ul>",
@@ -77,7 +77,7 @@ return [
             'summary' => 'Stap voor stap per montagetype.',
             'blocks' => [
                 '<p>Een plisségordijn kan geschroefd, geplakt of in een kader op het draaiende raam worden gemonteerd. Zit er een handleiding bij uw product, volg die dan eerst; deze pagina beschrijft de algemene werkwijze.</p>',
-                '## Vóór u begint',
+                '## Voorbereiding op de montage',
                 "<ul>\n<li>Open het pakket voorzichtig en snijd bij het verwijderen van tape geen koorden door.</li>\n<li>Vergelijk de onderdelen en de maat met uw bestelling.</li>\n<li>Het montagevlak moet schoon, droog en stevig zijn.</li>\n<li>Controleer of raamgreep en scharnieren niet in de weg zitten.</li>\n</ul>",
                 '## Benodigd gereedschap',
                 "<ul>\n<li>Stalen rolmaat en potlood</li>\n<li>Geschroefde montage: boor- of schroefmachine en schroevendraaier</li>\n<li>Plakmontage: reiniger op alcoholbasis en een schone doek</li>\n</ul>",

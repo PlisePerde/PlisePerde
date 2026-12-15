@@ -125,7 +125,7 @@ final readonly class OpeningHoursField implements StructuredField
                         TableColumn::make((string) __('settings_form.hours.close'))->hiddenHeaderLabel()->width(self::TIME_COLUMN_WIDTH),
                     ])
                     ->compact()->reorderable(false)->defaultItems(0)
-                    ->addAction(static fn (Action $action): Action => $action->icon(Heroicon::Plus)->iconButton()->label(__('settings_form.hours.add_range'))->tooltip((string) __('settings_form.hours.add_range')))
+                    ->addAction(static fn (Action $action): Action => $action->icon(Heroicon::OutlinedPlus)->iconButton()->label(__('settings_form.hours.add_range'))->tooltip((string) __('settings_form.hours.add_range')))
                     ->rule(HourRanges::rule())
                     ->schema([
                         TimePicker::make('open')->label(__('settings_form.hours.open'))->hiddenLabel()->seconds(false)->native(true)->required(),

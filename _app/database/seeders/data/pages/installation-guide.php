@@ -24,7 +24,7 @@ return [
             'title' => 'Installation Guide for Pleated Blinds', 'slug' => 'installation-guide', 'summary' => 'Step by step fitting for each mounting type.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'This page is a draft. Fill in the sections for your shop and products, then publish it.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Before you start'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Preparing for installation'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Tools you need'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Clamp and no-drill fitting'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Wall and ceiling fitting'],
@@ -46,7 +46,7 @@ return [
             'title' => 'Guide de pose des stores plissés', 'slug' => 'guide-de-pose', 'summary' => 'La pose pas à pas selon le type de fixation.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Cette page est un brouillon. Complétez les rubriques selon votre boutique et vos produits, puis publiez-la.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Avant de commencer'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Préparer la pose'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Outils nécessaires'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Pose à pincer sans perçage'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Pose au mur et au plafond'],
@@ -57,7 +57,7 @@ return [
             'title' => 'Montagehandleiding voor plisségordijnen', 'slug' => 'montagehandleiding', 'summary' => 'Stap voor stap per montagetype.',
             'blocks' => [
                 ['type' => 'paragraph', 'text' => 'Deze pagina is een concept. Vul de onderdelen aan voor uw winkel en producten en publiceer daarna.'],
-                ['type' => 'heading', 'level' => 2, 'text' => 'Vóór u begint'],
+                ['type' => 'heading', 'level' => 2, 'text' => 'Voorbereiding op de montage'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Benodigd gereedschap'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Klemmontage zonder boren'],
                 ['type' => 'heading', 'level' => 2, 'text' => 'Wand- en plafondmontage'],

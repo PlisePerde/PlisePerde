@@ -3,7 +3,7 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header :title="__('store.blog.title')" :description="$intro" />
+    <x-store.page-header :title="__('store.blog.heading')" :description="$intro" />
 
     <div class="container-page section-space flex min-w-0 flex-wrap items-start gap-group lg:gap-x-10">
         <x-store.blog-sidebar :action="$searchAction" :name="$searchName" :search="$search" :categories="$categoryCards" :all-url="$firstUrl" />

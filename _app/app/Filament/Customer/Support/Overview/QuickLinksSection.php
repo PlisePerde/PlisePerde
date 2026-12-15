@@ -22,7 +22,7 @@ final readonly class QuickLinksSection
         return Section::make(__('account_dashboard.quick.title'))->schema([
             Grid::make(['default' => 2, 'md' => 4])->extraAttributes(['class' => 'account-tiles'])->schema(array_map(
                 static fn (array $link, int $index): Actions => Actions::make([
-                    Action::make('quick_'.$index)->label($link['label'])->icon('heroicon-m-'.$link['icon'])->url($link['url'])->color('gray')->outlined()->button(),
+                    Action::make('quick_'.$index)->label($link['label'])->icon('heroicon-o-'.$link['icon'])->url($link['url'])->color('gray')->outlined()->button(),
                 ])->fullWidth(),
                 $links,
                 array_keys($links),

@@ -2,7 +2,10 @@
 
 declare(strict_types=1);
 
+use App\Models\Banner;
 use App\Models\Category;
+use App\Models\MediaLibraryItem;
+use App\Models\Option;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
@@ -107,4 +110,21 @@ return [
         Page::class => ['collection' => Page::COVER_COLLECTION, 'folder' => 'comparisons', 'library_folder' => 'Karşılaştırmalar', 'max_edge' => 1200, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
         Product::class => ['collection' => Product::GALLERY_COLLECTION, 'folder' => 'products', 'library_folder' => 'Ürünler', 'max_edge' => 1920, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
     ],
+
+    /**
+     * Where every other file sits, so no address names a uuid folder (ICR-37, ADR-0812): a model maps to one folder, or each of its
+     * collections to its own. The versions go to `conversions/` and `responsive/` inside the folder; a name already taken there gets
+     * a number. A file of an unmapped model or collection goes to `other_folder`.
+     */
+    'named_folders' => [
+        MediaLibraryItem::class => 'library',
+        Banner::class => 'banners',
+        Option::class => [
+            Option::SWATCH_COLLECTION => 'swatches',
+            Option::MEASURE_DRAWING_COLLECTION => 'measure-drawings',
+            Option::SCENE_COLLECTION => 'scenes',
+        ],
+    ],
+
+    'other_folder' => 'files',
 ];

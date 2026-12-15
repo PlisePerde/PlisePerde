@@ -53,6 +53,8 @@ return [
         'copy' => 'Kopieren',
         'copied' => 'Kopiert',
         'whatsapp' => 'Beleg per WhatsApp senden',
+        'title' => 'Überweisungsdaten',
+        'amount_due' => 'Zu zahlender Betrag',
         'whatsapp_message' => 'Hier ist der Zahlungsbeleg zu meiner Bestellung :number.',
     ],
     'last_movement' => 'Letzte Meldung: :date',
@@ -64,7 +66,11 @@ return [
         'date' => 'Bestelldatum',
         'quantity' => 'Anzahl: :count',
         'contact' => 'Kontakt',
-        'documents' => 'Vertrags- und Informationsunterlagen',
+        'payment_methods' => [
+            'card' => 'Debit- oder Kreditkarte',
+            'bank_transfer' => 'Überweisung',
+            'cash_on_delivery' => 'Zahlung bei Lieferung',
+        ],
         'totals' => [
             'subtotal' => 'Zwischensumme',
             'discount' => 'Rabatt',
@@ -76,6 +82,7 @@ return [
         'addresses' => [
             'shipping' => 'Lieferadresse',
             'billing' => 'Rechnungsadresse',
+            'shipping_billing' => 'Liefer- und Rechnungsadresse',
         ],
     ],
     'delivered_on' => 'Zugestellt am :date',

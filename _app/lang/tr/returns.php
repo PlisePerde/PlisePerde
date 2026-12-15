@@ -126,9 +126,9 @@ return [
     ],
     'documents' => [
         'title' => 'Belgeler',
-        'confirmation' => 'Sipariş Onayını İndir',
-        'warranty' => 'Garanti Belgesini İndir',
-        'delivery_receipt' => 'Teslim Tutanağını İndir',
+        'confirmation' => 'Sipariş Onayı',
+        'warranty' => 'Garanti Belgesi',
+        'delivery_receipt' => 'Teslim Tutanağı',
         'unavailable' => 'Bu belge şu anda hazır değil.',
     ],
     'paid_work' => [

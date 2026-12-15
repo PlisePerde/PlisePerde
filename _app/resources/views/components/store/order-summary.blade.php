@@ -1,11 +1,11 @@
-@props(['title', 'rows' => [], 'totalLabel' => null, 'total' => null, 'collapsible' => false, 'keepOpen' => false])
+@props(['title', 'rows' => [], 'totalLabel' => null, 'total' => null, 'collapsible' => false, 'keepOpen' => false, 'boxed' => true])
 
 @php
     $allRows = $total === null ? $rows : [...$rows, ['label' => $totalLabel ?? __('store.cart.total'), 'value' => $total, 'total' => true]];
 @endphp
 
-{{-- The one order summary (spec 064): the lines in the items slot, the amounts with the total last, the notes under them, then the footer slot. collapsible folds it behind a summary line that keeps the total in view; with x-data="summaryFold" it stands open on a wide screen. --}}
-<section aria-label="{{ $title }}" {{ $attributes->class('min-w-0 border border-border p-panel') }} data-order-summary>
+{{-- The one order summary (spec 064): the lines in the items slot, the amounts with the total last, the notes under them, then the footer slot. collapsible folds it behind a summary line that keeps the total in view; with x-data="summaryFold" it stands open on a wide screen. boxed false drops the frame where a column already draws one (the order page aside), so no box sits in a box. --}}
+<section aria-label="{{ $title }}" {{ $attributes->class(['min-w-0', 'border border-border p-panel' => $boxed]) }} data-order-summary>
     @if ($collapsible)
         {{-- keepOpen: inside a Livewire view the fold keeps the state the visitor gave it through re-renders. --}}
         @if ($keepOpen)

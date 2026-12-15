@@ -53,6 +53,8 @@ return [
         'copy' => 'Copy',
         'copied' => 'Copied',
         'whatsapp' => 'Send the receipt on WhatsApp',
+        'title' => 'Bank Transfer Details',
+        'amount_due' => 'Amount to Pay',
         'whatsapp_message' => 'Here is the payment receipt for my order :number.',
     ],
     'last_movement' => 'Latest update: :date',
@@ -64,7 +66,11 @@ return [
         'date' => 'Order date',
         'quantity' => 'Quantity: :count',
         'contact' => 'Contact us',
-        'documents' => 'Contract and information documents',
+        'payment_methods' => [
+            'card' => 'Debit or credit card',
+            'bank_transfer' => 'Bank transfer',
+            'cash_on_delivery' => 'Cash on delivery',
+        ],
         'totals' => [
             'subtotal' => 'Subtotal',
             'discount' => 'Discount',
@@ -76,6 +82,7 @@ return [
         'addresses' => [
             'shipping' => 'Delivery address',
             'billing' => 'Billing address',
+            'shipping_billing' => 'Delivery and billing address',
         ],
     ],
     'delivered_on' => 'Delivered on :date',

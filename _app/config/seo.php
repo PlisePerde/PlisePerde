@@ -142,6 +142,10 @@ return [
     'serp' => [
         'title_font_px' => 20,
         'title_max_pixels' => 580,
+        // Google's desktop snippet cuts near 985 px (Screaming Frog, 15.12.2026); 14 px Arial measures a little wider than its
+        // estimate, and the limit keeps a margin below the cut (SEO-11a).
+        'description_font_px' => 14,
+        'description_max_pixels' => 980,
     ],
 
     /*

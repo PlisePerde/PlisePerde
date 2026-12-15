@@ -7,9 +7,10 @@ namespace App\Services\Seo;
 use Normalizer;
 
 /**
- * Measures how wide a title prints in a desktop search result (SEO-08). Google cuts a title by pixels, not characters, so the panel
- * adds the width to its character counter. Advance widths are Arial's, in 1/1000 em, at the result's title font size
- * (`seo.serp.title_font_px`); an accented letter counts as its base letter and any other glyph as the average lower-case letter.
+ * Measures how wide a title (SEO-08) or a description (SEO-11a) prints in a desktop search result. Google cuts both by pixels, not
+ * characters, so the panel adds the width to its character counter and the generated description is cut to fit. Advance widths are
+ * Arial's, in 1/1000 em, at the result's font size (`seo.serp.title_font_px`, `seo.serp.description_font_px`); an accented letter
+ * counts as its base letter and any other glyph as the average lower-case letter.
  */
 final readonly class SerpTitleWidth
 {
@@ -41,13 +42,7 @@ final readonly class SerpTitleWidth
      */
     public function pixels(string $title): int
     {
-        $units = 0;
-
-        foreach (mb_str_split($title) as $glyph) {
-            $units += $this->units($glyph);
-        }
-
-        return (int) round($units * config()->integer('seo.serp.title_font_px') / self::UNITS_PER_EM);
+        return $this->width($title, config()->integer('seo.serp.title_font_px'));
     }
 
     public function maxPixels(): int
@@ -58,6 +53,35 @@ final readonly class SerpTitleWidth
     public function fits(string $title): bool
     {
         return $this->pixels($title) <= $this->maxPixels();
+    }
+
+    /**
+     * @return int the description's width in pixels at the result's description font size
+     */
+    public function descriptionPixels(string $description): int
+    {
+        return $this->width($description, config()->integer('seo.serp.description_font_px'));
+    }
+
+    public function descriptionMaxPixels(): int
+    {
+        return config()->integer('seo.serp.description_max_pixels');
+    }
+
+    public function descriptionFits(string $description): bool
+    {
+        return $this->descriptionPixels($description) <= $this->descriptionMaxPixels();
+    }
+
+    private function width(string $text, int $fontPixels): int
+    {
+        $units = 0;
+
+        foreach (mb_str_split($text) as $glyph) {
+            $units += $this->units($glyph);
+        }
+
+        return (int) round($units * $fontPixels / self::UNITS_PER_EM);
     }
 
     private function units(string $glyph): int

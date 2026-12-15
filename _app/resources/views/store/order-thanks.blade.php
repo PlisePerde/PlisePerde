@@ -8,10 +8,9 @@
 
     @php $summaryDocuments = $summary['documents']; @endphp
     @php $declined = $cardPaymentUrl && $cardDeclined; @endphp
-    @php $paid = ! in_array($order->status, [\App\Enums\OrderStatus::Cancelled, \App\Enums\OrderStatus::PendingPayment], true); @endphp
-    @php $nextSteps = match (true) { (bool) $transfer => __('ds2_checkout.next_steps.transfer'), (bool) $cardPaymentUrl => __('ds2_checkout.next_steps.card'), in_array($order->status, [\App\Enums\OrderStatus::Placed, \App\Enums\OrderStatus::InProduction, \App\Enums\OrderStatus::QualityCheck, \App\Enums\OrderStatus::Packed], true) => __('ds2_checkout.next_steps.paid'), default => [] }; @endphp
+    {{-- The buyer's own steps are listed only while a payment waits; once paid, the order timeline tells what comes next. --}}
+    @php $nextSteps = match (true) { (bool) $transfer => __('ds2_checkout.next_steps.transfer'), (bool) $cardPaymentUrl => __('ds2_checkout.next_steps.card'), default => [] }; @endphp
     @php
-        $documentLinks = $summaryDocuments ? [['label' => __('ds2_checkout.documents_jump'), 'url' => '#order-documents']] : [];
         // A payment still awaited: pay now, another way, look again, or ask us.
         $pendingActions = $cardPaymentUrl === null ? [] : array_values(array_filter([
             ['label' => __('store.checkout.complete_payment'), 'href' => $cardPaymentUrl, 'variant' => 'primary'],
@@ -21,54 +20,17 @@
         ]));
     @endphp
     <section class="container-page section-space">
-        <div class="blueprint relative flex min-w-0 max-w-4xl flex-col gap-group border border-border p-panel">
+        <div class="blueprint relative min-w-0 border border-border p-panel">
             <x-store.corner-marks />
-            <x-store.order-confirmation-summary :number="$order->order_number" :email="$confirmationEmail" :next-steps="(array) $nextSteps" :delivery-estimate="$promised"
-                :documents="$documentLinks">
+            {{-- Three blocks in reading order: what happened and what to do, what was bought, then everything else. On a wide screen the
+                 summary stands beside both other blocks; on a phone and a tablet the total comes before the account form. --}}
+            <div class="grid min-w-0 grid-cols-1 gap-group lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:grid-rows-[auto_1fr] lg:gap-x-section" data-order-layout>
+            <div class="flex min-w-0 flex-col gap-group lg:col-start-1 lg:row-start-1" data-order-main>
+            <x-store.order-confirmation-summary :number="$order->order_number" :email="$confirmationEmail" :next-steps="(array) $nextSteps">
                 <x-slot:action>
-                    @include('store.order.state', ['state' => $state, 'showFailure' => ! $declined])
+                    @include('store.order.state', ['state' => $state, 'showFailure' => ! $declined, 'showStatus' => $timelineSteps === [], 'showProduction' => $timelineSteps === []])
                     @if ($transfer)
-                        @php $iban = preg_replace('/\s+/', '', (string) $transfer->iban_snapshot); @endphp
-                        @php $decimals = $order->currency_exponent; @endphp
-                        @php $amount = $decimals > 0 ? intdiv($order->total_minor, 10 ** $decimals).(new \NumberFormatter(app()->getLocale(), \NumberFormatter::DECIMAL))->getSymbol(\NumberFormatter::DECIMAL_SEPARATOR_SYMBOL).str_pad((string) ($order->total_minor % (10 ** $decimals)), $decimals, '0', STR_PAD_LEFT) : (string) $order->total_minor; @endphp
-                        <div class="flex min-w-0 flex-col gap-stack border-t border-border pt-stack">
-                            <h2 class="type-section-title break-words">{{ __('store.order_thanks.next') }}</h2>
-                            <p class="type-body">{{ trans_choice('store.order_thanks.transfer_intro', (int) $hours, ['hours' => $hours]) }}</p>
-                            @include('store.order.countdown', ['deadline' => $deadlineAt])
-                            <dl class="grid grid-cols-1 gap-stack sm:grid-cols-2">
-                                <div class="min-w-0"><dt class="type-eyebrow">{{ __('store.order_thanks.bank') }}</dt><dd class="type-body break-words">{{ $transfer->bank_name_snapshot }}</dd></div>
-                                <div class="min-w-0"><dt class="type-eyebrow">{{ __('store.order_thanks.holder') }}</dt><dd class="type-body break-words">{{ $transfer->account_holder_snapshot }}</dd></div>
-                                <div class="min-w-0 sm:col-span-2" data-transfer-iban x-data="copyText(@js($iban))">
-                                    <dt class="type-eyebrow">{{ __('store.order_thanks.iban') }}</dt>
-                                    <dd class="flex min-w-0 flex-wrap items-center gap-action">
-                                        <bdi dir="ltr" class="type-price min-w-0 tabular-nums break-all">{{ trim(chunk_split((string) $iban, 4, ' ')) }}</bdi>
-                                        <x-store.button variant="secondary" size="sm" x-on:click="copy()"><span x-text="copied ? {{ \Illuminate\Support\Js::from(__('order_page.transfer.copied')) }} : {{ \Illuminate\Support\Js::from(__('order_page.transfer.copy')) }}">{{ __('order_page.transfer.copy') }}</span><span class="sr-only">: {{ __('store.order_thanks.iban') }}</span></x-store.button>
-                                    </dd>
-                                </div>
-                                <div class="min-w-0" data-transfer-amount x-data="copyText(@js($amount))">
-                                    <dt class="type-eyebrow">{{ __('order_page.transfer.amount') }}</dt>
-                                    <dd class="flex min-w-0 flex-wrap items-center gap-action">
-                                        <span class="type-price-lg break-words">{{ $total }}</span>
-                                        <x-store.button variant="secondary" size="sm" x-on:click="copy()"><span x-text="copied ? {{ \Illuminate\Support\Js::from(__('order_page.transfer.copied')) }} : {{ \Illuminate\Support\Js::from(__('order_page.transfer.copy')) }}">{{ __('order_page.transfer.copy') }}</span><span class="sr-only">: {{ __('order_page.transfer.amount') }}</span></x-store.button>
-                                    </dd>
-                                </div>
-                                <div class="min-w-0" data-transfer-reference x-data="copyText(@js($order->order_number))">
-                                    <dt class="type-eyebrow">{{ __('order_page.transfer.reference') }}</dt>
-                                    <dd class="flex min-w-0 flex-wrap items-center gap-action">
-                                        <bdi dir="ltr" class="type-price tabular-nums wrap-anywhere">{{ $order->order_number }}</bdi>
-                                        <x-store.button variant="secondary" size="sm" x-on:click="copy()"><span x-text="copied ? {{ \Illuminate\Support\Js::from(__('order_page.transfer.copied')) }} : {{ \Illuminate\Support\Js::from(__('order_page.transfer.copy')) }}">{{ __('order_page.transfer.copy') }}</span><span class="sr-only">: {{ __('order_page.transfer.reference') }}</span></x-store.button>
-                                    </dd>
-                                </div>
-                                <div class="min-w-0 sm:col-span-2"><dt class="type-eyebrow">{{ __('store.order_thanks.deadline') }}</dt><dd class="type-body break-words">{{ $deadline }}</dd></div>
-                            </dl>
-                            @if ($receiptWhatsApp)
-                                <p><x-store.link :href="$receiptWhatsApp" :standalone="true" class="underline" rel="noopener" data-receipt-whatsapp>{{ __('order_page.transfer.whatsapp') }}</x-store.link></p>
-                            @endif
-                            <livewire:store.bank-transfer-receipt-form :order-id="$order->id" />
-                            @if ($whatsappUrl)
-                                <p><x-store.link :href="$whatsappUrl" :standalone="true" rel="noopener" class="underline">{{ __('order_states.whatsapp') }}</x-store.link></p>
-                            @endif
-                        </div>
+                        @include('store.order.transfer')
                     @elseif ($cardPaymentUrl)
                         <div class="flex min-w-0 flex-col gap-stack" data-card-pending>
                             @if ($cardDeclined)
@@ -86,22 +48,20 @@
                                 </x-store.payment-state-panel>
                             @endif
                         </div>
-                    @elseif ($paid)
-                        <p class="type-body">{{ \Illuminate\Support\Facades\Lang::has('store.order_thanks.status_line.'.$order->status->value) ? __('store.order_thanks.status_line.'.$order->status->value) : ($state['paymentState'] === \App\Enums\OrderPaymentState::Received ? __('store.order_thanks.paid') : __('store.order_thanks.received')) }}</p>
                     @endif
                 </x-slot:action>
             </x-store.order-confirmation-summary>
 
-            @if ($withdrawalExempt)
-                <p class="type-body border-t border-border pt-stack" data-withdrawal-exempt>{{ __('store.cart.withdrawal_exempt') }}</p>
-            @endif
-
-            @if ($withdrawalLines !== [])
-                <ul role="list" class="type-body flex flex-col gap-list-item" data-withdrawal-lines>
-                    @foreach ($withdrawalLines as $line)
-                        <li class="break-words">{{ $line['text'] }}</li>
-                    @endforeach
-                </ul>
+            @if ($timelineSteps !== [] || $promisedOn !== null)
+                <section class="flex min-w-0 flex-col gap-stack border-t border-border pt-stack" aria-labelledby="order-timeline-heading" data-order-progress>
+                    <h2 id="order-timeline-heading" class="type-section-title break-words">{{ __('commerce.timeline.label') }}</h2>
+                    @if ($timelineSteps !== [])
+                        <x-store.order-timeline layout="stepper" :steps="$timelineSteps" :carrier="$timelineParcel['carrier'] ?? null" :tracking-number="$timelineParcel['number'] ?? null" :tracking-url="$timelineParcel['url'] ?? null" />
+                    @endif
+                    @if ($promisedOn !== null && ! in_array($order->status, [\App\Enums\OrderStatus::Delivered, \App\Enums\OrderStatus::Completed, \App\Enums\OrderStatus::Cancelled], true))
+                        <x-store.delivery-estimate :earliest="$promisedOn" :live="false" data-confirmation-delivery />
+                    @endif
+                </section>
             @endif
 
             @if ($shipments !== [])
@@ -138,43 +98,25 @@
                 </div>
             @endif
 
-            @if ($timelineSteps !== [])
-                <div class="flex min-w-0 flex-col gap-stack border-t border-border pt-stack">
-                    <h2 class="type-section-title break-words">{{ __('store.order_page.timeline') }}</h2>
-                    <x-store.order-timeline :steps="$timelineSteps" :carrier="$timelineParcel['carrier'] ?? null" :tracking-number="$timelineParcel['number'] ?? null" :tracking-url="$timelineParcel['url'] ?? null" />
-                </div>
-            @endif
-
-            @include('store.order.summary', ['summary' => $summary])
-
-            @if ($summaryDocuments || $order->status !== \App\Enums\OrderStatus::Cancelled)
-                <div id="order-documents" class="flex min-w-0 scroll-mt-4 flex-col gap-stack empty:hidden">
-                    @if ($summaryDocuments)
-                        <livewire:store.order-documents :order-id="$order->id" />
-                    @endif
-                    @if ($order->status !== \App\Enums\OrderStatus::Cancelled)
-                        <livewire:store.order-documents-panel :order-id="$order->id" />
-                    @endif
-                </div>
-            @endif
-
-            {{-- Cancelling, returning and asking for service stay one line away on a phone and open on a wide screen. --}}
-            @if ($cancelOffered || $order->status === \App\Enums\OrderStatus::Delivered)
-                <div x-data="summaryFold" class="min-w-0">
-                    <details id="order-requests" class="min-w-0 border border-border">
-                        <summary class="tap type-section-title flex min-w-0 cursor-pointer items-center break-words px-card">{{ __('ds2_checkout.requests_title') }}</summary>
-                        <div class="flex min-w-0 flex-col gap-stack px-card pb-card">
-                            @if ($cancelOffered)
-                                <livewire:store.order-cancel-panel :order-id="$order->id" />
-                            @endif
-                            <livewire:store.order-return-panel :order-id="$order->id" />
-                            <livewire:store.order-service-panel :order-id="$order->id" />
-                        </div>
-                    </details>
-                </div>
-            @else
-                <livewire:store.order-return-panel :order-id="$order->id" />
-                <livewire:store.order-service-panel :order-id="$order->id" />
+            @if (config()->boolean('store.order_page_requests'))
+                {{-- Cancelling, returning and asking for service stay one line away on a phone and open on a wide screen. --}}
+                @if ($cancelOffered || $order->status === \App\Enums\OrderStatus::Delivered)
+                    <div x-data="summaryFold" class="min-w-0">
+                        <details id="order-requests" class="min-w-0 border border-border">
+                            <summary class="tap type-section-title flex min-w-0 cursor-pointer items-center break-words px-card">{{ __('ds2_checkout.requests_title') }}</summary>
+                            <div class="flex min-w-0 flex-col gap-stack px-card pb-card">
+                                @if ($cancelOffered)
+                                    <livewire:store.order-cancel-panel :order-id="$order->id" />
+                                @endif
+                                <livewire:store.order-return-panel :order-id="$order->id" />
+                                <livewire:store.order-service-panel :order-id="$order->id" />
+                            </div>
+                        </details>
+                    </div>
+                @else
+                    <livewire:store.order-return-panel :order-id="$order->id" />
+                    <livewire:store.order-service-panel :order-id="$order->id" />
+                @endif
             @endif
 
             @if ($deliveredLinks !== [])
@@ -204,15 +146,28 @@
                 </div>
             @endif
 
-            @if ($summary['contacts'] !== [])
-                <div class="type-body flex flex-wrap items-center gap-x-4 border-t border-border pt-stack" data-order-contacts>
-                    <span class="type-eyebrow">{{ __('order_page.summary.contact') }}</span>
-                    @foreach ($summary['contacts'] as $contact)
-                        <x-store.link :href="$contact['url']" :standalone="true" class="underline">{{ $contact['label'] }}</x-store.link>
-                    @endforeach
-                </div>
-            @endif
+            </div>
 
+            {{-- What was bought, the papers and the ways to reach the shop: beside the other blocks on a wide screen, right after the first one on a phone. --}}
+            <aside class="flex min-w-0 flex-col gap-group lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:self-start lg:border-s lg:border-border lg:ps-section" aria-label="{{ __('order_page.summary.title') }}" data-order-aside>
+            @include('store.order.summary', ['summary' => $summary, 'withdrawalExempt' => $withdrawalExempt, 'withdrawalLines' => $withdrawalLines])
+
+            @if ($summaryDocuments || $order->status !== \App\Enums\OrderStatus::Cancelled)
+                <section id="order-documents" class="flex min-w-0 scroll-mt-4 flex-col gap-title-desc border-t border-border pt-stack" aria-labelledby="order-documents-heading" data-order-papers>
+                    <h2 id="order-documents-heading" class="type-section-title break-words">{{ __('returns.documents.title') }}</h2>
+                    <div class="flex min-w-0 flex-col">
+                        @if ($summaryDocuments)
+                            <livewire:store.order-documents :order-id="$order->id" />
+                        @endif
+                        @if ($order->status !== \App\Enums\OrderStatus::Cancelled)
+                            <livewire:store.order-documents-panel :order-id="$order->id" />
+                        @endif
+                    </div>
+                </section>
+            @endif
+            </aside>
+
+            <div class="flex min-w-0 flex-col gap-group lg:col-start-1 lg:row-start-2" data-order-more>
             @if ($order->user_id === null && ! \Illuminate\Support\Facades\Auth::check())
                 <livewire:store.create-account-offer :order-id="$order->id" />
             @endif
@@ -221,6 +176,8 @@
 
             <div>
                 <x-store.button variant="secondary" class="w-full sm:w-auto" :href="app(\App\Services\Routing\ContentUrl::class)->home()">{{ __('store.order_thanks.back') }}</x-store.button>
+            </div>
+            </div>
             </div>
         </div>
     </section>

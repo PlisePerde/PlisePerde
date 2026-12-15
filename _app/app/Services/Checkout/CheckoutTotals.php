@@ -60,12 +60,15 @@ final readonly class CheckoutTotals
         $locale = app()->getLocale();
         $money = fn (int $minor): string => $this->formatter->format($this->display->money($minor, $zone), $locale);
 
-        // The VAT row shows only when prices are listed without it.
+        // The VAT row shows only when prices are listed without it; then the shipping row is net too, so the rows above the total
+        // add up to it (subtotal + shipping + VAT = total) instead of counting the shipping's VAT twice.
+        $includesTax = $this->display->includesTax($zone);
+
         return [
-            'shipping' => $money($shipping),
+            'shipping' => $money($includesTax ? $shipping : $shipping - $shippingTax),
             'services' => $services > 0 ? $money($services) : null,
             'vat' => $vat > 0 ? $money($vat) : null,
-            'vatIncluded' => $this->display->includesTax($zone),
+            'vatIncluded' => $includesTax,
             'total' => $money($total),
         ];
     }

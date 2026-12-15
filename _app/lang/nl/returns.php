@@ -126,9 +126,9 @@ return [
     ],
     'documents' => [
         'title' => 'Documenten',
-        'confirmation' => 'Orderbevestiging downloaden',
-        'warranty' => 'Garantiebewijs downloaden',
-        'delivery_receipt' => 'Afleverbewijs downloaden',
+        'confirmation' => 'Orderbevestiging',
+        'warranty' => 'Garantiebewijs',
+        'delivery_receipt' => 'Afleverbewijs',
         'unavailable' => 'Dit document is nog niet beschikbaar.',
     ],
     'paid_work' => [

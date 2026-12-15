@@ -126,9 +126,9 @@ return [
     ],
     'documents' => [
         'title' => 'Dokumente',
-        'confirmation' => 'Auftragsbestätigung herunterladen',
-        'warranty' => 'Garantieurkunde herunterladen',
-        'delivery_receipt' => 'Lieferprotokoll herunterladen',
+        'confirmation' => 'Auftragsbestätigung',
+        'warranty' => 'Garantieurkunde',
+        'delivery_receipt' => 'Lieferprotokoll',
         'unavailable' => 'Dieses Dokument ist noch nicht verfügbar.',
     ],
     'paid_work' => [

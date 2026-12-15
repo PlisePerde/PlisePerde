@@ -10,7 +10,7 @@
     <article id="post-body" class="min-w-0 flex-1 basis-96">
         <div class="flex min-w-0 flex-col gap-stack">
         @if ($cover !== null)
-            <img src="{{ $cover->url }}" srcset="{{ $cover->srcset }}" sizes="(min-width: 48rem) 48rem, 100vw" alt="{{ $cover->alt !== '' ? $cover->alt : $title }}" width="{{ $cover->width }}" height="{{ $cover->height }}" fetchpriority="high" decoding="async" class="aspect-[16/9] w-full object-cover">
+            <img src="{{ $cover->url }}" srcset="{{ $cover->srcset }}" sizes="(min-width: 48rem) 48rem, 100vw" alt="{{ $cover->alt !== '' ? $cover->alt : $title }}" @if (filled($cover->alt !== '' ? $cover->alt : $title)) title="{{ $cover->alt !== '' ? $cover->alt : $title }}" @endif width="{{ $cover->width }}" height="{{ $cover->height }}" fetchpriority="high" decoding="async" class="aspect-[16/9] w-full object-cover">
         @endif
             <x-store.content-blocks :blocks="$blocks" anchored />
             <p class="type-caption" data-byline>
