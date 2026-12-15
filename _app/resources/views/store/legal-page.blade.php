@@ -6,7 +6,7 @@
     <x-store.page-header :schema="false" :breadcrumbs="$breadcrumbs" :title="$title" :description="__('store.legal.version_line', ['version' => $page['version_no'], 'date' => $page['effective_at'] ? app(\App\Services\Localization\ShopClock::class)->displayDate($page['effective_at']) : '—'])" />
 
     <article class="container-page section-space min-w-0">
-        <div class="flex max-w-(--container-prose) min-w-0 flex-col gap-stack break-words hyphens-auto">
+        <div class="flex min-w-0 flex-col gap-stack break-words hyphens-auto">
         <x-store.prose>{{ \App\Services\Content\RichText::render($page['body']) }}</x-store.prose>
 
         @if ($code === 'cookie_policy')

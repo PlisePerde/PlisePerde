@@ -18,7 +18,7 @@ declare(strict_types=1);
 
 return [
     // The fingerprint of views, styles and routes at the last release; `php artisan version:check --stamp` writes it (after a new record, or when no record is needed).
-    'structure_hash' => 'b5f91099b0b943a7',
+    'structure_hash' => 'ae3739caf6760a85',
 
     'types' => ['new', 'improvement', 'fix', 'content'],
 
@@ -663,6 +663,13 @@ return [
                     'fr' => 'Dans le panier, le montant restant pour la livraison gratuite s’affiche sur une ligne graduée.',
                     'nl' => 'In de winkelwagen staat het bedrag tot gratis verzending op een meetlijn.',
                 ], 'link' => ['route' => 'cart', 'title' => 'store.cart.title']],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Yasal metinler sayfanın tam genişliğini kullanır.',
+                    'en' => 'Legal texts use the full width of the page.',
+                    'de' => 'Rechtstexte nutzen die volle Seitenbreite.',
+                    'fr' => 'Les textes juridiques occupent toute la largeur de la page.',
+                    'nl' => 'Juridische teksten gebruiken de volle paginabreedte.',
+                ]],
             ],
         ],
     ],
