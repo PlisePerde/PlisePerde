@@ -432,7 +432,7 @@
     @include('store.partials.related-links', ['type' => 'page', 'id' => $relatedSourceId])
 
     @if ($comparisons === [] && ! $isComparison)
-        <x-store.faq :items="$faq" />
+        <x-store.faq :items="$faq" :titled="$faqTitled" />
     @endif
 
     <x-slot:footer>

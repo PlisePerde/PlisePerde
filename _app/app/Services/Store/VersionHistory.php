@@ -26,6 +26,9 @@ final readonly class VersionHistory
 
     private const string RELEASE_FORMAT = 'Y-m-d H:i';
 
+    /** The home page is no entry of config/store_pages.php; a change about it links with this route key. */
+    private const string HOME_ROUTE = 'home';
+
     /**
      * @return list<Release> newest first
      */
@@ -86,7 +89,7 @@ final readonly class VersionHistory
     /**
      * The page a change is about, named with its own title in the reader's language: a page of the content by its Turkish address
      * (`['page' => 'hizmet-bolgeleri']`) or a page of the shop's own routes with the language key of its title
-     * (`['route' => 'cart', 'title' => 'store.cart.title']`). A page that does not exist in the language gets no link.
+     * (`['route' => 'cart', 'title' => 'store.cart.title']`, the home page with `'route' => 'home'`). A page that does not exist in the language gets no link.
      *
      * @param  array<string, mixed>  $spec
      * @return Link|null
@@ -94,7 +97,9 @@ final readonly class VersionHistory
     private function link(array $spec, string $locale): ?array
     {
         if (isset($spec['route'], $spec['title'])) {
-            return ['label' => (string) __((string) $spec['title'], [], $locale), 'url' => $this->routes->path((string) $spec['route'], $locale)];
+            $route = (string) $spec['route'];
+
+            return ['label' => (string) __((string) $spec['title'], [], $locale), 'url' => $route === self::HOME_ROUTE ? $this->urls->home($locale) : $this->routes->path($route, $locale)];
         }
 
         $pageId = DB::table('slugs')->where('locale', 'tr')->where('slug', (string) ($spec['page'] ?? ''))->value('page_id');

@@ -1,0 +1,45 @@
+{
+    "sku_prefix": "NUMUNE-",
+    "locales": {
+        "tr": {
+            "name": "Kumaş Numunesi",
+            "tagline": "Rengi ve dokuyu siparişten önce kendi pencerenizde görün",
+            "short_description": "Siparişten önce kumaşın rengini ve dokusunu kendi pencerenizde görün. Seçtiğiniz kumaştan küçük bir parça ücretsiz olarak adresinize gönderilir.",
+            "description": "<p>Ekranda gördüğünüz renk, kendi pencerenizdeki renkle her zaman aynı değildir. Monitörün ayarı, odanın yönü ve duvarın tonu kumaşı farklı gösterir. <strong>Kumaş numunesi</strong> bu farkı sipariş öncesinde ortadan kaldırır. Seçtiğiniz kumaştan küçük bir parça adresinize gönderilir. Parçayı camın önüne tutar, <em>sabah ve akşam ışığında</em> karşılaştırırsınız. Dokuyu elinizle hisseder, ışığın içinden nasıl geçtiğini görürsünüz. Numune <u>ücretsizdir</u>; bir siparişte birden fazla renk isteyebilirsiniz. Karar netleştiğinde aynı kumaşın perdesini ölçünüze göre sipariş etmeniz yeterlidir. Böylece pahalı bir kararı tahmine değil, gözünüze dayandırırsınız.</p>",
+            "meta_title": "Kumaş Numunesi: Rengi Kendi Pencerenizde Görün",
+            "meta_description": "Kumaş Numunesi: seçtiğiniz plise perde kumaşından küçük bir parça ücretsiz gönderilir. Rengi ve dokuyu siparişten önce kendi ışığınızda görün."
+        },
+        "en": {
+            "name": "Fabric Sample",
+            "tagline": "See the colour and texture at your own window before you order",
+            "short_description": "See the fabric's colour and texture at your own window before you order. A small piece of the fabric you choose is sent to your address free of charge.",
+            "description": "<p>The colour you see on screen is not always the colour at your own window. Monitor settings, the direction of the room and the tone of the wall all make a fabric look different. <strong>A fabric sample</strong> removes that difference before you order. A small piece of the fabric you choose is sent to your address. You hold it against the glass and compare it <em>in morning and evening light</em>. You feel the texture with your hand and see how light passes through it. The sample is <u>free of charge</u>; you can ask for more than one colour in a single order. Once your decision is clear, simply order the blind in the same fabric to your size. That way an expensive decision rests on your own eyes, not on a guess.</p>",
+            "meta_title": "Fabric Sample: See the Colour at Your Own Window",
+            "meta_description": "Fabric Sample: a small piece of the pleated blind fabric you choose is sent free of charge. See the colour and texture in your own light before you order."
+        },
+        "de": {
+            "name": "Stoffmuster",
+            "tagline": "Farbe und Struktur vor der Bestellung am eigenen Fenster sehen",
+            "short_description": "Sehen Sie Farbe und Struktur des Stoffs vor der Bestellung an Ihrem eigenen Fenster. Ein kleines Stück des gewählten Stoffs wird kostenlos an Ihre Adresse geschickt.",
+            "description": "<p>Die Farbe auf dem Bildschirm ist nicht immer die Farbe an Ihrem eigenen Fenster. Monitoreinstellung, Ausrichtung des Raums und Wandton lassen einen Stoff unterschiedlich wirken. <strong>Ein Stoffmuster</strong> beseitigt diesen Unterschied vor der Bestellung. Ein kleines Stück des gewählten Stoffs wird an Ihre Adresse geschickt. Sie halten es vor die Scheibe und vergleichen es <em>im Morgen- und Abendlicht</em>. Sie spüren die Struktur mit der Hand und sehen, wie das Licht hindurchfällt. Das Muster ist <u>kostenlos</u>; in einer Bestellung können Sie mehr als eine Farbe anfordern. Steht Ihre Entscheidung fest, bestellen Sie das Plissee im selben Stoff einfach nach Maß. So stützt sich eine teure Entscheidung auf Ihr eigenes Auge statt auf eine Vermutung.</p>",
+            "meta_title": "Stoffmuster: die Farbe am eigenen Fenster sehen",
+            "meta_description": "Stoffmuster: ein kleines Stück des gewählten Plisseestoffs wird kostenlos verschickt. Farbe und Struktur vor der Bestellung im eigenen Licht prüfen."
+        },
+        "fr": {
+            "name": "Échantillon de tissu",
+            "tagline": "Voir la couleur et la texture à votre propre fenêtre avant de commander",
+            "short_description": "Voyez la couleur et la texture du tissu à votre propre fenêtre avant de commander. Un petit morceau du tissu choisi vous est envoyé gratuitement.",
+            "description": "<p>La couleur que vous voyez à l’écran n’est pas toujours celle de votre propre fenêtre. Le réglage du moniteur, l’orientation de la pièce et la teinte du mur font paraître un tissu différent. <strong>Un échantillon de tissu</strong> supprime cet écart avant la commande. Un petit morceau du tissu choisi est envoyé à votre adresse. Vous le tenez devant la vitre et le comparez <em>à la lumière du matin et du soir</em>. Vous sentez la texture du bout des doigts et voyez comment la lumière la traverse. L’échantillon est <u>gratuit</u> ; vous pouvez demander plusieurs couleurs dans une même commande. Une fois votre choix arrêté, il suffit de commander le store dans le même tissu, à vos mesures. Une décision coûteuse repose ainsi sur vos yeux, et non sur une supposition.</p>",
+            "meta_title": "Échantillon de tissu : la couleur à votre fenêtre",
+            "meta_description": "Échantillon de tissu : un morceau du tissu de store plissé choisi vous est envoyé gratuitement. Voyez couleur et texture chez vous, avant de commander."
+        },
+        "nl": {
+            "name": "Stofstaal",
+            "tagline": "Kleur en structuur vóór het bestellen bij uw eigen raam zien",
+            "short_description": "Bekijk kleur en structuur van de stof vóór het bestellen bij uw eigen raam. Een klein stukje van de gekozen stof wordt gratis naar uw adres gestuurd.",
+            "description": "<p>De kleur die u op het scherm ziet, is niet altijd de kleur bij uw eigen raam. De instelling van de monitor, de ligging van de kamer en de tint van de muur laten een stof anders ogen. <strong>Een stofstaal</strong> neemt dat verschil vóór het bestellen weg. Een klein stukje van de gekozen stof wordt naar uw adres gestuurd. U houdt het voor het glas en vergelijkt het <em>in ochtend- en avondlicht</em>. U voelt de structuur met uw hand en ziet hoe het licht erdoorheen valt. Het staal is <u>gratis</u>; in één bestelling kunt u meer dan één kleur aanvragen. Staat uw keuze vast, bestel dan gewoon het plissé in dezelfde stof op maat. Zo rust een dure beslissing op uw eigen ogen en niet op een gok.</p>",
+            "meta_title": "Stofstaal: de kleur bij uw eigen raam zien",
+            "meta_description": "Stofstaal: een klein stukje van de gekozen plissé-stof wordt gratis verstuurd. Bekijk kleur en structuur in uw eigen licht, nog vóór het bestellen."
+        }
+    }
+}

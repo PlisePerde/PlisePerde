@@ -123,7 +123,12 @@ final class SeoSection
             self::hydrated(TextInput::make($path('meta_title'))->label(__('seo_panel.meta_title'))->helperText(__('seo_panel.meta_title_hint'))->maxLength(255)->live(debounce: 800)
                 ->hint(static fn (Get $get): string => app(SeoFieldAdvice::class)->titleHint((string) $get('seo.'.$locale.'.meta_title'), $locale))
                 ->hintColor(static fn (Get $get): string => app(SerpTitleWidth::class)->fits((string) $get('seo.'.$locale.'.meta_title')) ? 'success' : 'warning')
-                ->belowContent(static fn (Get $get, ?Model $record): ?string => ($record instanceof Model || $routeKey !== null) && app(SeoFieldAdvice::class)->titleTaken((string) $get('seo.'.$locale.'.meta_title'), $locale, self::target($record, $routeKey)) ? (string) __('seo_panel.title_taken') : null), $locale, 'meta_title', $routeKey),
+                ->belowContent(static fn (Get $get, ?Model $record): ?string => match (true) {
+                    ! $record instanceof Model && $routeKey === null => null,
+                    app(SeoFieldAdvice::class)->titleTaken((string) $get('seo.'.$locale.'.meta_title'), $locale, self::target($record, $routeKey)) => (string) __('seo_panel.title_taken'),
+                    app(SeoFieldAdvice::class)->repeatsHeading(self::serp($get, $record, $locale, $routeKey, $pageType, $texts)['title'], $texts($record)['title'], $locale) => (string) __('seo_panel.title_repeats_heading'),
+                    default => null,
+                }), $locale, 'meta_title', $routeKey),
             self::hydrated(Textarea::make($path('meta_description'))->label(__('seo_panel.meta_description'))->helperText(__('seo_panel.meta_description_hint', ['min' => FocusKeywordAnalyzer::DESCRIPTION_MIN, 'max' => FocusKeywordAnalyzer::DESCRIPTION_MAX]))->rows(2)->maxLength(320)->live(debounce: 800)
                 ->hint(static fn (Get $get): string => app(SeoFieldAdvice::class)->descriptionHint((string) $get('seo.'.$locale.'.meta_description')))
                 ->hintColor(static fn (Get $get): string => app(SeoFieldAdvice::class)->descriptionColor((string) $get('seo.'.$locale.'.meta_description'))), $locale, 'meta_description', $routeKey),

@@ -52,6 +52,15 @@ final readonly class SeoFieldAdvice
         return $brand !== '' && trim($title) !== '' && str_contains(FoldedText::of($title, $locale), FoldedText::of($brand, $locale));
     }
 
+    /**
+     * The title a page ends up with (typed or from the template) repeats its own heading word for word (SEO-05a), so the search result
+     * tells nothing the page does not.
+     */
+    public function repeatsHeading(string $shownTitle, string $heading, string $locale): bool
+    {
+        return trim($heading) !== '' && FoldedText::of(trim($shownTitle), $locale) === FoldedText::of(trim($heading), $locale);
+    }
+
     public function descriptionHint(string $description): string
     {
         return $this->source($description).' · '.__('seo_panel.characters', ['count' => mb_strlen($description), 'max' => FocusKeywordAnalyzer::DESCRIPTION_MAX]);

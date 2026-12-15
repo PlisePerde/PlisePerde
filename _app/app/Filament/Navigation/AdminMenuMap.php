@@ -28,7 +28,9 @@ use App\Filament\Pages\SearchAnalytics;
 use App\Filament\Pages\Seo\SeoAppointmentPage;
 use App\Filament\Pages\Seo\SeoBlogIndexPage;
 use App\Filament\Pages\Seo\SeoContactPage;
+use App\Filament\Pages\Seo\SeoFinderPage;
 use App\Filament\Pages\Seo\SeoHomePage;
+use App\Filament\Pages\Seo\SeoSamplesPage;
 use App\Filament\Pages\Seo\SeoSiteMapPage;
 use App\Filament\Pages\SeoReport;
 use App\Filament\Pages\Settings\AiBotSettingsPage;
@@ -274,6 +276,8 @@ final class AdminMenuMap
                 SeoContactPage::class,
                 SeoSiteMapPage::class,
                 SeoAppointmentPage::class,
+                SeoSamplesPage::class,
+                SeoFinderPage::class,
             ]),
         ];
     }

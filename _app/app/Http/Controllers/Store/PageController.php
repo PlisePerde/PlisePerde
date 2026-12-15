@@ -192,6 +192,8 @@ final readonly class PageController implements ContentTypePage
             'summary' => $translation->summary,
             'blocks' => $isComparisonHub ? $this->comparisons->linkMatrix($shown, $comparisonCards) : $shown,
             'faq' => $faq,
+            // The FAQ page's own title already names the list, so its questions sit right under it without a second "FAQ" heading.
+            'faqTitled' => $page->kind !== FaqItems::PAGE_KIND,
             'byline' => $byline ? ['author' => $author?->name, 'authorUrl' => $this->authors->linkFor($author, $locale), 'published' => $isComparisonHub ? null : $page->published_at, 'updated' => $translation->updated_at] : null,
             'canonical' => $url,
             'seo' => $seo,

@@ -120,7 +120,7 @@ final class BlogCategoryPages
      */
     public function blogCrumb(string $locale): array
     {
-        return ['name' => (string) __('store.blog.title', [], $locale), 'url' => rtrim($this->urls->absolute('', $locale), '/').$this->pages->path('blog', $locale)];
+        return ['name' => (string) __('store.blog.title', [], $locale), 'url' => rtrim($this->urls->absolute(''), '/').$this->pages->path('blog', $locale)];
     }
 
     /**

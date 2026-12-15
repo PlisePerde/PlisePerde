@@ -1,10 +1,12 @@
-@props(['blocks', 'anchored' => false])
+@props(['blocks', 'anchored' => false, 'level' => 1])
 
 @php
     // Headings, paragraphs and lists that follow each other share one prose column, so editor text keeps its own rhythm.
     $groups = [];
     $anchors = $anchored ? \App\Services\Content\HeadingAnchors::of($blocks) : [];
     $anchorIndex = 0;
+    // The last heading above a block (level: the heading of the place the blocks sit in): a question list sits one level under it.
+    $headingLevel = $level;
 
     foreach ($blocks as $block) {
         $textual = in_array($block['type'], ['heading', 'paragraph', 'list'], true);
@@ -25,6 +27,7 @@
                 @foreach ($group['blocks'] as $block)
                     @if ($block['type'] === 'heading')
                         @php($anchor = $anchors[$anchorIndex++] ?? null)
+                        @php($headingLevel = $block['level'] === 3 ? 3 : 2)
                         @if ($block['level'] === 3)
                             <h3 class="type-card-title"@if ($anchor) id="{{ $anchor['id'] }}"@endif>{{ $block['text'] }}</h3>
                         @else
@@ -67,11 +70,12 @@
                 @case('contact')
                     @isset($block['title'])
                         <h2 class="type-section-title">{{ $block['title'] }}</h2>
+                        @php($headingLevel = 2)
                     @endisset
                     <x-store.contact-card :card="$block" />
                     @break
                 @case('faq')
-                    <x-store.faq :items="$block['items']" :bare="true" />
+                    <x-store.faq :items="$block['items']" :bare="true" :level="$headingLevel" />
                     @break
             @endswitch
         @endif

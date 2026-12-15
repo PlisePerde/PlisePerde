@@ -217,7 +217,7 @@
                         <x-store.prose>{{ \App\Services\Content\RichText::render($descriptionHtml) }}</x-store.prose>
                     @endif
                     @if ($descriptionBlocks !== [])
-                        <div class="mt-stack min-w-0" data-description-blocks><x-store.content-blocks :blocks="$descriptionBlocks" /></div>
+                        <div class="mt-stack min-w-0" data-description-blocks><x-store.content-blocks :blocks="$descriptionBlocks" :level="2" /></div>
                     @endif
                 </x-store.tab-panel>
             @endif

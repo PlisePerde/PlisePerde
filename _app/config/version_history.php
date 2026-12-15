@@ -12,13 +12,13 @@ declare(strict_types=1);
 | and gets no record. released_at: Y-m-d H:i on the shop's clock (config/regional.php); title and summary: per language;
 | changes: a type of `types` and its text per language. A language that has no text for a record does not show that record.
 | After a new record, or when a change needs none, run `php artisan version:check --stamp`; `version:check` (and its test) warns when views, styles or routes changed without it.
-| A change about a page links it, named with the page's own title: `'link' => ['page' => 'turkish-address']` (a page of the content) or `'link' => ['route' => 'cart', 'title' => 'store.cart.title']` (a page of the shop's routes).
+| A change about a page links it, named with the page's own title: `'link' => ['page' => 'turkish-address']` (a page of the content) or `'link' => ['route' => 'cart', 'title' => 'store.cart.title']` (a page of the shop's routes, `'route' => 'home'` the home page).
 | Write only what a visitor notices. Never name a file, a setting, a server, a package or a security detail (no disclosure).
 */
 
 return [
     // The fingerprint of views, styles and routes at the last release; `php artisan version:check --stamp` writes it (after a new record, or when no record is needed).
-    'structure_hash' => 'a6195ed538ede75f',
+    'structure_hash' => '3c8711ae0b17486b',
 
     'types' => ['new', 'improvement', 'fix', 'content'],
 
@@ -555,6 +555,60 @@ return [
                     'fr' => 'Le sélecteur de tissu de la page d’accueil choisit une catégorie selon le besoin : soleil, obscurcissement, intimité, lumière filtrée ou isolation.',
                     'nl' => 'De stofkiezer op de startpagina kiest een categorie op basis van behoefte: zon, verduistering, privacy, gefilterd licht of isolatie.',
                 ], 'link' => ['route' => 'home', 'title' => 'store.home.finder_title']],
+            ],
+        ],
+        [
+            'released_at' => '2026-12-15 23:00',
+            'title' => [
+                'tr' => 'Yeni Modeller ve Düzenlemeler',
+                'en' => 'New Models and Refinements',
+                'de' => 'Neue Modelle und Verbesserungen',
+                'fr' => 'Nouveaux modèles et améliorations',
+                'nl' => 'Nieuwe modellen en verbeteringen',
+            ],
+            'summary' => [
+                'tr' => 'Gece gündüz ve düet perdeler eklendi, ana sayfa modelleri ve fiyatları tek bakışta gösteriyor.',
+                'en' => 'Day and night and duette blinds were added, and the home page shows models and prices at a glance.',
+                'de' => 'Tag-Nacht- und Duo-Plissees sind neu, die Startseite zeigt Modelle und Preise auf einen Blick.',
+                'fr' => 'Les stores jour et nuit et duo arrivent, et la page d’accueil montre modèles et prix d’un coup d’œil.',
+                'nl' => 'Dag-nacht- en duo-plissés zijn nieuw, en de startpagina toont modellen en prijzen in één oogopslag.',
+            ],
+            'changes' => [
+                ['type' => 'new', 'text' => [
+                    'tr' => 'Gece gündüz kategorisinde tül ile beş farklı kumaşı birleştiren çiftli perdeler satışta.',
+                    'en' => 'The day and night category now sells double blinds that pair sheer with five different fabrics.',
+                    'de' => 'In der Tag-Nacht-Kategorie gibt es jetzt Doppelplissees, die Voile mit fünf verschiedenen Stoffen verbinden.',
+                    'fr' => 'La catégorie jour et nuit propose des stores doubles associant le voilage à cinq tissus différents.',
+                    'nl' => 'In de dag-nachtcategorie zijn nu dubbele plissés te koop die vitrage met vijf verschillende stoffen combineren.',
+                ]],
+                ['type' => 'new', 'text' => [
+                    'tr' => 'Düet kategorisine beyaz, krem, gri ve antrasit renklerde dört perde eklendi.',
+                    'en' => 'Four duette blinds in white, cream, gray and anthracite joined the duette category.',
+                    'de' => 'Die Duo-Kategorie hat vier Plissees in Weiß, Creme, Grau und Anthrazit dazubekommen.',
+                    'fr' => 'Quatre stores duo en blanc, crème, gris et anthracite rejoignent la catégorie duo.',
+                    'nl' => 'De duo-categorie kreeg vier plissés in wit, crème, grijs en antraciet.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Ana sayfada modeller kaydırılabilir bir şeritte, fiyatlar ise kategori sekmelerinde listelenir.',
+                    'en' => 'On the home page, models sit in a scrollable strip and prices are listed in category tabs.',
+                    'de' => 'Auf der Startseite stehen die Modelle in einem scrollbaren Band, die Preise in Kategorie-Reitern.',
+                    'fr' => 'Sur la page d’accueil, les modèles défilent dans un bandeau et les prix s’affichent par onglets de catégorie.',
+                    'nl' => 'Op de startpagina staan de modellen in een scrollbare strook en de prijzen in categorietabbladen.',
+                ], 'link' => ['route' => 'home', 'title' => 'store.home.models_nav']],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Sık sorulan sorular sayfasında her soru doğrudan ana başlığın altında yer alır.',
+                    'en' => 'On the frequently asked questions page, every question sits directly under the main heading.',
+                    'de' => 'Auf der Seite mit häufigen Fragen steht jede Frage direkt unter der Hauptüberschrift.',
+                    'fr' => 'Sur la page des questions fréquentes, chaque question se place directement sous le titre principal.',
+                    'nl' => 'Op de pagina met veelgestelde vragen staat elke vraag direct onder de hoofdkop.',
+                ], 'link' => ['page' => 'sikca-sorulan-sorular']],
+                ['type' => 'fix', 'text' => [
+                    'tr' => 'Sürüm geçmişi sayfası yeniden açılıyor; blog konularındaki bağlantılar her dilde doğru sayfaya gider.',
+                    'en' => 'The version history page opens again, and links in blog topics lead to the right page in every language.',
+                    'de' => 'Die Seite mit dem Versionsverlauf öffnet sich wieder, Links in Blog-Themen führen in jeder Sprache zur richtigen Seite.',
+                    'fr' => 'La page de l’historique des versions s’ouvre de nouveau, et les liens des thèmes du blog mènent à la bonne page dans chaque langue.',
+                    'nl' => 'De pagina met de versiegeschiedenis opent weer, en links in blogonderwerpen leiden in elke taal naar de juiste pagina.',
+                ]],
             ],
         ],
     ],

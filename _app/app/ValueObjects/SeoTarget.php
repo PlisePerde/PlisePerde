@@ -26,7 +26,7 @@ final readonly class SeoTarget
     public const string STORE_PAGE_PREFIX = 'page:';
 
     /** @var list<string> the code-defined storefront pages (config/store_pages.php) whose search texts are kept per language like a fixed route */
-    public const array STORE_PAGES = ['contact', 'site-map', 'appointment.request'];
+    public const array STORE_PAGES = ['contact', 'site-map', 'appointment.request', 'samples', 'finder'];
 
     /** @var list<string> the fixed routes that carry their own SEO fields */
     public const array ROUTES = [self::ROUTE_HOME, self::ROUTE_BLOG_INDEX];
