@@ -889,6 +889,7 @@ return [
         'statuses' => ['active' => 'Aktiv', 'suspended' => 'Gesperrt', 'anonymized' => 'Anonymisiert'],
     ],
     'reviews' => [
+        'source' => 'Quelle',
         'title' => 'Bewertungen',
         'rating' => 'Bewertung',
         'body' => 'Text',

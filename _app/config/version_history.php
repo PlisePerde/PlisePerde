@@ -18,7 +18,7 @@ declare(strict_types=1);
 
 return [
     // The fingerprint of views, styles and routes at the last release; `php artisan version:check --stamp` writes it (after a new record, or when no record is needed).
-    'structure_hash' => 'f02d02fbb19a3a53',
+    'structure_hash' => '789ae54480307303',
 
     'types' => ['new', 'improvement', 'fix', 'content'],
 
@@ -716,6 +716,46 @@ return [
                     'de' => 'Unter jedem Produktnamen steht nun eine kurze Beschreibung des Produkts.',
                     'fr' => 'Chaque nom de produit est suivi d’une courte description propre à ce produit.',
                     'nl' => 'Onder elke productnaam staat nu een korte beschrijving van dat product.',
+                ]],
+            ],
+        ],
+        [
+            'released_at' => '2026-12-16 15:00',
+            'title' => [
+                'tr' => 'Yeni Kumaş Numuneleri Sayfası',
+                'en' => 'A New Fabric Samples Page',
+                'de' => 'Neue Seite für Stoffmuster',
+                'fr' => 'Nouvelle page des échantillons de tissu',
+                'nl' => 'Nieuwe pagina voor stofstalen',
+            ],
+            'summary' => [
+                'tr' => 'Kumaş numuneleri sayfası yenilendi; hizmet bölgesi sayfalarında tüm ürünler listelenir.',
+                'en' => 'The fabric samples page is new, and service area pages list every product.',
+                'de' => 'Die Seite für Stoffmuster ist neu, und die Seiten der Servicegebiete zeigen alle Produkte.',
+                'fr' => 'La page des échantillons de tissu est nouvelle, et les pages des zones desservies présentent tous les produits.',
+                'nl' => 'De pagina voor stofstalen is nieuw, en de pagina\'s van de servicegebieden tonen alle producten.',
+            ],
+            'changes' => [
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Numuneler renge ve ışık geçirgenliğine göre süzülür; seçilen numuneler alttaki çubukta görünür.',
+                    'en' => 'Samples can be filtered by colour and light. Chosen samples appear in a bar at the bottom.',
+                    'de' => 'Muster lassen sich nach Farbe und Lichtdurchlässigkeit filtern. Gewählte Muster erscheinen in einer Leiste unten.',
+                    'fr' => 'Les échantillons se filtrent par couleur et par luminosité. Les échantillons choisis apparaissent dans une barre en bas.',
+                    'nl' => 'Stalen zijn te filteren op kleur en lichtdoorlatendheid. Gekozen stalen staan in een balk onderaan.',
+                ], 'link' => ['route' => 'samples', 'title' => 'samples.title']],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Her hizmet bölgesi sayfasında o bölge için tüm plise perde modelleri listelenir.',
+                    'en' => 'Every service area page lists all pleated blind models for that area.',
+                    'de' => 'Jede Seite eines Servicegebiets zeigt alle Plissee-Modelle für dieses Gebiet.',
+                    'fr' => 'Chaque page de zone desservie présente tous les modèles de stores plissés pour cette zone.',
+                    'nl' => 'Elke pagina van een servicegebied toont alle plisségordijnmodellen voor dat gebied.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Google Haritalar\'dan alınan mağaza değerlendirmeleri kaynağıyla birlikte görünür.',
+                    'en' => 'Store reviews taken from Google Maps show their source.',
+                    'de' => 'Shop-Bewertungen aus Google Maps zeigen ihre Quelle.',
+                    'fr' => 'Les avis sur la boutique repris de Google Maps indiquent leur source.',
+                    'nl' => 'Winkelbeoordelingen uit Google Maps tonen hun bron.',
                 ]],
             ],
         ],

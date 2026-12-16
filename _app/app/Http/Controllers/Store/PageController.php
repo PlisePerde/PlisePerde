@@ -184,7 +184,7 @@ final readonly class PageController implements ContentTypePage
             'usageCatalogue' => $catalogue,
             'usageArea' => $usage instanceof UsageArea ? ['group' => $usage->group_key->getLabel(), 'others' => $sameGroup, 'hub' => $hub] : null,
             'regionHub' => $regionHub,
-            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, ...(array) $around] : null,
+            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, 'products' => $this->infoPages->catalogueCards($locale), ...(array) $around] : null,
             'systems' => $cards,
             'comparisons' => $comparisonCards,
             'alternates' => $this->alternates->for($page, $locale),

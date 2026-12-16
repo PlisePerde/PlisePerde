@@ -67,6 +67,7 @@ final class StoreReviewResource extends Resource
                 TextColumn::make('body')->label(__('admin.reviews.body'))->limit(120)->wrap()->placeholder('—')->searchable(),
                 TextColumn::make('locale')->label(__('content_language.language'))->badge()->placeholder('—')->formatStateUsing(static fn (string $state): string => LanguageLabel::of($state, app()->getLocale())),
                 TextColumn::make('author_display_name')->label(__('admin.reviews.author'))->searchable(),
+                TextColumn::make('source')->label(__('admin.reviews.source'))->badge()->placeholder('—')->formatStateUsing(static fn (string $state): string => $state === 'google_maps' ? (string) __('store.store_reviews.source_google_maps') : $state),
                 TextColumn::make('status')->label(__('admin_common.status'))->badge()->formatStateUsing(static fn (string $state): string => (string) __('customer.reviews.statuses.'.$state)),
                 TextColumn::make('created_at')->label(__('admin.stock.when'))->dateTime()->sortable()->toggleable(isToggledHiddenByDefault: true),
             ])

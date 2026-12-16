@@ -150,6 +150,18 @@
     @endif
 
     @if ($region !== null)
+        @if ($region['products'] !== [])
+            <section class="container-page section-space-bottom" aria-labelledby="region-products-heading" data-region-products>
+                <div class="flex min-w-0 flex-col gap-group">
+                    <x-store.title-block :title="__('store.service_regions.products', ['place' => $region['place']])" :level="2" id="region-products-heading" />
+                    <x-store.grid>
+                        @foreach ($region['products'] as $card)
+                            <li><x-store.product-card :card="$card" :from-price="true" /></li>
+                        @endforeach
+                    </x-store.grid>
+                </div>
+            </section>
+        @endif
         @foreach ([['children', 'region-children'], ['siblings', 'region-siblings']] as [$key, $id])
             @if ($region[$key] !== [])
                 @php $heading = $key === 'children' ? __('store.service_regions.children.'.$region['level']) : __('store.service_regions.siblings'); @endphp

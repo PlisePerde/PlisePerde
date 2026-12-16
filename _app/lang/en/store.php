@@ -591,6 +591,7 @@ return [
     'store_reviews' => [
         'reply' => 'Reply from the Shop',
         'title' => 'Store Reviews',
+        'source_google_maps' => 'Google Maps',
     ],
     'stock_alert' => [
         'card_link' => 'Out of stock, notify me',
@@ -804,6 +805,7 @@ return [
         'open' => 'View Comparison',
     ],
     'service_regions' => [
+        'products' => 'Pleated Blinds for :place',
         'start_heading' => 'Places to Start',
         'visited_heading' => 'Provinces Our Teams Serve',
         'provinces_heading' => 'All Provinces',

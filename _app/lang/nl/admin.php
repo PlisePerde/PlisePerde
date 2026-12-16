@@ -889,6 +889,7 @@ return [
         'statuses' => ['active' => 'Actief', 'suspended' => 'Geschorst', 'anonymized' => 'Geanonimiseerd'],
     ],
     'reviews' => [
+        'source' => 'Bron',
         'title' => 'Beoordelingen',
         'rating' => 'Beoordeling',
         'body' => 'Tekst',

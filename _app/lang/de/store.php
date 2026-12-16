@@ -591,6 +591,7 @@ return [
     'store_reviews' => [
         'reply' => 'Antwort des Shops',
         'title' => 'Shop-Bewertungen',
+        'source_google_maps' => 'Google Maps',
     ],
     'stock_alert' => [
         'card_link' => 'Nicht vorrätig, Benachrichtigung erhalten',
@@ -804,6 +805,7 @@ return [
         'open' => 'Vergleich ansehen',
     ],
     'service_regions' => [
+        'products' => 'Plissees für :place',
         'start_heading' => 'Startpunkte',
         'visited_heading' => 'Provinzen, in denen unsere Teams arbeiten',
         'provinces_heading' => 'Alle Provinzen',

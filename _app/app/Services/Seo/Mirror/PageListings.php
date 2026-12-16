@@ -84,6 +84,7 @@ final class PageListings
         }
 
         if ($region !== null) {
+            $sections[] = $this->section($trans('store.service_regions.products', ['place' => (string) ($region['place'] ?? '')]), (array) ($region['products'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.children.'.($region['level'] ?? 'country')), (array) ($region['children'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.siblings'), (array) ($region['siblings'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.parent'), is_array($region['parent'] ?? null) ? [$region['parent']] : []);

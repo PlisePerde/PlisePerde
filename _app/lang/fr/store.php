@@ -591,6 +591,7 @@ return [
     'store_reviews' => [
         'reply' => 'Réponse de la boutique',
         'title' => 'Avis sur la boutique',
+        'source_google_maps' => 'Google Maps',
     ],
     'stock_alert' => [
         'card_link' => 'Rupture de stock, me prévenir',
@@ -804,6 +805,7 @@ return [
         'open' => 'Voir le comparatif',
     ],
     'service_regions' => [
+        'products' => 'Stores plissés pour :place',
         'start_heading' => 'Points de départ',
         'visited_heading' => 'Provinces où nos équipes interviennent',
         'provinces_heading' => 'Toutes les provinces',

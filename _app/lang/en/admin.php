@@ -889,6 +889,7 @@ return [
         'statuses' => ['active' => 'Active', 'suspended' => 'Suspended', 'anonymized' => 'Anonymized'],
     ],
     'reviews' => [
+        'source' => 'Source',
         'title' => 'Reviews',
         'rating' => 'Rating',
         'body' => 'Review',

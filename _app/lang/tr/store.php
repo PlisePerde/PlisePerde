@@ -591,6 +591,7 @@ return [
     'store_reviews' => [
         'reply' => 'İşletmenin Yanıtı',
         'title' => 'Mağaza Değerlendirmeleri',
+        'source_google_maps' => 'Google Haritalar',
     ],
     'stock_alert' => [
         'card_link' => 'Stokta Yok, Gelince Haber Ver',
@@ -804,6 +805,7 @@ return [
         'open' => 'Karşılaştırmayı İncele',
     ],
     'service_regions' => [
+        'products' => ':place İçin Plise Perdeler',
         'start_heading' => 'Başlangıç Noktaları',
         'visited_heading' => 'Ekiplerimizle Hizmet Verdiğimiz İller',
         'provinces_heading' => 'Tüm İller',

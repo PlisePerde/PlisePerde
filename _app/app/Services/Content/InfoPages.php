@@ -60,7 +60,7 @@ final readonly class InfoPages
 
         return [
             'key' => $key->value,
-            'products' => $listsProducts ? array_map(fn ($item): array => $this->cards->card($item, false), $this->products->for($this->productIds(), $locale)) : [],
+            'products' => $listsProducts ? $this->catalogueCards($locale, config()->integer('listing.catalog_page_products')) : [],
             'varieties' => $key === InfoPageKey::Varieties ? $this->catalogs->cards($locale) : [],
             'colours' => $key === InfoPageKey::Colours ? $this->colours($locale) : [],
             'calculator' => $key === InfoPageKey::PriceCalculator,
@@ -69,16 +69,27 @@ final readonly class InfoPages
     }
 
     /**
-     * The published products in the catalogue order, capped by `listing.catalog_page_products`.
+     * The published products in catalogue order as listing cards. The models and prices pages show the first page of them
+     * (listing.catalog_page_products); a service region page passes no limit and shows every one.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public function catalogueCards(string $locale, ?int $limit = null): array
+    {
+        return array_map(fn ($item): array => $this->cards->card($item, false), $this->products->for($this->productIds($limit), $locale));
+    }
+
+    /**
+     * The published products in the catalogue order, at most `$limit` of them when one is given.
      *
      * @return list<int>
      */
-    private function productIds(): array
+    private function productIds(?int $limit): array
     {
         return array_values(array_map('intval', DB::table('products')
             ->where('status', PublicationStatus::Published->value)
             ->orderBy('catalog_sort_key')->orderBy('id')
-            ->limit((int) config('listing.catalog_page_products'))
+            ->when($limit !== null, static fn ($query) => $query->limit((int) $limit))
             ->pluck('id')->all()));
     }
 

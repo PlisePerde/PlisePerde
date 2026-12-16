@@ -591,6 +591,7 @@ return [
     'store_reviews' => [
         'reply' => 'Reactie van de winkel',
         'title' => 'Winkelbeoordelingen',
+        'source_google_maps' => 'Google Maps',
     ],
     'stock_alert' => [
         'card_link' => 'Niet op voorraad, houd me op de hoogte',
@@ -804,6 +805,7 @@ return [
         'open' => 'Vergelijking bekijken',
     ],
     'service_regions' => [
+        'products' => 'Plissés voor :place',
         'start_heading' => 'Startpunten',
         'visited_heading' => 'Provincies waar onze teams werken',
         'provinces_heading' => 'Alle provincies',

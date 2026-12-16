@@ -900,6 +900,7 @@ return [
         'statuses' => ['active' => 'Etkin', 'suspended' => 'Askıda', 'anonymized' => 'Anonimleştirildi'],
     ],
     'reviews' => [
+        'source' => 'Kaynak',
         'title' => 'Değerlendirmeler',
         'rating' => 'Puan',
         'body' => 'Yorum',

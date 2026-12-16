@@ -14,6 +14,7 @@ use App\Models\OptionGroup;
 use App\Models\Product;
 use App\Models\ProductVariant;
 use App\Settings\ServiceSettings;
+use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Facades\DB;
 
 /**
@@ -35,6 +36,29 @@ final readonly class FabricSamples
     public function feeMinor(): ?int
     {
         return $this->settings->sample_fee_minor;
+    }
+
+    /**
+     * How many samples one order may hold; null while the shop has set no limit.
+     */
+    public function maxPerOrder(): ?int
+    {
+        return $this->settings->sample_max_per_order;
+    }
+
+    /**
+     * The fabrics whose sample already stands in this cart, by their public value key, in the order they were added.
+     *
+     * @return list<string>
+     */
+    public function keysIn(?Cart $cart): array
+    {
+        if (! $cart instanceof Cart) {
+            return [];
+        }
+
+        return array_values(array_map(strval(...), $this->sampleLines($cart)->join('options as o', 'o.id', '=', 'v.fabric_option_id')
+            ->orderBy('i.id')->pluck('o.value_key')->all()));
     }
 
     /**
@@ -76,8 +100,7 @@ final readonly class FabricSamples
             throw new SampleOrderException(SampleOrderException::DISABLED);
         }
 
-        $lines = DB::table('cart_items as i')->join('products as p', 'p.id', '=', 'i.product_id')->join('product_variants as v', 'v.id', '=', 'i.variant_id')
-            ->where('i.cart_id', $cart->id)->where('p.type', ProductType::FabricSample->value);
+        $lines = $this->sampleLines($cart);
 
         if ((clone $lines)->where('v.fabric_option_id', $variant->fabric_option_id)->exists()) {
             throw new SampleOrderException(SampleOrderException::ALREADY_IN_CART);
@@ -88,5 +111,14 @@ final readonly class FabricSamples
         if ($max !== null && (clone $lines)->count() >= $max) {
             throw new SampleOrderException(SampleOrderException::LIMIT_REACHED, $max);
         }
+    }
+
+    /**
+     * The sample lines of a cart, joined to their variant (`i` the line, `v` the variant).
+     */
+    private function sampleLines(Cart $cart): Builder
+    {
+        return DB::table('cart_items as i')->join('products as p', 'p.id', '=', 'i.product_id')->join('product_variants as v', 'v.id', '=', 'i.variant_id')
+            ->where('i.cart_id', $cart->id)->where('p.type', ProductType::FabricSample->value);
     }
 }

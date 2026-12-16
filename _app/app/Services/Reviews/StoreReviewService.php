@@ -160,7 +160,8 @@ final readonly class StoreReviewService
      */
     private function compute(): array
     {
-        $total = DB::table('store_reviews')->where('status', 'approved')->selectRaw('COUNT(*) AS review_count, SUM(rating) AS rating_sum')->first();
+        // Only reviews left on this site count: a review copied from the shop's Google profile shows, but never enters the rating.
+        $total = DB::table('store_reviews')->where('status', 'approved')->whereNull('source')->selectRaw('COUNT(*) AS review_count, SUM(rating) AS rating_sum')->first();
         $count = (int) ($total->review_count ?? 0);
 
         if ($total === null || $count === 0) {
@@ -171,13 +172,13 @@ final readonly class StoreReviewService
     }
 
     /**
-     * @return list<array{rating: int, body: string|null, author: string, date: string, locale: string, reply: string|null, edited: bool}>
+     * @return list<array{rating: int, body: string|null, author: string, date: string, locale: string, reply: string|null, edited: bool, source: string|null}>
      */
     public function latest(int $limit = 3, ?string $firstLocale = null): array
     {
         return array_values(DB::table('store_reviews')->where('status', 'approved')
             ->when($firstLocale !== null, static fn ($query) => $query->orderByRaw('CASE WHEN locale = ? THEN 0 ELSE 1 END', [$firstLocale]))
             ->orderByDesc('id')->limit($limit)->get()
-            ->map(static fn (object $row): array => ['rating' => (int) $row->rating, 'body' => is_string($row->body) ? ContactDetailMask::apply($row->body) : null, 'author' => (string) $row->author_display_name, 'date' => (string) $row->created_at, 'locale' => (string) $row->locale, 'reply' => is_string($row->admin_reply) && $row->admin_reply !== '' ? $row->admin_reply : null, 'edited' => $row->redacted_at !== null])->all());
+            ->map(static fn (object $row): array => ['rating' => (int) $row->rating, 'body' => is_string($row->body) ? ContactDetailMask::apply($row->body) : null, 'author' => (string) $row->author_display_name, 'date' => (string) $row->created_at, 'locale' => (string) $row->locale, 'reply' => is_string($row->admin_reply) && $row->admin_reply !== '' ? $row->admin_reply : null, 'edited' => $row->redacted_at !== null, 'source' => is_string($row->source) && $row->source !== '' ? $row->source : null])->all());
     }
 }

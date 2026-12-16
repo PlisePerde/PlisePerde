@@ -31,6 +31,7 @@ final class StoreReviewInfolist
                     }),
                 TextEntry::make('locale')->label(__('content_language.language'))->badge()->placeholder('—')->formatStateUsing(static fn (string $state): string => LanguageLabel::of($state, app()->getLocale())),
                 TextEntry::make('author_display_name')->label(__('admin.reviews.author')),
+                TextEntry::make('source')->label(__('admin.reviews.source'))->badge()->placeholder('—')->formatStateUsing(static fn (string $state): string => $state === 'google_maps' ? (string) __('store.store_reviews.source_google_maps') : $state),
                 TextEntry::make('status')->label(__('admin_common.status'))->badge()->formatStateUsing(static fn (string $state): string => (string) __('customer.reviews.statuses.'.$state)),
                 TextEntry::make('created_at')->label(__('admin.stock.when'))->dateTime(),
             ]),
