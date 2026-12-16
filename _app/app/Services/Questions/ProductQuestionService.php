@@ -168,7 +168,7 @@ final readonly class ProductQuestionService
     /**
      * Published questions, the most helpful first, then the newest (YRM-46).
      *
-     * @return list<array{id: string, question: string, answer: string, author: string, date: string, locale: string, helpful: int, unhelpful: int, edited: bool}>
+     * @return list<array{id: string, question: string, answer: string, author: string, date: string, asked: string, locale: string, helpful: int, unhelpful: int, edited: bool}>
      */
     public function published(int $productId, int $limit = 20): array
     {
@@ -177,13 +177,13 @@ final readonly class ProductQuestionService
     }
 
     /**
-     * @return list<array{id: string, question: string, answer: string, author: string, date: string, locale: string, helpful: int, unhelpful: int, edited: bool}>
+     * @return list<array{id: string, question: string, answer: string, author: string, date: string, asked: string, locale: string, helpful: int, unhelpful: int, edited: bool}>
      */
     private function readPublished(int $productId, int $limit): array
     {
         return array_values(DB::table('product_questions')->where('product_id', $productId)->where('status', ProductQuestionStatus::Published->value)
             ->orderByDesc('helpful_count')->orderByDesc('id')->limit($limit)->get()
-            ->map(static fn (object $row): array => ['id' => (string) $row->public_id, 'helpful' => (int) $row->helpful_count, 'unhelpful' => (int) $row->unhelpful_count, 'question' => (string) ContactDetailMask::apply((string) $row->question), 'answer' => (string) $row->answer, 'author' => (string) $row->asker_display_name, 'date' => substr((string) $row->answered_at, 0, 10), 'locale' => (string) $row->locale, 'edited' => $row->redacted_at !== null])->all());
+            ->map(static fn (object $row): array => ['id' => (string) $row->public_id, 'helpful' => (int) $row->helpful_count, 'unhelpful' => (int) $row->unhelpful_count, 'question' => (string) ContactDetailMask::apply((string) $row->question), 'answer' => (string) $row->answer, 'author' => (string) $row->asker_display_name, 'date' => substr((string) $row->answered_at, 0, 10), 'asked' => substr((string) $row->created_at, 0, 10), 'locale' => (string) $row->locale, 'edited' => $row->redacted_at !== null])->all());
     }
 
     /**

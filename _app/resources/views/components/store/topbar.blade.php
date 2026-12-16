@@ -17,7 +17,6 @@
             </nav>
         @endif
         <div class="ms-auto flex min-w-0 flex-wrap items-center justify-end gap-x-6 gap-y-1">
-            <x-store.social-links link-class="text-text-body hover:text-text-strong" />
             <x-store.locale-menu :alternates="$alternates" />
             <x-store.region-selector />
         </div>

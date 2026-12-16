@@ -66,7 +66,7 @@ return [
     /*
     | Fixed storefront pages that are indexable (page-map "İ"): they get a canonical, hreflang and a place in the `pages` sitemap.
     */
-    'indexable_store_pages' => ['blog', 'appointment.request', 'site-map'],
+    'indexable_store_pages' => ['blog', 'appointment.request', 'site-map', 'version.history'],
 
     // The read-only catalogue API (spec 060): items per cursor page and how long an answer may be cached.
     'public_api' => [
@@ -109,7 +109,7 @@ return [
             'cookie_preferences' => ['page' => 'cookie.preferences', 'noindex' => true],
             'finder' => ['page' => 'finder', 'noindex' => false],
             'samples' => ['page' => 'samples', 'noindex' => false],
-            'version_history' => ['page' => 'version.history', 'noindex' => true],
+            'version_history' => ['page' => 'version.history', 'noindex' => false],
             'auth_login' => ['panel' => 'auth.login', 'noindex' => true],
             'auth_register' => ['panel' => 'auth.register', 'noindex' => true],
             'auth_password_reset_request' => ['panel' => 'auth.password-reset.request', 'noindex' => true],

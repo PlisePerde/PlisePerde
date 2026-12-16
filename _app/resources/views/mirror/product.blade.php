@@ -89,11 +89,27 @@
 @if ($reviews !== [])
 ## {!! __('store.reviews.title') !!}
 
+@if ($distribution !== [])
+{!! __('product_reviews.distribution.label') !!}:
+
+@foreach ($distribution as $stars => $count)
+- {!! trans_choice('product_reviews.distribution.stars', $stars, ['count' => $stars]) !!}: {!! $count !!}
+@endforeach
+
+@endif
 @foreach ($reviews as $review)
 ### {!! $review['title'] ?? $review['rating'].'/5' !!}
 
-{!! $review['rating'] !!}/5 · {!! $review['author'] !!} · {!! $review['date'] !!}
+{!! $review['rating'] !!}/5 · {!! $review['author'] !!} · {!! __('store.reviews.verified') !!} · {!! $review['date'] !!}
 
+@if ($review['language'] !== null)
+{!! __('product_reviews.written_in', ['language' => $review['language']]) !!}
+
+@endif
+@if ($review['choices'] !== [])
+{!! __('product_reviews.choices') !!}: {!! implode('; ', $review['choices']) !!}
+
+@endif
 @if ($review['edited'])
 _{!! __('reviews.edited_for_privacy') !!}_
 
@@ -120,11 +136,13 @@ _{!! __('reviews.edited_for_privacy') !!}_
 @foreach ($questions as $item)
 ### {!! $item['question'] !!}
 
+{!! $item['author'] !!} · {!! $item['asked'] !!}
+
 @if ($item['edited'])
 _{!! __('reviews.edited_for_privacy') !!}_
 
 @endif
-{!! $answerer !!}: {!! $item['answer'] !!}
+{!! $answerer !!} · {!! $item['answered'] !!}: {!! $item['answer'] !!}
 
 @endforeach
 @endif

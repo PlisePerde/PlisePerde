@@ -10,7 +10,8 @@ use App\Services\Catalog\Colours\ColourSeriesFamilies;
 
 /**
  * The `ProductGroup` of a colour series as Google describes it for variants on pages of their own (ADR-0753): every page of
- * the family carries the same group, describes its own product in full and names the others by their address only.
+ * the family carries the same group, describes its own product in full and names the others by their address only, without
+ * a type: a typed `Product` there is read by validators as a product item missing its name and offer (SD-29).
  */
 final readonly class ProductGroupNode
 {
@@ -33,7 +34,7 @@ final readonly class ProductGroupNode
         $variants = [];
 
         foreach ($family->members as $id => $member) {
-            $variants[] = $id === $product->id ? ['@id' => $productId] : ['@type' => 'Product', 'url' => $member['url']];
+            $variants[] = $id === $product->id ? ['@id' => $productId] : ['url' => $member['url']];
         }
 
         return array_filter([

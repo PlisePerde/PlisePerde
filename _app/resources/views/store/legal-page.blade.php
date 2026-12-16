@@ -7,7 +7,7 @@
 
     <article class="container-page section-space min-w-0">
         <div class="flex min-w-0 flex-col gap-stack break-words hyphens-auto">
-        <x-store.prose>{{ \App\Services\Content\RichText::render($page['body']) }}</x-store.prose>
+        <x-store.prose>{{ new \Illuminate\Support\HtmlString(app(\App\Services\Legal\LegalSectionHeadings::class)->mark($page['body'])) }}</x-store.prose>
 
         @if ($code === 'cookie_policy')
             <x-store.cookie-register />

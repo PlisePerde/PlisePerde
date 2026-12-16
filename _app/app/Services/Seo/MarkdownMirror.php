@@ -26,6 +26,7 @@ use App\Services\Content\RelatedLinks\RelatedLink;
 use App\Services\Content\RelatedLinks\RelatedLinkSets;
 use App\Services\Content\RichText;
 use App\Services\Legal\LegalPages;
+use App\Services\Legal\LegalSectionHeadings;
 use App\Services\Localization\Locales;
 use App\Services\Localization\ShopClock;
 use App\Services\Pricing\PriceDisplay;
@@ -97,6 +98,7 @@ final readonly class MarkdownMirror
         private UtilityPages $utility,
         private Locales $locales,
         private PageListings $listings,
+        private LegalSectionHeadings $legalHeadings,
     ) {}
 
     /**
@@ -625,7 +627,7 @@ final readonly class MarkdownMirror
                 (string) __('mirror.version') => (string) $page['version_no'],
                 (string) __('mirror.effective_at') => $page['effective_at'] === null ? '' : app(ShopClock::class)->displayDate(Carbon::parse($page['effective_at'], 'UTC')),
             ], static fn (string $value): bool => $value !== ''),
-            'body' => trim(RichText::markdown($text, $this->general->site_url, true).($list === '' ? '' : "\n\n".$list)),
+            'body' => trim($this->legalHeadings->markdown($text, $this->general->site_url).($list === '' ? '' : "\n\n".$list)),
             'faq' => [],
             'related' => [],
         ])), $list);

@@ -1,4 +1,4 @@
-@props(['images', 'label' => null])
+@props(['images', 'label' => null, 'variant' => 'grid'])
 
 @php
     $images = array_values($images);
@@ -11,16 +11,18 @@
             'zoomOut' => __('media.zoom_out'),
         ],
     ];
+    // "strip": small fixed thumbnails in one wrapping row, for pictures that sit beside text (a review) rather than fill a column.
+    $strip = $variant === 'strip';
     $name = static fn (array $image, int $i): string => ($image['alt'] ?? '') !== '' ? $image['alt'] : __('media.image_fallback', ['number' => $i + 1]);
 @endphp
 
 @if ($total > 0)
     {{-- Thumbnails that open a full-screen viewer in a native dialog (design-system.md §8): previous and next, zoom, a counter and the caption. The dialog traps focus, closes on Escape and returns focus to the thumbnail. --}}
     <div x-data="storeLightbox(@js($config))" {{ $attributes }} data-lightbox>
-        <ul role="list" @if ($label !== null) aria-label="{{ $label }}" @endif class="grid grid-cols-3 gap-2 sm:grid-cols-4">
+        <ul role="list" @if ($label !== null) aria-label="{{ $label }}" @endif @class(['flex flex-wrap gap-2' => $strip, 'grid grid-cols-3 gap-2 sm:grid-cols-4' => ! $strip])>
             @foreach ($images as $i => $image)
                 <li>
-                    <button type="button" class="tap block aspect-square w-full border border-border active:opacity-70" aria-haspopup="dialog" aria-label="{{ __('media.open_image', ['name' => $name($image, $i)]) }}" x-on:click="open({{ $i }})">
+                    <button type="button" @class(['tap block aspect-square border border-border active:opacity-70', 'size-20 cursor-zoom-in hover:border-border-strong' => $strip, 'w-full' => ! $strip]) aria-haspopup="dialog" aria-label="{{ __('media.open_image', ['name' => $name($image, $i)]) }}" x-on:click="open({{ $i }})">
                         <img src="{{ $image['thumb'] ?? $image['url'] }}" alt="" width="160" height="160" loading="lazy" decoding="async" class="size-full object-cover">
                     </button>
                 </li>

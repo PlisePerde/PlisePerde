@@ -495,7 +495,6 @@ return [
         'verified' => 'Verifizierter Kauf',
         'count' => '{1} :count Bewertung|[2,*] :count Bewertungen',
         'with_photos' => 'Bewertungen mit Fotos (:count)',
-        'all' => 'Alle Bewertungen anzeigen',
     ],
     'cookies' => [
         'title' => 'Cookie-Einstellungen',
@@ -571,6 +570,13 @@ return [
         'needs_script' => 'Für die Merkliste wird JavaScript benötigt.',
     ],
     'questions' => [
+        'answered' => '{1} beantwortete Frage|[2,*] beantwortete Fragen',
+        'count' => '{1} :count beantwortete Frage|[2,*] :count beantwortete Fragen',
+        'none' => 'Zu diesem Produkt wurde noch keine Frage gestellt.',
+        'lead' => 'Das Shop-Team beantwortet jede Frage; nach der Freigabe erscheint die Antwort hier.',
+        'ask' => 'Frage stellen',
+        'form_title' => 'Ihre Frage',
+        'helpful_prompt' => 'War diese Antwort hilfreich?',
         'helpful' => 'Hilfreich',
         'unhelpful' => 'Nicht hilfreich',
         'title' => 'Fragen und Antworten',

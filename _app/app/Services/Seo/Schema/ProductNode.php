@@ -113,9 +113,10 @@ final readonly class ProductNode
     /**
      * @param  array{count: int, average: string, distribution: array<int, int>}|null  $ratingSummary  approved product reviews only; null means none (SD-15, SD-17)
      * @param  list<array{rating: int, title: string|null, body: string|null, author: string, date: string, reply: string|null, locale?: string}>  $reviews  the same approved reviews the page shows
+     * @param  list<array{question: string, answer: string, author: string, date: string, asked: string, locale: string, helpful: int}>  $questions  the published questions the page shows (SD-53)
      * @return array<string, mixed>
      */
-    public function toArray(Product $product, string $name, ?string $description, string $url, string $locale, ?array $ratingSummary, array $reviews, ?ProductVariant $variant = null): array
+    public function toArray(Product $product, string $name, ?string $description, string $url, string $locale, ?array $ratingSummary, array $reviews, ?ProductVariant $variant = null, array $questions = []): array
     {
         $images = array_values($this->localized->ordered($product->getMedia('gallery'), $locale)
             ->map(fn ($media): string => $this->absolute($media->getFullUrl()))->all());
@@ -178,7 +179,38 @@ final readonly class ProductNode
             ], static fn (mixed $value): bool => $value !== null), $reviews);
         }
 
+        if ($questions !== []) {
+            $item['subjectOf'] = $this->questions($questions);
+        }
+
         return $item;
+    }
+
+    /**
+     * The customer questions of the page, each with the shop's one answer, bound to the product through subjectOf (SD-53). Not QAPage,
+     * which Google rules out for a product page with several questions, and not FAQPage, which comes only from the SEO panel's list.
+     *
+     * @param  list<array{question: string, answer: string, author: string, date: string, asked: string, locale: string, helpful: int}>  $questions
+     * @return list<array<string, mixed>>
+     */
+    private function questions(array $questions): array
+    {
+        return array_map(fn (array $question): array => [
+            '@type' => 'Question',
+            'name' => $question['question'],
+            'inLanguage' => $this->context->languageTag($question['locale']),
+            'author' => ['@type' => 'Person', 'name' => $question['author']],
+            'dateCreated' => $question['asked'],
+            'answerCount' => 1,
+            'acceptedAnswer' => [
+                '@type' => 'Answer',
+                'text' => $question['answer'],
+                'inLanguage' => $this->context->languageTag($question['locale']),
+                'author' => ['@id' => $this->context->organizationId()],
+                'dateCreated' => $question['date'],
+                'upvoteCount' => $question['helpful'],
+            ],
+        ], $questions);
     }
 
     /**

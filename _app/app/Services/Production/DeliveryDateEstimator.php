@@ -105,6 +105,26 @@ final readonly class DeliveryDateEstimator
     }
 
     /**
+     * The day one made-to-measure piece ordered now is handed to the carrier: the production end the delivery range starts from,
+     * plus the packing days. The product page's dispatch line states this day, so it never promises less than the range below it.
+     */
+    public function handOverDay(int $leadDays): ?CarbonImmutable
+    {
+        if ($this->production->packing_days === null) {
+            return null;
+        }
+
+        try {
+            $startsAt = now()->addDays($this->production->measurement_wait_days);
+            $plan = $this->scheduler->plan(1, $startsAt);
+        } catch (SchedulingException) {
+            return null;
+        }
+
+        return $this->estimator->addShippingDays($this->notBeforeLeadTime($plan->end, $startsAt, $leadDays), (int) $this->production->packing_days);
+    }
+
+    /**
      * The product's own production time (`production_lead_days`, shipping days) is a floor under the capacity plan: free capacity
      * never makes the goods ready sooner than the time the page promises for producing them.
      */

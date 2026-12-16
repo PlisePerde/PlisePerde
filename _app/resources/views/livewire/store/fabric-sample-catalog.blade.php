@@ -30,12 +30,12 @@
                 @foreach ($fabrics as $fabric)
                     <li class="card-tile flex min-w-0 flex-col" wire:key="sample-{{ $fabric['key'] }}" data-sample>
                         @if ($fabric['image'] !== null)
-                            <img src="{{ $fabric['image']->url }}" srcset="{{ $fabric['image']->srcset }}" sizes="(min-width: 768px) 25vw, 50vw" alt="" width="{{ $fabric['image']->width }}" height="{{ $fabric['image']->height }}" loading="lazy" decoding="async" class="aspect-4/3 w-full object-cover">
+                            <img src="{{ $fabric['image']->url }}" srcset="{{ $fabric['image']->srcset }}" sizes="(min-width: 768px) 25vw, 50vw" alt="{{ $fabric['image']->alt }}" @if (filled($fabric['image']->title ?: $fabric['image']->alt)) title="{{ $fabric['image']->title ?: $fabric['image']->alt }}" @endif aria-hidden="true" width="{{ $fabric['image']->width }}" height="{{ $fabric['image']->height }}" loading="lazy" decoding="async" class="aspect-4/3 w-full object-cover">
                         @elseif ($fabric['colour'] !== null)
                             <svg aria-hidden="true" viewBox="0 0 4 3" preserveAspectRatio="none" class="aspect-4/3 w-full"><rect width="4" height="3" fill="{{ $fabric['colour'] }}" /></svg>
                         @endif
                         <div class="flex min-w-0 grow flex-col justify-between gap-action p-card-compact">
-                            <p class="type-item-title break-words">{{ $fabric['name'] }}</p>
+                            <h2 class="type-item-title break-words">{{ $fabric['name'] }}</h2>
                             <x-store.button type="button" variant="secondary" wire:click="request('{{ $fabric['key'] }}')" wire:loading.attr="disabled">{{ __('product_extras.sample_request') }}<span class="sr-only">: {{ $fabric['name'] }}</span></x-store.button>
                         </div>
                     </li>

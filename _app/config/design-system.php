@@ -22,7 +22,7 @@ foreach (glob(__DIR__.'/design-system-components/*.php') ?: [] as $file) {
 }
 
 $registry = [
-    'version' => '2.4.0',
+    'version' => '2.5.0',
 
     'statuses' => [
         'stable' => 'Production ready, covered by tests and the styleguide, changes follow the versioning policy.',
@@ -1208,7 +1208,7 @@ $registry = [
             'category' => 'Commerce',
             'anatomy' => ['rating', 'text', 'author', 'reply'],
             'use_when' => 'One customer review.',
-            'avoid_when' => 'Questions.',
+            'avoid_when' => 'Questions; a review in the review list of a product page (use product-review).',
             'a11y' => 'Rating as text.',
             'related' => ['store-rating'],
         ],
@@ -1785,6 +1785,13 @@ $registry = [
     ],
 
     'changelog' => [
+        [
+            'version' => '2.5.0',
+            'date' => '2026-12-16',
+            'added' => ['verified-mark: the green seal with an open tick beside the name of a verified buyer, and the --color-verified token (ADR-0817).', 'product-review: one review of a product page, who wrote it beside what they said from the wide breakpoint up, the text folded after twelve lines.', 'rating-distribution variant="summary": the boxed average, rows that filter the reviews in place as toggle buttons (the chosen one dark with a cross) and the photo row; filters write no address (URL-75).'],
+            'changed' => ['stars: a whole value draws its gold and grey stars without a clip path, so a page full of the same rating carries no id twice; the drawing is unchanged.', 'tab-panel takes open, a folded panel that starts open besides the description.', 'lightbox takes variant="strip": 80px thumbnails in one wrapping row, used by the product review.', 'rating-distribution variant="summary" (DS-45n): thin bars, regular muted figures and rows of one height (a finger high on touch, a compact line under a mouse).'],
+            'deprecated' => [],
+        ],
         [
             'version' => '2.4.0',
             'date' => '2026-12-15',

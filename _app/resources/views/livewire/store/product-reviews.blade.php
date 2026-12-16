@@ -1,67 +1,38 @@
 @php($locale = app()->getLocale())
-<div class="flex min-w-0 flex-col gap-stack" data-product-reviews>
-    @if ($summary !== null)
-        <div class="flex min-w-0 flex-col gap-stack sm:flex-row sm:items-center sm:gap-10">
-            <p class="type-body" data-testid="rating-summary">
-                <strong>{{ \App\Services\Reviews\RatingAverage::display($summary['average'], $locale) }}</strong> / 5 · {{ trans_choice('store.reviews.count', $summary['count'], ['count' => $summary['count']]) }}
-            </p>
-            <x-store.rating-distribution :counts="$summary['distribution']" class="max-w-sm flex-1" data-testid="rating-distribution" />
-        </div>
-    @endif
-
-    <div class="flex min-w-0 flex-wrap items-end gap-stack">
-        <x-store.field name="review-sort" :label="__('product_reviews.sort.label')">
-            <x-store.select name="review-sort" wire:model.live="sort" data-testid="review-sort">
-                @foreach ($sorts as $option)
-                    <option value="{{ $option->value }}">{{ __('product_reviews.sort.'.$option->value) }}</option>
-                @endforeach
-            </x-store.select>
-        </x-store.field>
-        @if ($withPhotos > 0)
-            @if ($photosOnly)
-                <x-store.link :href="$allUrl" class="tap type-label inline-flex min-h-11 items-center underline" data-testid="review-photo-filter" aria-current="true">{{ __('store.reviews.all') }}</x-store.link>
-            @else
-                <x-store.link :href="$photosUrl" class="tap type-label inline-flex min-h-11 items-center underline" data-testid="review-photo-filter">{{ __('store.reviews.with_photos', ['count' => $withPhotos]) }}</x-store.link>
-            @endif
-        @endif
+<x-store.columns layout="sidebar-left" class="lg:gap-x-10" data-product-reviews>
+    <div class="min-w-0 lg:sticky lg:top-stack lg:low:static" data-testid="rating-summary">
+        <x-store.rating-distribution variant="summary" :counts="$summary['distribution'] ?? []" :average="$summary['average'] ?? null" :selected="$stars" action="showStars" :photos="$withPhotos" photos-action="togglePhotos" :photos-selected="$photosOnly" data-testid="rating-distribution" />
     </div>
-
-    <ul class="flex min-w-0 flex-col gap-stack">
-        @foreach ($reviews as $review)
-            <li class="flex min-w-0 flex-col gap-title-desc border border-border p-card" wire:key="review-{{ $review['id'] }}" data-testid="review">
-                <p class="type-caption flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1"><span class="inline-flex gap-0.5 text-text-strong" aria-hidden="true" data-review-stars="{{ $review['rating'] }}">@for ($star = 1; $star <= 5; $star++)<x-store.icon name="star" size="sm" :class="$star <= $review['rating'] ? 'fill-current' : 'text-text-muted'" />@endfor</span><span class="sr-only">{{ __('product_reviews.rating_of', ['rating' => $review['rating']]) }}</span><span class="min-w-0 break-words">{{ $review['author'] }} · {{ app(\App\Services\Localization\ShopClock::class)->displayDate($review['date']) }} · {{ __('store.reviews.verified') }}</span></p>
-                @if ($review['locale'] !== $locale)
-                    <p class="type-caption" data-testid="review-language">{{ __('product_reviews.written_in', ['language' => \App\Services\Localization\LanguageLabel::of($review['locale'], $locale)]) }}</p>
-                @endif
-                @if ($review['title'])
-                    <h3 class="type-card-title break-words" lang="{{ $review['locale'] }}">{{ $review['title'] }}</h3>
-                @endif
-                @if ($review['body'] !== null)
-                    <p class="type-body break-words" lang="{{ $review['locale'] }}">{{ $review['body'] }}</p>
-                @endif
-                @if ($review['edited'])
-                    <x-store.edited-notice />
-                @endif
-                @if ($review['choices'] !== [])
-                    <ul class="type-caption flex flex-wrap gap-x-4" aria-label="{{ __('product_reviews.choices') }}" data-testid="review-choices">
-                        @foreach ($review['choices'] as $choice)
-                            <li>{{ $choice }}</li>
-                        @endforeach
-                    </ul>
-                @endif
-                @if ($review['photos'] !== [])
-                    @php($photos = array_map(static fn (int $index, string $fileName): array => ['url' => route('review.photo', $fileName), 'alt' => $review['author'].' · '.($index + 1)], array_keys($review['photos']), array_values($review['photos'])))
-                    @php($photosLabel = __('product_reviews.photos_of', ['author' => $review['author']]))
-                    <x-store.lightbox :images="$photos" :label="$photosLabel" class="max-w-sm" />
-                @endif
-                @if ($review['reply'])
-                    <p class="type-body border-s border-border-subtle ps-3 break-words"><strong>{{ $brandName }}:</strong> {{ $review['reply'] }}</p>
-                @endif
-            </li>
-        @endforeach
-    </ul>
-
-    @if ($hasMore)
-        <div><x-store.button type="button" variant="secondary" wire:click="showMore" wire:loading.attr="disabled" data-testid="reviews-more">{{ __('product_reviews.more') }}</x-store.button></div>
-    @endif
-</div>
+    <div class="flex min-w-0 flex-col gap-stack">
+        <p class="sr-only" role="status" aria-live="polite" aria-atomic="true" data-review-status>{{ trans_choice('store.reviews.count', $total, ['count' => \Illuminate\Support\Number::format($total, locale: $locale)]) }}</p>
+        <div class="flex min-w-0 flex-wrap items-center justify-between gap-x-stack gap-y-2" data-review-toolbar>
+            @if ($filterLabel !== null)
+                <x-store.filter-chip :label="$filterLabel" wire:click="showAll" data-review-lens-chip />
+            @endif
+            <x-store.field name="review-sort" :label="__('product_reviews.sort.label')" class="ms-auto max-lg:hidden lg:flex-row lg:items-center lg:gap-action" data-review-sort>
+                <x-store.select name="review-sort" :options="$sortOptions" :selected="$sort" wire:model.live="sort" data-testid="review-sort" />
+            </x-store.field>
+            <div class="ms-auto flex min-w-0 items-center gap-action lg:hidden" data-review-sort>
+                <span id="review-sort-label" class="type-label break-words text-text-strong">{{ __('product_reviews.sort.label') }}</span>
+                <x-store.button variant="secondary" size="sm" id="review-sort-button" aria-labelledby="review-sort-label review-sort-button" aria-haspopup="dialog" x-on:click="$dispatch('open-review-sort', { trigger: $el })" data-review-sort-button>{{ $sortOptions[$sort] }}<x-store.icon name="chevron-up-down" size="sm" /></x-store.button>
+            </div>
+        </div>
+        <ul role="list" class="flex min-w-0 flex-col divide-y divide-border border-y border-border" wire:loading.class="opacity-60" wire:loading.attr="aria-busy" wire:target="showStars, togglePhotos, showAll, sort">
+            @foreach ($reviews as $review)
+                <li class="min-w-0 py-group focus-visible:focus-ring-inset" tabindex="-1" wire:key="review-{{ $review['id'] }}" data-testid="review" data-review-item>
+                    <x-store.product-review :review="$review" :reply-author="$brandName" />
+                </li>
+            @endforeach
+        </ul>
+        @if ($total > $pageSize)
+            <x-store.load-more id="reviews-more" class="self-center" :shown="count($reviews)" :total="$total" :action="$hasMore ? 'showMore' : null" data-testid="reviews-more" data-reviews-more />
+        @endif
+        <x-store.bottom-sheet name="review-sort" :title="__('product_reviews.sort.label')">
+            <x-store.fieldset :legend="__('product_reviews.sort.label')" legend-hidden gap="gap-0">
+                @foreach ($sortOptions as $value => $label)
+                    <x-store.radio name="review-sort-sheet" :value="$value" :label="$label" :checked="$sort === $value" wire:model.live="sort" x-on:change="$dispatch('close-review-sort')" />
+                @endforeach
+            </x-store.fieldset>
+        </x-store.bottom-sheet>
+    </div>
+</x-store.columns>

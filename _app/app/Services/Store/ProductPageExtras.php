@@ -255,6 +255,16 @@ final readonly class ProductPageExtras
     }
 
     /**
+     * The published warranty and after-sales text of the language, under the warranty tab's periods; null while it is not published.
+     *
+     * @return array{label: string, url: string}|null
+     */
+    public function warrantyLink(string $locale): ?array
+    {
+        return $this->legal->link('warranty_policy', $locale);
+    }
+
+    /**
      * The warranty periods the shop gives for this product, per part, from the active warranty terms of the product and of the
      * options it offers (the longest one when several apply); empty when none is recorded. The contract names this page as the
      * place where the period is stated.

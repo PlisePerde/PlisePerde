@@ -2379,6 +2379,7 @@ return array(
     'App\\Services\\Legal\\LegalPages' => $baseDir . '/app/Services/Legal/LegalPages.php',
     'App\\Services\\Legal\\LegalPlaceholders' => $baseDir . '/app/Services/Legal/LegalPlaceholders.php',
     'App\\Services\\Legal\\LegalReviewPdf' => $baseDir . '/app/Services/Legal/LegalReviewPdf.php',
+    'App\\Services\\Legal\\LegalSectionHeadings' => $baseDir . '/app/Services/Legal/LegalSectionHeadings.php',
     'App\\Services\\Legal\\LegalTranslationGaps' => $baseDir . '/app/Services/Legal/LegalTranslationGaps.php',
     'App\\Services\\Legal\\LegalVersionPublishedHandler' => $baseDir . '/app/Services/Legal/LegalVersionPublishedHandler.php',
     'App\\Services\\Legal\\LegalVersionService' => $baseDir . '/app/Services/Legal/LegalVersionService.php',

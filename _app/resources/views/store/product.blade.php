@@ -23,7 +23,7 @@
         $hasProductionLine = $isMadeToMeasure && $leadDays;
     @endphp
     <section class="container-page section-space flex min-w-0 flex-wrap items-start gap-x-14 gap-y-group">
-        <div class="product-media flex min-w-0 flex-1 basis-[32rem] flex-col gap-title-desc">
+        <div class="product-media flex min-w-0 flex-1 basis-[32rem] flex-col gap-stack">
             <x-store.product-media :gallery="$gallery" :video="$video" :name="$name" :badges="$mediaBadges" :top-end="$measureBadge" :top-end-hint="__('product_page.badge.made_to_measure_hint')" />
             @php
                 // The short facts sit in a divided row like the production row on the right; the tags are a line of their own below it.
@@ -210,7 +210,7 @@
         </div>
     @endif
     <section class="container-page section-space-bottom min-w-0" aria-label="{{ __('product_page.tabs.label') }}">
-        <x-store.tabs :tabs="$tabs" :folded="$sectionsFolded">
+        <x-store.tabs :tabs="$tabs" :initial="$photosOnly && $ratingSummary ? 'reviews' : null" :folded="$sectionsFolded">
             @if ($description || $descriptionBlocks !== [])
                 <x-store.tab-panel id="description" :title="__('product_page.tabs.description')" :heading="__('product_page.tabs.description_heading', ['name' => $name])">
                     @if ($descriptionHtml)
@@ -223,29 +223,32 @@
             @endif
             @if ($specifications !== [])
                 <x-store.tab-panel id="specs" :title="__('store.specs.title')" :heading="__('product_page.tabs.specs_heading', ['name' => $name])">
-                    <x-store.spec-table :rows="$specifications" :tabular="[__('store.specs.width'), __('store.specs.height')]" />
+                    <x-store.spec-table :rows="$specifications" :tabular="[__('store.specs.width'), __('store.specs.height')]" split />
                     <x-store.fabric-table :columns="$fabricTable['columns']" :rows="$fabricTable['rows']" class="pt-stack" />
                 </x-store.tab-panel>
             @endif
             <x-store.tab-panel id="delivery" :title="__('storefront_states.delivery_tab')">
-                <div class="type-body flex min-w-0 flex-col gap-paragraph" data-delivery-tab>
+                <div class="type-body flex min-w-0 flex-col gap-stack" data-delivery-tab>
                     @if ($shippingNote !== null)
-                        <p data-shipping-note>{{ $shippingNote }}</p>
+                        <p class="flex min-w-0 items-start gap-action text-text-strong" data-shipping-note><x-store.icon name="truck" size="md" class="shrink-0 text-text-muted" /><span class="min-w-0 break-words">{{ $shippingNote }}</span></p>
                     @endif
                     @if ($parcelFacts !== [])
-                        <div data-product-parcel>
+                        <dl @class(['grid gap-px border border-border bg-border', 'sm:grid-cols-2' => count($parcelFacts) > 1]) data-product-parcel>
                             @foreach ($parcelFacts as $fact)
-                                <p data-product-fact="{{ $fact['key'] }}">{{ $fact['label'] }}: <bdi>{{ $fact['value'] }}</bdi></p>
+                                <div class="flex min-w-0 flex-col gap-title-desc-tight bg-surface p-card" data-product-fact="{{ $fact['key'] }}">
+                                    <dt class="type-label break-words text-text-muted">{{ $fact['label'] }}</dt>
+                                    <dd class="type-card-title break-words tabular-nums text-text-strong"><bdi>{{ $fact['value'] }}</bdi></dd>
+                                </div>
                             @endforeach
-                        </div>
+                        </dl>
                     @endif
                     @if ($isMadeToMeasure)
-                        <p>{{ __('store.wizard.withdrawal_exempt') }}</p>
+                        <p class="max-w-prose border-s-2 border-border-emphasis ps-card" data-withdrawal-note>{{ __('store.wizard.withdrawal_exempt') }}</p>
                     @endif
                     @if ($deliveryLinks !== [])
-                        <ul role="list" class="flex flex-col">
+                        <ul role="list" class="flex min-w-0 flex-wrap gap-x-group gap-y-title-desc">
                             @foreach ($deliveryLinks as $link)
-                                <li><x-store.link :href="$link['url']" class="tap inline-flex items-center underline">{{ $link['label'] }}</x-store.link></li>
+                                <li class="min-w-0"><x-store.link :href="$link['url']" class="tap inline-flex items-center gap-1.5 underline">{{ $link['label'] }}<x-store.icon name="arrow-right" size="sm" /></x-store.link></li>
                             @endforeach
                         </ul>
                     @else
@@ -256,7 +259,7 @@
             </x-store.tab-panel>
             @if ($warranty !== [])
                 <x-store.tab-panel id="warranty" :title="__('product_page.warranty.title')">
-                    <x-store.product-warranty :rows="$warranty" bare />
+                    <x-store.product-warranty :rows="$warranty" :link="$warrantyLink" bare />
                 </x-store.tab-panel>
             @endif
             @if ($certificates !== [])
@@ -280,8 +283,8 @@
                 </x-store.tab-panel>
             @endif
             @if ($ratingSummary)
-                <x-store.tab-panel id="reviews" :title="__('store.reviews.title')">
-                    <livewire:store.product-reviews :product-id="$productId" :photos-only="$photoFilter['on']" :all-url="$photoFilter['offUrl']" :photos-url="$photoFilter['onUrl']" />
+                <x-store.tab-panel id="reviews" :title="__('store.reviews.title')" :open="$photosOnly">
+                    <livewire:store.product-reviews :product-id="$productId" :photos-only="$photosOnly" />
                 </x-store.tab-panel>
             @endif
             <x-store.tab-panel id="questions" :title="__('product_page.tabs.questions')">

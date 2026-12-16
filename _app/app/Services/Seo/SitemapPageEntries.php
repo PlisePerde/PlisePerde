@@ -25,6 +25,9 @@ final readonly class SitemapPageEntries
 {
     private const int BLOG_FINGERPRINT_POSTS = 100;
 
+    /** @var array<string, string> indexable store pages that are not footer links: page-map key => title translation key */
+    private const array LABELS = ['version.history' => 'version_history.title'];
+
     public function __construct(
         private HomeAlternates $home,
         private RouteAlternates $routes,
@@ -90,7 +93,7 @@ final readonly class SitemapPageEntries
             ? $this->listed(SeoTarget::ROUTE_BLOG_INDEX, $locale, $loc)
             : $this->resolver->isIndexableLocale($locale);
 
-        return $listed ? $this->entry($page, $locale, $loc, $this->routes->all($page), $page === 'blog' ? [$this->posts->latest($locale, self::BLOG_FINGERPRINT_POSTS)] : [$loc], (string) __(FooterPageLinks::FIXED[$page], [], $locale)) : null;
+        return $listed ? $this->entry($page, $locale, $loc, $this->routes->all($page), $page === 'blog' ? [$this->posts->latest($locale, self::BLOG_FINGERPRINT_POSTS)] : [$loc], (string) __(FooterPageLinks::FIXED[$page] ?? self::LABELS[$page], [], $locale)) : null;
     }
 
     /**

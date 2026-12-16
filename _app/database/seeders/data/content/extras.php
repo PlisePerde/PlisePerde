@@ -26,7 +26,6 @@ return [
         'duz-plise-perde' => ['tr' => 'Düz plise perde', 'en' => 'Plain pleated blind', 'de' => 'Einfarbiges Plissee', 'fr' => 'Store plissé uni', 'nl' => 'Effen plisségordijn'],
         'blackout-plise-perde' => ['tr' => 'Blackout plise perde', 'en' => 'Blackout pleated blind', 'de' => 'Verdunkelndes Plissee', 'fr' => 'Store plissé occultant', 'nl' => 'Verduisterend plisségordijn'],
         'gece-gunduz-plise-perde' => ['tr' => 'Gece gündüz plise perde', 'en' => 'Day and night pleated blind', 'de' => 'Tag-und-Nacht-Plissee', 'fr' => 'Store plissé jour et nuit', 'nl' => 'Dag-en-nacht plisségordijn'],
-        'cam-balkon-plise-perde' => ['tr' => 'Cam balkon plise perde', 'en' => 'Pleated blind for a glass balcony', 'de' => 'Plissee für den Glasbalkon', 'fr' => 'Store plissé pour balcon vitré', 'nl' => 'Plisségordijn voor een glazen balkon'],
         'honeycomb-plise-perde' => ['tr' => 'Petekli plise perde', 'en' => 'Honeycomb pleated blind', 'de' => 'Wabenplissee', 'fr' => 'Store plissé nid d’abeille', 'nl' => 'Honingraat plisségordijn'],
         'duet-plise-perde' => ['tr' => 'Düet plise perde', 'en' => 'Duette pleated blind', 'de' => 'Duo-Plissee', 'fr' => 'Store plissé duo', 'nl' => 'Duo plisségordijn'],
     ],

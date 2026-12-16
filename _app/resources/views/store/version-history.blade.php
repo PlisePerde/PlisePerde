@@ -8,7 +8,7 @@
     $badges = ['new' => 'new', 'improvement' => 'made-to-measure', 'fix' => 'sold-out', 'content' => 'sold-out'];
 @endphp
 
-<x-store.layout :title="__('version_history.title')" store-page="version.history" robots="noindex, follow" page-type="content">
+<x-store.layout :title="__('version_history.title')" store-page="version.history" page-type="content">
     <x-slot:header>
         <x-store.header />
     </x-slot:header>

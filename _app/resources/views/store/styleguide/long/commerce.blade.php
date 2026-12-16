@@ -28,6 +28,7 @@
     $sgCommerceCounts = [5 => 1234567, 4 => 7654321, 1 => 1];
     $sgCommerceUrls = [5 => '#main', 4 => '#main'];
     $sgCommerceReview = ['rating' => 5, 'author' => $long['name'], 'date' => '2026-12-01', 'locale' => 'de', 'body' => $long['text'].' '.$long['code'], 'edited' => true];
+    $sgCommerceProductReview = ['id' => 'sg-l-review', 'rating' => 4, 'title' => $long['title'], 'body' => $long['text'].' '.$long['code'], 'author' => $long['name'], 'date' => '2026-12-01', 'reply' => $long['text'], 'photos' => [], 'locale' => 'de', 'choices' => [$long['word'].': '.$long['title']], 'edited' => true];
     $sgCommerceOffers = [['id' => 1, 'title' => $long['title'], 'body' => $long['text'], 'url' => '#main', 'discount' => '50']];
     $sgCommerceRows4 = [['title' => $long['title'], 'amount' => $amount], ['title' => $long['code'], 'amount' => null]];
     $sgCommerceIssues = [['message' => $long['error'], 'url' => '#main']];
@@ -202,6 +203,13 @@
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="rating-distribution" id="sg-l-rating-distribution">
     <x-store.rating-distribution :counts="$sgCommerceCounts" average="4.9" :urls="$sgCommerceUrls" :selected="5" clear-url="#main" />
+    <x-store.rating-distribution variant="summary" :counts="$sgCommerceCounts" average="4.9" action="showStars" :selected="5" :photos="1234567" photos-action="togglePhotos" />
+</div>
+<div class="sg-long" data-specimen="long" data-specimen-of="verified-mark" id="sg-l-verified-mark" lang="{{ $german }}">
+    <x-store.verified-mark :label="$long['title']" />
+</div>
+<div class="sg-long" data-specimen="long" data-specimen-of="product-review" id="sg-l-product-review" lang="{{ $german }}">
+    <x-store.product-review :review="$sgCommerceProductReview" :reply-author="$long['word']" />
 </div>
 <div class="sg-long on-inverse bg-surface-inverse p-4" data-specimen="long" data-specimen-of="google-rating" id="sg-l-google-rating">
     <x-store.google-rating />

@@ -27,6 +27,7 @@
     $declinedActions = [['label' => 'Try again', 'href' => '#main', 'variant' => 'primary'], ['label' => 'Change payment method', 'href' => '#main', 'variant' => 'secondary']];
     $timedOutActions = [['label' => 'Change payment method', 'href' => '#main', 'variant' => 'secondary']];
     $steps = ['We prepare your blinds to your measurements.', 'You get an e-mail when the parcel is handed to the carrier.', 'Installation instructions are inside the box.'];
+    $productReview = ['id' => 'sg-review', 'rating' => 4, 'title' => $products[0]['name'], 'body' => implode(' ', $steps), 'author' => 'A. K.', 'date' => '2026-12-01 09:15:00', 'reply' => $steps[2], 'photos' => [], 'locale' => app()->getLocale(), 'choices' => [$appliedButtons[0]['label'], $appliedButtons[1]['label']], 'edited' => false];
     $documents = [['label' => 'Order summary', 'url' => '#main'], ['label' => 'Pre-information form', 'url' => '#main']];
 @endphp
 
@@ -104,6 +105,20 @@
             <x-store.rating-distribution :counts="$stars" average="4.6" :urls="$starUrls" :selected="4" clear-url="#main" />
             <x-store.rating-distribution :counts="$singleStar" average="5" :urls="$starUrls" />
             <x-store.rating-distribution :counts="[]" />
+        </div>
+    </section>
+
+    <section class="flex flex-col gap-6" aria-labelledby="sg-review-summary">
+        <h3 id="sg-review-summary" class="heading-card">Review summary and product review</h3>
+        <p class="text-sm text-text-body">The summary variant of a product page: rows filter the reviews in place through a Livewire action (toggle buttons, no address); the chosen row is dark with a cross; rows that cannot change the list stay plain. Below it the verified seal and one review.</p>
+        <div class="specimens max-w-md">
+            <x-store.rating-distribution variant="summary" :counts="$stars" average="4.6" action="showStars" :photos="3" photos-action="togglePhotos" />
+            <x-store.rating-distribution variant="summary" :counts="$stars" average="4.6" action="showStars" :selected="4" :photos="3" photos-action="togglePhotos" />
+            <x-store.rating-distribution variant="summary" :counts="$singleStar" average="5" action="showStars" />
+        </div>
+        <div class="specimens">
+            <x-store.verified-mark />
+            <x-store.product-review :review="$productReview" :reply-author="app(\App\Settings\GeneralSettings::class)->brand_name" />
         </div>
     </section>
 

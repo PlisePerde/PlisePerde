@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Schema;
 
+use App\Services\Reviews\StoreReviewService;
 use App\Settings\ContactSettings;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
@@ -11,13 +12,14 @@ use Illuminate\Support\Carbon;
 
 /**
  * The shop as a local business (SD-21…SD-24): address, position, opening hours, dated exceptions and map from the contact
- * settings, so the structured data, the footer, the contact page, the mirrors and llms.txt show the same facts.
+ * settings, so the structured data, the footer, the contact page, the mirrors and llms.txt show the same facts. Its rating is
+ * the approved store reviews the footer shows on every page (SD-16, ADR-0816); the Google profile score never enters it.
  */
 final readonly class StoreNode
 {
     private const array DAYS = ['mon' => 'Monday', 'tue' => 'Tuesday', 'wed' => 'Wednesday', 'thu' => 'Thursday', 'fri' => 'Friday', 'sat' => 'Saturday', 'sun' => 'Sunday'];
 
-    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo) {}
+    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo, private StoreReviewService $storeReviews) {}
 
     /**
      * @return array<string, mixed>
@@ -38,9 +40,22 @@ final readonly class StoreNode
             'geo' => is_numeric($contact->latitude) && is_numeric($contact->longitude) ? ['@type' => 'GeoCoordinates', 'latitude' => (float) $contact->latitude, 'longitude' => (float) $contact->longitude] : null,
             'openingHoursSpecification' => $this->weekly(),
             'specialOpeningHoursSpecification' => $this->dated(),
+            'aggregateRating' => $this->rating(),
         ];
 
         return array_filter($shop, static fn (mixed $value): bool => ! in_array($value, ['', null, []], true));
+    }
+
+    /**
+     * The approved store reviews as one rating, or nothing while there is none (SD-17).
+     *
+     * @return array<string, string>|null
+     */
+    private function rating(): ?array
+    {
+        $summary = $this->storeReviews->summary();
+
+        return $summary === null ? null : ['@type' => 'AggregateRating', 'ratingValue' => $summary['average'], 'reviewCount' => (string) $summary['count'], 'bestRating' => '5', 'worstRating' => '1'];
     }
 
     /**

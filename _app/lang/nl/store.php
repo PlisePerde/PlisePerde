@@ -495,7 +495,6 @@ return [
         'verified' => 'Geverifieerde aankoop',
         'count' => '{1} :count beoordeling|[2,*] :count beoordelingen',
         'with_photos' => 'Beoordelingen met foto’s (:count)',
-        'all' => 'Alle beoordelingen tonen',
     ],
     'cookies' => [
         'title' => 'Cookievoorkeuren',
@@ -571,6 +570,13 @@ return [
         'needs_script' => 'Voor favorieten is JavaScript nodig.',
     ],
     'questions' => [
+        'answered' => '{1} beantwoorde vraag|[2,*] beantwoorde vragen',
+        'count' => '{1} :count beantwoorde vraag|[2,*] :count beantwoorde vragen',
+        'none' => 'Over dit product is nog geen vraag gesteld.',
+        'lead' => 'Het winkelteam beantwoordt elke vraag; na goedkeuring verschijnt het antwoord hier.',
+        'ask' => 'Vraag stellen',
+        'form_title' => 'Uw vraag',
+        'helpful_prompt' => 'Was dit antwoord nuttig?',
         'helpful' => 'Nuttig',
         'unhelpful' => 'Niet nuttig',
         'title' => 'Vragen en antwoorden',

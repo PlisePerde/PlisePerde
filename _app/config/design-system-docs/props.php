@@ -1200,6 +1200,7 @@ return [
         'props' => [
             'images' => 'Picture rows.',
             'label' => 'Name of the gallery.',
+            'variant' => '"grid" (default: three or four columns that fill the width) or "strip" (80px thumbnails in one wrapping row, for pictures beside text such as a review).',
         ],
     ],
     'line-choices' => [
@@ -1827,6 +1828,11 @@ return [
             'urls' => 'Filter address per star.',
             'selected' => 'Chosen star.',
             'clearUrl' => 'Address that clears the star filter.',
+            'variant' => 'default, or summary for the review summary of a product page.',
+            'action' => 'Summary: the Livewire action a filter row runs with its star; without it the rows stay plain.',
+            'photos' => 'Summary: how many reviews have photos; the photo row shows when there are any.',
+            'photosAction' => 'Summary: the Livewire action of the photo row.',
+            'photosSelected' => 'Summary: the photo row is the chosen filter.',
         ],
     ],
     'region-selector' => [
@@ -2261,6 +2267,8 @@ return [
         'props' => [
             'id' => 'Panel id.',
             'title' => 'Panel heading.',
+            'heading' => 'The panel\'s own h2 when it says more than the short tab label (SEO-05c).',
+            'open' => 'A folded panel that starts open besides the description.',
         ],
         'slots' => [
             'default' => 'Panel body.',
@@ -2454,6 +2462,18 @@ return [
         'props' => [
             'items' => 'Badges with icon, label and sentence; empty means the shop set.',
             'layout' => 'row or grid.',
+        ],
+    ],
+    'verified-mark' => [
+        'props' => [
+            'label' => 'The words beside the seal; Verified buyer when left out.',
+            'labelHidden' => 'Keeps the words for assistive technology only.',
+        ],
+    ],
+    'product-review' => [
+        'props' => [
+            'review' => 'One row of ReviewService::approved(): id, rating, title, body, author, date, reply, photos, locale, choices, edited.',
+            'replyAuthor' => 'The name above the shop\'s reply, the brand name from the settings.',
         ],
     ],
     'stars' => [

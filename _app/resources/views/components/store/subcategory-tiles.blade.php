@@ -8,8 +8,12 @@
                 <li class="min-w-0">
                     <x-store.link :href="$category['url']" class="tap group flex h-full flex-col">
                         <span class="blueprint block aspect-square overflow-hidden">
-                            @if ($category['image'] !== null)
-                                <img src="{{ $category['image'] }}" alt="" width="320" height="320" loading="lazy" decoding="async" class="size-full object-cover">
+                            {{-- The library's alt text of the page's language (or the category's name, ResponsiveImages); hidden from screen readers, which read the name below. --}}
+                            @php($picture = $category['picture'] ?? null)
+                            @if ($picture instanceof \App\Data\Media\ResponsiveImage)
+                                <img src="{{ $picture->thumb }}" srcset="{{ $picture->srcset }}" sizes="(min-width: 1024px) 16vw, (min-width: 768px) 25vw, 50vw" alt="{{ $picture->alt }}" @if (filled($picture->title ?: $picture->alt)) title="{{ $picture->title ?: $picture->alt }}" @endif aria-hidden="true" width="320" height="320" loading="lazy" decoding="async" class="size-full object-cover">
+                            @elseif (($category['image'] ?? null) !== null)
+                                <img src="{{ $category['image'] }}" alt="{{ $category['name'] }}" title="{{ $category['name'] }}" aria-hidden="true" width="320" height="320" loading="lazy" decoding="async" class="size-full object-cover">
                             @endif
                         </span>
                         <span class="type-card-title min-w-0 break-words py-card-compact group-hover:text-action-primary">{{ $category['name'] }}</span>

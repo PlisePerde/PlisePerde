@@ -43,13 +43,6 @@ return [
             'fr' => 'Un tissu tamisant et un tissu assombrissant réunis : vous réglez la lumière toute la journée.',
             'nl' => 'Lichtdoorlatende en verduisterende stof in één gordijn: u regelt de hele dag het licht.',
         ],
-        'Cam Balkon Plise Perde' => [
-            'tr' => 'Cam balkon kanatlarınızın ölçüsüne göre üretilen, cama yakın duran plise perdeler.',
-            'en' => 'Pleated blinds made to the size of your balcony glazing panels, sitting close to the glass.',
-            'de' => 'Plissees nach Maß für die Flügel Ihres Glasbalkons, nah an der Scheibe.',
-            'fr' => 'Stores plissés aux dimensions des vantaux de votre balcon vitré, au plus près de la vitre.',
-            'nl' => 'Plisségordijnen op maat van de glaspanelen van uw balkon, dicht tegen het glas.',
-        ],
         'Petekli Plise Perde' => [
             'tr' => 'Petek yapılı kumaşıyla pencerenizin ölçüsüne göre üretilen plise perdeler.',
             'en' => 'Pleated blinds with a honeycomb fabric, made to the size of your window.',

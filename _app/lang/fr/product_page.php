@@ -22,6 +22,7 @@ return [
     'warranty' => [
         'title' => 'Garantie',
         'months' => '{1} :count mois|[2,*] :count mois',
+        'unit' => '{1} mois|[2,*] mois',
         'components' => ['motor' => 'Moteur', 'mechanism' => 'Mécanisme', 'fabric' => 'Tissu', 'profile' => 'Profilé'],
     ],
     // The short names the page prints for two of the facts; the long names above stay in the mirrors and the panel.

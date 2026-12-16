@@ -553,13 +553,19 @@ final readonly class JsonLdBuilder
         $page['about'] = ['@id' => $url.'#brand'];
         $page['mainEntity'] = ['@id' => $url.'#brand'];
 
+        $brand = array_filter(['@type' => 'Brand', '@id' => $url.'#brand', 'name' => $name, 'url' => $url, 'description' => $summary === '' ? null : $summary, 'mainEntityOfPage' => ['@id' => $url.'#webpage']]);
+        $nodes = [$page, $brand];
+
+        // The listed products as list items, not typed products: a `Product` without its offer is an invalid product item.
         if ($products !== []) {
-            $page['hasPart'] = array_map(static fn (array $item): array => ['@type' => 'Product', 'name' => $item['name'], 'url' => $item['url']], $products);
+            $nodes[] = ['@type' => 'ItemList', '@id' => $url.'#list', 'numberOfItems' => count($products), 'itemListElement' => array_map(
+                static fn (array $item, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'url' => $item['url'], 'name' => $item['name']],
+                $products,
+                array_keys($products),
+            )];
         }
 
-        $brand = array_filter(['@type' => 'Brand', '@id' => $url.'#brand', 'name' => $name, 'url' => $url, 'description' => $summary === '' ? null : $summary, 'mainEntityOfPage' => ['@id' => $url.'#webpage']]);
-
-        return $this->document($url, $locale, $breadcrumbs, [$page, $brand, ...$this->faq($url, $locale, $faq)]);
+        return $this->document($url, $locale, $breadcrumbs, [...$nodes, ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
@@ -694,12 +700,13 @@ final readonly class JsonLdBuilder
      * @param  array{count: int, average: string, distribution: array<int, int>}|null  $ratingSummary  approved product reviews only; null means none (SD-15, SD-17)
      * @param  list<array{rating: int, title: string|null, body: string|null, author: string, date: string, reply: string|null, locale?: string}>  $reviews  the same approved reviews the page shows
      * @param  list<Question>  $faq
+     * @param  list<array{question: string, answer: string, author: string, date: string, asked: string, locale: string, helpful: int}>  $questions  the published questions the page shows (SD-53)
      * @return array<string, mixed>
      */
-    public function product(Product $product, string $name, ?string $description, string $url, array $breadcrumbs, ?array $ratingSummary = null, array $reviews = [], ?string $locale = null, array $faq = [], ?ProductVariant $variant = null): array
+    public function product(Product $product, string $name, ?string $description, string $url, array $breadcrumbs, ?array $ratingSummary = null, array $reviews = [], ?string $locale = null, array $faq = [], ?ProductVariant $variant = null, array $questions = []): array
     {
         $locale ??= app()->getLocale();
-        $item = $this->products->toArray($product, $name, $description, $url, $locale, $ratingSummary, $reviews, $variant);
+        $item = $this->products->toArray($product, $name, $description, $url, $locale, $ratingSummary, $reviews, $variant, $questions);
 
         $family = $this->families->toArray($product, (string) $item['@id'], $locale);
 

@@ -6,6 +6,7 @@ namespace App\Services\Media;
 
 use App\Data\Media\ResponsiveImage;
 use App\Models\Media as LibraryMedia;
+use Illuminate\Database\Eloquent\Model;
 use Spatie\MediaLibrary\MediaCollections\Models\Media;
 
 /**
@@ -20,6 +21,9 @@ final class ResponsiveImages
 
     /** Assumed edge when the stored file carries no size (uploaded before sizes were recorded). */
     private const int UNKNOWN_EDGE = 960;
+
+    /** The translated column that names a record: products, categories and options have a name, pages, posts and banners a title. */
+    private const array OWNER_NAME_FIELDS = ['name', 'title'];
 
     public function for(?Media $media): ?ResponsiveImage
     {
@@ -54,10 +58,48 @@ final class ResponsiveImages
             implode(', ', $candidates),
             $width,
             $height,
-            // The alt text and the title the editor wrote in the library for the page's language; empty while there is none (never borrowed).
-            $media instanceof LibraryMedia ? ($media->localizedText('alt', app()->getLocale()) ?? '') : '',
+            $media instanceof LibraryMedia ? $this->altText($media, app()->getLocale()) : '',
             $media instanceof LibraryMedia ? ($media->localizedText('title', app()->getLocale()) ?? '') : '',
         );
+    }
+
+    /**
+     * The one place a storefront picture gets its alt text (content-media.md, edge case "alt missing in one language"): the alt the
+     * editor wrote for the page's language, else the file's title in that language, else the name of the record the file belongs to
+     * in that language. Another language's text is never borrowed; a library file without a record of its own stays empty.
+     */
+    private function altText(LibraryMedia $media, string $locale): string
+    {
+        return $media->localizedText('alt', $locale) ?? $media->localizedText('title', $locale) ?? $this->ownerName($media, $locale);
+    }
+
+    /**
+     * Read only when the editor wrote neither alt nor title in the language (the missing-alt report lists such files), so the
+     * explicit loads below do not run for a normal page.
+     */
+    private function ownerName(LibraryMedia $media, string $locale): string
+    {
+        $owner = $media->loadMissing('model')->getRelation('model');
+
+        if (! $owner instanceof Model || ! method_exists($owner, 'translation')) {
+            return '';
+        }
+
+        $translation = $owner->loadMissing('translations')->translation($locale);
+
+        if (! $translation instanceof Model) {
+            return '';
+        }
+
+        foreach (self::OWNER_NAME_FIELDS as $field) {
+            $name = $translation->getAttribute($field);
+
+            if (is_string($name) && trim($name) !== '') {
+                return trim($name);
+            }
+        }
+
+        return '';
     }
 
     /**

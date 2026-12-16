@@ -11,6 +11,7 @@ use App\Models\Product;
 use App\Models\Slug;
 use App\Services\Content\BrandPages;
 use App\Services\Content\RichText;
+use App\Services\Localization\LanguageLabel;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\SizeFormatter;
 use App\Services\Pricing\PriceDisplay;
@@ -98,6 +99,7 @@ final readonly class ProductMirror
                 'safety' => $this->safetyLines($product, $locale),
                 'limitations' => $this->description(app(ProductLimitationText::class)->fill($product->translated('limitations', $locale), $product, $locale)),
                 'reviews' => $this->reviewList($product->id, $locale),
+                'distribution' => $this->reviews->summary($product->id)['distribution'] ?? [],
                 'similar' => array_map(fn (array $card): array => ['name' => $card['name'], 'url' => $this->absolute($card['url'])], $this->extras->similar($product, $locale)),
                 'policyLinks' => array_map(fn (array $link): array => ['label' => $link['label'], 'url' => $this->absolute($link['url'])], $this->extras->deliveryLinks($locale)),
                 'certificates' => array_column($this->certificates->for($product, $locale), 'name'),
@@ -105,11 +107,22 @@ final readonly class ProductMirror
                 'specifications' => BlocksMarkdown::table($specifications === [] ? [] : [(string) __('mirror.property'), (string) __('mirror.value')], array_map(static fn (string $label, string $value): array => [$label, $value], array_keys($specifications), array_values($specifications))),
                 'options' => $this->options->of($product, $locale),
                 'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($product), $locale)),
-                'questions' => array_map(fn (array $item): array => ['question' => $this->oneLine($item['question']), 'answer' => $this->oneLine($item['answer']), 'edited' => $item['edited']], $this->questions->published($product->id)),
+                'questions' => array_map(fn (array $item): array => ['question' => $this->oneLine($item['question']), 'author' => $this->oneLine($item['author']), 'asked' => $this->day($item['asked'], $locale), 'answered' => $this->day($item['date'], $locale), 'answer' => $this->oneLine($item['answer']), 'edited' => $item['edited']], $this->questions->published($product->id)),
                 'answerer' => $this->general->brand_name,
                 'contextual' => $contextual,
             ]);
         });
+    }
+
+    /**
+     * A stored UTC day in the shop's time zone, written the way the page writes it for the mirror's language.
+     */
+    private function day(string $date, string $locale): string
+    {
+        $day = Carbon::parse($date, 'UTC')->setTimezone($this->general->timezone);
+        $day->locale($locale);
+
+        return $day->isoFormat('L');
     }
 
     /**
@@ -152,6 +165,11 @@ final readonly class ProductMirror
         return implode(' › ', $steps);
     }
 
+    /**
+     * The product's first published category with its address in the mirror's language, as the page's trail names it.
+     *
+     * @return array{name: string, url: string}|null
+     */
     private function category(Product $product, string $locale): ?array
     {
         $category = $product->categories()->where('status', PublicationStatus::Published)->orderBy('categories.id')->first();
@@ -177,7 +195,7 @@ final readonly class ProductMirror
             return [];
         }
 
-        $notice = $this->dispatchNotice->forLocale($locale);
+        $notice = $this->dispatchNotice->forLocale($locale, $product);
 
         return [['label' => (string) __('mirror_rich.dispatch', [], $locale), 'text' => (string) __('product_page.dispatch.text', ['date' => $notice['date']], $locale)]];
     }
@@ -292,9 +310,10 @@ final readonly class ProductMirror
     }
 
     /**
-     * The approved reviews the page lists first, with the author, the day and the shop's reply.
+     * The approved reviews the page lists first, as the page shows them: the author, the day, the language when it is not the
+     * page's, the chosen options of the order line, the photos and the shop's reply.
      *
-     * @return list<array{rating: int, title: string|null, body: string|null, author: string, date: string, reply: string|null, edited: bool, photos: list<array{alt: string, url: string}>}>
+     * @return list<array{rating: int, title: string|null, body: string|null, author: string, date: string, language: string|null, choices: list<string>, reply: string|null, edited: bool, photos: list<array{alt: string, url: string}>}>
      */
     private function reviewList(int $productId, string $locale): array
     {
@@ -308,6 +327,8 @@ final readonly class ProductMirror
                 'body' => $review['body'] === null ? null : $this->oneLine($review['body']),
                 'author' => $this->oneLine($review['author']),
                 'date' => $day->isoFormat('L'),
+                'language' => $review['locale'] === $locale ? null : LanguageLabel::of($review['locale'], $locale),
+                'choices' => array_map(fn (string $choice): string => $this->oneLine($choice), $review['choices']),
                 'reply' => $review['reply'] === null ? null : $this->oneLine($review['reply']),
                 'edited' => $review['edited'],
                 'photos' => array_map(fn (string $fileName, int $index): array => ['alt' => $this->oneLine($review['author']).' · '.($index + 1), 'url' => $this->absolute(route('review.photo', ['fileName' => $fileName], false))], $review['photos'], array_keys($review['photos'])),

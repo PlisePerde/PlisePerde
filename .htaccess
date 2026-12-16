@@ -53,15 +53,16 @@ Options -Indexes
 
     # Files the web server sends by itself never reach the application, so they get the application's security
     # headers here (HST-12a). Values equal config/security.php (hsts_max_age_seconds, referrer_policy); "set"
-    # replaces rather than doubles; StaticFileSecurityHeadersTest keeps the two in step.
-    <FilesMatch "\.(avif|css|gif|ico|jpe?g|js|pdf|png|svg|webp|woff2?)$">
+    # replaces rather than doubles; StaticAssetHeadersTest keeps the two in step. Written as <If> like the cache
+    # rules above, the form the live server (LiteSpeed) is seen to apply; the <FilesMatch> form was not (15.12.2026).
+    <If "%{REQUEST_URI} =~ m#\.(avif|css|gif|ico|jpe?g|js|pdf|png|svg|webp|woff2?)$#">
         Header set X-Content-Type-Options "nosniff"
         Header set Referrer-Policy "strict-origin-when-cross-origin"
         Header set Strict-Transport-Security "max-age=31536000"
-    </FilesMatch>
+    </If>
 
     # An SVG opened on its own address runs no script and loads nothing (HST-12a).
-    <FilesMatch "\.svg$">
+    <If "%{REQUEST_URI} =~ m#\.svg$#">
         Header set Content-Security-Policy "default-src 'none'; img-src data:; style-src 'unsafe-inline'; sandbox"
-    </FilesMatch>
+    </If>
 </IfModule>

@@ -495,7 +495,6 @@ return [
         'verified' => 'Doğrulanmış Alıcı',
         'count' => ':count değerlendirme',
         'with_photos' => 'Fotoğraflı Değerlendirmeler (:count)',
-        'all' => 'Tüm Değerlendirmeleri Göster',
     ],
     'cookies' => [
         'title' => 'Çerez Tercihleri',
@@ -571,6 +570,13 @@ return [
         'needs_script' => 'Favoriler için JavaScript gerekir.',
     ],
     'questions' => [
+        'answered' => '{1} yanıtlanmış soru|[2,*] yanıtlanmış soru',
+        'count' => '{1} :count yanıtlanmış soru|[2,*] :count yanıtlanmış soru',
+        'none' => 'Bu ürün için henüz soru sorulmadı.',
+        'lead' => 'Her soruyu mağaza ekibi yanıtlar; yanıt onaylanınca burada yayımlanır.',
+        'ask' => 'Soru Sor',
+        'form_title' => 'Sorunuzu Yazın',
+        'helpful_prompt' => 'Bu yanıt işinize yaradı mı?',
         'helpful' => 'Yararlı',
         'unhelpful' => 'Yararlı Değil',
         'title' => 'Soru ve Yanıtlar',

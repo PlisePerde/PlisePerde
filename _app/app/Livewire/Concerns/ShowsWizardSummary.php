@@ -9,10 +9,8 @@ use App\Data\Pricing\PriceBreakdown;
 use App\Data\Pricing\ValidConfiguration;
 use App\Models\Option;
 use App\Models\OptionGroup;
-use App\Services\Content\MeasuringGuide;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Pricing\PricingService;
-use Livewire\Attributes\Computed;
 use Livewire\Attributes\Locked;
 
 /**
@@ -20,7 +18,6 @@ use Livewire\Attributes\Locked;
  * measuring guide panel (SHB-08). The component declares `product`, `groups`, `choices`, `widthMm`, `heightMm`, `quantity`,
  * `priceThrottled`, `pricing`, `visibleGroups()`, `optionNames()`, `saleFor()`, `validConfiguration()` and `chosenServices`.
  *
- * @property-read array{title: string, blocks: list<array<string, mixed>>}|null $measuringGuide
  * @property-read array{breakdown: PriceBreakdown|null, errors: list<ConfigurationError>} $pricing
  * @property-read list<array{name: string, totalMinor: int}> $chosenServices
  */
@@ -178,14 +175,5 @@ trait ShowsWizardSummary
         $retail = app(PricingService::class)->price($configuration);
 
         return $this->shown($retail->unitNetMinor, $retail->enteredUnitMinor);
-    }
-
-    /**
-     * @return array{title: string, blocks: list<array<string, mixed>>}|null
-     */
-    #[Computed]
-    public function measuringGuide(): ?array
-    {
-        return app(MeasuringGuide::class)->in(app()->getLocale());
     }
 }

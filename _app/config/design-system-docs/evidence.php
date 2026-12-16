@@ -1647,9 +1647,29 @@ return [
         'stable_since' => '1.5.0',
         'evidence' => [
             'test' => 'tests/Feature/Storefront/DesignSystemV2/Commerce/CommerceComponentsDesignTest.php',
+            'interaction' => 'tests/Feature/Reviews/ReviewFiltersTest.php',
             'specimen' => 'sg-l-rating-distribution',
             'consumer' => 'resources/views/livewire/store/product-reviews.blade.php',
-            'reviewed' => '2026-12-05',
+            'reviewed' => '2026-12-16',
+        ],
+    ],
+    'verified-mark' => [
+        'stable_since' => '2.5.0',
+        'evidence' => [
+            'test' => 'tests/Feature/Storefront/ProductReviewComponentsTest.php',
+            'specimen' => 'sg-l-verified-mark',
+            'consumer' => 'resources/views/components/store/product-review.blade.php',
+            'reviewed' => '2026-12-16',
+        ],
+    ],
+    'product-review' => [
+        'stable_since' => '2.5.0',
+        'evidence' => [
+            'test' => 'tests/Feature/Storefront/ProductReviewComponentsTest.php',
+            'interaction' => 'tests/Feature/Reviews/ReviewFiltersTest.php',
+            'specimen' => 'sg-l-product-review',
+            'consumer' => 'resources/views/livewire/store/product-reviews.blade.php',
+            'reviewed' => '2026-12-16',
         ],
     ],
     'recently-viewed' => [

@@ -495,7 +495,6 @@ return [
         'verified' => 'Verified Buyer',
         'count' => '{1} :count review|[2,*] :count reviews',
         'with_photos' => 'Reviews With Photos (:count)',
-        'all' => 'Show All Reviews',
     ],
     'cookies' => [
         'title' => 'Cookie Preferences',
@@ -571,6 +570,13 @@ return [
         'needs_script' => 'Favorites require JavaScript.',
     ],
     'questions' => [
+        'answered' => '{1} answered question|[2,*] answered questions',
+        'count' => '{1} :count answered question|[2,*] :count answered questions',
+        'none' => 'No one has asked about this product yet.',
+        'lead' => 'The shop team answers every question; the answer appears here once approved.',
+        'ask' => 'Ask a Question',
+        'form_title' => 'Write Your Question',
+        'helpful_prompt' => 'Was this answer helpful?',
         'helpful' => 'Helpful',
         'unhelpful' => 'Not Helpful',
         'title' => 'Questions & Answers',

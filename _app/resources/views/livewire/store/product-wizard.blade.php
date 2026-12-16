@@ -293,13 +293,4 @@
             <x-store.share-links :url="$video['watch']" :title="trim(($product->translatedOrDefault('name', $locale) ?? '').': '.__('store.help_videos.'.$key), ': ')" :networks="['whatsapp', 'email', 'facebook', 'x']" :heading="__('store.help_videos.share')" class="mt-stack" data-help-video-share="{{ $key }}" />
         </x-store.dialog>
     @endforeach
-
-    @if ($this->measuringGuide)
-        <x-store.drawer name="measuring-guide" :title="$this->measuringGuide['title']">
-            <div class="flex min-w-0 flex-col gap-stack" data-measuring-guide>
-                <x-store.content-blocks :blocks="$this->measuringGuide['blocks']" :level="3" :base="3" />
-                <p><x-store.link :href="$this->measuringGuide['url']" standalone class="type-body underline">{{ __('store.wizard.how_to_measure') }}</x-store.link></p>
-            </div>
-        </x-store.drawer>
-    @endif
 </div>

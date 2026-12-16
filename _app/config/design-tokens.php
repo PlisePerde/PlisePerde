@@ -204,6 +204,7 @@ $group('semantic', 'color', 'none', [
     '--color-border-emphasis' => ['Emphasis border', 'A heavy outline that has to stand out from the control borders.'],
     '--color-mark-strong' => ['Strong mark', 'Dark fills of small marks: range thumbs, filled parts of a bar.'],
     '--color-track' => ['Progress track', 'The unfilled part of a progress bar.'],
+    '--color-verified' => ['Verified mark', 'The seal of a verified buyer (ADR-0817): the dark step of the brand green, 3:1 or more on the page.'],
 ]);
 
 // Text roles (spec 064): size, line height and weight of every role; type-<role> reads them.
@@ -306,6 +307,7 @@ $components = [
         'bg' => 'Toast fill', 'border' => 'Toast border', 'fg' => 'Toast text', 'danger-bg' => 'Failure toast fill',
         'danger-border' => 'Failure toast border', 'danger-fg' => 'Failure toast text', 'shadow' => 'Toast shadow',
     ],
+    'verified-mark' => ['fill' => 'Verified mark fill'],
 ];
 foreach (['info', 'success', 'warning', 'danger'] as $tone) {
     foreach (['bg' => 'fill', 'border' => 'border', 'fg' => 'text', 'icon' => 'icon'] as $part => $label) {
@@ -344,6 +346,7 @@ $highContrast = [
     '--color-action-primary-active' => 'var(--color-primary-900)',
     '--color-action-primary-subtle-fg' => 'var(--color-primary-800)',
     '--color-selected-indicator' => 'var(--color-primary-800)',
+    '--color-verified' => 'var(--color-primary-900)',
     '--color-link' => 'var(--color-primary-800)',
     '--color-link-hover' => 'var(--color-primary-900)',
     '--color-link-active' => 'var(--color-gray-950)',

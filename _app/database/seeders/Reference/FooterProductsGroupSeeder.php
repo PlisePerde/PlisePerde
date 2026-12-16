@@ -23,7 +23,7 @@ final class FooterProductsGroupSeeder extends Seeder
     public const array HEADINGS = ['tr' => 'Ürünlerimiz', 'en' => 'Our Products', 'de' => 'Unsere Produkte', 'fr' => 'Nos produits', 'nl' => 'Onze producten'];
 
     /** @var list<string> the Turkish addresses of the categories, in the order the footer lists them */
-    public const array CATEGORY_SLUGS = ['duz-plise-perde', 'blackout-plise-perde', 'gece-gunduz-plise-perde', 'cam-balkon-plise-perde', 'honeycomb-plise-perde', 'duet-plise-perde', 'plise-perde-yedek-parca'];
+    public const array CATEGORY_SLUGS = ['duz-plise-perde', 'blackout-plise-perde', 'gece-gunduz-plise-perde', 'honeycomb-plise-perde', 'duet-plise-perde', 'plise-perde-yedek-parca'];
 
     public function run(): void
     {
@@ -56,7 +56,6 @@ final class FooterProductsGroupSeeder extends Seeder
 
             foreach ($categoryIds as $order => $categoryId) {
                 $name = DB::table('category_translations')->where('category_id', $categoryId)->where('locale', $locale)->value('name');
-                $name = $locale === 'tr' && $name === 'Cam Balkon' ? 'Cam Balkon Plise Perde' : $name;
 
                 if (is_string($name) && $name !== '') {
                     MenuItem::query()->create(['menu_id' => $menu->id, 'parent_id' => $parent->id, 'label' => mb_substr($name, 0, 100), 'link_kind' => MenuLinkKind::Category, 'category_id' => $categoryId, 'opens_new_tab' => false, 'sort_order' => $order]);

@@ -3209,6 +3209,7 @@ class ComposerStaticInit7180b39c7c7f888cb7fa69f7fae99734
         'App\\Services\\Legal\\LegalPages' => __DIR__ . '/../..' . '/app/Services/Legal/LegalPages.php',
         'App\\Services\\Legal\\LegalPlaceholders' => __DIR__ . '/../..' . '/app/Services/Legal/LegalPlaceholders.php',
         'App\\Services\\Legal\\LegalReviewPdf' => __DIR__ . '/../..' . '/app/Services/Legal/LegalReviewPdf.php',
+        'App\\Services\\Legal\\LegalSectionHeadings' => __DIR__ . '/../..' . '/app/Services/Legal/LegalSectionHeadings.php',
         'App\\Services\\Legal\\LegalTranslationGaps' => __DIR__ . '/../..' . '/app/Services/Legal/LegalTranslationGaps.php',
         'App\\Services\\Legal\\LegalVersionPublishedHandler' => __DIR__ . '/../..' . '/app/Services/Legal/LegalVersionPublishedHandler.php',
         'App\\Services\\Legal\\LegalVersionService' => __DIR__ . '/../..' . '/app/Services/Legal/LegalVersionService.php',

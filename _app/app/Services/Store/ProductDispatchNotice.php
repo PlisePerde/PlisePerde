@@ -4,15 +4,18 @@ declare(strict_types=1);
 
 namespace App\Services\Store;
 
+use App\Models\Product;
 use App\Services\Localization\ShopClock;
+use App\Services\Production\DeliveryDateEstimator;
 use App\Services\Production\ProductionOutlook;
 use App\Settings\ContactSettings;
 use Carbon\CarbonImmutable;
 use Illuminate\Support\Str;
 
 /**
- * The line of the product page that says an order placed today is handed to the carrier tomorrow, by the shop's own clock, and how
- * busy the workshop is that day. A day the shop is closed (its opening hours hold no time for the weekday) moves it to the next open day.
+ * The line of the product page that says when an order placed today is handed to the carrier, by the shop's own clock, and how
+ * busy the workshop is that day. Goods on the shelf go tomorrow; a made-to-measure product goes once its own production time and the
+ * packing are over, the same day the delivery range starts from, so the two lines never disagree. A day the shop is closed (its opening hours hold no time for the weekday) moves it to the next open day.
  * The dot follows the production plan of that day.
  */
 final readonly class ProductDispatchNotice
@@ -23,14 +26,15 @@ final readonly class ProductDispatchNotice
 
     public const string OVERLOADED = 'overloaded';
 
-    public function __construct(private ShopClock $clock, private ProductionOutlook $outlook, private ContactSettings $contact) {}
+    public function __construct(private ShopClock $clock, private ProductionOutlook $outlook, private ContactSettings $contact, private DeliveryDateEstimator $delivery) {}
 
     /**
      * @return array{date: string, state: string}
      */
-    public function forLocale(string $locale): array
+    public function forLocale(string $locale, ?Product $product = null): array
     {
-        $tomorrow = $this->handOverDay();
+        $produced = $product !== null && $product->type->requiresDimensions() ? $this->delivery->handOverDay((int) $product->production_lead_days) : null;
+        $tomorrow = $produced?->setTimezone($this->clock->now()->getTimezone())->startOfDay() ?? $this->handOverDay();
 
         return [
             // Non-breaking spaces keep "15 December Tuesday" on one line.

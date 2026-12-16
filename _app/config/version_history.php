@@ -18,7 +18,7 @@ declare(strict_types=1);
 
 return [
     // The fingerprint of views, styles and routes at the last release; `php artisan version:check --stamp` writes it (after a new record, or when no record is needed).
-    'structure_hash' => 'ae3739caf6760a85',
+    'structure_hash' => 'f02d02fbb19a3a53',
 
     'types' => ['new', 'improvement', 'fix', 'content'],
 
@@ -669,6 +669,53 @@ return [
                     'de' => 'Rechtstexte nutzen die volle Seitenbreite.',
                     'fr' => 'Les textes juridiques occupent toute la largeur de la page.',
                     'nl' => 'Juridische teksten gebruiken de volle paginabreedte.',
+                ]],
+            ],
+        ],
+        [
+            'released_at' => '2026-12-16 08:00',
+            'title' => [
+                'tr' => 'Yeni Ürün Sayfası Düzeni',
+                'en' => 'A New Product Page Layout',
+                'de' => 'Neues Layout der Produktseite',
+                'fr' => 'Nouvelle mise en page des fiches produit',
+                'nl' => 'Nieuwe indeling van de productpagina',
+            ],
+            'summary' => [
+                'tr' => 'Ürün sayfasındaki sekmeler, değerlendirmeler ve teslimat bilgisi yeni bir düzene geçti.',
+                'en' => 'The tabs, reviews and delivery details on product pages have a new layout.',
+                'de' => 'Reiter, Bewertungen und Lieferangaben der Produktseite haben ein neues Layout.',
+                'fr' => 'Les onglets, les avis et les informations de livraison des fiches produit ont une nouvelle mise en page.',
+                'nl' => 'De tabbladen, beoordelingen en levergegevens op productpagina\'s hebben een nieuwe indeling.',
+            ],
+            'changes' => [
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Garanti süreleri ay olarak ayrı kutularda görünür; teknik özellikler geniş ekranda iki sütundur.',
+                    'en' => 'Warranty periods appear in months in separate boxes. Technical details form two columns on wide screens.',
+                    'de' => 'Garantiezeiten stehen in Monaten in eigenen Feldern. Technische Daten bilden auf breiten Bildschirmen zwei Spalten.',
+                    'fr' => 'Les durées de garantie s’affichent en mois dans des cases séparées. Les caractéristiques forment deux colonnes sur grand écran.',
+                    'nl' => 'Garantietermijnen staan in maanden in aparte vakken. Technische gegevens vormen op brede schermen twee kolommen.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Değerlendirmeler yıldıza ve fotoğrafa göre süzülür; doğrulanmış alıcı işareti ve sipariş edilen seçenekler görünür.',
+                    'en' => 'Reviews can be filtered by stars and photos. Verified buyers and the ordered options are marked.',
+                    'de' => 'Bewertungen lassen sich nach Sternen und Fotos filtern. Verifizierte Käufer und bestellte Optionen sind gekennzeichnet.',
+                    'fr' => 'Les avis se filtrent par étoiles et par photos. Les acheteurs vérifiés et les options commandées sont indiqués.',
+                    'nl' => 'Beoordelingen zijn te filteren op sterren en foto\'s. Geverifieerde kopers en de bestelde opties zijn gemarkeerd.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Ölçüye özel üründe kargoya teslim günü, ürünün üretim süresine göre hesaplanır.',
+                    'en' => 'For made-to-measure products, the courier hand-over day follows the product\'s production time.',
+                    'de' => 'Bei Maßanfertigungen richtet sich der Übergabetag an den Paketdienst nach der Fertigungszeit des Produkts.',
+                    'fr' => 'Pour les produits sur mesure, le jour de remise au transporteur suit le délai de fabrication du produit.',
+                    'nl' => 'Bij maatwerk volgt de dag van overdracht aan de koerier de productietijd van het product.',
+                ]],
+                ['type' => 'improvement', 'text' => [
+                    'tr' => 'Her ürünün adının altında o ürüne özgü kısa bir açıklama yer alır.',
+                    'en' => 'Each product name now has a short description of that product beneath it.',
+                    'de' => 'Unter jedem Produktnamen steht nun eine kurze Beschreibung des Produkts.',
+                    'fr' => 'Chaque nom de produit est suivi d’une courte description propre à ce produit.',
+                    'nl' => 'Onder elke productnaam staat nu een korte beschrijving van dat product.',
                 ]],
             ],
         ],

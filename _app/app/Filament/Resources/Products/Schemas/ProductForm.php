@@ -33,6 +33,7 @@ use App\Services\Catalog\ProductTags;
 use App\Services\Localization\Locales;
 use App\Services\Media\SeoFileName;
 use App\Services\Store\ProductVideo;
+use App\Settings\ContactSettings;
 use Closure;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
@@ -244,7 +245,8 @@ final class ProductForm
             FormLayout::aside(__('form_layout.cards.product_identity'), [
                 TextInput::make('brand')->label(__('admin.catalog.brand'))->maxLength(100)->datalist(static fn (): array => DB::table('brands')->orderBy('sort_order')->pluck('name')->map(strval(...))->all())->helperText(__('admin.catalog.brand_hint')),
                 TextInput::make('hs_code')->label(__('admin_operations.customs.hs_code'))->helperText(__('admin_operations.customs.hint'))->maxLength(12)->regex('/^[0-9]{4,12}$/'),
-                Select::make('origin_country_code')->label(__('admin_operations.customs.origin'))->options(static fn (): array => DB::table('countries')->orderBy('code')->pluck('code', 'code')->all())->searchable()->exists('countries', 'code'),
+                Select::make('origin_country_code')->label(__('admin_operations.customs.origin'))->options(static fn (): array => DB::table('countries')->orderBy('code')->pluck('code', 'code')->all())->searchable()->exists('countries', 'code')
+                    ->default(static fn (): string => app(ContactSettings::class)->address_country),
             ]),
         ]);
     }

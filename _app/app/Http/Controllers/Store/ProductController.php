@@ -20,6 +20,7 @@ use App\Services\Content\RichText;
 use App\Services\Pricing\MemberStartingPrice;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Production\DeliveryDateEstimator;
+use App\Services\Questions\ProductQuestionService;
 use App\Services\Reviews\ReviewPhotoFilter;
 use App\Services\Reviews\ReviewService;
 use App\Services\Routing\ContentUrl;
@@ -113,7 +114,7 @@ final readonly class ProductController implements ContentTypePage
         // A feed link names its variant: the first HTML and its offer then carry that variant's price (merchant-center.md §2).
         $variant = $this->preselected->for($product, $locale, $request);
         // A product that ships carries the hand-over line, which changes at the cut-off and with the day, so the cached page is kept only that long.
-        $dispatch = $product->type === ProductType::Service ? null : $this->dispatchNotice->forLocale($locale);
+        $dispatch = $product->type === ProductType::Service ? null : $this->dispatchNotice->forLocale($locale, $product);
         $request->attributes->set(PageCacheStore::MAX_AGE_ATTRIBUTE, $dispatch === null ? null : $this->dispatchNotice->secondsUntilChange());
 
         $withdrawalDays = $product->type->isWithdrawalExempt() || $product->type === ProductType::Service ? null : ($this->returns->withdrawal_days ?? config()->integer('legal.periods.minimum_withdrawal_days'));
@@ -123,7 +124,7 @@ final readonly class ProductController implements ContentTypePage
             'relatedSourceId' => $product->id,
             'alternates' => $this->alternates->for($product, $locale, $slugs),
             'breadcrumbs' => app(BreadcrumbMenus::class)->attach($this->jsonLd->crumbs($trail), 1, $category === null ? [] : $this->productCategories->neighbours($product, $locale), (string) parse_url($url, PHP_URL_PATH)),
-            'jsonLd' => $this->jsonLd->product($product, $name, $this->text->short($product, $locale), $url, $trail, $ratingSummary, $reviews, $locale, $seo->faq, $variant),
+            'jsonLd' => $this->jsonLd->product($product, $name, $this->text->short($product, $locale), $url, $trail, $ratingSummary, $reviews, $locale, $seo->faq, $variant, app(ProductQuestionService::class)->published($product->id)),
             'analyticsEvent' => $this->events->viewItem($product, $name),
             'priceBlock' => $this->priceBlock->for($product, $locale, $variant),
             // Only a signed-in group member gets one; such a page is never served from the guest cache (B2B-19).
@@ -136,6 +137,7 @@ final readonly class ProductController implements ContentTypePage
             'shareShown' => app(AppearanceSettings::class)->product_share_enabled,
             'sectionsFolded' => app(AppearanceSettings::class)->product_sections_folded,
             'deliveryLinks' => $this->extras->deliveryLinks($locale),
+            'warrantyLink' => $this->extras->warrantyLink($locale),
             'sku' => $this->extras->sku($product),
             'facts' => app(ProductFacts::class)->for($product, $locale, $variant),
             'colours' => $this->extras->colourSwatches($product, $locale),
@@ -149,7 +151,7 @@ final readonly class ProductController implements ContentTypePage
             'similar' => $this->extras->similar($product, $locale),
             'guides' => $this->related->chosenGuide($locale, is_numeric($product->curation['guide_page_id'] ?? null) ? (int) $product->curation['guide_page_id'] : null),
             'complementary' => $this->extras->complementary($product, $locale),
-            'photoFilter' => ['on' => $photosOnly, 'onUrl' => $this->photoFilter->url($url, $locale, true), 'offUrl' => $this->photoFilter->url($url, $locale, false)],
+            'photosOnly' => $photosOnly,
             'productId' => $product->id,
             'productPublicId' => $product->public_id,
             'brandLink' => app(BrandPages::class)->linkFor($product->brand, $locale),

@@ -195,24 +195,25 @@ final readonly class ReviewService
     }
 
     /**
-     * Approved reviews, those written in the page's language first (YRM-26), then in the chosen order (YRM-21).
+     * Approved reviews, those written in the page's language first (YRM-26), then in the chosen order (YRM-21); stars narrows them
+     * to one rating (the star filter of the review summary).
      *
      * @return list<array{id: string, rating: int, title: string|null, body: string|null, author: string, date: string, reply: string|null, photos: list<string>, locale: string, choices: list<string>, edited: bool}>
      */
-    public function approved(int $productId, string $locale, ?int $limit = null, bool $photosOnly = false, ReviewSort $sort = ReviewSort::Newest): array
+    public function approved(int $productId, string $locale, ?int $limit = null, bool $photosOnly = false, ReviewSort $sort = ReviewSort::Newest, ?int $stars = null): array
     {
         $limit ??= config()->integer('reviews.page_size');
 
         // The product page reads its first page twice (markup and list); the second read costs nothing.
-        return $this->memo->remember(implode(':', ['reviews', $productId, $locale, $limit, (int) $photosOnly, $sort->value]), fn (): array => $this->readApproved($productId, $locale, $limit, $photosOnly, $sort));
+        return $this->memo->remember(implode(':', ['reviews', $productId, $locale, $limit, (int) $photosOnly, $sort->value, (int) $stars]), fn (): array => $this->readApproved($productId, $locale, $limit, $photosOnly, $sort, $stars));
     }
 
     /**
      * @return list<array{id: string, rating: int, title: string|null, body: string|null, author: string, date: string, reply: string|null, photos: list<string>, locale: string, choices: list<string>, edited: bool}>
      */
-    private function readApproved(int $productId, string $locale, int $limit, bool $photosOnly, ReviewSort $sort): array
+    private function readApproved(int $productId, string $locale, int $limit, bool $photosOnly, ReviewSort $sort, ?int $stars): array
     {
-        $query = $this->approvedQuery($productId, $photosOnly)->orderByRaw('CASE WHEN locale = ? THEN 0 ELSE 1 END', [$locale]);
+        $query = $this->approvedQuery($productId, $photosOnly, $stars)->orderByRaw('CASE WHEN locale = ? THEN 0 ELSE 1 END', [$locale]);
 
         match ($sort) {
             ReviewSort::Highest => $query->orderByDesc('rating'),
@@ -240,9 +241,13 @@ final readonly class ReviewService
             ])->all());
     }
 
-    public function approvedCount(int $productId, bool $photosOnly = false): int
+    public function approvedCount(int $productId, bool $photosOnly = false, ?int $stars = null): int
     {
-        return $photosOnly ? $this->withPhotosCount($productId) : ($this->summary($productId)['count'] ?? 0);
+        return match (true) {
+            $stars !== null => $this->summary($productId)['distribution'][$stars] ?? 0,
+            $photosOnly => $this->withPhotosCount($productId),
+            default => $this->summary($productId)['count'] ?? 0,
+        };
     }
 
     /**
@@ -253,9 +258,9 @@ final readonly class ReviewService
         return $this->memo->remember('reviews-with-photos:'.$productId, fn (): int => $this->approvedQuery($productId, true)->count());
     }
 
-    private function approvedQuery(int $productId, bool $photosOnly): Builder
+    private function approvedQuery(int $productId, bool $photosOnly, ?int $stars = null): Builder
     {
-        $query = DB::table('reviews')->where('product_id', $productId)->where('status', 'approved');
+        $query = DB::table('reviews')->where('product_id', $productId)->where('status', 'approved')->when($stars !== null, static fn (Builder $query): Builder => $query->where('rating', $stars));
 
         if ($photosOnly) {
             $query->whereExists(static fn (Builder $photos) => $photos->select(DB::raw(1))->from('review_photos')->whereColumn('review_photos.review_id', 'reviews.id'));

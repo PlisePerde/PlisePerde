@@ -68,10 +68,10 @@
     <div {{ $attributes->class(['product-card group relative flex h-full min-w-0', 'flex-col' => ! $listed, 'flex-row' => $listed]) }} @if ($publicId !== null) data-item="{{ $publicId }}" @endif @if (! $inStock) data-sold-out @endif @if ($listed) data-layout="list" @endif data-product-card>
         <x-store.corner-marks class="[&_.corner-mark]:border-text-strong opacity-0 motion-safe:transition-opacity motion-safe:duration-300 group-hover:opacity-100 group-focus-within:opacity-100" />
         <div @class(['product-card-media relative block', 'w-2/5 max-w-48 shrink-0 self-start' => $listed])>
-            {{-- The name and the price lead to the same page, so this picture link stays out of the tab order and the reading order. --}}
-            <x-store.link :href="$url" class="block" tabindex="-1" aria-hidden="true">
-                <span class="blueprint-lg relative block aspect-square overflow-hidden">
-                    @if ($image !== null)
+            <span class="blueprint-lg relative block aspect-square overflow-hidden">
+                @if ($image !== null)
+                    {{-- The name and the price lead to the same page, so this picture link stays out of the tab order and the reading order. Without a picture there is no link, so no link is left without text. --}}
+                    <x-store.link :href="$url" class="block size-full" tabindex="-1" aria-hidden="true">
                         <x-store.responsive-image :image="$image" :alt="$image->alt !== '' ? $image->alt : $name" sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw" :loading="$priority ? null : 'lazy'" :fetchpriority="$priority ? 'high' : null" class="{{ $inStock ? 'size-full object-cover' : 'state-muted size-full object-cover' }}" />
                         @if (($extras['secondImage'] ?? null) !== null)
                             {{-- Shown under a pointer or a touch (the card is hovered or focused). --}}
@@ -80,12 +80,12 @@
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" alt="" width="1" height="1" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover opacity-0 group-hover:opacity-100" data-second-picture>
                             </picture>
                         @endif
-                    @endif
-                    @if ($badge !== null)
-                        <x-store.badge :variant="$badgeVariant" class="absolute top-3 inset-s-3 max-w-3/5 wrap-anywhere">{{ $badge }}</x-store.badge>
-                    @endif
-                </span>
-            </x-store.link>
+                    </x-store.link>
+                @endif
+                @if ($badge !== null)
+                    <x-store.badge :variant="$badgeVariant" class="pointer-events-none absolute top-3 inset-s-3 max-w-3/5 wrap-anywhere">{{ $badge }}</x-store.badge>
+                @endif
+            </span>
             @if ($publicId !== null)
                 {{-- Outside the card links, never nested in them (accessibility.md product card). --}}
                 <div class="product-card-tools" data-card-actions>
