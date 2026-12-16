@@ -592,6 +592,7 @@ return [
         'reply' => 'Reply from the Shop',
         'title' => 'Store Reviews',
         'source_google_maps' => 'Google Maps',
+        'source_owner' => 'Shop owner',
     ],
     'stock_alert' => [
         'card_link' => 'Out of stock, notify me',

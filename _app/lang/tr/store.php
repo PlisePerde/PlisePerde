@@ -592,6 +592,7 @@ return [
         'reply' => 'İşletmenin Yanıtı',
         'title' => 'Mağaza Değerlendirmeleri',
         'source_google_maps' => 'Google Haritalar',
+        'source_owner' => 'İşletme Sahibi',
     ],
     'stock_alert' => [
         'card_link' => 'Stokta Yok, Gelince Haber Ver',

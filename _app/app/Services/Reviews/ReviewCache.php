@@ -20,6 +20,8 @@ final readonly class ReviewCache
 
     public const string STORE_SUMMARY_KEY = 'store-review-summary';
 
+    public const string STORE_MARKUP_SUMMARY_KEY = 'store-review-markup-summary';
+
     public static function summaryKey(int $productId): string
     {
         return 'review-summary:'.$productId;
@@ -41,6 +43,7 @@ final readonly class ReviewCache
     {
         DB::afterCommit(function (): void {
             Cache::forget(self::STORE_SUMMARY_KEY);
+            Cache::forget(self::STORE_MARKUP_SUMMARY_KEY);
             $this->versions->bump(CacheVersions::PAGE);
         });
     }

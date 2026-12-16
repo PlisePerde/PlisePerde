@@ -31,7 +31,7 @@ final class StoreReviewList extends Component
         return view('livewire.store.store-review-list', [
             'summary' => $summary,
             'reviews' => $reviews->latest($limit, app()->getLocale()),
-            'hasMore' => $summary !== null && $summary['count'] > $limit,
+            'hasMore' => $reviews->listedCount() > $limit,
         ]);
     }
 }

@@ -592,6 +592,7 @@ return [
         'reply' => 'Reactie van de winkel',
         'title' => 'Winkelbeoordelingen',
         'source_google_maps' => 'Google Maps',
+        'source_owner' => 'Eigenaar van de winkel',
     ],
     'stock_alert' => [
         'card_link' => 'Niet op voorraad, houd me op de hoogte',

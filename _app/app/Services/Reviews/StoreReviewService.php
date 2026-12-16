@@ -145,23 +145,49 @@ final readonly class StoreReviewService
     }
 
     /**
+     * The rating the pages show: every approved review, whether written here, copied from the shop's Google profile or
+     * left by the shop's owner under that label.
+     *
      * @return array{count: int, average: string}|null
      */
     public function summary(): ?array
     {
         // The trust line shows on most pages; an empty array stands for "no approved store review".
-        $summary = app(FailSoftCache::class)->remember(ReviewCache::STORE_SUMMARY_KEY, config()->integer('reviews.summary_cache_seconds'), fn (): array => $this->compute());
+        $summary = app(FailSoftCache::class)->remember(ReviewCache::STORE_SUMMARY_KEY, config()->integer('reviews.summary_cache_seconds'), fn (): array => $this->compute(['google_maps', 'owner']));
 
         return $summary === [] ? null : $summary;
     }
 
     /**
+     * The rating the structured data states: only reviews customers left on this site, since search engines take no
+     * reviews copied from elsewhere and none by the shop itself there.
+     *
+     * @return array{count: int, average: string}|null
+     */
+    public function markupSummary(): ?array
+    {
+        $summary = app(FailSoftCache::class)->remember(ReviewCache::STORE_MARKUP_SUMMARY_KEY, config()->integer('reviews.summary_cache_seconds'), fn (): array => $this->compute([]));
+
+        return $summary === [] ? null : $summary;
+    }
+
+    /**
+     * How many approved store reviews the list holds.
+     */
+    public function listedCount(): int
+    {
+        return DB::table('store_reviews')->where('status', 'approved')->count();
+    }
+
+    /**
+     * @param  list<string>  $sources  the sources counted besides the reviews written on this site
      * @return array{count: int, average: string}|array{}
      */
-    private function compute(): array
+    private function compute(array $sources): array
     {
-        // Only reviews left on this site count: a review copied from the shop's Google profile shows, but never enters the rating.
-        $total = DB::table('store_reviews')->where('status', 'approved')->whereNull('source')->selectRaw('COUNT(*) AS review_count, SUM(rating) AS rating_sum')->first();
+        $total = DB::table('store_reviews')->where('status', 'approved')
+            ->where(static fn ($query) => $query->whereNull('source')->when($sources !== [], static fn ($query) => $query->orWhereIn('source', $sources)))
+            ->selectRaw('COUNT(*) AS review_count, SUM(rating) AS rating_sum')->first();
         $count = (int) ($total->review_count ?? 0);
 
         if ($total === null || $count === 0) {

@@ -18,7 +18,7 @@ declare(strict_types=1);
 
 return [
     // The fingerprint of views, styles and routes at the last release; `php artisan version:check --stamp` writes it (after a new record, or when no record is needed).
-    'structure_hash' => '789ae54480307303',
+    'structure_hash' => '3ab3b380131f2146',
 
     'types' => ['new', 'improvement', 'fix', 'content'],
 

@@ -592,6 +592,7 @@ return [
         'reply' => 'Réponse de la boutique',
         'title' => 'Avis sur la boutique',
         'source_google_maps' => 'Google Maps',
+        'source_owner' => 'Propriétaire de la boutique',
     ],
     'stock_alert' => [
         'card_link' => 'Rupture de stock, me prévenir',

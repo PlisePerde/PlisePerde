@@ -47,13 +47,13 @@ final readonly class StoreNode
     }
 
     /**
-     * The approved store reviews as one rating, or nothing while there is none (SD-17).
+     * The approved store reviews written on this site as one rating, or nothing while there is none (SD-17).
      *
      * @return array<string, string>|null
      */
     private function rating(): ?array
     {
-        $summary = $this->storeReviews->summary();
+        $summary = $this->storeReviews->markupSummary();
 
         return $summary === null ? null : ['@type' => 'AggregateRating', 'ratingValue' => $summary['average'], 'reviewCount' => (string) $summary['count'], 'bestRating' => '5', 'worstRating' => '1'];
     }

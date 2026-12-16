@@ -592,6 +592,7 @@ return [
         'reply' => 'Antwort des Shops',
         'title' => 'Shop-Bewertungen',
         'source_google_maps' => 'Google Maps',
+        'source_owner' => 'Shop-Inhaber',
     ],
     'stock_alert' => [
         'card_link' => 'Nicht vorrätig, Benachrichtigung erhalten',
