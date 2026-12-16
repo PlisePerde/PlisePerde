@@ -1,0 +1,526 @@
+{
+  "store": [
+    {
+      "id": 1,
+      "old_author": "FENETRE",
+      "author": "Kurucu / Yönetici",
+      "body": "Perde alışverişinde benim için önemli olan yalnızca ürün değil, ortaya çıkan genel sonuç. Ürün çeşitliliği ve hizmet anlayışı açısından aradığımı buldum. Evimde yaptığım değişiklikten gerçekten memnunum."
+    },
+    {
+      "id": 2,
+      "old_author": "Elif S.",
+      "author": "Elif S.",
+      "body": "Mutfak için aldığım perdeyi o kadar beğendim ki şimdi salon için de model bakıyorum. Ürün beklediğimden güzel çıktı. Sanırım evin diğer pencereleri de sıraya girdi."
+    },
+    {
+      "id": 3,
+      "old_author": "Zeynep K.",
+      "author": "Zeynep K.",
+      "body": "Daha önce plise perde kullanan arkadaşlarım vardı, hep tavsiye ediyorlardı. Ben de sonunda denedim. Gerçekten görüntüsü çok hoş, özellikle modern evlere çok yakışıyor."
+    },
+    {
+      "id": 4,
+      "old_author": "Defne Ö.",
+      "author": "Defne Ö.",
+      "body": "Evde yaptığımız yeniliklerin son dokunuşu perdeler oldu. Açıkçası en çok bunu beğendim. İnsan kendi evinde içine sinen şeyleri görünce mutlu oluyor. Emeği geçenlere teşekkürler."
+    },
+    {
+      "id": 5,
+      "old_author": "Ayşe T.",
+      "author": "Ayşe T.",
+      "body": "Montajdan sonra pencerelere baktığımda evin çok daha güzel göründüğünü fark ettim. Aslında sadece perde değişti ama bütün odanın havası farklılaştı. Çok beğendim."
+    },
+    {
+      "id": 6,
+      "old_author": "Merve G.",
+      "author": "Merve G.",
+      "body": "Benim için pratiklik önemli. Her gün kullanacağım bir ürünün beni uğraştırmasını istemem. Bu açıdan oldukça memnun kaldım. Hem açıp kapatması kolay hem de görüntüsü güzel."
+    },
+    {
+      "id": 7,
+      "old_author": "İrem B.",
+      "author": "İrem B.",
+      "body": "Alışveriş yaparken bana en çok güven veren şey ürün hakkında gerçekçi bilgi verilmesiydi. Beklentimi doğru belirledim ve sonuç da buna uygun oldu. Memnun kaldım."
+    },
+    {
+      "id": 8,
+      "old_author": "Seda K.",
+      "author": "Seda K.",
+      "body": "Cam balkon için aldık. Daha önce kullandığımız perde sürekli gözümüze batıyordu. Şimdi çok daha sade ve kullanışlı bir alanımız oldu. Özellikle balkonun görüntüsü değişti."
+    },
+    {
+      "id": 9,
+      "old_author": "Büşra Y.",
+      "author": "Büşra Y.",
+      "body": "Evdeki değişikliklerden sonra en çok perdelerin fark yarattığını söyleyebilirim. Gelen misafirler bile dikkat etti. Hatta birkaç kişi nereden aldığımızı sordu."
+    },
+    {
+      "id": 10,
+      "old_author": "Nehir A.",
+      "author": "Nehir A.",
+      "body": "İlk kez özel ölçülü ürün aldığım için biraz endişeliydim. Ama sonuçta her şey düşündüğümden kolay ilerledi. Pencereye tam oturması da ayrıca hoşuma gitti."
+    },
+    {
+      "id": 11,
+      "old_author": "Gizem P.",
+      "author": "Gizem P.",
+      "body": "İşletmemizin dekorasyonunu yenilerken perde konusu biraz arka planda kalmıştı. Sonradan ne kadar önemli olduğunu fark ettik. Yeni ürünler mekânın görüntüsünü ciddi anlamda değiştirdi."
+    },
+    {
+      "id": 12,
+      "old_author": "Ece V.",
+      "author": "Ece V.",
+      "body": "Evde birkaç pencereyi yeniledik, şimdi diğer odalara da yaptırmayı düşünüyoruz. İlk alışverişimizden memnun kaldığımız için devamını da buradan yapmak istiyoruz."
+    },
+    {
+      "id": 13,
+      "old_author": "Sena D.",
+      "author": "Sena D.",
+      "body": "Çok büyük beklentilerle sipariş vermemiştim ama sonuç beni mutlu etti. Odaya daha düzenli bir görünüm kazandırdı. Bazen küçük değişiklikler gerçekten yetiyormuş."
+    },
+    {
+      "id": 14,
+      "old_author": "Pınar E.",
+      "author": "Pınar E.",
+      "body": "Benim için bir ürünün sadece güzel görünmesi yeterli değil. Kullanırken de memnun kalmam gerekiyor. Şimdilik ikisi de tamam. Evde en sevdiğim detaylardan biri oldu."
+    },
+    {
+      "id": 15,
+      "old_author": "Hazal T.",
+      "author": "Hazal T.",
+      "body": "Aslında uzun zamandır plise perde istiyordum ama bir türlü karar verememiştim. Sipariş verdikten sonra keşke daha önce yaptırsaydım dedim. Özellikle pencerede kapladığı alanın az olması çok hoşuma gitti."
+    },
+    {
+      "id": 16,
+      "old_author": "Tuba E.",
+      "author": "Tuba E.",
+      "body": "Pencerelerimin çerçevesi koyu renk, o yüzden perde seçerken uyum konusunda kararsızdım. Sonuçta seçtiğimiz renk çok güzel durdu. Evin genel görüntüsünü bozmak yerine tamamladı."
+    },
+    {
+      "id": 17,
+      "old_author": "Derya Ç.",
+      "author": "Derya Ç.",
+      "body": "Benim gibi sürekli bir şeyleri son ana bırakanlar için böyle bir alışveriş deneyimi iyi oluyor. Sonunda evdeki perdeleri değiştirdim ve gerçekten çok memnun kaldım. Şimdi neden daha önce yapmadığımı düşünüyorum."
+    },
+    {
+      "id": 18,
+      "old_author": "Emre K.",
+      "author": "Emre K.",
+      "body": "Ürünleri teslim alınca ilk iş mekanizmasını denedim. Gayet rahat çalışıyor. Görünüşü de fotoğraflardaki gibi. İnternetten aldığım bir ürünün beklentimi karşılaması güzel oldu."
+    },
+    {
+      "id": 19,
+      "old_author": "Berkay U.",
+      "author": "Berkay U.",
+      "body": "İlk evim olduğu için birçok şeyi yeni yeni öğreniyorum. Perde konusunda da pek bilgim yoktu. Gereksiz masraf yapmadan ihtiyacımı karşılayan bir seçim yaptım. Bütçeyle alışveriş yapınca bu daha da önemli oluyor."
+    },
+    {
+      "id": 20,
+      "old_author": "Kerem S.",
+      "author": "Kerem S.",
+      "body": "Şehir dışından sipariş verdim. Başta uzak bölgede olduğum için biraz tereddüt etmiştim ama alışveriş düşündüğümden kolay geçti. Ürünler de sorunsuz ulaştı. Gönül rahatlığıyla tercih edilebilir."
+    },
+    {
+      "id": 21,
+      "old_author": "Oğuzhan B.",
+      "author": "Oğuzhan B.",
+      "body": "Renk konusunda biraz takıntılıyım, evdeki tonların birbirine uymasını isterim. Seçtiğim kumaş eve geldiğinde tam istediğim gibi çıktı. Sonradan keşke başka renk alsaydım demedim, en önemlisi bu."
+    },
+    {
+      "id": 22,
+      "old_author": "Yusuf T.",
+      "author": "Yusuf T.",
+      "body": "İş yerimiz için tercih ettik. Müşterilerin gördüğü alanların düzgün görünmesi bizim için önemli. Perdeler takıldıktan sonra ortamın görüntüsü gerçekten toparlandı. Beklentimizi karşıladı."
+    },
+    {
+      "id": 23,
+      "old_author": "Cem A.",
+      "author": "Cem A.",
+      "body": "Gündüzleri salon çok güneş alıyordu, özellikle televizyon izlerken rahatsız oluyorduk. Şimdi ışığı istediğimiz gibi ayarlayabiliyoruz. Basit bir değişiklik gibi görünüyor ama evdeki konforu etkiliyor."
+    },
+    {
+      "id": 24,
+      "old_author": "Burak S.",
+      "author": "Burak S.",
+      "body": "Ev sahibi olduğum için her istediğimi yaptıramıyorum. O yüzden perde seçerken de biraz sınırlıydım. Sonunda hem evin yapısına uygun hem de gözüme güzel görünen bir çözüm bulduk. Gayet memnunum."
+    },
+    {
+      "id": 25,
+      "old_author": "Tolga D.",
+      "author": "Tolga D.",
+      "body": "Çocukların odası için almıştık. Açıkçası onların beğenmesi benim için daha önemliydi. Renkleri görünce çok sevindiler. Odaya da gerçekten güzel bir hava kattı."
+    },
+    {
+      "id": 26,
+      "old_author": "Arda K.",
+      "author": "Arda K.",
+      "body": "Perdeler geldikten sonra kullanımını birkaç kez denedim. İlk başta biraz farklı gelmişti ama hemen alıştım. Şimdi eski perdelerin neden bu kadar yer kapladığını düşünüyorum. İyi ki değiştirmişim."
+    },
+    {
+      "id": 27,
+      "old_author": "Mert H.",
+      "author": "Mert H.",
+      "body": "Her şeyin kusursuz olmasını bekleyen biri değilim ama bir sorun olduğunda çözüm bulunmasını önemserim. Burada da tam olarak bunu gördüm. Ufak bir değişiklik talebim oldu, yardımcı oldular. Benim için yeterli."
+    },
+    {
+      "id": 28,
+      "old_author": "Onur A.",
+      "author": "Onur A.",
+      "body": "Ev için alışveriş yaparken kolay kolay karar veremem. Çünkü bir kere alıp uzun süre kullanmak istiyorum. Bu alışverişte de epey düşündüm ama sonuç içime sindi. Kaliteli ürün aldığımı hissediyorum."
+    },
+    {
+      "id": 29,
+      "old_author": "Barış Y.",
+      "author": "Barış Y.",
+      "body": "Açıkçası evin havasının bu kadar değişeceğini tahmin etmemiştim. Sadece perdeleri değiştirdik ama salon daha derli toplu görünmeye başladı. Eşim de ben de çok beğendik."
+    },
+    {
+      "id": 30,
+      "old_author": "Kaan Ö.",
+      "author": "Kaan Ö.",
+      "body": "Ürünleri incelerken özellikle mekanizma kısmına dikkat ettim. Çünkü daha önce ucuz ürünlerde kısa sürede sorun yaşamıştım. Buradaki işçilik bana daha güven verdi. Bir süredir kullanıyorum, şu ana kadar gayet memnunum."
+    },
+    {
+      "id": 31,
+      "old_author": "Sinan Ç.",
+      "author": "Sinan Ç.",
+      "body": "Ben uzun uzun alışveriş yapmayı sevmem. Ne istediğimi söylerim, doğru ürünse alırım. Burada da tam olarak böyle ilerledi. Gereksiz konuşmalar olmadan işimi hallettim. Sonuçtan da memnunum."
+    },
+    {
+      "id": 32,
+      "old_author": "Levent A.",
+      "author": "Levent A.",
+      "body": "Uzak şehirde olduğum için internetten alışveriş yaparken biraz çekinirim. Ürün elime ulaşınca paketlemeyi de görünce içim rahatladı. Her şey eksiksizdi. Uzaktan alışverişte böyle bir deneyim yaşamak güzel."
+    },
+    {
+      "id": 33,
+      "old_author": "Hakan K.",
+      "author": "Hakan K.",
+      "body": "Daha önce plise perde kullanmamıştım, nasıl bir şey olduğunu tam bilmiyordum. Eve geldikten sonra aslında neden bu kadar tercih edildiğini anladım. Hem görüntüsü güzel hem de kullanması düşündüğümden kolaymış."
+    },
+    {
+      "id": 34,
+      "old_author": "Volkan A.",
+      "author": "Volkan A.",
+      "body": "Biraz araştırıp öyle alışveriş yapanlardanım. Farklı yerleri de inceledim. Burada hoşuma giden şey, sırf satış yapmak için konuşmamaları oldu. İhtiyacım olmayan şeyleri önermediler. Bu benim için önemli."
+    },
+    {
+      "id": 35,
+      "old_author": "Nihan G.",
+      "author": "Nihan G.",
+      "body": "Annemin evi için almıştım. Kendisi teknolojiyle pek arası olan biri değil, o yüzden kullanabilir mi diye düşünüyordum. Şimdi her gün kendi kendine kullanıyor, hatta komşularına da göstermiş. Beğenmesine ayrıca sevindim."
+    },
+    {
+      "id": 36,
+      "old_author": "Selin A.",
+      "author": "Selin A.",
+      "body": "İlk başta ölçü konusunda çok tereddüt ettim. Yanlış bir şey yaparım diye sipariş vermeyi sürekli erteliyordum. Sonunda hallettik ve perde tam oturdu. İnsan böyle bir alışverişten sonra ister istemez rahatlıyor."
+    },
+    {
+      "id": 37,
+      "old_author": "Banu K.",
+      "author": "Banu K.",
+      "body": "Benim pencereler biraz farklı olduğu için her model yakışmıyor. Açıkçası yine uğraşacağımı sanıyordum ama sonuç beklediğimden iyi oldu. Takıldıktan sonra pencerenin görüntüsü bile değişti."
+    },
+    {
+      "id": 38,
+      "old_author": "Cansu Ö.",
+      "author": "Cansu Ö.",
+      "body": "Sadece mutfak pencerem için sipariş vermiştim. Küçük bir alışveriş diye ilgisiz kalırlar mı diye düşünmüştüm ama hiç öyle olmadı. Perde de tam istediğim gibi geldi. Şimdi diğer odaları da yenilemeyi düşünüyorum."
+    },
+    {
+      "id": 39,
+      "old_author": "Melis Ş.",
+      "author": "Melis Ş.",
+      "body": "Ben biraz detaycıyımdır, aldığım ürünün nasıl kullanılacağını bilmek isterim. Sağ olsunlar, aklıma gelen her şeyi sordum. Hiçbir sorum cevapsız kalmadı. Böyle ilgili işletmelerle karşılaşmak artık kolay değil."
+    },
+    {
+      "id": 40,
+      "old_author": "Gökçe K.",
+      "author": "Gökçe K.",
+      "body": "Açıkçası perde seçimini bu kadar kafama takacağımı düşünmemiştim. Bir sürü model arasında kaldım. Sonunda aldıklarım eve gelince ne kadar doğru seçim yaptığımı anladım. Fotoğrafta güzel duruyordu ama evde çok daha güzel oldu."
+    }
+  ],
+  "product": [
+    {
+      "id": 6,
+      "old_author": "FENETRE",
+      "author": "Şeyma K.",
+      "body": "Geniş salon penceresine beyaz petekli model aldım. Petekli ince yapı ışığı her iki yüzeyden geçirip ortama dengeli dağıtıyor; keskin gölgeler ortadan kalktı. Koyu gri ince kasa beyaz kumaşa belirgin bir sınır çiziyor. Yapışkanlı kurulum için mesajlaşma hattından yönlendirme aldım. Kuzeye bakan salon hiç bu kadar aydınlık olmamıştı.",
+      "urn": "URN-13"
+    },
+    {
+      "id": 7,
+      "old_author": "Elif S.",
+      "author": "Sevgi A.",
+      "body": "Ekip ücretsiz kurulum için geldi; bağlantı parçalarını büyük bir hassasiyetle hizaladılar. Bej petekli model ışığı süzüp odaya sıcak bir ton veriyor. Kumaşla krem çerçeve arasında ton farkı yok denecek kadar az. Kıvrımlar her açılışta aynı aralıkla diziliyor, hiçbir hücre ezilmemiş. Banyodaki neme bile formunu bozmadı.",
+      "urn": "URN-39"
+    },
+    {
+      "id": 8,
+      "old_author": "Zeynep K.",
+      "author": "Kadir Ö.",
+      "body": "Salonumuzun camına gri petekli model taktırdık; kurulum ekibi ücretsiz geldi. Koyu gri çerçeve kasayla birebir aynı tonda. Kumaşın dokusu dolgun, elde ince ve sert durmuyor. Örtü kapalıyken ısıtıcı yanındaki koltukta oturmak eskisinden daha keyifli. Gri ton salonu ağırlaştırmadı.",
+      "urn": "URN-38"
+    },
+    {
+      "id": 9,
+      "old_author": "Defne Ö.",
+      "author": "Gülşen Y.",
+      "body": "Pencere için kahverengi petekli modeli seçtim. Bu ebatta kumaşın sarkmasından endişeleniyordum; kıvrımlar dümdüz duruyor. Gelen ekip ince kasayı yapıştırıp ayarını yaptı, kurulum ücretsizdi. Toprak tonlu kasa kahverengiyle sıcak bir uyum yakaladı. Petekli kumaş öğle güneşini yumuşatıyor, odada göz alan parlama kalmadı.",
+      "urn": "URN-37"
+    },
+    {
+      "id": 10,
+      "old_author": "Ayşe T.",
+      "author": "İlker S.",
+      "body": "Kışın camdan gelen soğuk en büyük derdimdi. Koyu gri petekli modelin petek yapısı bu soğuğu belirgin biçimde azalttı. Vidalı kurulumu ekip yaptı, bizden ücret istemediler. Koyu kumaşın çevresindeki krem hat pencereye zarif bir çerçeve kazandırdı. Kulptan tutup çekince örtü pürüzsüz kayıyor, hiçbir noktada takılmıyor.",
+      "urn": "URN-36"
+    },
+    {
+      "id": 11,
+      "old_author": "Merve G.",
+      "author": "Funda D.",
+      "body": "Aldığım beyaz model, ücretsiz kurulumla takıldı. Kumaş tamamen polyester, kıvrımlar kalıcı işlemli; ilk günkü keskinliğini koruyor. Rayı vidalı parçalardan ayırınca ürün kolayca iniyor, silip yerine takıyorum. Gri çerçeve tezgâhla uyumlu, metal ray hafif ama sağlam. İçten geçen ip kalın; kulpla her çekişte kumaşı eşit taşıyor.",
+      "urn": "URN-35"
+    },
+    {
+      "id": 12,
+      "old_author": "İrem B.",
+      "author": "Salih Ç.",
+      "body": "Banyomuza beyaz ince örtü taktırdık; ekip geldi, ücretsiz kurdu. İnce örtü sert güneşi kırıyor, oda yine aydınlık kalıyor. Gündüz pencerenin önünden geçen biri içeriyi göremiyor. Akşam lamba yanınca silüet belli oluyor; bunu sayfada okuyup bilerek aldım. Siyah profil armatürlerle şık bir çizgi kurdu.",
+      "urn": "URN-34"
+    },
+    {
+      "id": 13,
+      "old_author": "Seda K.",
+      "author": "Canan B.",
+      "body": "Gri ince örtülü modeli delmeden, yapışkanlı kurulumla istedik. Gelen ekip yüzeyi temizleyip ücretsiz taktı. Haftalardır her gün açıp kapatıyorum, milim kaymadı. Gri ince örtü ışığı soğutmadan süzüyor, salon gün boyu dengeli aydınlanıyor. Aynı renk kasada koyu gri profil neredeyse görünmüyor.",
+      "urn": "URN-33"
+    },
+    {
+      "id": 14,
+      "old_author": "Büşra Y.",
+      "author": "Zafer H.",
+      "body": "Evimize kurulum ekibi bedelsiz geldi, vidalı parçaları kısa sürede kasaya sabitledi. Krem ince örtü içeri giren güne yumuşak, sıcak bir ton katıyor. Bahçedeki zeytin ağacını görmeye devam ediyorum; dışarıdan bakan ise salonu seçemiyor. Kumaşla aynı tondaki krem profil pencerede sade bir bütünlük oluşturdu.",
+      "urn": "URN-32"
+    },
+    {
+      "id": 15,
+      "old_author": "Nehir A.",
+      "author": "Reyhan G.",
+      "body": "Ücretsiz kurulum için gelen ekip bağlantı parçalarını kasaya vidalayıp rayı dengeli taktı. Kahverengi ince örtü ışığı süzerken pencereye derinlik katıyor. Koyu ince örtünün dışarıyı daha net gösterdiğini kullanınca fark ettim. Ahşap dolaplarla kahve tonlu profil aynı ailede. Kumaşın kenarlarında tek bir kaçık iplik yok, kesimler tertemiz.",
+      "urn": "URN-31"
+    },
+    {
+      "id": 16,
+      "old_author": "Gizem P.",
+      "author": "Metin N.",
+      "body": "Ofisime açık krem model aldım; köklü bir yapıya ait olduğunu bilmek içimi rahatlattı. Yapışkanlı kurulumu mesajlaşmayla gelen videoyla kendim gerçekleştirdim. Açık krem, beyaz kasanın yanında soğuk durmuyor; çalışma alanına sıcaklık kattı. Kumaş ekrana vuran yan ışığı kesiyor. Beyaz profilin boyası düzgün, köşelerde pürüz yok.",
+      "urn": "URN-30"
+    },
+    {
+      "id": 17,
+      "old_author": "Ece V.",
+      "author": "Sibel T.",
+      "body": "Evimdeki metalik kahve kaplamalı kasaya açık bej model taktım. Vidalı kurulumda kafam karışınca telefonla aradım, her aşamayı sabırla anlattılar. Duvarlarımız krem, bej kumaş onlarla aynı sıcaklığı paylaşıyor. Kalıcı kıvrımlar sayesinde ürün toplandığında üstte derli toplu, ince bir paket halini alıyor. Kulpu tek parmakla çekiyorum; içteki ip gergin, örtü dilediğim yükseklikte duruyor.",
+      "urn": "URN-29"
+    },
+    {
+      "id": 18,
+      "old_author": "Sena D.",
+      "author": "Ender V.",
+      "body": "Yatak odası camına gri model istedim. Video görüşmesiyle boyutları birlikte kontrol ettik, ürün kasaya tam oturdu. İnce kasa dar kenarda yer kaplamıyor. Gri kumaşın yanında beyaz profil sade ve ferah bir görünüm sunuyor. Sert öğle ışığı odaya dağılarak giriyor, gözüm artık kamaşmıyor.",
+      "urn": "URN-28"
+    },
+    {
+      "id": 19,
+      "old_author": "Pınar E.",
+      "author": "Dilek R.",
+      "body": "Koyu gri model, oğlumun her gün çekiştirmesine dayanıyor. Kasaya vidalanan ince yapı yerinden oynamadı. Mesajlaşma üzerinden ilettiğim kurulum sorusuna kısa bir videoyla yanıt verdiler. Koyu gri kumaş gündüz uykusu için odayı loşlaştırıyor. Kumaşta tek bir iz yok, kıvrımlı yapı hâlâ çok düzgün.",
+      "urn": "URN-27"
+    },
+    {
+      "id": 20,
+      "old_author": "Hazal T.",
+      "author": "Bahadır Ş.",
+      "body": "Batıdan gelen güneş salonu ısıtıyordu. Toprak tonlu model bu ışığı ortama dengeli bir şekilde yayıyor. Siyah profilli ince kasayı bantla kendim yerleştirdim; uygulama sırasında telefonla destek aldım. Kumaşın rengi akşam ışığında altın gibi parlıyor. Kıvrımlar net, kenarlar düzgün kesilmiş. Salon artık öğleden sonra da kullanılabiliyor.",
+      "urn": "URN-26"
+    },
+    {
+      "id": 21,
+      "old_author": "Tuba E.",
+      "author": "Yasemin İ.",
+      "body": "Kumaş, profil ve pencere doğramasının aynı renkte olmasını istedim. Bu bütünlüğü tam anlamıyla yakaladılar. Koyu griye yakın ton pencereye net bir hat çiziyor. Video görüşmesinde vidalı ince kasayı birlikte monte ettik. Profil kaplaması düzgün, ışıkta leke görünmüyor.",
+      "urn": "URN-25"
+    },
+    {
+      "id": 22,
+      "old_author": "Derya Ç.",
+      "author": "Nihat K.",
+      "body": "Mutfak kapısının camına kahverengi model uyguladım. Kapı her açıldığında örtünün sallanmasından endişeleniyordum; vidalı ince kasa onu sabit tutuyor. Aradığımda parçaların konumunu telefonda tek tek anlattılar. Beyaz profil kahverengi kumaşı beyaz kapıyla bütünleştirdi. Kapı çarpsa bile kıvrımlar bozulmuyor.",
+      "urn": "URN-24"
+    },
+    {
+      "id": 23,
+      "old_author": "Emre K.",
+      "author": "Simge C.",
+      "body": "Balkon kapısındaki küçük cama siyah modeli seçtim. Siyah kumaş sokak lambasının ışığını kayda değer oranda düşürüyor. Kapı her gün defalarca açılıyor, yapışkan şerit yerinden oynamadı. Siyahın sertliğini gri çerçeve yumuşatmış. Sipariş öncesinde mesajlaşmayla renk görseli istedim, aynı gün ulaştırdılar.",
+      "urn": "URN-23"
+    },
+    {
+      "id": 24,
+      "old_author": "Berkay U.",
+      "author": "Erdem Z.",
+      "body": "Metalik kahve modeli içim rahat biçimde aldım, çünkü arkasında güçlü bir yapı var. Profili de aynı tonda tercih ettim. Kumaşın sıcak metalik dokusu kitaplıkla uyum sağladı. Video görüşmesi eşliğinde vidalı kurulumu yaptım, aşamaları ekranda gösterdiler. Örtüyü yarıya indirdiğimde masadaki parlama kayboluyor. Kıvrımlar sık ve düzgün; yukarı toplandığında üstte yer işgal etmiyor.",
+      "urn": "URN-22"
+    },
+    {
+      "id": 25,
+      "old_author": "Kerem S.",
+      "author": "Aylin F.",
+      "body": "Kızımın odası için pembe model aldık. Renk ekrandakiyle birebir aynı geldi, tonu yumuşak ve dinlendirici. Gri çerçeve pembeyi dengeliyor. Vidalı kurulumu telefon desteğiyle bitirdik. İp kumaşın içerisinden geçiyor, dışarıda sarkan ip bulunmuyor; çocuk odası için güven verdi. Kızım örtüsünü kendi başına açıp kapatıyor.",
+      "urn": "URN-21"
+    },
+    {
+      "id": 26,
+      "old_author": "Oğuzhan B.",
+      "author": "Göksel M.",
+      "body": "Dar ve uzun pencereye kırmızı model sipariş verdim. Renk canlı ancak gözü yormuyor; krem kasa bu canlılığı dengeliyor. Mesajlaşma hattına yazdığımda vidalı ince kasa için kısa bir kurulum videosu ulaştı. Kumaşın rengi güneşe maruz kalsa da ilk günkü gibi. Kıvrımlar eşit aralıklarla diziliyor, dar açıklıkta bile dengeli iniyor.",
+      "urn": "URN-20"
+    },
+    {
+      "id": 27,
+      "old_author": "Yusuf T.",
+      "author": "Nilüfer P.",
+      "body": "İşletmemdeki camda artık turuncu model bulunuyor; kurumsal kimliğimizle aynı enerjiyi yansıtıyor. Aparatlı kurulumda takıldığım bir noktayı video görüşmesinde çabucak hallettik. Turuncu, kahve tonlu profille ölçülü bir duruş sergiliyor. Öğle güneşi masalara artık sert çarpmıyor. Ziyaretçilerden ürünün kaynağını soranlar oldu. Gün içinde defalarca açılıp kapanıyor, hâlâ sorunsuz.",
+      "urn": "URN-19"
+    },
+    {
+      "id": 28,
+      "old_author": "Cem A.",
+      "author": "Tarık E.",
+      "body": "Gece mesaisinde çalışıyorum. Kumaş seçimini ekiple görüşerek yaptım. Beyaz karartma modelinin kumaşından en ufak ışık sızmıyor; yalnızca kenarlarda ince bir şerit kalıyor, uykumu kesinlikle bölmüyor. Boyutları telefonda birlikte teyit ettik. Beyaz yüzeyle siyah profil hoş bir zıtlık oluşturdu. Artık gündüzleri kesintisiz dinleniyorum.",
+      "urn": "URN-18"
+    },
+    {
+      "id": 29,
+      "old_author": "Burak S.",
+      "author": "Hande U.",
+      "body": "Görüntülü toplantılarda arkamdaki açıklık kamerayı olumsuz etkiliyordu. Açık gri karartma modeli ışığın neredeyse tamamını engelliyor, oda yine de kasvetli durmuyor. Yapışkanlı ince kasa için mesajlaşma yoluyla destek aldım. Kumaş ve gri çerçeve aynı ton ailesinde. Açık rengin karartma etkisini düşürmediğini bizzat gördüm. Kamerada görüntüm artık net.",
+      "urn": "URN-17"
+    },
+    {
+      "id": 30,
+      "old_author": "Tolga D.",
+      "author": "Cihan A.",
+      "body": "Çocuk odasındaki pencereye gri karartma modeli aldık. Gündüz uykusunda ortam kararıyor, kumaş ışık geçirmiyor. Yapışkanlı kurulum çerçevede tek bir delik dahi açtırmadı. Ölçü teyidi için video görüşmesi talep ettik, aynı gün dönüş yaptılar. Sistem sessizce açılıyor; uyuyan çocuğun yanında rahatça kullanabiliyorum. Beyaz kasa odanın ferahlığını koruyor.",
+      "urn": "URN-16"
+    },
+    {
+      "id": 31,
+      "old_author": "Arda K.",
+      "author": "Beril Ö.",
+      "body": "Kiracı olduğumuz için duvar veya kasada delik açamıyorduk. Kahverengi karartma modelini yapışkan bant yöntemiyle uyguladım, bant tekniğini telefonda tarif ettiler. Yatak odamızda sokak aydınlatması artık içeri girmiyor. Metalik kahve kasa ahşap komodinle aynı sıcaklığı taşıyor. Arka katman dayanıklı, dokusu yoğun ancak ürün ağır değil. Sabahları zil çalana kadar uyanmıyoruz.",
+      "urn": "URN-15"
+    },
+    {
+      "id": 32,
+      "old_author": "Mert H.",
+      "author": "Orhan Y.",
+      "body": "Sabah güneşi yatak odamıza erken vuruyordu. Bu sistemi deneyimine güvenerek seçtim. Koyu gri karartma modeli arka yüzeyi sayesinde yansımayı da önlüyor. Aparatlı kurulumu video görüşmesinde adım adım gerçekleştirdik. Krem profil tercihim yerinde oldu, akşam film izlerken ekranda tek bir yansıma oluşmuyor.",
+      "urn": "URN-14"
+    },
+    {
+      "id": 33,
+      "old_author": "Onur A.",
+      "author": "Kurucu / Yönetici",
+      "body": "Firma sahibi olarak ürünü satın aldım, bir misafirin ya da alıcının yaşadığı adımları deneyimlemek adına birebir aynı ürünleri kendi evimde kullanıyorum.",
+      "urn": "URN-40"
+    },
+    {
+      "id": 34,
+      "old_author": "Barış Y.",
+      "author": "Koray S.",
+      "body": "Yatak odası için açık krem petekli model tercih ettim. Petekli yapısı sabah güneşini sıcak bir renge dönüştürüyor. Siyah çerçeve kremi daha zarif gösteriyor. Vidalı kurulumu telefonda aktarılan bilgilerle kendim tamamladım. Kulptan çekince doku sessizce kayıyor, hücrelerin içinden geçen ipler hiç bollaşmadı. Cam yüzeyinin önünde ince bir hava tabakası da oluşuyor.",
+      "urn": "URN-12"
+    },
+    {
+      "id": 35,
+      "old_author": "Kaan Ö.",
+      "author": "Esra D.",
+      "body": "Gri tonlu petekli modeli bu ürün grubundan aldım. Aydınlığı beyaza kıyasla daha dingin bir düzeye çekiyor. Çalışma alanımdaki ekran parlamaları azaldı. Kasa uyumunu sordum; pencere görseline bakarak teknik bilgi verdiler. Gri kumaş gri çerçeveyle bütünleşik duruyor, metal kasaya problemsiz oturdu.",
+      "urn": "URN-11"
+    },
+    {
+      "id": 36,
+      "old_author": "Sinan Ç.",
+      "author": "Alper G.",
+      "body": "Mutfağımdaki koyu renkli pencere kasasına koyu gri petekli modeli yerleştirdim. Işığı süzüp ortamı sakin ve derinlikli kılıyor. Yumuşak tonlu kasa koyu rengin keskinliğini dengeledi. Yapışkanlı uygulamada zorlandığım kısmı mesajlaşma üzerinden sorup anında çözdüm. Kumaş pişirme buharından etkilenmiyor, silinmesi zahmetsiz. Bahçe tarafından içerisi görünmüyor.",
+      "urn": "URN-10"
+    },
+    {
+      "id": 37,
+      "old_author": "Levent A.",
+      "author": "Nazlı Ç.",
+      "body": "Evimize düz kumaşlı ve ince örtülü gece-gündüz işlevli bir model aldık. Gündüz ince katmanı aşağı çekiyorum, mekân ferah kalıyor. Akşam düz kumaşa geçildiğinde dışarıdan hareketler seçilmiyor. İki katman farklı raylarda, kendi ipleriyle hareket ediyor; biri diğerini etkilemiyor. Vidaları video görüşmesinde tarif edilen yerlere sabitledim. Eski ahşap söveye metalik kahve profil çok yakıştı.",
+      "urn": "URN-09"
+    },
+    {
+      "id": 38,
+      "old_author": "Hakan K.",
+      "author": "Uğur T.",
+      "body": "Kışın beyaz örtüden yansıyan ışık gözlerimi yoruyordu. Yarı karartma ve ince örtülü seçeneği değerlendirdim. O yoğun parlaklık artık içeri sızmıyor. İnce katman gündüzleri dışarıyı açık bırakıyor. Kurulumu telefonda anlattılar, kısa sürede tamamlandı. Koyu gri profil ve ayrı çalışan mekanizmalar sorunsuz işliyor.",
+      "urn": "URN-08"
+    },
+    {
+      "id": 39,
+      "old_author": "Volkan A.",
+      "author": "Didem V.",
+      "body": "Yatak odamdaki pencereye karartma ve ince örtüden oluşan ikili sistemi uyguladım. Sabahları ince katmanı indiriyorum, gece karanlığında karartma katmanı dışarıdaki aydınlatmayı engelliyor. Kumaştan ışık sızmıyor, yalnızca kenarlarda incecik bir çizgi beliriyor. Vida noktalarını video görüşmesinde beraberce belirledik. Açık renkli duvarla yumuşak gri-kahve kasa bir arada şık duruyor. İki ayrı ürün yerine tek bir çözüm kullanıyorum.",
+      "urn": "URN-07"
+    },
+    {
+      "id": 40,
+      "old_author": "Nihan G.",
+      "author": "Serkan B.",
+      "body": "Annem için bu sistemden sipariş oluşturdum. Kuruluşun geçmişi bana güven verdi. Çift fonksiyonlu yapı sayesinde aydınlatmayı iki ayrı kademede düzenliyoruz: gündüzleri ince katman, akşamları petekli bölüm. Evindeki kurulumu telefonla aşama aşama tarif ettiler. Koyu kahve dolaplarla uyumlu bir çerçeve tonu yakalandı. Kızaklar akıcı ilerliyor, annem tek elle rahatlıkla yönetiyor.",
+      "urn": "URN-06"
+    },
+    {
+      "id": 41,
+      "old_author": "Selin A.",
+      "author": "Gamze H.",
+      "body": "Merdiven alanındaki dar ve yüksek açıklığa petek dokulu ve ince örtülü çift katmanlı bir model tercih ettim. Gündüzleri ince katman güneş ışığını yumuşatıyor, akşamları petek doku açıklığı kapatıyor. Boyutları video görüşmesinde iki kez teyit ettirdiler. Yapışkanlı ince kasa cam kenarına kusursuz yerleşti. Koyu ahşap korkulukla toprak tonundaki profil birbiriyle örtüştü; basamaklar artık dışarıdan seçilmiyor.",
+      "urn": "URN-05"
+    },
+    {
+      "id": 42,
+      "old_author": "Banu K.",
+      "author": "Fırat L.",
+      "body": "Üst kattaki açıklığa yüksek basamakla tırmanmaktan yorulmuştum. Uzayabilen açma çubuğunu kesip biçmeden boyuna göre ayarlıyorum. Başlığı tutma yerine rahatça oturuyor, hafif hareketlerle örtü akıcı biçimde açılıyor. Uygunluk teyidi için tutma kısmının fotoğrafını gönderdim, doğru seçeneği onayladılar. İşlem bitince küçültüp dolaba yerleştiriyorum. Tüy gibi hafif ama dayanıklı bir gereç.",
+      "urn": "URN-04"
+    },
+    {
+      "id": 43,
+      "old_author": "Cansu Ö.",
+      "author": "Ceyda N.",
+      "body": "Bağlantı aparatlarını web mağazasından temin ettim, kutuda dört parça bulunuyordu. Metal kasaya vida açmadan sistemi tutturdum. Bölgede rüzgâr şiddetli eser; örtü hiç hareket etmedi. Sipariş öncesinde profil yapısının görselini talep edip uyumluluğu denetlediler. Yerleştirmek çok kısa sürdü, çıkarmak da bir o kadar pratikti.",
+      "urn": "URN-03"
+    },
+    {
+      "id": 44,
+      "old_author": "Melis Ş.",
+      "author": "Tamer R.",
+      "body": "Önceki örtüden kalan yapışkan kalıntıları çerçevede kötü bir görüntü oluşturuyordu. Yapışkan giderici spreyi ilk olarak gözden uzak bir noktada test ettim, iz bırakmadı. Kısa süre bekleyince yapıştırıcı gevşedi, sert bir kart yardımıyla kolayca çıktı. Küçük boy şişe birden fazla pencereye yeterli oldu. Uygulama detayları için telefon görüşmesinde ek bilgiler aktardılar. Çerçeve tertemiz hale geldi.",
+      "urn": "URN-02"
+    },
+    {
+      "id": 45,
+      "old_author": "Gökçe K.",
+      "author": "Aslıhan M.",
+      "body": "Örnek kumaş bedelsiz elime ulaştı. Bu parçayı gün doğumunda ve akşam karanlığına yaklaşırken pencere çerçevesine tutarak inceledim. Monitördeki görünümünden biraz farklıydı; elime almasaydım hatalı tercih yapacaktım. Dokusunu parmaklarımla yokladım, gün ışığını nasıl yumuşattığını da gözlemledim. Aklımdaki sorular için video görüşmesi yapmamızı sağladılar. Tercihimi artık güvenli bir şekilde yapabileceğim.",
+      "urn": "URN-01"
+    }
+  ]
+}
