@@ -13,6 +13,7 @@ use App\Http\Controllers\Security\HealthReportController;
 use App\Http\Controllers\Security\SecurityTxtController;
 use App\Http\Controllers\Seo\AdsTxtController;
 use App\Http\Controllers\Seo\AiTxtController;
+use App\Http\Controllers\Seo\ArdManifestController;
 use App\Http\Controllers\Seo\BlogFeedController;
 use App\Http\Controllers\Seo\FaviconController;
 use App\Http\Controllers\Seo\HumansTxtController;
@@ -151,6 +152,9 @@ Route::get('/_styleguide/pdf/{key}/', [StyleguideController::class, 'pdf'])->nam
 Route::get('/.well-known/security.txt', SecurityTxtController::class)->name('security.txt');
 Route::get('/.well-known/apple-app-site-association', AppleAppSiteAssociationController::class)->name('apple-app-site-association');
 Route::get('/.well-known/tdmrep.json', TdmRepController::class)->middleware('conditional')->name('tdmrep');
+// Agentic Resource Discovery (AI-35): one manifest under both names ARD consumers read; technical files start no session.
+Route::get('/.well-known/ard.json', ArdManifestController::class)->middleware('conditional')->withoutMiddleware('web')->name('ard.manifest');
+Route::get('/.well-known/ai-catalog.json', ArdManifestController::class)->middleware('conditional')->withoutMiddleware('web')->name('ai-catalog.manifest');
 Route::post('/csp-report', CspReportController::class)->middleware('throttle:csp-report')->name('csp.report');
 // Real-user Core Web Vitals beacon (T-4.8.03); a technical endpoint, so no trailing slash.
 Route::post('/api/rum', WebVitalsController::class)->middleware('throttle:api')->name('rum.store');

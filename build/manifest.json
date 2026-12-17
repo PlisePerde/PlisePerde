@@ -1,6 +1,6 @@
 {
-  "_keyboard-Al1EIuUi.js": {
-    "file": "assets/keyboard-Al1EIuUi.js",
+  "_keyboard-BwqJcXtG.js": {
+    "file": "assets/keyboard-BwqJcXtG.js",
     "name": "keyboard"
   },
   "resources/css/app.css": {
@@ -122,21 +122,21 @@
     "src": "resources/images/social/youtube.svg"
   },
   "resources/js/app.js": {
-    "file": "assets/app-DZqtyzFP.js",
+    "file": "assets/app-DRq2cdP9.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,
     "imports": [
-      "_keyboard-Al1EIuUi.js"
+      "_keyboard-BwqJcXtG.js"
     ]
   },
   "resources/js/panel-shell.js": {
-    "file": "assets/panel-shell-cIk9urac.js",
+    "file": "assets/panel-shell-CV-i5-Bm.js",
     "name": "panel-shell",
     "src": "resources/js/panel-shell.js",
     "isEntry": true,
     "imports": [
-      "_keyboard-Al1EIuUi.js"
+      "_keyboard-BwqJcXtG.js"
     ]
   }
 }

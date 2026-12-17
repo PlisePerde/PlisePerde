@@ -161,7 +161,7 @@
                     @if ($newsletterAnswered)
                         <x-store.newsletter-band :sent="session()->has('newsletter_sent')" :failure="session('newsletter_failure')" :email-error="$newsletterErrors->first('email') ?: null" />
                     @else
-                        <livewire:store.newsletter-form defer />
+                        <livewire:store.newsletter-form lazy />
                     @endif
                 </div>
             </div>

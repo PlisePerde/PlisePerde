@@ -187,6 +187,6 @@
     @include('partials.app-status')
     <x-store.update-prompt />
     <x-store.install-prompt />
-    @livewireScripts(['nonce' => Vite::cspNonce()])
+    {!! \App\Services\Seo\LivewireHead::scripts(Vite::cspNonce()) !!}
 </body>
 </html>

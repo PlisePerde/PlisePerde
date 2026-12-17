@@ -36,8 +36,8 @@ Options -Indexes
 </IfModule>
 
 # Long-lived caching for files whose address changes with their content (caching-performance.md section 4.5, ONB-12):
-# hashed Vite builds, media addresses that carry a version (?v=…), the fingerprinted app icons and the brand
-# files of the settings pages (a new upload gets a new random name).
+# hashed Vite builds, media addresses that carry a version (?v=…), the fingerprinted app icons, the brand
+# files of the settings pages (a new upload gets a new random name) and Livewire's script, whose address carries its hash.
 <IfModule mod_headers.c>
     # The server does not tell which PHP version it runs.
     Header always unset X-Powered-By
@@ -48,6 +48,10 @@ Options -Indexes
         Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
     </If>
     <If "%{REQUEST_URI} =~ m#^/storage/(pwa/icons|branding)/#">
+        Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
+    </If>
+    # Livewire's own script is published as a file and its address carries the build hash (?id=…), so it changes with every update.
+    <If "%{REQUEST_URI} =~ m#^/vendor/livewire/# && %{QUERY_STRING} =~ /(^|&)id=/">
         Header set Cache-Control "public, max-age=31536000, immutable" "expr=%{REQUEST_STATUS} == 200"
     </If>
 

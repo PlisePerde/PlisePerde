@@ -20,4 +20,14 @@ final class LivewireHead
 
         return (string) preg_replace('/<!--.*?-->\s*/s', '', FrontendAssets::styles(['nonce' => $nonce]));
     }
+
+    /**
+     * Livewire's script with its configuration block in front of it. A page that defines the configuration starts Livewire itself,
+     * so the storefront starts it once the lead image is on screen (resources/js/livewire-start.js, ADR-0819) instead of in the
+     * long task that would otherwise hold that image's first paint.
+     */
+    public static function scripts(?string $nonce): string
+    {
+        return FrontendAssets::scriptConfig(['nonce' => $nonce]).FrontendAssets::js(['nonce' => $nonce]);
+    }
 }
