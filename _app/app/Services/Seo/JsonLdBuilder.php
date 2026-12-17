@@ -733,6 +733,35 @@ final readonly class JsonLdBuilder
     }
 
     /**
+     * The prices page (spec 087, ADR-0826): the information page's document with its offer catalogue beside the page node. The page is
+     * `about` the catalogue and dated by the last price change; the catalogue lists offers only, never `Product` nodes, so the product
+     * rich result stays with the product pages.
+     *
+     * @param  array<string, mixed>  $document  what infoPage() gave
+     * @param  array<string, mixed>  $catalog  the `OfferCatalog` node
+     * @return array<string, mixed>
+     */
+    public function withPriceList(array $document, array $catalog, string $url, ?string $modified): array
+    {
+        if ($catalog === []) {
+            return $document;
+        }
+
+        $graph = (array) ($document['@graph'] ?? []);
+
+        foreach ($graph as $index => $node) {
+            if (is_array($node) && ($node['@id'] ?? null) === $url.'#webpage') {
+                $graph[$index] = array_filter([...$node, 'about' => ['@id' => $catalog['@id'] ?? $url.'#price-list'], 'dateModified' => $modified], static fn (mixed $value): bool => $value !== null);
+            }
+        }
+
+        $graph[] = $catalog;
+        $document['@graph'] = array_values($graph);
+
+        return $document;
+    }
+
+    /**
      * A blog post: its page, the `BlogPosting` with author, picture and dates, and its questions (SD-50).
      *
      * @param  list<Crumb>  $breadcrumbs

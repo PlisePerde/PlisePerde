@@ -9,7 +9,6 @@ return [
     'cta' => 'Commander un échantillon',
     'free' => 'Les échantillons sont gratuits.',
     'fee' => 'Frais d’échantillon : :amount',
-    'light' => 'Luminosité',
     'colour' => 'Couleur',
     'search' => 'Chercher un tissu',
     'all' => 'Tous',
@@ -25,4 +24,19 @@ return [
     'locked' => 'Limite atteinte',
     'clear' => 'Effacer les filtres',
     'tray' => 'Échantillons choisis',
+    'series' => 'Série',
+    'set_count' => '{1} 1 tissu|[2,*] :count tissus',
+    'picker_label' => 'Choisissez vos tissus',
+    'picker_status' => 'Choisis : :chosen · Encore possibles : :left',
+    'picker_none' => 'Choisissez au moins un tissu pour l’ajouter au panier.',
+    'picker_added' => '{1} 1 échantillon ajouté au panier.|[2,*] :count échantillons ajoutés au panier.',
+    // Structured data of a sample set (ADR-0834).
+    'schema' => [
+        'unit' => 'échantillons',
+        'free' => 'Gratuit',
+        'fabric_count' => 'Tissus du coffret',
+        'max_per_order' => 'Échantillons maximum par commande',
+        'fee' => 'Prix de l’échantillon',
+        'shipping' => 'Envoi des échantillons',
+    ],
 ];

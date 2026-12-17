@@ -6,6 +6,7 @@ return [
     'upload_types' => 'Yalnız listedeki dosya türleri seçilebilir.',
     'turnstile_keys' => 'Turnstile açıkken site anahtarı ve gizli anahtar girilmelidir.',
     'announcement_link' => 'Duyuru bağlantısı bu sitedeki bir sayfanın yolu olmalıdır; yol "/" ile başlar.',
+    'header_highlight_link' => 'Vurgulu menü bağlantısı bu sitedeki bir sayfanın yolu olmalıdır; yol "/" ile başlar.',
     'end_before_start' => '“:until” alanı “:from” alanından sonraki bir zaman olmalıdır.',
     'meta_description_length' => 'Varsayılan meta açıklaması her dilde en çok :max karakter olabilir ve HTML içeremez.',
     'announcement_length' => 'Duyuru metni her dilde en çok :max karakter olabilir.',

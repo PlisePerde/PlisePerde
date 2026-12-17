@@ -221,13 +221,15 @@ final readonly class ShippingQuoter
     }
 
     /**
-     * Samples only: the configured carrier and the per-currency envelope fee, no desi (KRG-14).
+     * Samples only: the configured carrier and the per-currency envelope fee, no desi, once per order (KRG-14). The shop may let
+     * samples ship free whatever the fee is (ADR-0832).
      *
      * @return list<array<string, mixed>>
      */
     private function sampleEnvelope(Cart $cart): array
     {
-        $fee = $this->settings->sample_envelope_fees[$cart->currency_code] ?? null;
+        $free = $this->settings->sample_shipping_free;
+        $fee = $free ? 0 : ($this->settings->sample_envelope_fees[$cart->currency_code] ?? null);
         $code = $this->settings->sample_envelope_carrier;
 
         if (! is_int($fee) || $code === null) {
@@ -238,7 +240,7 @@ final readonly class ShippingQuoter
             ->where('c.code_key', $code)->where('c.is_active', true)->where('z.is_active', true)->where('z.zone_id', $cart->zone_id)
             ->first(['c.id', 'c.code_key', 'c.name', 'z.transit_min_days', 'z.transit_max_days']);
 
-        return $carrier === null ? [] : [$this->row($carrier, $fee, 'fixed', false)];
+        return $carrier === null ? [] : [$this->row($carrier, $fee, 'fixed', $free || $fee === 0)];
     }
 
     /**

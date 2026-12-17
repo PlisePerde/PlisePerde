@@ -32,6 +32,9 @@ final class ShippingSettings extends Settings
     /** @phpstan-var array<int|string, mixed>|null */
     public ?array $sample_envelope_fees = null;
 
+    /** Samples ship free whatever the envelope fee is (ADR-0832); off, a cart of samples only pays the envelope fee once. */
+    public bool $sample_shipping_free = false;
+
     public ?int $tracking_poll_minutes = null;
 
     public int $tracking_max_days;

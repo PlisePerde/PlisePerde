@@ -25,7 +25,6 @@ return [
         'contact_form' => 'İletişim Formu',
         'contact_page' => 'İletişim Sayfası',
         'errors' => 'Hata Sayfaları',
-        'finder' => 'Ürün Bulucu',
         'gallery' => 'Galeri',
         'listing' => 'Ürün Listesi',
         'measure_guarantee' => 'Ölçü Güvencesi',

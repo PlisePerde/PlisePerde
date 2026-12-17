@@ -107,8 +107,6 @@ return [
             'privacy_request' => ['page' => 'privacy.request', 'noindex' => true],
             'review_access' => ['page' => 'review.access', 'noindex' => true],
             'cookie_preferences' => ['page' => 'cookie.preferences', 'noindex' => true],
-            'finder' => ['page' => 'finder', 'noindex' => false],
-            'samples' => ['page' => 'samples', 'noindex' => false],
             'version_history' => ['page' => 'version.history', 'noindex' => false],
             'auth_login' => ['panel' => 'auth.login', 'noindex' => true],
             'auth_register' => ['panel' => 'auth.register', 'noindex' => true],

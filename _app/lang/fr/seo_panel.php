@@ -101,8 +101,6 @@ return [
         'page:contact' => 'Page de contact',
         'page:site-map' => 'Page du plan du site',
         'page:appointment.request' => 'Page de rendez-vous de mesure',
-        'page:samples' => 'Page des échantillons de tissu',
-        'page:finder' => 'Page du guide de choix',
         'saved' => 'Les champs SEO ont été enregistrés.',
         'save' => 'Enregistrer',
     ],

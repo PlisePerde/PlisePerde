@@ -47,7 +47,7 @@ return [
     'compare_limit' => 4,
 
     /** The page types whose product cards offer quick view and comparison; the shared layout gives them the panel and the bar. */
-    'compare_page_types' => ['home', 'category', 'search', 'product', 'favorites', 'finder'],
+    'compare_page_types' => ['home', 'category', 'search', 'product', 'favorites'],
 
     /*
     | The header previews of cart, favourites and account (spec 065 B): how many lines a preview lists, and how long a mouse

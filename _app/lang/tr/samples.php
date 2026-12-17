@@ -9,7 +9,6 @@ return [
     'cta' => 'Numune İste',
     'free' => 'Numune ücretsizdir.',
     'fee' => 'Numune ücreti: :amount',
-    'light' => 'Işık Geçirgenliği',
     'colour' => 'Renk',
     'search' => 'Kumaş Ara',
     'all' => 'Tümü',
@@ -25,4 +24,19 @@ return [
     'locked' => 'Sınır Doldu',
     'clear' => 'Süzgeçleri Temizle',
     'tray' => 'Seçilen Numuneler',
+    'series' => 'Seri',
+    'set_count' => '{1} 1 kumaş|[2,*] :count kumaş',
+    'picker_label' => 'Kumaşları Seçin',
+    'picker_status' => 'Seçilen: :chosen · Kalan hak: :left',
+    'picker_none' => 'Sepete eklemek için en az bir kumaş seçin.',
+    'picker_added' => '{1} 1 numune sepete eklendi.|[2,*] :count numune sepete eklendi.',
+    // Structured data of a sample set (ADR-0834).
+    'schema' => [
+        'unit' => 'numune',
+        'free' => 'Ücretsiz',
+        'fabric_count' => 'Setteki kumaş sayısı',
+        'max_per_order' => 'Sipariş başına en çok numune',
+        'fee' => 'Numune ücreti',
+        'shipping' => 'Numune kargosu',
+    ],
 ];

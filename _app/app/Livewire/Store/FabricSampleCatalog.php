@@ -6,7 +6,6 @@ namespace App\Livewire\Store;
 
 use App\Actions\Cart\AddFabricSample;
 use App\Enums\ColourFamily;
-use App\Enums\LightTransmission;
 use App\Exceptions\Cart\SampleOrderException;
 use App\Models\Cart;
 use App\Services\Analytics\EcommerceEvents;
@@ -18,6 +17,7 @@ use App\Services\Regions\BaseCurrency;
 use App\Services\Security\RateLimits;
 use App\Services\Security\RetryAfter;
 use App\Services\Store\SampleCatalog;
+use App\Services\Store\SampleSets;
 use App\Settings\ServiceSettings;
 use App\ValueObjects\Money;
 use Illuminate\Contracts\View\View;
@@ -26,16 +26,17 @@ use Livewire\Attributes\Locked;
 use Livewire\Component;
 
 /**
- * The fabric sample page (G-02): every fabric with a sample, narrowed by colour, light and name, added to the cart with
- * the same rules as everywhere else (KAT-31, KAT-32). A card shows whether its sample is in the cart or the limit is reached,
- * and the chosen samples gather in a bar with the way to the cart (017-cart design §11, DS-45q).
+ * The fabric sample page (G-02): every fabric with a sample, grouped by the sample set of its series (ADR-0832) and narrowed by
+ * series, colour and name, added to the cart with the same rules as everywhere else (KAT-31, KAT-32): a fabric goes into its own
+ * set. A card shows whether its sample is in the cart or the limit is reached, and the chosen samples gather in a bar with the way
+ * to the cart (017-cart design §11, DS-45q).
  */
 final class FabricSampleCatalog extends Component
 {
     #[Locked]
     public string $locale = '';
 
-    public string $light = '';
+    public string $series = '';
 
     public string $family = '';
 
@@ -59,9 +60,10 @@ final class FabricSampleCatalog extends Component
         }
     }
 
-    public function toggleLight(string $value): void
+    public function toggleSeries(string $value): void
     {
-        $this->light = $this->light === $value || LightTransmission::tryFrom($value) === null ? '' : $value;
+        $known = in_array($value, array_map(strval(...), array_column(app(SampleSets::class)->all($this->locale), 'id')), true);
+        $this->series = $this->series === $value || ! $known ? '' : $value;
     }
 
     public function toggleFamily(string $value): void
@@ -71,7 +73,7 @@ final class FabricSampleCatalog extends Component
 
     public function clearFilters(): void
     {
-        $this->reset('light', 'family', 'search');
+        $this->reset('series', 'family', 'search');
     }
 
     public function request(string $key): void
@@ -104,7 +106,9 @@ final class FabricSampleCatalog extends Component
 
     public function render(): View
     {
-        $all = app(SampleCatalog::class)->fabrics($this->locale);
+        $sets = app(SampleSets::class)->all($this->locale);
+        $setIds = array_column($sets, 'id');
+        $all = array_values(array_filter(app(SampleCatalog::class)->fabrics($this->locale), static fn (array $fabric): bool => in_array($fabric['set'], $setIds, true)));
         $samples = app(FabricSamples::class);
         $text = app(TurkishText::class);
         $wanted = $text->fold(mb_substr(trim($this->search), 0, 60), $this->locale);
@@ -114,25 +118,29 @@ final class FabricSampleCatalog extends Component
         $isFull = $max !== null && count($chosenKeys) >= $max;
         $byKey = array_column($all, null, 'key');
         $families = $this->choices($all, 'family', static fn (string $value): string => (string) ColourFamily::from($value)->getLabel());
-        $shown = array_values(array_filter($all, fn (array $fabric): bool => ($this->light === '' || $fabric['light'] === $this->light)
+        $shown = array_values(array_filter($all, fn (array $fabric): bool => ($this->series === '' || (string) $fabric['set'] === $this->series)
             && ($this->family === '' || $fabric['family'] === $this->family)
             && ($wanted === '' || str_contains($text->fold($fabric['name'], $this->locale), $wanted))));
 
+        $fabrics = array_map(static fn (array $fabric): array => $fabric + [
+            'state' => match (true) {
+                in_array($fabric['key'], $chosenKeys, true) => 'chosen',
+                $isFull => 'locked',
+                default => 'idle',
+            },
+        ], $shown);
+
         return view('livewire.store.fabric-sample-catalog', [
-            'fabrics' => array_map(static fn (array $fabric): array => $fabric + [
-                'state' => match (true) {
-                    in_array($fabric['key'], $chosenKeys, true) => 'chosen',
-                    $isFull => 'locked',
-                    default => 'idle',
-                },
-                'lightLabel' => $fabric['light'] === null ? null : (string) __('listing.light_labels.'.$fabric['light']),
-            ], $shown),
+            'groups' => array_values(array_filter(array_map(static fn (array $set): array => $set + [
+                'fabrics' => array_values(array_filter($fabrics, static fn (array $fabric): bool => $fabric['set'] === $set['id'])),
+                'total' => count(array_filter($all, static fn (array $fabric): bool => $fabric['set'] === $set['id'])),
+            ], $sets), static fn (array $group): bool => $group['fabrics'] !== [])),
             'chosen' => array_values(array_filter(array_map(static fn (string $key): ?array => $byKey[$key] ?? null, $chosenKeys))),
             'max' => $max,
             'isFull' => $isFull,
-            'isFiltered' => $this->light !== '' || $this->family !== '' || $wanted !== '',
+            'isFiltered' => $this->series !== '' || $this->family !== '' || $wanted !== '',
             'isEmpty' => $all === [],
-            'lights' => $this->choices($all, 'light', static fn (string $value): string => (string) __('listing.light_labels.'.LightTransmission::from($value)->value)),
+            'seriesChoices' => array_values(array_filter($sets, static fn (array $set): bool => in_array($set['id'], array_column($all, 'set'), true))),
             'families' => array_map(static fn (string $value, string $label): array => ['value' => $value, 'label' => $label, 'hex' => self::familyColour($all, $value)], array_keys($families), $families),
             'facts' => $this->facts($fee, $max),
         ]);

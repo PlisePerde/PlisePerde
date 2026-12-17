@@ -310,7 +310,7 @@ final readonly class HomeMirror
     private function categories(string $locale): array
     {
         $shown = array_column($this->home->modelRail($locale)['items'] ?? [], 'category');
-        $categories = Category::query()->with('translations')->where('status', PublicationStatus::Published)->whereNull('parent_id')->orderBy('sort_order')->orderBy('id')->get();
+        $categories = Category::query()->with('translations')->where('status', PublicationStatus::Published)->whereNull('parent_id')->where('show_in_menus', true)->orderBy('sort_order')->orderBy('id')->get();
 
         if ($shown !== []) {
             $categories = $categories->filter(static fn (Category $category): bool => in_array($category->public_id, $shown, true))

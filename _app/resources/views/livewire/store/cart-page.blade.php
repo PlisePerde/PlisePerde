@@ -42,7 +42,7 @@
                                 <x-slot:quantity>
                                     @if ($line['service'])
                                         <p class="type-data" data-service-quantity>{{ __('store.quantity') }}: {{ $line['quantity'] }}</p>
-                                    @else
+                                    @elseif (! $line['sample'])
                                         <x-store.quantity :compact="true" :remove-at-one="true" :small="true" :item-name="$line['name']" :quantity="$line['quantity']" :decrease-action="'setQuantity('.$line['id'].', '.($line['quantity'] - 1).')'" :increase-action="'setQuantity('.$line['id'].', '.($line['quantity'] + 1).')'" :set-action="'setQuantity('.$line['id'].', :value)'" wire:key="qty-{{ $line['id'] }}" wire:loading.attr="aria-busy" wire:target="setQuantity" />
                                     @endif
                                 </x-slot:quantity>
@@ -55,6 +55,8 @@
                                     @endif
                                     @if ($line['service'])
                                         <x-store.button variant="link" wire:click="setQuantity({{ $line['id'] }}, 0)">{{ __('store.cart.remove_service') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>
+                                    @elseif ($line['sample'])
+                                        <x-store.button variant="link" wire:click="setQuantity({{ $line['id'] }}, 0)" data-remove-sample-set>{{ __('store.cart.remove') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>
                                     @endif
                                 </x-slot:actions>
                             </x-store.cart-line>

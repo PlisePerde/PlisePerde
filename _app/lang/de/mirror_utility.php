@@ -81,22 +81,6 @@ return [
             'Sie können Ihre Auswahl jederzeit auf dieser Seite ändern.',
         ],
     ],
-    'finder' => [
-        'title' => 'Welches Plissee passt zu mir',
-        'lines' => [
-            'Diese Seite hilft Ihnen mit wenigen Fragen, das passende Plissee zu finden.',
-            'Wählen Sie den Raum, Ihren Lichtbedarf und Ihren Wunsch nach Privatsphäre.',
-            'Passende Produkte werden vorgeschlagen; mit einem Maß sehen Sie sofort den Preis.',
-        ],
-    ],
-    'samples' => [
-        'title' => 'Stoffmuster',
-        'lines' => [
-            'Hier fordern Sie Stoffmuster an, um sie vor dem Kauf zu Hause anzusehen.',
-            'Wählen Sie die gewünschten Stoffe und Farben.',
-            'Geben Sie Ihre Lieferdaten ein und senden Sie die Anfrage ab.',
-        ],
-    ],
     'version_history' => [
         'title' => 'Versionsverlauf',
         'lines' => [

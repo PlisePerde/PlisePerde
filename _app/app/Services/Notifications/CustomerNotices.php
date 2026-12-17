@@ -7,6 +7,7 @@ namespace App\Services\Notifications;
 use App\Mail\CustomerNoticeMail;
 use App\Mail\ServiceRequestStatusMail;
 use App\Models\User;
+use App\Services\Messaging\AfterResponse;
 use App\Services\Messaging\MessageKey;
 use App\Services\Routing\CustomerPanelPaths;
 use App\Services\Routing\SiteUrl;
@@ -72,11 +73,13 @@ final readonly class CustomerNotices
     private function afterCommit(\Closure $notify): void
     {
         DB::afterCommit(static function () use ($notify): void {
-            try {
-                $notify();
-            } catch (Throwable $exception) {
-                report($exception);
-            }
+            AfterResponse::run(static function () use ($notify): void {
+                try {
+                    $notify();
+                } catch (Throwable $exception) {
+                    report($exception);
+                }
+            });
         });
     }
 }

@@ -12,6 +12,7 @@ use App\Models\InfoPage;
 use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\Slug;
+use App\Services\Pricing\PriceListPage;
 use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
 use App\Services\Store\ListingCards;
@@ -22,11 +23,13 @@ use Illuminate\Support\Facades\DB;
  * colour, a model, a variety or a price by hand. Prices, colours and models read the published products and the active colours;
  * varieties lead to the catalogue pages; the calculator and the reviews are components drawn by the view.
  *
- * @phpstan-type Section array{products: list<array<string, mixed>>, varieties: list<array{name: string, summary: string|null, url: string, path: string}>, colours: list<array{name: string, hex: string}>, calculator: bool, reviews: bool, key: string}
+ * @phpstan-import-type View from PriceListPage as PriceList
+ *
+ * @phpstan-type Section array{products: list<array<string, mixed>>, varieties: list<array{name: string, summary: string|null, url: string, path: string}>, colours: list<array{name: string, hex: string}>, calculator: bool, reviews: bool, key: string, atlas: PriceList|null}
  */
 final readonly class InfoPages
 {
-    public function __construct(private SearchProductCards $products, private ListingCards $cards, private CatalogPages $catalogs, private ContentBlockData $blocks, private ContentUrl $urls) {}
+    public function __construct(private SearchProductCards $products, private ListingCards $cards, private CatalogPages $catalogs, private ContentBlockData $blocks, private ContentUrl $urls, private PriceListPage $priceList) {}
 
     /**
      * The Customer Reviews page as the reviews route draws it: its words in the language shown; null while the page is not seeded, not
@@ -72,6 +75,7 @@ final readonly class InfoPages
             'colours' => $key === InfoPageKey::Colours ? $this->colours($locale) : [],
             'calculator' => $key === InfoPageKey::PriceCalculator,
             'reviews' => $key === InfoPageKey::Reviews,
+            'atlas' => $key === InfoPageKey::Prices ? $this->priceList->for($locale) : null,
         ];
     }
 
@@ -81,7 +85,15 @@ final readonly class InfoPages
      */
     public function modelsPath(string $locale): ?string
     {
-        $page = InfoPage::query()->where('info_key', InfoPageKey::Models->value)->first()?->page;
+        return $this->path(InfoPageKey::Models, $locale);
+    }
+
+    /**
+     * The address of an information page in a language, or null while it is not published and ready there.
+     */
+    public function path(InfoPageKey $key, string $locale): ?string
+    {
+        $page = InfoPage::query()->where('info_key', $key->value)->first()?->page;
         $translation = $page?->translation($locale);
 
         if (! $page instanceof Page || $page->status !== PublicationStatus::Published || ! $translation instanceof PageTranslation || ! $translation->is_ready) {

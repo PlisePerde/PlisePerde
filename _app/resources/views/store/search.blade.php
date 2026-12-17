@@ -57,7 +57,7 @@
                             <x-store.result-count :total="$productCount" :shown="count($results)" />
                             @include('store.partials.column-picker')
                         </div>
-                        <div x-bind:data-view="view" x-bind:data-columns="columns" data-columns-default="{{ app(\App\Settings\AppearanceSettings::class)->listing_columns }}" data-view="grid" data-listing-grid>
+                        <div x-bind:data-columns="columns" data-columns-default="{{ app(\App\Settings\AppearanceSettings::class)->listing_columns }}" data-listing-grid>
                         <x-store.grid data-search-grid>
                             @foreach ($results as $result)
                                 <li><x-store.product-card :card="app(\App\Services\Store\ListingCards::class)->card($result, $notify)" /></li>

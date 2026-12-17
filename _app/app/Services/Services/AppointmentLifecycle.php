@@ -15,6 +15,7 @@ use App\Models\Appointment;
 use App\Models\InstallationTeam;
 use App\Models\Order;
 use App\Services\Audit\StaffActivity;
+use App\Services\Messaging\AfterResponse;
 use App\Services\Messaging\MessageKey;
 use App\Services\Notifications\MemberNews;
 use App\Services\Notifications\TeamEventAlerts;
@@ -228,12 +229,14 @@ final readonly class AppointmentLifecycle
             return;
         }
 
-        try {
-            Mail::to($appointment->contact_email)->send(MessageKey::tag(new AppointmentMail($appointment, $event), MessageKey::of('appointment', 'appointment', $appointment->public_id, $event.'-'.$appointment->version, 'mail')));
-        } catch (Throwable $exception) {
-            // The change is saved; a mail failure must not undo it or stop what follows.
-            report($exception);
-        }
+        AfterResponse::run(static function () use ($appointment, $event): void {
+            try {
+                Mail::to($appointment->contact_email)->send(MessageKey::tag(new AppointmentMail($appointment, $event), MessageKey::of('appointment', 'appointment', $appointment->public_id, $event.'-'.$appointment->version, 'mail')));
+            } catch (Throwable $exception) {
+                // The change is saved; a mail failure must not undo it or stop what follows.
+                report($exception);
+            }
+        });
     }
 
     /**

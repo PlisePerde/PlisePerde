@@ -21,7 +21,7 @@ use Illuminate\Support\Facades\DB;
 final readonly class SaveProduct
 {
     /** @var list<string> */
-    public const array TRANSLATED_FIELDS = ['name', 'tagline', 'short_description', 'description', 'safety_warning', 'limitations', 'material'];
+    public const array TRANSLATED_FIELDS = ['name', 'short_name', 'tagline', 'short_description', 'description', 'safety_warning', 'limitations', 'material'];
 
     /** @var array<string, string> */
     public const array FOLDED_FIELDS = ['name' => 'name_folded'];

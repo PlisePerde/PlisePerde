@@ -31,8 +31,6 @@ $pages = [
     'contact' => ['controller' => 'contact', 'slugs' => ['tr' => 'iletisim', 'en' => 'contact', 'de' => 'kontakt', 'fr' => 'contact', 'nl' => 'contact']],
     'review.form' => ['private' => true, 'controller' => 'review.form', 'suffix' => '{publicId}', 'slugs' => ['tr' => 'degerlendir', 'en' => 'review', 'de' => 'bewertung', 'fr' => 'avis', 'nl' => 'beoordeling']],
     'store.reviews' => ['controller' => 'store-reviews', 'slugs' => ['tr' => 'plise-perde-kullanici-yorumlari', 'en' => 'customer-reviews', 'de' => 'kundenbewertungen', 'fr' => 'avis-clients', 'nl' => 'klantbeoordelingen']],
-    'finder' => ['view' => 'store.finder', 'slugs' => ['tr' => 'hangi-plise-bana-uygun', 'en' => 'which-blind-suits-me', 'de' => 'welches-plissee-passt', 'fr' => 'quel-store-choisir', 'nl' => 'welk-gordijn-past']],
-    'samples' => ['view' => 'store.samples', 'slugs' => ['tr' => 'kumas-numuneleri', 'en' => 'fabric-samples', 'de' => 'stoffmuster', 'fr' => 'echantillons-de-tissu', 'nl' => 'stofstalen']],
     'version.history' => ['view' => 'store.version-history', 'slugs' => ['tr' => 'versiyon-gecmisi', 'en' => 'version-history', 'de' => 'versionsverlauf', 'fr' => 'historique-des-versions', 'nl' => 'versiegeschiedenis']],
     'site-map' => ['controller' => 'site-map', 'slugs' => ['tr' => 'site-haritasi', 'en' => 'sitemap', 'de' => 'seitenverzeichnis', 'fr' => 'plan-du-site', 'nl' => 'sitemap']],
     'review.access' => ['private' => true, 'view' => 'store.review-access', 'slugs' => ['tr' => 'degerlendirme-yap', 'en' => 'write-review', 'de' => 'bewertung-abgeben', 'fr' => 'donner-avis', 'nl' => 'beoordeling-schrijven']],

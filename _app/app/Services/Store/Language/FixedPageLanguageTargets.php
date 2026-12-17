@@ -129,9 +129,9 @@ final readonly class FixedPageLanguageTargets
         }
 
         if ($key === 'blog.author') {
-            $author = User::findByPublicId($publicId);
+            $author = $this->authors->find($publicId, $current);
 
-            return $author instanceof User && $this->authors->hasPosts($author->id, $target) ? LanguageAddress::build($path, LanguageAddress::query($request)) : null;
+            return $author instanceof User && $this->authors->hasPosts($author->id, $target) ? LanguageAddress::build($this->authors->path($author, $target), LanguageAddress::query($request)) : null;
         }
 
         // A guest's signed link covers the path, so the other language gets its own signature with the same expiry.

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Notifications;
 
 use App\Models\Order;
+use App\Services\Messaging\AfterResponse;
 use App\Services\Outbox\Outbox;
 use App\Services\Outbox\OutboxRelay;
 use Illuminate\Support\Facades\DB;
@@ -39,9 +40,11 @@ final readonly class PaymentNotices
     {
         $eventId = $this->outbox->publish(self::TOPIC, 'order:'.$order->public_id, ['v' => 1, 'kind' => $kind, 'order_public_id' => $order->public_id] + $extra);
 
+        // Delivered once the buyer has the answer (ADR-0835): a send that never happens stays in the outbox for `outbox:relay`.
         DB::afterCommit(function () use ($eventId): void {
-            $handler = app(PaymentNoticeHandler::class);
-            $this->relay->run([self::TOPIC => $handler], 1, $eventId);
+            AfterResponse::run(function () use ($eventId): void {
+                $this->relay->run([self::TOPIC => app(PaymentNoticeHandler::class)], 1, $eventId);
+            });
         });
     }
 }

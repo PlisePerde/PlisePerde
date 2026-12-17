@@ -24,7 +24,9 @@ final readonly class SampleCatalog
     public function __construct(private FabricSamples $samples, private ResponsiveImages $images) {}
 
     /**
-     * @return list<array{key: string, name: string, colour: string|null, image: ResponsiveImage|null, light: string|null, family: string|null}>
+     * Each fabric names the set it belongs to (`set`, the sample product's id, ADR-0832); a fabric two sets carry belongs to the older.
+     *
+     * @return list<array{key: string, name: string, colour: string|null, image: ResponsiveImage|null, light: string|null, family: string|null, set: int}>
      */
     public function fabrics(string $locale): array
     {
@@ -32,11 +34,17 @@ final readonly class SampleCatalog
             return [];
         }
 
-        $offered = ProductVariant::query()->select('fabric_option_id')->where('status', VariantStatus::Active->value)
-            ->whereIn('product_id', Product::query()->select('id')->where('type', ProductType::FabricSample)->where('status', PublicationStatus::Published));
+        $setOf = [];
+        $offered = ProductVariant::query()->where('status', VariantStatus::Active->value)
+            ->whereIn('product_id', Product::query()->select('id')->where('type', ProductType::FabricSample)->where('status', PublicationStatus::Published))
+            ->whereNotNull('fabric_option_id')->orderBy('product_id')->orderBy('id')->get(['fabric_option_id', 'product_id']);
 
-        return array_values(Option::query()->with(['translations', 'media'])->whereIn('id', $offered)->where('is_active', true)->orderBy('sort_order')->orderBy('id')->get()
-            ->map(function (Option $fabric) use ($locale): array {
+        foreach ($offered as $variant) {
+            $setOf[(int) $variant->fabric_option_id] ??= (int) $variant->product_id;
+        }
+
+        return array_values(Option::query()->with(['translations', 'media'])->whereIn('id', array_keys($setOf))->where('is_active', true)->orderBy('sort_order')->orderBy('id')->get()
+            ->map(function (Option $fabric) use ($locale, $setOf): array {
                 $swatch = $fabric->getFirstMedia(Option::SWATCH_COLLECTION);
 
                 return [
@@ -46,6 +54,7 @@ final readonly class SampleCatalog
                     'image' => $swatch instanceof Media ? $this->images->for($swatch) : null,
                     'light' => $fabric->light_transmission_key?->value,
                     'family' => $fabric->colour_family_key?->value,
+                    'set' => $setOf[$fabric->id],
                 ];
             })->all());
     }

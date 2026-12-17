@@ -51,12 +51,12 @@
                 </div>
             @endif
             <div class="flex min-w-0 flex-wrap items-end justify-between gap-stack">
-                @if ($lights !== [])
-                    <div class="flex min-w-0 flex-col gap-title-desc" role="group" aria-labelledby="sample-light-label">
-                        <p id="sample-light-label" class="type-label text-text-strong">{{ __('samples.light') }}</p>
+                @if (count($seriesChoices) > 1)
+                    <div class="flex min-w-0 flex-col gap-title-desc" role="group" aria-labelledby="sample-series-label">
+                        <p id="sample-series-label" class="type-label text-text-strong">{{ __('samples.series') }}</p>
                         <ul role="list" class="flex flex-wrap gap-2">
-                            @foreach ($lights as $value => $label)
-                                <li><x-store.chip :selected="$light === $value" wire:click="toggleLight('{{ $value }}')" data-sample-filter="light">{{ $label }}</x-store.chip></li>
+                            @foreach ($seriesChoices as $choice)
+                                <li><x-store.chip :selected="$series === (string) $choice['id']" wire:click="toggleSeries('{{ $choice['id'] }}')" data-sample-filter="series">{{ $choice['name'] }}</x-store.chip></li>
                             @endforeach
                         </ul>
                     </div>
@@ -67,40 +67,46 @@
             </div>
         </div>
 
-        @if ($fabrics === [])
+        @if ($groups === [])
             <div class="flex flex-col items-start gap-stack" data-sample-no-match>
                 <p role="status" class="type-description">{{ __('samples.no_match') }}</p>
                 <x-store.button type="button" variant="secondary" size="sm" wire:click="clearFilters">{{ __('samples.clear') }}</x-store.button>
             </div>
         @else
-            <x-store.grid min="sm">
-                @foreach ($fabrics as $fabric)
-                    <li class="flex min-w-0 flex-col" wire:key="sample-{{ $fabric['key'] }}" data-sample="{{ $fabric['key'] }}" data-sample-state="{{ $fabric['state'] }}">
-                        <div class="aspect-4/3 overflow-hidden border border-border">
-                            @if ($fabric['image'] !== null)
-                                <img src="{{ $fabric['image']->url }}" srcset="{{ $fabric['image']->srcset }}" sizes="(min-width: 1024px) 20vw, 50vw" alt="" width="{{ $fabric['image']->width }}" height="{{ $fabric['image']->height }}" loading="lazy" decoding="async" class="size-full object-cover">
-                            @elseif ($fabric['colour'] !== null)
-                                <svg aria-hidden="true" viewBox="0 0 120 120" preserveAspectRatio="none" class="size-full"><rect width="120" height="120" fill="{{ $fabric['colour'] }}" /><rect width="120" height="120" fill="url(#sample-pleats)" /></svg>
-                            @endif
+            {{-- One section per sample set (ADR-0832): the set's name leads to its product page, and a sample asked here goes into that set. --}}
+            <div class="flex min-w-0 flex-col gap-section" data-sample-sets>
+                @foreach ($groups as $group)
+                    <section class="flex min-w-0 flex-col gap-group" aria-labelledby="sample-set-{{ $group['id'] }}" wire:key="sample-set-{{ $group['id'] }}" data-sample-set="{{ $group['id'] }}">
+                        <div class="flex min-w-0 flex-wrap items-baseline justify-between gap-x-stack gap-y-title-desc border-b border-border pb-title-desc">
+                            <h3 id="sample-set-{{ $group['id'] }}" class="type-card-title break-words"><x-store.link :href="$group['path']" class="hover:underline" data-sample-set-link>{{ $group['name'] }}</x-store.link></h3>
+                            <p class="type-caption text-text-muted">{{ trans_choice('samples.set_count', $group['total'], ['count' => $group['total']]) }}</p>
                         </div>
-                        <div class="flex min-w-0 grow flex-col justify-between gap-action pt-stack">
-                            <div class="flex min-w-0 flex-col gap-title-desc-tight">
-                                <h2 class="type-item-title break-words">{{ $fabric['name'] }}</h2>
-                                @if ($fabric['lightLabel'] !== null)
-                                    <p class="type-caption text-text-muted">{{ $fabric['lightLabel'] }}</p>
-                                @endif
-                            </div>
-                            @if ($fabric['state'] === 'chosen')
-                                <p class="type-label inline-flex min-h-11 w-full items-center justify-center gap-2 bg-surface-inverse px-action text-text-inverse"><x-store.icon name="check" size="sm" />{{ __('samples.in_cart') }}<span class="sr-only">: {{ $fabric['name'] }}</span></p>
-                            @elseif ($fabric['state'] === 'locked')
-                                <x-store.button type="button" variant="secondary" class="w-full" disabled>{{ __('samples.locked') }}</x-store.button>
-                            @else
-                                <x-store.button type="button" variant="secondary" class="w-full" wire:click="request('{{ $fabric['key'] }}')" wire:loading.attr="disabled" wire:target="request('{{ $fabric['key'] }}')">{{ __('product_extras.sample_request') }}<span class="sr-only">: {{ $fabric['name'] }}</span></x-store.button>
-                            @endif
-                        </div>
-                    </li>
+                        <x-store.grid min="sm">
+                            @foreach ($group['fabrics'] as $fabric)
+                                <li class="flex min-w-0 flex-col" wire:key="sample-{{ $fabric['key'] }}" data-sample="{{ $fabric['key'] }}" data-sample-state="{{ $fabric['state'] }}">
+                                    <div class="aspect-4/3 overflow-hidden border border-border">
+                                        @if ($fabric['image'] !== null)
+                                            <img src="{{ $fabric['image']->url }}" srcset="{{ $fabric['image']->srcset }}" sizes="(min-width: 1024px) 20vw, 50vw" alt="" width="{{ $fabric['image']->width }}" height="{{ $fabric['image']->height }}" loading="lazy" decoding="async" class="size-full object-cover">
+                                        @elseif ($fabric['colour'] !== null)
+                                            <svg aria-hidden="true" viewBox="0 0 120 120" preserveAspectRatio="none" class="size-full"><rect width="120" height="120" fill="{{ $fabric['colour'] }}" /><rect width="120" height="120" fill="url(#sample-pleats)" /></svg>
+                                        @endif
+                                    </div>
+                                    <div class="flex min-w-0 grow flex-col justify-between gap-action pt-stack">
+                                        <h4 class="type-item-title break-words">{{ $fabric['name'] }}</h4>
+                                        @if ($fabric['state'] === 'chosen')
+                                            <p class="type-label inline-flex min-h-11 w-full items-center justify-center gap-2 bg-surface-inverse px-action text-text-inverse"><x-store.icon name="check" size="sm" />{{ __('samples.in_cart') }}<span class="sr-only">: {{ $fabric['name'] }}</span></p>
+                                        @elseif ($fabric['state'] === 'locked')
+                                            <x-store.button type="button" variant="secondary" class="w-full" disabled>{{ __('samples.locked') }}</x-store.button>
+                                        @else
+                                            <x-store.button type="button" variant="secondary" class="w-full" wire:click="request('{{ $fabric['key'] }}')" wire:loading.attr="disabled" wire:target="request('{{ $fabric['key'] }}')">{{ __('product_extras.sample_request') }}<span class="sr-only">: {{ $fabric['name'] }}</span></x-store.button>
+                                        @endif
+                                    </div>
+                                </li>
+                            @endforeach
+                        </x-store.grid>
+                    </section>
                 @endforeach
-            </x-store.grid>
+            </div>
         @endif
 
         @if ($chosen !== [])

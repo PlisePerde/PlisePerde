@@ -15,10 +15,12 @@ use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\SeoMetaResolver;
 use App\ValueObjects\SeoTarget;
 use Illuminate\Contracts\View\View;
+use Illuminate\Http\RedirectResponse;
 
 /**
  * The page of one blog author (ICR-17): name, short biography in the page language and the author's published posts. Only
- * someone with a published post in this language has a page, so no other account can be looked up through it.
+ * someone with a published post in this language has a page, so no other account can be looked up through it. An author with an
+ * address word in the language answers the old public id address with one 301 to it (ADR-0830).
  */
 final readonly class BlogAuthorController
 {
@@ -26,12 +28,16 @@ final readonly class BlogAuthorController
 
     public function __construct(private PublishedPosts $posts, private AuthorProfiles $profiles, private StorePages $pages, private SeoMetaResolver $seo, private JsonLdBuilder $jsonLd, private AuthorPages $authors, private MarkdownMirror $mirror) {}
 
-    public function __invoke(string $publicId): View
+    public function __invoke(string $publicId): View|RedirectResponse
     {
         $locale = app()->getLocale();
-        $author = User::findByPublicId($publicId);
+        $author = $this->authors->find($publicId, $locale);
         $posts = $author instanceof User ? $this->posts->byAuthor($author->id, $locale, self::POSTS) : [];
         abort_if(! $author instanceof User || $posts === [], 404);
+
+        if ($publicId !== $this->authors->keyOf($author, $locale)) {
+            return redirect()->to($this->authors->path($author, $locale), 301);
+        }
 
         $name = $author->name;
         $stored = $this->profiles->bio($author->id, $locale);
@@ -47,7 +53,7 @@ final readonly class BlogAuthorController
             'items' => $posts,
             'description' => $description,
             'canonical' => $url,
-            'markdownUrl' => $this->mirror->hasAuthor($publicId, $locale) ? $this->mirror->authorUrl($author, $locale) : null,
+            'markdownUrl' => $this->mirror->hasAuthor($author, $locale) ? $this->mirror->authorUrl($author, $locale) : null,
             'alternates' => $this->authors->alternates($author),
             'breadcrumbs' => $this->jsonLd->crumbs($trail),
             'jsonLd' => $this->jsonLd->page($name, $description, $url, $locale, $trail),

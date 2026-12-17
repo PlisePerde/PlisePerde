@@ -124,6 +124,29 @@ final readonly class CartService
     }
 
     /**
+     * Writes a new configuration of the same product and variant on a line where it stands, so the line keeps its place in the
+     * cart: a sample set taking one more fabric (spec 100 §8). Nothing else in the cart can hold that configuration.
+     */
+    public function reconfigure(Cart $cart, CartItem $line, ValidConfiguration $configuration, ?User $actor = null, ?string $guestToken = null): CartItem
+    {
+        $this->assertOwner($cart, $actor, $guestToken);
+        abort_unless($line->cart_id === $cart->id && $line->parent_line_hash === null && $line->product_id === $configuration->product->id && $line->variant_id === $configuration->variant->id, 404);
+        $this->warmRate($cart);
+
+        return $this->write($cart, function (Cart $root) use ($line, $configuration): CartItem {
+            $item = CartItem::query()->where('cart_id', $root->id)->whereKey($line->id)->lockForUpdate()->firstOrFail();
+            $item->configuration = $this->hashes->document($configuration);
+            $item->configuration_hash = $this->hashes->of($configuration);
+            $item->quantity = $configuration->quantity;
+            $item->previous_unit_price_minor = null;
+            $this->quotes->apply($item, $this->pricing->price($configuration, $this->groups->groupIdForCart($root->id)), $root, $configuration->product);
+            $item->save();
+
+            return $item;
+        });
+    }
+
+    /**
      * Adds a configuration to a locked cart root: the same hash adds up to the line limit, anything else is a new line.
      */
     private function upsertLine(Cart $root, ValidConfiguration $configuration): CartItem

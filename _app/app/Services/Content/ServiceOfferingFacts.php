@@ -18,7 +18,7 @@ use App\Settings\ServiceSettings;
  * the lines are written from the settings on every request, so a change in the settings changes the page at once and the text of
  * the page never has to name a figure, a province or a price.
  *
- * @phpstan-type Facts array{title: string, lines: list<string>, route: string, action: string}
+ * @phpstan-type Facts array{title: string, lines: list<string>, route: string|null, action: string}
  */
 final readonly class ServiceOfferingFacts
 {

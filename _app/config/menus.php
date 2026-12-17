@@ -9,7 +9,7 @@ return [
 
     // Named storefront routes a menu item may point at; non-default languages use the same name with ".en" (all non-Turkish
     // storefront routes are registered under that suffix).
-    'routes' => ['home', 'search', 'blog', 'cart', 'favorites', 'order.lookup', 'contact', 'store.reviews', 'finder', 'samples', 'appointment.request', 'site-map'],
+    'routes' => ['home', 'search', 'blog', 'cart', 'favorites', 'order.lookup', 'contact', 'store.reviews', 'appointment.request', 'site-map'],
 
     // Heroicons that the mobile tab bar understands (inline SVG names of the storefront icon component).
     'tab_icons' => ['home', 'squares-2x2', 'shopping-bag', 'user', 'magnifying-glass', 'heart'],

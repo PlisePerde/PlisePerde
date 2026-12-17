@@ -9,6 +9,8 @@
     // The products under a category item of the menu (ADR-0769): the panel is only printed while the panel setting allows it.
     $menuProducts = app(\App\Settings\AppearanceSettings::class)->menu_products_enabled;
     $menuProductsOptions = ['openDelay' => config()->integer('store.header_preview.open_delay_ms'), 'closeDelay' => config()->integer('store.header_preview.close_delay_ms')];
+    // The highlighted link at the end of the main menu (ADR-0828), written under Settings › Appearance.
+    $highlight = app(\App\Services\Store\HeaderHighlight::class)->current(app()->getLocale(), request()->getPathInfo());
 @endphp
 
 <header {{ $attributes->class('store-header relative hidden border-b border-border bg-surface lg:block') }}>
@@ -63,11 +65,13 @@
     <div class="border-t border-border">
         <div class="container-page">
         <nav aria-label="{{ __('store.main_menu') }}" @if ($menuProducts) x-data="mainMenu(@js($menuProductsOptions))" class="relative" @endif>
-            <ul role="list" class="flex w-full flex-wrap items-center justify-between gap-x-6" data-main-menu>
+            {{-- The highlighted link (ADR-0828) is a column of its own on the right; header.css decides how much of it the row has room for. --}}
+            <div class="header-menu-row">
+            <ul role="list" class="flex flex-wrap items-center justify-between gap-x-6" data-main-menu>
                 @foreach ($menu as $item)
                     @php($wide = ($item['wide'] ?? false) && ! empty($item['children']))
                     <li class="group flex items-center {{ $wide ? '' : 'relative' }}" @if (! empty($item['children'])) x-data="{ open: false }" x-on:keydown.escape="open = false" x-on:click.outside="open = false" @elseif ($menuProducts && ($item['category'] ?? null) !== null) data-menu-category="{{ $item['category'] }}" @endif>
-                        <x-store.link :href="$item['url']" :aria-current="($item['active'] ?? false) ? 'page' : null" :target="($item['new_tab'] ?? false) ? '_blank' : null" :rel="($item['external'] ?? false) ? 'noopener' : null" class="tap type-label inline-flex min-w-0 items-center {{ ($item['active'] ?? false) ? 'selected-underline text-text-strong' : 'text-text-muted hover:text-text-strong' }} {{ ($item['danger'] ?? false) ? 'text-danger!' : '' }}">{{ $item['label'] }}</x-store.link>
+                        <x-store.link :href="$item['url']" :aria-current="($item['active'] ?? false) ? 'page' : null" :target="($item['new_tab'] ?? false) ? '_blank' : null" :rel="($item['external'] ?? false) ? 'noopener' : null" class="tap type-label inline-flex min-w-0 items-center {{ ($item['active'] ?? false) ? 'selected-underline text-text-strong' : 'text-text-muted hover:text-text-strong' }} {{ ($item['danger'] ?? false) ? 'text-danger!' : '' }}">{{ $item['header_label'] ?? $item['label'] }}</x-store.link>
                         @if (! empty($item['children']))
                             {{-- A screen without hover cannot open the list by pointing, so it gets its own button (PWA-17). --}}
                             <button type="button" class="tap hidden w-11 items-center justify-center [@media(hover:none)]:inline-flex" aria-expanded="false" x-bind:aria-expanded="open" x-on:click="open = ! open" aria-label="{{ __('storefront_states.submenu', ['name' => $item['label']]) }}" data-submenu-toggle><x-store.icon name="chevron-down" size="size-4" /></button>
@@ -84,6 +88,14 @@
                     </li>
                 @endforeach
             </ul>
+            @if ($highlight !== null)
+                <div data-header-highlight>
+                    <x-store.link :href="$highlight['url']" :aria-current="$highlight['active'] ? 'page' : null" :title="$highlight['label']" class="header-highlight tap type-label">
+                        <span class="header-highlight-icon"><x-store.icon name="swatch" size="sm" /></span><span class="header-highlight-label">{{ $highlight['label'] }}</span>
+                    </x-store.link>
+                </div>
+            @endif
+            </div>
             @if ($menuProducts)
                 <div id="main-menu-products" x-ref="panel" x-show="shown" x-cloak role="group" tabindex="-1" aria-label="{{ __('store.main_menu') }}" class="main-menu-products" data-menu-products-panel>
                     <div class="header-flyout-surface"><livewire:store.menu-products /></div>

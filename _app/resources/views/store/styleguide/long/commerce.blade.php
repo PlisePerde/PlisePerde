@@ -43,7 +43,7 @@
 @endphp
 <div class="sg-long" data-specimen="long" data-specimen-of="product-card" id="sg-l-product-card" lang="{{ $german }}">
     <x-store.product-card :name="$long['title']" url="#main" :sku="$long['code']" :price="$big" :compare-at="$bigBefore" :from-price="true" size="{{ $long['label'] }}" :badge="$long['word']" :rating="4.8" :rating-count="1234567" />
-    <x-store.product-card :name="$long['code']" url="#main" :price="$big" :in-stock="false" notify-url="#main" layout="list" />
+    <x-store.product-card :name="$long['code']" url="#main" :price="$big" :in-stock="false" notify-url="#main" />
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="product-section" id="sg-l-product-section" lang="{{ $german }}">
     <x-store.product-section variant="related" layout="scroller" :title="$long['title']" more-url="#main" :products="$sgCommerceProducts" />

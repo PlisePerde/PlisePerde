@@ -7,6 +7,7 @@ namespace App\Filament\Resources\OptionGroups\RelationManagers;
 use App\Enums\ColourFamily;
 use App\Enums\LightTransmission;
 use App\Enums\PriceAdjustmentKind;
+use App\Enums\ProductType;
 use App\Filament\Resources\OptionGroups\Actions\OptionImportActions;
 use App\Filament\Resources\OptionGroups\Actions\OptionMaterialMappingAction;
 use App\Filament\Resources\OptionGroups\Actions\SampleLabelQrAction;
@@ -18,6 +19,7 @@ use App\Filament\Schemas\LibraryGallery;
 use App\Filament\Schemas\MinorUnitInput;
 use App\Filament\Schemas\RichTextField;
 use App\Filament\Schemas\TranslationTabs;
+use App\Filament\Support\CatalogOptions;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
 use App\Models\Media;
 use App\Models\Option;
@@ -53,6 +55,7 @@ use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Query\Builder as QueryBuilder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Auth;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
@@ -69,6 +72,14 @@ final class OptionsRelationManager extends RelationManager
     public static function getTitle(Model $ownerRecord, string $pageClass): string
     {
         return __('admin.catalog.options');
+    }
+
+    /**
+     * A fabric is sold as a made-to-measure product (ADR-0834); the list offers only those.
+     */
+    private static function madeToMeasure(QueryBuilder $query): void
+    {
+        $query->where('products.type', ProductType::MadeToMeasure->value);
     }
 
     public function form(Schema $schema): Schema
@@ -94,6 +105,10 @@ final class OptionsRelationManager extends RelationManager
                 Select::make('colour_family_key')->label(__('wizard_details.colour_family'))->options(EnumOptions::for(ColourFamily::class))->nullable()
                     ->visible(fn (): bool => $this->isFabricGroup()),
                 ColourSelect::make()->visible(fn (): bool => $this->isFabricGroup()),
+                Select::make('source_product_id')->label(__('admin.catalog.source_product'))->helperText(__('admin.catalog.source_product_hint'))->searchable()->nullable()
+                    ->options(static fn (): array => CatalogOptions::products('', self::madeToMeasure(...)))->getSearchResultsUsing(static fn (string $search): array => CatalogOptions::products($search, self::madeToMeasure(...)))
+                    ->getOptionLabelUsing(static fn (mixed $value): ?string => CatalogOptions::productLabel($value))
+                    ->visible(fn (): bool => $this->isFabricGroup()),
                 Toggle::make('is_wet_area_suitable')->label(__('wizard_details.wet_area'))->helperText(__('wizard_details.wet_area_hint'))
                     ->visible(fn (): bool => $this->isFabricGroup()),
                 TextInput::make('min_clearance_mm')->label(__('wizard_details.min_clearance'))->helperText(__('wizard_details.min_clearance_hint'))->integer()->minValue(1)->maxValue(1000)->nullable(),

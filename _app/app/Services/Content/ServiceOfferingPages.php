@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Content;
 
 use App\Enums\PublicationStatus;
+use App\Enums\ServiceOfferingKey;
 use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\ServiceOffering;
@@ -54,6 +55,19 @@ final class ServiceOfferingPages
     public function others(ServiceOffering $offering, string $locale): array
     {
         return $this->links($this->published($locale)->filter(static fn (ServiceOffering $other): bool => $other->page_id !== $offering->page_id), $locale);
+    }
+
+    /**
+     * The published page of one service in the language, or null while it is not published and ready there (the sample page leads
+     * every "request a sample" button, ADR-0831).
+     *
+     * @return Link|null
+     */
+    public function linkOf(ServiceOfferingKey $key, string $locale): ?array
+    {
+        $offering = $this->published($locale)->first(static fn (ServiceOffering $offering): bool => $offering->offering_key === $key);
+
+        return $offering instanceof ServiceOffering ? ($this->links(new Collection([$offering]), $locale)[0] ?? null) : null;
     }
 
     /**

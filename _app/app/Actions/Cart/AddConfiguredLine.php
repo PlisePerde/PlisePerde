@@ -10,6 +10,8 @@ use App\Exceptions\Cart\SampleOrderException;
 use App\Exceptions\Inventory\InsufficientStockException;
 use App\Models\Cart;
 use App\Models\CartItem;
+use App\Models\Option;
+use App\Models\User;
 use App\Services\Cart\CartService;
 use App\Services\Cart\CartStock;
 use App\Services\Cart\CurrentCart;
@@ -40,11 +42,30 @@ final readonly class AddConfiguredLine
         $target = $this->carts->forWriting();
         $line = match (true) {
             $replaced instanceof CartItem => $this->service->replaceLine($target['cart'], $replaced, $configuration, $droppedServiceProductIds, $target['user'], $target['token']),
-            $configuration->product->type === ProductType::FabricSample => $this->samples->handle($target['cart'], $configuration->variant->fabric_option_id, $target['user'], $target['token']),
+            $configuration->product->type === ProductType::FabricSample => $this->addSamples($target, $configuration),
             default => $this->service->add($target['cart'], $configuration, $target['user'], $target['token']),
         };
         $this->offers->addedToCart($target['cart'], $line, session()->driver());
 
         return ['line' => $line, 'cart' => $target['cart'], 'token' => $target['token']];
+    }
+
+    /**
+     * Every fabric of a sample configuration joins its set's line, by the same rules as a single sample (spec 100 §8).
+     *
+     * @param  array{cart: Cart, user: User|null, token: string|null}  $target
+     *
+     * @throws SampleOrderException
+     */
+    private function addSamples(array $target, ValidConfiguration $configuration): CartItem
+    {
+        $fabrics = array_map(static fn (Option $option): int => $option->id, $configuration->options);
+        $line = null;
+
+        foreach ($fabrics === [] ? [$configuration->variant->fabric_option_id] : $fabrics as $fabricId) {
+            $line = $this->samples->handle($target['cart'], $fabricId, $target['user'], $target['token']);
+        }
+
+        return $line;
     }
 }

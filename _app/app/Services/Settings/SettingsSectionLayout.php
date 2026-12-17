@@ -43,7 +43,7 @@ final class SettingsSectionLayout
         'shipping' => [
             'carriers' => ['enabled_carriers', 'carrier_credentials', 'tracking_poll_minutes', 'tracking_max_days'],
             'fees' => ['free_shipping_thresholds', 'rates_include_tax', 'oversize_fee_minor', 'desi_divisor', 'package_allowance_mm', 'max_package_length_mm', 'quote_ttl_minutes'],
-            'samples' => ['sample_envelope_carrier', 'sample_envelope_fees'],
+            'samples' => ['sample_shipping_free', 'sample_envelope_carrier', 'sample_envelope_fees'],
         ],
         'services' => [
             'area' => ['service_provinces', 'excluded_districts'],
@@ -79,7 +79,7 @@ final class SettingsSectionLayout
         'appearance' => [
             'announcement' => ['announcement_enabled', 'announcement_text', 'announcement_starts_at', 'announcement_ends_at', 'announcement_link'],
             'product_page' => ['product_share_enabled', 'similar_products_count', 'recently_viewed_count', 'low_stock_threshold', 'new_badge_days', 'made_to_measure_badge_text', 'new_badge_text', 'product_sections_folded', 'recently_viewed_everywhere'],
-            'shell' => ['menu_products_enabled', 'menu_products_limit', 'announcement_dismissible', 'footer_hours_enabled', 'footer_newsletter_enabled', 'payment_mark_media_ids'],
+            'shell' => ['menu_products_enabled', 'menu_products_limit', 'header_highlight_text', 'header_highlight_link', 'announcement_dismissible', 'footer_hours_enabled', 'footer_newsletter_enabled', 'payment_mark_media_ids'],
             'cards' => ['card_swatches_enabled', 'card_second_image_enabled'],
             'listing' => ['products_per_page', 'listing_columns', 'listing_filters', 'product_card_options', 'show_low_stock_badge', 'best_seller_period_days', 'back_in_stock_visibility'],
             'app' => ['brand_colour', 'install_prompt_dismiss_days', 'app_badge_enabled', 'tv_mode_enabled'],
@@ -132,7 +132,7 @@ final class SettingsSectionLayout
             'orders' => ['complete_after_days', 'guest_link_ttl_days', 'number_prefix'],
         ],
         'pricing' => [
-            'size' => ['max_quantity', 'size_step_mm', 'flat_price_area_mm2'],
+            'size' => ['max_quantity', 'size_step_mm', 'flat_price_area_mm2', 'atlas_sizes'],
         ],
         'production' => [
             'production' => ['daily_cutoff_time', 'packing_days', 'measurement_wait_days', 'align_to_requested_date', 'qc_photo_required', 'cut_tolerance_mm', 'block_start_without_recipe'],

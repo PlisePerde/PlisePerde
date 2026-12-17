@@ -9,7 +9,6 @@ return [
     'cta' => 'Staal bestellen',
     'free' => 'Stalen zijn gratis.',
     'fee' => 'Kosten staal: :amount',
-    'light' => 'Lichtdoorlating',
     'colour' => 'Kleur',
     'search' => 'Stof zoeken',
     'all' => 'Alle',
@@ -25,4 +24,19 @@ return [
     'locked' => 'Limiet bereikt',
     'clear' => 'Filters wissen',
     'tray' => 'Gekozen stalen',
+    'series' => 'Serie',
+    'set_count' => '{1} 1 stof|[2,*] :count stoffen',
+    'picker_label' => 'Kies uw stoffen',
+    'picker_status' => 'Gekozen: :chosen · Nog mogelijk: :left',
+    'picker_none' => 'Kies minstens één stof om deze in de winkelwagen te leggen.',
+    'picker_added' => '{1} 1 staal in de winkelwagen gelegd.|[2,*] :count stalen in de winkelwagen gelegd.',
+    // Structured data of a sample set (ADR-0834).
+    'schema' => [
+        'unit' => 'stalen',
+        'free' => 'Gratis',
+        'fabric_count' => 'Stoffen in de set',
+        'max_per_order' => 'Maximaal aantal stalen per bestelling',
+        'fee' => 'Prijs van het staal',
+        'shipping' => 'Verzending van de stalen',
+    ],
 ];

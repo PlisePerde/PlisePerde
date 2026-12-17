@@ -20,6 +20,7 @@ use App\Filament\Support\DiscardDraftAction;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
 use App\Models\Page;
 use App\Services\Content\PageReferences;
+use App\Services\Legal\LegalGroupMembers;
 use App\Services\Localization\Locales;
 use BackedEnum;
 use Filament\Actions\EditAction;
@@ -104,7 +105,9 @@ final class CorporatePageResource extends Resource
     {
         $query = parent::getEloquentQuery();
 
-        return $query->with(['translations', 'panelSlugs', 'corporate'])->whereIn($query->getModel()->qualifyColumn('kind'), Page::CORPORATE_KINDS);
+        // A page a legal group takes in (Child Safety) is edited under Settings › Legal (ChildSafetyPageResource, ADR-0827).
+        return $query->with(['translations', 'panelSlugs', 'corporate'])->whereIn($query->getModel()->qualifyColumn('kind'), Page::CORPORATE_KINDS)
+            ->whereNotIn($query->getModel()->qualifyColumn('id'), LegalGroupMembers::idsOf(LegalGroupMembers::pageKeys()));
     }
 
     public static function canCreate(): bool

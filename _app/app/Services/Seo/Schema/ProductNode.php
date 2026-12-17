@@ -60,6 +60,8 @@ final readonly class ProductNode
         private ProductParcel $parcels,
         private ProductFactSources $sources,
         private DefaultPictures $defaults,
+        private PlainAmount $amounts,
+        private SampleSetFacts $sampleSets,
     ) {}
 
     /**
@@ -155,7 +157,7 @@ final readonly class ProductNode
             'width' => $this->sizeRange($product, 'min_width_mm', 'max_width_mm'),
             'height' => $this->sizeRange($product, 'min_height_mm', 'max_height_mm'),
             'mainEntityOfPage' => ['@id' => $url.'#webpage'],
-        ], static fn (mixed $value): bool => ! in_array($value, [null, '', []], true));
+        ], static fn (mixed $value): bool => ! in_array($value, [null, '', []], true)) + $this->sampleSets->of($product, $locale);
 
         $videos = array_values(array_filter([
             $this->videoObject($product, $name, $description, $images, $locale),
@@ -166,7 +168,7 @@ final readonly class ProductNode
             $item['video'] = count($videos) === 1 ? $videos[0] : $videos;
         }
 
-        $offer = $this->offer($product, $url, $variant);
+        $offer = $this->offer($product, $url, $variant, $locale);
 
         if ($offer !== null) {
             $item['offers'] = $offer;
@@ -229,7 +231,7 @@ final readonly class ProductNode
     /**
      * @return array<string, mixed>|null
      */
-    private function offer(Product $product, string $url, ?ProductVariant $variant): ?array
+    private function offer(Product $product, string $url, ?ProductVariant $variant, string $locale): ?array
     {
         $breakdown = $this->prices->forVariant($product, $variant);
 
@@ -241,7 +243,8 @@ final readonly class ProductNode
         $withTax = $this->display->includesTax($zone, $product) && $this->display->taxOf(100, $product, $zone) !== null;
         $shown = $this->shownPrices->forBreakdown($product, $breakdown, $zone);
         $currency = $this->display->currencyCode($zone);
-        $specification = ['@type' => 'UnitPriceSpecification', 'valueAddedTaxIncluded' => $withTax];
+        // The amount and currency stand in the specification too, so a free offer (a sample set) reads as "0.00 TRY" there as well.
+        $specification = ['@type' => 'UnitPriceSpecification', 'price' => $this->plainAmount($shown->priceMinor, $currency), 'priceCurrency' => $currency, 'valueAddedTaxIncluded' => $withTax];
 
         return array_filter([
             '@type' => 'Offer',
@@ -260,6 +263,7 @@ final readonly class ProductNode
             'shippingDetails' => $this->policies->shipping($product, $shown->netMinor, $variant),
             'hasMerchantReturnPolicy' => $this->policies->returnPolicy($product),
             'warranty' => $this->warranty($product),
+            'eligibleQuantity' => $this->sampleSets->eligibleQuantity($product, $locale),
         ], static fn (mixed $value): bool => $value !== null);
     }
 
@@ -325,11 +329,6 @@ final readonly class ProductNode
      */
     private function plainAmount(int $minor, string $currencyCode): string
     {
-        // The shop's one exponent lookup, shared with the money formatting of the same page.
-        $exponent = $this->baseCurrency->exponentOf($currencyCode);
-        $digits = str_pad((string) abs($minor), $exponent + 1, '0', STR_PAD_LEFT);
-        $plain = $exponent === 0 ? $digits : substr($digits, 0, -$exponent).'.'.substr($digits, -$exponent);
-
-        return ($minor < 0 ? '-' : '').$plain;
+        return $this->amounts->of($minor, $currencyCode);
     }
 }

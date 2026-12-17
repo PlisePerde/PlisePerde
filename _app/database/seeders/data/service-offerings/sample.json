@@ -4,7 +4,7 @@
  "locales": {
   "tr": {
    "title": "Ücretsiz Kumaş Numunesi",
-   "slug": "numune",
+   "slug": "ucretsiz-kumas-numuneleri",
    "summary": "Kumaşın dokusunu, rengini ve ışık geçirgenliğini kendi pencerenizin ışığında görmek için kumaş numunesi isteyin.",
    "meta_title": "Ücretsiz Kumaş Numunesi | Rengi Evinizde Görün",
    "meta_description": "Ücretsiz Kumaş Numunesi: plise perde kumaş numunesini sepete ekleyin; doku, renk ve ışık geçirgenliğini pencerenizin ışığında karşılaştırın.",
@@ -124,7 +124,7 @@
   },
   "en": {
    "title": "Free Fabric Sample",
-   "slug": "free-fabric-sample",
+   "slug": "free-fabric-samples",
    "summary": "Request a fabric sample to see the texture, color and light transmission of the fabric in the light of your own window.",
    "meta_title": "Free Fabric Sample | See the Color at Home",
    "meta_description": "Free Fabric Sample: add a pleated blind fabric sample to your cart and compare texture, color and light transmission in the light of your own window.",
@@ -244,7 +244,7 @@
   },
   "de": {
    "title": "Kostenloses Stoffmuster",
-   "slug": "kostenloses-stoffmuster",
+   "slug": "kostenlose-stoffmuster",
    "summary": "Fordern Sie ein Stoffmuster an, um Struktur, Farbe und Lichtdurchlässigkeit im Licht Ihres eigenen Fensters zu beurteilen.",
    "meta_title": "Kostenloses Stoffmuster | Farbe bei Ihnen zuhause",
    "meta_description": "Kostenloses Stoffmuster: legen Sie das Stoffmuster in den Warenkorb und vergleichen Sie Struktur, Farbe und Lichtdurchlässigkeit am eigenen Fenster.",
@@ -364,7 +364,7 @@
   },
   "fr": {
    "title": "Échantillon de tissu gratuit",
-   "slug": "echantillon-de-tissu-gratuit",
+   "slug": "echantillons-de-tissu-gratuits",
    "summary": "Demandez un échantillon de tissu pour juger texture, couleur et transmission de la lumière à la lumière de votre propre fenêtre.",
    "meta_title": "Échantillon de tissu gratuit | Voyez la couleur",
    "meta_description": "Échantillon de tissu gratuit : ajoutez un échantillon de tissu au panier et comparez texture, couleur et lumière à la lumière de votre fenêtre.",
@@ -484,7 +484,7 @@
   },
   "nl": {
    "title": "Gratis Stofmonster",
-   "slug": "gratis-stofmonster",
+   "slug": "gratis-stofstalen",
    "summary": "Vraag een stofmonster aan om structuur, kleur en lichtdoorlatendheid te zien in het licht van uw eigen raam.",
    "meta_title": "Gratis Stofmonster | Zie de kleur bij u thuis",
    "meta_description": "Gratis Stofmonster: voeg een stofmonster toe aan de winkelwagen en vergelijk structuur, kleur en lichtdoorlatendheid in het licht van uw eigen raam.",

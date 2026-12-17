@@ -25,7 +25,6 @@ return [
         'contact_form' => 'Formulaire de contact',
         'contact_page' => 'Page de contact',
         'errors' => 'Pages d’erreur',
-        'finder' => 'Assistant produit',
         'gallery' => 'Galerie',
         'listing' => 'Liste de produits',
         'measure_guarantee' => 'Garantie de mesure',

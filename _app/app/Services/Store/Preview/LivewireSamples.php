@@ -15,9 +15,6 @@ final readonly class LivewireSamples
     /** A view such as offer-strip-placeholder is the loading state of a lazy component, not a component of its own. */
     private const string PLACEHOLDER_SUFFIX = '-placeholder';
 
-    /** Views whose component is registered under another name. */
-    private const array COMPONENT_OF_VIEW = ['product-finder' => 'product-finder-page'];
-
     /** How long a sample review link stays valid. */
     private const int REVIEW_LINK_DAYS = 7;
 
@@ -33,7 +30,7 @@ final readonly class LivewireSamples
             static fn (string $name): bool => ! str_ends_with($name, self::PLACEHOLDER_SUFFIX),
         );
 
-        return array_values(array_map(static fn (string $view): string => self::COMPONENT_OF_VIEW[$view] ?? $view, $views));
+        return array_values($views);
     }
 
     /**

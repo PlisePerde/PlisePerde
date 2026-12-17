@@ -7,6 +7,7 @@ namespace App\Services\Cart;
 use App\Data\Media\ResponsiveImage;
 use App\Enums\ProductType;
 use App\Models\CartItem;
+use App\Models\Colour;
 use App\Models\Option;
 use App\Models\OptionGroup;
 use App\Models\Product;
@@ -33,8 +34,8 @@ final readonly class CartLineDetails
     public function for(Collection $items, Collection $products, string $locale): array
     {
         $chosen = $items->mapWithKeys(static fn (CartItem $item): array => [$item->id => array_values(array_map(intval(...), $item->configuration['options'] ?? []))]);
-        $options = Option::query()->with(['translations', 'group.translations', 'media'])->whereIn('id', $chosen->flatten()->unique()->values()->all())->get()->keyBy('id');
-        $products->loadMissing(['media', 'variants.fabricOption.translations', 'variants.fabricOption.group.translations', 'variants.fabricOption.media']);
+        $options = Option::query()->with(['translations', 'group.translations', 'media', 'colours.translations'])->whereIn('id', $chosen->flatten()->unique()->values()->all())->get()->keyBy('id');
+        $products->loadMissing(['media', 'variants.fabricOption.translations', 'variants.fabricOption.group.translations', 'variants.fabricOption.media', 'variants.fabricOption.colours.translations']);
         $details = [];
 
         foreach ($items as $item) {
@@ -43,10 +44,10 @@ final readonly class CartLineDetails
             $fabric = array_find($values, static fn (Option $value): bool => $value->group?->code_key === OptionGroup::FABRIC_CODE);
             $product = $products->get($item->product_id);
 
-            // A fabric sample carries no option choice: its variant is the fabric, and the line has to say which one.
-            if (! $fabric instanceof Option && $product instanceof Product && $product->type === ProductType::FabricSample) {
-                $fabric = $product->variants->firstWhere('id', $item->variant_id)?->fabricOption;
-                $values = $fabric instanceof Option ? [$fabric] : $values;
+            if ($product instanceof Product && $product->type === ProductType::FabricSample) {
+                $details[$item->id] = $this->sampleSet($item, $product, $values, $locale);
+
+                continue;
             }
 
             $picture = $this->images->for($fabric?->getFirstMedia(Option::SWATCH_COLLECTION));
@@ -63,6 +64,39 @@ final readonly class CartLineDetails
         }
 
         return $details;
+    }
+
+    /**
+     * A sample set is one line (spec 100 §8): its fabrics in one short row, "Düz: Vizon, Beyaz" — the set's short name, then the
+     * colour of each fabric, else its name. A line of the earlier form stands for the fabric of its variant. The picture is the
+     * set's own photo, else the first fabric.
+     *
+     * @param  list<Option>  $chosen
+     * @return array{picture: ResponsiveImage|null, colour: string|null, choices: list<string>}
+     */
+    private function sampleSet(CartItem $item, Product $product, array $chosen, string $locale): array
+    {
+        $fabrics = $chosen !== [] ? $chosen : array_filter([$product->variants->firstWhere('id', $item->variant_id)?->fabricOption]);
+        $first = $fabrics[0] ?? null;
+        $fallback = $this->locales->default()->code;
+        $names = array_map(fn (Option $fabric): string => $this->colourName($fabric, $locale) ?? (string) ($fabric->translated('name', $locale) ?? $fabric->translated('name', $fallback) ?? $fabric->value_key), $fabrics);
+        $short = trim((string) ($product->translated('short_name', $locale) ?? ''));
+        $row = implode(', ', $names);
+        $picture = $product->getMedia(Product::GALLERY_COLLECTION)->isNotEmpty() ? null : $this->images->for($first?->getFirstMedia(Option::SWATCH_COLLECTION));
+
+        return [
+            'picture' => $picture ?? $this->productPictures->card($product, (string) $product->translated('name', $locale), $locale),
+            'colour' => $first?->colour_hex,
+            'choices' => $row === '' ? [] : [$short === '' ? $row : $short.': '.$row],
+        ];
+    }
+
+    private function colourName(Option $fabric, string $locale): ?string
+    {
+        $colour = $fabric->colours->first();
+        $name = $colour instanceof Colour ? ($colour->translated('name', $locale) ?? $colour->translated('name', $this->locales->default()->code)) : null;
+
+        return is_string($name) && $name !== '' ? $name : null;
     }
 
     private function label(Option $value, string $locale): string

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Actions\Cart;
 
 use App\Data\Pricing\PriceRequest;
+use App\Data\Pricing\ValidConfiguration;
 use App\Exceptions\Cart\SampleOrderException;
 use App\Exceptions\Pricing\InvalidConfigurationException;
 use App\Models\Cart;
@@ -17,7 +18,8 @@ use App\Services\Pricing\ConfigurationValidator;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Puts one sample of a fabric into the cart; the line is priced by the server like every other line.
+ * Puts one sample of a fabric into the cart; the line is priced by the server like every other line. The fabric joins the one
+ * line of its sample set, which opens with the first fabric (spec 100 §8); a set without a set variant keeps a line per fabric.
  */
 final readonly class AddFabricSample
 {
@@ -35,17 +37,36 @@ final readonly class AddFabricSample
         }
 
         // The cart row is locked so that two simultaneous requests cannot both pass the sample limit check.
-        return DB::transaction(function () use ($cart, $variant, $actor, $guestToken): CartItem {
+        return DB::transaction(function () use ($cart, $variant, $fabricOptionId, $actor, $guestToken): CartItem {
             Cart::query()->whereKey($cart->id)->lockForUpdate()->first();
-            $this->samples->assertCanAdd($cart, $variant);
+            $this->samples->assertCanAdd($cart, $fabricOptionId);
+            $setVariant = $this->samples->setVariant($variant->product_id);
 
-            try {
-                $configuration = $this->validator->validate(new PriceRequest($variant->product_id, $variant->id, null, null, [], 1));
-            } catch (InvalidConfigurationException) {
-                throw new SampleOrderException(SampleOrderException::UNKNOWN_FABRIC);
+            if (! $setVariant instanceof ProductVariant) {
+                return $this->carts->add($cart, $this->configure($variant, []), $actor, $guestToken);
             }
 
-            return $this->carts->add($cart, $configuration, $actor, $guestToken);
+            $line = $this->samples->lineOfSet($cart, $setVariant);
+            $fabrics = $line instanceof CartItem ? FabricSamples::fabricsOf($line->configuration, null) : [];
+            $configuration = $this->configure($setVariant, [...$fabrics, $fabricOptionId]);
+
+            return $line instanceof CartItem
+                ? $this->carts->reconfigure($cart, $line, $configuration, $actor, $guestToken)
+                : $this->carts->add($cart, $configuration, $actor, $guestToken);
         });
+    }
+
+    /**
+     * @param  list<int>  $fabricOptionIds
+     *
+     * @throws SampleOrderException
+     */
+    private function configure(ProductVariant $variant, array $fabricOptionIds): ValidConfiguration
+    {
+        try {
+            return $this->validator->validate(new PriceRequest($variant->product_id, $variant->id, null, null, $fabricOptionIds, 1));
+        } catch (InvalidConfigurationException) {
+            throw new SampleOrderException(SampleOrderException::UNKNOWN_FABRIC);
+        }
     }
 }

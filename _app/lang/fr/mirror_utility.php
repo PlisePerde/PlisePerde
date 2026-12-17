@@ -81,22 +81,6 @@ return [
             'Vous pouvez modifier votre choix à tout moment sur cette page.',
         ],
     ],
-    'finder' => [
-        'title' => 'Quel store plissé choisir',
-        'lines' => [
-            'Cette page vous aide, en quelques questions, à trouver le store plissé adapté à vos besoins.',
-            'Choisissez la pièce, votre besoin de lumière et votre souhait d’intimité.',
-            'Des produits adaptés sont proposés ; saisissez une dimension pour voir aussitôt le prix.',
-        ],
-    ],
-    'samples' => [
-        'title' => 'Échantillons de tissu',
-        'lines' => [
-            'Cette page permet de demander des échantillons de tissu pour les voir chez vous avant d’acheter.',
-            'Choisissez les tissus et les couleurs souhaités.',
-            'Indiquez vos coordonnées de livraison et envoyez la demande.',
-        ],
-    ],
     'version_history' => [
         'title' => 'Historique des versions',
         'lines' => [

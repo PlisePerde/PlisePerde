@@ -9,7 +9,9 @@ declare(strict_types=1);
 | The members the hub lists as cards, in order. A member is one of: a corporate page (`corporate` => CorporatePageKey value), a single
 | information page (`info` => InfoPageKey value), a legal document (`legal` => code in config/legal.php) or a store route (`route` => key in
 | config/store_pages.php; its name and summary are the language strings `store.corporate.routes.{key}`). A member that is not published
-| and ready in the language shown is never linked. The routes listed under `sitemap_routes` are in `sitemap-corporate.xml`.
+| and ready in the language shown is never linked. The routes listed under `sitemap_routes` are in `sitemap-corporate.xml`; the corporate
+| pages listed under `sitemap_pages` are in `sitemap-pages.xml` instead (user decision 17.12.2026, ADR-0827). Child Safety is a member of
+| the policies group (`config/legal.php`), not of the hub.
 */
 
 return [
@@ -18,7 +20,6 @@ return [
         ['corporate' => 'references'],
         ['corporate' => 'gallery'],
         ['corporate' => 'sustainability'],
-        ['corporate' => 'child_safety'],
         ['corporate' => 'dealership'],
         ['info' => 'faq'],
         ['info' => 'reviews'],
@@ -28,4 +29,6 @@ return [
     ],
 
     'sitemap_routes' => ['contact'],
+
+    'sitemap_pages' => ['gallery', 'dealership'],
 ];

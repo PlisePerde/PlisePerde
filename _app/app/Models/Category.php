@@ -31,11 +31,12 @@ use Spatie\MediaLibrary\HasMedia;
  * @property int|null $parent_id
  * @property PublicationStatus $status
  * @property int $sort_order
+ * @property bool $show_in_menus
  * @property int|null $google_product_category_id
  * @property int|null $redirect_category_id
  */
 #[ObservedBy(ListingCacheObserver::class)]
-#[Fillable(['public_id', 'parent_id', 'status', 'sort_order', 'google_product_category_id', 'redirect_category_id'])]
+#[Fillable(['public_id', 'parent_id', 'status', 'sort_order', 'show_in_menus', 'google_product_category_id', 'redirect_category_id'])]
 final class Category extends Model implements HasMedia, ReviewableTranslations
 {
     use RecordsAudit;
@@ -62,6 +63,7 @@ final class Category extends Model implements HasMedia, ReviewableTranslations
     {
         return [
             'status' => PublicationStatus::class,
+            'show_in_menus' => 'boolean',
         ];
     }
 

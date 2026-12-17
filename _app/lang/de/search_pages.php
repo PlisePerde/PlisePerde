@@ -6,9 +6,7 @@ declare(strict_types=1);
 return [
     'contact' => 'Kontakt Telefon E-Mail Adresse WhatsApp Karte Nachricht Öffnungszeiten Rückruf',
     'appointment_request' => 'Aufmaß Termin Vermessung Hausbesuch Montage Anfrage Terminvereinbarung',
-    'samples' => 'Muster Stoffmuster Farbmuster kostenlose Muster Probe',
     'showroom' => 'Showroom Ausstellung Geschäft Besuch Adresse Anfahrt',
     'order_lookup' => 'Bestellung abfragen verfolgen Bestellstatus Sendungsverfolgung Bestellnummer wo ist meine Bestellung',
-    'finder' => 'Produktfinder welches Plissee Auswahl Beratung Empfehlung Hilfe',
     'store_reviews' => 'Kundenbewertungen Bewertungen Meinungen Erfahrungen Rezensionen',
 ];

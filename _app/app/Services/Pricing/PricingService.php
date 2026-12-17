@@ -173,7 +173,8 @@ final readonly class PricingService
         $variant = $configuration->variant;
 
         return match ($configuration->product->pricing_strategy) {
-            PricingStrategy::Fixed => $configuration->product->type === ProductType::FabricSample ? ($this->samples->feeMinor() ?? $variant->base_price_minor) : ($groupPrice instanceof GroupPrice ? $groupPrice->priceMinor : $variant->base_price_minor),
+            // A sample set line holds its fabrics as choices; the sample fee is charged per fabric (spec 100 §8).
+            PricingStrategy::Fixed => $configuration->product->type === ProductType::FabricSample ? ($this->samples->feeMinor() ?? $variant->base_price_minor) * max(1, count($configuration->options)) : ($groupPrice instanceof GroupPrice ? $groupPrice->priceMinor : $variant->base_price_minor),
             PricingStrategy::Area => $this->rounding->ratio(bcmul((string) ($groupPrice instanceof GroupPrice ? $groupPrice->priceMinor : $variant->base_price_minor), (string) ($area ?? 0), 0), config()->integer('pricing.square_metre_mm2')),
         };
     }

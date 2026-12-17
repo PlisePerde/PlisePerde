@@ -125,16 +125,12 @@
                 @if ($rangeText !== null)
                     <p class="type-data max-sm:sr-only" data-listing-range>{{ $rangeText }}</p>
                 @endif
-                @if (app(\App\Services\Cart\FabricSamples::class)->enabled())
-                    <x-store.button variant="secondary" size="sm" class="group gap-2" :href="app(\App\Services\Routing\StorePages::class)->url('samples')" data-sample-link><x-store.icon name="swatch" size="sm" />{{ __('samples.cta') }}<x-store.icon name="arrow-right" size="sm" class="transition-transform motion-safe:group-hover:translate-x-0.5" /></x-store.button>
+                @if (app(\App\Services\Cart\FabricSamples::class)->enabled() && ($sampleUrl = app(\App\Services\Store\SamplePage::class)->url()) !== null)
+                    <x-store.button variant="secondary" size="sm" class="group gap-2" :href="$sampleUrl" data-sample-link><x-store.icon name="swatch" size="sm" />{{ __('samples.cta') }}<x-store.icon name="arrow-right" size="sm" class="transition-transform motion-safe:group-hover:translate-x-0.5" /></x-store.button>
                 @endif
             </div>
             <div class="flex flex-wrap items-end justify-end gap-stack">
                 @include('store.partials.column-picker')
-                <div class="flex" role="group" aria-label="{{ __('listing.view_label') }}">
-                    <x-store.icon-button icon="squares-2x2" :label="__('listing.view_grid')" class="border border-border-strong aria-pressed:bg-surface-inverse aria-pressed:text-text-inverse aria-pressed:hover:bg-surface-inverse" aria-pressed="true" x-bind:aria-pressed="view === 'grid'" x-on:click="choose('grid')" data-view-grid />
-                    <x-store.icon-button icon="list-bullet" :label="__('listing.view_list')" class="border border-s-0 border-border-strong aria-pressed:bg-surface-inverse aria-pressed:text-text-inverse aria-pressed:hover:bg-surface-inverse" aria-pressed="false" x-bind:aria-pressed="view === 'list'" x-on:click="choose('list')" data-view-list />
-                </div>
                 <x-store.sort-select name="sort" :options="$sortOptions" :selected="$sort" :auto="false" wire:model.live="sort" class="max-lg:hidden" />
             </div>
         </div>
@@ -172,7 +168,7 @@
                 <x-store.link :href="$pageUrl($firstPage - 1)" class="tap type-label inline-flex min-h-11 items-center underline">{{ __('listing.previous') }}</x-store.link>
             @endif
 
-            <div x-bind:data-view="view" x-bind:data-columns="columns" data-columns-default="{{ $columns }}" data-view="grid" data-listing-grid>
+            <div x-bind:data-columns="columns" data-columns-default="{{ $columns }}" data-listing-grid>
                 <x-store.grid>
                     @foreach ($result['items'] as $item)
                     <li wire:key="product-{{ $item->productId }}" data-listing-item tabindex="-1">

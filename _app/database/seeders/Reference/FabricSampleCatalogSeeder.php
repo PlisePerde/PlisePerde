@@ -24,7 +24,8 @@ use Illuminate\Support\Str;
  * Each product becomes a fabric of the "fabric" option group carrying its name in every language, its colour and the light the
  * category lets through, and a variant of the product "Kumaş Numunesi" points at it. The sample product stays a draft: it is published
  * once the sample envelope's carrier and fee are set, because a cart holding a sample cannot be shipped without them. A fabric that
- * already exists and a sample product that already has its address are left alone, so a repeat only adds what is new.
+ * already exists and a sample product that already has its address are left alone, so a repeat only adds what is new. M559 then
+ * splits the sample product into one set per series (ADR-0832); the Düet fabrics carry no light label, as their products carry none.
  */
 final class FabricSampleCatalogSeeder extends Seeder
 {
@@ -34,7 +35,7 @@ final class FabricSampleCatalogSeeder extends Seeder
         'blackout-plise-perde' => LightTransmission::Blackout,
         'honeycomb-plise-perde' => null,
         'tul-plise-perde' => LightTransmission::Sheer,
-        'duet-plise-perde' => LightTransmission::Sheer,
+        'duet-plise-perde' => null,
     ];
 
     /** Longest value key a fabric option accepts. */
@@ -97,6 +98,8 @@ final class FabricSampleCatalogSeeder extends Seeder
                 $existing = Option::query()->where('option_group_id', $group->id)->where('value_key', $valueKey)->value('id');
 
                 $ids[] = $existing === null ? $this->fabric($group, $product, $valueKey, $light, ++$order) : (int) $existing;
+                // The fabric names the product it is sold as (ADR-0834), also when an earlier run made it before the link existed.
+                Option::query()->whereKey(end($ids))->whereNull('source_product_id')->update(['source_product_id' => $product->id]);
             }
         }
 
@@ -106,7 +109,7 @@ final class FabricSampleCatalogSeeder extends Seeder
     private function fabric(OptionGroup $group, Product $product, string $valueKey, ?LightTransmission $light, int $order): int
     {
         $colour = DB::table('product_colours')->join('colours', 'colours.id', '=', 'product_colours.colour_id')->where('product_colours.product_id', $product->id)->orderBy('product_colours.sort_order')->first(['colours.colour_hex', 'colours.family_key']);
-        $option = new Option(['value_key' => $valueKey, 'light_transmission_key' => $light, 'colour_hex' => $colour?->colour_hex, 'colour_family_key' => $colour?->family_key, 'sort_order' => $order, 'is_active' => true]);
+        $option = new Option(['value_key' => $valueKey, 'source_product_id' => $product->id, 'light_transmission_key' => $light, 'colour_hex' => $colour?->colour_hex, 'colour_family_key' => $colour?->family_key, 'sort_order' => $order, 'is_active' => true]);
         $option->setAttribute('option_group_id', $group->id);
         $option->save();
 

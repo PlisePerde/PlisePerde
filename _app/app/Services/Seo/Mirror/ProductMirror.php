@@ -36,6 +36,7 @@ use App\Services\Store\ProductSafetyNotices;
 use App\Services\Store\ProductShippingNote;
 use App\Services\Store\ProductText;
 use App\Services\Store\ProductVideo;
+use App\Services\Store\SampleCatalog;
 use App\Settings\GeneralSettings;
 use App\Settings\ReturnSettings;
 use App\ValueObjects\SeoTarget;
@@ -88,7 +89,7 @@ final readonly class ProductMirror
                 'name' => (string) $product->translated('name', $locale),
                 'tagline' => $this->text->tagline($product, $locale),
                 'intro' => $this->text->plain($product->translated('short_description', $locale)),
-                'vatLabel' => $breakdown instanceof PriceBreakdown ? $this->display->label($this->display->zone(), $product) : null,
+                'vatLabel' => $breakdown instanceof PriceBreakdown && $breakdown->unitNetMinor > 0 ? $this->display->label($this->display->zone(), $product) : null,
                 'canonical' => $canonical,
                 'category' => $this->category($product, $locale),
                 'trail' => $this->trail($product, $locale),
@@ -105,13 +106,25 @@ final readonly class ProductMirror
                 'certificates' => array_column($this->certificates->for($product, $locale), 'name'),
                 'description' => $this->description($product->translated('description', $locale)),
                 'specifications' => BlocksMarkdown::table($specifications === [] ? [] : [(string) __('mirror.property'), (string) __('mirror.value')], array_map(static fn (string $label, string $value): array => [$label, $value], array_keys($specifications), array_values($specifications))),
-                'options' => $this->options->of($product, $locale),
+                'options' => $product->type === ProductType::FabricSample ? $this->sampleFabrics($product, $locale) : $this->options->of($product, $locale),
                 'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($product), $locale)),
                 'questions' => array_map(fn (array $item): array => ['question' => $this->oneLine($item['question']), 'author' => $this->oneLine($item['author']), 'asked' => $this->day($item['asked'], $locale), 'answered' => $this->day($item['date'], $locale), 'answer' => $this->oneLine($item['answer']), 'edited' => $item['edited']], $this->questions->published($product->id)),
                 'answerer' => $this->general->brand_name,
                 'contextual' => $contextual,
             ]);
         });
+    }
+
+    /**
+     * A sample set lists the fabrics its product page offers (ADR-0832), under the same "fabric" heading the listing filters use.
+     *
+     * @return array<string, list<string>>
+     */
+    private function sampleFabrics(Product $product, string $locale): array
+    {
+        $names = array_map(MarkdownEscape::inline(...), array_column(array_filter(app(SampleCatalog::class)->fabrics($locale), static fn (array $fabric): bool => $fabric['set'] === $product->id), 'name'));
+
+        return $names === [] ? [] : [MarkdownEscape::inline((string) __('listing.groups.fabric', [], $locale)) => $names];
     }
 
     /**

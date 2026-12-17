@@ -35,12 +35,13 @@ enum ServiceOfferingKey: string implements HasLabel
     }
 
     /**
-     * The named route of the form or page this service leads to: the sample list, the appointment form or the contact page.
+     * The named route of the form or page this service leads to: the appointment form or the contact page. The sample service
+     * leads nowhere else: its own page carries the sample catalogue (ADR-0831).
      */
-    public function routeName(): string
+    public function routeName(): ?string
     {
         return match ($this) {
-            self::Sample => 'samples',
+            self::Sample => null,
             self::Survey, self::Measurement, self::Installation => 'appointment.request',
             self::Project => 'contact',
         };

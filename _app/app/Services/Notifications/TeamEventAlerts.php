@@ -14,6 +14,7 @@ use App\Models\DealerApplication;
 use App\Models\Order;
 use App\Models\User;
 use App\Services\Localization\ShopClock;
+use App\Services\Messaging\AfterResponse;
 use App\Services\Messaging\MessageKey;
 use App\Settings\AutomationSettings;
 use Illuminate\Support\Facades\DB;
@@ -136,12 +137,15 @@ final readonly class TeamEventAlerts
             return;
         }
 
-        foreach ($this->alerts->recipientsOf($permission) as $user) {
-            $this->safely(function () use ($user, $notice, $event, $reference): void {
-                $mailable = new StaffAlertMail($notice->title, (string) $notice->actionUrl, (string) $notice->actionLabel);
-                Mail::to($user->email)->send(MessageKey::tag($mailable, MessageKey::of($event, 'staff_alert', $reference.'-'.$user->id, '1', 'mail')));
-            });
-        }
+        // The visitor who caused the notice is answered first; the team's mail follows the response (ADR-0835).
+        AfterResponse::run(function () use ($permission, $notice, $event, $reference): void {
+            foreach ($this->alerts->recipientsOf($permission) as $user) {
+                $this->safely(function () use ($user, $notice, $event, $reference): void {
+                    $mailable = new StaffAlertMail($notice->title, (string) $notice->actionUrl, (string) $notice->actionLabel);
+                    Mail::to($user->email)->send(MessageKey::tag($mailable, MessageKey::of($event, 'staff_alert', $reference.'-'.$user->id, '1', 'mail')));
+                });
+            }
+        });
     }
 
     /**

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Content;
 
 use App\Enums\PublicationStatus;
+use App\Models\AuthorProfile;
 use App\Models\User;
 use App\Services\Localization\Locales;
 use App\Services\Routing\StorePages;
@@ -14,8 +15,9 @@ use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * The public page of an author (AI-29, SD-50): `/yazar/{public_id}/` and its language versions. It exists only for a person with
- * at least one published post in that language, so no other account is ever shown.
+ * The public page of an author (AI-29, SD-50): `/yazar/{slug}/` where the author has an address word in the language (ADR-0830), else
+ * `/yazar/{public_id}/`, and its language versions. It exists only for a person with at least one published post in that language, so
+ * no other account is ever shown.
  */
 final readonly class AuthorPages
 {
@@ -23,7 +25,40 @@ final readonly class AuthorPages
 
     public function url(User $author, string $locale): string
     {
-        return rtrim($this->general->site_url, '/').$this->pages->pathWithId('blog.author', (string) $author->public_id, $locale);
+        return rtrim($this->general->site_url, '/').$this->path($author, $locale);
+    }
+
+    /**
+     * The address of the author page relative to the site root.
+     */
+    public function path(User $author, string $locale): string
+    {
+        return $this->pages->pathWithId('blog.author', $this->keyOf($author, $locale), $locale);
+    }
+
+    /**
+     * The last segment of the author page: the address word written for the language, else the public id.
+     */
+    public function keyOf(User $author, string $locale): string
+    {
+        $slug = AuthorProfile::query()->where('user_id', $author->id)->where('locale', $locale)->value('slug');
+
+        return is_string($slug) && $slug !== '' ? $slug : (string) $author->public_id;
+    }
+
+    /**
+     * The author an address segment names in the language: an address word of that language, or a public id (the old address, which the
+     * page answers with a move to keyOf()).
+     */
+    public function find(string $key, string $locale): ?User
+    {
+        $userId = AuthorProfile::query()->where('locale', $locale)->where('slug', $key)->value('user_id');
+
+        if (is_numeric($userId)) {
+            return User::query()->find((int) $userId);
+        }
+
+        return preg_match('/^[0-9A-Za-z]{26}$/', $key) === 1 ? User::findByPublicId($key) : null;
     }
 
     /**

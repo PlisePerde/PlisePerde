@@ -17,6 +17,7 @@ use Illuminate\Support\Carbon;
  * @property string $locale
  * @property string $name
  * @property string|null $short_description
+ * @property string|null $short_name
  * @property string|null $tagline
  * @property string|null $safety_warning
  * @property string|null $limitations
@@ -29,7 +30,7 @@ use Illuminate\Support\Carbon;
  * @property string $name_folded
  */
 #[ObservedBy(ListingCacheObserver::class)]
-#[Fillable(['product_id', 'locale', 'name', 'short_description', 'tagline', 'description', 'safety_warning', 'limitations', 'material', 'name_folded', 'is_ready', 'description_draft', 'source_changed_at', 'ai_drafted_at'])]
+#[Fillable(['product_id', 'locale', 'name', 'short_name', 'short_description', 'tagline', 'description', 'safety_warning', 'limitations', 'material', 'name_folded', 'is_ready', 'description_draft', 'source_changed_at', 'ai_drafted_at'])]
 final class ProductTranslation extends Model
 {
     #[\Override]

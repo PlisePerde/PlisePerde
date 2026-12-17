@@ -101,8 +101,6 @@ return [
         'page:contact' => 'Kontaktseite',
         'page:site-map' => 'Seitenverzeichnis',
         'page:appointment.request' => 'Aufmaßtermin-Seite',
-        'page:samples' => 'Stoffmuster-Seite',
-        'page:finder' => 'Produktfinder-Seite',
         'saved' => 'Die SEO-Felder wurden gespeichert.',
         'save' => 'Speichern',
     ],

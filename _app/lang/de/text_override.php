@@ -25,7 +25,6 @@ return [
         'contact_form' => 'Kontaktformular',
         'contact_page' => 'Kontaktseite',
         'errors' => 'Fehlerseiten',
-        'finder' => 'Produktfinder',
         'gallery' => 'Galerie',
         'listing' => 'Produktliste',
         'measure_guarantee' => 'Maßgarantie',

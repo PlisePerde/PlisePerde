@@ -101,8 +101,6 @@ return [
         'page:contact' => 'Contactpagina',
         'page:site-map' => 'Sitemap-pagina',
         'page:appointment.request' => 'Pagina voor meetafspraak',
-        'page:samples' => 'Stofstalenpagina',
-        'page:finder' => 'Productkiezerpagina',
         'saved' => 'De SEO-velden zijn opgeslagen.',
         'save' => 'Opslaan',
     ],

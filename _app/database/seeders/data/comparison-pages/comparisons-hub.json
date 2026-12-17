@@ -198,7 +198,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
+          "text": "<ol><li><a href=\"/katalog/\">Katalogdaki plise perdelere</a> bakın.</li><li><a href=\"/ucretsiz-kumas-numuneleri/\">Kumaş numunesi</a> isteyin.</li><li><a href=\"/olcum-randevusu/\">Ölçüm randevusu</a> alın.</li></ol>"
         },
         {
           "type": "heading",
@@ -429,7 +429,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<ol><li>Browse the pleated blinds in the <a href=\"/en/catalog/\">catalogue</a>.</li><li>Order <a href=\"/en/fabric-samples/\">fabric samples</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
+          "text": "<ol><li>Browse the pleated blinds in the <a href=\"/en/catalog/\">catalogue</a>.</li><li>Order <a href=\"/en/free-fabric-samples/\">fabric samples</a>.</li><li>Book a <a href=\"/en/measurement-appointment/\">measurement appointment</a>.</li></ol>"
         },
         {
           "type": "heading",
@@ -660,7 +660,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<ol><li>Stöbern Sie im <a href=\"/de/katalog/\">Katalog</a>.</li><li>Fordern Sie <a href=\"/de/stoffmuster/\">Stoffmuster</a> an.</li><li>Buchen Sie einen <a href=\"/de/aufmass-termin/\">Aufmaßtermin</a>.</li></ol>"
+          "text": "<ol><li>Stöbern Sie im <a href=\"/de/katalog/\">Katalog</a>.</li><li>Fordern Sie <a href=\"/de/kostenlose-stoffmuster/\">Stoffmuster</a> an.</li><li>Buchen Sie einen <a href=\"/de/aufmass-termin/\">Aufmaßtermin</a>.</li></ol>"
         },
         {
           "type": "heading",
@@ -891,7 +891,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<ol><li>Parcourez le <a href=\"/fr/catalogue/\">catalogue</a>.</li><li>Demandez des <a href=\"/fr/echantillons-de-tissu/\">échantillons de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
+          "text": "<ol><li>Parcourez le <a href=\"/fr/catalogue/\">catalogue</a>.</li><li>Demandez des <a href=\"/fr/echantillons-de-tissu-gratuits/\">échantillons de tissu</a>.</li><li>Prenez un <a href=\"/fr/rendez-vous-mesure/\">rendez-vous de mesure</a>.</li></ol>"
         },
         {
           "type": "heading",
@@ -1122,7 +1122,7 @@
         },
         {
           "type": "paragraph",
-          "text": "<ol><li>Bekijk de <a href=\"/nl/catalogus/\">catalogus</a>.</li><li>Vraag <a href=\"/nl/stofstalen/\">stofstalen</a> aan.</li><li>Boek een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
+          "text": "<ol><li>Bekijk de <a href=\"/nl/catalogus/\">catalogus</a>.</li><li>Vraag <a href=\"/nl/gratis-stofstalen/\">stofstalen</a> aan.</li><li>Boek een <a href=\"/nl/opmeetafspraak/\">opmeetafspraak</a>.</li></ol>"
         },
         {
           "type": "heading",

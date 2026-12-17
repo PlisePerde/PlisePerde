@@ -19,7 +19,7 @@ use Illuminate\Support\Facades\DB;
 
 /**
  * Moves the guest cart into the member cart at sign-in (SPT-13…SPT-15) in one transaction: equal configurations add up to the line
- * limit, the guest cart is closed, the member cart takes the zone of the member's default delivery address and every line is priced
+ * limit, a sample set stays one line, the guest cart is closed, the member cart takes the zone of the member's default delivery address and every line is priced
  * again with the member's group. Both carts are locked in id order and updated on the version they were read with; a repeated merge
  * finds the guest cart closed and changes nothing.
  */
@@ -33,6 +33,7 @@ final readonly class CartMerger
         private PricingSettings $pricingSettings,
         private CartSettings $settings,
         private CartRateMemory $rateMemory,
+        private SampleSetLines $sampleSets,
     ) {}
 
     public function merge(Cart $guest, Cart $member): CartMergeResult
@@ -48,6 +49,7 @@ final readonly class CartMerger
 
             return $this->root->write($member, function (Cart $target) use ($source): int {
                 $capped = $this->moveLines($source, $target);
+                $this->sampleSets->join($target);
                 $this->close($source, $target);
                 $this->followDefaultAddress($target);
                 $this->serviceLines->sync($target);

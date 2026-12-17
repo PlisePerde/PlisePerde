@@ -7,7 +7,7 @@ namespace App\Services\Content;
 use App\Models\Category;
 use App\Models\Slug;
 use App\Services\Localization\Locales;
-use App\Services\Routing\ContentUrl;
+use App\Services\Store\SamplePage;
 
 /**
  * The fabric finder block a home page starts with (spec 094): which category answers which need is fixed here, the words of every
@@ -25,9 +25,6 @@ final readonly class FabricFinderDefaults
         'duet' => 'duet-plise-perde',
     ];
 
-    /** The address of the free sample page in the default language. */
-    private const string SAMPLE_PAGE = 'numune';
-
     /** One entry per need: its icon, whether it is the most chosen, and its picks as [category key, light class]. */
     private const array NEEDS = [
         ['icon' => 'sun', 'popular' => true, 'picks' => [['plain', null]]],
@@ -38,7 +35,7 @@ final readonly class FabricFinderDefaults
         ['icon' => 'fire', 'popular' => false, 'picks' => [['honeycomb', null], ['duet', null]]],
     ];
 
-    public function __construct(private Locales $locales, private ContentUrl $urls) {}
+    public function __construct(private Locales $locales, private SamplePage $samples) {}
 
     /**
      * @return array<string, mixed>|null null when the words or one of the categories is missing
@@ -106,13 +103,11 @@ final readonly class FabricFinderDefaults
     }
 
     /**
-     * The free sample page in the language, when the page has an address there.
+     * The free sample page in the language (the sample service page, found by its service and not by an address that can change,
+     * ADR-0831), when it is published there.
      */
     private function sampleUrl(string $locale): ?string
     {
-        $pageId = Slug::query()->where('locale', $this->locales->default()->code)->where('slug', self::SAMPLE_PAGE)->whereNotNull('page_id')->value('page_id');
-        $slug = $pageId === null ? null : Slug::query()->where('page_id', $pageId)->where('locale', $locale)->value('slug');
-
-        return is_string($slug) ? $this->urls->path($slug, $locale) : null;
+        return $this->samples->path($locale);
     }
 }

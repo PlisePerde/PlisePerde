@@ -9,6 +9,7 @@ use App\Enums\PublicationStatus;
 use App\Enums\VariantStatus;
 use App\Exceptions\Cart\SampleOrderException;
 use App\Models\Cart;
+use App\Models\CartItem;
 use App\Models\Option;
 use App\Models\OptionGroup;
 use App\Models\Product;
@@ -19,10 +20,15 @@ use Illuminate\Support\Facades\DB;
 
 /**
  * The rules of ordering fabric samples (KAT-31, KAT-32): sale is switched by `services.sample_enabled`, the fee is
- * `services.sample_fee_minor` (0 = free), and a cart holds at most `services.sample_max_per_order` samples, each fabric once.
+ * `services.sample_fee_minor` (0 = free, charged per fabric), and a cart holds at most `services.sample_max_per_order` samples,
+ * each fabric once. A sample set is one cart line written on its set variant, the fabrics being the line's choices (spec 100 §8);
+ * a line written on a fabric variant without choices (the earlier form) counts as that one fabric.
  */
 final readonly class FabricSamples
 {
+    /** The option signature of the variant a sample set's cart line is written on: it has no fabric of its own. */
+    public const string SET_SIGNATURE = 'set';
+
     public function __construct(private ServiceSettings $settings) {}
 
     public function enabled(): bool
@@ -57,8 +63,57 @@ final readonly class FabricSamples
             return [];
         }
 
-        return array_values(array_map(strval(...), $this->sampleLines($cart)->join('options as o', 'o.id', '=', 'v.fabric_option_id')
-            ->orderBy('i.id')->pluck('o.value_key')->all()));
+        $ids = $this->fabricIdsIn($cart);
+        $keys = Option::query()->whereIn('id', $ids)->pluck('value_key', 'id');
+
+        return array_values(array_filter(array_map(static fn (int $id): ?string => is_string($keys->get($id)) ? $keys->get($id) : null, $ids)));
+    }
+
+    /**
+     * The fabric option ids of every sample in this cart, line by line in the order the lines were made.
+     *
+     * @return list<int>
+     */
+    public function fabricIdsIn(Cart $cart): array
+    {
+        $ids = [];
+
+        foreach ($this->sampleLines($cart)->orderBy('i.id')->get(['i.configuration', 'v.fabric_option_id']) as $line) {
+            $ids = [...$ids, ...self::fabricsOf($line->configuration, $line->fabric_option_id === null ? null : (int) $line->fabric_option_id)];
+        }
+
+        return array_values(array_unique($ids));
+    }
+
+    /**
+     * The fabrics one sample line stands for: its choices, or the fabric of its variant when it has none (the earlier form).
+     *
+     * @param  mixed  $configuration  the line's stored configuration (JSON text or decoded array)
+     * @return list<int>
+     */
+    public static function fabricsOf(mixed $configuration, ?int $variantFabricId): array
+    {
+        $configuration = is_string($configuration) ? json_decode($configuration, true) : $configuration;
+        $chosen = array_values(array_map(intval(...), is_array($configuration) ? (array) ($configuration['options'] ?? []) : []));
+
+        return $chosen === [] && $variantFabricId !== null ? [$variantFabricId] : $chosen;
+    }
+
+    /**
+     * The active variant a sample set's cart line is written on; null for a set without one, whose fabrics go in one line each.
+     */
+    public function setVariant(int $productId): ?ProductVariant
+    {
+        return ProductVariant::query()->where('product_id', $productId)->where('option_signature', self::SET_SIGNATURE)->whereNull('fabric_option_id')
+            ->where('status', VariantStatus::Active->value)->first();
+    }
+
+    /**
+     * The line of this sample set in the cart, written on the set variant.
+     */
+    public function lineOfSet(Cart $cart, ProductVariant $setVariant): ?CartItem
+    {
+        return CartItem::query()->where('cart_id', $cart->id)->where('variant_id', $setVariant->id)->whereNull('parent_line_hash')->orderBy('id')->first();
     }
 
     /**
@@ -94,21 +149,21 @@ final readonly class FabricSamples
     /**
      * @throws SampleOrderException
      */
-    public function assertCanAdd(Cart $cart, ProductVariant $variant): void
+    public function assertCanAdd(Cart $cart, int $fabricOptionId): void
     {
         if (! $this->enabled()) {
             throw new SampleOrderException(SampleOrderException::DISABLED);
         }
 
-        $lines = $this->sampleLines($cart);
+        $inCart = $this->fabricIdsIn($cart);
 
-        if ((clone $lines)->where('v.fabric_option_id', $variant->fabric_option_id)->exists()) {
+        if (in_array($fabricOptionId, $inCart, true)) {
             throw new SampleOrderException(SampleOrderException::ALREADY_IN_CART);
         }
 
         $max = $this->settings->sample_max_per_order;
 
-        if ($max !== null && (clone $lines)->count() >= $max) {
+        if ($max !== null && count($inCart) >= $max) {
             throw new SampleOrderException(SampleOrderException::LIMIT_REACHED, $max);
         }
     }

@@ -44,10 +44,32 @@ final readonly class ProductShipping
      *
      * @param  int  $unitNetMinor  the net price of the unit in the base currency
      */
+    /**
+     * What the sample envelope costs in a zone, as the cart quotes it for samples only (KRG-14): free when the shop says so
+     * (ADR-0832), else the fee of the zone's currency. Null where the envelope's carrier does not serve the zone, or no fee is set:
+     * nothing can then be promised there.
+     */
+    public function sampleEnvelopeFee(Zone $zone): ?int
+    {
+        $code = $this->settings->sample_envelope_carrier;
+        $served = $code !== null && DB::table('shipping_carriers as c')->join('shipping_carrier_zones as z', 'z.carrier_id', '=', 'c.id')
+            ->where('c.code_key', $code)->where('c.is_active', true)->where('z.is_active', true)->where('z.zone_id', $zone->id)->exists();
+
+        if (! $served) {
+            return null;
+        }
+
+        return $this->settings->sample_shipping_free ? 0 : ($this->settings->sample_envelope_fees[$zone->currency_code] ?? null);
+    }
+
     public function unitFee(Product $product, int $unitNetMinor, Zone $zone, ?ProductVariant $variant = null): ?int
     {
         if ($product->type === ProductType::Service) {
             return null;
+        }
+
+        if ($product->type === ProductType::FabricSample) {
+            return $this->sampleEnvelopeFee($zone);
         }
 
         // The cart measures the threshold against the total with VAT, so a unit that reaches it either way ships free.

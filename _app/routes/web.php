@@ -209,7 +209,8 @@ foreach (config('store_pages.pages') as $key => $page) {
         }
 
         if (isset($page['suffix'])) {
-            $route->where('publicId', '[0-9A-Za-z]{26}');
+            // An author page also reads with its address word (ADR-0830); every other page with an id takes the public id only.
+            $route->where('publicId', $key === 'blog.author' ? '[0-9A-Za-z]{26}|[a-z0-9]+(?:-[a-z0-9]+)*' : '[0-9A-Za-z]{26}');
         }
     }
 }
@@ -296,11 +297,11 @@ foreach (config()->array('urls.blog_category_segments') as $mirrorCategoryLocale
     Route::get(($isDefaultCategoryMirrorLocale ? '/' : '/'.$mirrorCategoryLocale.'/').$mirrorCategorySegment.'/{slug}.md', MarkdownMirrorController::class)
         ->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->defaults('blogCategory', true)->middleware('conditional')->withoutMiddleware('web')->name($isDefaultCategoryMirrorLocale ? 'mirror.category' : 'mirror.category.'.$mirrorCategoryLocale);
 }
-// An author page's mirror sits one level below the root too: the constant section and the public id (ICR-17, AI-01).
+// An author page's mirror sits one level below the root too: the constant section and the address word or public id (ICR-17, AI-01, ADR-0830).
 foreach (config()->array('store_pages.pages')['blog.author']['slugs'] as $mirrorAuthorLocale => $mirrorAuthorSegment) {
     $isDefaultMirrorLocale = $mirrorAuthorLocale === config()->string('store_pages.default_locale');
     Route::get(($isDefaultMirrorLocale ? '/' : '/'.$mirrorAuthorLocale.'/').$mirrorAuthorSegment.'/{publicId}.md', MarkdownMirrorController::class)
-        ->where('publicId', '[0-9A-Za-z]{26}')->defaults('slug', '')->middleware('conditional')->withoutMiddleware('web')->name($isDefaultMirrorLocale ? 'mirror.author' : 'mirror.author.'.$mirrorAuthorLocale);
+        ->where('publicId', '[0-9A-Za-z]{26}|[a-z0-9]+(?:-[a-z0-9]+)*')->defaults('slug', '')->middleware('conditional')->withoutMiddleware('web')->name($isDefaultMirrorLocale ? 'mirror.author' : 'mirror.author.'.$mirrorAuthorLocale);
 }
 Route::get('/{slug}.md', MarkdownMirrorController::class)->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->middleware('conditional')->withoutMiddleware('web')->name('mirror');
 Route::get('/{locale}/{slug}.md', MarkdownMirrorController::class)->where(['locale' => '[a-z]{2}', 'slug' => '[a-z0-9]+(-[a-z0-9]+)*'])->middleware('conditional')->withoutMiddleware('web')->name('mirror.locale');

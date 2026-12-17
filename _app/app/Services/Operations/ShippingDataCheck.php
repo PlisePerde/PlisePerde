@@ -49,6 +49,7 @@ final readonly class ShippingDataCheck
 
     private function envelopeIsSet(): bool
     {
-        return $this->shipping->sample_envelope_carrier !== null && (array) $this->shipping->sample_envelope_fees !== [];
+        // With free sample shipping on, the envelope needs only its carrier: the quote charges nothing (ADR-0832).
+        return $this->shipping->sample_envelope_carrier !== null && ($this->shipping->sample_shipping_free || (array) $this->shipping->sample_envelope_fees !== []);
     }
 }

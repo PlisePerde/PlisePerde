@@ -10,13 +10,14 @@ use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * The short biography of a blog author in one language (ICR-17).
+ * A blog author in one language (ICR-17): the short biography and the address word of the author page (ADR-0830); either may be empty.
  *
  * @property int $id
  * @property int $user_id
  * @property string $locale
- * @property string $bio
+ * @property string|null $bio
+ * @property string|null $slug
  */
 #[ObservedBy(PageCacheObserver::class)]
-#[Fillable(['user_id', 'locale', 'bio'])]
+#[Fillable(['user_id', 'locale', 'bio', 'slug'])]
 final class AuthorProfile extends Model {}

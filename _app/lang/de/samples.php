@@ -9,7 +9,6 @@ return [
     'cta' => 'Muster bestellen',
     'free' => 'Muster sind kostenlos.',
     'fee' => 'Mustergebühr: :amount',
-    'light' => 'Lichtdurchlass',
     'colour' => 'Farbe',
     'search' => 'Stoff suchen',
     'all' => 'Alle',
@@ -25,4 +24,19 @@ return [
     'locked' => 'Limit erreicht',
     'clear' => 'Filter zurücksetzen',
     'tray' => 'Ausgewählte Muster',
+    'series' => 'Serie',
+    'set_count' => '{1} 1 Stoff|[2,*] :count Stoffe',
+    'picker_label' => 'Stoffe auswählen',
+    'picker_status' => 'Ausgewählt: :chosen · Noch möglich: :left',
+    'picker_none' => 'Wählen Sie mindestens einen Stoff, um ihn in den Warenkorb zu legen.',
+    'picker_added' => '{1} 1 Muster in den Warenkorb gelegt.|[2,*] :count Muster in den Warenkorb gelegt.',
+    // Structured data of a sample set (ADR-0834).
+    'schema' => [
+        'unit' => 'Muster',
+        'free' => 'Kostenlos',
+        'fabric_count' => 'Stoffe im Set',
+        'max_per_order' => 'Höchstzahl an Mustern pro Bestellung',
+        'fee' => 'Musterpreis',
+        'shipping' => 'Musterversand',
+    ],
 ];

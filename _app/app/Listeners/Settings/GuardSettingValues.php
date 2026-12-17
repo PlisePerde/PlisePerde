@@ -34,7 +34,7 @@ final readonly class GuardSettingValues
             $key = $group.'.'.$name;
             $accepted = match (true) {
                 $key === 'security.admin_path' => is_string($value) && preg_match(self::ADMIN_PATH_FORMAT, $value) === 1,
-                is_int($value), is_string($value), $key === SettingsFieldValidator::SVG_UPLOAD_KEY, $key === SettingsFieldValidator::MFA_ROLES_KEY, $key === SettingsFieldValidator::RATE_LIMITS_KEY, $key === SettingsFieldValidator::BANK_ACCOUNTS_KEY, $key === SettingsFieldValidator::BACKUP_DESTINATIONS_KEY, $key === SettingsFieldValidator::INDEXABLE_LOCALES_KEY, $key === SettingsFieldValidator::ANNOUNCEMENT_KEY, $key === SettingsFieldValidator::ANNOUNCEMENT_LINK_KEY => $this->validator->isValid($key, $value),
+                is_int($value), is_string($value), $key === SettingsFieldValidator::SVG_UPLOAD_KEY, $key === SettingsFieldValidator::MFA_ROLES_KEY, $key === SettingsFieldValidator::RATE_LIMITS_KEY, $key === SettingsFieldValidator::BANK_ACCOUNTS_KEY, $key === SettingsFieldValidator::BACKUP_DESTINATIONS_KEY, $key === SettingsFieldValidator::INDEXABLE_LOCALES_KEY, $key === SettingsFieldValidator::ANNOUNCEMENT_KEY, $key === SettingsFieldValidator::ANNOUNCEMENT_LINK_KEY, $key === SettingsFieldValidator::HEADER_HIGHLIGHT_LINK_KEY => $this->validator->isValid($key, $value),
                 default => true,
             };
 

@@ -147,6 +147,8 @@ final class ProductForm
                     ->label(__('admin.catalog.name'))
                     ->maxLength(255)
                     ->required($prefix === 'translations.'.app(Locales::class)->default()->code),
+                TextInput::make($prefix.'.short_name')->label(__('admin.catalog.short_name'))->helperText(__('admin.catalog.short_name_hint'))->maxLength(80)
+                    ->visible(static fn (Get $get): bool => $get('type') === ProductType::FabricSample->value),
                 Textarea::make($prefix.'.tagline')->label(__('admin.catalog.tagline'))->helperText(__('admin.catalog.tagline_hint'))->rows(2)->maxLength(255),
                 RichTextField::make($prefix.'.short_description')->label(__('admin.catalog.short_description'))->maxLength(2000),
                 RichTextField::make($prefix.'.description')->label(__('admin.catalog.description')),

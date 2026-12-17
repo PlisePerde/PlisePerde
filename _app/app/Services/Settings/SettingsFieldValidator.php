@@ -102,6 +102,8 @@ final readonly class SettingsFieldValidator
 
     public const string ANNOUNCEMENT_LINK_KEY = 'appearance.announcement_link';
 
+    public const string HEADER_HIGHLIGHT_LINK_KEY = 'appearance.header_highlight_link';
+
     private const string UPLOAD_TYPES_KEY = 'security.allowed_upload_mimes';
 
     private const string SECURITY_CONTACT_KEY = 'security.security_contact';
@@ -150,6 +152,7 @@ final readonly class SettingsFieldValidator
             $key === self::ANNOUNCEMENT_KEY => (string) __('settings_rules.announcement_length', ['max' => self::ANNOUNCEMENT_LENGTH]),
             $key === self::META_DESCRIPTION_KEY => (string) __('settings_rules.meta_description_length', ['max' => self::META_DESCRIPTION_LENGTH]),
             $key === self::ANNOUNCEMENT_LINK_KEY => (string) __('settings_rules.announcement_link'),
+            $key === self::HEADER_HIGHLIGHT_LINK_KEY => (string) __('settings_rules.header_highlight_link'),
             in_array($key, self::VERIFICATION_KEYS, true) => (string) __('settings_rules.verification_code'),
             $key === self::TITLE_TEMPLATE_KEY, $key === self::PAGE_TEMPLATES_KEY => (string) __('settings_rules.title_template', ['variables' => implode(', ', config()->array('seo.title_variables'))]),
             in_array($key, self::MONEY_MAP_KEYS, true) => (string) __('settings_rules.money_map'),
@@ -216,7 +219,7 @@ final readonly class SettingsFieldValidator
             $key === self::ANNOUNCEMENT_KEY => is_array($value) && array_all($value, static fn (mixed $text): bool => mb_strlen((string) $text) <= self::ANNOUNCEMENT_LENGTH),
             $key === self::META_DESCRIPTION_KEY => is_array($value) && array_all($value, static fn (mixed $text): bool => is_string($text) && mb_strlen($text) <= self::META_DESCRIPTION_LENGTH && $text === strip_tags($text)),
             // Only a page of this site: the bar must never send a visitor somewhere else.
-            $key === self::ANNOUNCEMENT_LINK_KEY => is_array($value) && array_all($value, static fn (mixed $path): bool => trim((string) $path) === '' || app(ShortLinks::class)->isSitePath(trim((string) $path))),
+            $key === self::ANNOUNCEMENT_LINK_KEY, $key === self::HEADER_HIGHLIGHT_LINK_KEY => is_array($value) && array_all($value, static fn (mixed $path): bool => trim((string) $path) === '' || app(ShortLinks::class)->isSitePath(trim((string) $path))),
             in_array($key, self::VERIFICATION_KEYS, true) => is_string($value) && preg_match(self::VERIFICATION_PATTERN, $value) === 1,
             $key === self::TITLE_TEMPLATE_KEY => is_array($value) && SeoTemplateRules::acceptsLanguages($value),
             $key === self::PAGE_TEMPLATES_KEY => is_array($value) && SeoTemplateRules::acceptsPageTypes($value),

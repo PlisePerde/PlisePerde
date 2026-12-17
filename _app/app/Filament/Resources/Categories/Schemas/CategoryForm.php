@@ -44,6 +44,7 @@ final class CategoryForm
                     ->getOptionLabelUsing(fn (mixed $value): ?string => self::nameOf($value))
                     ->nullable(),
                 TextInput::make('sort_order')->label(__('admin.catalog.sort_order'))->integer()->minValue(0)->default(0)->required(),
+                Toggle::make('show_in_menus')->label(__('admin.catalog.show_in_menus'))->helperText(__('admin.catalog.show_in_menus_hint'))->default(true),
                 Select::make('google_product_category_id')
                     ->label(__('seo_extra.google_category'))
                     ->helperText(__('seo_extra.google_category_hint'))
@@ -57,6 +58,7 @@ final class CategoryForm
             TranslationTabs::card(static fn (string $prefix, string $locale): array => [
                 TextInput::make($prefix.'.name')->label(__('admin.catalog.name'))->maxLength(255),
                 TextInput::make($prefix.'.tile_title')->label(__('admin.catalog.tile_title'))->helperText(__('admin.catalog.tile_title_hint'))->maxLength(120),
+                TextInput::make($prefix.'.header_title')->label(__('admin.catalog.header_title'))->helperText(__('admin.catalog.header_title_hint'))->maxLength(60),
                 RichTextField::make($prefix.'.description')->label(__('admin.catalog.description')),
                 RichTextField::make($prefix.'.lower_text')->label(__('wizard_details.lower_text'))->helperText(__('wizard_details.lower_text_hint'))->maxLength(20000),
                 ...TranslationReviewFields::make($prefix, $locale),

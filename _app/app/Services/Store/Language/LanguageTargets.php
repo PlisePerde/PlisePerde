@@ -7,7 +7,6 @@ namespace App\Services\Store\Language;
 use App\Models\Product;
 use App\Services\Localization\Locales;
 use App\Services\Routing\CustomerPanelPaths;
-use App\Services\Routing\StorePages;
 use Illuminate\Http\Request;
 use Illuminate\Routing\Route;
 
@@ -27,7 +26,6 @@ final readonly class LanguageTargets
         private ContentLanguageTargets $content,
         private FixedPageLanguageTargets $fixed,
         private ProductQueryNames $productNames,
-        private StorePages $pages,
         private PanelLanguageTargets $panel,
     ) {}
 
@@ -52,8 +50,8 @@ final readonly class LanguageTargets
     }
 
     /**
-     * For the pages that rewrite their own query in the browser (the product wizard, the product finder): how the parameter names
-     * of that query read in every other language. Null for every other page.
+     * For the page that rewrites its own query in the browser (the product wizard): how the parameter names of that query read in
+     * every other language. Null for every other page.
      *
      * @return array<string, array<string, string>>|null language code => current name => name there
      */
@@ -61,16 +59,15 @@ final readonly class LanguageTargets
     {
         $current = app()->getLocale();
         $name = $request->route()?->getName();
-        $isFinder = $name === $this->pages->name('finder', $current);
 
-        if (! $isFinder && ($name !== 'content' || ! $this->content->content($request, $current) instanceof Product)) {
+        if ($name !== 'content' || ! $this->content->content($request, $current) instanceof Product) {
             return null;
         }
 
         $names = [];
 
         foreach ($this->locales->codes() as $code) {
-            $names[$code] = $isFinder || $code === $current ? [] : $this->productNames->between($current, $code);
+            $names[$code] = $code === $current ? [] : $this->productNames->between($current, $code);
         }
 
         return $names;

@@ -9,6 +9,7 @@ use App\Data\Notifications\StaffNotice;
 use App\Data\Notifications\StaffNoticeLevel;
 use App\Enums\StockAlertLevel;
 use App\Mail\StaffAlertMail;
+use App\Services\Messaging\AfterResponse;
 use App\Services\Messaging\MessageKey;
 use App\Services\Notifications\StaffAlerts;
 use App\Settings\AutomationSettings;
@@ -49,13 +50,16 @@ final readonly class LowStockNotifier
 
     private function mail(int $alertId, StockAlertLevel $level, string $title, string $url, string $button): void
     {
-        foreach ($this->alerts->recipientsOf(self::PERMISSION) as $user) {
-            try {
-                $mailable = new StaffAlertMail($title, $url, $button);
-                Mail::to($user->email)->send(MessageKey::tag($mailable, MessageKey::of('low_stock', 'stock_alert', $alertId.'-'.$user->id, $level->value, 'mail')));
-            } catch (Throwable $exception) {
-                report($exception);
+        // A stock change in the panel answers first; the team's mail follows the response (ADR-0835).
+        AfterResponse::run(function () use ($alertId, $level, $title, $url, $button): void {
+            foreach ($this->alerts->recipientsOf(self::PERMISSION) as $user) {
+                try {
+                    $mailable = new StaffAlertMail($title, $url, $button);
+                    Mail::to($user->email)->send(MessageKey::tag($mailable, MessageKey::of('low_stock', 'stock_alert', $alertId.'-'.$user->id, $level->value, 'mail')));
+                } catch (Throwable $exception) {
+                    report($exception);
+                }
             }
-        }
+        });
     }
 }

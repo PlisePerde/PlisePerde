@@ -25,7 +25,6 @@ return [
         'contact_form' => 'Contactformulier',
         'contact_page' => 'Contactpagina',
         'errors' => 'Foutpagina’s',
-        'finder' => 'Productzoeker',
         'gallery' => 'Galerij',
         'listing' => 'Productlijst',
         'measure_guarantee' => 'Maatgarantie',

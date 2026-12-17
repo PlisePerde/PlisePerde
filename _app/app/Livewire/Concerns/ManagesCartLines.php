@@ -6,6 +6,7 @@ namespace App\Livewire\Concerns;
 
 use App\Data\Checkout\CartReductions;
 use App\Data\Media\ResponsiveImage;
+use App\Enums\ProductType;
 use App\Exceptions\Cart\CartVersionConflictException;
 use App\Models\Cart;
 use App\Models\CartItem;
@@ -22,6 +23,7 @@ use App\Services\Checkout\CartDiscountSummary;
 use App\Services\Localization\MoneyFormatter;
 use App\Services\Localization\SizeFormatter;
 use App\Services\Pricing\PriceDisplay;
+use App\ValueObjects\Money;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\HtmlString;
 use Livewire\Attributes\Computed;
@@ -198,10 +200,12 @@ trait ManagesCartLines
                 ...$details[$item->id],
                 'name' => $product instanceof Product ? (string) ($product->translated('name', $locale) ?? '') : '',
                 'quantity' => $item->quantity,
+                // A sample set is one parcel of swatches, never ordered twice: the line has no quantity, only a remove (spec 100 §8).
+                'sample' => $product instanceof Product && $product->type === ProductType::FabricSample,
                 'size' => $item->width_mm === null ? null : $sizes->centimetreSize($item->width_mm, (int) $item->height_mm, $locale),
                 'sizeLabelled' => $item->width_mm === null ? null : $sizes->labelledCentimetreSize($item->width_mm, (int) $item->height_mm, $locale),
-                'unit' => $formatter->format($display->money($amounts->unit($item, $product, $zone), $zone), $locale),
-                'line' => $formatter->format($display->money($amounts->line($item, $product, $zone), $zone), $locale),
+                'unit' => $this->lineAmount($display->money($amounts->unit($item, $product, $zone), $zone), $product, $locale),
+                'line' => $this->lineAmount($display->money($amounts->line($item, $product, $zone), $zone), $product, $locale),
                 'dealer' => $amounts->isDealerPriced($item),
                 'service' => $item->parent_line_hash !== null,
                 'exempt' => $product instanceof Product && $product->type->isWithdrawalExempt(),
@@ -350,5 +354,15 @@ trait ManagesCartLines
         $zone = $display->zone($this->cart);
 
         return $display->currencyUnavailable($zone) ? (string) __('currency.shown_in_base', ['currency' => $display->currencyCode($zone)]) : null;
+    }
+
+    /**
+     * A fabric sample costs nothing and says so in words instead of "0 TL" (ADR-0832); every other line shows its amount.
+     */
+    private function lineAmount(Money $amount, ?Product $product, string $locale): string
+    {
+        return $amount->isZero() && $product instanceof Product && $product->type === ProductType::FabricSample
+            ? (string) __('store.free_price')
+            : app(MoneyFormatter::class)->format($amount, $locale);
     }
 }

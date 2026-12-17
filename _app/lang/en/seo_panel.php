@@ -101,8 +101,6 @@ return [
         'page:contact' => 'Contact page',
         'page:site-map' => 'Site map page',
         'page:appointment.request' => 'Measuring appointment page',
-        'page:samples' => 'Fabric samples page',
-        'page:finder' => 'Product finder page',
         'saved' => 'The SEO fields were saved.',
         'save' => 'Save',
     ],

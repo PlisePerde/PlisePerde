@@ -100,7 +100,7 @@ final class CategoryResource extends Resource implements TranslatedResource
      */
     public static function translatedFields(): array
     {
-        return ['name', 'tile_title', 'description', 'lower_text'];
+        return ['name', 'tile_title', 'header_title', 'description', 'lower_text'];
     }
 
     /**

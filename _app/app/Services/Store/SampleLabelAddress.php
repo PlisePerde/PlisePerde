@@ -12,16 +12,15 @@ use App\Models\ProductOption;
 use App\Models\Slug;
 use App\Services\Localization\Locales;
 use App\Services\Routing\ContentUrl;
-use App\Services\Routing\StorePages;
 use App\Settings\GeneralSettings;
 
 /**
  * Where a fabric sample's label leads (G-04): the first published product sold in that fabric, in the shop's own language,
- * or the sample page while there is none.
+ * or the sample page while there is none (the home page while that is not published either).
  */
 final readonly class SampleLabelAddress
 {
-    public function __construct(private Locales $locales, private ContentUrl $urls, private StorePages $pages, private GeneralSettings $general) {}
+    public function __construct(private Locales $locales, private ContentUrl $urls, private SamplePage $samples, private GeneralSettings $general) {}
 
     public function for(Option $fabric): string
     {
@@ -31,6 +30,6 @@ final readonly class SampleLabelAddress
             ->orderBy('id')->value('id');
         $slug = is_numeric($productId) ? Slug::valueOf('product_id', (int) $productId, $locale) : '';
 
-        return $slug === '' ? rtrim($this->general->site_url, '/').$this->pages->url('samples', locale: $locale, absolute: false) : $this->urls->absolute($slug, $locale);
+        return $slug !== '' ? $this->urls->absolute($slug, $locale) : ($this->samples->url($locale) ?? rtrim($this->general->site_url, '/').'/');
     }
 }

@@ -139,8 +139,7 @@ return [
     'content_pages' => [
         'hakkimizda', 'about-us', 'ueber-uns', 'a-propos', 'over-ons', 'sss', 'faq', 'haeufige-fragen', 'questions-frequentes', 'veelgestelde-vragen', 'sikca-sorulan-sorular', 'frequently-asked-questions', 'haeufig-gestellte-fragen', 'foire-aux-questions', 'vaak-gestelde-vragen',
         'olcu-rehberi', 'measuring-guide', 'messanleitung', 'guide-de-mesure', 'meetgids',
-        'kumas-numuneleri', 'fabric-samples', 'stoffmuster', 'echantillons-de-tissu', 'stofstalen',
-        'hangi-plise-bana-uygun', 'which-blind-suits-me', 'welches-plissee-passt', 'quel-store-choisir', 'welk-gordijn-past',
+        'ucretsiz-kumas-numuneleri', 'free-fabric-samples', 'kostenlose-stoffmuster', 'echantillons-de-tissu-gratuits', 'gratis-stofstalen',
         'montaj-rehberi', 'installation-guide', 'montageanleitung', 'guide-de-pose', 'montagehandleiding', 'yardim-merkezi', 'help-centre', 'hilfe', 'aide', 'hulp', 'garanti-kosullari', 'warranty-terms', 'garantiebedingungen', 'conditions-de-garantie', 'garantievoorwaarden', 'cocuk-guvenligi', 'child-safety', 'kindersicherheit', 'securite-des-enfants', 'kindveiligheid', 'erisilebilirlik', 'accessibility', 'barrierefreiheit', 'accessibilite', 'toegankelijkheid',
         'plise-honeycomb-duet-karsilastirma', 'pleated-honeycomb-duette-comparison', 'plissee-wabenplissee-duo-vergleich',
         'comparatif-plisse-nid-d-abeille-duo', 'vergelijking-plisse-honingraat-duo',

@@ -26,7 +26,7 @@ final readonly class StoreMenu
     public function __construct(private ContentUrl $urls, private RequestMemo $memo, private ResponsiveImages $images, private DefaultPictures $defaults) {}
 
     /**
-     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     * @return list<array{id: int, category: string, label: string, header_label: string|null, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
      */
     public function categories(int $limit = 6): array
     {
@@ -40,7 +40,7 @@ final readonly class StoreMenu
     /**
      * The published root categories of a language, for a list that is built outside a page of that language.
      *
-     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     * @return list<array{id: int, category: string, label: string, header_label: string|null, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
      */
     public function rootsIn(string $locale, int $limit): array
     {
@@ -50,7 +50,7 @@ final readonly class StoreMenu
     /**
      * The published categories directly under one, with their picture (K-01).
      *
-     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     * @return list<array{id: int, category: string, label: string, header_label: string|null, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
      */
     public function childrenOf(int $categoryId, string $locale): array
     {
@@ -69,11 +69,13 @@ final readonly class StoreMenu
      * The header, the mobile drawer and the home page ask for the same list, and every category needs its address and name: one
      * query each for the categories, their addresses and their translations.
      *
-     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     * @return list<array{id: int, category: string, label: string, header_label: string|null, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
      */
     private function build(string $locale, string $current, ?int $parentId = null): array
     {
-        $categories = Category::query()->withTranslationIn($locale)->with('media')->where('parent_id', $parentId)->where('status', PublicationStatus::Published)->orderBy('sort_order')->limit(self::MAX)->get();
+        // A root category kept out of the menus (ADR-0832) is reached from its own link only; its children are listed as before.
+        $categories = Category::query()->withTranslationIn($locale)->with('media')->where('parent_id', $parentId)->where('status', PublicationStatus::Published)
+            ->when($parentId === null, static fn ($query) => $query->where('show_in_menus', true))->orderBy('sort_order')->limit(self::MAX)->get();
 
         return $this->present($categories, $locale, $current);
     }
@@ -82,7 +84,7 @@ final readonly class StoreMenu
      * The published categories with these public ids, at any depth, keyed by public id: what a block that points at a category needs.
      *
      * @param  list<string>  $publicIds
-     * @return array<string, array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     * @return array<string, array{id: int, category: string, label: string, header_label: string|null, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
      */
     public function byPublicIds(array $publicIds, string $locale): array
     {
@@ -97,7 +99,7 @@ final readonly class StoreMenu
 
     /**
      * @param  Collection<int, Category>  $categories
-     * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
+     * @return list<array{id: int, category: string, label: string, header_label: string|null, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
      */
     private function present(Collection $categories, string $locale, string $current): array
     {
@@ -111,7 +113,9 @@ final readonly class StoreMenu
                 $name = (string) $category->translated('name', $locale);
                 $url = $this->urls->path($slug, $locale);
                 $cover = $category->getFirstMedia('cover') ?? $this->defaults->category();
-                $items[] = ['id' => $category->id, 'category' => $category->public_id, 'label' => $name, 'name' => $name, 'url' => $url, 'active' => $url === $current, 'image' => $cover === null ? null : ($cover->hasGeneratedConversion('small') ? $cover->getUrl('small') : $cover->getUrl()), 'picture' => $this->images->for($cover)];
+                // The desktop header's main menu may carry a shorter name (ADR-0828); every other place keeps the name.
+                $header = trim((string) $category->translated('header_title', $locale));
+                $items[] = ['id' => $category->id, 'category' => $category->public_id, 'label' => $name, 'header_label' => $header === '' ? null : $header, 'name' => $name, 'url' => $url, 'active' => $url === $current, 'image' => $cover === null ? null : ($cover->hasGeneratedConversion('small') ? $cover->getUrl('small') : $cover->getUrl()), 'picture' => $this->images->for($cover)];
             }
         }
 

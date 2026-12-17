@@ -25,7 +25,7 @@ final class PageListings
     {
         $parts = [];
 
-        foreach ($this->sections($view, $locale) as $section) {
+        foreach ($this->sections($view, $locale, $addressOf) as $section) {
             $lines = ['## '.MarkdownEscape::inline($section['heading'])];
 
             foreach ($section['text'] as $text) {
@@ -49,9 +49,10 @@ final class PageListings
 
     /**
      * @param  array<string, mixed>  $view
+     * @param  \Closure(string): string  $addressOf
      * @return list<array{heading: string, text: list<string>, items: list<array{name: string, path: string, summary: string}>}>
      */
-    private function sections(array $view, string $locale): array
+    private function sections(array $view, string $locale, \Closure $addressOf): array
     {
         /** @var list<array{heading: string, text: list<string>, items: list<array{name: string, path: string, summary: string}>}|null> $sections */
         $sections = [];
@@ -73,6 +74,9 @@ final class PageListings
 
         if ($offering !== null) {
             $sections[] = $this->section((string) $offering['facts']['title'], [], array_values(array_map(strval(...), $offering['facts']['lines'])));
+            // The sample page's catalogue, set by set with the fabrics a sample can be asked for (ADR-0831, ADR-0832).
+            $samples = (array) ($offering['samples'] ?? []);
+            $sections[] = $samples === [] ? null : $this->section($trans('samples.title'), $samples, [$trans('samples.intro')]);
         }
 
         $regionHub = is_array($view['regionHub'] ?? null) ? $view['regionHub'] : null;
@@ -158,11 +162,53 @@ final class PageListings
         $info = is_array($view['info'] ?? null) ? $view['info'] : null;
 
         if ($info !== null) {
+            $atlas = is_array($info['atlas'] ?? null) ? $info['atlas'] : null;
+
+            if ($atlas !== null) {
+                $sections[] = $this->section($trans('store.price_map.list_title'), [], $this->priceList($atlas, $locale, $addressOf));
+            }
+
             $sections[] = $this->section($trans('store.info_pages.'.$info['key']), (array) $info['products']);
             $sections[] = $this->section($trans('store.info_pages.varieties'), (array) $info['varieties']);
         }
 
         return array_values(array_filter($sections));
+    }
+
+    /**
+     * The prices page's price list as the page shows it (ADR-0826): the lowest prices, the table of every line at the ready-made sizes,
+     * the date of the last price change and the tax note.
+     *
+     * @param  array<string, mixed>  $atlas  PriceListPage::for
+     * @param  \Closure(string): string  $addressOf
+     * @return list<string>
+     */
+    private function priceList(array $atlas, string $locale, \Closure $addressOf): array
+    {
+        /** @var list<array{name: string, url: string, prices: list<string>}> $rows */
+        $rows = (array) ($atlas['plainRows'] ?? []);
+
+        if ($rows === []) {
+            return [];
+        }
+
+        $cell = static fn (string $text): string => str_replace('|', '\\|', MarkdownEscape::inline($text));
+        $columns = array_values(array_map(static fn (mixed $label): string => (string) $label, (array) ($atlas['columns'] ?? [])));
+        $table = ['| '.implode(' | ', array_map($cell, $columns)).' |', '|'.str_repeat(' --- |', count($columns))];
+
+        foreach ($rows as $row) {
+            $table[] = '| ['.$cell($row['name']).']('.$addressOf($row['url']).') | '.implode(' | ', array_map(static fn (string $price): string => $price === '' ? '—' : $cell($price), $row['prices'])).' |';
+        }
+
+        $updated = is_array($atlas['updated'] ?? null) ? (string) $atlas['updated']['date'] : null;
+        $tax = (string) ($atlas['taxLabel'] ?? '');
+
+        return array_values(array_filter([
+            (string) ($atlas['intro'] ?? ''),
+            implode("\n", $table),
+            $updated === null ? '' : (string) __('store.price_map.list_updated', ['date' => $updated], $locale),
+            trim(($tax === '' ? '' : $tax.' · ').__('store.price_map.note', [], $locale)),
+        ], static fn (string $text): bool => $text !== ''));
     }
 
     /**

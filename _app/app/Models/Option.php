@@ -17,15 +17,18 @@ use App\Observers\PriceVersionObserver;
 use Database\Factories\OptionFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\ObservedBy;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use LogicException;
 use Spatie\MediaLibrary\HasMedia;
 
 /**
  * @property int $id
  * @property int $option_group_id
+ * @property int|null $source_product_id the made-to-measure product this fabric is sold as (ADR-0834)
  * @property string $value_key
  * @property PriceAdjustmentKind $price_adjustment_kind
  * @property int $price_adjustment_minor
@@ -37,9 +40,11 @@ use Spatie\MediaLibrary\HasMedia;
  * @property ColourFamily|null $colour_family_key
  * @property bool $is_wet_area_suitable
  * @property int|null $min_clearance_mm
+ * @property-read Collection<int, Colour> $colours
+ * @property-read Product|null $sourceProduct
  */
 #[ObservedBy([PriceVersionObserver::class, ListingCacheObserver::class])]
-#[Fillable(['option_group_id', 'value_key', 'price_adjustment_kind', 'price_adjustment_minor', 'price_adjustment_bp', 'light_transmission_key', 'colour_hex', 'sort_order', 'is_active', 'colour_family_key', 'is_wet_area_suitable', 'min_clearance_mm'])]
+#[Fillable(['option_group_id', 'source_product_id', 'value_key', 'price_adjustment_kind', 'price_adjustment_minor', 'price_adjustment_bp', 'light_transmission_key', 'colour_hex', 'sort_order', 'is_active', 'colour_family_key', 'is_wet_area_suitable', 'min_clearance_mm'])]
 final class Option extends Model implements HasMedia, Translatable
 {
     use RecordsAudit;
@@ -106,6 +111,26 @@ final class Option extends Model implements HasMedia, Translatable
     public function group(): BelongsTo
     {
         return $this->belongsTo(OptionGroup::class, 'option_group_id');
+    }
+
+    /**
+     * The made-to-measure product this fabric is sold as (ADR-0834); a sample set relates its free fabrics to these products.
+     *
+     * @return BelongsTo<Product, $this>
+     */
+    public function sourceProduct(): BelongsTo
+    {
+        return $this->belongsTo(Product::class, 'source_product_id');
+    }
+
+    /**
+     * The colours of a fabric value, the main one first (ADR-0753); written only through ColourAssignments.
+     *
+     * @return BelongsToMany<Colour, $this>
+     */
+    public function colours(): BelongsToMany
+    {
+        return $this->belongsToMany(Colour::class, 'option_colours', 'option_id', 'colour_id')->orderByPivot('sort_order')->orderByPivot('id');
     }
 
     /**

@@ -1,4 +1,4 @@
-@props(['name' => null, 'url' => null, 'card' => null, 'inStock' => true, 'layout' => 'grid', 'price' => null, 'compareAt' => null, 'fromPrice' => false, 'size' => null, 'image' => null, 'badge' => null, 'badgeVariant' => 'new', 'notifyUrl' => null, 'productId' => null, 'rating' => null, 'ratingCount' => 0, 'publicId' => null, 'priority' => false, 'extras' => [], 'compare' => false, 'loading' => false])
+@props(['name' => null, 'url' => null, 'card' => null, 'inStock' => true, 'price' => null, 'compareAt' => null, 'fromPrice' => false, 'size' => null, 'image' => null, 'badge' => null, 'badgeVariant' => 'new', 'notifyUrl' => null, 'productId' => null, 'rating' => null, 'ratingCount' => 0, 'publicId' => null, 'priority' => false, 'extras' => [], 'compare' => false, 'loading' => false])
 
 @php
     // card hands the whole card over as one array keyed like the props; what it holds wins over the single props.
@@ -20,7 +20,6 @@
     // Only a sold-out product has a "tell me when it is back" address, so the state is shown even if the caller forgot to say it.
     $inStock = $inStock && $notifyUrl === null;
     $extras ??= [];
-    $listed = $layout === 'list';
 
     // A signed-in group member sees their own price, labelled (B2B-18); guests and cached pages keep the retail one (B2B-19).
     $memberPrice = $loading || $productId === null ? null : app(\App\Services\Pricing\MemberStartingPrice::class)->for((int) $productId);
@@ -65,9 +64,9 @@
         <span class="sr-only">{{ __('ds2_commerce.card_loading') }}</span>
     </div>
 @else
-    <div {{ $attributes->class(['product-card group relative flex h-full min-w-0', 'flex-col' => ! $listed, 'flex-row' => $listed]) }} @if ($publicId !== null) data-item="{{ $publicId }}" @endif @if (! $inStock) data-sold-out @endif @if ($listed) data-layout="list" @endif data-product-card>
+    <div {{ $attributes->class('product-card group relative flex h-full min-w-0 flex-col') }} @if ($publicId !== null) data-item="{{ $publicId }}" @endif @if (! $inStock) data-sold-out @endif data-product-card>
         <x-store.corner-marks class="product-card-marks" />
-        <div @class(['product-card-media relative block', 'w-2/5 max-w-48 shrink-0 self-start' => $listed])>
+        <div class="product-card-media relative block">
             <span class="product-card-picture">
                 @if ($image !== null)
                     {{-- The name and the price lead to the same page, so this picture link stays out of the tab order and the reading order. Without a picture there is no link, so no link is left without text. --}}

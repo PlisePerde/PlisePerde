@@ -81,22 +81,6 @@ return [
             'Tercihinizi istediğiniz zaman bu sayfadan değiştirebilirsiniz.',
         ],
     ],
-    'finder' => [
-        'title' => 'Hangi Plise Bana Uygun',
-        'lines' => [
-            'Bu sayfa, birkaç soruyla ihtiyacınıza uygun perde türünü bulmanıza yardım eder.',
-            'Odayı, ışık ihtiyacını ve gizlilik beklentinizi seçin.',
-            'Size uygun ürünler önerilir; ölçü girerek fiyatı hemen görürsünüz.',
-        ],
-    ],
-    'samples' => [
-        'title' => 'Kumaş Numuneleri',
-        'lines' => [
-            'Bu sayfa, kumaşı satın almadan önce evinizde görmek için numune istemenizi sağlar.',
-            'İstediğiniz kumaş ve renkleri seçin.',
-            'Teslimat bilgilerinizi yazıp talebi gönderin.',
-        ],
-    ],
     'version_history' => [
         'title' => 'Sürüm Geçmişi',
         'lines' => [

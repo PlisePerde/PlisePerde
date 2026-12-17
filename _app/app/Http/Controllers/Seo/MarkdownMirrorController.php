@@ -31,6 +31,13 @@ final readonly class MarkdownMirrorController
         $brand = $request->routeIs('mirror.brand', 'mirror.brand.*');
         $category = $request->routeIs('mirror.category', 'mirror.category.*');
         $author = $request->routeIs('mirror.author', 'mirror.author.*');
+        // An author's old address (the public id) follows the page to its address word (ADR-0830).
+        $movedAuthor = $author ? $mirror->movedAuthorUrl((string) $request->route('publicId'), $current) : null;
+
+        if ($movedAuthor !== null) {
+            return new RedirectResponse($request->getSchemeAndHttpHost().$movedAuthor, 301);
+        }
+
         $result = match (true) {
             $brand => $mirror->forBrand($slug, $current),
             $category => $mirror->forBlogCategory($slug, $current),

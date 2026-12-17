@@ -158,6 +158,8 @@
             <div class="min-w-0">
                 @if ($isPurchasable)
                     <livewire:store.product-wizard :product-id="$productId" />
+                @elseif ($isSampleSet)
+                    <livewire:store.sample-set-picker :product-id="$productId" />
                 @else
                     <livewire:store.simple-add-to-cart :product-id="$productId" />
                 @endif

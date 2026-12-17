@@ -11,6 +11,7 @@ use App\Filament\Resources\BlogCategories\BlogCategoryResource;
 use App\Filament\Resources\Brands\BrandResource;
 use App\Filament\Resources\CatalogPages\CatalogPageResource;
 use App\Filament\Resources\Comparisons\ComparisonResource;
+use App\Filament\Resources\CorporatePages\ChildSafetyPageResource;
 use App\Filament\Resources\CorporatePages\CorporatePageResource;
 use App\Filament\Resources\InfoPages\InfoPageResource;
 use App\Filament\Resources\Mountings\MountingResource;
@@ -36,6 +37,7 @@ use App\Models\Page;
 use App\Services\Content\FaqItems;
 use App\Services\Content\PageEditor;
 use App\Services\Content\PageReferences;
+use App\Services\Legal\LegalGroupMembers;
 use App\Services\Localization\Locales;
 use BackedEnum;
 use Filament\Actions\EditAction;
@@ -158,6 +160,10 @@ final class PageResource extends Resource
         }
 
         if ($record instanceof Page && in_array($record->kind, Page::CORPORATE_KINDS, true)) {
+            if (in_array($record->id, LegalGroupMembers::idsOf(LegalGroupMembers::pageKeys()), true)) {
+                return ChildSafetyPageResource::getUrl($name, $parameters, $isAbsolute, $panel, $tenant, $shouldGuessMissingParameters, $configuration);
+            }
+
             return CorporatePageResource::getUrl($name, $parameters, $isAbsolute, $panel, $tenant, $shouldGuessMissingParameters, $configuration);
         }
 

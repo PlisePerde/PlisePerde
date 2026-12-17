@@ -13,7 +13,7 @@ declare(strict_types=1);
 
 return [
     'groups' => [
-        'blog', 'checkout_flow', 'contact_form', 'contact_page', 'errors', 'finder', 'gallery', 'listing', 'measure_guarantee',
+        'blog', 'checkout_flow', 'contact_form', 'contact_page', 'errors', 'gallery', 'listing', 'measure_guarantee',
         'product_extras', 'product_page', 'samples', 'saved', 'search_pages', 'search_results', 'store', 'storefront_states', 'wizard', 'wizard_details',
     ],
 

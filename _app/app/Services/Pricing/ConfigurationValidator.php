@@ -10,6 +10,7 @@ use App\Data\Pricing\ValidConfiguration;
 use App\Enums\ConfigurationErrorCode;
 use App\Enums\ProductType;
 use App\Enums\PublicationStatus;
+use App\Enums\VariantStatus;
 use App\Exceptions\Pricing\InvalidConfigurationException;
 use App\Models\Option;
 use App\Models\OptionRule;
@@ -96,7 +97,9 @@ final readonly class ConfigurationValidator
      */
     private function chosenOptions(Product $product, array $optionIds, array &$errors): Collection
     {
-        $allowed = $this->reads->productOptions($product->id)->filter(static fn (ProductOption $link): bool => $link->is_active)->map(static fn (ProductOption $link): int => $link->option_id)->values()->all();
+        $allowed = $product->type === ProductType::FabricSample
+            ? $this->sampleFabricIds($product, $optionIds, $errors)
+            : $this->reads->productOptions($product->id)->filter(static fn (ProductOption $link): bool => $link->is_active)->map(static fn (ProductOption $link): int => $link->option_id)->values()->all();
         $off = $this->optionRules->inactiveGroupIds();
         $options = $this->reads->activeOptions($product->id, $optionIds)->reject(static fn (Option $option): bool => in_array($option->option_group_id, $off, true));
 
@@ -107,6 +110,23 @@ final readonly class ConfigurationValidator
         }
 
         return $options->filter(static fn (Option $option): bool => in_array($option->id, $allowed, true))->values();
+    }
+
+    /**
+     * The choices of a sample set are its fabrics (spec 100 §8): only the fabrics of its active variants, each once.
+     *
+     * @param  list<int>  $optionIds
+     * @param  list<ConfigurationError>  $errors
+     * @return list<int>
+     */
+    private function sampleFabricIds(Product $product, array $optionIds, array &$errors): array
+    {
+        foreach (array_diff_assoc($optionIds, array_unique($optionIds)) as $twice) {
+            $errors[] = new ConfigurationError(ConfigurationErrorCode::OptionNotAllowed, ['option' => $twice]);
+        }
+
+        return array_values(array_map(intval(...), ProductVariant::query()->where('product_id', $product->id)->where('status', VariantStatus::Active->value)
+            ->whereNotNull('fabric_option_id')->pluck('fabric_option_id')->all()));
     }
 
     /**

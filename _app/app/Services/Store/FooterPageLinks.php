@@ -13,7 +13,7 @@ use stdClass;
 
 /**
  * The footer's built-in page links while no footer menu is filled in: contact, order lookup, shop reviews, the blog, the
- * service pages and the published company pages of the visitor's language (CRW-24).
+ * service pages, the fabric sample page and the published company pages of the visitor's language (CRW-24, ADR-0831).
  */
 final readonly class FooterPageLinks
 {
@@ -22,8 +22,6 @@ final readonly class FooterPageLinks
         'contact' => 'contact_page.title',
         'order.lookup' => 'store.lookup.title',
         'store.reviews' => 'product_reviews.page.title',
-        'finder' => 'finder.title',
-        'samples' => 'samples.title',
         'blog' => 'store.blog.title',
         'appointment.request' => 'store.appointment.title',
         'site-map' => 'layout.sitemap.title',
@@ -31,7 +29,7 @@ final readonly class FooterPageLinks
 
     private const int COMPANY_PAGES = 12;
 
-    public function __construct(private StorePages $pages, private ContentUrl $urls) {}
+    public function __construct(private StorePages $pages, private ContentUrl $urls, private SamplePage $samples) {}
 
     /**
      * @return list<array{label: string, url: string}>
@@ -43,6 +41,12 @@ final readonly class FooterPageLinks
 
         foreach (self::FIXED as $key => $title) {
             $links[] = ['label' => (string) __($title), 'url' => $this->pages->url($key)];
+        }
+
+        $samples = $this->samples->url($locale);
+
+        if ($samples !== null) {
+            $links[] = ['label' => (string) __('samples.title'), 'url' => $samples];
         }
 
         foreach ($this->companyPages($locale) as $page) {

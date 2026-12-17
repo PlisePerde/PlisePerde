@@ -101,8 +101,6 @@ return [
         'page:contact' => 'İletişim Sayfası SEO',
         'page:site-map' => 'Site Haritası Sayfası SEO',
         'page:appointment.request' => 'Ölçüm Randevusu Sayfası SEO',
-        'page:samples' => 'Kumaş Numuneleri Sayfası SEO',
-        'page:finder' => 'Ürün Bulucu Sayfası SEO',
         'saved' => 'SEO alanları kaydedildi.',
         'save' => 'Kaydet',
     ],

@@ -81,22 +81,6 @@ return [
             'U kunt uw keuze op elk moment op deze pagina wijzigen.',
         ],
     ],
-    'finder' => [
-        'title' => 'Welk plisségordijn past bij mij',
-        'lines' => [
-            'Deze pagina helpt u met enkele vragen het plisségordijn te vinden dat bij uw wensen past.',
-            'Kies de ruimte, uw behoefte aan licht en uw wens voor privacy.',
-            'Passende producten worden voorgesteld; vul een maat in om direct de prijs te zien.',
-        ],
-    ],
-    'samples' => [
-        'title' => 'Stofstalen',
-        'lines' => [
-            'Op deze pagina vraagt u stofstalen aan om ze vóór aankoop thuis te bekijken.',
-            'Kies de gewenste stoffen en kleuren.',
-            'Vul uw bezorggegevens in en verstuur de aanvraag.',
-        ],
-    ],
     'version_history' => [
         'title' => 'Versiegeschiedenis',
         'lines' => [

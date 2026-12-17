@@ -52,6 +52,7 @@ final readonly class SettingsArrayFields
         'legal.additional_cookies' => ArrayFieldKind::LocalizedLongText,
         'catalog.listing_sorts' => ArrayFieldKind::StringList,
         'catalog.size_units' => ArrayFieldKind::StringList,
+        'pricing.atlas_sizes' => ArrayFieldKind::StringList,
         'returns.measure_guarantee_terms' => ArrayFieldKind::LocalizedLongText,
         'services.sample_dispatch_text' => ArrayFieldKind::LocalizedText,
         'appearance.payment_mark_media_ids' => ArrayFieldKind::IntList,
@@ -61,6 +62,8 @@ final readonly class SettingsArrayFields
         'seo.title_template' => ArrayFieldKind::LocalizedText,
         'appearance.announcement_text' => ArrayFieldKind::LocalizedLongText,
         'appearance.announcement_link' => ArrayFieldKind::LocalizedText,
+        'appearance.header_highlight_text' => ArrayFieldKind::LocalizedText,
+        'appearance.header_highlight_link' => ArrayFieldKind::LocalizedText,
         'appearance.made_to_measure_badge_text' => ArrayFieldKind::LocalizedText,
         'appearance.new_badge_text' => ArrayFieldKind::LocalizedText,
         'maintenance.message' => ArrayFieldKind::LocalizedLongText,
@@ -236,6 +239,11 @@ final readonly class SettingsArrayFields
             return TagsInput::make($key)->label($label)->reorderable()->trim()->nestedRecursiveRules(['regex:/^[A-Z]+$/D'])->helperText(__('settings_form.list_hint'));
         }
 
+        if ($key === 'pricing.atlas_sizes') {
+            // ADR-0826: "width x height" in whole centimetres, the first one opens the price map.
+            return TagsInput::make($key)->label($label)->reorderable()->trim()->nestedRecursiveRules(['regex:/^[1-9][0-9]{0,2}x[1-9][0-9]{0,2}$/D'])->helperText(__('settings_form.list_hint'));
+        }
+
         if ($key === self::BOT_RULES_KEY) {
             return $this->botRules($key, $label);
         }
@@ -373,7 +381,7 @@ final readonly class SettingsArrayFields
                 });
             }
 
-            if ($key === SettingsFieldValidator::ANNOUNCEMENT_LINK_KEY) {
+            if (in_array($key, [SettingsFieldValidator::ANNOUNCEMENT_LINK_KEY, SettingsFieldValidator::HEADER_HIGHLIGHT_LINK_KEY], true)) {
                 $input->rule(static fn (): \Closure => static function (string $attribute, mixed $value, \Closure $fail) use ($key): void {
                     $message = app(SettingsFieldValidator::class)->message($key, [(string) $value]);
 

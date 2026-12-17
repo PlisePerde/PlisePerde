@@ -74,9 +74,7 @@ return [
     'store_pages' => [
         'contact' => ['title' => 'contact_page.title', 'summary' => 'contact_page.intro'],
         'appointment.request' => ['title' => 'store.appointment.title', 'summary' => 'store.appointment.intro'],
-        'samples' => ['title' => 'samples.title', 'summary' => 'samples.intro'],
         'order.lookup' => ['title' => 'store.lookup.title', 'summary' => 'store.lookup.intro'],
-        'finder' => ['title' => 'finder.title', 'summary' => 'finder.intro'],
         'store.reviews' => ['title' => 'product_reviews.page.title', 'summary' => 'product_reviews.page.intro'],
     ],
 

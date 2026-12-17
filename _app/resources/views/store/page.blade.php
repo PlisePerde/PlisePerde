@@ -6,6 +6,10 @@
 
     <x-store.page-header :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
 
+    @if (($info['atlas'] ?? null) !== null)
+        @include('store.partials.price-atlas', ['atlas' => $info['atlas']])
+    @endif
+
     @if ($cover ?? null)
         <figure class="container-page section-space-bottom" data-comparison-cover>
             <x-store.responsive-image :image="$cover['image']" :alt="$cover['alt']" sizes="(min-width: 1024px) 960px, 100vw" loading="eager" class="h-auto w-full border border-border object-cover" />
@@ -26,24 +30,35 @@
                 <x-slot:actions>
                     @if ($region['mode'] === 'visit')
                         <x-store.button size="sm" :href="app(\App\Services\Routing\StorePages::class)->url('appointment.request')">{{ __('store.service_regions.appointment') }}</x-store.button>
-                    @else
-                        <x-store.button size="sm" variant="secondary" :href="app(\App\Services\Routing\StorePages::class)->url('samples')">{{ __('store.service_regions.sample') }}</x-store.button>
+                    @elseif (($sampleUrl = app(\App\Services\Store\SamplePage::class)->url()) !== null)
+                        <x-store.button size="sm" variant="secondary" :href="$sampleUrl">{{ __('store.service_regions.sample') }}</x-store.button>
                     @endif
                 </x-slot:actions>
             </x-store.info-panel>
         </section>
     @endif
 
-    @if ($offering !== null)
+    @if ($offering !== null && $offering['samples'] === [])
         <section class="container-page section-space-bottom" aria-labelledby="offering-facts-title" data-offering-facts>
             <x-store.info-panel id="offering-facts" :title="$offering['facts']['title']" variant="highlight" icon="map-pin" :level="2">
                 @foreach ($offering['facts']['lines'] as $line)
                     <p>{{ $line }}</p>
                 @endforeach
-                <x-slot:actions>
-                    <x-store.button size="sm" :href="app(\App\Services\Routing\StorePages::class)->url($offering['facts']['route'])">{{ $offering['facts']['action'] }}</x-store.button>
-                </x-slot:actions>
+                @if ($offering['facts']['route'] !== null)
+                    <x-slot:actions>
+                        <x-store.button size="sm" :href="app(\App\Services\Routing\StorePages::class)->url($offering['facts']['route'])">{{ $offering['facts']['action'] }}</x-store.button>
+                    </x-slot:actions>
+                @endif
             </x-store.info-panel>
+        </section>
+    @endif
+    {{-- The sample page opens on its catalogue, whose own strip already says what a sample costs and how many fit (ADR-0831). --}}
+    @if ($offering !== null && $offering['samples'] !== [])
+        <section id="sample-catalog" class="container-page section-space-bottom" aria-labelledby="sample-catalog-heading" data-sample-catalog>
+            <div class="flex min-w-0 flex-col gap-group">
+                <x-store.title-block :title="__('samples.title')" :description="__('samples.intro')" :level="2" id="sample-catalog-heading" />
+                <livewire:store.fabric-sample-catalog />
+            </div>
         </section>
     @endif
 
@@ -281,7 +296,9 @@
             <x-store.info-panel id="usage-next" :title="__('store.usage_areas.next.title')" variant="highlight" icon="map-pin" :level="2">
                 <p>{{ __('store.usage_areas.next.body') }}</p>
                 <x-slot:actions>
-                    <x-store.button size="sm" variant="secondary" :href="app(\App\Services\Routing\StorePages::class)->url('samples')">{{ __('store.usage_areas.next.sample') }}</x-store.button>
+                    @if (($sampleUrl = app(\App\Services\Store\SamplePage::class)->url()) !== null)
+                        <x-store.button size="sm" variant="secondary" :href="$sampleUrl">{{ __('store.usage_areas.next.sample') }}</x-store.button>
+                    @endif
                     <x-store.button size="sm" :href="app(\App\Services\Routing\StorePages::class)->url('appointment.request')">{{ __('store.usage_areas.next.appointment') }}</x-store.button>
                 </x-slot:actions>
             </x-store.info-panel>
@@ -342,7 +359,9 @@
             <x-store.info-panel id="mounting-next" :title="__('store.mountings.next.title')" variant="highlight" icon="map-pin" :level="2">
                 <p>{{ __('store.mountings.next.body') }}</p>
                 <x-slot:actions>
-                    <x-store.button size="sm" variant="secondary" :href="app(\App\Services\Routing\StorePages::class)->url('samples')">{{ __('store.mountings.next.sample') }}</x-store.button>
+                    @if (($sampleUrl = app(\App\Services\Store\SamplePage::class)->url()) !== null)
+                        <x-store.button size="sm" variant="secondary" :href="$sampleUrl">{{ __('store.mountings.next.sample') }}</x-store.button>
+                    @endif
                     <x-store.button size="sm" :href="app(\App\Services\Routing\StorePages::class)->url('appointment.request')">{{ __('store.mountings.next.appointment') }}</x-store.button>
                 </x-slot:actions>
             </x-store.info-panel>

@@ -21,6 +21,12 @@ final class AppearanceSettings extends Settings
     /** @phpstan-var array<string, string> per language, a path of this site the bar leads to */
     public array $announcement_link;
 
+    /** @phpstan-var array<string, string> per language, the text of the highlighted link at the end of the header menu (ADR-0828) */
+    public array $header_highlight_text;
+
+    /** @phpstan-var array<string, string> per language, a path of this site the highlighted link leads to */
+    public array $header_highlight_link;
+
     public int $products_per_page;
 
     /** Product cards in a row until the shopper picks a number (ADR-0761). */

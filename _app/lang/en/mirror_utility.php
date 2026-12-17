@@ -81,22 +81,6 @@ return [
             'You can change your choice on this page at any time.',
         ],
     ],
-    'finder' => [
-        'title' => 'Which Pleated Blind Suits Me',
-        'lines' => [
-            'This page helps you find the pleated blind that fits your needs through a few questions.',
-            'Choose the room, your need for light and your wish for privacy.',
-            'Suitable products are suggested; enter a size to see the price at once.',
-        ],
-    ],
-    'samples' => [
-        'title' => 'Fabric Samples',
-        'lines' => [
-            'This page lets you request fabric samples so you can see them at home before you buy.',
-            'Choose the fabrics and colours you want.',
-            'Enter your delivery details and send the request.',
-        ],
-    ],
     'version_history' => [
         'title' => 'Version History',
         'lines' => [

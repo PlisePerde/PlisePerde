@@ -8,6 +8,7 @@ use App\Contracts\ContentTypePage;
 use App\Data\Media\ResponsiveImage;
 use App\Enums\CorporatePageKey;
 use App\Enums\PublicationStatus;
+use App\Enums\ServiceOfferingKey;
 use App\Models\CatalogPage;
 use App\Models\Mounting;
 use App\Models\Page;
@@ -37,7 +38,9 @@ use App\Services\Content\ServiceRegionCoverage;
 use App\Services\Content\ServiceRegionPages;
 use App\Services\Content\SystemPages;
 use App\Services\Content\UsageAreaPages;
+use App\Services\Legal\LegalGroupMembers;
 use App\Services\Localization\Locales;
+use App\Services\Pricing\PriceListPage;
 use App\Services\Regions\DealerNetwork;
 use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
@@ -48,6 +51,8 @@ use App\Services\Seo\SeoMetaResolver;
 use App\Services\Store\BreadcrumbMenus;
 use App\Services\Store\ContentVersions;
 use App\Services\Store\ListingCards;
+use App\Services\Store\SampleCatalog;
+use App\Services\Store\SampleSets;
 use App\ValueObjects\SeoTarget;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\Request;
@@ -57,7 +62,7 @@ use Illuminate\Http\Request;
  */
 final readonly class PageController implements ContentTypePage
 {
-    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery, private ReferenceGroups $references, private DealerNetwork $dealers) {}
+    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private SampleCatalog $sampleCatalog, private SampleSets $sampleSets, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery, private ReferenceGroups $references, private DealerNetwork $dealers, private PriceListPage $priceList, private LegalGroupMembers $legalGroups) {}
 
     public function show(Slug $slug, string $locale, Request $request): View
     {
@@ -97,6 +102,8 @@ final readonly class PageController implements ContentTypePage
         $mounting = $this->mountings->mountingOf($page);
         $catalog = $this->catalogs->catalogOf($page);
         $corporateKey = $this->corporate->keyOf($page);
+        // A corporate page a legal group takes in (Child Safety → Politikalarımız) hangs under that group page, not under the hub (ADR-0827).
+        $legalGroup = $corporateKey === null ? null : LegalGroupMembers::groupOf($corporateKey);
         $region = $this->regions->regionOf($page);
         $hub = match (true) {
             $isSystem => $this->systems->hubCrumb($locale),
@@ -106,6 +113,7 @@ final readonly class PageController implements ContentTypePage
             $offering instanceof ServiceOffering => $this->offerings->hubCrumb($locale),
             $mounting instanceof Mounting => $this->mountings->hubCrumb($locale),
             $catalog instanceof CatalogPage => $this->catalogs->hubCrumb($locale),
+            $legalGroup !== null => $this->legalGroups->crumb($legalGroup, $locale),
             $corporateKey !== null && $corporateKey !== CorporatePageKey::Hub => $this->corporate->hubCrumb($locale),
             default => null,
         };
@@ -166,6 +174,7 @@ final readonly class PageController implements ContentTypePage
             $isSystem => $this->jsonLd->system($translation->title, $translation->summary, $url, $locale, $trail, $questions, $hub, (string) __('store.systems.service_type'), (string) __('store.usage_areas.country'), array_values(array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']], array_filter($this->systems->cards($locale), static fn (array $card): bool => $card['url'] !== $url)))),
             $isComparisonHub => $this->jsonLd->comparisonHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $card): array => ['name' => $card['title'], 'url' => $card['url']] + ($card['image'] instanceof ResponsiveImage ? ['image' => $card['image']->url] : []), $comparisonCards), $questions, $translation->updated_at?->toIso8601String(), $page->published_at?->toIso8601String()),
             $isComparison => $this->jsonLd->comparison($translation->title, $translation->summary, $url, $locale, $trail, $questions, $this->comparisons->compared($blocks), $hub, $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
+            $info !== null && $info['atlas'] !== null => $this->jsonLd->withPriceList($this->jsonLd->infoPage($translation->title, $translation->summary, $url, $locale, $trail, $infoItems, $questions), (array) $this->priceList->offerCatalog($info['atlas'], $url, (string) __('store.price_map.list_title')), $url, $info['atlas']['updated']['iso'] ?? null),
             $info !== null => $this->jsonLd->infoPage($translation->title, $translation->summary, $url, $locale, $trail, $infoItems, $questions),
             default => $this->jsonLd->page($translation->title, $translation->summary, $url, $locale, $trail, $questions),
         };
@@ -200,7 +209,9 @@ final readonly class PageController implements ContentTypePage
             'mountingCards' => $mountingCards,
             'mounting' => $mounting instanceof Mounting ? ['others' => $this->mountings->others($mounting, $locale), 'hub' => $hub] : null,
             'offeringCards' => $offeringCards,
-            'offering' => $offering instanceof ServiceOffering ? ['facts' => $this->offeringFacts->for($offering, $locale), 'others' => $this->offerings->others($offering, $locale), 'hub' => $hub] : null,
+            // The sample service page carries the sample catalogue itself (ADR-0831), set by set (ADR-0832); the sets go to its mirror.
+            'offering' => $offering instanceof ServiceOffering ? ['facts' => $this->offeringFacts->for($offering, $locale), 'others' => $this->offerings->others($offering, $locale), 'hub' => $hub,
+                'samples' => $offering->offering_key === ServiceOfferingKey::Sample ? $this->sampleSetsWithFabrics($locale) : []] : null,
             'usageCatalogue' => $catalogue,
             'usageArea' => $usage instanceof UsageArea ? ['group' => $usage->group_key->getLabel(), 'others' => $sameGroup, 'hub' => $hub] : null,
             'regionHub' => $regionHub,
@@ -226,10 +237,32 @@ final readonly class PageController implements ContentTypePage
                 $catalog instanceof CatalogPage => $this->catalogs->cards($locale),
                 $usage instanceof UsageArea => $this->usageAreas->flat($locale),
                 $region instanceof ServiceRegion => $this->regions->hub($locale)['provinces'],
+                $legalGroup !== null => $this->legalGroups->cards($legalGroup, $locale),
                 $corporateKey !== null && $corporateKey !== CorporatePageKey::Hub => $this->corporate->cards($locale),
                 default => [],
             }, (string) parse_url($url, PHP_URL_PATH)),
             'jsonLd' => $jsonLd,
         ];
+    }
+
+    /**
+     * The sample sets of the sample page with the names of their fabrics, the way its mirror lists them (ADR-0832).
+     *
+     * @return list<array{name: string, path: string, summary: string}>
+     */
+    private function sampleSetsWithFabrics(string $locale): array
+    {
+        $fabrics = $this->sampleCatalog->fabrics($locale);
+        $sets = [];
+
+        foreach ($this->sampleSets->all($locale) as $set) {
+            $names = array_column(array_filter($fabrics, static fn (array $fabric): bool => $fabric['set'] === $set['id']), 'name');
+
+            if ($names !== []) {
+                $sets[] = ['name' => $set['name'], 'path' => $set['path'], 'summary' => implode(', ', $names)];
+            }
+        }
+
+        return $sets;
     }
 }

@@ -18,6 +18,10 @@ use Livewire\Component;
  */
 final class PriceCalculator extends Component
 {
+    private const int MIN_CM = 1;
+
+    private const int MAX_CM = 1000;
+
     public ?int $productId = null;
 
     public string $widthCm = '';
@@ -36,10 +40,25 @@ final class PriceCalculator extends Component
     #[Locked]
     public bool $invalid = false;
 
+    /**
+     * The prices page's price map sends its size here (`?en=&boy=`, ADR-0826): the visitor arrives with the size already written and
+     * only picks the product. Anything that is not a whole number in the field's own range is left out.
+     */
+    public function mount(): void
+    {
+        foreach (['widthCm' => 'en', 'heightCm' => 'boy'] as $property => $parameter) {
+            $centimetres = filter_var(request()->query($parameter), FILTER_VALIDATE_INT, ['options' => ['min_range' => self::MIN_CM, 'max_range' => self::MAX_CM]]);
+
+            if (is_int($centimetres)) {
+                $this->{$property} = (string) $centimetres;
+            }
+        }
+    }
+
     public function calculate(PriceCalculatorQuote $calculator, WizardPriceLimiter $limiter): void
     {
         $this->reset(['shownMinor', 'billedWidthMm', 'billedHeightMm', 'invalid']);
-        $this->validate(['productId' => ['required', 'integer'], 'widthCm' => ['required', 'integer', 'min:1', 'max:1000'], 'heightCm' => ['required', 'integer', 'min:1', 'max:1000']]);
+        $this->validate(['productId' => ['required', 'integer'], 'widthCm' => ['required', 'integer', 'min:'.self::MIN_CM, 'max:'.self::MAX_CM], 'heightCm' => ['required', 'integer', 'min:'.self::MIN_CM, 'max:'.self::MAX_CM]]);
 
         if (! $limiter->attempt((string) request()->ip(), session()->getId())) {
             $this->invalid = true;

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Seo;
 
+use App\Enums\CorporatePageKey;
 use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Page;
@@ -12,6 +13,7 @@ use App\Models\Product;
 use App\Models\Redirect;
 use App\Models\Slug;
 use App\Services\Cache\PublicContentStamp;
+use App\Services\Legal\LegalGroupMembers;
 use App\Services\Localization\Locales;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\Freshness\ContentFingerprint;
@@ -228,14 +230,14 @@ final readonly class SitemapBuilder
      */
     private function entries(string $locale, string $type): array
     {
-        $key = 'sitemap-entries:v2:'.$locale.':'.$type.':'.hash('xxh3', $this->stamp->value());
+        $key = 'sitemap-entries:v3:'.$locale.':'.$type.':'.hash('xxh3', $this->stamp->value());
 
         /** @var list<Entry> $entries */
         $entries = Cache::remember($key, config()->integer('seo.documents.ttl_seconds'), fn (): array => $this->withoutRedirects($this->freshRows(fn (): array => match ($type) {
-            'pages' => [...$this->pageEntries->fixed($locale), ...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereNotIn('kind', [...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::BLOG_CATEGORY_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS])->with('translations'))],
-            'corporate' => [...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::CORPORATE_KINDS)->with('translations')), ...$this->pageEntries->corporate($locale)],
-            'contracts' => $this->pageEntries->legal($locale, 'contracts'),
-            'policies' => $this->pageEntries->legal($locale, 'policies'),
+            'pages' => [...$this->pageEntries->fixed($locale), ...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereNotIn('kind', [...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::BLOG_CATEGORY_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS])->with('translations')), ...$this->pagesOf($locale, LegalGroupMembers::idsOf($this->corporateKeys('corporate_hub.sitemap_pages')))],
+            'corporate' => [...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::CORPORATE_KINDS)->whereNotIn('id', [...LegalGroupMembers::idsOf($this->corporateKeys('corporate_hub.sitemap_pages')), ...LegalGroupMembers::idsOf(LegalGroupMembers::pageKeys())])->with('translations')), ...$this->pageEntries->corporate($locale)],
+            'contracts' => [...$this->pageEntries->legal($locale, 'contracts'), ...$this->pagesOf($locale, LegalGroupMembers::pageIdsOf('contracts'))],
+            'policies' => [...$this->pageEntries->legal($locale, 'policies'), ...$this->pagesOf($locale, LegalGroupMembers::pageIdsOf('policies'))],
             'usage-areas' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::USAGE_AREA_KINDS)->with('translations')),
             'catalogs' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::CATALOG_KINDS)->with('translations')),
             'montages' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::MOUNTING_KINDS)->with('translations')),
@@ -288,6 +290,26 @@ final readonly class SitemapBuilder
         $this->resolver->flush();
 
         return $build();
+    }
+
+    /**
+     * Published pages picked by id, for a type file that takes in pages of another kind: the corporate pages listed in `sitemap-pages.xml`
+     * (`corporate_hub.sitemap_pages`) and the content pages of a legal group (`legal.groups.{group}.pages`, ADR-0827).
+     *
+     * @param  list<int>  $ids
+     * @return list<Entry>
+     */
+    private function pagesOf(string $locale, array $ids): array
+    {
+        return $ids === [] ? [] : $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('id', $ids)->with('translations'));
+    }
+
+    /**
+     * @return list<CorporatePageKey>
+     */
+    private function corporateKeys(string $setting): array
+    {
+        return array_values(array_map(static fn (mixed $key): CorporatePageKey => CorporatePageKey::from((string) $key), config()->array($setting)));
     }
 
     /**

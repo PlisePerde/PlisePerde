@@ -634,7 +634,7 @@ return [
                     'de' => 'Muster von einunddreißig Stoffen sind kostenlos, der Musterumschlag kommt per Paketdienst.',
                     'fr' => 'Les échantillons de trente et un tissus sont gratuits, et l’enveloppe arrive par transporteur.',
                     'nl' => 'Stalen van eenendertig stoffen zijn gratis aan te vragen, en de envelop komt per koerier.',
-                ], 'link' => ['route' => 'samples', 'title' => 'samples.title']],
+                ], 'link' => ['page' => 'ucretsiz-kumas-numuneleri']],
                 ['type' => 'new', 'text' => [
                     'tr' => 'Tavan tipi perde çubuğu, cam balkon kancası ve bant sökücü sprey yedek parça olarak satışta.',
                     'en' => 'New spare parts: a ceiling control rod, a glass balcony hook and tape remover spray.',
@@ -742,7 +742,7 @@ return [
                     'de' => 'Muster lassen sich nach Farbe und Lichtdurchlässigkeit filtern. Gewählte Muster erscheinen in einer Leiste unten.',
                     'fr' => 'Les échantillons se filtrent par couleur et par luminosité. Les échantillons choisis apparaissent dans une barre en bas.',
                     'nl' => 'Stalen zijn te filteren op kleur en lichtdoorlatendheid. Gekozen stalen staan in een balk onderaan.',
-                ], 'link' => ['route' => 'samples', 'title' => 'samples.title']],
+                ], 'link' => ['page' => 'ucretsiz-kumas-numuneleri']],
                 ['type' => 'improvement', 'text' => [
                     'tr' => 'Her hizmet bölgesi sayfasında o bölge için tüm plise perde modelleri listelenir.',
                     'en' => 'Every service area page lists all pleated blind models for that area.',

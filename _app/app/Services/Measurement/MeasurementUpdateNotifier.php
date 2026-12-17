@@ -6,6 +6,7 @@ namespace App\Services\Measurement;
 
 use App\Mail\MeasurementUpdatedMail;
 use App\Models\Order;
+use App\Services\Messaging\AfterResponse;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
@@ -33,11 +34,13 @@ final readonly class MeasurementUpdateNotifier
             default => MeasurementUpdatedMail::STATE_SAME,
         };
 
-        try {
-            Mail::to($email)->send(new MeasurementUpdatedMail($order, $lines, $differenceMinor, $state));
-        } catch (Throwable $exception) {
-            report($exception);
-            Log::warning('The measurement update mail was not sent.', ['order' => $order->public_id, 'error' => class_basename($exception)]);
-        }
+        AfterResponse::run(static function () use ($email, $order, $lines, $differenceMinor, $state): void {
+            try {
+                Mail::to($email)->send(new MeasurementUpdatedMail($order, $lines, $differenceMinor, $state));
+            } catch (Throwable $exception) {
+                report($exception);
+                Log::warning('The measurement update mail was not sent.', ['order' => $order->public_id, 'error' => class_basename($exception)]);
+            }
+        });
     }
 }

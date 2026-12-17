@@ -25,6 +25,7 @@ use App\Services\Content\PublishedPosts;
 use App\Services\Content\RelatedLinks\RelatedLink;
 use App\Services\Content\RelatedLinks\RelatedLinkSets;
 use App\Services\Content\RichText;
+use App\Services\Legal\LegalGroupMembers;
 use App\Services\Legal\LegalPages;
 use App\Services\Legal\LegalSectionHeadings;
 use App\Services\Localization\Locales;
@@ -99,6 +100,7 @@ final readonly class MarkdownMirror
         private Locales $locales,
         private PageListings $listings,
         private LegalSectionHeadings $legalHeadings,
+        private LegalGroupMembers $legalGroups,
     ) {}
 
     /**
@@ -179,13 +181,13 @@ final readonly class MarkdownMirror
     }
 
     /**
-     * The mirror of a blog author's page, one level below the root (`/yazar/{publicId}.md`, ICR-17).
+     * The mirror of a blog author's page, one level below the root (`/yazar/{slug or publicId}.md`, ICR-17, ADR-0830).
      *
      * @return Mirror|null
      */
-    public function forAuthor(string $publicId, string $locale): ?array
+    public function forAuthor(string $key, string $locale): ?array
     {
-        $author = $this->authorOf($publicId, $locale);
+        $author = $this->authorOf($this->authorPages->find($key, $locale), $locale);
 
         if ($author === null) {
             return null;
@@ -198,9 +200,20 @@ final readonly class MarkdownMirror
         return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];
     }
 
-    public function hasAuthor(string $publicId, string $locale): bool
+    public function hasAuthor(User $author, string $locale): bool
     {
-        return $this->authorOf($publicId, $locale) !== null;
+        return $this->authorOf($author, $locale) !== null;
+    }
+
+    /**
+     * Where the mirror of an author's old address (the public id, where the author now has an address word) has gone; null when the
+     * address is current or names no author.
+     */
+    public function movedAuthorUrl(string $key, string $locale): ?string
+    {
+        $author = $this->authorOf($this->authorPages->find($key, $locale), $locale);
+
+        return $author !== null && $key !== $this->authorPages->keyOf($author, $locale) ? rtrim($this->authorPages->path($author, $locale), '/').'.md' : null;
     }
 
     public function authorUrl(User $author, string $locale): string
@@ -211,14 +224,13 @@ final readonly class MarkdownMirror
     /**
      * An author with a published post in the language, while the blog is indexable here and the mirror is not switched off.
      */
-    private function authorOf(string $publicId, string $locale): ?User
+    private function authorOf(?User $author, string $locale): ?User
     {
         if (! $this->seo->markdown_mirrors_enabled) {
             return null;
         }
 
         $target = SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX);
-        $author = User::findByPublicId($publicId);
 
         return $author instanceof User && $this->resolver->allowsIndexing($target, $locale) && $this->resolver->row($target, $locale)?->markdown_mirror_enabled !== false && $this->authorPages->hasPosts($author->id, $locale) ? $author : null;
     }
@@ -618,7 +630,7 @@ final readonly class MarkdownMirror
         $canonical = $this->urls->absolute($slug, $locale);
         // A group page (Sözleşmelerimiz, Politikalarımız) is its short text and the list of its documents: the first line repeats the title.
         $group = $this->legal->groupOpenedBy($code);
-        $cards = $group === null ? [] : $this->legal->members($group, $locale);
+        $cards = $group === null ? [] : $this->legalGroups->cards($group, $locale);
         $text = $group === null ? $page['body'] : (string) preg_replace('/^[^\n<]+\n\n/u', '', $page['body']);
         $list = implode("\n", array_map(fn (array $card): string => '- ['.MarkdownEscape::inline($card['label']).']('.$this->addressOfPath($card['url'], $locale).')'.($card['description'] === '' ? '' : ': '.$card['description']), $cards));
         // The list keeps the heading the page shows above its cards.

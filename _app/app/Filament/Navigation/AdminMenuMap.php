@@ -28,9 +28,7 @@ use App\Filament\Pages\SearchAnalytics;
 use App\Filament\Pages\Seo\SeoAppointmentPage;
 use App\Filament\Pages\Seo\SeoBlogIndexPage;
 use App\Filament\Pages\Seo\SeoContactPage;
-use App\Filament\Pages\Seo\SeoFinderPage;
 use App\Filament\Pages\Seo\SeoHomePage;
-use App\Filament\Pages\Seo\SeoSamplesPage;
 use App\Filament\Pages\Seo\SeoSiteMapPage;
 use App\Filament\Pages\SeoReport;
 use App\Filament\Pages\Settings\AiBotSettingsPage;
@@ -68,6 +66,7 @@ use App\Filament\Resources\Colours\ColourResource;
 use App\Filament\Resources\ColourSeries\ColourSeriesResource;
 use App\Filament\Resources\Comparisons\ComparisonResource;
 use App\Filament\Resources\ContactMessages\ContactMessageResource;
+use App\Filament\Resources\CorporatePages\ChildSafetyPageResource;
 use App\Filament\Resources\CorporatePages\CorporatePageResource;
 use App\Filament\Resources\Coupons\CouponResource;
 use App\Filament\Resources\CustomerGroups\CustomerGroupResource;
@@ -278,8 +277,6 @@ final class AdminMenuMap
                 SeoContactPage::class,
                 SeoSiteMapPage::class,
                 SeoAppointmentPage::class,
-                SeoSamplesPage::class,
-                SeoFinderPage::class,
             ]),
         ];
     }
@@ -316,6 +313,7 @@ final class AdminMenuMap
             MenuBranch::make('settings_legal', [
                 LegalSettingsPage::class,
                 LegalDocumentResource::class,
+                ChildSafetyPageResource::class,
             ]),
             MenuBranch::make('settings_team', [
                 RoleResource::class,

@@ -62,7 +62,7 @@ final readonly class CategoryHeaderFacts
             return null;
         }
 
-        $envelope = $this->shipping->sample_envelope_fees[$this->currency->code()] ?? null;
+        $envelope = $this->shipping->sample_shipping_free ? 0 : ($this->shipping->sample_envelope_fees[$this->currency->code()] ?? null);
 
         if ($envelope === null) {
             return null;

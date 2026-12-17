@@ -28,7 +28,23 @@ final readonly class AuthorProfiles
      */
     public function all(int $userId): array
     {
-        return AuthorProfile::query()->where('user_id', $userId)->pluck('bio', 'locale')->all();
+        return AuthorProfile::query()->where('user_id', $userId)->whereNotNull('bio')->pluck('bio', 'locale')->all();
+    }
+
+    /**
+     * @return array<string, string> locale => address word of the author page (ADR-0830)
+     */
+    public function slugs(int $userId): array
+    {
+        return AuthorProfile::query()->where('user_id', $userId)->whereNotNull('slug')->pluck('slug', 'locale')->all();
+    }
+
+    /**
+     * True when another author already reads this address word in the language: two authors never share an address.
+     */
+    public function slugTaken(string $slug, string $locale, ?int $exceptUserId): bool
+    {
+        return AuthorProfile::query()->where('locale', $locale)->where('slug', $slug)->when($exceptUserId !== null, static fn ($query) => $query->where('user_id', '!=', $exceptUserId))->exists();
     }
 
     /**
@@ -43,25 +59,28 @@ final readonly class AuthorProfiles
     }
 
     /**
-     * An emptied biography removes the row of that language.
+     * A language whose biography and address word are both empty loses its row. Without $slugs the address words stay as they are.
      *
      * @param  array<array-key, mixed>  $byLocale
+     * @param  array<array-key, mixed>|null  $slugs
      */
-    public function save(User $author, array $byLocale, User $actor): void
+    public function save(User $author, array $byLocale, User $actor, ?array $slugs = null): void
     {
-        DB::transaction(function () use ($author, $byLocale): void {
+        DB::transaction(function () use ($author, $byLocale, $slugs): void {
             foreach ($this->locales->codes() as $locale) {
                 $bio = $this->bounded(RichText::store(is_string($byLocale[$locale] ?? null) ? $byLocale[$locale] : null));
                 $row = AuthorProfile::query()->where('user_id', $author->id)->where('locale', $locale)->first();
+                $slug = $slugs === null ? $row?->slug : (is_string($slugs[$locale] ?? null) && trim($slugs[$locale]) !== '' ? trim($slugs[$locale]) : null);
 
-                if ($bio === '') {
+                if ($bio === '' && $slug === null) {
                     $row?->delete();
 
                     continue;
                 }
 
                 $row ??= new AuthorProfile(['user_id' => $author->id, 'locale' => $locale]);
-                $row->bio = $bio;
+                $row->bio = $bio === '' ? null : $bio;
+                $row->slug = $slug;
                 $row->save();
             }
         });

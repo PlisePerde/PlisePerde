@@ -13,12 +13,12 @@
         <div class="grid min-w-0 grid-cols-1 gap-stack sm:grid-cols-2">
             <div class="flex min-w-0 flex-col gap-title-desc">
                 <label for="calculator-width" class="type-label">{{ __('store.price_calculator.width') }}</label>
-                <x-store.input name="calculator-width" type="text" inputmode="numeric" autocomplete="off" wire:model="widthCm" :error="$errors->has('widthCm') ? __('store.price_calculator.size_invalid') : null" />
+                <x-store.input name="calculator-width" type="text" inputmode="numeric" autocomplete="off" :value="$widthCm" wire:model="widthCm" :error="$errors->has('widthCm') ? __('store.price_calculator.size_invalid') : null" />
                 @error('widthCm')<p id="calculator-width-error" class="type-caption text-text-danger" role="alert">{{ __('store.price_calculator.size_invalid') }}</p>@enderror
             </div>
             <div class="flex min-w-0 flex-col gap-title-desc">
                 <label for="calculator-height" class="type-label">{{ __('store.price_calculator.height') }}</label>
-                <x-store.input name="calculator-height" type="text" inputmode="numeric" autocomplete="off" wire:model="heightCm" :error="$errors->has('heightCm') ? __('store.price_calculator.size_invalid') : null" />
+                <x-store.input name="calculator-height" type="text" inputmode="numeric" autocomplete="off" :value="$heightCm" wire:model="heightCm" :error="$errors->has('heightCm') ? __('store.price_calculator.size_invalid') : null" />
                 @error('heightCm')<p id="calculator-height-error" class="type-caption text-text-danger" role="alert">{{ __('store.price_calculator.size_invalid') }}</p>@enderror
             </div>
         </div>

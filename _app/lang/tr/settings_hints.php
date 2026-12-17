@@ -27,6 +27,7 @@ return [
         'appointment_slot_minutes' => 'Boş bırakılan randevu türünde varsayılan süre uygulanır (ölçüm :measurement, keşif :survey, montaj :installation, showroom :showroom, servis :service dakika).',
     ],
     'shipping' => [
+        'sample_shipping_free' => 'Açıkken yalnız numune setinden oluşan siparişte kargo ücretsizdir. Kapalıyken aşağıdaki numune zarfı ücreti sipariş başına bir kez alınır. Sepette perde de varsa numune perdeyle aynı pakette gider.',
         'desi_divisor' => 'Bölen. Desi, paketin üç ölçüsünün (cm) çarpımının bu sayıya bölümüdür; küçük sayı kargo ücretini artırır.',
         'package_allowance_mm' => 'Milimetre. Ürüne özel pay yoksa paket uzunluğu bulunurken ürün enine eklenir.',
         'oversize_fee_minor' => 'Tutar. Boyut sınırını aşan pakete eklenen ücret.',
@@ -62,6 +63,8 @@ return [
     'appearance' => [
         'menu_products_enabled' => 'Ana menüde bir kategorinin üzerine gelince (veya odaklanınca) o kategorinin ürünleri, kategori sayfasındaki sırayla altında açılır. Dokunmatik ekranlarda kategori sayfası doğrudan açılır. Elle alt öğe tanımlanmış menü öğeleri kendi listesini gösterir.',
         'menu_products_limit' => 'Adet (1–12). Menüde bir kategorinin altında en çok bu kadar ürün listelenir; kalanı için “Tümünü gör” bağlantısı vardır.',
+        'header_highlight_text' => 'Ana menünün en sağında ve mobil menüde marka renginde gösterilir, ör. Ücretsiz Numune. Boşsa o dilde gösterilmez.',
+        'header_highlight_link' => 'Bu sitedeki bir sayfanın yolu, ör. /ucretsiz-numune-kumaslar/. Boşsa o dilde gösterilmez.',
         'google_review_count' => 'Adet. Google işletme profilindeki yorum sayısı; altbilgideki Google puan kartında görünür.',
         'app_store_link' => 'Uygulamanın App Store sayfası (https). Doluysa altbilgide App Store rozeti görünür (uygulama yayına çıkana dek # yazılabilir; o sürede rozet bağlantısız görünür); boşsa görünmez.',
         'google_play_link' => 'Uygulamanın Google Play sayfası (https). Doluysa altbilgide Google Play rozeti görünür (uygulama yayına çıkana dek # yazılabilir; o sürede rozet bağlantısız görünür); boşsa görünmez.',
@@ -221,6 +224,7 @@ return [
         'max_quantity' => 'Adet. Bir sepet satırına en fazla bu kadar yazılabilir.',
         'size_step_mm' => 'Milimetre. En ve boy, fiyat için bu basamağın katına yukarı yuvarlanır.',
         'flat_price_area_mm2' => 'mm² (1 m² = 1.000.000). Bu alana kadar olan ölçü sabit alanla, üstü gerçek alanla fiyatlanır.',
+        'atlas_sizes' => 'Santimetre, "en x boy" biçiminde (örnek 100x150). Fiyatlar sayfasındaki harita ilk ölçüyle açılır; fiyat listesi tablosu 1 m²\'den büyük olanları küçük alandan büyüğe gösterir.',
     ],
     'production' => [
         'packing_days' => 'İş günü. Üretim bitişinden sonra teslim tahminine eklenir.',

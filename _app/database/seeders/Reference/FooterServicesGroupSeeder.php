@@ -21,7 +21,7 @@ class FooterServicesGroupSeeder extends FooterPageGroupSeeder
 
     protected function entries(): array
     {
-        return ['numune', 'kesif', 'olcu-alma-destegi', 'montaj', 'plise-perde-projesi'];
+        return ['ucretsiz-kumas-numuneleri', 'kesif', 'olcu-alma-destegi', 'montaj', 'plise-perde-projesi'];
     }
 
     protected function position(): int

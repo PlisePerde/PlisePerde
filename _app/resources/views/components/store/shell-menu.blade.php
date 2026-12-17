@@ -5,6 +5,7 @@
     $topMenu = app(\App\Services\Store\StoreNavigation::class)->topBar();
     $listed = array_column($menu, 'url');
     $extra = array_values(array_filter($categories, static fn (array $category): bool => ! in_array($category['url'], $listed, true)));
+    $highlight = app(\App\Services\Store\HeaderHighlight::class)->current(app()->getLocale(), request()->getPathInfo());
 @endphp
 
 {{-- The drawer the app bar's hamburger opens (mobile-pwa.md): every category, the content pages of the header menu, the language choice and the contact links. It stays outside the persisted bar so its links and active state follow the page. --}}
@@ -37,6 +38,14 @@
                         @endif
                     </li>
                 @endforeach
+                @if ($highlight !== null)
+                    {{-- The highlighted link of the header menu closes the category list (ADR-0828). --}}
+                    <li class="pt-3" data-header-highlight>
+                        <x-store.link :href="$highlight['url']" :aria-current="$highlight['active'] ? 'page' : null" class="header-highlight header-highlight-row tap type-label">
+                            <x-store.icon name="swatch" size="sm" />{{ $highlight['label'] }}
+                        </x-store.link>
+                    </li>
+                @endif
             </ul>
         </nav>
     @endif

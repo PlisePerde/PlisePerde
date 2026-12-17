@@ -166,6 +166,7 @@ final readonly class ProductController implements ContentTypePage
             'withdrawalDays' => $withdrawalDays,
             // Made-to-measure and standard products are bought through the same island (brief-adaptation.md row 3).
             'isPurchasable' => $this->extras->sellsThroughWizard($product),
+            'isSampleSet' => $product->type === ProductType::FabricSample,
             'estimatedDelivery' => $product->type->requiresDimensions() ? $this->estimatedDelivery($locale, (int) $product->production_lead_days) : null,
             'tagline' => $this->text->tagline($product, $locale),
             'shortDescription' => $this->text->short($product, $locale),

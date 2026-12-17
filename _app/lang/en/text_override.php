@@ -25,7 +25,6 @@ return [
         'contact_form' => 'Contact form',
         'contact_page' => 'Contact page',
         'errors' => 'Error pages',
-        'finder' => 'Product finder',
         'gallery' => 'Gallery',
         'listing' => 'Product list',
         'measure_guarantee' => 'Measuring guarantee',

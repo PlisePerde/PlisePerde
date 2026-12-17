@@ -16,6 +16,13 @@ final class PricingSettings extends Settings
     /** Sizes up to this area (mm²) cost the flat one-square-metre price; above it the price follows the area. */
     public int $flat_price_area_mm2;
 
+    /**
+     * The ready-made sizes of the prices page's price map, "width x height" in centimetres; the first one is the opening size (ADR-0826).
+     *
+     * @var list<string>
+     */
+    public array $atlas_sizes = [];
+
     public static function group(): string
     {
         return 'pricing';
