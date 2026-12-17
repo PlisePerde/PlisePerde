@@ -7,6 +7,7 @@
 /_app/storage/backup-temp/*
 /_app/storage/app/*
 /_app/bootstrap/cache/*.php
+/_app/bootstrap/cache/filament/
 /media/*
 /storage/*
 !.gitkeep

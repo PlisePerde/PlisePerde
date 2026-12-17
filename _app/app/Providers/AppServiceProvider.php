@@ -48,6 +48,7 @@ use App\Rules\AllowedUploadMime;
 use App\Services\Audit\ConsoleCommandName;
 use App\Services\Audit\SettingsAuditScope;
 use App\Services\Cache\ReleaseCacheFlush;
+use App\Services\Cache\ReleaseOptimizer;
 use App\Services\Cart\CurrentCart;
 use App\Services\Content\DraftContentDiscard;
 use App\Services\Database\LazyLoadingPolicy;
@@ -247,6 +248,7 @@ final class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         ReleaseCacheFlush::run();
+        ReleaseOptimizer::run();
 
         // The storefront pages stay inside their HTML budget (CRW-14): the templates are compiled without their indentation.
         $indentation = new MarkupIndentation(array_map(static fn (string $directory): string => resource_path('views/'.$directory), ['components/store', 'livewire/store', 'store', 'partials', 'errors']));
