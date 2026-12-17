@@ -30,7 +30,7 @@
                 @endif
         </span>
         {{-- The corner marks (DS-06) show only while the pointer or the keyboard is on the tile; inside it, so the tile has no overflow. --}}
-        <x-store.corner-marks class="[&_.corner-mark]:m-1.5 [&_.corner-mark]:border-text-inverse opacity-0 motion-safe:transition-opacity motion-safe:duration-300 group-hover:opacity-100 group-focus-within:opacity-100" />
+        <x-store.corner-marks class="[&_.corner-mark]:m-1.5 [&_.corner-mark]:border-text-inverse corner-marks-on-hover" />
     </x-store.link>
 @else
 

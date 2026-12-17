@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Database\Seeders\Reference;
 
 use App\Enums\MenuLinkKind;
+use App\Enums\MenuLocation;
 use App\Models\Slug;
 use App\Services\Legal\LegalPages;
 use App\Services\Routing\CustomerPanelPaths;
@@ -37,6 +38,12 @@ abstract class FooterPageGroupSeeder extends Seeder
      * @return list<string|array{route: string, title: string}|array{panel: string, title: string}|array{legal: string}> the links of the group in order: a Turkish page address, a route of the shop, a page of the customer panel or a legal document
      */
     abstract protected function entries(): array;
+
+    /** The menu the group goes into: the primary footer menu unless a subclass places it elsewhere (spec 099: the top bar). */
+    protected function location(): MenuLocation
+    {
+        return MenuLocation::FooterPrimary;
+    }
 
     /** The place among the footer groups, counted from 0; null puts the group last. */
     protected function position(): ?int
@@ -77,7 +84,7 @@ abstract class FooterPageGroupSeeder extends Seeder
 
             $headingTarget = $legalHub !== null ? ['kind' => MenuLinkKind::Url, 'target' => $legalHub['url']] : ($hub === null ? null : ['kind' => MenuLinkKind::Page, 'target' => $hub]);
 
-            $writer->write($locale, $heading, $headingTarget, $links, $this->position());
+            $writer->write($locale, $heading, $headingTarget, $links, $this->position(), $this->location());
         }
     }
 

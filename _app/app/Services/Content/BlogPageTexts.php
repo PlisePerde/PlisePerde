@@ -10,14 +10,15 @@ use App\Services\Localization\Locales;
 
 /**
  * The words of the blog index and of the category pages that an editor writes (spec 093): the introduction, the trust block and the one
- * next step, per language. A part that is empty is left out of the page.
+ * next step, per language, and the guide below the blog list (`lower_text`, rich text cleaned by `RichText::store`). A part that is empty
+ * is left out of the page.
  *
- * @phpstan-type Texts array{intro: ?string, trust_title: ?string, trust_text: ?string, cta_title: ?string, cta_text: ?string, cta_label: ?string, cta_url: ?string}
+ * @phpstan-type Texts array{intro: ?string, trust_title: ?string, trust_text: ?string, cta_title: ?string, cta_text: ?string, cta_label: ?string, cta_url: ?string, lower_text: ?string}
  */
 final class BlogPageTexts
 {
     /** The fields an editor writes, in the order of the form. */
-    public const array FIELDS = ['intro', 'trust_title', 'trust_text', 'cta_title', 'cta_text', 'cta_label', 'cta_url'];
+    public const array FIELDS = ['intro', 'trust_title', 'trust_text', 'cta_title', 'cta_text', 'cta_label', 'cta_url', 'lower_text'];
 
     /** @var array<string, Texts> */
     private array $loaded = [];
@@ -60,7 +61,7 @@ final class BlogPageTexts
 
             foreach (self::FIELDS as $field) {
                 $text = trim((string) ($byLocale[$locale][$field] ?? ''));
-                $values[$field] = $text === '' ? null : $text;
+                $values[$field] = $text === '' ? null : ($field === 'lower_text' ? RichText::store($text) : $text);
             }
 
             if (array_filter($values, static fn (?string $value): bool => $value !== null) === []) {
@@ -111,6 +112,7 @@ final class BlogPageTexts
         return [
             'intro' => $clean($row?->intro), 'trust_title' => $clean($row?->trust_title), 'trust_text' => $clean($row?->trust_text),
             'cta_title' => $clean($row?->cta_title), 'cta_text' => $clean($row?->cta_text), 'cta_label' => $clean($row?->cta_label), 'cta_url' => $clean($row?->cta_url),
+            'lower_text' => blank(strip_tags((string) $row?->lower_text)) ? null : $clean($row?->lower_text),
         ];
     }
 }

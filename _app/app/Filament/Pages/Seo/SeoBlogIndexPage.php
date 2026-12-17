@@ -47,13 +47,14 @@ final class SeoBlogIndexPage extends SeoRoutePage
     {
         abort_unless(self::canAccess(), 403);
 
-        // The SEO fields are never part of dehydrated state, so their rules are checked here before the raw values are read.
-        $this->form->validate();
-
+        // getState() checks every rule, the SEO fields' too. Those fields are never part of dehydrated state, so they are read raw;
+        // the page texts are read dehydrated, where the rich guide below the list is HTML again (its raw state is an editor document).
+        /** @var array<string, mixed> $texts */
+        $texts = $this->form->getState();
         /** @var array<string, mixed> $state */
         $state = $this->form->getRawState();
         app(SeoMetadataStore::class)->save(SeoTarget::route(self::routeKey()), (array) ($state['seo'] ?? []));
-        app(BlogPageTexts::class)->save((array) ($state['texts'] ?? []));
+        app(BlogPageTexts::class)->save((array) ($texts['texts'] ?? []));
 
         Notification::make()->success()->title(__('seo_panel.routes.saved'))->send();
     }

@@ -7,7 +7,7 @@ namespace Database\Seeders\Reference;
 /**
  * The sixth footer group, "Hizmetlerimiz": the services page and its five service pages.
  */
-final class FooterServicesGroupSeeder extends FooterPageGroupSeeder
+class FooterServicesGroupSeeder extends FooterPageGroupSeeder
 {
     protected function headings(): array
     {

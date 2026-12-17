@@ -1292,6 +1292,7 @@ return [
             'pictures' => 'Bilder',
             'pictures_hint' => 'Wählen Sie die Bilder aus der Mediathek oder laden Sie sie hoch. Der Dateiname ist der Gruppenname mit einer Nummer. Den Alternativtext schreiben Sie im Bereich Medien.',
         ],
+        'references' => ['title' => 'Referenzgruppen', 'logos' => 'Logos', 'logos_hint' => 'Wählen oder laden Sie die Logos im Ordner Referenzen der Mediathek. Die Seite zeigt den Titel aus der Medienansicht; bei einer europäischen Marke das Land als „Marke — Land“ ergänzen (Hunter Douglas — Niederlande).'],
     ],
     'catalogs' => [
         'title' => 'Kataloge',

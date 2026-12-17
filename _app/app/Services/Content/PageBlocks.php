@@ -191,4 +191,39 @@ final class PageBlocks
 
         return null;
     }
+
+    /**
+     * The body cut at its headings, each heading with the blocks under it, for a page that draws its text as numbered cells (the
+     * References page, spec 098). Null when the body does not start with a heading or a part has nothing under its heading: such a
+     * text is drawn as it is written.
+     *
+     * @param  list<array<string, mixed>>  $blocks
+     * @return list<array{title: string, blocks: list<array<string, mixed>>}>|null
+     */
+    public static function headedParts(array $blocks): ?array
+    {
+        $titles = [];
+        $bodies = [];
+
+        foreach ($blocks as $block) {
+            if (($block['type'] ?? null) === 'heading' && is_string($block['text'] ?? null)) {
+                $titles[] = $block['text'];
+                $bodies[] = [];
+
+                continue;
+            }
+
+            if ($titles === []) {
+                return null;
+            }
+
+            $bodies[array_key_last($bodies)][] = $block;
+        }
+
+        if ($titles === [] || in_array([], $bodies, true)) {
+            return null;
+        }
+
+        return array_map(static fn (string $title, array $body): array => ['title' => $title, 'blocks' => $body], $titles, $bodies);
+    }
 }

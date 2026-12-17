@@ -402,7 +402,7 @@ final readonly class JsonLdBuilder
      * The catalogues hub (spec 085): a `CollectionPage` whose flat `ItemList` names every catalogue page in the order of the cards.
      *
      * @param  list<Crumb>  $breadcrumbs
-     * @param  list<Crumb>  $catalogues  the catalogue pages the hub lists, in order
+     * @param  list<array{name: string, url: string, image?: string}>  $catalogues  the catalogue pages the hub lists, in order, each with the picture of its tile
      * @param  list<Question>  $faq
      * @return array<string, mixed>
      */
@@ -669,6 +669,57 @@ final readonly class JsonLdBuilder
     }
 
     /**
+     * The References page (spec 098, ADR-0823): a `CollectionPage` whose main entities are its logo groups, each an `ItemList` of the
+     * organisations it names with their logo and, for a brand with a country, that country. The logos are the brands' own marks, so
+     * they are named as each organisation's `logo` and never as pictures the shop made (no creator, credit or rights holder).
+     *
+     * @param  list<Crumb>  $breadcrumbs
+     * @param  list<array{name: string, logos: list<array{image: ResponsiveImage, name: string, note: string|null, country_code: string|null}>}>  $groups
+     * @param  list<Question>  $faq
+     * @return array<string, mixed>
+     */
+    public function referencesPage(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $groups, array $faq = []): array
+    {
+        $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
+        $page['mainEntity'] = array_map(static fn (array $group, int $index): array => [
+            '@type' => 'ItemList', '@id' => $url.'#references-'.($index + 1), 'name' => $group['name'], 'numberOfItems' => count($group['logos']),
+            'itemListElement' => array_map(static fn (array $logo, int $position): array => ['@type' => 'ListItem', 'position' => $position + 1, 'item' => array_filter([
+                '@type' => 'Organization', 'name' => $logo['name'],
+                'logo' => ['@type' => 'ImageObject', 'url' => $logo['image']->url, 'width' => $logo['image']->width, 'height' => $logo['image']->height],
+                // Google reads the two-letter ISO code; a country the shop does not list keeps its written name.
+                'address' => $logo['note'] === null ? null : ['@type' => 'PostalAddress', 'addressCountry' => $logo['country_code'] ?? $logo['note']],
+            ], static fn (mixed $value): bool => $value !== null)], $group['logos'], array_keys($group['logos'])),
+        ], $groups, array_keys($groups));
+
+        return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
+    }
+
+    /**
+     * The dealership page (spec 098 §5): a `WebPage` whose main entity is the list of countries a dealer may apply from, each a
+     * `Country` with its ISO 3166-1 code, grouped as the page draws them.
+     *
+     * @param  list<Crumb>  $breadcrumbs
+     * @param  list<array{name: string, currency_code: string, countries: list<array{code: string, name: string}>}>  $regions
+     * @param  list<Question>  $faq
+     * @return array<string, mixed>
+     */
+    public function dealershipPage(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $networkName, array $regions, array $faq = []): array
+    {
+        $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
+        $countries = array_merge([], ...array_column($regions, 'countries'));
+
+        if ($countries !== []) {
+            $page['mainEntity'] = ['@type' => 'ItemList', '@id' => $url.'#dealer-countries', 'name' => $networkName, 'numberOfItems' => count($countries), 'itemListElement' => array_map(
+                static fn (array $country, int $position): array => ['@type' => 'ListItem', 'position' => $position + 1, 'item' => ['@type' => 'Country', 'name' => $country['name'], 'identifier' => $country['code']]],
+                $countries,
+                array_keys($countries),
+            )];
+        }
+
+        return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
+    }
+
+    /**
      * An information page (spec 087): a `WebPage`, or a `CollectionPage` with a flat `ItemList` when the page lists products or varieties, with its questions.
      *
      * @param  list<Crumb>  $breadcrumbs
@@ -829,7 +880,7 @@ final readonly class JsonLdBuilder
         foreach ($node as $key => $value) {
             $node[$key] = match (true) {
                 is_array($value) => $this->absolute($value),
-                in_array($key, ['url', '@id', 'item', 'contentUrl'], true) && is_string($value) && str_starts_with($value, '/') && ! str_starts_with($value, '//') => $origin.$value,
+                in_array($key, ['url', '@id', 'item', 'contentUrl', 'image'], true) && is_string($value) && str_starts_with($value, '/') && ! str_starts_with($value, '//') => $origin.$value,
                 default => $value,
             };
         }

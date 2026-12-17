@@ -1292,6 +1292,7 @@ return [
             'pictures' => 'Pictures',
             'pictures_hint' => 'Choose the pictures from the media library or upload them. The file name is the group name and a number. Write the alt text on the Media screen.',
         ],
+        'references' => ['title' => 'Reference Groups', 'logos' => 'Logos', 'logos_hint' => 'Pick or upload the logos in the References folder of the media library. The site shows the title from the media screen; for a European brand add the country as "Brand — Country" (Hunter Douglas — Netherlands).'],
     ],
     'catalogs' => [
         'title' => 'Catalogs',

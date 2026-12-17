@@ -37,6 +37,12 @@
         </section>
     @endif
 
+    @if (($lowerText ?? null) !== null)
+        <x-store.folded-article name="blog-guide" class="container-page section-space-bottom min-w-0" :title="__('store.blog.guide_title')" :minutes="$lowerText['minutes']" :anchors="$lowerText['anchors']" :levels="['h3']">
+            <x-store.prose class="category-guide">{{ new \Illuminate\Support\HtmlString($lowerText['html']) }}</x-store.prose>
+        </x-store.folded-article>
+    @endif
+
     @include('store.partials.blog-next-step', ['next' => $next])
 
     <x-slot:footer>

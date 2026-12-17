@@ -114,7 +114,7 @@
                             </p>
                             <ul role="list" id="footer-group-{{ $loop->index }}" class="flex flex-col" x-bind:class="open ? '' : 'max-lg:hidden'">
                                 @foreach ($column['links'] as $link)
-                                    <li><x-store.link :href="$link['url']" :target="($link['new_tab'] ?? false) ? '_blank' : null" :rel="($link['external'] ?? false) ? 'noopener' : null" class="footer-link footer-link-arrow hover:text-text-inverse focus-visible:text-text-inverse tap min-h-0 pointer-coarse:min-h-11 py-1.25 inline-flex max-w-full min-w-11 items-center type-caption wrap-anywhere">{{ $link['label'] }}</x-store.link></li>
+                                    <li><x-store.link :href="$link['url']" :target="($link['new_tab'] ?? false) ? '_blank' : null" :rel="($link['external'] ?? false) ? 'noopener' : null" class="footer-column-link">{{ $link['label'] }}</x-store.link></li>
                                 @endforeach
                             </ul>
                         </div>
@@ -125,7 +125,7 @@
                             <address class="not-italic">
                                 <ul role="list" class="flex flex-col">
                                     @foreach ($contactChannels as $channel)
-                                        <li><x-store.link :href="$channel['url']" :mark="false" class="footer-link group hover:text-text-inverse focus-visible:text-text-inverse tap min-h-0 pointer-coarse:min-h-11 py-1.25 flex max-w-full items-start gap-3" data-footer-channel="{{ $channel['key'] }}">
+                                        <li><x-store.link :href="$channel['url']" :mark="false" class="footer-contact-link group" data-footer-channel="{{ $channel['key'] }}">
                                             @if ($channel['key'] === 'whatsapp')
                                                 <x-store.social-icon network="whatsapp" size="size-4" class="mt-0.5 shrink-0" />
                                             @else
@@ -178,7 +178,7 @@
                     </p>
                     <ul role="list" class="flex min-w-0 flex-wrap gap-x-6">
                         @foreach ($regionStrip['links'] as $link)
-                            <li><x-store.link :href="$link['url']" class="footer-link footer-link-arrow hover:text-text-inverse focus-visible:text-text-inverse tap min-h-0 pointer-coarse:min-h-11 py-1.25 inline-flex max-w-full items-center type-caption wrap-anywhere">{{ $link['label'] }}</x-store.link></li>
+                            <li><x-store.link :href="$link['url']" class="footer-text-link">{{ $link['label'] }}</x-store.link></li>
                         @endforeach
                     </ul>
                 </div>

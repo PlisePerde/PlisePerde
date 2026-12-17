@@ -10,22 +10,391 @@
             "meta_description": "Özel ölçü plise, honeycomb ve düet perde uygulamalarından örnek görseller; farklı mekânlarda kumaş ve mekanizma seçimleri.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Uygulama Örnekleri"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Galeride, müşterilerimizin ölçülerine göre üretilmiş uygulamalardan örnekler yer alır. Kumaş deseni, katlanma aralığı ve mekanizma seçimi her görselde farklı olabilir.</p>"
+                    "text": "<p>Bir katalog tanımı kuru kalır; gerçek bir odada çekilmiş kare çok daha fazlasını anlatır. Gün ışığının dokudan nasıl süzüldüğü orada izlenir. Pilelerin toplandığında kapladığı yer de, alt profilin çerçeveyle hizası da öyle. Bu bölümdeki kareler, atölyede ölçüye göre kesilmiş ürünleri kendi çevrelerinde sergiler. Aşağıdaki rehber, bir kareye bakarken hangi ayrıntının önem taşıdığını sıralar. Ardından her ipucunu sitedeki somut bir tercihe bağlar. İlham edinmek işin yalnız başlangıcıdır. <strong>Beğenilen görünüm, uygun doku ve doğru montaj şekliyle yeniden kurulabilir</strong>; aradaki mesafe birkaç bilinçli karardan ibarettir.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Benzer Bir Görünüm İçin"
+                    "text": "Bu Galeride Hangi Gruplar Var?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Beğendiğiniz uygulamaya benzer bir görünüm istiyorsanız ilgili ürün sayfasındaki kumaş, renk ve mekanizma seçeneklerini inceleyebilir, numune isteyebilirsiniz. Renk tonları ekran ayarınıza göre küçük farklılıklar gösterebilir.</p>"
+                    "text": "<p>Üç aile yan yana durur. İlki tek katlı klasik tiptir; zikzak kıvrımlar düz bir yüzey gibi iner. İkinci grup bal peteği yapısındadır. Dokunun içinde altıgen odacıklar bulunur, yandan bakınca arı kovanını andıran bir kesit fark edilir. Üçüncü aile hücreli yapıyı tül hafifliğiyle birleştirir. Gruplar farklı başlıklara bölündüğü için kıyas kolaylaşır. Aynı gri tonun tek katta, odacıklı yapıda ya da tülde nasıl değiştiği birkaç saniyede anlaşılır. Seçimi zorlaştıran şey çoğu zaman tondan çok yapı farkıdır. Ürünlerin tamamı <a href=\"/duz-plise-perde/\">düz plise perde</a>, <a href=\"/honeycomb-plise-perde/\">petekli plise perde</a> ile <a href=\"/duet-plise-perde/\">düet plise perde</a> kategorilerinde listelenir.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Galerideki üç grup bir bakışta",
+                    "columns": [
+                        "Grup",
+                        "Karelerde öne çıkan ayrıntı",
+                        "Sitedeki karşılığı"
+                    ],
+                    "rows": [
+                        [
+                            "Tek katlı plise",
+                            "Zikzak kıvrım, ince alt profil, iki renkli düzenler",
+                            "Düz, tül, blackout ve gece gündüz kategorileri"
+                        ],
+                        [
+                            "Petekli plise",
+                            "Yandan görülen altıgen odacık, dolgun kenar",
+                            "Petekli Plise Perde kategorisi"
+                        ],
+                        [
+                            "Düet plise",
+                            "Petek kesiti ile ışığı süzen tül dokunun birleşimi",
+                            "Düet Plise Perde kategorisi"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Tek Kat, Petek ya da Düet: Kesitten Tanımak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Yan kesit, aileleri ayırmanın en sağlam yoludur. Tek katlı tip ince bir akordeon çizgisi çizer. Petekli olanda iki yüz arasında kapalı hücreler oluşur. Yakın planlarda bu odacıklar alt çıtanın hemen üstünde net biçimde okunur. Düette aynı hücre düzeni vardır, fakat yüzey tül gibi güneşi süzer. Uzaktan bakınca ikisini karıştırmak kolaydır. Yaklaşınca fark belirginleşir: tül yüzlü olan, arkasındaki manzarayı silik bir siluet olarak bırakır. Hangisinin hangi ihtiyaca uyduğunu <a href=\"/plise-perde-vs-honeycomb-perde/\">plise ve honeycomb karşılaştırması</a> ayrıntılı biçimde ortaya koyar. Aynı soru için <a href=\"/plise-perde-vs-duet-perde/\">plise ve düet karşılaştırması</a> da tablolarla yol gösterir.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Kesitten aileyi tanıma",
+                    "columns": [
+                        "Bakılan nokta",
+                        "Tek katlı",
+                        "Petekli",
+                        "Düet"
+                    ],
+                    "rows": [
+                        [
+                            "Yandan görünüm",
+                            "İnce zikzak çizgi",
+                            "Altıgen odacık",
+                            "Altıgen odacık"
+                        ],
+                        [
+                            "Işığa karşı",
+                            "Kumaş sınıfına göre değişir",
+                            "Yumuşak, dolgun gölge",
+                            "Manzara siluet olarak seçilir"
+                        ],
+                        [
+                            "Toplandığında",
+                            "İnce bir paket",
+                            "Daha kalın bir paket",
+                            "Daha kalın bir paket"
+                        ],
+                        [
+                            "Cam önünde hava katmanı",
+                            "Yok",
+                            "Var",
+                            "Var"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Toplanmış Hâlin İzi"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Perde en yukarı kalktığında pencerenin tepesinde ne birikir? Tek katlı tipte iki taşıyıcı birbirine yaslanır, aralarında ince bir şerit görülür. Bal peteği dokulu ailelerde bu şerit kalınlaşır. Sebebi basittir: içteki hava cepleri sıkışsa da hacmini korur. Galerideki tepe yakın planları bu farkı açıkça belgeler. Dar bir pencerede dolgun paket manzaranın üst kısmını kapatabilir. Yüksek bir salonda ise aynı hacim göze çarpmaz. Seçimden önce camın üst kenarından tavana kalan mesafe ölçülmelidir. Cam çıtasının içine oturacak bir perdede bu payın yetip yetmediği önceden düşünülür. Böylece teslim sonrası sürpriz yaşanmaz; yukarıdaki perde manzarayı kesmez.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "İki Renkli Kareler Neyi Anlatır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Üstte koyu gri, altta beyaz. Bazı karelerde aynı pencerede iki doku buluşur. Bu düzen bir süsleme tercihi sayılmaz; iki örtüyü tek mekanizmada birleştiren gece gündüz modelin izidir. Katmanlar ayrı raylarda bağımsız hareket eder. Gündüz aydınlığı süzen bölüm iner, akşamsa kapatan bölüm devreye girer. Siyah çerçeveli bir camda üstte siyah, altta beyaz tercih edilen uygulama dikkat çeker. Orada kumaş, kasanın çizgisini bilerek tekrarlar. Antrasit ile zıt bir tonun buluştuğu cam bölme de benzer bir kontrastı ofis ortamına taşır. Eşleşmeler ve çalışma biçimi <a href=\"/gece-gunduz-plise-perde/\">gece gündüz plise perde</a> kategorisinde sıra sıra tanıtılır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bir Fotoğrafı Okumak: Beş Ayrıntı"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Göz önce renge gider. Oysa asıl bilgi kenarlarda saklıdır. Üst profil, perdenin kanada mı yoksa duvara mı tutturulduğunu ele verir. Alt çıtadaki tutamak, ipsiz çalışmanın işaretidir. Kıvrımlardaki küçük delikler iç ipin geçtiği noktalardır ve eşit aralıklarla dizilir. Pile derinliği de bir ipucudur; dolgun gövdeli çeşitlerde katlar daha kalındır. Arka plandaki parlaklık ise geçirgenlik konusunda fikir verir. Güneşe dönük çekilmiş bir karede ton açılır, gölgede çekilen aynı parça koyulaşır. <em>Bu beş noktayı sırayla taramak</em>, bir görüntüyü ürün özelliklerine çevirmenin en kestirme yoludur.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Üst profil: doğrama kanadına mı, kasaya mı, tavana mı bağlı?",
+                        "Alt profil ve tutamak: perde elle mi yönetiliyor, ip sarkıyor mu?",
+                        "Kumaş kesiti: tek kat zikzak mı, altıgen petek mi?",
+                        "Işık yönü: kare güneşe karşı mı, gölgede mi çekilmiş?",
+                        "Doğrama rengi: profil tonu çerçeveyle uyumlu mu, bilinçli bir kontrast mı?"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Işığa Karşı Kareler: Geçirgenlik Sınıfını Tahmin Etmek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Delik desenli ak bir örnek güneşe tutulunca dantel gibi parlar. Kanattaki antrasit kumaş ise koyu olmasına rağmen ışık geçirir. Bu iki görüntü, rengin karartmayla doğrudan bir bağı bulunmadığını hatırlatır. Geçirgenliği tayin eden şey malzemenin sınıfıdır. Tül sınıfı süzer ve odayı aydınlık tutar. Düz sınıf yumuşatır, arkadaki silueti zayıflatır. Karartma sınıfı ise kaplama ya da katmanla gelen güneşin büyük kısmını keser. Bir fotoğraf bu konuda ipucu sunar, ölçüm sunmaz. Sınıfların farkını <a href=\"/plise-perde-kumasi-nasil-secilir/\">plise perde kumaşı nasıl seçilir</a> yazısı netleştirir. Tam karanlık istenen yatak odaları için <a href=\"/blackout-plise-perde/\">blackout plise perde</a> seçenekleri uygundur.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Tül sınıfı: gündüz manzara siluet olarak seçilir, oda aydınlık kalır.",
+                        "Düz sınıf: ışık yumuşar, gündüz dışarıdan içerisi seçilmez.",
+                        "Karartma sınıfı: ışığın büyük kısmı tutulur, kenarlardan sızma olabilir.",
+                        "Petek yapısı: sınıf ne olursa olsun cam önünde ek bir hava katmanı kurar."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Yakın Planlar: Profil, Tutamak ve İp Delikleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Petrol yeşili bir örneğin alt çıtasına yaklaşan objektif, sıradan bir katalog fotoğrafının ötesine geçer. İp delikleri kıvrımların ortasında eşit aralıklarla sıralanır. İç ip bu noktalardan geçerek dokuyu üst ile alt çıta boyunca gergin tutar. Dışarı sarkan bir kordon yoktur; perde, tutamaktan kavranarak istenen yüksekliğe getirilir. Mavi renkli bir modelde tutamağın parmak altındaki duruşu açıkça seçilir. Küçük çocuklu evlerde bu ayrıntı hayati önemdedir, çünkü sarkan ip boğulma riski taşır. Parçaların işlevini <a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">mekanizma yazısı</a> sırasıyla ele alır. İpsiz çalışmanın güvenlik boyutu ise <a href=\"/cocuk-guvenligi/\">çocuk güvenliği</a> sayfasında işlenir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Günlük Kullanım: Tutamağa Uzanmak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kulpundan tutulup indirilen yeşil bir perde, galerinin en sade ama en öğretici sahnelerinden biridir. Sıradan bir günde perde defalarca yer değiştirir. Alt çıtaya göz hizasında erişilebiliyorsa iş zahmetsizdir. Yüksek bir camda tablo değişir; kulp parmak ucunun ötesine geçebilir. Böyle yerlerde iki çare vardır. İlki perdeyi yukarıdan aşağı inen serbest konuma almaktır. İkincisi elle uzanma gereğini tümden ortadan kaldıran <a href=\"/motorlu-plise-perde/\">motorlu plise perde</a> seçeneğidir. Alttan, üstten ya da ara seviyede açmanın işleyişini <a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">orta ve alt rayın görevini açıklayan yazı</a> çözer. Tavana uzanan pencerelerde bu seçim, siparişin en başında belli olmalıdır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Sistem Tipi: Karenin Gizlediği Bilgi"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bir çekim tek bir anı yakalar; hareketin nasıl gerçekleştiğini göstermez. Yarı aralık gri bir örneğin önündeki yeşil yaprak, perdenin hem üstten hem alttan açılabildiğini düşündürebilir. Bunu kesinleştirmek için sistem tipine bakmak gerekir. Yatay tip standart pencerelere uyar. Dikey tip geniş cam yüzeyleri ve sürme kapıları yandan örter. Üçgen, yuvarlak ve oval sistemler özel biçimli camlar için üretilir. Çift cam arasına gizlenen türler de vardır; ısıcamın içinde durdukları için toz tutmazlar. Bütün tipler <a href=\"/plise-perde-sistemleri/\">plise perde sistemleri</a> başlığında sıralanır. Her birinin kendi anlatımı çizimler ile teknik notlar içerir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Karelerdeki Mekânlar ve Teknik Karşılıkları"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Karavan, cam balkon, cam tavanlı ofis, eğik duvarlı çatı odası. Bu çeşitlilik tesadüf değildir, zira plise sistemi zor pencerelerde öne çıkar. Karavan camı dardır, köşesi yuvarlaktır; hazır bir ürün kenarlarda boşluk açar. Cam balkonda kanatlar kayar, katlanır; bu yüzden bağlantı yöntemi farklılaşır. Tavandaki camda sarkmayı önlemek için gergili bir düzen tercih edilir. Eğimli bir pencerede ise mekanizma, açıyı izleyerek taşır. Her durumun teknik arka planı <a href=\"/plise-perde-kullanim-alanlari/\">kullanım alanları</a> rehberinde tek tek işlenir. <a href=\"/karavan-plise-perde/\">Karavan plise perde</a> ve <a href=\"/cam-balkon-icin-plise-perde/\">cam balkon için plise perde</a> bunların ilk ikisidir. <a href=\"/tavan-plise-perde/\">Tavan plise perde</a> ile <a href=\"/egimli-pencere-plise-perde/\">eğimli pencere plise perde</a> yazıları da öteki iki durumu tamamlar.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Karelerdeki mekânlar ve teknik karşılıkları",
+                    "columns": [
+                        "Karedeki yer",
+                        "Öne çıkan teknik konu",
+                        "İlgili sayfa"
+                    ],
+                    "rows": [
+                        [
+                            "Karavan penceresi",
+                            "Küçük, köşesi yuvarlak cama göre kesim",
+                            "Karavan Plise Perde"
+                        ],
+                        [
+                            "Cam balkon kanadı",
+                            "Kayan kanada uygun bağlantı, kancalı montaj",
+                            "Cam Balkon İçin Plise Perde"
+                        ],
+                        [
+                            "Cam tavanlı ofis",
+                            "Yatay camda gergili taşıma",
+                            "Tavan Plise Perde"
+                        ],
+                        [
+                            "Eğik duvardaki pencere",
+                            "Açıyı izleyen sistem",
+                            "Eğimli Pencere Plise Perde"
+                        ],
+                        [
+                            "Mutfak ve banyo",
+                            "Buhar, yağ, kolay temizlik",
+                            "Mutfak, Banyo ve WC sayfaları"
+                        ],
+                        [
+                            "Sürme cam kapı",
+                            "Geniş açıklık, parçalara bölme",
+                            "Dikey Plise Perde"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Geniş Bir Kapıyı Panellere Bölmek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Geniş bir kapı boyunca dizilen üç panel, girişin bütün enini kesintisiz örter. Tek gövde yerine bölmek burada bilinçli bir tasarım hamlesidir. Her panel kendi kanadına tutturulur; böylece kapının yalnız geçilen kısmı açılır. Servis gerektiğinde de kolaylık sağlar, arızalanan bölme tek başına sökülür. Birleşim yerleri, ölçüler titizlikle alınırsa göze batmaz. Burada eşitlik şarttır. Eşit olmayan enler pile hizasını bozar. Benzer bir düzen düşünülüyorsa önce kapının kaç bölmeden oluştuğu sayılır. Sürme kapılarda ise yana toplanan <a href=\"/dikey-plise-perde/\">dikey plise perde</a> çoğu durumda daha akıcı bir geçiş sunar.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Islak Hacim ve Mutfak Kareleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Yarıya inmiş bej bir düet, banyoda gün ışığını içeri alırken dışarıdan bakışı keser. Mahremiyet için tamamen kapalı bir yüz gerekmez; bu kare bunun canlı kanıtıdır. Islak hacimde asıl mesele nemdir. Buhardan sonra çabuk kuruyan bir doku ile pas tutmayan alüminyum beklenir. Mutfaktaki kum rengi bal peteği modeli başka bir soruyu yanıtlar. Ocak tarafında yağ buharı birikir, temizlik sıklığı da artar. Alt bölümü kapalı, üstü açık bir konum tezgâhı aydınlık bırakır. Sokaktan içeriyi görmek ise zorlaşır. Banyo için <a href=\"/banyo-ve-wc-plise-perde/\">banyo ve WC plise perde</a> notlarına bakılabilir. Mutfağa özgü öneriler <a href=\"/mutfak-plise-perde/\">mutfak plise perde</a> sayfasında yer alır. Bakım yöntemleri için <a href=\"/plise-perde-temizligi-nasil-yapilir/\">temizlik yazısı</a> açılabilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Ofis ve Çalışma Alanı Kareleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cam çatılı bir yönetim katı, bahçeye bakan bir müdür makamı, camla ayrılmış bir masa grubu. Ticari mekânlarda öncelik başkadır; estetikten önce monitör konforu gelir. Ekrana vuran parlama gözü yorar. Güneşi kesmeden hafifleten bir malzeme bu yüzden pek çok masada yeterlidir. Sunum yapılan salonlarda ise tam bir karanlık ihtiyacı doğar. Aynı cephede birden çok pencere varsa tek tip bir dış yüz de önem kazanır. Sokaktan bakan biri binanın disiplinini bu tekdüzelikten okur. Bu tür mekânlara özgü öneriler <a href=\"/ofis-plise-perde/\">ofis plise perde</a> başlığında bir araya toplanır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Kafesli ve Taş Pencereler"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Krem tonlu, tül yüzlü bir perde, kafesli camların ardında sakin bir fon oluşturur. Bu karenin öğrettiği şey basittir: plise, kafesin ardındaki cama oturur ve pencerenin süslemesini örtmez. Çubuklar, kemerler, taş söveler olduğu gibi korunur. Taş söveli pencereden gelen diğer örnek de aynı ilkeyi teyit eder. Kalın duvarlı eski yapılarda iç pervaz derindir; perde o boşluğa gömülür. Bu tür binalarda ölçüm daha fazla özen ister, çünkü eski kasalar sık sık tam gönyede değildir. Alt, orta ve üst hizadan alınan değerlerin sapması üretimden önce not edilmelidir. Milimetrik bir kayma, pervazın dibinde ince bir sızıntı doğurabilir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Renk Ekranda Neden Farklı Durur?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Aynı kumaş iki telefonda iki farklı ton gibi algılanabilir. İlk neden kameranın beyaz dengesidir; sıcak bir lamba altında gri hafifçe sarıya kayar. İkincisi ekran ayarıdır. Parlaklığı yüksek bir panel açık renkleri soldurur, koyuları derinleştirir. Üçüncü etken çekim açısıdır. Arkadan güneş alırken yakalanan bir an, içinden geçen ışık nedeniyle olduğundan soluk çıkar. Galeri bu sebeple bir fikir kaynağıdır, renk kartı yerine geçmez. <u>Kesin renk kararı için numune</u> en güvenilir referanstır. İnceleme camın önünde, günün farklı saatlerinde yapılmalıdır. Ücretsiz <a href=\"/numune/\">kumaş numunesi</a> talebi tek formdan iletilir. Tonların hepsi <a href=\"/plise-perde-renkleri/\">plise perde renkleri</a> listesine bakılabilir.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Ekran ile gerçek arasındaki farkın kaynakları",
+                    "columns": [
+                        "Etken",
+                        "Görüntüye etkisi",
+                        "Pratik önlem"
+                    ],
+                    "rows": [
+                        [
+                            "Kameranın beyaz dengesi",
+                            "Gri ve bej tonlar ısınır ya da soğur",
+                            "Numuneyi gün ışığında incelemek"
+                        ],
+                        [
+                            "Ekran parlaklığı",
+                            "Açık tonlar solar, koyular derinleşir",
+                            "Birden fazla cihazda bakmak"
+                        ],
+                        [
+                            "Işığa karşı çekim",
+                            "Kumaş olduğundan açık görünür",
+                            "Hem gölgede hem güneşte değerlendirmek"
+                        ],
+                        [
+                            "Doğrama ve duvar rengi",
+                            "Yakın renkler kumaşı farklı gösterir",
+                            "Numuneyi doğramanın önüne tutmak"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Stüdyo Karesi ile Ev Karesi Arasındaki Fark"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Stüdyoda kurulmuş bir pencere ile oturma odasındaki sıradan bir cam aynı şeyi söylemez. Stüdyodaki lambalar sabittir; gölgeler silikleşir, renkler nötr kalır. Teşhir alanındaki gri örneğin yanındaki kırmızı kartela da bu amaçla oradadır: tonu kıyaslanabilir kılar. Ev ortamında yakalanan kareler ise mobilyanın yansımasını, duvar boyasının sıcaklığını, dış cephenin gölgesini içerir. İkisi birlikte okunduğunda daha dengeli bir fikir oluşur. Katalog karesi rengin özünü, ev karesi gündelik etkisini anlatır. Tereddüt anında ikinci türe ağırlık vermek mantıklıdır, çünkü yaşam alanı stüdyo kadar sade değildir.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Doğrama Rengiyle Uyum"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Siyah çerçeve, ahşap kanat, açık renk PVC. Profil tonu çoğu karede doğramanın devamı gibi seçilmiştir. Bu tercih dokuyu öne çıkarır, metal aksamı neredeyse kaybettirir. Ters yaklaşım da mümkündür. Koyu bir kasa üzerinde soluk tonlu profil seçmek, perdeyi bilinçli bir çizgi hâline getirir. Ahşap pencere önündeki bej örnek yumuşak bir geçişin nasıl kurulduğunu sergiler. Pileli gövde, ahşabın sıcak tonunu taklit etmeden onu tamamlar. Aksam rengi, sipariş sırasında ayrı bir seçenek olarak sunulur. Hangi tonun hangi ürünle eşleşebileceği <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> listesinde, her ürünün kendi kartında incelenebilir. Doğrama tonuna yakın bir çıta, küçük odalarda sakin bir bütünlük yaratır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Beğenilen Görünümü Başka Bir Pencereye Taşımak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Altı adım yeter. Önce beğenilen kare not edilir, sonra ait olduğu kategori bulunur. Ton, numune üzerinden doğrulanır. Ölçü camın gerçek durumuna göre alınır; kasa içi ile kasa dışı arasındaki fark burada netleşir. Montaj şekli doğramanın izin verdiği yönteme göre belirlenir. Pencerede vidalı, yapıştırma ya da braketli bağlantı kullanılır; kancalı çözüm yalnız cam balkona aittir. Son adımda en ve boy girilir, tutar anında hesaplanır. Tereddüt varsa <a href=\"/olcu-rehberi/\">ölçü rehberi</a> ile <a href=\"/olcu-alma-destegi/\">ölçü alma desteği</a> devreye girer. Her bağlantının takma sırası <a href=\"/montaj-rehberi/\">montaj rehberinde</a> yazılıdır. Fiyat ise <a href=\"/plise-perde-fiyat-hesaplama/\">fiyat hesaplama</a> ekranında saniyeler içinde netleşir.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Beğenilen karedeki grup, renk ve profil tonunu not etmek.",
+                        "Kareye karşılık gelen kategoriyi ve ürünü bulmak.",
+                        "Rengi ücretsiz kumaş numunesiyle pencerede doğrulamak.",
+                        "En ve boyu metal şerit metreyle birkaç noktadan ölçmek.",
+                        "Doğramaya uygun montaj şeklini belirlemek.",
+                        "Ölçüyü girip fiyatı görmek ve siparişi tamamlamak."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Fotoğraftan Karar Verirken Sık Yapılan Hatalar"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>En yaygın yanılgı, tonu ekrandan belirlemektir. İkinci sırada pencere tipinin gözden kaçması gelir. Sürme kapıdaki bir uygulama, standart bir kanada birebir uymaz. Üçüncü hata, petekli ile düeti aynı ürün sanmaktır; biri ışığı yumuşatır, öteki tül gibi süzer. Bir başka sorun ölçüyü karedeki orana bakarak tahmin etmektir. Her pencere kendi ölçüsünü ister. Milimetrelik bir sapma bile dokunun kasaya sürtmesine yol açabilir. Son olarak tutturma biçimi atlanır. Delinmesine izin verilmeyen bir kasada vidalı sistem seçmek, teslimattan sonra can sıkıcı bir sürpriz yaratır. Aşağıdaki tablo <strong>her hataya karşılık gelen çözümü</strong> bir arada verir.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Sık yapılan hatalar ve çözümleri",
+                    "columns": [
+                        "Hata",
+                        "Neden olur?",
+                        "Çözüm"
+                    ],
+                    "rows": [
+                        [
+                            "Rengi ekrandan seçmek",
+                            "Kamera ve ekran tonu değiştirir",
+                            "Kumaş numunesi istemek"
+                        ],
+                        [
+                            "Pencere tipini atlamak",
+                            "Sürme kapı ile kanat farklı sistem ister",
+                            "Sistem sayfalarını incelemek"
+                        ],
+                        [
+                            "Petekli ile düeti karıştırmak",
+                            "Uzaktan ikisi de dolgun görünür",
+                            "Yakın plan kesite bakmak"
+                        ],
+                        [
+                            "Ölçüyü tahmin etmek",
+                            "Fotoğraf ölçek vermez",
+                            "Ölçü rehberine göre ölçmek"
+                        ],
+                        [
+                            "Montaj şeklini sonraya bırakmak",
+                            "Doğrama her yöntemi kabul etmez",
+                            "Delik izni ve yüzeyi önceden kontrol etmek"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Yorumla Gelen Fotoğraflar"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Teslimattan sonra yazılan her değerlendirme, bir sonraki ziyaretçi için somut bir referans olur. Yorum formuna resim ekleyen müşteri, bunların mağaza galerisinde de yayımlanmasına ayrıca izin verebilir. Bu onay isteğe bağlıdır. Onay verilmezse görsel galeriye taşınmaz. Kendi odasını gösteren bir resim, stüdyo çekiminden daha samimi bir izlenim bırakır. Odanın gerçek havası, eşyaların dokusu, gündelik hayatın izleri o anda saklı kalır. Paylaşılan deneyimler <a href=\"/plise-perde-kullanici-yorumlari/\">kullanıcı yorumları</a> altında bir araya gelir. Kurumsal projelerdeki uygulamalar için <a href=\"/referanslarimiz/\">referanslar</a> incelenebilir. Toplu ihtiyaçlarda ise <a href=\"/plise-perde-projesi/\">plise perde projesi</a> hizmeti ayrı bir yol sunar.</p>"
                 }
             ]
         },
@@ -37,22 +406,391 @@
             "meta_description": "Example photos of custom-size pleated, honeycomb and duette blind installations, with fabric and mechanism choices in different spaces.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Installation Examples"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>The gallery shows examples of installations made to our customers’ measurements. The fabric pattern, fold range and mechanism may differ from one photo to the next.</p>"
+                    "text": "<p>A catalog description stays dry; a picture of a real room says far more. There you can watch daylight filter through the fabric. You also see how much space the pleats take up when raised. The way the bottom rail lines up with the frame shows too. These photos show made-to-measure blinds, cut in the workshop, in their real settings. The guide below lists which details matter when you study a shot. It then ties each clue to a concrete choice on the site. Inspiration is only the starting point. Once you find a look you like, <strong>the right fabric and mounting type can recreate it</strong>. Only a few informed decisions separate the two.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "For a Similar Look"
+                    "text": "Which Groups Are in This Gallery?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>If you like the look of an installation, you can browse the fabric, colour and mechanism options on the relevant product page and request a sample. Colour tones may differ slightly depending on your screen settings.</p>"
+                    "text": "<p>Three families sit side by side. The first is the traditional single-layer version; its zigzag folds drop like a flat surface. The second group has a honeycomb structure. Hexagonal cells run inside the fabric, and from the side the profile resembles a beehive. The third family pairs the cellular build with the airiness of sheer. Because each group has its own heading, comparing them is easy. In seconds, you see how one gray changes across a single layer, cells, or sheer. What makes the choice hard is usually structure rather than tone. All products sit in three categories: <a href=\"/en/plain-pleated-blinds/\">plain pleated blinds</a>, <a href=\"/en/honeycomb-pleated-blinds/\">honeycomb pleated blinds</a>, and <a href=\"/en/duette-pleated-blinds/\">duette pleated blinds</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "The three gallery groups at a glance",
+                    "columns": [
+                        "Group",
+                        "Detail that stands out",
+                        "Where it is on the site"
+                    ],
+                    "rows": [
+                        [
+                            "Single-layer pleated",
+                            "Zigzag folds, slim bottom rail, two-tone layouts",
+                            "Plain, sheer, blackout, and day and night categories"
+                        ],
+                        [
+                            "Honeycomb pleated",
+                            "Hexagonal cells seen from the side, a fuller edge",
+                            "Honeycomb Pleated Blinds category"
+                        ],
+                        [
+                            "Duette pleated",
+                            "A honeycomb profile combined with a light-filtering sheer face",
+                            "Duette Pleated Blinds category"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Single Layer, Honeycomb, or Duette: Reading the Cross-Section"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A side view is the surest way to tell the families apart. The single-layer version draws a thin accordion line. In honeycomb fabric, closed cells form between two faces. In close-ups, these cells show clearly just above the bottom rail. The duette has the same cell layout, but its face filters sun like a sheer. From a distance, the two are easy to confuse. Up close, the difference is plain: the sheer-faced one leaves the view as a faint silhouette. The <a href=\"/en/pleated-blind-vs-honeycomb-blind/\">pleated vs. honeycomb comparison</a> explains in detail which suits which need. For the same question, the <a href=\"/en/pleated-blind-vs-duette-blind/\">pleated vs. duette comparison</a> also guides you with tables.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Identifying the family by its cross-section",
+                    "columns": [
+                        "What to check",
+                        "Single layer",
+                        "Honeycomb",
+                        "Duette"
+                    ],
+                    "rows": [
+                        [
+                            "Side view",
+                            "Thin zigzag line",
+                            "Hexagonal cell",
+                            "Hexagonal cell"
+                        ],
+                        [
+                            "Against the light",
+                            "Depends on the fabric class",
+                            "Soft, full shadow",
+                            "View visible as a silhouette"
+                        ],
+                        [
+                            "When raised",
+                            "A slim stack",
+                            "A thicker stack",
+                            "A thicker stack"
+                        ],
+                        [
+                            "Air layer at the glass",
+                            "No",
+                            "Yes",
+                            "Yes"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "What the Raised Blind Leaves Behind"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>What gathers at the window's top when the blind is raised? In the single-layer type, the two rails rest against each other with a thin strip between. In the honeycomb families, that strip gets thicker. The reason: the air pockets inside keep their volume even when compressed. Close-ups of the head rail show this clearly. In a narrow window, a full stack can cover the top of the view. In a tall living room, the same bulk goes unnoticed. Before choosing, measure from the top edge of the glass to the ceiling. For a blind set inside the glazing bead, check early whether this allowance suffices. That avoids surprises after delivery; the raised blind won't cut into the view.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "What Do Two-Tone Photos Tell You?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dark gray on top, white below. In some photos, two fabrics meet in the same window. This layout is not decoration. It marks the day and night model, which joins two covers in one mechanism. The layers move independently on separate rails. By day the light-filtering section comes down; in the evening the closing section takes over. One example stands out on a black-framed window: black on top, white below. There, the fabric deliberately echoes the line of the frame. A glass partition pairing anthracite with an opposite tone brings similar contrast to an office. The <a href=\"/en/day-and-night-pleated-blinds/\">day and night pleated blinds</a> category presents each pairing and how it works.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Reading a Photo: Five Details"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The eye goes to color first. Yet the real information hides at the edges. The top rail reveals whether the blind is fixed to the sash or to the wall. A handle on the lower rail signals cordless operation. Small, evenly spaced holes in the folds mark where the inner cord passes. Pleat depth is another clue; fuller-bodied versions have thicker folds. Brightness in the background hints at how translucent the fabric is. Shot toward the sun, a tone looks lighter; the same piece in shade looks darker. <em>Scanning these five points in order</em> is the fastest route from an image to product features.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Top rail: is it fixed to the sash, the frame, or the ceiling?",
+                        "Bottom rail and handle: is the blind moved by hand, or does a cord hang down?",
+                        "Fabric cross-section: single-layer zigzag or hexagonal honeycomb?",
+                        "Light direction: was the photo taken against the sun or in shade?",
+                        "Frame color: does the rail tone match the frame, or is the contrast deliberate?"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Backlit Photos: Estimating Light Transmission"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Held to the sun, a white perforated sample glows like lace. The anthracite fabric on a sash still lets light through, despite its dark color. Both images show that color has no direct link to blackout. What sets light transmission is the class of the material. The sheer class filters and keeps a room bright. The plain class softens light and weakens the silhouette behind it. The blackout class blocks most of the sun with a coating or an extra layer. An image offers a clue here, not a measurement. The guide on <a href=\"/en/how-to-choose-pleated-blind-fabric/\">how to choose pleated blind fabric</a> sets out the classes clearly. For bedrooms that need full darkness, <a href=\"/en/blackout-pleated-blinds/\">blackout pleated blinds</a> are the right fit.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Sheer class: by day the view shows as a silhouette, and the room stays bright.",
+                        "Plain class: light softens, and by day nobody outside can see in.",
+                        "Blackout class: most light is held back, though some may leak at the edges.",
+                        "Honeycomb structure: whatever the class, it adds an air layer in front of the glass."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Close-Ups: Rail, Handle, and Cord Holes"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A lens closing in on a deep teal sample's lower rail goes beyond a catalog shot. Cord holes line up at even intervals in the middle of the folds. Through these points, the inner cord keeps the fabric taut between top and bottom rails. No cord hangs outside; you grip the handle and set the blind at any height. On a blue model, you can clearly see how the handle sits under the fingers. With small children at home, this detail is vital; a hanging cord poses a strangulation risk. The <a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">mechanism article</a> covers what each part does, step by step. The safety side of cordless operation is handled on the <a href=\"/en/child-safety/\">child safety</a> page.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Everyday Use: Reaching for the Handle"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A green blind pulled down by its handle is among the gallery's simplest, most instructive scenes. On an ordinary day, a blind changes position many times. If the lower rail sits at eye level, the job is effortless. A tall window changes the picture; the handle may sit beyond your fingertips. There are two remedies for such spots. The first is setting the blind to a free-hanging, top-down position. The second is a <a href=\"/en/motorised-pleated-blind/\">motorized pleated blind</a>, which removes the need to reach at all. The <a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">article on the middle and bottom rails</a> explains bottom-up, top-down and midway opening. For windows that reach the ceiling, settle this choice at the very start of the order.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "System Type: What a Photo Hides"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A still captures one moment; it doesn't show how the movement happens. A half-open gray sample behind a green leaf may suggest top-and-bottom opening. To confirm, you need to check the system type. Horizontal systems fit standard windows. Vertical ones cover wide glass and sliding doors from the side. Triangle, round, and oval systems are made for specially shaped glass. Some models hide between the panes of double glazing. Sealed inside the unit, they stay free of dust. All of them are listed under <a href=\"/en/systems/\">pleated blind systems</a>. Each has its own write-up with drawings and technical notes.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "The Spaces in the Photos and Their Technical Side"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A caravan, a glass balcony, a glass-roofed office, an attic with sloped walls. This variety is no accident, since the pleated system shines in difficult windows. A caravan window is narrow with rounded corners; an off-the-shelf product leaves gaps at the edges. On a glass balcony the panels slide and fold, so the fixing method differs. For roof glass, a tensioned layout prevents sagging. On a sloped window, the mechanism follows the angle as it carries the fabric. The <a href=\"/en/use-cases/\">use cases</a> guide covers the technical background of each situation. <a href=\"/en/pleated-blind-for-caravan/\">Pleated blind for caravan</a> and <a href=\"/en/pleated-blind-for-glass-balcony/\">pleated blind for glass balcony</a> are the first two. The <a href=\"/en/ceiling-pleated-blind/\">ceiling pleated blind</a> and <a href=\"/en/pleated-blind-for-sloped-window/\">pleated blind for sloped window</a> pages complete the set.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Spaces in the photos and their technical side",
+                    "columns": [
+                        "Place in the photo",
+                        "Key technical point",
+                        "Related page"
+                    ],
+                    "rows": [
+                        [
+                            "Caravan window",
+                            "Cut to small glass with rounded corners",
+                            "Pleated Blind for Caravan"
+                        ],
+                        [
+                            "Glass balcony panel",
+                            "Fixing suited to sliding panels, Hooked mounting",
+                            "Pleated Blind for Glass Balcony"
+                        ],
+                        [
+                            "Office with a glass ceiling",
+                            "Tensioned support on horizontal glass",
+                            "Ceiling Pleated Blind System"
+                        ],
+                        [
+                            "Window in a sloped wall",
+                            "A system that follows the angle",
+                            "Pleated Blind for Sloped Window"
+                        ],
+                        [
+                            "Kitchen and bathroom",
+                            "Steam, grease, easy cleaning",
+                            "Kitchen, Bathroom and WC pages"
+                        ],
+                        [
+                            "Sliding glass door",
+                            "Wide opening, split into sections",
+                            "Vertical Pleated Blind System"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Splitting a Wide Door Into Panels"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Three panels across a wide door cover the whole entrance without a break. Splitting it instead of using one body is a deliberate design move here. Each panel is fixed to its own sash, so only the part you walk through opens. It also helps with servicing: a faulty section comes off on its own. With careful sizing, the joints don't catch the eye. Equal widths are essential here. Unequal ones throw the pleats out of line. If you're planning a similar layout, first count how many sections the door has. On sliding doors, a side-gathering <a href=\"/en/vertical-pleated-blind/\">vertical pleated blind</a> usually allows smoother passage.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Bathroom and Kitchen Photos"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A beige duette lowered halfway lets daylight into a bathroom while blocking views from outside. Privacy doesn't require a fully closed face; this photo proves it. In a bathroom, the main issue is humidity. Fabric that dries quickly after steam and rust-free aluminum are expected. The sand-colored honeycomb model in the kitchen answers another question. Grease vapor builds up near the stove, and cleaning becomes more frequent. A position closed at the bottom and open at the top keeps the countertop bright. Seeing in from the street also gets harder. For bathrooms, see the <a href=\"/en/pleated-blind-for-bathroom-and-wc/\">pleated blind for bathroom and WC</a> notes. Kitchen tips are on the <a href=\"/en/pleated-blind-for-kitchen/\">pleated blind for kitchen</a> page. For care methods, open the <a href=\"/en/how-to-clean-a-pleated-blind/\">cleaning article</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Office and Workspace Photos"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A glass-roofed executive floor, a manager's office facing a garden, desks divided by glass. In commercial spaces, priorities differ; screen comfort comes before looks. Glare on a monitor tires the eyes. So a material that softens the sun without blocking it suits many desks. Presentation rooms, however, call for full darkness. When one facade has several windows, a uniform exterior also matters. Someone looking from the street reads the building's discipline in that uniformity. Recommendations for spaces like these are gathered under <a href=\"/en/pleated-blind-for-office/\">pleated blind for office</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Windows With Grilles and Stone Surrounds"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A cream, sheer-faced blind creates a calm backdrop behind grilled windows. The lesson is simple: the pleated blind sits on the glass behind the grille. It doesn't hide the window's ornament. Bars, arches, and stone surrounds stay exactly as they are. Another example, a window with stone jambs, confirms the same principle. Old thick-walled buildings have deep inner reveals, and the blind sits recessed there. Measuring in such buildings takes more care, because old frames are often not perfectly square. Note any variation between bottom, middle, and top readings before production. A millimeter's drift can let a thin line of light in at the reveal's base.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Why Does Color Look Different on Screen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The same fabric can look like two different tones on two phones. Camera white balance is the first culprit; under a warm lamp, gray drifts toward yellow. The second is display settings. A bright panel washes out light colors and deepens dark ones. The third factor is the shooting angle. Backlit by the sun, fabric comes out paler, since light passes through it. So the gallery is a source of ideas, not a substitute for a color card. <u>For a firm color choice</u>, a sample is the most reliable reference. Check it at the glass at different times of day. A free <a href=\"/en/free-fabric-sample/\">fabric sample</a> request goes through a single form. Every shade appears in the <a href=\"/en/pleated-blind-colors/\">pleated blind colors</a> list.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Why a screen differs from reality",
+                    "columns": [
+                        "Factor",
+                        "Effect on the image",
+                        "Practical step"
+                    ],
+                    "rows": [
+                        [
+                            "Camera white balance",
+                            "Gray and beige tones warm up or cool down",
+                            "Inspect the sample in daylight"
+                        ],
+                        [
+                            "Screen brightness",
+                            "Light tones fade, dark ones deepen",
+                            "Look on more than one device"
+                        ],
+                        [
+                            "Shooting against the light",
+                            "The fabric looks lighter than it is",
+                            "Judge it both in shade and in sun"
+                        ],
+                        [
+                            "Frame and wall color",
+                            "Nearby colors change how the fabric looks",
+                            "Hold the sample against the frame"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "The Difference Between Studio and Home Photos"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A studio window and an ordinary living room window don't tell the same story. Studio lights are fixed; shadows fade and colors stay neutral. In the showroom, a red swatch card sits beside the gray sample for this reason. It makes the tone comparable. Home photos, by contrast, capture furniture reflections, warm wall paint, and facade shadows. Read together, the two give a more balanced idea. A catalog photo shows a color's essence; a home photo shows its everyday effect. When in doubt, it makes sense to give more weight to the second kind. A living space is never as plain as a studio.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Matching the Frame Color"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Black frames, wooden sashes, light-colored vinyl. In most photos, the rail tone was chosen as an extension of the frame. This choice puts the fabric forward and makes the metal parts almost disappear. The opposite approach also works. A pale rail on a dark frame turns the blind into a deliberate line. The beige example in front of a wooden window shows how a soft transition is built. The pleated body complements the wood's warm tone without imitating it. Profile color is a separate option when you order. The <a href=\"/en/pleated-blind-models/\">pleated blind models</a> list shows, on each product card, which tones it pairs with. A rail close to the frame tone creates calm unity in small rooms.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Taking a Look You Like to Another Window"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Six steps are enough. First, note the photo you like, then find its category. Confirm the tone with a sample. Measure the glass as it actually is. Here the choice between an inside and outside mount becomes clear. Choose the mounting type by what the window allows. Windows use Screwed, Adhesive, or Bracket fixing; the Hooked option is for glass balconies only. In the last step, enter the width and height, and the price is calculated instantly. If in doubt, the <a href=\"/en/measuring-guide/\">measuring guide</a> and <a href=\"/en/free-measurement-support/\">free measurement support</a> step in. The <a href=\"/en/installation-guide/\">installation guide</a> gives the fitting order for each fixing type. On the <a href=\"/en/pleated-blind-price-calculator/\">price calculator</a> screen, the cost is clear within seconds.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Note the group, color, and rail tone in the photo you like.",
+                        "Find the category and product that match the photo.",
+                        "Confirm the color at the window with a free fabric sample.",
+                        "Measure width and height at several points with a metal tape measure.",
+                        "Choose a mounting type that suits the frame.",
+                        "Enter the measurements, see the price, and complete the order."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Common Mistakes When Choosing From a Photo"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The most common mistake is judging tone from a screen. Second comes overlooking the window type. A setup on a sliding door won't fit a standard sash as is. The third mistake is assuming honeycomb and duette are the same product. One softens light; the other filters it like a sheer. Another problem is estimating size from the proportions in a photo. Each window needs its own figures. Even a millimeter's deviation can make the fabric rub against the frame. Finally, the fixing method gets skipped. Screwed mounting on a frame that can't be drilled brings an unpleasant surprise after delivery. The table below gives <strong>the fix for each mistake</strong> in one place.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Common mistakes and how to fix them",
+                    "columns": [
+                        "Mistake",
+                        "Why it happens",
+                        "Fix"
+                    ],
+                    "rows": [
+                        [
+                            "Choosing a color from a screen",
+                            "Camera and screen alter the tone",
+                            "Order a fabric sample"
+                        ],
+                        [
+                            "Overlooking the window type",
+                            "Sliding doors and sashes need different systems",
+                            "Review the system pages"
+                        ],
+                        [
+                            "Confusing honeycomb and duette",
+                            "From a distance, both look full",
+                            "Check a close-up of the cross-section"
+                        ],
+                        [
+                            "Guessing the measurements",
+                            "A photo gives no scale",
+                            "Measure by the measuring guide"
+                        ],
+                        [
+                            "Leaving the mounting type for later",
+                            "Not every frame accepts every method",
+                            "Check drilling permission and the surface first"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Photos Shared in Reviews"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Every review written after delivery becomes a concrete reference for the next visitor. Customers adding pictures to a review can separately allow them in the store gallery. This consent is optional. Without it, the image doesn't move to the gallery. A picture of someone's own room feels more genuine than a studio shot. The room's real mood, its furniture textures, and traces of daily life all stay intact. Shared experiences are gathered under <a href=\"/en/customer-reviews/\">customer reviews</a>. For installations in corporate projects, browse the <a href=\"/en/references/\">references</a>. For bulk needs, the <a href=\"/en/project-bulk-production/\">project and bulk production</a> service offers a separate route.</p>"
                 }
             ]
         },
@@ -64,22 +802,391 @@
             "meta_description": "Beispielbilder von Plissees, Wabenplissees und Duette-Plissees nach Maß mit Stoff- und Mechanikwahl in verschiedenen Räumen.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Beispiele aus der Praxis"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Die Galerie zeigt Beispiele für Installationen, die nach den Maßen unserer Kunden gefertigt wurden. Stoffmuster, Faltenabstand und Mechanik können auf jedem Bild anders sein.</p>"
+                    "text": "<p>Eine Katalogbeschreibung bleibt trocken; ein Foto aus einem echten Raum erzählt weit mehr. Dort ist zu verfolgen, wie Tageslicht durch das Gewebe sickert. Ebenso, wie viel Platz die zusammengeschobenen Falten brauchen und wie die Unterschiene zum Fensterrahmen fluchtet. Die Aufnahmen zeigen in der Werkstatt maßgefertigte Plissees an ihrem tatsächlichen Einsatzort. Der folgende Leitfaden ordnet, auf welche Details es beim Betrachten eines Bildes ankommt. Danach verknüpft er jeden Hinweis mit einer konkreten Auswahl im Shop. Inspiration ist nur der Anfang. <strong>Passender Stoff und richtige Montageart</strong> holen den gewünschten Look ans eigene Fenster. Dazwischen liegen nur wenige bewusste Entscheidungen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Für einen ähnlichen Look"
+                    "text": "Welche Gruppen zeigt diese Galerie?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Wenn Ihnen eine Installation gefällt, können Sie auf der jeweiligen Produktseite die Stoff-, Farb- und Mechanikoptionen ansehen und ein Muster anfordern. Farbtöne können je nach Bildschirmeinstellung leicht abweichen.</p>"
+                    "text": "<p>Drei Familien stehen nebeneinander. Die erste ist der klassische einlagige Typ; seine Zickzackfalten fallen wie eine glatte Fläche herab. Die zweite Gruppe hat eine Wabenstruktur. Im Gewebe liegen sechseckige Kammern, und von der Seite erinnert der Schnitt an einen Bienenstock. Die dritte Familie verbindet die Zellen mit der Leichtigkeit von Voile. Weil die Gruppen getrennte Überschriften tragen, fällt der Vergleich leicht. In wenigen Sekunden wird klar, wie sich dasselbe Grau einlagig, gekammert oder als Voile verändert. Schwierig macht die Wahl meist weniger der Farbton als der Aufbau. Alle Produkte stehen in den Kategorien <a href=\"/de/einfarbige-plissees/\">Einfarbige Plissees</a>, <a href=\"/de/wabenplissees/\">Wabenplissees</a> und <a href=\"/de/duo-plissees/\">Duo-Plissees</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Die drei Gruppen der Galerie auf einen Blick",
+                    "columns": [
+                        "Gruppe",
+                        "Auffälliges Detail auf den Bildern",
+                        "Entsprechung im Shop"
+                    ],
+                    "rows": [
+                        [
+                            "Einlagiges Plissee",
+                            "Zickzackfalte, schmale Unterschiene, zweifarbige Kombinationen",
+                            "Kategorien Einfarbig, Voile, Verdunkelnd sowie Tag und Nacht"
+                        ],
+                        [
+                            "Wabenplissee",
+                            "Sechseckige Kammer in der Seitenansicht, voller Rand",
+                            "Kategorie Wabenplissees"
+                        ],
+                        [
+                            "Duo-Plissee",
+                            "Wabenschnitt kombiniert mit lichtfilterndem Voile",
+                            "Kategorie Duo-Plissees"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Einlagig, Wabe oder Duo: Am Querschnitt erkennen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der seitliche Querschnitt trennt die Familien am zuverlässigsten. Der einlagige Typ zeichnet eine dünne Akkordeonlinie. Beim Wabenplissee entstehen zwischen zwei Lagen geschlossene Zellen. In Nahaufnahmen sind diese Kammern direkt über der Unterschiene deutlich zu sehen. Das Duo-Plissee besitzt dieselbe Zellordnung, seine Oberfläche filtert die Sonne aber wie Voile. Aus der Ferne verwechselt man beide leicht. Aus der Nähe klärt sich die Frage. Die Variante mit Voile-Seite lässt die Aussicht dahinter als blasse Silhouette stehen. Welche Ausführung zu welchem Bedarf passt, erläutert der <a href=\"/de/plissee-vs-wabenplissee/\">Vergleich von Plissee und Wabenplissee</a> im Detail. Zur selben Frage bietet der <a href=\"/de/plissee-vs-duette-plissee/\">Vergleich von Plissee und Duette-Plissee</a> hilfreiche Tabellen.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Die Familie am Querschnitt erkennen",
+                    "columns": [
+                        "Merkmal",
+                        "Einlagig",
+                        "Wabe",
+                        "Duo"
+                    ],
+                    "rows": [
+                        [
+                            "Seitenansicht",
+                            "Dünne Zickzacklinie",
+                            "Sechseckige Kammer",
+                            "Sechseckige Kammer"
+                        ],
+                        [
+                            "Gegen das Licht",
+                            "Je nach Stoffklasse",
+                            "Weicher, voller Schatten",
+                            "Aussicht als Silhouette erkennbar"
+                        ],
+                        [
+                            "Zusammengeschoben",
+                            "Schmales Paket",
+                            "Dickeres Paket",
+                            "Dickeres Paket"
+                        ],
+                        [
+                            "Luftschicht vor dem Glas",
+                            "Nein",
+                            "Ja",
+                            "Ja"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Spuren im zusammengeschobenen Zustand"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Was sammelt sich oben am Fenster, wenn das Plissee ganz hochgeschoben ist? Beim einlagigen Typ liegen beide Schienen aneinander, dazwischen bleibt ein schmaler Streifen. Bei den Familien mit Wabengewebe wird dieser Streifen breiter. Der Grund ist einfach: Die Luftkammern behalten ihr Volumen, auch wenn sie gestaucht werden. Die Nahaufnahmen der Oberkante belegen das deutlich. An einem schmalen Fenster kann ein voluminöses Paket den oberen Teil der Aussicht verdecken. In einem hohen Wohnzimmer fällt dasselbe Volumen kaum auf. Vor der Wahl sollte man den Abstand von der Glasoberkante bis zur Decke messen. Soll das Plissee in die Glasleiste passen, prüft man vorab, ob dieser Spielraum reicht. So bleibt nach der Lieferung keine Überraschung, und die Aussicht bleibt frei.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Was erzählen zweifarbige Bilder?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Oben Dunkelgrau, unten Weiß. Auf manchen Bildern treffen sich zwei Stoffe im selben Fenster. Diese Anordnung ist keine Verzierung. Sie verrät das Tag-und-Nacht-Modell, das zwei Behänge in einem Mechanismus vereint. Die Lagen bewegen sich unabhängig voneinander auf eigenen Schienen. Tagsüber kommt der lichtfilternde Teil herunter, abends übernimmt der abdunkelnde. Auffällig ist ein Glas mit schwarzem Rahmen: oben Schwarz, unten Weiß. Dort wiederholt der Stoff ganz bewusst die Linie des Fensterrahmens. Eine Glastrennwand, an der Anthrazit auf einen Kontrastton trifft, bringt einen ähnlichen Gegensatz ins Büro. Kombinationen und Funktionsweise stellt die Kategorie <a href=\"/de/tag-und-nacht-plissees/\">Tag-und-Nacht-Plissees</a> der Reihe nach vor.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ein Foto lesen: Fünf Details"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der Blick wandert zuerst zur Farbe. Die eigentliche Information steckt jedoch an den Rändern. Die Oberschiene verrät, ob das Plissee am Flügel oder an der Wand befestigt ist. Der Griff an der Unterschiene weist auf schnurlosen Betrieb hin. Kleine Löcher in den Falten markieren, wo die innere Spannschnur verläuft; sie sitzen in gleichen Abständen. Auch die Faltentiefe ist ein Hinweis; bei voluminösen Varianten fallen die Lagen dicker aus. Die Helligkeit im Hintergrund gibt eine Vorstellung von der Lichtdurchlässigkeit. Gegen die Sonne fotografiert wirkt ein Ton heller, im Schatten dunkelt dasselbe Stück nach. <em>Diese fünf Punkte nacheinander zu prüfen</em>, ist der kürzeste Weg vom Bild zu den Produktmerkmalen.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Oberschiene: am Fensterflügel, am Rahmen oder an der Decke befestigt?",
+                        "Unterschiene und Griff: Wird das Plissee von Hand bedient, hängt eine Schnur herab?",
+                        "Stoffquerschnitt: einlagiger Zickzack oder sechseckige Wabe?",
+                        "Lichtrichtung: Ist das Bild gegen die Sonne oder im Schatten entstanden?",
+                        "Rahmenfarbe: Passt der Profilton zum Rahmen, oder ist der Kontrast gewollt?"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Bilder gegen das Licht: Die Durchlässigkeitsklasse einschätzen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein weißes Muster mit Lochdessin leuchtet gegen die Sonne wie Spitze. Das anthrazitfarbene Gewebe am Flügel lässt dagegen trotz seiner dunklen Farbe Licht durch. Beide Bilder erinnern daran, dass Farbe und Verdunklung nicht direkt zusammenhängen. Über die Durchlässigkeit entscheidet die Stoffklasse. Voile-Stoffe filtern und halten den Raum hell. Halbverdunkelnde Stoffe mildern das Licht und schwächen die Silhouette dahinter ab. Verdunkelnde Stoffe halten mit Beschichtung oder zusätzlicher Lage den Großteil der Sonne ab. Ein Foto liefert dazu einen Hinweis, aber keinen Messwert. Wie sich die Klassen abgrenzen, erklärt der Beitrag <a href=\"/de/wie-waehlt-man-plissee-stoff/\">Wie wählt man Plissee-Stoff?</a> genauer. Für Schlafzimmer, die völlig dunkel sein sollen, eignen sich <a href=\"/de/verdunkelnde-plissees/\">verdunkelnde Plissees</a>.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Voile: Tagsüber bleibt die Aussicht als Silhouette erkennbar, der Raum bleibt hell.",
+                        "Halbverdunkelung: Das Licht wird weicher, tagsüber ist von außen nichts zu erkennen.",
+                        "Verdunkelung: Der Großteil des Lichts wird abgehalten, an den Rändern kann es durchscheinen.",
+                        "Wabenstruktur: Unabhängig von der Klasse entsteht vor dem Glas eine zusätzliche Luftschicht."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Nahaufnahmen: Profil, Griff und Schnurlöcher"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Nähert sich das Objektiv der Unterschiene eines petrolgrünen Musters, zeigt das Bild mehr als ein Katalogfoto. Die Schnurlöcher reihen sich in gleichen Abständen mittig in den Falten. Durch sie läuft die innere Schnur und hält das Gewebe zwischen Ober- und Unterschiene gespannt. Eine herabhängende Kordel gibt es nicht. Man fasst den Griff und bringt das Plissee auf die gewünschte Höhe. Bei einem blauen Modell ist gut zu sehen, wie der Griff unter den Fingern liegt. In Haushalten mit kleinen Kindern ist dieses Detail entscheidend, denn lose Schnüre bergen Strangulationsgefahr. Die Funktion der Teile erklärt der <a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">Beitrag zum Plissee-Mechanismus</a> Schritt für Schritt. Die Sicherheitsaspekte des schnurlosen Betriebs behandelt die Seite <a href=\"/de/kindersicherheit/\">Kindersicherheit</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Im Alltag: Die Hand am Griff"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Eine Hand zieht ein grünes Plissee am Griff herunter. Die Szene ist schlicht und gehört doch zu den lehrreichsten der Galerie. An einem gewöhnlichen Tag wechselt das Plissee viele Male seine Position. Liegt die Unterschiene auf Augenhöhe, geht das mühelos. An einem hohen Fenster sieht es anders aus; der Griff kann außer Reichweite der Fingerspitzen geraten. Für solche Stellen gibt es zwei Lösungen. Erstens kann das Plissee frei verschoben und von oben nach unten geöffnet werden. Zweitens erspart ein <a href=\"/de/motorisiertes-plissee/\">motorisiertes Plissee</a> das Hochgreifen vollständig. Das Öffnen von unten, oben oder aus der Mitte erklärt der <a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">Beitrag über Mittel- und Unterschiene</a>. Bei Fenstern bis unter die Decke sollte diese Wahl gleich zu Beginn der Bestellung feststehen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Systemtyp: Was ein Bild verschweigt"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Eine Aufnahme hält nur einen Moment fest; wie die Bewegung abläuft, zeigt sie nicht. Vor einem halb geöffneten grauen Muster steht ein grünes Blatt. Es legt nahe, dass sich das Plissee von oben wie von unten öffnen lässt. Gewissheit bringt erst ein Blick auf den Systemtyp. Das horizontale System passt zu Standardfenstern. Das vertikale deckt große Glasflächen und Schiebetüren von der Seite ab. Für Sonderformen gibt es dreieckige, runde und ovale Systeme. Daneben existieren Varianten, die im Isolierglas zwischen den Scheiben liegen; dort setzen sie keinen Staub an. Alle Typen sind unter <a href=\"/de/plissees-systeme/\">Plissee-Systeme</a> aufgelistet. Jede Beschreibung enthält Zeichnungen und technische Hinweise.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Orte auf den Bildern und ihre Technik"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wohnmobil, Glasbalkon, Büro mit Glasdach, Dachzimmer mit Schräge. Diese Vielfalt ist kein Zufall, denn das Plissee spielt seine Stärken an schwierigen Fenstern aus. Ein Wohnmobilfenster ist schmal und hat runde Ecken; bei einem Standardprodukt bleiben an den Rändern Lücken. Am Glasbalkon gleiten und falten sich die Flügel, deshalb ändert sich die Befestigung. Bei Dachverglasungen verhindert eine gespannte Konstruktion das Durchhängen. Am Schrägfenster folgt der Mechanismus dem Winkel. Den technischen Hintergrund jeder Lage behandelt der Ratgeber <a href=\"/de/plissees-einsatzbereiche/\">Einsatzbereiche für Plissees</a> einzeln. Für die ersten beiden Fälle stehen <a href=\"/de/plissee-fuer-wohnmobil/\">Plissee für Wohnmobil</a> und <a href=\"/de/plissee-fuer-glasbalkon/\">Plissee für Glasbalkon</a> bereit. Die Seiten <a href=\"/de/deckenplissee/\">Deckenplissee</a> und <a href=\"/de/plissee-fuer-schraegfenster/\">Plissee für Schrägfenster</a> ergänzen die beiden übrigen Fälle.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Orte auf den Bildern und ihre technische Entsprechung",
+                    "columns": [
+                        "Ort auf dem Bild",
+                        "Technischer Schwerpunkt",
+                        "Passende Seite"
+                    ],
+                    "rows": [
+                        [
+                            "Wohnmobilfenster",
+                            "Zuschnitt für kleines Glas mit runden Ecken",
+                            "Plissee für Wohnmobil"
+                        ],
+                        [
+                            "Glasbalkonflügel",
+                            "Befestigung für Schiebeflügel, Montage mit Haken",
+                            "Plissee für Glasbalkon"
+                        ],
+                        [
+                            "Büro mit Glasdach",
+                            "Gespannte Führung an waagerechtem Glas",
+                            "Deckenplissee"
+                        ],
+                        [
+                            "Fenster in der Dachschräge",
+                            "System, das dem Winkel folgt",
+                            "Plissee für Schrägfenster"
+                        ],
+                        [
+                            "Küche und Bad",
+                            "Dampf, Fett, leichte Reinigung",
+                            "Seiten zu Küche, Bad und WC"
+                        ],
+                        [
+                            "Glasschiebetür",
+                            "Breite Öffnung, Aufteilung in Felder",
+                            "Vertikales Plissee-System"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Eine breite Tür in Felder teilen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Drei Paneele nebeneinander decken die ganze Breite einer großen Tür lückenlos ab. Die Teilung statt eines einzigen Behangs ist hier eine bewusste gestalterische Entscheidung. Jedes Paneel sitzt auf einem eigenen Flügel; geöffnet wird nur der Durchgang. Auch beim Service hilft das: Ein defektes Feld wird einzeln abgenommen. Die Stoßstellen fallen nicht auf, wenn sorgfältig gemessen wurde. Gleichmäßigkeit ist dabei Pflicht. Ungleiche Breiten bringen die Faltenlinie aus der Flucht. Wer eine ähnliche Lösung plant, zählt zuerst die Felder der Tür. Bei Schiebetüren bietet ein seitlich zusammenfahrendes <a href=\"/de/vertikales-plissee/\">vertikales Plissee</a> meist einen flüssigeren Durchgang.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Bilder aus Bad und Küche"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Halb heruntergelassen, lässt ein beiges Duo-Plissee im Bad Tageslicht herein und hält Blicke ab. Für Privatsphäre braucht es keine vollständig geschlossene Fläche; dieses Bild beweist es anschaulich. Im Nassraum geht es vor allem um Feuchtigkeit. Gefragt sind ein Stoff, der nach dem Duschen rasch trocknet, und rostfreies Aluminium. Das sandfarbene Wabenplissee in der Küche beantwortet eine andere Frage. Am Herd setzt sich Fettdunst ab, die Reinigung wird häufiger. Unten geschlossen und oben offen, hält das Plissee die Arbeitsfläche hell. Von der Straße aus ist der Einblick trotzdem erschwert. Hinweise fürs Bad bietet <a href=\"/de/plissee-fuer-bad-und-wc/\">Plissee für Bad und WC</a>. Empfehlungen für die Küche finden sich unter <a href=\"/de/plissee-fuer-kueche/\">Plissee für Küche</a>. Pflegemethoden erklärt der <a href=\"/de/wie-reinigt-man-ein-plissee/\">Reinigungsratgeber</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Bilder aus Büro und Arbeitsbereich"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Eine Chefetage unter Glasdach, ein Direktionsbüro mit Gartenblick, eine durch Glas abgetrennte Schreibtischgruppe. In gewerblichen Räumen gelten andere Prioritäten; vor der Ästhetik kommt der Komfort am Monitor. Blendung auf dem Bildschirm ermüdet die Augen. Ein Material, das die Sonne mildert, ohne sie auszusperren, genügt deshalb an vielen Arbeitsplätzen. In Präsentationsräumen entsteht dagegen der Bedarf an echter Dunkelheit. Liegen mehrere Fenster an derselben Fassade, gewinnt ein einheitliches Außenbild an Gewicht. Von der Straße aus liest man an dieser Gleichförmigkeit die Ordnung eines Gebäudes ab. Empfehlungen für solche Räume sammelt die Seite <a href=\"/de/plissee-fuer-buero/\">Plissee für Büro</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Sprossenfenster und Steingewände"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein cremefarbenes Plissee mit Voile-Seite bildet hinter Sprossenfenstern einen ruhigen Hintergrund. Die Lehre dieses Bildes ist einfach. Das Plissee sitzt auf dem Glas hinter den Sprossen und verdeckt den Schmuck des Fensters nicht. Sprossen, Bögen und Steingewände bleiben unverändert sichtbar. Ein weiteres Beispiel mit steinerner Fensterlaibung bestätigt dasselbe Prinzip. In Altbauten mit dicken Mauern ist die innere Laibung tief; das Plissee verschwindet darin. Das Aufmaß verlangt in solchen Häusern mehr Sorgfalt, denn alte Fensterrahmen sind oft nicht rechtwinklig. Abweichungen zwischen unten, Mitte und oben werden vor der Fertigung notiert. Schon eine Verschiebung um Millimeter kann am Grund der Laibung einen feinen Lichtspalt erzeugen.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Warum wirkt die Farbe am Bildschirm anders?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Derselbe Stoff kann auf zwei Handys wie zwei verschiedene Töne aussehen. Der erste Grund ist der Weißabgleich der Kamera; unter warmem Lampenlicht kippt Grau leicht ins Gelbe. Der zweite ist die Displayeinstellung. Ein Display mit hoher Helligkeit bleicht helle Töne aus und vertieft dunkle. Dritter Faktor ist der Aufnahmewinkel. Bei Gegenlicht wirkt ein Behang blasser, weil Licht durch ihn hindurchfällt. Die Galerie dient deshalb als Ideengeber, nicht als Farbkarte. <u>Für die endgültige Farbwahl</u> bleibt das Muster die verlässlichste Referenz. Geprüft wird es vor dem Fenster, zu verschiedenen Tageszeiten. Ein kostenloses <a href=\"/de/kostenloses-stoffmuster/\">Stoffmuster</a> wird über ein einziges Formular angefordert. Alle Töne versammelt die Übersicht <a href=\"/de/plissee-farben/\">Plissee-Farben</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Woher der Unterschied zwischen Bildschirm und Wirklichkeit kommt",
+                    "columns": [
+                        "Faktor",
+                        "Wirkung auf das Bild",
+                        "Praktische Abhilfe"
+                    ],
+                    "rows": [
+                        [
+                            "Weißabgleich der Kamera",
+                            "Grau- und Beigetöne wirken wärmer oder kühler",
+                            "Muster bei Tageslicht prüfen"
+                        ],
+                        [
+                            "Displayhelligkeit",
+                            "Helle Töne verblassen, dunkle werden tiefer",
+                            "Auf mehreren Geräten ansehen"
+                        ],
+                        [
+                            "Aufnahme gegen das Licht",
+                            "Stoff wirkt heller als in Wirklichkeit",
+                            "Im Schatten und in der Sonne beurteilen"
+                        ],
+                        [
+                            "Rahmen- und Wandfarbe",
+                            "Nahe Farben verändern die Wirkung des Stoffs",
+                            "Muster vor den Rahmen halten"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Studiofoto und Wohnungsfoto im Vergleich"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zwischen einem Studiofenster und einer gewöhnlichen Wohnzimmerscheibe liegt ein deutlicher Unterschied. Im Studio ist das Licht konstant; Schatten verblassen, Farben bleiben neutral. Aus demselben Grund liegt neben dem grauen Ausstellungsmuster eine rote Farbkarte. Sie macht den Ton vergleichbar. Wohnungsfotos zeigen dagegen spiegelnde Möbel, warme Wandfarben und Schatten der Außenfassade. Zusammen gelesen ergeben beide ein ausgewogeneres Bild. Das Katalogfoto zeigt das Wesen der Farbe, das Wohnungsfoto ihre Wirkung im Alltag. Im Zweifel verdient die zweite Art mehr Gewicht. Ein Wohnraum ist eben nie so schlicht wie ein Studio.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Abstimmung mit der Rahmenfarbe"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Schwarzer Rahmen, Holzflügel, heller Kunststoff. Auf den meisten Bildern setzt der Profilton die Farbe des Rahmens fort. Diese Wahl stellt den Stoff in den Vordergrund und rückt das Metall fast aus dem Blick. Auch der umgekehrte Ansatz ist möglich. Ein helles Profil auf einem dunklen Rahmen macht das Plissee zu einer bewusst gesetzten Linie. Das beige Muster vor einem Holzfenster führt vor, wie ein sanfter Übergang entsteht. Der plissierte Behang ergänzt den warmen Holzton, ohne ihn nachzuahmen. Die Profilfarbe wird bei der Bestellung als eigene Option angeboten. Welcher Ton zu welchem Produkt passt, zeigt jede Produktkarte in der Liste <a href=\"/de/plissee-modelle/\">Plissee-Modelle</a>. Eine Schiene nahe der Rahmenfarbe schafft in kleinen Räumen eine ruhige Einheit.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Den gewünschten Look auf ein anderes Fenster übertragen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sechs Schritte genügen. Zuerst wird das Lieblingsbild notiert, dann die passende Kategorie gesucht. Der Farbton wird am Muster überprüft. Das Maß richtet sich nach dem tatsächlichen Fenster. Hier klärt sich auch, ob innerhalb oder außerhalb des Rahmens montiert wird. Die Montageart folgt dem, was das Fensterprofil zulässt. Am Fenster wird verschraubt, geklebt oder mit Halterungen befestigt; Haken sind allein dem Glasbalkon vorbehalten. Im letzten Schritt werden Breite und Höhe eingegeben, der Preis erscheint sofort. Bei Unsicherheit helfen die <a href=\"/de/messanleitung/\">Messanleitung</a> und die <a href=\"/de/kostenlose-messhilfe/\">kostenlose Messhilfe</a>. Die Reihenfolge jeder Befestigung steht in der <a href=\"/de/montageanleitung/\">Montageanleitung</a>. Den Preis berechnet der <a href=\"/de/plissee-preisrechner/\">Plissee-Preisrechner</a> innerhalb von Sekunden.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Gruppe, Farbe und Profilton des Lieblingsbildes notieren.",
+                        "Die zum Bild passende Kategorie und das Produkt finden.",
+                        "Die Farbe mit einem kostenlosen Stoffmuster am Fenster prüfen.",
+                        "Breite und Höhe mit einem Metallmaßband an mehreren Stellen messen.",
+                        "Die passende Montageart für den Rahmen festlegen.",
+                        "Maße eingeben, Preis ansehen und die Bestellung abschließen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Häufige Fehler bei der Entscheidung nach Fotos"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Der verbreitetste Irrtum ist, den Farbton am Bildschirm festzulegen. An zweiter Stelle steht ein übersehener Fenstertyp. Eine Lösung an einer Schiebetür passt nicht eins zu eins auf einen normalen Flügel. Der dritte Fehler: Wabenplissee und Duo-Plissee für dasselbe Produkt zu halten. Das eine macht das Licht weicher, das andere filtert es wie Voile. Ein weiteres Problem ist, das Maß aus den Proportionen eines Bildes zu schätzen. Jedes Fenster verlangt sein eigenes Aufmaß. Schon ein Millimeter Abweichung kann den Stoff am Rahmen scheuern lassen. Zuletzt wird die Befestigung übersehen. Wer an einem Rahmen ohne Bohrerlaubnis verschraubt, erlebt nach der Lieferung eine unangenehme Überraschung. Die folgende Tabelle nennt <strong>jedem Fehler die passende Lösung</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Häufige Fehler und ihre Lösungen",
+                    "columns": [
+                        "Fehler",
+                        "Warum passiert es?",
+                        "Lösung"
+                    ],
+                    "rows": [
+                        [
+                            "Farbe am Bildschirm wählen",
+                            "Kamera und Display verändern den Ton",
+                            "Stoffmuster anfordern"
+                        ],
+                        [
+                            "Fenstertyp übersehen",
+                            "Schiebetür und Flügel brauchen unterschiedliche Systeme",
+                            "Systemseiten ansehen"
+                        ],
+                        [
+                            "Wabe und Duo verwechseln",
+                            "Aus der Ferne wirken beide voluminös",
+                            "Querschnitt in der Nahaufnahme prüfen"
+                        ],
+                        [
+                            "Maß schätzen",
+                            "Ein Foto liefert keinen Maßstab",
+                            "Nach der Messanleitung messen"
+                        ],
+                        [
+                            "Montageart aufschieben",
+                            "Nicht jeder Rahmen erlaubt jede Methode",
+                            "Bohrerlaubnis und Untergrund vorab prüfen"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Fotos aus Kundenbewertungen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jede nach der Lieferung verfasste Bewertung wird für die nächsten Besucher zu einer konkreten Referenz. Wer dem Bewertungsformular Bilder beifügt, kann zusätzlich deren Veröffentlichung in der Shop-Galerie erlauben. Diese Zustimmung ist freiwillig. Ohne sie gelangt kein Bild in die Galerie. Ein Foto aus dem eigenen Zuhause wirkt persönlicher als eine Studioaufnahme. Die echte Atmosphäre des Raums, die Struktur der Möbel und Spuren des Alltags bleiben darin erhalten. Geteilte Erfahrungen sammeln sich unter <a href=\"/de/kundenbewertungen/\">Kundenbewertungen</a>. Umsetzungen in gewerblichen Projekten zeigen die <a href=\"/de/referenzen/\">Referenzen</a>. Für größere Mengen bietet die <a href=\"/de/projekt-und-serienproduktion/\">Projekt- und Serienproduktion</a> einen eigenen Weg.</p>"
                 }
             ]
         },
@@ -91,22 +1198,391 @@
             "meta_description": "Photos d’exemples de stores plissés, nid d’abeille et duo sur mesure, avec différents choix de tissu et de mécanisme selon les pièces.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Exemples de pose"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>La galerie présente des exemples de réalisations faites aux mesures de nos clients. Le motif du tissu, l’espacement des plis et le mécanisme peuvent varier d’une photo à l’autre.</p>"
+                    "text": "<p>Une description de catalogue reste sèche. Un cliché pris dans une vraie pièce en dit bien plus. On y suit le passage du jour à travers le tissu. On y lit la place des plis remontés, et le profilé bas aligné sur le cadre. Cette section montre, dans leur décor réel, des produits coupés sur mesure à l’atelier. Le guide ci-dessous liste les détails qui comptent face à une photo. Il relie ensuite chaque indice à un choix concret sur le site. L’inspiration n’est qu’un point de départ. Le rendu qui vous plaît <strong>se recrée avec le bon tissu et la bonne pose</strong>. Quelques décisions réfléchies y suffisent.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Pour un rendu similaire"
+                    "text": "Quels groupes réunit cette galerie ?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Si une réalisation vous plaît, vous pouvez consulter les options de tissu, de couleur et de mécanisme sur la page produit concernée et demander un échantillon. Les teintes peuvent différer légèrement selon les réglages de votre écran.</p>"
+                    "text": "<p>Trois familles se côtoient. La première regroupe la version classique à simple épaisseur. Ses plis en zigzag descendent comme une surface plane. Le deuxième groupe adopte une structure en nid d’abeille. Le tissu renferme des alvéoles hexagonales ; vue de côté, sa coupe rappelle une ruche. La troisième famille marie ces alvéoles à la légèreté d’un voile. Chaque groupe ayant sa propre rubrique, la comparaison devient facile. On voit vite comment un même gris évolue : simple épaisseur, alvéoles ou voilage. Le plus souvent, c’est la construction, plus que le coloris, qui complique le choix. L’offre se répartit en trois catégories. Ce sont les <a href=\"/fr/stores-plisses-unis/\">stores plissés unis</a>, les <a href=\"/fr/stores-plisses-nid-d-abeille/\">stores plissés nid d’abeille</a> et les <a href=\"/fr/stores-plisses-duo/\">stores plissés duo</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Les trois groupes de la galerie en un coup d’œil",
+                    "columns": [
+                        "Groupe",
+                        "Détail visible sur les photos",
+                        "Équivalent sur le site"
+                    ],
+                    "rows": [
+                        [
+                            "Plissé simple épaisseur",
+                            "Pli en zigzag, profilé bas fin, combinaisons bicolores",
+                            "Catégories unis, voilage, occultants et jour et nuit"
+                        ],
+                        [
+                            "Plissé nid d’abeille",
+                            "Alvéole hexagonale vue de côté, bord épais",
+                            "Catégorie Stores plissés nid d’abeille"
+                        ],
+                        [
+                            "Plissé duo",
+                            "Coupe alvéolaire associée à un voilage qui filtre la lumière",
+                            "Catégorie Stores plissés duo"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Simple épaisseur, nid d’abeille ou duo : les reconnaître à la coupe"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La coupe latérale est le moyen le plus sûr de distinguer les familles. La simple épaisseur trace une fine ligne en accordéon. Le nid d’abeille forme des cellules fermées entre deux faces. En gros plan, ces alvéoles se lisent nettement juste au-dessus de la barre basse. Le duo a la même organisation, mais sa face filtre le soleil comme un voilage. De loin, on les confond facilement. De près, l’écart saute aux yeux. La face translucide laisse voir le paysage en silhouette floue. Le <a href=\"/fr/store-plisse-vs-store-plisse-nid-d-abeille/\">comparatif entre plissé et nid d’abeille</a> précise lequel répond à quel besoin. Sur la même question, le <a href=\"/fr/store-plisse-vs-store-plisse-duo/\">comparatif entre plissé et duo</a> guide aussi, tableaux à l’appui.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Reconnaître la famille à la coupe",
+                    "columns": [
+                        "Point observé",
+                        "Simple épaisseur",
+                        "Nid d’abeille",
+                        "Duo"
+                    ],
+                    "rows": [
+                        [
+                            "Vue de côté",
+                            "Fine ligne en zigzag",
+                            "Alvéole hexagonale",
+                            "Alvéole hexagonale"
+                        ],
+                        [
+                            "À contre-jour",
+                            "Varie selon la classe de tissu",
+                            "Ombre douce et pleine",
+                            "Paysage visible en silhouette"
+                        ],
+                        [
+                            "Une fois remonté",
+                            "Paquet fin",
+                            "Paquet plus épais",
+                            "Paquet plus épais"
+                        ],
+                        [
+                            "Lame d’air devant la vitre",
+                            "Non",
+                            "Oui",
+                            "Oui"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Ce que révèle le store remonté"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Que reste-t-il en haut de la fenêtre, store entièrement remonté ? Sur la version simple, les deux profilés se rejoignent, séparés par une fine bande. Sur les familles alvéolaires, cette bande s’élargit. Explication : comprimées, les poches d’air gardent leur volume. Les gros plans de la galerie le montrent. Sur une ouverture étroite, un paquet volumineux peut masquer une partie de la vue. Dans un salon à plafond élevé, le même volume passe inaperçu. Avant de choisir, mesurez l’espace entre le vitrage et le plafond. Pour un store logé contre la parclose, vérifiez d’avance que cette marge suffit. Ainsi, pas de surprise à la livraison : replié, le store ne coupe pas la vue.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Que racontent les photos bicolores ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Gris foncé en haut, blanc en bas. Certaines photos réunissent deux tissus sur une fenêtre. Ce n’est pas qu’un effet décoratif. C’est la signature du modèle jour et nuit, qui réunit deux écrans sur un seul mécanisme. Les couches glissent indépendamment sur des rails séparés. Le jour, on descend la partie qui filtre la clarté. Le soir, celle qui ferme prend le relais. Sur une vitre à cadre noir, un exemple frappe : noir en haut, blanc en bas. Là, le tissu reprend volontairement la ligne du dormant. Une cloison vitrée mariant l’anthracite à un ton opposé apporte le même contraste au bureau. Combinaisons et fonctionnement sont détaillés dans la catégorie <a href=\"/fr/stores-plisses-jour-et-nuit/\">stores plissés jour et nuit</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Lire une photo : cinq détails"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>L’œil va d’abord à la couleur. Pourtant, l’information utile se cache sur les bords. Le profilé haut indique si le store est fixé sur l’ouvrant ou au mur. La poignée de la barre basse signale un fonctionnement sans cordon. Les petits trous dans les plis marquent le passage du fil intérieur, à intervalles réguliers. La profondeur du pli donne un autre indice. Les versions à corps plein ont des plis plus marqués. La luminosité de l’arrière-plan renseigne enfin sur la transparence. Face au soleil, un cliché éclaircit la nuance. À l’ombre, le même tissu fonce. <em>Passer ces cinq points en revue</em> traduit vite une image en caractéristiques techniques.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Profilé haut : fixé sur l’ouvrant, sur le dormant ou au plafond ?",
+                        "Profilé bas et poignée : manœuvre à la main, ou cordon qui pend ?",
+                        "Coupe du tissu : zigzag simple ou alvéole hexagonale ?",
+                        "Sens de la lumière : photo prise face au soleil ou à l’ombre ?",
+                        "Couleur de la menuiserie : profilé assorti au cadre, ou contraste voulu ?"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Photos à contre-jour : deviner la classe de transparence"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un échantillon blanc ajouré, tenu face au soleil, brille comme une dentelle. Sur un ouvrant, un tissu anthracite laisse pourtant passer la lumière malgré son ton sombre. Ces deux vues le rappellent : la couleur n’a pas de lien direct avec l’occultation. C’est la classe du matériau qui fixe la transparence. La classe voilage filtre et garde la pièce lumineuse. La classe unie adoucit et estompe la silhouette placée derrière. La classe occultante, par un enduit ou une couche, arrête l’essentiel du soleil. Une photo donne un indice, jamais une mesure. L’article <a href=\"/fr/comment-choisir-le-tissu-du-store-plisse/\">comment choisir le tissu du store plissé</a> clarifie ces classes. Pour une chambre plongée dans le noir, les <a href=\"/fr/stores-plisses-occultants/\">stores plissés occultants</a> conviennent.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Classe voilage : le jour, le paysage se lit en silhouette, la pièce reste claire.",
+                        "Classe unie : lumière adoucie, intérieur invisible depuis la rue en journée.",
+                        "Classe occultante : l’essentiel de la lumière est arrêté, des fuites restent possibles sur les bords.",
+                        "Structure alvéolaire : quelle que soit la classe, elle ajoute une lame d’air devant la vitre."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Gros plans : profilé, poignée et trous de cordon"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un objectif approché de la barre basse d’un modèle vert pétrole va au-delà du catalogue. Les trous de cordon s’alignent au centre des plis, à intervalles réguliers. Le fil intérieur y passe et maintient le tissu tendu entre les barres haute et basse. Aucun cordon ne pend à l’extérieur. On saisit la poignée pour amener le store à la hauteur voulue. Sur un exemplaire bleu, on voit nettement où se posent les doigts. Avec de jeunes enfants, ce détail est vital. Un cordon qui pend présente en effet un risque d’étranglement. L’<a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">article sur le mécanisme</a> décrit le rôle de chaque composant. La sécurité du fonctionnement sans cordon est traitée sur la page <a href=\"/fr/securite-des-enfants/\">sécurité des enfants</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Au quotidien : saisir la poignée"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un geste banal : abaisser un store vert par sa poignée. C’est l’une des scènes les plus instructives de la galerie. Au fil d’une journée, le store change souvent de position. Si la barre basse arrive à hauteur des yeux, tout est facile. Sur une grande baie, la situation change : la poignée peut sortir de portée. Deux solutions existent alors. La première : une position libre, avec descente depuis le haut. La seconde : le <a href=\"/fr/store-plisse-motorise/\">store plissé motorisé</a>, qui évite de tendre le bras. Ouverture par le bas, par le haut ou à mi-hauteur ? L’<a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">article sur les rails intermédiaire et bas</a> en explique le fonctionnement. Pour une baie jusqu’au plafond, ce choix se fait dès la commande.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Type de système : ce que la photo ne montre pas"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Une photo saisit un instant, pas le mouvement. Devant un exemplaire gris entrouvert, une feuille verte intrigue. Le store s’ouvrirait-il par le haut comme par le bas ? Pour en être sûr, il faut regarder le type de système. Le type horizontal convient aux fenêtres standard. Le vertical couvre par le côté les grandes baies et les portes coulissantes. Les systèmes triangulaires, ronds et ovales sont fabriqués pour les vitrages de forme spéciale. Certaines versions se logent aussi entre deux vitres. Placés dans le double vitrage, ils ne prennent pas la poussière. Tous ces types sont présentés dans la rubrique <a href=\"/fr/plisses-systemes/\">systèmes de stores plissés</a>. Chaque fiche réunit des schémas et des notes techniques.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Les lieux des photos et leurs réponses techniques"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Camping-car, balcon vitré, bureau sous verrière, chambre mansardée. Cette variété n’a rien d’un hasard : le plissé excelle sur les fenêtres difficiles. La vitre d’un camping-car est étroite, aux angles arrondis. Un produit standard y laisse des jours sur les bords. Sur un balcon vitré, les vantaux coulissent et se replient ; la fixation change donc. Sous une verrière, un montage tendu évite que le tissu ne s’affaisse. Sur une fenêtre inclinée, le mécanisme suit l’angle. Le guide des <a href=\"/fr/plisses-usages/\">domaines d’utilisation des plissés</a> traite chaque cas en détail. Les deux premiers sont le <a href=\"/fr/store-plisse-pour-camping-car/\">store plissé pour camping-car</a> et le <a href=\"/fr/store-plisse-pour-balcon-vitre/\">store plissé pour balcon vitré</a>. Le <a href=\"/fr/store-plisse-de-plafond/\">store plissé de plafond</a> et le <a href=\"/fr/store-plisse-pour-fenetre-inclinee/\">store plissé pour fenêtre inclinée</a> complètent la série.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Les lieux des photos et leurs réponses techniques",
+                    "columns": [
+                        "Lieu sur la photo",
+                        "Point technique clé",
+                        "Page associée"
+                    ],
+                    "rows": [
+                        [
+                            "Fenêtre de camping-car",
+                            "Découpe pour une petite vitre aux angles arrondis",
+                            "Store plissé pour camping-car"
+                        ],
+                        [
+                            "Vantail de balcon vitré",
+                            "Fixation adaptée au vantail coulissant, pose à crochets",
+                            "Store plissé pour balcon vitré"
+                        ],
+                        [
+                            "Bureau sous verrière",
+                            "Maintien tendu sur vitrage horizontal",
+                            "Store plissé de plafond"
+                        ],
+                        [
+                            "Fenêtre sous pente",
+                            "Système qui suit l’angle",
+                            "Store plissé pour fenêtre inclinée"
+                        ],
+                        [
+                            "Cuisine et salle de bain",
+                            "Vapeur, graisse, nettoyage facile",
+                            "Pages cuisine, salle de bain et WC"
+                        ],
+                        [
+                            "Porte vitrée coulissante",
+                            "Grande ouverture, division en panneaux",
+                            "Store plissé vertical"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Diviser une grande porte en panneaux"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Trois panneaux alignés le long d’une large porte couvrent toute la largeur du passage. Diviser plutôt que poser un seul bloc relève ici d’un choix de conception réfléchi. Chaque panneau se fixe sur son propre vantail. Seule la partie empruntée s’ouvre alors. L’entretien en est facilité : un panneau défaillant se démonte seul. Les jonctions passent inaperçues si les mesures sont relevées avec soin. L’égalité est ici indispensable. Des largeurs inégales cassent l’alignement des plis. Pour un agencement similaire, comptez d’abord le nombre de vantaux de la porte. Sur une porte coulissante, le <a href=\"/fr/store-plisse-vertical/\">store plissé vertical</a> se replie sur le côté. Le passage y gagne souvent en fluidité.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Photos de pièces d’eau et de cuisines"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un duo beige, à mi-hauteur, éclaire la salle de bain et arrête les regards. L’intimité n’exige pas une surface fermée : cette photo le prouve. En pièce d’eau, l’enjeu est l’humidité. Il faut un tissu qui sèche vite et un aluminium qui ne rouille pas. En cuisine, un nid d’abeille sable répond à une autre question. Près de la plaque, les vapeurs grasses s’accumulent ; on nettoie plus souvent. Bas fermé, haut ouvert : le plan de travail garde sa clarté. Vu de la rue, l’intérieur se cache. Côté bain, voyez le <a href=\"/fr/store-plisse-pour-salle-de-bain-et-wc/\">store plissé pour salle de bain et WC</a>. La cuisine a sa page : <a href=\"/fr/store-plisse-pour-cuisine/\">store plissé pour cuisine</a>. L’entretien est détaillé dans l’<a href=\"/fr/comment-nettoyer-un-store-plisse/\">article sur le nettoyage</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Photos de bureaux et d’espaces de travail"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un étage de direction sous verrière. Un bureau de directeur côté jardin. Des postes séparés par une cloison vitrée. Dans les locaux professionnels, les priorités diffèrent : le confort devant l’écran passe avant l’esthétique. Les reflets sur le moniteur fatiguent les yeux. Un tissu qui atténue le soleil sans le couper suffit donc à de nombreux postes. Les salles de présentation, elles, demandent une obscurité complète. Quand une façade compte plusieurs fenêtres, un aspect extérieur uniforme gagne aussi en importance. Vu de la rue, cette régularité traduit la tenue du bâtiment. Les conseils propres à ces lieux sont réunis sous <a href=\"/fr/store-plisse-pour-bureau-professionnel/\">store plissé pour bureau professionnel</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Fenêtres à croisillons et encadrements en pierre"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store crème à face voilage forme un fond calme derrière des vitres à croisillons. Cette photo enseigne une chose. Le plissé se pose sur le vitrage, derrière le croisillon. Le décor de la fenêtre demeure visible. Barreaux, arcs et encadrements en pierre sont préservés. L’exemple à encadrement de pierre confirme ce principe. Dans les bâtiments anciens aux murs épais, l’embrasure intérieure est profonde ; le store s’y loge. Le relevé des cotes y demande plus de soin, car les dormants anciens sont rarement d’équerre. Notez avant la fabrication l’écart entre les valeurs relevées en bas, au milieu et en haut. Un décalage d’un millimètre peut créer un mince filet de lumière au fond de l’embrasure.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pourquoi la couleur change-t-elle à l’écran ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un même tissu peut sembler de deux tons différents sur deux téléphones. Première cause : la balance des blancs de l’appareil photo. Sous une lampe chaude, le gris tire vers le jaune. Deuxième cause : le réglage de l’écran. Une dalle très lumineuse délave les tons clairs et approfondit les foncés. Troisième facteur : l’angle de prise de vue. À contre-jour, le tissu traversé par la lumière paraît plus pâle. La galerie est donc une source d’idées, pas un nuancier. <u>Pour trancher sur la couleur, l’échantillon</u> est la référence la plus fiable. Examinez-le devant la vitre, à différentes heures. La demande d’<a href=\"/fr/echantillon-de-tissu-gratuit/\">échantillon de tissu gratuit</a> passe par un seul formulaire. Toute la palette figure dans la liste des <a href=\"/fr/couleurs-stores-plisses/\">couleurs de stores plissés</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "D’où vient l’écart entre l’écran et la réalité",
+                    "columns": [
+                        "Facteur",
+                        "Effet sur l’image",
+                        "Parade pratique"
+                    ],
+                    "rows": [
+                        [
+                            "Balance des blancs de l’appareil",
+                            "Gris et beiges se réchauffent ou se refroidissent",
+                            "Examiner l’échantillon à la lumière du jour"
+                        ],
+                        [
+                            "Luminosité de l’écran",
+                            "Tons clairs délavés, tons foncés plus profonds",
+                            "Regarder sur plusieurs appareils"
+                        ],
+                        [
+                            "Prise de vue à contre-jour",
+                            "Le tissu paraît plus clair qu’en réalité",
+                            "L’évaluer à l’ombre et au soleil"
+                        ],
+                        [
+                            "Couleur de la menuiserie et du mur",
+                            "Les teintes voisines faussent la perception du tissu",
+                            "Tenir l’échantillon devant la menuiserie"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Photo de studio et photo prise à la maison"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Une fenêtre de studio et une vitre de salon ne racontent pas la même chose. En studio, l’éclairage est constant. Les ombres s’effacent, tout paraît neutre. Près du store gris d’exposition, un nuancier rouge sert ce but. Il rend la teinte comparable. À la maison, les photos montrent le reflet des meubles et la chaleur des murs. On y voit aussi l’ombre de la façade. Lues ensemble, les deux donnent une idée plus équilibrée. L’image de catalogue montre l’essence de la couleur, la photo domestique son effet au quotidien. En cas de doute, mieux vaut privilégier la seconde. Un intérieur n’est jamais aussi épuré qu’un studio.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Accord avec la couleur de la menuiserie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cadre noir, ouvrant en bois, PVC clair. Sur la plupart des photos, le profilé reprend le coloris de la menuiserie. Ce choix met le tissu en valeur et fait presque disparaître les éléments métalliques. L’approche inverse se défend aussi. Sur un châssis sombre, un profilé de ton pâle transforme le store en ligne graphique assumée. L’exemple beige devant une fenêtre en bois montre comment créer une transition douce. Le corps plissé complète la chaleur du bois sans l’imiter. Le coloris de ces éléments se choisit à part lors de la commande. Chaque fiche de la liste des <a href=\"/fr/modeles-de-stores-plisses/\">modèles de stores plissés</a> indique les accords possibles. Dans un petit espace, une barre proche de la menuiserie crée une unité apaisée.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Reproduire un rendu sur une autre fenêtre"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Six étapes suffisent. On note d’abord la photo qui plaît, puis on retrouve sa catégorie. La teinte se vérifie sur échantillon. La mesure se prend sur le vitrage réel ; on y tranche entre tableau et applique. Le type de pose dépend de ce que la menuiserie autorise. Sur fenêtre, on fixe le store par vis, par collage ou avec des supports. Les crochets sont réservés au balcon vitré. Enfin, on saisit largeur et hauteur, et le montant s’affiche aussitôt. Un doute ? Le <a href=\"/fr/guide-de-mesure/\">guide de mesure</a> et l’<a href=\"/fr/aide-a-la-prise-de-mesures-gratuite/\">aide à la prise de mesures</a> prennent le relais. L’ordre de montage de chaque fixation figure dans le <a href=\"/fr/guide-de-pose/\">guide de pose</a>. Le <a href=\"/fr/calculateur-prix-store-plisse/\">calculateur de prix</a> donne le tarif en quelques secondes.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Noter le groupe, la couleur et le ton du profilé de la photo choisie.",
+                        "Retrouver la catégorie et le produit correspondants.",
+                        "Vérifier la couleur à la fenêtre avec l’échantillon de tissu gratuit.",
+                        "Mesurer largeur et hauteur en plusieurs points, au mètre ruban métallique.",
+                        "Choisir le type de pose adapté à la menuiserie.",
+                        "Saisir les dimensions, voir le prix et finaliser la commande."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Les erreurs fréquentes quand on décide sur photo"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>L’erreur la plus courante consiste à choisir la teinte à l’écran. Vient ensuite l’oubli du type de fenêtre. Un exemple sur porte coulissante ne se transpose pas tel quel sur un ouvrant. Troisième erreur : croire que nid d’abeille et duo sont identiques. L’un adoucit la lumière, l’autre la filtre à la manière d’un voile. Autre piège, estimer les dimensions d’après les proportions de la photo. Chaque fenêtre exige ses propres mesures. Un écart d’un millimètre suffit pour que le tissu frotte contre le dormant. Enfin, on néglige le mode de fixation. Un système vissé sur un châssis interdit de perçage réserve une mauvaise surprise. Le tableau ci-dessous associe <strong>chaque erreur à sa parade</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Erreurs fréquentes et solutions",
+                    "columns": [
+                        "Erreur",
+                        "Pourquoi elle arrive",
+                        "Solution"
+                    ],
+                    "rows": [
+                        [
+                            "Choisir la couleur à l’écran",
+                            "L’appareil photo et l’écran modifient la teinte",
+                            "Demander un échantillon de tissu"
+                        ],
+                        [
+                            "Négliger le type de fenêtre",
+                            "Porte coulissante et ouvrant demandent des systèmes différents",
+                            "Consulter les pages des systèmes"
+                        ],
+                        [
+                            "Confondre nid d’abeille et duo",
+                            "De loin, les deux paraissent épais",
+                            "Regarder la coupe en gros plan"
+                        ],
+                        [
+                            "Estimer les dimensions",
+                            "Une photo ne donne pas d’échelle",
+                            "Mesurer selon le guide de mesure"
+                        ],
+                        [
+                            "Reporter le choix de la pose",
+                            "La menuiserie n’accepte pas toutes les méthodes",
+                            "Vérifier d’avance le droit de percer et le support"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Les photos partagées avec les avis"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Chaque avis rédigé après la livraison devient un repère concret pour le visiteur suivant. Le client qui joint une image à son avis peut aussi autoriser sa publication. Elle apparaît alors dans la galerie de la boutique. Cet accord est facultatif. Sans lui, la photo reste hors de la galerie. Une photo de son propre logement sonne plus juste qu’un cliché de studio. L’ambiance réelle, la texture des objets, les traces de la vie quotidienne y sont saisies. Les expériences partagées sont réunies dans les <a href=\"/fr/avis-clients/\">avis clients</a>. Pour les réalisations en entreprise, consultez nos <a href=\"/fr/references/\">références</a>. Pour des besoins en volume, voyez la <a href=\"/fr/production-de-projet-et-en-serie/\">production de projet et en série</a>.</p>"
                 }
             ]
         },
@@ -118,22 +1594,391 @@
             "meta_description": "Voorbeeldfoto’s van plissé, honingraat en duette op maat, met keuzes voor stof en mechanisme in verschillende ruimtes.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Voorbeelden uit de praktijk"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>De galerij toont voorbeelden van installaties die op maat van onze klanten zijn gemaakt. Het stofpatroon, de plooiafstand en het mechanisme kunnen op elke foto anders zijn.</p>"
+                    "text": "<p>Een catalogusbeschrijving blijft droog; een foto uit een echte kamer vertelt veel meer. Daar ziet u hoe daglicht door het weefsel valt. U ziet ook hoeveel ruimte de opgevouwen plooien innemen. En hoe het onderprofiel op het kozijn aansluit. De beelden hier tonen producten uit ons atelier, op maat gesneden, op hun plek. De gids hieronder zet op een rij welke details tellen als u een foto bekijkt. Daarna koppelt hij elke tip aan een concrete keuze op de site. Inspiratie is pas het begin. <strong>De gewenste look bouwt u na met passende stof en montagewijze</strong>. Daartussen liggen slechts een paar bewuste beslissingen.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Voor een vergelijkbare look"
+                    "text": "Welke groepen staan in deze galerij?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Bevalt een installatie u, bekijk dan op de betreffende productpagina de opties voor stof, kleur en mechanisme en vraag een staal aan. Kleurtinten kunnen door uw scherminstellingen enigszins afwijken.</p>"
+                    "text": "<p>De galerij toont drie families. De eerste is het klassieke type van één laag. De zigzagplooien zakken als een vlak oppervlak omlaag. De tweede groep heeft een honingraatstructuur. In de stof zitten zeshoekige kamertjes. Van opzij doet de doorsnede denken aan een bijenkorf. De derde familie combineert de cellen met de lichtheid van vitrage. Dankzij de aparte koppen is vergelijken eenvoudig. Zo ziet u snel hoe hetzelfde grijs verandert in één laag, in cellen of als vitrage. Vaak maakt de opbouw de keuze moeilijker dan de kleur. Alle producten vindt u in de categorieën <a href=\"/nl/effen-plisse-gordijnen/\">effen plisségordijnen</a>, <a href=\"/nl/honingraat-plisse-gordijnen/\">honingraat plisségordijnen</a> en <a href=\"/nl/duo-plisse-gordijnen/\">duo plisségordijnen</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "De drie groepen in de galerij op een rij",
+                    "columns": [
+                        "Groep",
+                        "Opvallend detail op de foto's",
+                        "Op de site"
+                    ],
+                    "rows": [
+                        [
+                            "Plissé van één laag",
+                            "Zigzagplooi, smal onderprofiel, tweekleurige combinaties",
+                            "Categorieën effen, vitrage, verduisterend en dag-en-nacht"
+                        ],
+                        [
+                            "Honingraat plissé",
+                            "Zeshoekige cel van opzij, volle rand",
+                            "Categorie Honingraat plisségordijnen"
+                        ],
+                        [
+                            "Duo plissé",
+                            "Honingraatdoorsnede met lichtfilterende vitragestof",
+                            "Categorie Duo plisségordijnen"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Eén laag, honingraat of duo: herkennen aan de doorsnede"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De zijdelingse doorsnede is de zekerste manier om de families uit elkaar te houden. Het type van één laag tekent een dunne harmonicalijn. Bij honingraat ontstaan tussen twee zijden gesloten cellen. Op close-ups zijn die kamertjes vlak boven de onderlat goed te zien. Duo heeft dezelfde celopbouw, maar het oppervlak filtert de zon als vitrage. Van een afstand haalt u ze makkelijk door elkaar. Van dichtbij wordt het verschil duidelijk. De variant met vitragezijde laat het uitzicht als vaag silhouet zien. Welke bij welke behoefte past, legt de <a href=\"/nl/plissegordijn-vs-honingraat-plisse/\">vergelijking tussen plissé en honingraat</a> uitgebreid uit. Voor dezelfde vraag helpt ook de <a href=\"/nl/plissegordijn-vs-duette-plisse/\">vergelijking tussen plissé en duette</a>, met tabellen.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "De familie herkennen aan de doorsnede",
+                    "columns": [
+                        "Waar u op let",
+                        "Eén laag",
+                        "Honingraat",
+                        "Duo"
+                    ],
+                    "rows": [
+                        [
+                            "Zijaanzicht",
+                            "Dunne zigzaglijn",
+                            "Zeshoekige cel",
+                            "Zeshoekige cel"
+                        ],
+                        [
+                            "Tegen het licht",
+                            "Hangt af van de stofklasse",
+                            "Zachte, volle schaduw",
+                            "Uitzicht zichtbaar als silhouet"
+                        ],
+                        [
+                            "Opgevouwen",
+                            "Dun pakket",
+                            "Dikker pakket",
+                            "Dikker pakket"
+                        ],
+                        [
+                            "Luchtlaag voor het glas",
+                            "Nee",
+                            "Ja",
+                            "Ja"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Wat het opgevouwen pakket verraadt"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wat blijft er boven in het raam over als het gordijn helemaal omhoog is? Bij één laag liggen beide profielen tegen elkaar, met een smalle strook ertussen. Bij honingraatstof wordt die strook dikker. De reden is eenvoudig: de luchtkamers binnenin houden hun volume, ook samengedrukt. De close-ups van de bovenkant laten dat verschil duidelijk zien. In een smal raam kan een vol pakket het bovenste deel van het uitzicht afdekken. In een hoge woonkamer valt hetzelfde volume nauwelijks op. Meet daarom vooraf de afstand van de bovenrand van het glas tot het plafond. Komt het gordijn binnen de glaslat, controleer dan of die ruimte volstaat. Zo volgt er na de levering geen verrassing.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Wat vertellen de tweekleurige foto's?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Boven donkergrijs, onder wit. Op sommige beelden komen in één raam twee stoffen samen. Dat is geen versiering. Het is het spoor van het dag-en-nachtmodel, dat twee lagen in één mechanisme combineert. De lagen bewegen onafhankelijk van elkaar langs eigen rails. Overdag gaat het filterende deel omlaag. 's Avonds neemt het afsluitende deel het over. Bij een raam met zwart kader valt een uitvoering op met zwart boven en wit onder. Daar herhaalt de stof bewust de lijn van het kader. Een glazen wand waar antraciet een tegengestelde tint ontmoet, brengt een vergelijkbaar contrast naar het kantoor. De combinaties en de werking worden stap voor stap uitgelegd in de categorie <a href=\"/nl/dag-en-nacht-plisse-gordijnen/\">dag-en-nacht plisségordijnen</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Een foto lezen: vijf details"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het oog gaat eerst naar de kleur. De echte informatie zit echter aan de randen. Het bovenprofiel verraadt of het gordijn op de raamvleugel of aan de muur is bevestigd. De greep aan de onderlat wijst op bediening zonder koord. Door de kleine gaatjes in de plooien loopt het binnenkoord. De onderlinge afstand is gelijk. Ook de plooidiepte is een aanwijzing: bij de vollere varianten zijn de lagen dikker. De helderheid op de achtergrond zegt iets over de lichtdoorlatendheid. Tegen de zon in gefotografeerd wordt de tint lichter, in de schaduw wordt hetzelfde stuk donkerder. <em>Deze vijf punten op volgorde nalopen</em> is de kortste weg van beeld naar producteigenschappen.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Bovenprofiel: bevestigd op de raamvleugel, op het kozijn of aan het plafond?",
+                        "Onderprofiel en greep: wordt het gordijn met de hand bediend, hangt er een koord?",
+                        "Doorsnede van de stof: zigzag in één laag of zeshoekige honingraat?",
+                        "Lichtrichting: is de foto tegen de zon in of in de schaduw genomen?",
+                        "Kozijnkleur: past de profieltint bij het kader, of is het een bewust contrast?"
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Foto's tegen het licht: de lichtklasse inschatten"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een wit exemplaar met gaatjespatroon glanst als kant zodra het tegen de zon wordt gehouden. De antraciet stof op de raamvleugel is donker, maar laat toch licht door. Die twee beelden herinneren eraan dat kleur en verduistering niet direct samenhangen. De lichtdoorlatendheid hangt af van de klasse van het materiaal. Vitrage filtert en houdt de kamer licht. De effen klasse verzacht en maakt het silhouet erachter zwakker. De verduisterende klasse houdt met een coating of extra laag het meeste zonlicht tegen. Een foto geeft hierover een aanwijzing, geen meting. Het artikel <a href=\"/nl/hoe-kies-je-plisse-stof/\">hoe kies je plissé-stof</a> maakt het verschil tussen de klassen duidelijk. Voor slaapkamers die volledig donker moeten zijn, passen <a href=\"/nl/verduisterende-plisse-gordijnen/\">verduisterende plisségordijnen</a>.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Vitrageklasse: overdag blijft het uitzicht als silhouet zichtbaar en blijft de kamer licht.",
+                        "Effen klasse: het licht wordt zachter, overdag is binnen van buitenaf niet te zien.",
+                        "Verduisterende klasse: het meeste licht wordt tegengehouden, langs de randen kan iets doorschemeren.",
+                        "Honingraatopbouw: vormt in elke klasse een extra luchtlaag voor het glas."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Close-ups: profiel, greep en koordgaatjes"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een lens dicht bij het onderprofiel van een petrolgroen exemplaar toont meer dan een catalogusfoto. De koordgaatjes zitten op gelijke afstand midden in de plooien. Het binnenkoord loopt door die punten en houdt de stof strak tussen boven- en onderlat. Er hangt geen koord naar buiten. U pakt de greep en brengt het gordijn op hoogte. Bij een blauw model is goed te zien hoe de greep onder de vingers ligt. In huizen met jonge kinderen is dat detail van levensbelang. Een hangend koord geeft verwurgingsgevaar. Het <a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">artikel over het mechanisme</a> behandelt de functie van elk onderdeel op volgorde. De veiligheid van bediening zonder koord komt aan bod op de pagina <a href=\"/nl/kindveiligheid/\">kindveiligheid</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Dagelijks gebruik: naar de greep reiken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een groen gordijn dat aan de greep omlaag gaat: een eenvoudige, maar zeer leerzame scène. Op een gewone dag verandert het gordijn keer op keer van stand. Is de onderlat op ooghoogte bereikbaar, dan kost dat geen moeite. Bij een hoog raam kan de greep buiten bereik van uw vingertoppen raken. Voor zulke plekken zijn er twee oplossingen. De eerste is een gordijn dat vrij van boven naar beneden zakt. De tweede is het <a href=\"/nl/gemotoriseerd-plissegordijn/\">gemotoriseerde plisségordijn</a>, waarmee reiken helemaal overbodig wordt. Openen vanaf onder, boven of halverwege wordt uitgelegd in het <a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">artikel over de midden- en onderlat</a>. Bij ramen tot aan het plafond hoort die keuze helemaal aan het begin van de bestelling.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Systeemtype: wat een foto niet laat zien"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een opname legt één moment vast, maar toont niet hoe de beweging verloopt. Een groen blad voor een halfopen grijs exemplaar wekt een indruk. Het gordijn lijkt van boven én van onderen te openen. Zekerheid geeft alleen het systeemtype. Het horizontale type past bij standaardramen. Het verticale type bedekt brede glasvlakken en schuifdeuren vanaf de zijkant. Driehoekige, ronde en ovale systemen worden gemaakt voor glas met een bijzondere vorm. Er zijn ook varianten die tussen dubbel glas verborgen zitten. Omdat ze in het isolatieglas hangen, verzamelen ze geen stof. Alle typen zijn verzameld onder <a href=\"/nl/plisse-systemen/\">plisségordijnsystemen</a>. Elk systeem heeft een eigen beschrijving met tekeningen en technische notities.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ruimtes op de foto's en hun techniek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Caravan, glazen balkon, kantoor met glazen dak, zolderkamer met schuine wand. Die verscheidenheid is geen toeval, want plissé blinkt uit bij lastige ramen. Een caravanraam is smal en heeft ronde hoeken; een standaardproduct laat langs de randen kieren. Op een glazen balkon schuiven en vouwen de panelen, daarom verschilt de bevestiging. Bij glas in het dak voorkomt een gespannen opbouw dat de stof doorhangt. In een schuin raam volgt het mechanisme de hoek. De technische achtergrond van elke situatie staat in de gids <a href=\"/nl/plisse-toepassingen/\">toepassingsgebieden</a>. <a href=\"/nl/plissegordijn-voor-caravan/\">Plisségordijn voor caravan</a> en <a href=\"/nl/plissegordijn-voor-glazen-balkon/\">plisségordijn voor glazen balkon</a> behandelen de eerste twee. Het <a href=\"/nl/plafondplissegordijn/\">plafondplisségordijnsysteem</a> en het <a href=\"/nl/plissegordijn-voor-schuin-raam/\">plisségordijn voor schuin raam</a> vullen de andere twee aan.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Ruimtes op de foto's en hun technische antwoord",
+                    "columns": [
+                        "Plek op de foto",
+                        "Technisch aandachtspunt",
+                        "Bijbehorende pagina"
+                    ],
+                    "rows": [
+                        [
+                            "Caravanraam",
+                            "Op maat van klein glas met ronde hoeken",
+                            "Plisségordijn voor caravan"
+                        ],
+                        [
+                            "Paneel van een glazen balkon",
+                            "Bevestiging voor schuivende panelen, montage met haken",
+                            "Plisségordijn voor glazen balkon"
+                        ],
+                        [
+                            "Kantoor met glazen dak",
+                            "Gespannen geleiding onder horizontaal glas",
+                            "Plafondplisségordijnsysteem"
+                        ],
+                        [
+                            "Raam in een schuine wand",
+                            "Systeem dat de hoek volgt",
+                            "Plisségordijn voor schuin raam"
+                        ],
+                        [
+                            "Keuken en badkamer",
+                            "Damp, vet, makkelijk schoonmaken",
+                            "Pagina's voor keuken, badkamer en wc"
+                        ],
+                        [
+                            "Glazen schuifdeur",
+                            "Brede opening, verdeeld in panelen",
+                            "Verticaal plisségordijnsysteem"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Een brede deur in panelen verdelen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Drie panelen naast elkaar over een brede deur bedekken de hele doorgang zonder onderbreking. Verdelen in plaats van één groot vlak is hier een bewuste ontwerpkeuze. Elk paneel zit op zijn eigen vleugel, zodat alleen het deel opengaat waar u doorloopt. Ook bij service is dat handig: een defect paneel haalt u los zonder de rest. Worden de maten zorgvuldig genomen, dan vallen de naden nauwelijks op. Gelijkheid is hier een vereiste. Ongelijke breedtes verstoren de lijn van de plooien. Denkt u aan een vergelijkbare opstelling, tel dan eerst uit hoeveel delen de deur heeft. Bij schuifdeuren biedt een <a href=\"/nl/verticaal-plissegordijn/\">verticaal plisségordijn</a> dat opzij schuift meestal een vloeiendere doorgang.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Foto's van badkamer en keuken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een half neergelaten beige duo laat in de badkamer daglicht binnen en houdt blikken tegen. Voor privacy is geen volledig gesloten vlak nodig; dit beeld bewijst het. In een natte ruimte draait alles om vocht. Gewenst zijn een stof die na een douchebeurt snel droogt en aluminium dat niet roest. Het zandkleurige honingraatmodel in de keuken beantwoordt een andere vraag. Bij het fornuis hoopt vetdamp zich op en is vaker schoonmaken nodig. Met de onderkant dicht en de bovenkant open blijft het aanrecht licht. Inkijk vanaf de straat wordt lastiger. Voor de badkamer is er het <a href=\"/nl/plissegordijn-voor-badkamer-en-wc/\">plisségordijn voor badkamer en wc</a>. Tips voor de keuken staan bij <a href=\"/nl/plissegordijn-voor-keuken/\">plisségordijn voor keuken</a>. Voor onderhoud is er het <a href=\"/nl/hoe-reinig-je-een-plissegordijn/\">artikel over reinigen</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Foto's van kantoor en werkplek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een bestuursverdieping onder een glazen dak, een directiekamer met tuinzicht, bureaus achter glas. In bedrijfsruimtes liggen de prioriteiten anders: comfort bij het beeldscherm gaat vóór esthetiek. Schittering op het scherm vermoeit de ogen. Een materiaal dat de zon verzacht zonder haar weg te nemen, volstaat daarom aan veel bureaus. In presentatiezalen ontstaat juist behoefte aan volledige duisternis. Heeft één gevel meerdere ramen, dan telt ook een uniforme buitenkant. Wie vanaf de straat kijkt, leest de discipline van het gebouw af aan die eenvormigheid. Adviezen voor zulke ruimtes zijn gebundeld onder <a href=\"/nl/plissegordijn-voor-kantoor/\">plisségordijn voor kantoor</a>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Ramen met roeden en stenen omlijsting"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een crèmekleurig gordijn met vitragestof vormt achter roedenramen een rustige achtergrond. De les van deze opname is eenvoudig. Plissé zit op het glas achter de roeden. De versiering van het raam blijft onbedekt. Roeden, bogen en stenen lijsten blijven zoals ze zijn. Het andere voorbeeld, een raam met stenen omlijsting, bevestigt hetzelfde principe. In oude panden met dikke muren is de dagkant diep. Het gordijn verdwijnt in die nis. Meten vraagt in zulke gebouwen extra zorg, want oude kozijnen staan vaak niet precies haaks. Noteer vóór de productie de afwijking tussen de maten onder, in het midden en boven. Een verschuiving van een millimeter kan onderaan de dagkant een smalle lichtspleet geven.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarom ziet een kleur er op het scherm anders uit?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dezelfde stof kan op twee telefoons verschillend van tint lijken. De eerste oorzaak is de witbalans van de camera. Onder een warme lamp schuift grijs naar geel. De tweede is de instelling van het scherm. Een fel ingesteld paneel laat lichte tinten verbleken en donkere dieper ogen. De derde factor is de opnamehoek. Met de zon achter de stof oogt een beeld bleker, door het licht dat erdoorheen valt. De galerij geeft dus ideeën, maar is geen kleurkaart. <u>Voor de definitieve kleur</u> is een staal de betrouwbaarste referentie. Bekijk het voor het glas, op verschillende momenten van de dag. Een <a href=\"/nl/gratis-stofmonster/\">gratis stofstaal</a> vraagt u aan via één formulier. Alle tinten staan in het overzicht <a href=\"/nl/plissegordijn-kleuren/\">kleuren van plisségordijnen</a>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Waar het verschil tussen scherm en werkelijkheid vandaan komt",
+                    "columns": [
+                        "Factor",
+                        "Effect op het beeld",
+                        "Praktische maatregel"
+                    ],
+                    "rows": [
+                        [
+                            "Witbalans van de camera",
+                            "Grijs en beige worden warmer of koeler",
+                            "Het staal bij daglicht bekijken"
+                        ],
+                        [
+                            "Schermhelderheid",
+                            "Lichte tinten verbleken, donkere worden dieper",
+                            "Op meer dan één apparaat kijken"
+                        ],
+                        [
+                            "Foto tegen het licht",
+                            "De stof lijkt lichter dan hij is",
+                            "Zowel in de schaduw als in de zon beoordelen"
+                        ],
+                        [
+                            "Kleur van kozijn en muur",
+                            "Kleuren ernaast laten de stof anders ogen",
+                            "Het staal voor het kozijn houden"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Studiofoto of foto in huis: het verschil"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een studioraam en een gewoon raam in de woonkamer vertellen niet hetzelfde. In de studio branden vaste lampen; schaduwen vervagen en kleuren blijven neutraal. Daarom ligt naast het grijze exemplaar in de toonruimte een rode kleurenwaaier. Zo is de tint te vergelijken. Beelden uit een woning tonen juist de reflectie van meubels en de warmte van muurverf. Ook de schaduw van de gevel is te zien. Samen gelezen geven ze een evenwichtiger beeld. De catalogusfoto toont de kern van de kleur, de foto in huis het dagelijkse effect. Twijfelt u, geef dan meer gewicht aan het tweede soort. Een woning is nooit zo kaal als een studio.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Afstemmen op de kozijnkleur"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zwart kader, houten vleugel, licht kunststof. Op de meeste foto's is de profieltint gekozen als verlengstuk van het kozijn. Die keuze zet de stof op de voorgrond en laat het metaalwerk bijna verdwijnen. De omgekeerde aanpak kan ook. Een bleek profiel op een donker kozijn maakt van het gordijn een bewuste lijn. Het beige exemplaar voor een houten raam laat zien hoe een zachte overgang ontstaat. Het geplooide doek vult de warme houttint aan zonder haar na te bootsen. De profielkleur kiest u bij het bestellen als aparte optie. Welke tint bij welk product past, ziet u op de productkaarten in <a href=\"/nl/plissegordijn-modellen/\">plisségordijn modellen</a>. Een lat in dezelfde tint als het raamkader geeft kleine kamers een rustige eenheid.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Een look naar uw eigen raam overbrengen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zes stappen volstaan. Eerst noteert u de foto die u aanspreekt en zoekt u de categorie erbij. De tint controleert u met een staal. De maat neemt u aan het glas zelf. Daarbij wordt het verschil tussen montage binnen en buiten het kozijn duidelijk. De montagewijze volgt uit wat het kozijn toelaat. Op ramen gebruikt u geschroefd, gelijmd of met beugels. Met haken is alleen bedoeld voor een glazen balkon. Als laatste vult u breedte en hoogte in en ziet u direct het bedrag. Twijfelt u, dan helpen de <a href=\"/nl/meetgids/\">meetgids</a> en de <a href=\"/nl/gratis-meetondersteuning/\">gratis meetondersteuning</a>. De montagevolgorde per bevestiging staat in de <a href=\"/nl/montagehandleiding/\">montagehandleiding</a>. De prijs ziet u binnen enkele seconden in de <a href=\"/nl/plissegordijn-prijscalculator/\">prijscalculator</a>.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "De groep, kleur en profieltint op de gekozen foto noteren.",
+                        "De bijbehorende categorie en het product zoeken.",
+                        "De kleur met een gratis stofstaal aan het raam controleren.",
+                        "Breedte en hoogte met een stalen rolmaat op meerdere punten meten.",
+                        "De montagewijze kiezen die bij het kozijn past.",
+                        "De maten invullen, de prijs bekijken en de bestelling afronden."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 3,
+                    "text": "Veelgemaakte fouten bij kiezen op basis van een foto"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De meest voorkomende vergissing is de tint bepalen op het scherm. Daarna volgt het vergeten van het raamtype. Een uitvoering op een schuifdeur past niet één op één op een gewone vleugel. De derde fout is honingraat en duo voor hetzelfde houden. Het een verzacht het licht, het ander filtert als vitrage. Een ander probleem is de maat schatten aan de verhoudingen op de foto. Elk raam vraagt zijn eigen maat. Al een millimeter afwijking kan de stof langs de rand laten schuren. Tot slot wordt de bevestiging overgeslagen. Geschroefd kiezen op een kozijn waarin niet geboord mag worden, geeft na levering een vervelende verrassing. De tabel hieronder geeft per fout <strong>de bijbehorende oplossing</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Veelgemaakte fouten en oplossingen",
+                    "columns": [
+                        "Fout",
+                        "Waarom gebeurt het?",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "Kleur op het scherm kiezen",
+                            "Camera en scherm veranderen de tint",
+                            "Een stofstaal aanvragen"
+                        ],
+                        [
+                            "Raamtype overslaan",
+                            "Schuifdeur en vleugel vragen een ander systeem",
+                            "De systeempagina's bekijken"
+                        ],
+                        [
+                            "Honingraat en duo verwarren",
+                            "Van een afstand lijken beide vol",
+                            "Naar de doorsnede op een close-up kijken"
+                        ],
+                        [
+                            "Maat schatten",
+                            "Een foto geeft geen schaal",
+                            "Meten volgens de meetgids"
+                        ],
+                        [
+                            "Montagewijze uitstellen",
+                            "Niet elk kozijn laat elke methode toe",
+                            "Vooraf nagaan of boren mag en wat de ondergrond is"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Foto's bij beoordelingen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elke beoordeling die na de levering wordt geschreven, wordt een concreet referentiepunt voor de volgende bezoeker. Wie foto's aan het beoordelingsformulier toevoegt, kan apart toestemmen in publicatie in de winkelgalerij. Die toestemming is vrijwillig. Zonder toestemming komt het beeld niet in de galerij. Een beeld van iemands eigen kamer maakt een oprechtere indruk dan een studio-opname. De echte sfeer van de ruimte blijft erin bewaard. Ook de textuur van de spullen en de sporen van het dagelijks leven blijven zichtbaar. Gedeelde ervaringen zijn gebundeld onder <a href=\"/nl/klantbeoordelingen/\">klantbeoordelingen</a>. Voor uitvoeringen in zakelijke projecten kunt u de <a href=\"/nl/referenties/\">referenties</a> bekijken. Bij grotere aantallen biedt <a href=\"/nl/project-en-serieproductie/\">project- en serieproductie</a> een aparte route.</p>"
                 }
             ]
         }

@@ -66,9 +66,9 @@
     </div>
 @else
     <div {{ $attributes->class(['product-card group relative flex h-full min-w-0', 'flex-col' => ! $listed, 'flex-row' => $listed]) }} @if ($publicId !== null) data-item="{{ $publicId }}" @endif @if (! $inStock) data-sold-out @endif @if ($listed) data-layout="list" @endif data-product-card>
-        <x-store.corner-marks class="[&_.corner-mark]:border-text-strong opacity-0 motion-safe:transition-opacity motion-safe:duration-300 group-hover:opacity-100 group-focus-within:opacity-100" />
+        <x-store.corner-marks class="product-card-marks" />
         <div @class(['product-card-media relative block', 'w-2/5 max-w-48 shrink-0 self-start' => $listed])>
-            <span class="blueprint-lg relative block aspect-square overflow-hidden">
+            <span class="product-card-picture">
                 @if ($image !== null)
                     {{-- The name and the price lead to the same page, so this picture link stays out of the tab order and the reading order. Without a picture there is no link, so no link is left without text. --}}
                     <x-store.link :href="$url" class="block size-full" tabindex="-1" aria-hidden="true">
@@ -119,9 +119,9 @@
                 </div>
             @endif
         </div>
-        <div @class(['product-card-body flex min-w-0 flex-1 flex-col gap-title-desc p-card-compact'])>
-            <div class="product-card-row flex min-w-0 items-center justify-between gap-3">
-                <x-store.link :href="$url" class="product-card-name type-card-title min-w-0 break-words hyphens-auto" title="{{ $name }}">@if ($splitsName){{ $nameHead }}<br>{{ $nameTail }}@else{{ $name }}@endif</x-store.link>
+        <div class="product-card-body product-card-stack">
+            <div class="product-card-row product-card-line">
+                <x-store.link :href="$url" class="product-card-name product-card-title" title="{{ $name }}">@if ($splitsName){{ $nameHead }}<br>{{ $nameTail }}@else{{ $name }}@endif</x-store.link>
                 @if ($price !== null)
                     <x-store.link :href="$url" class="product-card-price">
                         <x-store.price :amount="$price" :compare-at="$compareAt" :starting-from="$fromPrice && $size === null" />

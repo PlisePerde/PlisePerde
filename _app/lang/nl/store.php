@@ -132,6 +132,7 @@ return [
         'total_with_vat' => 'Totaal incl. btw',
     ],
     'category_guide' => 'Gids: :name',
+    'gallery_guide' => 'Plisségalerij: van raamfoto tot stofkeuze',
     'read_more' => 'Meer lezen',
     'read_less' => 'Minder tonen',
     'leave_empty' => 'Laat dit veld leeg',
@@ -709,6 +710,7 @@ return [
         'too_many' => 'Te veel pogingen; probeer het later opnieuw.',
     ],
     'blog' => [
+        'guide_title' => 'Leeskaart voor de artikelen over plissés',
         'title' => 'Blog',
         'heading' => 'Blog over plisségordijnen',
         'intro' => 'Artikelen over het kiezen, inmeten en onderhouden van plisségordijnen.',
@@ -878,9 +880,10 @@ return [
         'routes' => [
             'contact' => ['name' => 'Contact', 'summary' => 'Bereik ons via telefoon, WhatsApp of e-mail.'],
         ],
-        'bank' => ['heading' => 'Bankrekeningen', 'holder' => 'Rekeninghouder', 'iban' => 'IBAN', 'currency' => 'Valuta'],
-        'dealer' => ['title' => 'Dealeraanvraag', 'text' => 'Vul het aanvraagformulier in om aan te sluiten bij het dealernetwerk.', 'action' => 'Aanvraagformulier openen'],
+        'bank' => ['heading' => 'Bankrekeningen', 'holder' => 'Rekeninghouder', 'iban' => 'IBAN', 'currency' => 'Valuta', 'copy' => 'IBAN kopiëren', 'copied' => 'Gekopieerd', 'copy_holder' => 'Rekeninghouder kopiëren', 'copy_failed' => 'Kopiëren mislukt; selecteer de IBAN en kopieer hem.'],
+        'dealer' => ['title' => 'Dealeraanvraag', 'text' => 'Vul het aanvraagformulier in om aan te sluiten bij het dealernetwerk.', 'action' => 'Aanvraagformulier openen', 'network_title' => 'Een dealernetwerk van Turkije tot Europa', 'network_count' => 'Landen voor aanvragen', 'network_intro' => 'Aanvragen zijn mogelijk vanuit alle onderstaande landen.', 'countries' => '{1} :count land|[2,*] :count landen', 'apply' => 'Naar de aanvraag'],
         'gallery' => ['index' => 'Galerijgroepen', 'count' => '{1} :count foto|[2,*] :count foto’s'],
+        'references' => ['index' => 'Referentiegroepen', 'count' => '{1} :count merk|[2,*] :count merken', 'total' => 'Referenties in totaal', 'cta_title' => 'Vertel ons over uw project', 'cta_text' => 'Schrijf ons voor zakelijke offertes en grote bestellingen.'],
     ],
     'catalogs' => [
         'heading' => 'Alle catalogi',

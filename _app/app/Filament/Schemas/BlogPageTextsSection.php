@@ -13,7 +13,7 @@ use Filament\Schemas\Components\Tabs\Tab;
 
 /**
  * The words of the blog index that are not a post (spec 093, docs/06-panels/blueprints/admin-blog-category.md): the introduction, the
- * block that says who writes the guides, and the one next step, one tab per active language. State lives under `texts.{locale}.{field}`
+ * block that says who writes the guides, the one next step and the guide below the list (ADR-0824), one tab per active language. State lives under `texts.{locale}.{field}`
  * and is saved by `BlogPageTexts` from the Blog SEO screen.
  */
 final class BlogPageTextsSection
@@ -32,6 +32,7 @@ final class BlogPageTextsSection
                 Textarea::make($prefix.'.cta_text')->label(__('seo_panel.blog_texts.cta_text'))->maxLength(400)->rows(2),
                 TextInput::make($prefix.'.cta_label')->label(__('seo_panel.blog_texts.cta_label'))->maxLength(60),
                 TextInput::make($prefix.'.cta_url')->label(__('seo_panel.blog_texts.cta_url'))->helperText(__('seo_panel.blog_texts.cta_url_hint'))->maxLength(255)->regex('~^(/[^\s]*|https?://[^\s]+)$~'),
+                RichTextField::make($prefix.'.lower_text')->label(__('seo_panel.blog_texts.lower_text'))->helperText(__('seo_panel.blog_texts.lower_text_hint'))->maxLength(20000),
             ]);
         }
 

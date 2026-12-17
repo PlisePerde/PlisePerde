@@ -132,6 +132,7 @@ return [
         'total_with_vat' => 'Total incl. VAT',
     ],
     'category_guide' => ':name Guide',
+    'gallery_guide' => 'Pleated Blinds Gallery: From Window Photos to Fabric Choice',
     'read_more' => 'Read More',
     'read_less' => 'Show Less',
     'leave_empty' => 'Leave this field empty',
@@ -709,6 +710,7 @@ return [
         'too_many' => 'You have tried too many times; please try again later.',
     ],
     'blog' => [
+        'guide_title' => 'Pleated Blind Articles: A Reading Map',
         'title' => 'Blog',
         'heading' => 'Pleated Blind Blog',
         'intro' => 'Articles on choosing, measuring for, and caring for blinds.',
@@ -878,9 +880,10 @@ return [
         'routes' => [
             'contact' => ['name' => 'Contact', 'summary' => 'Reach us by phone, WhatsApp or e-mail.'],
         ],
-        'bank' => ['heading' => 'Bank Accounts', 'holder' => 'Account Holder', 'iban' => 'IBAN', 'currency' => 'Currency'],
-        'dealer' => ['title' => 'Dealer Application', 'text' => 'Fill in the application form to join the dealer network.', 'action' => 'Open the Application Form'],
+        'bank' => ['heading' => 'Bank Accounts', 'holder' => 'Account Holder', 'iban' => 'IBAN', 'currency' => 'Currency', 'copy' => 'Copy IBAN', 'copied' => 'Copied', 'copy_holder' => 'Copy Account Holder', 'copy_failed' => 'Copying failed; select the IBAN and copy it.'],
+        'dealer' => ['title' => 'Dealer Application', 'text' => 'Fill in the application form to join the dealer network.', 'action' => 'Open the Application Form', 'network_title' => 'A Dealer Network from Türkiye to Europe', 'network_count' => 'Countries Open to Applications', 'network_intro' => 'Applications are accepted from every country listed below.', 'countries' => '{1} :count country|[2,*] :count countries', 'apply' => 'Go to the Application'],
         'gallery' => ['index' => 'Gallery Groups', 'count' => '{1} :count photo|[2,*] :count photos'],
+        'references' => ['index' => 'Reference Groups', 'count' => '{1} :count brand|[2,*] :count brands', 'total' => 'References in Total', 'cta_title' => 'Tell Us About Your Project', 'cta_text' => 'Write to us for corporate quotes and bulk orders.'],
     ],
     'catalogs' => [
         'heading' => 'All Catalogs',

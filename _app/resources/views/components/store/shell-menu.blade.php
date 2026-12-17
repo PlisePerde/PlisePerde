@@ -44,7 +44,19 @@
         <nav aria-label="{{ __('store.top_menu') }}" class="mt-6" data-shell-top-menu>
             <ul role="list" class="flex flex-col">
                 @foreach ($topMenu as $item)
-                    <li><x-store.link :href="$item['url']" :prefetch="$item['url'] !== \App\Services\Content\LinkTarget::PLACEHOLDER" :target="$item['new_tab'] ? '_blank' : null" :rel="$item['external'] ? 'noopener' : null" class="tap type-body flex min-h-11 items-center break-words text-text-strong active:bg-surface-sunken">{{ $item['label'] }}</x-store.link></li>
+                    <li class="relative min-w-0">
+                        <x-store.link :href="$item['url']" :prefetch="$item['url'] !== \App\Services\Content\LinkTarget::PLACEHOLDER" :target="$item['new_tab'] ? '_blank' : null" :rel="$item['external'] ? 'noopener' : null" @class(['tap type-body flex min-h-11 items-center break-words text-text-strong active:bg-surface-sunken', 'pe-12' => ! empty($item['children'])])>{{ $item['label'] }}</x-store.link>
+                        @if (! empty($item['children']))
+                            <details data-submenu class="group">
+                                <summary class="tap disclosure-summary absolute inset-e-0 top-0 inline-flex size-11 cursor-pointer items-center justify-center text-text-body"><x-store.icon name="chevron-down" size="sm" class="group-open:rotate-180" /><span class="sr-only">{{ __('storefront_states.submenu', ['name' => $item['label']]) }}</span></summary>
+                                <ul role="list" class="flex flex-col pb-2 ps-4">
+                                    @foreach ($item['children'] as $child)
+                                        <li><x-store.link :href="$child['url']" :target="$child['new_tab'] ? '_blank' : null" :rel="$child['external'] ? 'noopener' : null" class="tap drawer-sublink">{{ $child['label'] }}</x-store.link></li>
+                                    @endforeach
+                                </ul>
+                            </details>
+                        @endif
+                    </li>
                 @endforeach
             </ul>
         </nav>

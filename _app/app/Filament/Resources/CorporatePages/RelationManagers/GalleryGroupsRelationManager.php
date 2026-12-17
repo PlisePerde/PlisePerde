@@ -42,16 +42,19 @@ final class GalleryGroupsRelationManager extends RelationManager
     #[\Override]
     protected static string $relationship = 'galleryGroups';
 
+    /** The pages that hold groups: the gallery's photo groups and the References page's logo groups (spec 098, ADR-0823). */
+    private const array PAGES = [CorporatePageKey::Gallery, CorporatePageKey::References];
+
     public static function canViewForRecord(Model $ownerRecord, string $pageClass): bool
     {
         return $ownerRecord instanceof Page
-            && $ownerRecord->corporate?->corporate_key === CorporatePageKey::Gallery
+            && in_array($ownerRecord->corporate?->corporate_key, self::PAGES, true)
             && parent::canViewForRecord($ownerRecord, $pageClass);
     }
 
     public static function getTitle(Model $ownerRecord, string $pageClass): string
     {
-        return __('admin.corporate.gallery.title');
+        return self::holdsLogos($ownerRecord) ? __('admin.corporate.references.title') : __('admin.corporate.gallery.title');
     }
 
     public function form(Schema $schema): Schema
@@ -59,13 +62,18 @@ final class GalleryGroupsRelationManager extends RelationManager
         return FormLayout::single($schema, [
             FormLayout::card(__('form_layout.cards.general'), [
                 Toggle::make('is_visible')->label(__('admin.corporate.gallery.is_visible'))->default(true),
-                LibraryGallery::make('pictures')->label(__('admin.corporate.gallery.pictures'))->helperText(__('admin.corporate.gallery.pictures_hint'))
+                LibraryGallery::make('pictures')
+                    ->label(self::holdsLogos($this->getOwnerRecord()) ? __('admin.corporate.references.logos') : __('admin.corporate.gallery.pictures'))
+                    ->helperText(self::holdsLogos($this->getOwnerRecord()) ? __('admin.corporate.references.logos_hint') : __('admin.corporate.gallery.pictures_hint'))
                     ->collection(GalleryGroup::PICTURES_COLLECTION)->maxFiles(config()->integer('uploads.gallery_group_max_files'))->columnSpanFull()
-                    // The stored name is the group's name and the next free number (plise-perde-1.webp), never the camera's name (ICR-39).
-                    ->fileNameUsing(static fn (Media $source, Get $get): string => app(ReadableFolders::class)->numberedName(
+                    // A photo is stored under the group's name and the next free number (plise-perde-1.webp), never the camera's name (ICR-39);
+                    // a logo keeps its library name, the brand (hunter-douglas.webp).
+                    ->fileNameUsing(fn (Media $source, Get $get): string => app(ReadableFolders::class)->numberedName(
                         GalleryGroup::class,
                         GalleryGroup::PICTURES_COLLECTION,
-                        pathinfo(app(SeoFileName::class)->make((string) $get('translations.'.app(Locales::class)->default()->code.'.name'), 'webp'), PATHINFO_FILENAME),
+                        self::holdsLogos($this->getOwnerRecord())
+                            ? pathinfo($source->file_name, PATHINFO_FILENAME)
+                            : pathinfo(app(SeoFileName::class)->make((string) $get('translations.'.app(Locales::class)->default()->code.'.name'), 'webp'), PATHINFO_FILENAME),
                         pathinfo($source->file_name, PATHINFO_EXTENSION) ?: 'webp',
                     )),
             ]),
@@ -131,6 +139,12 @@ final class GalleryGroupsRelationManager extends RelationManager
                     }),
                 DeleteAction::make(),
             ]);
+    }
+
+    /** A logo group keeps each logo's own file name (the brand); a photo group names its pictures after the group. */
+    private static function holdsLogos(Model $page): bool
+    {
+        return $page instanceof Page && $page->corporate?->corporate_key === CorporatePageKey::References;
     }
 
     private static function nameOf(GalleryGroup $record): string

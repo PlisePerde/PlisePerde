@@ -119,5 +119,7 @@ return [
         'cta_label' => 'Düğme Yazısı',
         'cta_url' => 'Düğme Adresi',
         'cta_url_hint' => 'Sitenin kendi sayfası için / ile başlayan yolu (ör. /olcu-rehberi/) ya da tam adresi yazın.',
+        'lower_text' => 'Liste Altı Metni',
+        'lower_text_hint' => 'Blog listesinin altında, ilk sayfada katlanan bir rehber olarak görünür. Ara başlık (H2), liste ve tablo kullanılabilir; başlıklar sayfanın içindekiler listesine girer.',
     ],
 ];

@@ -119,5 +119,7 @@ return [
         'cta_label' => 'Button Label',
         'cta_url' => 'Button Address',
         'cta_url_hint' => 'For a page of the site, write the path that starts with / (for example /measuring-guide/), or a full address.',
+        'lower_text' => 'Text Below the List',
+        'lower_text_hint' => 'Shown below the blog list, on the first page only, as a folding guide. Subheadings (H2), lists and tables may be used; the headings make up its contents list.',
     ],
 ];

@@ -119,5 +119,7 @@ return [
         'cta_label' => 'Libellé du bouton',
         'cta_url' => 'Adresse du bouton',
         'cta_url_hint' => 'Pour une page du site, écrivez le chemin qui commence par / (par exemple /guide-de-mesure/) ou une adresse complète.',
+        'lower_text' => 'Texte sous la liste',
+        'lower_text_hint' => 'S’affiche sous la liste du blog, sur la première page seulement, sous forme de guide dépliable. Intertitres (H2), listes et tableaux sont possibles ; les intertitres forment son sommaire.',
     ],
 ];

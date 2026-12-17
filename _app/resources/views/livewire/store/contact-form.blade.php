@@ -47,7 +47,7 @@
                         <x-store.link :href="$privacyLink['url']" class="tap inline-flex items-center underline">{{ $privacyLink['label'] }}</x-store.link>
                     @endif
                 </p>
-                <div><x-store.button type="submit" variant="primary" wire:loading.attr="disabled">{{ __('contact_form.send') }}</x-store.button></div>
+                <x-store.button type="submit" variant="primary" class="w-full" wire:loading.attr="disabled" data-contact-submit>{{ __('contact_form.send') }}</x-store.button>
             </form>
         @endif
     @endif

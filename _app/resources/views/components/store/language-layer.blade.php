@@ -3,18 +3,34 @@
 @php
     $languages = app(\App\Services\Store\LanguageSwitcher::class)->links($alternates);
     $currencies = app(\App\Services\Regions\CurrencyChoices::class)->options();
+    $regions = app(\App\Services\Regions\RegionChoices::class);
+    $countries = $regions->options();
     $missing = array_values(array_filter($languages, static fn (array $link): bool => $link['url'] === null));
     $liveNames = count($languages) > 1 ? app(\App\Services\Store\Language\LanguageTargets::class)->liveQueryNames(request()) : null;
 @endphp
 
-{{-- What the language and currency controls of a page share, drawn once per page outside any drawer or header: the phone's bottom sheet, one notice per language this page does not exist in, and the query names of a page that rewrites its own address. --}}
-@if (count($languages) > 1 || $currencies !== [])
+{{-- What the language, currency and country controls of a page share, drawn once per page outside any drawer or header: the phone's bottom sheet, the "show all" window (spec 099), one notice per language this page does not exist in, and the query names of a page that rewrites its own address. --}}
+@if (count($languages) > 1 || $currencies !== [] || $countries !== [])
     <x-store.bottom-sheet name="store-locale" :title="__('language_menu.title')" data-locale-sheet>
         <div class="-mx-card -my-2 flex flex-col">
             <x-store.language-links :links="$languages" class="pb-2" />
             <x-store.currency-choices :choices="$currencies" class="border-t border-border pb-2" />
+            <x-store.country-choices :choices="$regions->featured()" class="border-t border-border pb-2" />
+            <button type="button" class="tap locale-row locale-all-button" aria-haspopup="dialog" data-locale-all>
+                <span class="min-w-0 flex-1">{{ __('language_menu.show_all') }}</span>
+                <x-store.icon name="chevron-right" size="sm" />
+            </button>
         </div>
     </x-store.bottom-sheet>
+    {{-- The window repeats the sheet's languages and currencies (the script copies them in as it opens) and asks for the full country list then, so no page carries a second copy of either. --}}
+    <x-store.dialog name="store-locale-all" :title="__('language_menu.title')" size="xl" data-locale-dialog>
+        <div class="locale-all -mx-card -my-2">
+            <div class="locale-all-side" data-locale-all-side></div>
+            @if ($countries !== [])
+                <livewire:store.country-list />
+            @endif
+        </div>
+    </x-store.dialog>
 @endif
 
 @foreach ($missing as $link)

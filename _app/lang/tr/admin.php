@@ -1316,6 +1316,7 @@ return [
             'pictures' => 'Resimler',
             'pictures_hint' => 'Resimleri medya kütüphanesinden seçin ya da yükleyin. Dosya adı grup adı ve sıra numarasıdır. Alt metni Medya ekranında yazın.',
         ],
+        'references' => ['title' => 'Referans Grupları', 'logos' => 'Logolar', 'logos_hint' => 'Logoları medya kütüphanesinin Referanslar klasöründen seçin ya da yükleyin. Sitede logonun altında Medya ekranındaki başlığı yazar; Avrupa markasında ülkeyi "Marka — Ülke" biçiminde ekleyin (Hunter Douglas — Hollanda).'],
     ],
     'catalogs' => [
         'title' => 'Kataloglar',

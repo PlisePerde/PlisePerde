@@ -4,11 +4,14 @@ declare(strict_types=1);
 
 namespace App\Services\Content;
 
+use App\Data\Media\ResponsiveImage;
 use App\Enums\PublicationStatus;
 use App\Models\CatalogPage;
 use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\Slug;
+use App\Services\Media\DefaultPictures;
+use App\Services\Media\ResponsiveImages;
 use App\Services\Routing\ContentUrl;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -19,7 +22,7 @@ use Illuminate\Support\Facades\DB;
  * page changes its card, its structured data and its breadcrumb at once; a page that is not published and ready in the
  * language shown is never linked.
  *
- * @phpstan-type Link array{name: string, summary: string|null, url: string, path: string}
+ * @phpstan-type Link array{name: string, summary: string|null, url: string, path: string, image: ResponsiveImage|null}
  * @phpstan-type Crumb array{name: string, url: string}
  */
 final class CatalogPages
@@ -27,7 +30,7 @@ final class CatalogPages
     /** @var array<string, Collection<int, CatalogPage>> the published catalog pages of one language, read once per request */
     private array $loaded = [];
 
-    public function __construct(private ContentUrl $urls) {}
+    public function __construct(private ContentUrl $urls, private ResponsiveImages $images, private DefaultPictures $defaults) {}
 
     /**
      * The catalog row of a catalog page; null for the hub and for any other page.
@@ -117,7 +120,7 @@ final class CatalogPages
     {
         return $this->loaded[$locale] ??= CatalogPage::query()
             ->whereHas('page', static fn ($pages) => $pages->where('kind', Page::KIND_CATALOG)->where('status', PublicationStatus::Published))
-            ->with(['page.translations' => static fn ($translations) => $translations->select(['id', 'page_id', 'locale', 'title', 'summary', 'is_ready'])])
+            ->with(['page.translations' => static fn ($translations) => $translations->select(['id', 'page_id', 'locale', 'title', 'summary', 'is_ready']), 'category.media'])
             ->orderBy('sort_order')->orderBy('id')->get()
             ->filter(static fn (CatalogPage $catalog): bool => $catalog->page?->translation($locale)?->is_ready === true)
             ->values();
@@ -137,7 +140,9 @@ final class CatalogPages
             $slug = $slugs->get($catalog->page_id);
 
             if ($translation instanceof PageTranslation && is_string($slug)) {
-                $links[] = ['name' => $translation->title, 'summary' => $translation->summary, 'url' => $this->urls->absolute($slug, $locale), 'path' => $this->urls->path($slug, $locale)];
+                // The picture of a catalogue is the cover of the category it presents, else the default category picture (spec 098 §6, ADR-0822).
+                $cover = $catalog->category?->getFirstMedia('cover') ?? $this->defaults->category();
+                $links[] = ['name' => $translation->title, 'summary' => $translation->summary, 'url' => $this->urls->absolute($slug, $locale), 'path' => $this->urls->path($slug, $locale), 'image' => $this->images->for($cover)];
             }
         }
 

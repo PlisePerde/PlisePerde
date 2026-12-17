@@ -88,7 +88,8 @@ final class PageListings
         }
 
         if ($region !== null) {
-            $sections[] = $this->section($trans('store.service_regions.products', ['place' => (string) ($region['place'] ?? '')]), (array) ($region['products'] ?? []));
+            $allProducts = is_string($region['allProductsPath'] ?? null) ? [['name' => $trans('shopping.section.view_all'), 'path' => $region['allProductsPath']]] : [];
+            $sections[] = $this->section($trans('store.service_regions.products', ['place' => (string) ($region['place'] ?? '')]), [...(array) ($region['products'] ?? []), ...$allProducts]);
             $sections[] = $this->section($trans('store.service_regions.children.'.($region['level'] ?? 'country')), (array) ($region['children'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.siblings'), (array) ($region['siblings'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.parent'), is_array($region['parent'] ?? null) ? [$region['parent']] : []);
@@ -102,6 +103,20 @@ final class PageListings
         $sections[] = $this->section($trans('store.corporate.heading'), (array) ($view['corporateCards'] ?? []));
         $corporate = is_array($view['corporate'] ?? null) ? $view['corporate'] : null;
 
+        // The bank page's slips (spec 098 §4): the bank, the IBAN as it is typed, the holder and the currency, the same values the page copies.
+        $accounts = array_map(static fn (array $account): string => implode("\n", [
+            '- '.MarkdownEscape::inline((string) $account['bank_name']),
+            '  - '.MarkdownEscape::inline($trans('store.corporate.bank.iban')).': '.$account['iban'],
+            '  - '.MarkdownEscape::inline($trans('store.corporate.bank.holder')).': '.MarkdownEscape::inline((string) $account['account_holder']),
+            '  - '.MarkdownEscape::inline($trans('store.corporate.bank.currency')).': '.$account['currency_code'],
+        ]), (array) ($corporate['accounts'] ?? []));
+        $sections[] = $accounts === [] ? null : $this->section($trans('store.corporate.bank.heading'), [], [implode("\n", $accounts)]);
+
+        // The dealership page's network (spec 098 §5): every zone with its currency and the countries a dealer may apply from.
+        $regions = array_map(static fn (array $region): string => '- '.MarkdownEscape::inline($region['name']).' ('.$region['currency_code'].'): '
+            .MarkdownEscape::inline(implode(', ', array_column($region['countries'], 'name'))), (array) ($view['dealerRegions'] ?? []));
+        $sections[] = $regions === [] ? null : $this->section($trans('store.corporate.dealer.network_title'), [], [$trans('store.corporate.dealer.network_intro'), implode("\n", $regions)]);
+
         if (($corporate['dealer'] ?? false) === true) {
             $sections[] = $this->section($trans('store.corporate.dealer.title'), [], [$trans('store.corporate.dealer.text'), $trans('mirror_pages.dealer_form_on_page')]);
         }
@@ -110,6 +125,12 @@ final class PageListings
         foreach ((array) ($view['galleryGroups'] ?? []) as $group) {
             $photos = array_map(fn (ResponsiveImage $image): string => '- !['.MarkdownEscape::inline($image->alt !== '' ? $image->alt : (string) $group['name']).']('.$this->absolute($image->url).')', $group['pictures']);
             $sections[] = $this->section((string) $group['name'], [], [trans_choice('store.corporate.gallery.count', (int) $group['count'], ['count' => $group['count']], $locale), implode("\n", $photos)]);
+        }
+
+        // The References page's logo walls (spec 098): each group under its name with its count, every brand with its country.
+        foreach ((array) ($view['referenceGroups'] ?? []) as $group) {
+            $brands = array_map(static fn (array $logo): string => '- '.MarkdownEscape::inline($logo['note'] === null ? $logo['name'] : $logo['name'].' ('.$logo['note'].')'), $group['logos']);
+            $sections[] = $this->section((string) $group['name'], [], [trans_choice('store.corporate.references.count', (int) $group['count'], ['count' => $group['count']], $locale), implode("\n", $brands)]);
         }
 
         $sections[] = $this->section($trans('store.service_offerings.heading'), (array) ($view['offeringCards'] ?? []));

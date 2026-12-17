@@ -9,6 +9,7 @@ use App\Services\Catalog\Listing\ListingParams;
 use App\Services\Content\BlogCategoryPages;
 use App\Services\Content\BlogPageTexts;
 use App\Services\Content\PublishedPosts;
+use App\Services\Content\RichTextOutline;
 use App\Services\Routing\PagePaginator;
 use App\Services\Routing\StorePages;
 use App\Services\Seo\JsonLdBuilder;
@@ -92,6 +93,8 @@ final readonly class BlogController
             'categoryCards' => $this->categories->cards($locale),
             'trust' => $texts['trust_text'] === null ? null : ['title' => $texts['trust_title'], 'text' => $texts['trust_text']],
             'next' => $this->texts->nextStep($locale),
+            // The guide below the list is read once, on the first page (ADR-0824).
+            'lowerText' => $page === 1 && $texts['lower_text'] !== null ? RichTextOutline::of($texts['lower_text']) : null,
             'items' => $paginator->items(),
             'paginator' => $paginator,
             'firstUrl' => $base,

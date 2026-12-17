@@ -15,6 +15,9 @@ final readonly class FooterContact
 {
     private const string HTTPS = 'https://';
 
+    /** The channels the contact page lists, two by two: phone beside WhatsApp, e-mail beside live support. */
+    private const array PAGE_CHANNELS = ['phone', 'whatsapp', 'email', 'live_chat'];
+
     public function __construct(private ShellContact $shell, private ContactSettings $contact) {}
 
     /**
@@ -40,6 +43,17 @@ final readonly class FooterContact
         }
 
         return $channels;
+    }
+
+    /**
+     * The channels of the contact page (spec 098): phone, WhatsApp, e-mail and live support, the same values and addresses as the
+     * footer so the two never say different things; Telegram stays in the footer.
+     *
+     * @return list<array{key: string, icon: string, value: string, url: string}>
+     */
+    public function pageChannels(): array
+    {
+        return array_values(array_filter($this->channels(), static fn (array $channel): bool => in_array($channel['key'], self::PAGE_CHANNELS, true)));
     }
 
     private function secure(?string $address): bool

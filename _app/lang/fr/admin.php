@@ -1292,6 +1292,7 @@ return [
             'pictures' => 'Images',
             'pictures_hint' => 'Choisissez les images dans la médiathèque ou importez-les. Le nom du fichier reprend le nom du groupe suivi d’un numéro. Le texte alternatif se saisit dans l’écran Médias.',
         ],
+        'references' => ['title' => 'Groupes de références', 'logos' => 'Logos', 'logos_hint' => 'Choisissez ou importez les logos dans le dossier Références de la médiathèque. Le site affiche le titre de l’écran Médias ; pour une marque européenne, ajoutez le pays sous la forme « Marque — Pays » (Hunter Douglas — Pays-Bas).'],
     ],
     'catalogs' => [
         'title' => 'Catalogues',

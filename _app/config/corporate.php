@@ -38,4 +38,7 @@ return [
     'map_provider_names' => ['google' => 'Google Maps', 'apple' => 'Apple Maps', 'osm' => 'OpenStreetMap'],
 
     'count_up_milliseconds' => 1200,
+
+    // The zones (panel: Bölgeler, by key) whose countries the dealership page lists as places a dealer may apply from (spec 098 §5).
+    'dealer_zones' => ['tr', 'eu'],
 ];

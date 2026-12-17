@@ -44,6 +44,17 @@ final class BlocksMarkdown
     }
 
     /**
+     * The blocks with every heading one level down, for a text that sits under a heading of its own in the mirror (the gallery guide).
+     *
+     * @param  array<int, mixed>  $blocks
+     * @return list<mixed>
+     */
+    public static function lowered(array $blocks): array
+    {
+        return array_values(array_map(static fn (mixed $block): mixed => is_array($block) && ($block['type'] ?? null) === 'heading' ? ['level' => (int) ($block['level'] ?? 2) + 1] + $block : $block, $blocks));
+    }
+
+    /**
      * The blocks without their questions (the mirror prints those once, under its own heading): a heading that stands right before
      * a question block is that section's title and goes with it, so the heading does not appear twice.
      *

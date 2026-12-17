@@ -18,7 +18,8 @@ enum MenuLocation: string implements HasLabel
     case MobileTab = 'mobile_tab';
 
     /**
-     * Footer menus have column headings (top level) with links (second level); the top bar and the tab bar are flat.
+     * Footer menus have column headings (top level) with links (second level); the top bar opens a list under an item (spec 099);
+     * only the tab bar is flat.
      */
     public function isFooter(): bool
     {
@@ -32,7 +33,7 @@ enum MenuLocation: string implements HasLabel
 
     public function allowsChildren(): bool
     {
-        return $this !== self::MobileTab && $this !== self::TopBar;
+        return $this !== self::MobileTab;
     }
 
     public static function labelGroup(): string

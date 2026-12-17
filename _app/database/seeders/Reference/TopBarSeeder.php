@@ -13,19 +13,19 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * The first content of the strip above the header (spec 066, ADR-0745): two menu items per language and the social profiles,
- * all leading to the placeholder until the panel gets the real addresses. It runs once: where any top bar menu exists, what
- * the shop made of it is never touched again.
+ * The first content of the strip above the header (spec 066, ADR-0745; spec 099, ADR-0825): "Hizmetlerimiz" with the five service
+ * pages under it, or, while those pages are not there yet, the item alone leading to the placeholder; and the social profiles. It
+ * runs once: where any top bar menu exists, what the shop made of it is never touched again.
  */
 final class TopBarSeeder extends Seeder
 {
-    /** @var array<string, list<string>> */
+    /** @var array<string, string> */
     private const array LABELS = [
-        'tr' => ['Kurumsal', 'Hizmetlerimiz'],
-        'en' => ['Company', 'Our Services'],
-        'de' => ['Unternehmen', 'Unsere Leistungen'],
-        'fr' => ['Entreprise', 'Nos services'],
-        'nl' => ['Bedrijf', 'Onze diensten'],
+        'tr' => 'Hizmetlerimiz',
+        'en' => 'Our Services',
+        'de' => 'Unsere Leistungen',
+        'fr' => 'Nos services',
+        'nl' => 'Onze diensten',
     ];
 
     private const array NETWORKS = ['facebook', 'instagram', 'youtube', 'pinterest', 'linkedin'];
@@ -36,11 +36,13 @@ final class TopBarSeeder extends Seeder
             return;
         }
 
-        foreach (DB::table('locales')->whereIn('code', array_keys(self::LABELS))->pluck('code') as $locale) {
-            $menu = Menu::query()->create(['location_key' => MenuLocation::TopBar, 'locale' => (string) $locale]);
+        (new TopBarServicesSeeder)->run();
 
-            foreach (self::LABELS[(string) $locale] as $position => $label) {
-                $menu->items()->create(['label' => $label, 'link_kind' => MenuLinkKind::Url, 'url' => LinkTarget::PLACEHOLDER, 'sort_order' => $position]);
+        foreach (DB::table('locales')->whereIn('code', array_keys(self::LABELS))->pluck('code') as $locale) {
+            $menu = Menu::query()->firstOrCreate(['location_key' => MenuLocation::TopBar, 'locale' => (string) $locale]);
+
+            if (! $menu->items()->exists()) {
+                $menu->items()->create(['label' => self::LABELS[(string) $locale], 'link_kind' => MenuLinkKind::Url, 'url' => LinkTarget::PLACEHOLDER, 'sort_order' => 0]);
             }
         }
 

@@ -132,6 +132,7 @@ return [
         'total_with_vat' => 'Total TTC',
     ],
     'category_guide' => 'Guide : :name',
+    'gallery_guide' => 'Galerie de stores plissés : de la photo de fenêtre au choix du tissu',
     'read_more' => 'Lire la suite',
     'read_less' => 'Afficher moins',
     'leave_empty' => 'Laissez ce champ vide',
@@ -709,6 +710,7 @@ return [
         'too_many' => 'Trop de tentatives ; veuillez réessayer plus tard.',
     ],
     'blog' => [
+        'guide_title' => 'Carte de lecture des articles sur les stores plissés',
         'title' => 'Blog',
         'heading' => 'Blog sur les stores plissés',
         'intro' => 'Articles sur le choix, la prise de mesures et l’entretien des stores.',
@@ -878,9 +880,10 @@ return [
         'routes' => [
             'contact' => ['name' => 'Contact', 'summary' => 'Joignez-nous par téléphone, WhatsApp ou e-mail.'],
         ],
-        'bank' => ['heading' => 'Coordonnées bancaires', 'holder' => 'Titulaire du compte', 'iban' => 'IBAN', 'currency' => 'Devise'],
-        'dealer' => ['title' => 'Candidature de revendeur', 'text' => 'Remplissez le formulaire pour rejoindre le réseau de revendeurs.', 'action' => 'Ouvrir le formulaire'],
+        'bank' => ['heading' => 'Coordonnées bancaires', 'holder' => 'Titulaire du compte', 'iban' => 'IBAN', 'currency' => 'Devise', 'copy' => 'Copier l’IBAN', 'copied' => 'Copié', 'copy_holder' => 'Copier le titulaire du compte', 'copy_failed' => 'La copie a échoué ; sélectionnez l’IBAN et copiez-le.'],
+        'dealer' => ['title' => 'Candidature de revendeur', 'text' => 'Remplissez le formulaire pour rejoindre le réseau de revendeurs.', 'action' => 'Ouvrir le formulaire', 'network_title' => 'Un réseau de revendeurs de la Turquie à l’Europe', 'network_count' => 'Pays ouverts aux candidatures', 'network_intro' => 'Les candidatures sont acceptées depuis tous les pays ci-dessous.', 'countries' => '{1} :count pays|[2,*] :count pays', 'apply' => 'Accéder à la candidature'],
         'gallery' => ['index' => 'Groupes de la galerie', 'count' => '{1} :count photo|[2,*] :count photos'],
+        'references' => ['index' => 'Groupes de références', 'count' => '{1} :count marque|[2,*] :count marques', 'total' => 'Références au total', 'cta_title' => 'Parlez-nous de votre projet', 'cta_text' => 'Écrivez-nous pour un devis professionnel ou une commande en volume.'],
     ],
     'catalogs' => [
         'heading' => 'Tous les catalogues',

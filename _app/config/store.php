@@ -37,6 +37,12 @@ return [
     /** The "type a district" box of the address forms: the shortest searched text and the most suggestions (İstanbul has 39 districts). */
     'place_search' => ['min_length' => 2, 'limit' => 40],
 
+    /**
+     * Repeated icon drawings of a storefront page are written once in a hidden sprite and runs of white space are shortened, so the
+     * page weighs less while drawing the same (ADR-0824). Off sends the markup exactly as the views wrote it.
+     */
+    'compact_markup' => filter_var(env('STORE_COMPACT_MARKUP', true), FILTER_VALIDATE_BOOLEAN),
+
     /** How many products a visitor can put side by side (docs/specs/063-product-compare-quick-view). */
     'compare_limit' => 4,
 
@@ -48,6 +54,9 @@ return [
     | rests on an icon before it opens and may leave it before it closes, so a passing pointer never makes it flicker.
     */
     'header_preview' => ['limit' => 5, 'open_delay_ms' => 150, 'close_delay_ms' => 300],
+
+    /** The language, currency and country menu of the top bar (spec 099): the countries it lists before "show all", in this order; the chosen country always comes first. */
+    'locale_menu' => ['countries' => ['TR', 'DE', 'NL', 'FR', 'US']],
 
     /** The header bell: how many notifications its panel lists, when the badge stops counting, how often the count is read. */
     'notifications' => ['limit' => 10, 'badge_cap' => 99, 'poll_seconds' => 30],

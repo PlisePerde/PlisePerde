@@ -119,5 +119,7 @@ return [
         'cta_label' => 'Knoptekst',
         'cta_url' => 'Adres van de knop',
         'cta_url_hint' => 'Voor een pagina van de site schrijft u het pad dat met / begint (bijvoorbeeld /meetgids/) of een volledig adres.',
+        'lower_text' => 'Tekst onder de lijst',
+        'lower_text_hint' => 'Verschijnt onder de bloglijst, alleen op de eerste pagina, als uitklapbare gids. Tussenkoppen (H2), lijsten en tabellen zijn mogelijk; de koppen vormen de inhoudsopgave.',
     ],
 ];

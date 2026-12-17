@@ -580,7 +580,11 @@ final readonly class MarkdownMirror
             if ($model instanceof Page && $translation instanceof PageTranslation) {
                 $viewData = app(PageController::class)->viewData($model, $translation, $slug, $locale);
                 $listings = $this->listings->markdown($viewData, $locale, fn (string $path): string => $this->addressOfPath($path, $locale));
-                $body = trim($body."\n\n".$listings);
+                // The gallery shows its photo groups first and its text below them as a guide under its own heading (ADR-0824).
+                $guide = $viewData['galleryGuide'] ?? null;
+                $body = is_array($guide)
+                    ? trim($listings."\n\n## ".MarkdownEscape::inline((string) $guide['title'])."\n\n".BlocksMarkdown::render(BlocksMarkdown::lowered(BlocksMarkdown::withoutFaq($blocks))))
+                    : trim($body."\n\n".$listings);
                 // The path the visitor sees above the title, one line: the same items, in the same order (the page's breadcrumb).
                 $trail = implode(' › ', array_map(fn (array $crumb): string => isset($crumb['url']) ? '['.$crumb['label'].']('.$this->addressOfPath($crumb['url'], $locale).')' : $crumb['label'], $viewData['breadcrumbs']));
             }

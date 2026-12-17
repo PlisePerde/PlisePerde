@@ -11,6 +11,8 @@ use App\Models\ColourTranslation;
 use App\Models\InfoPage;
 use App\Models\Page;
 use App\Models\PageTranslation;
+use App\Models\Slug;
+use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
 use App\Services\Store\ListingCards;
 use Illuminate\Support\Facades\DB;
@@ -24,7 +26,7 @@ use Illuminate\Support\Facades\DB;
  */
 final readonly class InfoPages
 {
-    public function __construct(private SearchProductCards $products, private ListingCards $cards, private CatalogPages $catalogs, private ContentBlockData $blocks) {}
+    public function __construct(private SearchProductCards $products, private ListingCards $cards, private CatalogPages $catalogs, private ContentBlockData $blocks, private ContentUrl $urls) {}
 
     /**
      * The Customer Reviews page as the reviews route draws it: its words in the language shown; null while the page is not seeded, not
@@ -56,11 +58,16 @@ final readonly class InfoPages
      */
     public function section(InfoPageKey $key, string $locale): array
     {
-        $listsProducts = in_array($key, [InfoPageKey::Models, InfoPageKey::Prices], true);
+        // The models page is where a service region page sends the visitor for the whole range, so it lists every product.
+        $products = match ($key) {
+            InfoPageKey::Models => $this->catalogueCards($locale),
+            InfoPageKey::Prices => $this->catalogueCards($locale, config()->integer('listing.catalog_page_products')),
+            default => [],
+        };
 
         return [
             'key' => $key->value,
-            'products' => $listsProducts ? $this->catalogueCards($locale, config()->integer('listing.catalog_page_products')) : [],
+            'products' => $products,
             'varieties' => $key === InfoPageKey::Varieties ? $this->catalogs->cards($locale) : [],
             'colours' => $key === InfoPageKey::Colours ? $this->colours($locale) : [],
             'calculator' => $key === InfoPageKey::PriceCalculator,
@@ -69,8 +76,26 @@ final readonly class InfoPages
     }
 
     /**
-     * The published products in catalogue order as listing cards. The models and prices pages show the first page of them
-     * (listing.catalog_page_products); a service region page passes no limit and shows every one.
+     * The address of the models page in a language, or null while it is not published and ready there: a service region page links
+     * to it for the whole range.
+     */
+    public function modelsPath(string $locale): ?string
+    {
+        $page = InfoPage::query()->where('info_key', InfoPageKey::Models->value)->first()?->page;
+        $translation = $page?->translation($locale);
+
+        if (! $page instanceof Page || $page->status !== PublicationStatus::Published || ! $translation instanceof PageTranslation || ! $translation->is_ready) {
+            return null;
+        }
+
+        $slug = Slug::query()->where('locale', $locale)->where('page_id', $page->id)->value('slug');
+
+        return is_string($slug) ? $this->urls->path($slug, $locale) : null;
+    }
+
+    /**
+     * The published products in catalogue order as listing cards. The models page shows every one; the prices page the first page
+     * of them (listing.catalog_page_products) and a service region page its own first page (listing.region_page_products).
      *
      * @return list<array<string, mixed>>
      */

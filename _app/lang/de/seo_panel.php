@@ -119,5 +119,7 @@ return [
         'cta_label' => 'Beschriftung der Schaltfläche',
         'cta_url' => 'Adresse der Schaltfläche',
         'cta_url_hint' => 'Für eine Seite der Website schreiben Sie den Pfad mit / am Anfang (z. B. /messanleitung/) oder eine vollständige Adresse.',
+        'lower_text' => 'Text unter der Liste',
+        'lower_text_hint' => 'Erscheint unter der Blogliste, nur auf der ersten Seite, als aufklappbarer Ratgeber. Zwischenüberschriften (H2), Listen und Tabellen sind möglich; die Überschriften bilden sein Inhaltsverzeichnis.',
     ],
 ];

@@ -68,6 +68,37 @@ final readonly class RegionChoices
     }
 
     /**
+     * The country rows of the language, currency and country menu (spec 099): every sellable country in the page language, the
+     * selected one marked; empty while there is only one country to choose from.
+     *
+     * @return list<array{code: string, name: string, current: bool}>
+     */
+    public function rows(): array
+    {
+        $current = $this->current();
+        $rows = [];
+
+        foreach ($this->options() as $code => $name) {
+            $rows[] = ['code' => (string) $code, 'name' => $name, 'current' => $code === $current];
+        }
+
+        return $rows;
+    }
+
+    /**
+     * The short list the menu shows before "show all": the selected country first, then the configured countries the shop sells to.
+     *
+     * @return list<array{code: string, name: string, current: bool}>
+     */
+    public function featured(): array
+    {
+        $rows = array_column($this->rows(), null, 'code');
+        $codes = array_values(array_unique(array_filter([$this->current(), ...config()->array('store.locale_menu.countries')], is_string(...))));
+
+        return array_values(array_filter(array_map(static fn (string $code): ?array => $rows[$code] ?? null, $codes)));
+    }
+
+    /**
      * The country shown as selected: the visitor's choice, else the detected country, else the first country of the zone prices
      * are shown in.
      */

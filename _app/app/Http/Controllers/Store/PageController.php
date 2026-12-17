@@ -24,10 +24,13 @@ use App\Services\Content\ContentBlockData;
 use App\Services\Content\CorporatePages;
 use App\Services\Content\FaqItems;
 use App\Services\Content\GalleryGroups;
+use App\Services\Content\HeadingAnchors;
 use App\Services\Content\InfoPages;
 use App\Services\Content\MountingPages;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\PageEditor;
+use App\Services\Content\ReadingTime;
+use App\Services\Content\ReferenceGroups;
 use App\Services\Content\ServiceOfferingFacts;
 use App\Services\Content\ServiceOfferingPages;
 use App\Services\Content\ServiceRegionCoverage;
@@ -35,6 +38,7 @@ use App\Services\Content\ServiceRegionPages;
 use App\Services\Content\SystemPages;
 use App\Services\Content\UsageAreaPages;
 use App\Services\Localization\Locales;
+use App\Services\Regions\DealerNetwork;
 use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
 use App\Services\Seo\ContentAlternates;
@@ -53,7 +57,7 @@ use Illuminate\Http\Request;
  */
 final readonly class PageController implements ContentTypePage
 {
-    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery) {}
+    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery, private ReferenceGroups $references, private DealerNetwork $dealers) {}
 
     public function show(Slug $slug, string $locale, Request $request): View
     {
@@ -136,10 +140,14 @@ final readonly class PageController implements ContentTypePage
         $isCorporateHub = $corporateKey === CorporatePageKey::Hub;
         $corporateCards = $isCorporateHub ? $this->corporate->cards($locale) : [];
         $galleryGroups = $corporateKey === CorporatePageKey::Gallery ? $this->gallery->forPage($page, $locale) : [];
+        $referenceGroups = $corporateKey === CorporatePageKey::References ? $this->references->forPage($page, $locale) : [];
+        $dealerRegions = $corporateKey === CorporatePageKey::Dealership ? $this->dealers->regions($locale) : [];
         $jsonLd = match (true) {
             $isCorporateHub => $this->jsonLd->corporateHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $corporateCards), $questions),
+            $referenceGroups !== [] => $this->jsonLd->referencesPage($translation->title, $translation->summary, $url, $locale, $trail, $referenceGroups, $questions),
+            $corporateKey === CorporatePageKey::Dealership => $this->jsonLd->dealershipPage($translation->title, $translation->summary, $url, $locale, $trail, (string) __('store.corporate.dealer.network_title'), $dealerRegions, $questions),
             $corporateKey !== null => $this->jsonLd->corporatePage($translation->title, $translation->summary, $url, $locale, $trail, $corporateKey === CorporatePageKey::About, $questions, array_merge([], ...array_column($galleryGroups, 'pictures'))),
-            $isCatalogHub => $this->jsonLd->catalogHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $catalogCards), $questions),
+            $isCatalogHub => $this->jsonLd->catalogHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']] + ($link['image'] === null ? [] : ['image' => $link['image']->url]), $catalogCards), $questions),
             $catalog instanceof CatalogPage => $this->jsonLd->catalog($translation->title, $translation->summary, $url, $locale, $trail, $hub, $questions),
             $isMountingHub => $this->jsonLd->mountingHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $mountingCards), $questions),
             $mounting instanceof Mounting => $this->jsonLd->mounting($translation->title, $translation->summary, $url, $locale, $trail, $hub, $questions, PageBlocks::firstSteps($blocks)),
@@ -176,6 +184,15 @@ final readonly class PageController implements ContentTypePage
             'info' => $info,
             'corporateCards' => $corporateCards,
             'galleryGroups' => $galleryGroups,
+            // Below the photo groups the gallery's own text reads as a folded guide, like the home article (ADR-0824); its contents
+            // list names the main headings only, so it stays as short as the text it stands beside while folded.
+            'galleryGuide' => $corporateKey === CorporatePageKey::Gallery && $shown !== [] ? [
+                'title' => (string) __('store.gallery_guide'),
+                'anchors' => array_values(array_filter(HeadingAnchors::of($shown), static fn (array $anchor): bool => $anchor['level'] === 2)),
+                'minutes' => ReadingTime::minutes($shown),
+            ] : null,
+            'referenceGroups' => $referenceGroups,
+            'dealerRegions' => $dealerRegions,
             'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership, 'hub' => $hub],
             'brandCards' => $brandCards,
             'catalogCards' => $catalogCards,
@@ -187,7 +204,7 @@ final readonly class PageController implements ContentTypePage
             'usageCatalogue' => $catalogue,
             'usageArea' => $usage instanceof UsageArea ? ['group' => $usage->group_key->getLabel(), 'others' => $sameGroup, 'hub' => $hub] : null,
             'regionHub' => $regionHub,
-            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, 'products' => $this->infoPages->catalogueCards($locale), ...(array) $around] : null,
+            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, 'products' => $this->infoPages->catalogueCards($locale, config()->integer('listing.region_page_products')), 'allProductsPath' => $this->infoPages->modelsPath($locale), ...(array) $around] : null,
             'systems' => $cards,
             'comparisons' => $comparisonCards,
             'alternates' => $this->alternates->for($page, $locale),

@@ -7,6 +7,7 @@ use App\Http\Middleware\AddLogRequestId;
 use App\Http\Middleware\AddTdmReservationHeader;
 use App\Http\Middleware\ApplySessionLifetime;
 use App\Http\Middleware\CaptureCouponLink;
+use App\Http\Middleware\CompactStorefrontMarkup;
 use App\Http\Middleware\ConditionalGet;
 use App\Http\Middleware\HttpCacheHeaders;
 use App\Http\Middleware\NoIndexLivewireUpdates;
@@ -62,7 +63,8 @@ return Application::configure(basePath: dirname(__DIR__))
         // The session lifetime setting applies to storefront requests too, so a member's session does not end at the framework default there (MUS-70).
         $middleware->web(prepend: [ApplySessionLifetime::class]);
         $middleware->append(NormalizeUnicodeInput::class);
-        $middleware->web(append: [NoIndexLivewireUpdates::class, CaptureCouponLink::class, ServeGuestPageCache::class, RecordNotFound::class]);
+        // The markup compactor sits inside the page cache, so a cached copy is already the light one (ADR-0824).
+        $middleware->web(append: [NoIndexLivewireUpdates::class, CaptureCouponLink::class, ServeGuestPageCache::class, CompactStorefrontMarkup::class, RecordNotFound::class]);
         // Members sign in through the customer panel (/giris/); the framework's own "login" route does not exist.
         $middleware->redirectGuestsTo(static fn (): string => app(CustomerPanelPaths::class)->signIn());
     })

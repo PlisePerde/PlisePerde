@@ -98,6 +98,22 @@
             </section>
         @endif
 
+        @if ($catalogCards !== [])
+            @include('store.partials.corporate.catalogs', ['cards' => $catalogCards])
+        @endif
+        @if (($galleryGuide ?? null) !== null)
+            <x-store.folded-article name="gallery-guide" class="container-page section-space-bottom min-w-0" :title="$galleryGuide['title']" :minutes="$galleryGuide['minutes']" :anchors="$galleryGuide['anchors']" :levels="['h3', 'h4']">
+                <x-store.content-blocks :blocks="$blocks" :anchored="true" :level="2" :base="3" />
+            </x-store.folded-article>
+        @elseif (($referenceGroups ?? []) !== [])
+            @include('store.partials.corporate.references', ['groups' => $referenceGroups])
+        @elseif ($corporate !== null && $corporate['dealer'])
+            @include('store.partials.corporate.dealership', ['regions' => $dealerRegions ?? []])
+        @elseif ($catalogCards !== [])
+            @include('store.partials.corporate.text-parts', ['label' => $title])
+        @elseif ($corporate !== null && $corporate['accounts'] !== [])
+            @include('store.partials.corporate.bank-accounts', ['accounts' => $corporate['accounts']])
+        @else
         <article class="container-page section-space-bottom min-w-0">
             <div class="flex min-w-0 flex-col gap-stack">
                 <x-store.content-blocks :blocks="$blocks" />
@@ -110,6 +126,7 @@
             @endif
             </div>
         </article>
+        @endif
     @endif
 
 
@@ -155,10 +172,12 @@
 
     @if ($region !== null)
         @if ($region['products'] !== [])
+            {{-- The first products of the range, and beside the heading the way to the models page, which lists every product (ADR-0824). --}}
             <section class="container-page section-space-bottom" aria-labelledby="region-products-heading" data-region-products>
-                <div class="flex min-w-0 flex-col gap-group">
-                    <x-store.title-block :title="__('store.service_regions.products', ['place' => $region['place']])" :level="2" id="region-products-heading" />
-                    <x-store.grid>
+                <div class="flex min-w-0 flex-col">
+                    <x-store.section-heading :title="__('store.service_regions.products', ['place' => $region['place']])" :link="$region['allProductsPath']" :link-label="__('shopping.section.view_all')" id="region-products-heading" />
+                    {{-- Twelve cards fill whole rows of two, three and four; five columns on a wide screen would leave two cards alone in the last row. --}}
+                    <x-store.grid class="lg:grid-cols-4">
                         @foreach ($region['products'] as $card)
                             <li><x-store.product-card :card="$card" :from-price="true" /></li>
                         @endforeach
@@ -184,19 +203,6 @@
         @if ($region['parent'] !== null)
             <p class="container-page section-space-bottom type-caption" data-region-parent>{{ __('store.service_regions.parent') }}: <x-store.link class="underline" :href="$region['parent']['path']">{{ $region['parent']['name'] }}</x-store.link></p>
         @endif
-    @endif
-
-    @if ($catalogCards !== [])
-        <section class="container-page section-space-bottom" aria-labelledby="catalog-cards-heading" data-catalog-cards>
-            <div class="flex min-w-0 flex-col gap-group">
-                <x-store.title-block :title="__('store.catalogs.heading')" :level="2" id="catalog-cards-heading" />
-                <x-store.grid>
-                    @foreach ($catalogCards as $card)
-                        <li class="flex min-w-0 *:flex-1"><x-store.service-card :title="$card['name']" :summary="$card['summary']" :href="$card['path']" :link-label="__('store.catalogs.open')" /></li>
-                    @endforeach
-                </x-store.grid>
-            </div>
-        </section>
     @endif
 
     @if ($mountingCards !== [])
@@ -235,35 +241,6 @@
                     @endforeach
                 </x-store.card-group>
             </div>
-        </section>
-    @endif
-
-    @if ($corporate !== null && $corporate['accounts'] !== [])
-        <section class="container-page section-space-bottom" aria-labelledby="bank-accounts-heading" data-bank-accounts>
-            <div class="flex min-w-0 flex-col gap-group">
-                <x-store.title-block :title="__('store.corporate.bank.heading')" :level="2" id="bank-accounts-heading" />
-                <x-store.card-group :columns="2">
-                    @foreach ($corporate['accounts'] as $account)
-                        <x-store.card :title="$account['bank_name']" :level="3">
-                            <dl class="type-body flex min-w-0 flex-col gap-list-item">
-                                <div><dt class="type-caption">{{ __('store.corporate.bank.holder') }}</dt><dd class="break-words">{{ $account['account_holder'] }}</dd></div>
-                                <div><dt class="type-caption">{{ __('store.corporate.bank.iban') }}</dt><dd class="break-all">{{ $account['iban'] }}</dd></div>
-                                <div><dt class="type-caption">{{ __('store.corporate.bank.currency') }}</dt><dd>{{ $account['currency_code'] }}</dd></div>
-                            </dl>
-                        </x-store.card>
-                    @endforeach
-                </x-store.card-group>
-            </div>
-        </section>
-    @endif
-
-    @if ($corporate !== null && $corporate['dealer'])
-        <section class="container-page section-space-bottom flex min-w-0 flex-col gap-group" aria-labelledby="dealer-form-heading" data-dealer-form>
-            <div class="flex min-w-0 flex-col gap-title-desc">
-                <h2 id="dealer-form-heading" class="type-section-title">{{ __('store.corporate.dealer.title') }}</h2>
-                <p class="type-description max-w-(--container-prose)">{{ __('store.corporate.dealer.text') }}</p>
-            </div>
-            <livewire:store.dealer-application-form />
         </section>
     @endif
 

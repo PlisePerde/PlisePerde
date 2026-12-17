@@ -15,6 +15,9 @@ return [
     // How many products a catalogue page lists before it links to the whole category (spec 085).
     'catalog_page_products' => 12,
 
+    // How many products a service region page lists before it links to the models page, which lists every product (ADR-0824).
+    'region_page_products' => 12,
+
     // Used while appearance.best_seller_period_days is undecided (Q-39).
     'best_seller_default_days' => 90,
 

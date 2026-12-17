@@ -1292,6 +1292,7 @@ return [
             'pictures' => 'Afbeeldingen',
             'pictures_hint' => 'Kies de afbeeldingen uit de mediabibliotheek of upload ze. De bestandsnaam is de groepsnaam met een nummer. De alt-tekst schrijft u in het scherm Media.',
         ],
+        'references' => ['title' => 'Referentiegroepen', 'logos' => 'Logo’s', 'logos_hint' => 'Kies of upload de logo’s in de map Referenties van de mediabibliotheek. De site toont de titel uit het mediascherm; voeg bij een Europees merk het land toe als „Merk — Land” (Hunter Douglas — Nederland).'],
     ],
     'catalogs' => [
         'title' => 'Catalogi',

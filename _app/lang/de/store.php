@@ -132,6 +132,7 @@ return [
         'total_with_vat' => 'Gesamt inkl. MwSt.',
     ],
     'category_guide' => 'Ratgeber: :name',
+    'gallery_guide' => 'Plissee-Galerie: Vom Fensterfoto zur Stoffwahl',
     'read_more' => 'Weiterlesen',
     'read_less' => 'Weniger anzeigen',
     'leave_empty' => 'Bitte lassen Sie dieses Feld leer',
@@ -709,6 +710,7 @@ return [
         'too_many' => 'Zu viele Versuche; bitte versuchen Sie es später erneut.',
     ],
     'blog' => [
+        'guide_title' => 'Lesekarte zu den Plissee-Ratgebern',
         'title' => 'Blog',
         'heading' => 'Plissee-Blog',
         'intro' => 'Beiträge zu Auswahl, Aufmaß und Pflege Ihrer Plissees.',
@@ -878,9 +880,10 @@ return [
         'routes' => [
             'contact' => ['name' => 'Kontakt', 'summary' => 'Erreichen Sie uns per Telefon, WhatsApp oder E-Mail.'],
         ],
-        'bank' => ['heading' => 'Bankverbindungen', 'holder' => 'Kontoinhaber', 'iban' => 'IBAN', 'currency' => 'Währung'],
-        'dealer' => ['title' => 'Partnerbewerbung', 'text' => 'Füllen Sie das Bewerbungsformular aus, um dem Händlernetz beizutreten.', 'action' => 'Bewerbungsformular öffnen'],
+        'bank' => ['heading' => 'Bankverbindungen', 'holder' => 'Kontoinhaber', 'iban' => 'IBAN', 'currency' => 'Währung', 'copy' => 'IBAN kopieren', 'copied' => 'Kopiert', 'copy_holder' => 'Kontoinhaber kopieren', 'copy_failed' => 'Kopieren fehlgeschlagen; markieren und kopieren Sie die IBAN.'],
+        'dealer' => ['title' => 'Partnerbewerbung', 'text' => 'Füllen Sie das Bewerbungsformular aus, um dem Händlernetz beizutreten.', 'action' => 'Bewerbungsformular öffnen', 'network_title' => 'Ein Händlernetz von der Türkei bis nach Europa', 'network_count' => 'Länder für Bewerbungen', 'network_intro' => 'Bewerbungen sind aus allen unten genannten Ländern möglich.', 'countries' => '{1} :count Land|[2,*] :count Länder', 'apply' => 'Zur Bewerbung'],
         'gallery' => ['index' => 'Galeriegruppen', 'count' => '{1} :count Foto|[2,*] :count Fotos'],
+        'references' => ['index' => 'Referenzgruppen', 'count' => '{1} :count Marke|[2,*] :count Marken', 'total' => 'Referenzen insgesamt', 'cta_title' => 'Erzählen Sie uns von Ihrem Projekt', 'cta_text' => 'Schreiben Sie uns für Firmenangebote und Großbestellungen.'],
     ],
     'catalogs' => [
         'heading' => 'Alle Kataloge',

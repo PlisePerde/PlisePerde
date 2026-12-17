@@ -22,7 +22,7 @@ foreach (glob(__DIR__.'/design-system-components/*.php') ?: [] as $file) {
 }
 
 $registry = [
-    'version' => '2.6.0',
+    'version' => '2.7.0',
 
     'statuses' => [
         'stable' => 'Production ready, covered by tests and the styleguide, changes follow the versioning policy.',
@@ -745,6 +745,18 @@ $registry = [
             'avoid_when' => 'Forced redirects.',
             'a11y' => 'Dismissible, labelled, never traps focus.',
             'related' => ['locale-menu'],
+        ],
+        'measured-heading' => [
+            'status' => 'beta',
+            'since' => '2.7.0',
+            'category' => 'Content',
+            'anatomy' => ['height line', 'display heading', 'muted sentence', 'second height line'],
+            'use_when' => 'The heading of a large page band drawn like a dimension (corporate pages, spec 098; the home gallery band speaks the same language).',
+            'avoid_when' => 'An ordinary section heading (use section-heading) or the page title (use page-header).',
+            'a11y' => 'A real heading of the given level with an id for aria-labelledby; the lines are aria-hidden decoration.',
+            'beta_reason' => 'New in spec 098; becomes stable once its browser evidence is recorded.',
+            'no_long_specimen' => 'The heading balances and breaks inside its column, the sentence keeps its reading width; the corporate page screenshots cover long titles.',
+            'related' => ['section-heading', 'page-header'],
         ],
         'measure-guarantee' => [
             'status' => 'stable',
@@ -1785,6 +1797,13 @@ $registry = [
     ],
 
     'changelog' => [
+        [
+            'version' => '2.7.0',
+            'date' => '2026-12-17',
+            'added' => ['measured-heading: a band heading with height lines like a technical drawing (spec 098).', 'step-list: an ordered list in written page text draws each step as a dark numbered square on a hairline row (spec 098, DS-45f).'],
+            'changed' => [],
+            'deprecated' => [],
+        ],
         [
             'version' => '2.6.0',
             'date' => '2026-12-16',

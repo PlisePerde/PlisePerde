@@ -132,6 +132,7 @@ return [
         'total_with_vat' => 'KDV Dâhil Toplam',
     ],
     'category_guide' => ':name Rehberi',
+    'gallery_guide' => 'Plise Perde Galerisi: Pencere Fotoğraflarından Kumaş Seçimine',
     'read_more' => 'Devamını Oku',
     'read_less' => 'Daha Az Göster',
     'leave_empty' => 'Bu alanı boş bırakın',
@@ -709,6 +710,7 @@ return [
         'too_many' => 'Çok fazla deneme yaptınız; lütfen daha sonra tekrar deneyin.',
     ],
     'blog' => [
+        'guide_title' => 'Plise Perde Yazıları İçin Okuma Haritası',
         'title' => 'Blog',
         'heading' => 'Plise Perde Blogu',
         'intro' => 'Perde seçimi, ölçü alma ve bakım üzerine yazılar.',
@@ -878,9 +880,10 @@ return [
         'routes' => [
             'contact' => ['name' => 'İletişim', 'summary' => 'Bize telefon, WhatsApp veya e-posta ile ulaşın.'],
         ],
-        'bank' => ['heading' => 'Banka Hesapları', 'holder' => 'Hesap Sahibi', 'iban' => 'IBAN', 'currency' => 'Para Birimi'],
-        'dealer' => ['title' => 'Bayilik Başvurusu', 'text' => 'Bayilik ağına katılmak için başvuru formunu doldurun.', 'action' => 'Başvuru Formunu Aç'],
+        'bank' => ['heading' => 'Banka Hesapları', 'holder' => 'Hesap Sahibi', 'iban' => 'IBAN', 'currency' => 'Para Birimi', 'copy' => 'IBAN’ı Kopyala', 'copied' => 'Kopyalandı', 'copy_holder' => 'Hesap Sahibini Kopyala', 'copy_failed' => 'Kopyalanamadı; IBAN’ı seçip kopyalayın.'],
+        'dealer' => ['title' => 'Bayilik Başvurusu', 'text' => 'Bayilik ağına katılmak için başvuru formunu doldurun.', 'action' => 'Başvuru Formunu Aç', 'network_title' => 'Türkiye’den Avrupa’ya Bayilik Ağı', 'network_count' => 'Başvuru Kabul Edilen Ülke', 'network_intro' => 'Başvurular aşağıdaki ülkelerin tamamından kabul edilir.', 'countries' => ':count ülke', 'apply' => 'Başvuruya Geç'],
         'gallery' => ['index' => 'Galeri Grupları', 'count' => ':count fotoğraf'],
+        'references' => ['index' => 'Referans Grupları', 'count' => ':count marka', 'total' => 'Toplam Referans', 'cta_title' => 'Projenizi Anlatın', 'cta_text' => 'Kurumsal teklif ve toplu sipariş için yazın.'],
     ],
     'catalogs' => [
         'heading' => 'Tüm Kataloglar',
