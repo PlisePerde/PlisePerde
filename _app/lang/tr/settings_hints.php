@@ -7,6 +7,8 @@ return [
         'listing_sorts' => 'Seçtiğiniz sırayla gösterilir; “Önerilen” her zaman ilk sıradadır. Boşsa hepsi sunulur.',
         'size_units' => 'Santimetre her zaman vardır. İşaretlediğiniz birimler sihirbazda seçilebilir olur; ölçü her durumda milimetre olarak saklanır.',
         'wizard_preview_enabled' => 'Sihirbazda ölçü oranında, seçilen kumaş ve profil renginde basit bir pencere çizimi gösterilir.',
+        'default_product_media_id' => 'Kendi görseli olmayan ürünlerde gösterilir: kart, ürün sayfası, yapılandırılmış veri ve Merchant akışı. Ürüne fotoğraf yüklenince o ürünün kendi görseli kullanılır.',
+        'default_category_media_id' => 'Kapak görseli olmayan kategorilerde gösterilir: menü ve ilgili kategori bağlantıları.',
         'wizard_price_debounce_ms' => 'Milisaniye. Ölçü yazılırken fiyat, yazma bu kadar durunca hesaplanır; küçük değer sunucu yükünü artırır.',
         'price_history_days' => 'İndirimde gösterilen “son … günün en düşük fiyatı” penceresi. Yasal dayanak: Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği ile AB Omnibus Direktifi; 30 günden kısa girilemez (hukukçu teyidi Q-14).',
         'dimension_input_decimals' => 'Müşterinin santimetre alanına yazabileceği en çok ondalık basamak: 0 (yalnız tam santimetre) veya 1 (milimetre hassasiyeti). Ölçüler milimetre olarak saklandığı için daha fazlası yoktur.',

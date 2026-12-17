@@ -28,7 +28,7 @@ final class MediaTextAction
             ->color('gray')
             ->visible(static fn (Media $record): bool => (bool) Auth::user()?->can('update', $record) && $record->getAttribute('trashed_at') === null)
             ->fillForm(static fn (Media $record): array => ['alt' => (array) $record->getCustomProperty('alt'), 'title' => (array) $record->getCustomProperty('title')])
-            ->schema(static fn (): array => app(Locales::class)->active()->map(static fn ($locale): Fieldset => Fieldset::make((string) $locale->name)->columns(2)->schema([
+            ->schema(static fn (): array => app(Locales::class)->active()->map(static fn ($locale): Fieldset => Fieldset::make((string) $locale->name)->contained(false)->columns(2)->schema([
                 TextInput::make('alt.'.$locale->code)->label(__('media_library.alt'))->maxLength(self::LENGTH),
                 TextInput::make('title.'.$locale->code)->label(__('media_library.title_field'))->maxLength(self::LENGTH),
             ]))->values()->all())

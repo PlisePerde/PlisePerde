@@ -32,6 +32,9 @@ final readonly class SettingsPickerFields
 
     private const string GUARANTEE_NOTICE = 'legal.guarantee_notice_media_ids';
 
+    /** @var list<string> integer settings that hold one library picture (ADR-0822) */
+    private const array PICTURES = ['catalog.default_product_media_id', 'catalog.default_category_media_id'];
+
     public function __construct(private Locales $locales) {}
 
     /**
@@ -39,6 +42,10 @@ final readonly class SettingsPickerFields
      */
     public function record(string $key, string $label, bool $required, mixed $current): ?Component
     {
+        if (in_array($key, self::PICTURES, true)) {
+            return $this->picture($key, $label);
+        }
+
         $options = match ($key) {
             'services.installation_product_id', 'services.measurement_product_id' => $this->serviceProducts(),
             default => null,
@@ -114,10 +121,25 @@ final readonly class SettingsPickerFields
      */
     private function picturePerLanguage(string $key, string $label): Fieldset
     {
-        return Fieldset::make($label)->columnSpanFull()->schema(array_values($this->locales->active()->map(static fn ($locale): Select => Select::make($key.'.'.$locale->code)
+        return Fieldset::make($label)->contained(false)->columnSpanFull()->schema(array_values($this->locales->active()->map(static fn ($locale): Select => Select::make($key.'.'.$locale->code)
             ->label($locale->name)->searchable()->native(false)
             ->getSearchResultsUsing(static fn (string $search): array => app(MediaPicker::class)->search($search))
             ->getOptionLabelUsing(static fn (mixed $value): ?string => app(MediaPicker::class)->label($value)))->all()));
+    }
+
+    /**
+     * One picture of the library; only an image that is not in the bin is saved.
+     */
+    private function picture(string $key, string $label): Select
+    {
+        return Select::make($key)->label($label)->searchable()->native(false)
+            ->getSearchResultsUsing(static fn (string $search): array => app(MediaPicker::class)->search($search))
+            ->getOptionLabelUsing(static fn (mixed $value): ?string => app(MediaPicker::class)->label($value))
+            ->rule(static fn (): \Closure => static function (string $attribute, mixed $value, \Closure $fail): void {
+                if (filled($value) && ! app(MediaPicker::class)->accepts((int) $value)) {
+                    $fail((string) __('settings_form.media_not_image'));
+                }
+            });
     }
 
     /**

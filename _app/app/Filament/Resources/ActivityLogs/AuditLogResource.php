@@ -11,6 +11,7 @@ use App\Services\Audit\AuditCauserLabel;
 use App\Services\Audit\AuditLabels;
 use Filament\Forms\Components\TextInput;
 use Filament\Infolists\Components\TextEntry;
+use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Enums\PaginationMode;
@@ -81,7 +82,7 @@ final class AuditLogResource extends ActivitylogResource
     }
 
     /**
-     * The detail view names the causer the same way as the list.
+     * The detail view names the causer the same way as the list, and shows the changes as tables whose values are read in full.
      */
     #[\Override]
     public static function form(Schema $schema): Schema
@@ -96,6 +97,10 @@ final class AuditLogResource extends ActivitylogResource
             // The plugin prints raw keys and the internal id; the detail names log, event and record as the list does (ADM-03).
             if ($component instanceof TextInput && $component->getName() === 'subject_type') {
                 $component->afterStateHydrated(static fn (TextInput $field, ?Model $record): TextInput => $field->state($record instanceof AuditEntry && $record->recordedSubjectType() !== null ? AuditLabels::subjectType($record->recordedSubjectType()).self::publicIdSuffix($record) : '-'));
+            }
+
+            if ($component instanceof Section && $component->getHeading() === __('activitylog::forms.changes')) {
+                $component->schema(static fn (?Model $record): array => AuditChangeEntries::for($record));
             }
 
             if ($component instanceof TextEntry && $component->getName() === 'event') {

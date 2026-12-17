@@ -20,7 +20,7 @@ final readonly class PageTypeLimitsField implements StructuredField
         $property = Str::after($key, '.');
         $stored = (array) app(SeoSettings::class)->{$property};
 
-        return Fieldset::make($label)->columnSpanFull()->columns(['default' => 1, 'lg' => 3])->schema(array_map(
+        return Fieldset::make($label)->contained(false)->columnSpanFull()->columns(['default' => 1, 'lg' => 3])->schema(array_map(
             static fn (int|string $type): TextInput => TextInput::make($key.'.'.$type)->label((string) __('order_ops.page_types.'.$type))->integer()->minValue(0)->required()
                 ->suffix((string) __('order_ops.page_type_units.'.$property)),
             array_keys($stored),

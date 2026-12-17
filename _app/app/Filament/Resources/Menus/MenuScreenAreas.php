@@ -27,7 +27,7 @@ final class MenuScreenAreas
 {
     public static function tabs(): Tabs
     {
-        return Tabs::make('areas')->persistTabInQueryString('area')->columnSpanFull()->tabs([
+        return Tabs::make('areas')->persistTabInQueryString('area')->contained(false)->columnSpanFull()->tabs([
             self::tab('top_bar', [self::place(MenuLocation::TopBar), self::links('social', [IntegrationSettingsPage::class])]),
             self::tab('header', [self::links('header', [GeneralSettingsPage::class, ContactSettingsPage::class, IntegrationSettingsPage::class, AppearanceSettingsPage::class])]),
             self::tab('main', [self::place(MenuLocation::Header)]),

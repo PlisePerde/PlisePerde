@@ -99,6 +99,7 @@ final class SettingsSectionLayout
         ],
         'catalog' => [
             'catalog' => ['price_history_days', 'dimension_input_decimals', 'wizard_price_debounce_ms', 'size_units', 'wizard_preview_enabled', 'listing_sorts'],
+            'pictures' => ['default_product_media_id', 'default_category_media_id'],
         ],
         'checkout' => [
             'checkout' => ['guest_checkout_enabled', 'order_note_max_length'],

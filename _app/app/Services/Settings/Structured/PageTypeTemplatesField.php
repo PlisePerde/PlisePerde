@@ -32,7 +32,7 @@ final readonly class PageTypeTemplatesField implements StructuredField
         return Repeater::make($key)->label($label)->columnSpanFull()->addActionLabel(__('settings_form.page_type.add'))->schema([
             Select::make('page_type')->label(__('settings_form.page_type.page_type'))->required()->distinct()->native(false)
                 ->options(static fn (): array => array_combine($types = array_values(array_map(strval(...), config()->array('seo.title_page_types'))), array_map(static fn (string $type): string => (string) __('settings_form.page_type.types.'.$type), $types))),
-            Fieldset::make(__('settings_form.page_type.templates'))->schema($templates),
+            Fieldset::make(__('settings_form.page_type.templates'))->contained(false)->schema($templates),
         ]);
     }
 

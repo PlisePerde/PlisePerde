@@ -96,7 +96,7 @@ abstract class GroupSettingsPage extends Page
         $this->rememberVersions();
     }
 
-    /** Only a page that holds several groups needs tabs; one group is its sections alone. */
+    /** Only a page that holds several groups needs tabs; one group is its sections alone. The tabs draw no box: their cards are the boxes (ADR-0821). */
     public function form(Schema $schema): Schema
     {
         $builder = app(SettingsFormBuilder::class);
@@ -104,7 +104,7 @@ abstract class GroupSettingsPage extends Page
 
         $components = count($groups) === 1
             ? $builder->sections($this->settingsClass($groups[0]))
-            : [Tabs::make('groups')->persistTabInQueryString()->scrollable(false)->tabs(array_map(
+            : [Tabs::make('groups')->persistTabInQueryString()->scrollable(false)->contained(false)->tabs(array_map(
                 fn (string $group): Tab => Tab::make(__('admin.settings.pages.'.$group))->id('settings-'.$group)->schema($builder->sections($this->settingsClass($group))),
                 $groups,
             ))];

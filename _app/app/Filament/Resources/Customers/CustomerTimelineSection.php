@@ -54,12 +54,12 @@ final class CustomerTimelineSection
             ->visible(static fn (): bool => self::kinds() !== [])
             ->collapsible()
             ->schema([
-                RepeatableEntry::make('timeline_rows')->hiddenLabel()->contained(false)->columns(['default' => 1, 'md' => 4])->maxItemsForProcessing(500)->placeholder('—')
+                RepeatableEntry::make('timeline_rows')->hiddenLabel()->contained(false)->gridContainer()->columns(['default' => 2, '@2xl' => 4, '!@lg' => 4])->maxItemsForProcessing(500)->placeholder('—')
                     ->state(static fn (Customer $record): array => self::rows($record))
                     ->schema([
                         TextEntry::make('at')->label(__('customer_rows.date')),
                         TextEntry::make('kind_label')->label(__('order_ops.timeline.kind'))->badge()->color('gray'),
-                        TextEntry::make('text')->label(__('order_ops.timeline.event'))->url(static function (TextEntry $component): ?string {
+                        TextEntry::make('text')->label(__('order_ops.timeline.event'))->columnSpan(['default' => 2, '@2xl' => 1, '!@lg' => 1])->url(static function (TextEntry $component): ?string {
                             $row = $component->getContainer()->getConstantState();
 
                             return is_array($row) && is_string($row['url'] ?? null) ? $row['url'] : null;

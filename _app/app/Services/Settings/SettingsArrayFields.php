@@ -46,7 +46,7 @@ final readonly class SettingsArrayFields
 
     private const array KINDS = [
         'general.brand_slogan' => ArrayFieldKind::LocalizedText,
-        'general.footer_description' => ArrayFieldKind::LocalizedText,
+        'general.footer_description' => ArrayFieldKind::LocalizedLongText,
         'cart.room_suggestions' => ArrayFieldKind::LocalizedText,
         'contact.form_topics' => ArrayFieldKind::LocalizedLongText,
         'legal.additional_cookies' => ArrayFieldKind::LocalizedLongText,
@@ -310,7 +310,7 @@ final readonly class SettingsArrayFields
     {
         $options = [self::BOT_ALLOW => (string) __('settings_form.bot_allow'), self::BOT_DISALLOW => (string) __('settings_form.bot_disallow')];
 
-        return Fieldset::make($label)->schema(array_map(
+        return Fieldset::make($label)->contained(false)->schema(array_map(
             static fn (array $bot): Select => Select::make($key.'.'.$bot['name'])->label($bot['name'])->options($options)->required()->selectablePlaceholder(false)->native(false)
                 ->helperText($bot['type'] === '' ? null : (string) __('settings_form.bot_line', ['owner' => $bot['owner'], 'purpose' => __('settings_form.bot_types.'.$bot['type'])])),
             array_values($this->bots()),
@@ -390,7 +390,7 @@ final readonly class SettingsArrayFields
             return $input;
         })->all();
 
-        return Fieldset::make($label)->schema($inputs)->columnSpanFull();
+        return Fieldset::make($label)->contained(false)->schema($inputs)->columnSpanFull();
     }
 
     private function map(string $key, string $label, bool $numeric): KeyValue

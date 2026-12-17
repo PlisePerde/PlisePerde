@@ -135,7 +135,7 @@ final class SeoSection
             self::hydrated(Textarea::make($path('meta_description'))->label(__('seo_panel.meta_description'))->helperText(__('seo_panel.meta_description_hint', ['min' => FocusKeywordAnalyzer::DESCRIPTION_MIN, 'max' => FocusKeywordAnalyzer::DESCRIPTION_MAX]))->rows(2)->maxLength(320)->live(debounce: 800)
                 ->hint(static fn (Get $get): string => app(SeoFieldAdvice::class)->descriptionHint((string) $get('seo.'.$locale.'.meta_description')))
                 ->hintColor(static fn (Get $get): string => app(SeoFieldAdvice::class)->descriptionColor((string) $get('seo.'.$locale.'.meta_description'))), $locale, 'meta_description', $routeKey),
-            Section::make(__('seo_panel.serp'))->compact()->schema([
+            Section::make(__('seo_panel.serp'))->contained(false)->schema([
                 TextEntry::make('serp_url_'.$locale)->label(__('seo_panel.serp'))->hiddenLabel()->size(TextSize::ExtraSmall)->color('gray')
                     ->state(static fn (Get $get, ?Model $record): string => self::serp($get, $record, $locale, $routeKey, $pageType, $texts)['url']),
                 TextEntry::make('serp_title_'.$locale)->label(__('seo_panel.serp'))->hiddenLabel()->size(TextSize::Large)->color('primary')
@@ -151,13 +151,13 @@ final class SeoSection
                     ->visible(static fn (Get $get, ?Model $record): bool => self::serp($get, $record, $locale, $routeKey, $pageType, $texts)['description'] !== null),
             ]),
             self::hydrated(TextInput::make($path('focus_keyword'))->label(__('seo_panel.focus_keyword'))->maxLength(100)->live(onBlur: true), $locale, 'focus_keyword', $routeKey),
-            Section::make(__('seo_panel.limits_heading'))->compact()
+            Section::make(__('seo_panel.limits_heading'))->contained(false)
                 ->visible(static fn (Get $get, ?Model $record): bool => self::limitWarnings($record, $locale, $pageType, $texts) !== [])
                 ->schema([
                     TextEntry::make('limits_'.$locale)->label(__('seo_panel.limits_heading'))->hiddenLabel()->color('warning')->listWithLineBreaks()
                         ->state(static fn (?Model $record): array => self::limitWarnings($record, $locale, $pageType, $texts)),
                 ]),
-            Section::make(__('seo_panel.analysis'))->compact()
+            Section::make(__('seo_panel.analysis'))->contained(false)
                 ->visible(static fn (Get $get, ?Model $record): bool => self::checks($get, $record, $locale, $routeKey, $pageType, $texts) !== [])
                 ->schema([
                     RepeatableEntry::make('analysis_'.$locale)->label(__('seo_panel.analysis'))->hiddenLabel()
@@ -172,7 +172,7 @@ final class SeoSection
                             TextEntry::make('passed')->label(__('seo_checks.result'))->badge()->formatStateUsing(static fn (bool $state): string => (string) __($state ? 'seo_checks.passed' : 'seo_checks.failed'))->color(static fn (bool $state): string => $state ? 'success' : 'danger'),
                         ]),
                 ]),
-            Section::make(__('seo_panel.advanced'))->collapsible()->collapsed()->columns(['default' => 1, 'md' => 2])->schema([
+            Section::make(__('seo_panel.advanced'))->contained(false)->collapsible()->collapsed()->columns(['default' => 1, 'md' => 2])->schema([
                 self::hydrated(TextInput::make($path('canonical_override'))->label(__('seo_panel.canonical_override'))->helperText(__('seo_panel.canonical_hint'))->url()->maxLength(2048)->columnSpanFull(), $locale, 'canonical_override', $routeKey),
                 self::hydrated(Toggle::make($path('robots_index'))->label(__('seo_panel.robots_index'))->live(), $locale, 'robots_index', $routeKey),
                 // Closing a fixed page (the home page above all) takes it out of search results, so it needs an explicit yes.

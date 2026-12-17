@@ -21,6 +21,7 @@ use App\Services\Catalog\Colours\ColourSeriesFamilies;
 use App\Services\Catalog\Colours\ProductColours;
 use App\Services\Content\RichText;
 use App\Services\Localization\TurkishText;
+use App\Services\Media\DefaultPictures;
 use App\Services\Media\MediaForLocale;
 use App\Services\Pricing\ProductAvailability;
 use App\Services\Pricing\ShownPriceResolver;
@@ -95,6 +96,7 @@ final readonly class MerchantFeedBuilder
         private BaseCurrency $currencies,
         private MediaForLocale $localized,
         private SeoMetaResolver $indexing,
+        private DefaultPictures $defaults,
     ) {}
 
     /**
@@ -170,7 +172,7 @@ final readonly class MerchantFeedBuilder
             $warnings[] = self::WARNING_NO_GOOGLE_CATEGORY;
         }
 
-        $main = $this->localized->pick($product->getMedia('gallery'), $feed->locale);
+        $main = $this->localized->pick($product->getMedia('gallery'), $feed->locale) ?? $this->defaults->product();
         $size = $main instanceof Media ? @getimagesize($main->getPath()) : null;
 
         if (is_array($size) && min($size[0], $size[1]) < config()->integer('merchant.image_min_side')) {
@@ -227,6 +229,12 @@ final readonly class MerchantFeedBuilder
         }
 
         $media = $this->localized->ordered($product->getMedia('gallery'), $locale);
+        $default = $this->defaults->product();
+
+        // A product without a picture of its own is listed with the default picture its page shows (ADR-0822).
+        if ($media->isEmpty() && $default instanceof Media) {
+            $media = collect([$default]);
+        }
 
         if ($media->isEmpty()) {
             $reason = self::REASON_NO_IMAGE;

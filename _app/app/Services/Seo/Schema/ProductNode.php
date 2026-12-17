@@ -12,6 +12,7 @@ use App\Services\Catalog\Colours\ProductColours;
 use App\Services\Catalog\DefaultVariant;
 use App\Services\Catalog\ProductMaterial;
 use App\Services\Content\BrandPages;
+use App\Services\Media\DefaultPictures;
 use App\Services\Media\MediaForLocale;
 use App\Services\Pricing\PriceDisplay;
 use App\Services\Pricing\ProductAvailability;
@@ -58,6 +59,7 @@ final readonly class ProductNode
         private DefaultVariant $defaultVariant,
         private ProductParcel $parcels,
         private ProductFactSources $sources,
+        private DefaultPictures $defaults,
     ) {}
 
     /**
@@ -121,9 +123,10 @@ final readonly class ProductNode
         $images = array_values($this->localized->ordered($product->getMedia('gallery'), $locale)
             ->map(fn ($media): string => $this->absolute($media->getFullUrl()))->all());
 
-        // A product without a picture of its own shows its category's cover: Google asks for an image on every product (merchant listings).
+        // Google asks for an image on every product (merchant listings). A product without a picture of its own is marked up with
+        // the default picture its page shows (ADR-0822, DPX-02); without one, with its category's cover.
         if ($images === []) {
-            $cover = $this->shareImages->contentImage(SeoTarget::of($product), $locale);
+            $cover = $this->defaults->product() ?? $this->shareImages->contentImage(SeoTarget::of($product), $locale);
             $images = $cover instanceof Media ? [$this->absolute($cover->getFullUrl())] : [];
         }
 

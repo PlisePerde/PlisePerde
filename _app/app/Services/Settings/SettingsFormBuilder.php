@@ -23,6 +23,7 @@ use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Components\Component;
+use Filament\Schemas\Components\Fieldset;
 use Filament\Schemas\Components\Group;
 use Filament\Schemas\Components\Section;
 use Filament\Support\Icons\Heroicon;
@@ -311,10 +312,16 @@ final readonly class SettingsFormBuilder
     }
 
     /**
+     * A card that holds one group named like the card shows the name once: the group's own heading would repeat it (ADR-0821).
+     *
      * @param  list<Component>  $fields
      */
     private function section(string $heading, array $fields): Section
     {
+        if (count($fields) === 1 && $fields[0] instanceof Fieldset && $fields[0]->getLabel() === $heading) {
+            $fields[0]->hiddenLabel();
+        }
+
         return Section::make($heading)->schema($fields)->columns(['default' => 1, 'md' => 2]);
     }
 

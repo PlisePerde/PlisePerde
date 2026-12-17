@@ -15,7 +15,7 @@ return [
         'appearance' => ['cards' => 'Ürün Kartı', 'product_page' => 'Ürün Sayfası', 'shell' => 'Üst ve Alt Alan', 'announcement' => 'Duyuru Bandı', 'listing' => 'Ürün Listesi', 'app' => 'Uygulama Yükleme Önerisi'],
         'automations' => ['abandoned_cart' => 'Terk Edilmiş Sepet', 'abandoned_code' => 'Sepet Hatırlatma İndirimi', 'reviews' => 'Değerlendirme Daveti', 'reminders' => 'Hatırlatmalar', 'low_stock' => 'Düşük Stok Uyarısı', 'staff_mail' => 'Ekip E-Posta Bildirimleri'],
         'cart' => ['lifetime' => 'Sepet Saklama Süresi', 'lines' => 'Sepet Satırları', 'confirmation' => 'Ölçü Onayı'],
-        'catalog' => ['catalog' => 'Katalog ve Ölçü Girişi'],
+        'catalog' => ['catalog' => 'Katalog ve Ölçü Girişi', 'pictures' => 'Varsayılan Görseller'],
         'checkout' => ['checkout' => 'Ödeme Adımı'],
         'contact' => ['channels' => 'Telefon ve E-Posta', 'address' => 'Adres', 'map' => 'Harita', 'google' => 'Google İşletme Profili', 'hours' => 'Çalışma Saatleri', 'notices' => 'Duyuru ve Showroom Metinleri', 'form' => 'İletişim Formu'],
         'documents' => ['documents' => 'Belge Üretimi'],
@@ -212,4 +212,5 @@ return [
     ],
     'map_key' => 'Anahtar',
     'map_value' => 'Değer',
+    'media_not_image' => 'Seçilen dosya kütüphanedeki bir görsel olmalı; çöp kutusundaki dosya seçilemez.',
 ];

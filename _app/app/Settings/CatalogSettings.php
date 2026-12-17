@@ -23,6 +23,12 @@ final class CatalogSettings extends Settings
 
     public int $wizard_price_debounce_ms;
 
+    /** The library picture a product without one of its own shows: cards, page, JSON-LD and the Merchant feed (ADR-0822). */
+    public ?int $default_product_media_id;
+
+    /** The library picture a category without a cover shows in the menus (ADR-0822). */
+    public ?int $default_category_media_id;
+
     public static function group(): string
     {
         return 'catalog';

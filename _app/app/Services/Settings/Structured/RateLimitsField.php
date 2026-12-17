@@ -21,7 +21,7 @@ final readonly class RateLimitsField implements StructuredField
         $limiters = array_map(static function (string $name) use ($key): Fieldset {
             $bounds = RateLimitBounds::of($name);
 
-            return Fieldset::make((string) __('settings_form.rate_limits.'.$name))->columns(2)->schema([
+            return Fieldset::make((string) __('settings_form.rate_limits.'.$name))->contained(false)->columns(2)->schema([
                 TextInput::make($key.'.'.$name.'.max')->label(__('settings_form.rate_limits.max'))->integer()->required()->minValue(1)->maxValue($bounds['max'])
                     ->helperText((string) __('settings_security.limit_ceiling', ['max' => $bounds['max']])),
                 TextInput::make($key.'.'.$name.'.decay_seconds')->label(__('settings_form.rate_limits.decay_seconds'))->integer()->required()->minValue($bounds['min_decay_seconds'])->maxValue($bounds['max_decay_seconds'])
@@ -29,7 +29,7 @@ final readonly class RateLimitsField implements StructuredField
             ]);
         }, array_map(strval(...), array_keys($this->security->rate_limits)));
 
-        return Fieldset::make($label)->columnSpanFull()->columns(['default' => 1, 'lg' => 2])->schema($limiters);
+        return Fieldset::make($label)->contained(false)->columnSpanFull()->columns(['default' => 1, 'lg' => 2])->schema($limiters);
     }
 
     public function toState(array $value): array

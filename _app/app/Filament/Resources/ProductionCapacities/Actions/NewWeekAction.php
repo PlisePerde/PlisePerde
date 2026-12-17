@@ -31,7 +31,7 @@ final class NewWeekAction
             ->schema(static fn (): array => [
                 Select::make('capacity_key')->label(__('admin.calendar.capacity_key'))->required()->default(config()->string('production.default_capacity_key'))->options(ProductionCapacityResource::lineOptions()),
                 DatePicker::make('valid_from')->label(__('admin.calendar.valid_from'))->required()->minDate(app(ShopClock::class)->today()),
-                ...array_map(static fn (int $day): Fieldset => Fieldset::make(__('admin.calendar.weekdays.'.$day))->columns(2)->schema([
+                ...array_map(static fn (int $day): Fieldset => Fieldset::make(__('admin.calendar.weekdays.'.$day))->contained(false)->columns(2)->schema([
                     TextInput::make('units_'.$day)->label(__('admin.calendar.max_units'))->required()->integer()->minValue(0),
                     TextInput::make('area_'.$day)->label(__('admin.calendar.max_area'))->required()->default('0')->rule('regex:/^\d+(\.\d{1,6})?$/')->helperText(__('small_hints.no_area_limit')),
                 ]), range(1, 7)),

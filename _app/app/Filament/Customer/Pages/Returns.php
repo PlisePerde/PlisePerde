@@ -241,7 +241,7 @@ final class Returns extends Page implements HasTable
                 ->helperText((string) ($blocked === null ? __('returns.form.available', ['count' => $line->available]) : __('returns.blocked.'.$blocked)));
 
             if ($reason === ReturnReason::WrongSize && $blocked === null) {
-                $fields[] = Fieldset::make($title)->columns(2)->schema([
+                $fields[] = Fieldset::make($title)->contained(false)->columns(2)->schema([
                     TextInput::make('measured_width.'.$line->itemId)->label(__('returns.form.measured_width'))->integer()->minValue(1),
                     TextInput::make('measured_height.'.$line->itemId)->label(__('returns.form.measured_height'))->integer()->minValue(1),
                 ]);

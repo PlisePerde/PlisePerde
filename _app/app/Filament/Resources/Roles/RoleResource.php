@@ -24,6 +24,7 @@ use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Components\Component;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Tabs;
 use Filament\Schemas\Schema;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
@@ -54,6 +55,17 @@ final class RoleResource extends ShieldRoleResource
         }
 
         return $schema;
+    }
+
+    /**
+     * The permission tabs hold a card per resource, so they draw no box of their own around those cards (ADR-0821).
+     */
+    #[Override]
+    public static function getShieldFormComponents(): Component
+    {
+        $tabs = parent::getShieldFormComponents();
+
+        return $tabs instanceof Tabs ? $tabs->contained(false) : $tabs;
     }
 
     /**

@@ -54,7 +54,7 @@ abstract class FixedCredentialsField implements StructuredField
     {
         $inputs = array_map(fn (string $name): Select|TextInput => $this->input($key.'.'.$name, $name), $this->keys());
 
-        return Fieldset::make($label)->columnSpanFull()->columns(['default' => 1, 'lg' => 2])->schema([
+        return Fieldset::make($label)->contained(false)->columnSpanFull()->columns(['default' => 1, 'lg' => 2])->schema([
             ...$inputs,
             Toggle::make($key.'.'.self::CLEAR)->label(__('settings_form.credentials.clear')),
         ]);

@@ -9,6 +9,7 @@ use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Slug;
 use App\Services\Cache\RequestMemo;
+use App\Services\Media\DefaultPictures;
 use App\Services\Media\ResponsiveImages;
 use App\Services\Routing\ContentUrl;
 use App\Services\Routing\CurrentPath;
@@ -22,7 +23,7 @@ final readonly class StoreMenu
     /** The longest list any surface shows (the drawer and the category sheet list every root category). */
     private const int MAX = 50;
 
-    public function __construct(private ContentUrl $urls, private RequestMemo $memo, private ResponsiveImages $images) {}
+    public function __construct(private ContentUrl $urls, private RequestMemo $memo, private ResponsiveImages $images, private DefaultPictures $defaults) {}
 
     /**
      * @return list<array{id: int, category: string, label: string, name: string, url: string, active: bool, image: string|null, picture: ResponsiveImage|null}>
@@ -109,7 +110,7 @@ final readonly class StoreMenu
             if (is_string($slug) && $category->isPublishedIn($locale)) {
                 $name = (string) $category->translated('name', $locale);
                 $url = $this->urls->path($slug, $locale);
-                $cover = $category->getFirstMedia('cover');
+                $cover = $category->getFirstMedia('cover') ?? $this->defaults->category();
                 $items[] = ['id' => $category->id, 'category' => $category->public_id, 'label' => $name, 'name' => $name, 'url' => $url, 'active' => $url === $current, 'image' => $cover === null ? null : ($cover->hasGeneratedConversion('small') ? $cover->getUrl('small') : $cover->getUrl()), 'picture' => $this->images->for($cover)];
             }
         }

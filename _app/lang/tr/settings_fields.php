@@ -114,6 +114,8 @@ return [
         'dimension_input_decimals' => 'Ölçü Alanı Ondalık Basamağı',
         'size_units' => 'Ek Ölçü Birimleri',
         'wizard_preview_enabled' => 'Pencere Çizimi Önizlemesi',
+        'default_product_media_id' => 'Varsayılan Ürün Görseli',
+        'default_category_media_id' => 'Varsayılan Kategori Görseli',
         'listing_sorts' => 'Sıralama Seçenekleri ve Sırası',
         'wizard_price_debounce_ms' => 'Fiyat Hesaplama Bekleme Süresi (Ms)',
     ],

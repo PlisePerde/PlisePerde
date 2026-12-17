@@ -39,7 +39,7 @@ final class VisitCompletionFields
             $inStage = array_values(array_filter($items, static fn (array $item): bool => $item['stage'] === $stage->value));
 
             if ($inStage !== []) {
-                $fields[] = Fieldset::make($stage->label())->columns(1)->schema(array_merge(...array_map(self::item(...), $inStage)));
+                $fields[] = Fieldset::make($stage->label())->contained(false)->columns(1)->schema(array_merge(...array_map(self::item(...), $inStage)));
             }
         }
 

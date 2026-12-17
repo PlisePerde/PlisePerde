@@ -84,7 +84,7 @@ final class StockCountActions
 
         return MissingPrerequisite::guardAction($action, MissingPrerequisite::hasMaterial(...), MissingPrerequisite::material(), [
             Select::make('kind')->label(__('admin.materials.kind'))->required()->live()->options(EnumOptions::for(MaterialKind::class)),
-            Fieldset::make(__('order_ops.stock.counted_quantities'))->columns(2)
+            Fieldset::make(__('order_ops.stock.counted_quantities'))->contained(false)->columns(2)
                 ->visible(static fn (Get $get): bool => filled($get('kind')))
                 ->schema(static fn (Get $get): array => DB::table('materials')->where('kind', (string) $get('kind'))->whereIn('is_active', [true])->whereIn('has_lot_tracking', [false])->orderBy('code_key')
                     ->limit(config()->integer('panel_limits.stock_counts.bulk_lines'))->get(['id', 'code_key', 'name', 'unit'])

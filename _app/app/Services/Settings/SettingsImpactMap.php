@@ -8,8 +8,8 @@ namespace App\Services\Settings;
  * Single place that maps a settings group to the caches it invalidates (AYR-12, SET-08).
  * Documented in docs/02-architecture/settings-system.md section 6.
  *
- * Cache identifiers: page, menu, manifest, sw, sitemap, robots, llms, md, jsonld, feed, mail, pdf, routes, price, instagram.
- * `page`, `price`, `menu` and `md` are version keys that cached copies embed. `feed` queues a rebuild of the feed files and
+ * Cache identifiers: page, menu, manifest, sw, sitemap, robots, llms, md, jsonld, feed, mail, pdf, routes, price, listing, instagram.
+ * `page`, `price`, `listing`, `menu` and `md` are version keys that cached copies embed. `feed` queues a rebuild of the feed files and
  * `instagram` drops the cached posts (RefreshDerivedContentOnSettingsSaved). `routes` rebuilds the route cache. The manifest,
  * the service worker, the sitemap, robots.txt, llms.txt, JSON-LD, e-mails and PDF documents are built from the settings on every
  * request, so their identifiers only record what a change reaches.
@@ -36,7 +36,7 @@ final class SettingsImpactMap
         'legal' => ['page', 'pdf', 'jsonld'],
         'services' => ['page', 'price'],
         'pricing' => ['page', 'price', 'feed', 'jsonld', 'md'],
-        'catalog' => ['page', 'price', 'feed', 'jsonld', 'md'],
+        'catalog' => ['page', 'price', 'listing', 'feed', 'jsonld', 'md'],
         'cart' => ['page'],
         'checkout' => ['page'],
         'orders' => ['page', 'pdf', 'mail'],

@@ -57,6 +57,11 @@ final readonly class ProductPageExtras
             $images[] = ['url' => $shown->url, 'thumb' => $shown->thumb, 'alt' => $this->pictures->alt($product, $media, $name, $locale), 'srcset' => $shown->srcset, 'width' => $shown->width, 'height' => $shown->height];
         }
 
+        // A product without a picture of its own shows the default one of the settings (ADR-0822).
+        if ($images === [] && ($default = $this->pictures->placeholder($product, $name, $locale)) instanceof ResponsiveImage) {
+            $images[] = ['url' => $default->url, 'thumb' => $default->thumb, 'alt' => $default->alt, 'srcset' => $default->srcset, 'width' => $default->width, 'height' => $default->height];
+        }
+
         return $images;
     }
 

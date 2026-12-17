@@ -17,7 +17,7 @@ final readonly class BackInStockVisibilityField implements StructuredField
     {
         $toggles = array_map(static fn (string $area): Toggle => Toggle::make($key.'.'.$area)->label(__('admin_automation.areas.'.$area)), BackInStockVisibility::AREAS);
 
-        return Fieldset::make($label)->columnSpanFull()->columns(['default' => 1, 'lg' => 3])->schema($toggles);
+        return Fieldset::make($label)->contained(false)->columnSpanFull()->columns(['default' => 1, 'lg' => 3])->schema($toggles);
     }
 
     public function toState(array $value): array

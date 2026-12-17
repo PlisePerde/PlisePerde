@@ -18,7 +18,7 @@ final readonly class AppointmentMinutesField implements StructuredField
 
     public function component(string $key, string $label): Fieldset
     {
-        return Fieldset::make($label)->columnSpanFull()->columns(['default' => 1, 'lg' => 3])->schema(array_map(
+        return Fieldset::make($label)->contained(false)->columnSpanFull()->columns(['default' => 1, 'lg' => 3])->schema(array_map(
             static fn (string $kind): TextInput => TextInput::make($key.'.'.$kind)->label((string) __('settings_form.appointment_kinds.'.$kind))->integer()->minValue(self::SHORTEST)->maxValue(self::LONGEST)
                 ->placeholder((string) (config()->array('appointments.default_slot_minutes')[$kind] ?? config()->integer('appointments.fallback_slot_minutes'))),
             $this->kinds(),

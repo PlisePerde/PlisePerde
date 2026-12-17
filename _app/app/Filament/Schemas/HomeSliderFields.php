@@ -45,7 +45,7 @@ final class HomeSliderFields
             TextInput::make('eyebrow')->label(__('home_slider.admin.eyebrow'))->maxLength(HomeSliderBlock::MAX_EYEBROW),
             TextInput::make('title')->label(__('home_slider.admin.title'))->required()->maxLength(HomeSliderBlock::MAX_TITLE)->live(onBlur: true),
             Textarea::make('text')->label(__('home_slider.admin.text'))->rows(3)->maxLength(HomeSliderBlock::MAX_TEXT)->columnSpanFull(),
-            Fieldset::make(__('home_slider.admin.pictures'))->schema([
+            Fieldset::make(__('home_slider.admin.pictures'))->contained(false)->schema([
                 LibraryPictureSelect::make('media_id')->label(__('home_slider.admin.desktop_image'))->helperText(__('home_slider.admin.desktop_image_help'))->live()
                     // The narrow picture is the second version of the wide one, never the only one.
                     ->required(static fn (Get $get): bool => filled($get('mobile_media_id'))),
@@ -62,7 +62,7 @@ final class HomeSliderFields
         $label = $position.'_label';
         $url = $position.'_url';
 
-        return Fieldset::make(__('home_slider.admin.buttons.'.$position))->schema([
+        return Fieldset::make(__('home_slider.admin.buttons.'.$position))->contained(false)->schema([
             TextInput::make($label)->label(__('home_slider.admin.button_label'))->maxLength(HomeSliderBlock::MAX_BUTTON_LABEL)->requiredWith($url),
             TextInput::make($url)->label(__('home_slider.admin.button_url'))->helperText(__('home_content.admin.banner.link_help'))->maxLength(LinkTarget::MAX_LENGTH)->requiredWith($label)
                 ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {

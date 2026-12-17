@@ -8,6 +8,7 @@ use App\Data\Media\ResponsiveImage;
 use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Slug;
+use App\Services\Media\DefaultPictures;
 use App\Services\Media\ResponsiveImages;
 use App\Services\Routing\ContentUrl;
 
@@ -19,7 +20,7 @@ final readonly class RelatedCategories
 {
     private const int LIMIT = 12;
 
-    public function __construct(private ContentUrl $urls, private ResponsiveImages $images) {}
+    public function __construct(private ContentUrl $urls, private ResponsiveImages $images, private DefaultPictures $defaults) {}
 
     /**
      * @return list<array{label: string, name: string, url: string, image: string|null, picture: ResponsiveImage|null}>
@@ -42,7 +43,7 @@ final readonly class RelatedCategories
 
             if (is_string($slug) && $related->hasTranslation($locale)) {
                 $name = (string) $related->translated('name', $locale);
-                $cover = $related->getFirstMedia('cover');
+                $cover = $related->getFirstMedia('cover') ?? $this->defaults->category();
                 $image = $cover === null ? null : ($cover->hasGeneratedConversion('small') ? $cover->getUrl('small') : $cover->getUrl());
                 $links[] = ['label' => $name, 'name' => $name, 'url' => $this->urls->path($slug, $locale), 'image' => $image, 'picture' => $this->images->for($cover)];
             }

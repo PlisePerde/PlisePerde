@@ -38,6 +38,7 @@ use Closure;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TagsInput;
+use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Schemas\Components\Utilities\Get;
@@ -146,7 +147,7 @@ final class ProductForm
                     ->label(__('admin.catalog.name'))
                     ->maxLength(255)
                     ->required($prefix === 'translations.'.app(Locales::class)->default()->code),
-                TextInput::make($prefix.'.tagline')->label(__('admin.catalog.tagline'))->helperText(__('admin.catalog.tagline_hint'))->maxLength(255),
+                Textarea::make($prefix.'.tagline')->label(__('admin.catalog.tagline'))->helperText(__('admin.catalog.tagline_hint'))->rows(2)->maxLength(255),
                 RichTextField::make($prefix.'.short_description')->label(__('admin.catalog.short_description'))->maxLength(2000),
                 RichTextField::make($prefix.'.description')->label(__('admin.catalog.description')),
                 TagsInput::make($prefix.'.tags')->label(__('admin.catalog.tags'))->helperText(__('admin.catalog.tags_hint'))->nestedRecursiveRules(['max:'.ProductTags::MAX_LENGTH])->dehydrated(false),
