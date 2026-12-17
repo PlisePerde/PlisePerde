@@ -5,7 +5,7 @@
     <span class="type-caption flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1">
         <span class="inline-flex gap-0.5 text-text-strong" aria-hidden="true">@for ($star = 1; $star <= 5; $star++)<x-store.icon name="star" size="sm" :class="$star <= $review['rating'] ? 'fill-current' : 'text-text-muted'" />@endfor</span>
         <span class="sr-only">{{ __('product_reviews.rating_of', ['rating' => $review['rating']]) }}</span>
-        <span class="min-w-0 break-words">{{ $review['author'] }} · {{ app(\App\Services\Localization\ShopClock::class)->displayDate($review['date']) }}</span>
+        <span class="min-w-0 break-words">{{ $review['author'] }} · <time datetime="{{ app(\App\Services\Localization\ShopClock::class)->machineDate($review['date']) }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($review['date']) }}</time></span>
         @if (in_array($review['source'] ?? null, ['google_maps', 'owner'], true))
             <span class="text-text-muted" data-store-review-source="{{ $review['source'] }}">· {{ __('store.store_reviews.source_'.$review['source']) }}</span>
         @endif

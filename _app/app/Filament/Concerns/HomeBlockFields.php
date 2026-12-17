@@ -69,7 +69,8 @@ trait HomeBlockFields
                     ->visible(static fn (Get $get): bool => $get('source') === HomeBlocks::SOURCE_CATEGORY),
             ])->columns(2),
             Block::make('blog')->label(__('home_content.admin.home_page.blocks.blog'))->schema([
-                $title(),
+                // An empty heading shows the blog page's own on the site (spec 093 design.md, "Okuma Rafı").
+                $title()->placeholder(__('store.blog.heading')),
                 Select::make('count')->label(__('home_content.admin.home_page.count'))->options(self::numbers(HomeBlocks::MAX_BLOG_ITEMS))->default(HomeBlocks::DEFAULT_BLOG_ITEMS),
             ])->columns(2),
             $simple('instagram'),

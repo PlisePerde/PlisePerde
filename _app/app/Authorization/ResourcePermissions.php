@@ -139,6 +139,9 @@ final class ResourcePermissions
         'ProductQuestion' => [
             'admin' => self::FULL, 'sales' => self::EDIT, 'content_editor' => self::EDIT,
         ],
+        'FaqQuestion' => [
+            'admin' => self::FULL, 'sales' => self::EDIT, 'content_editor' => self::EDIT,
+        ],
         'StoreReview' => [
             'admin' => self::FULL, 'sales' => self::EDIT, 'content_editor' => self::EDIT,
         ],

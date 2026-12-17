@@ -7,6 +7,7 @@ namespace App\Services\Seo\Freshness;
 use App\Data\Pricing\PriceBreakdown;
 use App\Enums\PublicationStatus;
 use App\Models\Category;
+use App\Models\GalleryGroup;
 use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
@@ -20,8 +21,8 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
 
 /**
- * The fields whose change counts as a new version of an address (SR-07): title, meta description, main text, pictures, base
- * currency price, stock state, structured data, questions and internal links. An exchange rate, a counter or an unrelated column
+ * The fields whose change counts as a new version of an address (SR-07): title, meta description, main text, pictures (a gallery
+ * page's groups and photos too, spec 095), base currency price, stock state, structured data, questions and internal links. An exchange rate, a counter or an unrelated column
  * is not in it, so it never moves `lastmod` (SR-08).
  */
 final readonly class ContentFingerprint
@@ -90,8 +91,25 @@ final readonly class ContentFingerprint
 
         return [
             $translation?->getAttribute('title'), $translation?->getAttribute($model instanceof Page ? 'summary' : 'excerpt'),
-            $translation?->getAttribute('content_blocks'),
+            $translation?->getAttribute('content_blocks'), $model instanceof Page ? $this->gallery($model, $locale) : [],
         ];
+    }
+
+    /**
+     * The visible gallery groups of a corporate page, in page order: name, then every photo's file and description in this language.
+     *
+     * @return list<array{mixed, list<array{int, string, mixed}>}>
+     */
+    private function gallery(Page $page, string $locale): array
+    {
+        if ($page->kind !== Page::KIND_CORPORATE) {
+            return [];
+        }
+
+        return array_values(GalleryGroup::query()->where('page_id', $page->id)->where('is_visible', true)->orderBy('sort_order')->orderBy('id')
+            ->with(['translations', 'media'])->get()
+            ->map(fn (GalleryGroup $group): array => [$group->translatedOrDefault('name', $locale), array_values($this->localized->ordered($group->getMedia(GalleryGroup::PICTURES_COLLECTION), $locale)
+                ->map(static fn ($media): array => [(int) $media->getKey(), (string) $media->file_name, $media->getCustomProperty('alt.'.$locale)])->all())])->all());
     }
 
     /**

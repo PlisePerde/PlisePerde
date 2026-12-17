@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace App\Services\Store;
 
+use App\Data\Seo\HomeFacts;
+use App\Models\Page;
+use App\Models\PageTranslation;
 use App\Services\Content\DefaultHomeLayout;
-use App\Services\Reviews\StoreReviewService;
 use App\Services\Routing\ContentUrl;
 use App\Services\Routing\StorePages;
 use App\Services\Seo\HomeAlternates;
@@ -15,6 +17,7 @@ use App\Services\Seo\RouteSeoDefaults;
 use App\Services\Seo\SeoMetaResolver;
 use App\Settings\GeneralSettings;
 use App\ValueObjects\SeoTarget;
+use Illuminate\Support\Carbon;
 
 /**
  * What the home view draws, for the published page and for the panel preview of its draft.
@@ -25,7 +28,7 @@ final readonly class HomePageData
         private GeneralSettings $general,
         private StoreMenu $menu,
         private NewArrivals $arrivals,
-        private StoreReviewService $storeReviews,
+        private HomeContent $content,
         private StorePages $pages,
         private HomeAlternates $alternates,
         private ContentUrl $urls,
@@ -49,14 +52,18 @@ final readonly class HomePageData
         $seoDefault = $this->defaults->for(SeoTarget::ROUTE_HOME, $locale);
         $slogan = $this->general->brand_slogan[$locale] ?? null;
         $cartUrl = $this->pages->url('cart');
+        $seo = $this->seo->resolve(SeoTarget::route(SeoTarget::ROUTE_HOME), $locale, $seoDefault['page_type'], $seoDefault['title'], $seoDefault['description']);
+        $facts = new HomeFacts($seo->description, $seo->ogImage?->url, $seo->ogImage?->alt, $this->modified($locale));
 
         return [
             'brand' => $this->general->brand_name,
             'canonical' => $this->alternates->canonical(),
             'alternates' => $this->alternates->all(),
-            'seo' => $this->seo->resolve(SeoTarget::route(SeoTarget::ROUTE_HOME), $locale, $seoDefault['page_type'], $seoDefault['title'], $seoDefault['description']),
+            'seo' => $seo,
             'markdownUrl' => $this->mirror->has(MarkdownMirror::HOME_SLUG, $locale) ? $this->mirror->url(MarkdownMirror::HOME_SLUG, $locale) : null,
-            'jsonLd' => $this->jsonLd->home($this->alternates->canonical(), $this->pages->url('search'), $locale, $this->models($blocks, $categories, $locale), $this->prices($blocks, $locale)),
+            'jsonLd' => $this->jsonLd->home($this->alternates->canonical(), $this->pages->url('search'), $locale, $this->models($blocks, $categories, $locale), $this->prices($blocks, $locale), $facts, $seo->faq),
+            // The page's questions under the article (spec 097); the same pairs go into its FAQPage data.
+            'faq' => $seo->faq,
             'homeUrl' => $this->urls->path('', $locale),
             'slogan' => $slogan,
             'blocks' => $blocks,
@@ -65,9 +72,18 @@ final readonly class HomePageData
             'categories' => $categories,
             'ticker' => $blocks === null ? $this->ticker->items(DefaultHomeLayout::ticker($locale)['items'], $locale) : [],
             'newArrivals' => $this->arrivals->latest($locale, NewArrivals::HOME_COUNT),
-            'storeSummary' => $this->storeReviews->summary(),
-            'storeReviews' => $this->storeReviews->latest(firstLocale: $locale),
+            'reviews' => $blocks === null ? $this->content->defaultReviews($locale) : null,
         ];
+    }
+
+    /**
+     * When the page in this language last changed: its own row, which every save of the home page editor touches.
+     */
+    private function modified(string $locale): ?string
+    {
+        $updated = PageTranslation::query()->whereIn('page_id', Page::query()->select('id')->where('kind', Page::KIND_HOME))->where('locale', $locale)->value('updated_at');
+
+        return $updated === null ? null : Carbon::parse((string) $updated, 'UTC')->toIso8601String();
     }
 
     /**

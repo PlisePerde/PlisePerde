@@ -9,6 +9,7 @@ use App\Models\Media;
 use App\Services\Content\DefaultHomeLayout;
 use App\Services\Content\HomeSliderBlock;
 use App\Services\Content\LinkTarget;
+use App\Services\Media\ResponsiveImages;
 use App\Settings\GeneralSettings;
 use Illuminate\Support\Collection;
 
@@ -24,7 +25,7 @@ final readonly class HomeSlides
 {
     private const int MILLISECONDS = 1000;
 
-    public function __construct(private GeneralSettings $general) {}
+    public function __construct(private GeneralSettings $general, private ResponsiveImages $images) {}
 
     /**
      * @param  array<string, mixed>  $block  a stored slider block
@@ -114,7 +115,10 @@ final readonly class HomeSlides
         ];
     }
 
-    /** The slide picture is shown as uploaded, never as a smaller conversion, so a wide screen gets the full quality. */
+    /**
+     * The slide picture as uploaded, so a wide screen gets the full quality; its smaller conversions join the `srcset`, so a phone
+     * downloads the size it draws instead of the full file (a conversion as wide as the file itself would only repeat it).
+     */
     private function original(?Media $media): ?ResponsiveImage
     {
         if (! $media instanceof Media) {
@@ -123,8 +127,17 @@ final readonly class HomeSlides
 
         $width = $media->getCustomProperty('width');
         $height = $media->getCustomProperty('height');
+        $width = is_int($width) && $width > 0 ? $width : 1600;
+        $height = is_int($height) && $height > 0 ? $height : 900;
         $url = $media->getUrl();
+        $smaller = [];
 
-        return new ResponsiveImage($url, $url, '', is_int($width) && $width > 0 ? $width : 1600, is_int($height) && $height > 0 ? $height : 900);
+        foreach (explode(', ', (string) $this->images->for($media)?->srcset) as $candidate) {
+            if (preg_match('/^(\S+) (\d+)w$/', $candidate, $match) === 1 && (int) $match[2] < $width) {
+                $smaller[] = $candidate;
+            }
+        }
+
+        return new ResponsiveImage($url, $url, $smaller === [] ? '' : implode(', ', [...$smaller, $url.' '.$width.'w']), $width, $height);
     }
 }

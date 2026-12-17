@@ -31,6 +31,24 @@ final readonly class ListingPriceBand
     }
 
     /**
+     * Whether the slider can change the list (LST-22, spec 096): a limit is set, or the listed prices span more than one whole unit.
+     * When every product costs the same, the band above would be one unit wide and both ends would sit on the same price.
+     *
+     * @param  array{min: int|null, max: int|null}  $bounds
+     */
+    public function narrows(array $bounds, ListingState $state): bool
+    {
+        if ($state->minMinor !== null || $state->maxMinor !== null) {
+            return true;
+        }
+
+        $floor = $this->floor($bounds['min']);
+        $ceil = $this->ceil($bounds['max']);
+
+        return $floor !== null && $ceil !== null && $bounds['min'] !== $bounds['max'] && $ceil > $floor;
+    }
+
+    /**
      * @param  array{min: int|null, max: int|null}  $bounds
      * @return array{min: string, max: string} empty for "no limit"
      */

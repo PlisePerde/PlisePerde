@@ -6,16 +6,19 @@ namespace App\Services\Store;
 
 use App\Enums\PublicationStatus;
 use App\Models\Page;
+use App\Models\PageTranslation;
 use App\Models\Slug;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\ContentAlternates;
 
 /**
  * The category block of the home page (the model row): the cards it shows, the sentence beside its heading and the page its height
- * line leads to. One resolver for the page, its JSON-LD and its Markdown mirror, so the three always say the same thing.
+ * line leads to. One resolver for the page, its JSON-LD and its Markdown mirror, so the three always say the same thing. Without a
+ * heading of its own the row takes the title of the page it leads to (in the language shown), so the heading names the product and
+ * never the brand.
  *
- * @phpstan-type RailLink array{url: string, label: string}
- * @phpstan-type Rail array{items: list<array<string, mixed>>, intro: string, all: RailLink|null}
+ * @phpstan-type RailLink array{url: string, label: string, title: string|null}
+ * @phpstan-type Rail array{items: list<array<string, mixed>>, intro: string, all: RailLink|null, title: string|null}
  */
 final readonly class HomeModelRail
 {
@@ -37,7 +40,9 @@ final readonly class HomeModelRail
 
         $intro = isset($block['intro']) && is_string($block['intro']) && trim($block['intro']) !== '' ? trim($block['intro']) : (string) __('store.home.models_intro', [], $locale);
 
-        return ['items' => $items, 'intro' => $intro, 'all' => $this->link($block, $locale)];
+        $all = $this->link($block, $locale);
+
+        return ['items' => $items, 'intro' => $intro, 'all' => $all, 'title' => $all['title'] ?? null];
     }
 
     /**
@@ -72,6 +77,9 @@ final readonly class HomeModelRail
 
         $label = isset($block['link_label']) && is_string($block['link_label']) && trim($block['link_label']) !== '' ? trim($block['link_label']) : (string) __('store.home.models_all', [], $locale);
 
-        return ['url' => $this->urls->pagePath($page, $slug, $locale), 'label' => $label];
+        $translation = $page->translation($locale);
+        $title = $translation instanceof PageTranslation && trim($translation->title) !== '' ? trim($translation->title) : null;
+
+        return ['url' => $this->urls->pagePath($page, $slug, $locale), 'label' => $label, 'title' => $title];
     }
 }

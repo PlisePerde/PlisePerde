@@ -23,6 +23,7 @@ use App\Services\Content\ComparisonPages;
 use App\Services\Content\ContentBlockData;
 use App\Services\Content\CorporatePages;
 use App\Services\Content\FaqItems;
+use App\Services\Content\GalleryGroups;
 use App\Services\Content\InfoPages;
 use App\Services\Content\MountingPages;
 use App\Services\Content\PageBlocks;
@@ -52,7 +53,7 @@ use Illuminate\Http\Request;
  */
 final readonly class PageController implements ContentTypePage
 {
-    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate) {}
+    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery) {}
 
     public function show(Slug $slug, string $locale, Request $request): View
     {
@@ -134,9 +135,10 @@ final readonly class PageController implements ContentTypePage
         $brandCards = $isBrandHub ? $this->brands->cards($locale) : [];
         $isCorporateHub = $corporateKey === CorporatePageKey::Hub;
         $corporateCards = $isCorporateHub ? $this->corporate->cards($locale) : [];
+        $galleryGroups = $corporateKey === CorporatePageKey::Gallery ? $this->gallery->forPage($page, $locale) : [];
         $jsonLd = match (true) {
             $isCorporateHub => $this->jsonLd->corporateHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $corporateCards), $questions),
-            $corporateKey !== null => $this->jsonLd->corporatePage($translation->title, $translation->summary, $url, $locale, $trail, $corporateKey === CorporatePageKey::About, $questions),
+            $corporateKey !== null => $this->jsonLd->corporatePage($translation->title, $translation->summary, $url, $locale, $trail, $corporateKey === CorporatePageKey::About, $questions, array_merge([], ...array_column($galleryGroups, 'pictures'))),
             $isCatalogHub => $this->jsonLd->catalogHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $catalogCards), $questions),
             $catalog instanceof CatalogPage => $this->jsonLd->catalog($translation->title, $translation->summary, $url, $locale, $trail, $hub, $questions),
             $isMountingHub => $this->jsonLd->mountingHub($translation->title, $translation->summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $mountingCards), $questions),
@@ -173,6 +175,7 @@ final readonly class PageController implements ContentTypePage
             'relatedSourceId' => $page->id,
             'info' => $info,
             'corporateCards' => $corporateCards,
+            'galleryGroups' => $galleryGroups,
             'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership, 'hub' => $hub],
             'brandCards' => $brandCards,
             'catalogCards' => $catalogCards,

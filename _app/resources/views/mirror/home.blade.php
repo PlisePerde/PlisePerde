@@ -15,6 +15,8 @@
 {!! __('mirror_rich.about_text', ['brand' => $brand]) !!}@if ($serviceArea !== null) {!! $serviceArea !!}@endif
 
 
+@foreach ($order as $section)
+@if ($section === 'slider')
 @foreach ($slides as $slide)
 ## {!! $slide['title'] !!}
 
@@ -31,6 +33,7 @@
 @endforeach
 
 @endforeach
+@elseif ($section === 'campaign')
 @if ($campaign !== null)
 ## {!! $campaign['title'] !!}
 
@@ -47,31 +50,16 @@
 @endforeach
 
 @endif
-## {!! __('mirror_rich.how_to_order') !!}
+@elseif ($section === 'ticker')
+@if ($ticker !== [])
+## {!! __('store.home.ticker_label') !!}
 
-@foreach ($steps as $step)
-{!! $loop->iteration !!}. {!! $step !!}
+@foreach ($ticker as $item)
+- {!! $item['title'] !!}: {!! $item['text'] !!}
 @endforeach
-
-@if ($finder !== null)
-## {!! $finder['title'] !!}
-
-@foreach ($finder['needs'] as $need)
-### {!! $need['title'] !!}
-
-@if ($need['text'] !== null)
-{!! $need['text'] !!}
 
 @endif
-@foreach ($need['picks'] as $pick)
-- [{!! $pick['name'] !!}]({!! $pick['url'] !!}): {!! $pick['reason'] !!}
-@foreach ($pick['facts'] as $fact)
-  - {!! $fact['label'] !!}: {!! $fact['value'] !!}
-@endforeach
-@endforeach
-
-@endforeach
-@endif
+@elseif ($section === 'categories')
 @if ($categories !== [])
 ## {!! $models['title'] !!}
 
@@ -88,6 +76,7 @@
 @endif
 
 @endif
+@elseif ($section === 'products')
 @if ($prices !== null)
 ## {!! $prices['title'] !!}
 
@@ -116,20 +105,109 @@
 @endforeach
 
 @endif
+@elseif ($section === 'fabric_finder')
+@if ($finder !== null)
+## {!! $finder['title'] !!}
+
+@foreach ($finder['needs'] as $need)
+### {!! $need['title'] !!}
+
+@if ($need['text'] !== null)
+{!! $need['text'] !!}
+
+@endif
+@foreach ($need['picks'] as $pick)
+- [{!! $pick['name'] !!}]({!! $pick['url'] !!}): {!! $pick['reason'] !!}
+@foreach ($pick['facts'] as $fact)
+  - {!! $fact['label'] !!}: {!! $fact['value'] !!}
+@endforeach
+@endforeach
+
+@endforeach
+@if ($finder['mounting'] !== null)
+## {!! $finder['mounting']['title'] !!}
+
+@if ($finder['mounting']['summary'] !== null)
+{!! $finder['mounting']['summary'] !!}
+
+@endif
+- [{!! $finder['mounting']['name'] !!}]({!! $finder['mounting']['url'] !!})
+
+@endif
+@endif
+@elseif ($section === 'gallery')
+@if ($gallery !== null)
+## {!! $gallery['title'] !!}
+
+@if ($gallery['intro'] !== null)
+{!! $gallery['intro'] !!}
+
+@endif
+@foreach ($gallery['photos'] as $photo)
+- ![{!! $photo['alt'] !!}]({!! $photo['url'] !!}) ({!! $photo['group'] !!})
+@endforeach
+
+[{!! __('shopping.section.view_all') !!}]({!! $gallery['all'] !!})
+
+@endif
+@elseif ($section === 'store_reviews')
+@foreach ($storeReviews as $column)
+## {!! $column['title'] !!}
+
+@if ($column['score'] !== null)
+{!! $column['score'] !!}
+
+@endif
+@foreach ($column['reviews'] as $review)
+- {!! $review['line'] !!}@if ($review['text'] !== ''): {!! $review['text'] !!}@endif
+
+@if ($review['reply'] !== null)
+  - {!! __('store.store_reviews.reply') !!}: {!! $review['reply'] !!}
+@endif
+@if ($review['product'] !== null)
+  - [{!! $review['product']['label'] !!}]({!! $review['product']['url'] !!})
+@endif
+@endforeach
+
+@if ($column['all'] !== null)
+[{!! __('product_reviews.page.all') !!}]({!! $column['all'] !!})
+
+@endif
+@endforeach
+@elseif ($section === 'blog')
+@if ($blog !== null)
+## {!! $blog['title'] !!}
+
+@if ($blog['intro'] !== null)
+{!! $blog['intro'] !!}
+
+@endif
+@foreach ($blog['posts'] as $post)
+- [{!! $post['title'] !!}]({!! $post['url'] !!})@if ($post['date'] !== null) ({!! $post['date'] !!})@endif@if ($post['excerpt'] !== null): {!! $post['excerpt'] !!}@endif
+
+@endforeach
+
+@if ($blog['all'] !== null)
+[{!! __('blog.all_posts') !!}]({!! $blog['all'] !!})
+
+@endif
+@endif
+@elseif ($section === 'article')
+@if ($article !== null)
+## {!! $article['title'] !!}
+
+{!! $article['body'] !!}
+
+@endif
+@endif
+@endforeach
+@include('mirror.partials.faq')
+
 @if ($guides !== [])
 ## {!! __('mirror_content.guides') !!}
 
 @foreach ($guides as $guide)
 - [{!! $guide['name'] !!}]({!! $guide['url'] !!})
-@endforeach
-
-@endif
-@if ($posts !== [])
-## {!! __('mirror_rich.latest_posts') !!}
-
-@foreach ($posts as $post)
-- [{!! $post['title'] !!}]({!! $post['url'] !!})@if ($post['date'] !== null) ({!! $post['date'] !!})@endif@if ($post['excerpt'] !== null): {!! $post['excerpt'] !!}@endif
-
 @endforeach
 
 @endif

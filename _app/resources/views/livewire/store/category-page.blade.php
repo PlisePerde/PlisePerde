@@ -12,47 +12,87 @@
 
     <div class="backdrop-strong fixed inset-0 z-(--z-backdrop) lg:hidden" aria-hidden="true" x-cloak x-show="filters" x-on:click="closeFilters()" data-filter-backdrop></div>
 
-    {{-- Below lg the sidebar is a bottom sheet with the dialog contract (LST-16, LST-17): the title and the actions stand still and the filters scroll between them, except on a very short screen. From lg it is a plain form. --}}
-    <form wire:submit.prevent aria-label="{{ __('store.filters.title') }}" class="flex w-full min-w-0 shrink-0 basis-64 flex-col gap-form-section max-lg:hidden lg:w-64 lg:max-w-64" x-bind:class="{ 'max-lg:hidden': ! filters, 'max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-(--z-sheet) max-lg:max-h-(--sheet-max-height) max-lg:gap-0 max-lg:overscroll-contain max-lg:border-t max-lg:border-border max-lg:bg-surface max-lg:shadow-overlay short:max-lg:overflow-y-auto': filters }" x-bind:role="filters ? 'dialog' : null" x-bind:aria-modal="filters ? 'true' : null" x-bind:aria-labelledby="filters ? 'filter-panel-title' : null" x-trap.noscroll.inert="filters" data-filter-panel>
-        <div class="flex shrink-0 items-center justify-between gap-action border-b border-border px-card py-2 lg:hidden">
-            <p id="filter-panel-title" x-ref="filterTitle" tabindex="-1" class="type-card-title min-w-0 break-words">{{ __('store.filters.title') }}</p>
-            <x-store.icon-button icon="x-mark" :label="__('store.close')" x-on:click="closeFilters()" />
+    {{-- Below lg the sidebar is a bottom sheet with the dialog contract (LST-16, LST-17): the title and the actions stand still and the filters scroll between them, except on a very short screen. From lg it is a plain column at its full height, with no scroll of its own (DS-45z3). --}}
+    @php($activeCount = $state->activeFilterCount())
+    <form wire:submit.prevent aria-label="{{ __('store.filters.title') }}" class="flex w-full min-w-0 shrink-0 basis-68 flex-col gap-form-section max-lg:hidden lg:w-68 lg:max-w-68" x-bind:class="{ 'max-lg:hidden': ! filters, 'max-lg:fixed max-lg:inset-x-0 max-lg:bottom-0 max-lg:z-(--z-sheet) max-lg:max-h-(--sheet-max-height) max-lg:gap-0 max-lg:overscroll-contain max-lg:border-t max-lg:border-border max-lg:bg-surface max-lg:shadow-overlay short:max-lg:overflow-y-auto': filters }" x-bind:role="filters ? 'dialog' : null" x-bind:aria-modal="filters ? 'true' : null" x-bind:aria-labelledby="filters ? 'filter-panel-title' : null" x-trap.noscroll.inert="filters" data-filter-panel>
+        {{-- The head of the panel: its name, how many filters are on and "Clear all"; on a phone also the close button. --}}
+        <div class="flex shrink-0 items-center justify-between gap-action border-b border-border max-lg:px-card max-lg:py-2 lg:min-h-11 lg:pb-2" data-filter-head>
+            <p id="filter-panel-title" x-ref="filterTitle" tabindex="-1" class="type-section-title flex min-w-0 items-center gap-2 break-words focus:outline-none">
+                <span class="min-w-0">{{ __('store.filters.title') }}</span>
+                @if ($activeCount > 0)
+                    <span class="filter-count" data-filter-active><span aria-hidden="true">{{ $activeCount }}</span><span class="sr-only">{{ trans_choice('listing.active_filters', $activeCount, ['count' => $activeCount]) }}</span></span>
+                @endif
+            </p>
+            <div class="flex shrink-0 items-center gap-1">
+                @if ($activeCount > 0)
+                    <x-store.button variant="link" size="sm" class="px-2 max-lg:hidden" wire:click="clearAll" data-filter-clear-all>{{ __('listing.clear_all') }}</x-store.button>
+                @endif
+                <x-store.icon-button icon="x-mark" :label="__('store.close')" class="lg:hidden" x-on:click="closeFilters()" />
+            </div>
         </div>
 
-        <div class="flex min-w-0 flex-col gap-form-section max-lg:min-h-0 max-lg:overflow-y-auto max-lg:p-card short:max-lg:shrink-0 short:max-lg:overflow-visible" data-filter-body>
+        <div class="flex min-w-0 flex-col gap-2 max-lg:min-h-0 max-lg:overflow-y-auto max-lg:p-card short:max-lg:shrink-0 short:max-lg:overflow-visible" data-filter-body>
         @foreach ($filterPlan as $filter)
-            @if ($filter['key'] === 'features')
-                @foreach (collect($result['facets']['features'] ?? [])->groupBy('group_id') as $groupId => $values)
-                    <x-store.filter-group :label="$values->first()['group_label']" :collapsible="true" :open="$filter['open']" wire:key="feature-{{ $groupId }}">
-                        <x-store.facet-values facet="features" :values="$values->all()" />
+            @if ($filter['key'] === 'categories')
+                @if (count($categoryLinks) > 1)
+                    <x-store.filter-group :label="__('listing.groups.categories')" :collapsible="true" :open="$filter['open']" wire:key="facet-categories" data-filter-group="categories">
+                        <ul role="list" class="flex min-w-0 flex-col">
+                            @foreach ($categoryLinks as $link)
+                                <li class="min-w-0" wire:key="category-link-{{ $link['id'] }}">
+                                    <x-store.link :href="$link['url']" @class(['filter-category', 'ps-6' => $link['depth'] > 0]) :aria-current="$link['current'] ? 'page' : null" data-category-link>
+                                        <span class="min-w-0 break-words">{{ $link['name'] }}</span>
+                                        <span class="filter-category-count" data-count><span aria-hidden="true">{{ $link['count'] }}</span><span class="sr-only">{{ trans_choice('listing.value_count', $link['count'], ['count' => $link['count']]) }}</span></span>
+                                        <x-store.icon name="arrow-right" size="sm" data-arrow />
+                                    </x-store.link>
+                                </li>
+                            @endforeach
+                        </ul>
+                    </x-store.filter-group>
+                @endif
+            @elseif ($filter['key'] === 'features')
+                @foreach (collect($panelFacets['features'] ?? [])->groupBy('group_id') as $groupId => $values)
+                    @php($picked = $values->where('selected', true)->count())
+                    <x-store.filter-group :label="$values->first()['group_label']" :collapsible="true" :open="$filter['open'] || $picked > 0" :count="$picked" :clear="'clearGroup(\'features\', '.(int) $groupId.')'" wire:key="feature-{{ $groupId }}" data-filter-group="feature-{{ $groupId }}">
+                        <x-store.facet-values facet="features" variant="panel" :fold-after="$foldAfter" :values="$values->all()" />
                     </x-store.filter-group>
                 @endforeach
-            @elseif (isset($result['facets'][$filter['key']]))
+            @elseif (isset($panelFacets[$filter['key']]))
                 @php($facet = $filter['key'])
-                @php($values = $result['facets'][$facet])
-                <x-store.filter-group :label="__('listing.groups.'.$facet)" :collapsible="true" :open="$filter['open']" wire:key="facet-{{ $facet }}">
-                    <x-store.facet-values :facet="$facet" :values="$values" />
+                @php($values = $panelFacets[$facet])
+                @php($picked = count(array_filter($values, static fn (array $value): bool => $value['selected'])))
+                <x-store.filter-group :label="__('listing.groups.'.$facet)" :collapsible="true" :open="$filter['open'] || $picked > 0" :count="$picked" :clear="'clearGroup(\''.$facet.'\')'" wire:key="facet-{{ $facet }}" data-filter-group="{{ $facet }}">
+                    <x-store.facet-values :facet="$facet" variant="panel" :fold-after="$foldAfter" :values="$values" />
                 </x-store.filter-group>
-            @elseif ($filter['key'] === 'price' && $priceBand !== null)
+            @elseif ($filter['key'] === 'price' && $priceBand !== null && $priceNarrows)
             @php($priceLabel = __('listing.groups.price', ['currency' => $currency]))
-            <x-store.filter-group :label="$priceLabel" :collapsible="true" :open="$filter['open']" wire:key="facet-price">
+            @php($picked = (int) ($state->minMinor !== null || $state->maxMinor !== null))
+            <x-store.filter-group :label="$priceLabel" :collapsible="true" :open="$filter['open'] || $picked > 0" :count="$picked" clear="clearGroup('price')" wire:key="facet-price" data-filter-group="price">
                 <div x-on:store-price-range-change.debounce.500ms="$wire.setPriceRange($event.detail.low, $event.detail.high)" data-price-filter>
                     <x-store.price-range name="price" :label="$priceLabel" :legend-hidden="true" :min="$priceBand['min']" :max="$priceBand['max']" :step="$priceBand['step']" :low="$priceBand['low']" :high="$priceBand['high']" :currency="$currency" />
                 </div>
             </x-store.filter-group>
-            @elseif ($filter['key'] === 'availability')
-            <x-store.filter-group :label="__('listing.groups.availability')" :collapsible="true" :open="$filter['open']">
-                <x-store.checkbox name="stock" :label="__('listing.in_stock')" :checked="$state->inStock" wire:click="toggleFlag('stock')" />
-                <x-store.checkbox name="sale" :label="__('listing.on_sale')" :checked="$state->onSale" wire:click="toggleFlag('sale')" />
+            @elseif ($filter['key'] === 'availability' && ($flags['stock'] || $flags['sale']))
+            @php($picked = (int) $state->inStock + (int) $state->onSale)
+            <x-store.filter-group :label="__('listing.groups.availability')" :collapsible="true" :open="$filter['open'] || $picked > 0" :count="$picked" clear="clearGroup('availability')" wire:key="facet-availability" data-filter-group="availability">
+                @if ($flags['stock'])
+                    <x-store.checkbox name="stock" :label="__('listing.in_stock')" :count="$flags['stock_count']" :checked="$state->inStock" wire:click="toggleFlag('stock')" />
+                @endif
+                @if ($flags['sale'])
+                    <x-store.checkbox name="sale" :label="__('listing.on_sale')" :count="$flags['sale_count']" :checked="$state->onSale" wire:click="toggleFlag('sale')" />
+                @endif
             </x-store.filter-group>
-            @elseif ($filter['key'] === 'rating')
-            <x-store.filter-group :label="__('listing.groups.rating')" :collapsible="true" :open="$filter['open']">
-                @foreach (config('listing.rating_thresholds') as $stars)
-                    <x-store.radio name="rating" :value="(string) $stars" :label="trans_choice('listing.rating_from', $stars, ['stars' => $stars])" :checked="$state->minRating === $stars" wire:model.live="rating" />
+            @elseif ($filter['key'] === 'rating' && array_any($flags['ratings'], static fn (array $choice): bool => $choice['show']))
+            @php($picked = (int) ($state->minRating > 0))
+            <x-store.filter-group :label="__('listing.groups.rating')" :collapsible="true" :open="$filter['open'] || $picked > 0" :count="$picked" clear="clearGroup('rating')" wire:key="facet-rating" data-filter-group="rating">
+                @foreach ($flags['ratings'] as $stars => $choice)
+                    @if ($choice['show'])
+                        <x-store.radio name="rating" :value="(string) $stars" :label="trans_choice('listing.rating_from', $stars, ['stars' => $stars])" :count="$choice['count']" :checked="$state->minRating === $stars" wire:model.live="rating" />
+                    @endif
                 @endforeach
             </x-store.filter-group>
             @elseif ($filter['key'] === 'size')
-            <x-store.filter-group :label="__('listing.groups.size')" :collapsible="true" :open="$filter['open']">
+            @php($picked = (int) ($state->widthMm !== null || $state->heightMm !== null))
+            <x-store.filter-group :label="__('listing.groups.size')" :collapsible="true" :open="$filter['open'] || $picked > 0 || $widthError || $heightError" :count="$picked" clear="clearGroup('size')" wire:key="facet-size" data-filter-group="size">
                 <div class="grid grid-cols-2 gap-2">
                     <x-store.field name="width" :label="__('listing.width_cm')" :error="$widthError ? __('listing.range_error', ['min' => 1, 'max' => $maxSizeCm]) : null"><x-store.input name="width" type="number" min="1" inputmode="numeric" wire:model.live.debounce.500ms="width" :error="$widthError ? __('listing.range_error', ['min' => 1, 'max' => $maxSizeCm]) : null" /></x-store.field>
                     <x-store.field name="height" :label="__('listing.height_cm')" :error="$heightError ? __('listing.range_error', ['min' => 1, 'max' => $maxSizeCm]) : null"><x-store.input name="height" type="number" min="1" inputmode="numeric" wire:model.live.debounce.500ms="height" :error="$heightError ? __('listing.range_error', ['min' => 1, 'max' => $maxSizeCm]) : null" /></x-store.field>
@@ -67,11 +107,11 @@
             @if ($chips !== [])
                 <x-store.button type="button" variant="secondary" wire:click="clearAll">{{ __('listing.clear_all') }}</x-store.button>
             @endif
-            <x-store.button type="button" variant="dark" class="min-w-0 flex-1" x-on:click="closeFilters()">{{ $result['total'] === 0 ? __('listing.no_results') : trans_choice('listing.show_results', $result['total'], ['count' => $result['total']]) }}</x-store.button>
+            <x-store.button type="button" variant="dark" class="min-w-0 flex-1" x-on:click="closeFilters()" data-filter-apply>{{ $result['total'] === 0 ? __('listing.no_results') : trans_choice('listing.show_results', $result['total'], ['count' => $result['total']]) }}</x-store.button>
         </div>
     </form>
 
-    <div class="flex min-w-0 flex-[999_1_34rem] flex-col gap-group" x-data="listingView" wire:loading.class="opacity-60" wire:loading.attr="aria-busy" wire:target="toggle,toggleFlag,clearFilter,clearAll,removeChip,removeApplied,removeLastFilter,setPriceRange,min,max,rating,width,height,sort,loadMore">
+    <div class="flex min-w-0 flex-[999_1_34rem] flex-col gap-group" x-data="listingView" wire:loading.class="opacity-60" wire:loading.attr="aria-busy" wire:target="toggle,toggleFlag,clearFilter,clearGroup,clearAll,removeChip,removeApplied,removeLastFilter,setPriceRange,min,max,rating,width,height,sort,loadMore">
         @php($quick = collect($result['facets']['features'] ?? [])->where('quick', true))
         @if ($quick->isNotEmpty())
             <div class="flex flex-wrap gap-2" role="group" aria-label="{{ __('listing.quick_filters') }}" data-quick-filters>

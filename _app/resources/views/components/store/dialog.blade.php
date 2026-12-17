@@ -1,8 +1,9 @@
 @props(['name', 'title', 'variant' => 'modal', 'size' => 'md', 'close' => null, 'heading' => false])
 
 @php
-    $modalWidths = ['sm' => 'max-w-sm', 'md' => 'max-w-lg', 'lg' => 'max-w-2xl', 'xl' => 'max-w-4xl'];
-    $drawerWidths = ['sm' => 'max-w-xs', 'md' => 'max-w-sm', 'lg' => 'max-w-md', 'xl' => 'max-w-lg'];
+    // wide holds a whole section (the home page fabric finder); a drawer has no room for one and stays at its largest width.
+    $modalWidths = ['sm' => 'max-w-sm', 'md' => 'max-w-lg', 'lg' => 'max-w-2xl', 'xl' => 'max-w-4xl', 'wide' => 'max-w-7xl'];
+    $drawerWidths = ['sm' => 'max-w-xs', 'md' => 'max-w-sm', 'lg' => 'max-w-md', 'xl' => 'max-w-lg', 'wide' => 'max-w-lg'];
     $size = array_key_exists($size, $modalWidths) ? $size : 'md';
     $panelClasses = [
         'modal' => 'left-1/2 top-1/2 max-h-(--sheet-max-height) w-[calc(100%-2rem)] -translate-x-1/2 -translate-y-1/2 '.$modalWidths[$size],
@@ -10,7 +11,7 @@
         'drawer-left' => 'inset-y-0 inset-s-0 w-full '.$drawerWidths[$size],
         'drawer-right' => 'inset-y-0 inset-e-0 w-full '.$drawerWidths[$size],
         // A bottom sheet on a phone and a drawer at the end of a wide screen.
-        'sheet-drawer' => 'max-lg:inset-x-0 max-lg:bottom-0 max-lg:max-h-(--sheet-max-height) pb-safe lg:inset-y-0 lg:inset-e-0 lg:w-full '.['sm' => 'lg:max-w-xs', 'md' => 'lg:max-w-sm', 'lg' => 'lg:max-w-md', 'xl' => 'lg:max-w-lg'][$size],
+        'sheet-drawer' => 'max-lg:inset-x-0 max-lg:bottom-0 max-lg:max-h-(--sheet-max-height) pb-safe lg:inset-y-0 lg:inset-e-0 lg:w-full '.['sm' => 'lg:max-w-xs', 'md' => 'lg:max-w-sm', 'lg' => 'lg:max-w-md', 'xl' => 'lg:max-w-lg', 'wide' => 'lg:max-w-lg'][$size],
     ][$variant] ?? '';
     $hasFooter = isset($footer) && ! $footer->isEmpty();
 @endphp

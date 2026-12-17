@@ -26,6 +26,13 @@ final class AppearanceSettings extends Settings
     /** Product cards in a row until the shopper picks a number (ADR-0761). */
     public int $listing_columns;
 
+    /**
+     * The filter groups of a category listing that has no setup of its own, in order (LST-19, spec 096).
+     *
+     * @phpstan-var list<array{key: string, open: bool, visible: bool}>
+     */
+    public array $listing_filters = [];
+
     /** @phpstan-var array<int|string, mixed>|null */
     public ?array $product_card_options = null;
 

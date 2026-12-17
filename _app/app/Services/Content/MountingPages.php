@@ -63,11 +63,29 @@ final class MountingPages
      */
     public function hubCrumb(string $locale): ?array
     {
+        $hub = $this->hub($locale);
+
+        return $hub === null ? null : ['name' => $hub['name'], 'url' => $hub['url']];
+    }
+
+    /**
+     * The hub as a link with its summary (the home page's mounting card), or null while it is not published and ready in the language.
+     *
+     * @return Link|null
+     */
+    public function hub(string $locale): ?array
+    {
         $hub = Page::query()->where('kind', Page::KIND_MOUNTING_HUB)->where('status', PublicationStatus::Published)->with('translations')->first();
         $translation = $hub?->translation($locale);
         $slug = $hub instanceof Page ? Slug::query()->where('locale', $locale)->where('page_id', $hub->id)->value('slug') : null;
 
-        return $translation instanceof PageTranslation && $translation->is_ready && is_string($slug) ? ['name' => $translation->title, 'url' => $this->urls->absolute($slug, $locale)] : null;
+        if (! $translation instanceof PageTranslation || ! $translation->is_ready || ! is_string($slug)) {
+            return null;
+        }
+
+        $summary = is_string($translation->summary) && trim($translation->summary) !== '' ? trim($translation->summary) : null;
+
+        return ['name' => $translation->title, 'summary' => $summary, 'url' => $this->urls->absolute($slug, $locale), 'path' => $this->urls->path($slug, $locale)];
     }
 
     /**

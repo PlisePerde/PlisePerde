@@ -5,7 +5,9 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Models\Category;
+use App\Models\GalleryGroup;
 use App\Models\Media;
+use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
 use App\Services\Content\RichBlocks;
@@ -32,10 +34,27 @@ final readonly class SitemapPictures
             $model instanceof Product => $this->localized->ordered($model->getMedia(Product::GALLERY_COLLECTION), $locale)->all(),
             $model instanceof Category => $this->localized->ordered($model->getMedia(Category::COVER_COLLECTION), $locale)->all(),
             $model instanceof Post => $this->localized->ordered($model->getMedia(Post::COVER_COLLECTION), $locale)->all(),
+            $model instanceof Page && $model->kind === Page::KIND_CORPORATE => $this->gallery($model, $locale),
             default => [],
         };
 
         return $this->urls([...$own, ...$this->library($blocks ?? [], $locale, $socialMediaId)]);
+    }
+
+    /**
+     * The photos of the gallery page's visible groups, in the page's order (spec 095); a corporate page without groups has none.
+     *
+     * @return list<BaseMedia>
+     */
+    private function gallery(Page $page, string $locale): array
+    {
+        $photos = [];
+
+        foreach ($page->galleryGroups()->where('is_visible', true)->with('media')->get() as $group) {
+            array_push($photos, ...$this->localized->ordered($group->getMedia(GalleryGroup::PICTURES_COLLECTION), $locale)->all());
+        }
+
+        return $photos;
     }
 
     /**

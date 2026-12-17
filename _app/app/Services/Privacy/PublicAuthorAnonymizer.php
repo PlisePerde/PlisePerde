@@ -43,6 +43,10 @@ final readonly class PublicAuthorAnonymizer
             }
         })->update(['user_id' => $user->id, 'asker_email' => null, 'asker_display_name' => $name]);
 
+        // Questions from the FAQ search carry no account; the verified address is the only link to the member (spec 097).
+        $renamed['faq_questions'] = $verifiedEmail === null ? 0 : DB::table('faq_questions')->where('asker_email', EmailKey::of($verifiedEmail))
+            ->update(['asker_email' => null, 'asker_name' => $name, 'updated_at' => now()]);
+
         $this->cache->pagesChanged();
 
         return $renamed;

@@ -10,7 +10,10 @@ use App\Services\Analytics\EcommerceEvents;
 use App\Services\Automations\BackInStockCardLink;
 use App\Services\Catalog\Listing\CategoryFilterPlan;
 use App\Services\Catalog\Listing\ListingCategory;
+use App\Services\Catalog\Listing\ListingCategoryLinks;
 use App\Services\Catalog\Listing\ListingChips;
+use App\Services\Catalog\Listing\ListingFacets;
+use App\Services\Catalog\Listing\ListingFlagCounts;
 use App\Services\Catalog\Listing\ListingItem;
 use App\Services\Catalog\Listing\ListingParams;
 use App\Services\Catalog\Listing\ListingPriceBand;
@@ -18,6 +21,7 @@ use App\Services\Catalog\Listing\ListingSeo;
 use App\Services\Catalog\Listing\ListingService;
 use App\Services\Catalog\Listing\ListingSorts;
 use App\Services\Catalog\Listing\ListingState;
+use App\Services\Catalog\Listing\NarrowingFacets;
 use App\Services\Regions\BaseCurrency;
 use App\Services\Routing\ContentUrl;
 use App\Services\Store\Language\ContentLanguageTargets;
@@ -186,6 +190,34 @@ final class CategoryPage extends Component
         $this->updated($key);
     }
 
+    /**
+     * Drops the picks of one filter group of the panel (spec 096): a facet, the price or size pair, the two availability flags, the
+     * rating, or one heading of the feature groups.
+     */
+    public function clearGroup(string $key, int $featureGroup = 0): void
+    {
+        if ($key === 'availability') {
+            $this->stock = '';
+            $this->sale = '';
+            $this->updated('stock');
+
+            return;
+        }
+
+        if ($key === ListingFacets::FEATURES && $featureGroup > 0) {
+            $inGroup = array_column(array_filter(
+                app(ListingService::class)->result($this->category(), $this->locale, $this->state())['facets'][ListingFacets::FEATURES] ?? [],
+                static fn (array $value): bool => ($value['group_id'] ?? 0) === $featureGroup,
+            ), 'value');
+            $this->features = implode(',', array_values(array_diff(array_filter(explode(',', $this->features)), $inGroup)));
+            $this->updated('features');
+
+            return;
+        }
+
+        $this->clearFilter($key);
+    }
+
     public function clearAll(): void
     {
         foreach (self::FILTER_PROPERTIES as $property) {
@@ -323,14 +355,22 @@ final class CategoryPage extends Component
             $result = app(ListingService::class)->result($category, $this->locale, $state, $this->firstPage);
         }
 
+        $filterPlan = app(CategoryFilterPlan::class)->for($category);
+
         return view('livewire.store.category-page', [
             'state' => $state,
             'result' => $result,
+            // The panel draws only groups that can change the list (LST-22); the chips and quick filters keep every value.
+            'panelFacets' => app(NarrowingFacets::class)->filter($result['facets'], $result['total']),
+            'priceNarrows' => app(ListingPriceBand::class)->narrows($result['price_bounds'], $state),
+            'flags' => app(ListingFlagCounts::class)->for($category, $this->locale, $state, array_values(array_map(intval(...), config()->array('listing.rating_thresholds')))),
+            'categoryLinks' => in_array('categories', array_column($filterPlan, 'key'), true) ? app(ListingCategoryLinks::class)->for($category, $this->locale) : [],
+            'foldAfter' => config()->integer('listing.folded_after'),
             // A filter changes the address without a page load: the language switch is told where this view lives in every language.
             'languageAddresses' => $this->isUpdate ? app(ContentLanguageTargets::class)->of($category, $this->locale, $this->queryFor($state)) : null,
             // The first render reports the list; filtering afterwards stays on the same list.
             'listEvent' => $this->isUpdate ? null : app(EcommerceEvents::class)->viewList($result['items'], (string) ($category->translated('name', $this->locale) ?? '')),
-            'filterPlan' => app(CategoryFilterPlan::class)->for($category),
+            'filterPlan' => $filterPlan,
             'chips' => app(ListingChips::class)->for($state, $result['facets'], $this->locale),
             'sortOptions' => $this->sortOptions($listingParams),
             'pageUrl' => fn (int $page): string => $this->basePath.($this->queryFor($state->withPage($page)) === [] ? '' : '?'.http_build_query($this->queryFor($state->withPage($page)))),

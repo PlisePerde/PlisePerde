@@ -10,10 +10,8 @@
 
     <livewire:store.category-page :category-id="$categoryId" :base-path="$basePath" />
 
-    @if (filled($lowerText))
-        <section class="container-page section-space-bottom" data-category-text>
-            <x-store.prose>{{ \App\Services\Content\RichText::render($lowerText) }}</x-store.prose>
-        </section>
+    @if ($lowerText !== null)
+        @include('store.partials.category-text', ['text' => $lowerText, 'name' => $name])
     @endif
 
     <x-store.recently-viewed />

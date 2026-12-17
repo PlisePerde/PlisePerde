@@ -20,7 +20,7 @@
     @if ($applied)
         <div class="type-body flex flex-wrap items-center justify-between gap-x-4 border border-border-subtle p-card" role="status">
             <p class="flex min-w-0 items-center gap-2">
-                <x-store.icon name="check-circle" size="size-4 shrink-0 text-success" />
+                <x-store.icon name="check-circle" size="size-4 text-success" />
                 <span class="min-w-0 break-words wrap-anywhere">
                     @if ($message === null)
                         {{ __('commerce.coupon.applied', ['code' => $code]) }}

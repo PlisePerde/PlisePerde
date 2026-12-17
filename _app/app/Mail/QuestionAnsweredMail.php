@@ -13,7 +13,8 @@ use Illuminate\Mail\Mailables\Envelope;
 use Illuminate\Queue\SerializesModels;
 
 /**
- * A product question was answered and published (YRM-42): the asker hears it in the language they asked in. Transactional.
+ * A question was answered: a product question published (YRM-42), or a question sent from the FAQ search (spec 097, `site`).
+ * The asker hears it in the language they asked in. Transactional.
  */
 final class QuestionAnsweredMail extends ShopMail implements ShouldQueue
 {
@@ -23,7 +24,7 @@ final class QuestionAnsweredMail extends ShopMail implements ShouldQueue
 
     public int $timeout = 60;
 
-    public function __construct(private readonly string $language, private readonly string $question, private readonly string $answer, private readonly ?string $link)
+    public function __construct(private readonly string $language, private readonly string $question, private readonly string $answer, private readonly ?string $link, private readonly bool $site = false)
     {
         $this->onQueue(QueueName::Notifications->value);
     }
@@ -49,6 +50,8 @@ final class QuestionAnsweredMail extends ShopMail implements ShouldQueue
             'question' => $this->question,
             'answer' => $this->answer,
             'link' => $this->link,
+            // A site question was not about a product: its button opens the page it was asked on, and the footer says so.
+            'texts' => $this->site ? 'review_mail.site_question' : 'review_mail.question',
         ]);
     }
 

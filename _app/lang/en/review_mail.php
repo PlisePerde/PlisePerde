@@ -21,6 +21,10 @@ return [
         'action' => 'See the Answer on the Product Page',
         'footer' => 'You received this email because you asked a product question on :brand.',
     ],
+    'site_question' => [
+        'action' => 'Open the Page of Your Question',
+        'footer' => 'You received this email because you asked a question on :brand.',
+    ],
     'invite' => [
         'unsubscribe' => 'Stop Review Invitations',
     ],

@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace App\Services\Content;
 
 /**
- * The home page sections that have their own items or button: the ordering steps, the reasons to buy here, the store reviews
- * and the closing call to action (admin-home-page.md, A-01).
+ * The home page sections that have their own items or button: the ordering steps, the reasons to buy here, the store reviews,
+ * the gallery strip and the closing call to action (admin-home-page.md, A-01; admin-home-gallery.md).
  */
 final class HomeSectionBlocks
 {
@@ -28,6 +28,22 @@ final class HomeSectionBlocks
     public const int MAX_PHOTOS = 12;
 
     public const int DEFAULT_PHOTOS = 8;
+
+    /**
+     * The gallery section (spec 095): how many photos of each gallery group it takes, and how many an editor picks by hand. Fewer than
+     * six photos leave the two-row strip too short for its band, so its columns would swell to a few oversized squares.
+     */
+    public const int MIN_GALLERY_PER_GROUP = 2;
+
+    public const int MAX_GALLERY_PER_GROUP = 6;
+
+    public const int DEFAULT_GALLERY_PER_GROUP = 3;
+
+    public const int MIN_GALLERY_PHOTOS = 6;
+
+    public const int MAX_GALLERY_PHOTOS = 18;
+
+    public const int MAX_INTRO = 300;
 
     public const int MAX_ITEM_TITLE = 120;
 
@@ -107,7 +123,9 @@ final class HomeSectionBlocks
     {
         $count = is_numeric($data['count'] ?? null) ? max(1, min(self::MAX_REVIEWS, (int) $data['count'])) : self::DEFAULT_REVIEWS;
 
-        return ['type' => 'store_reviews'] + self::heading($data) + ['count' => $count];
+        $productsTitle = self::plain($data['products_title'] ?? null, self::MAX_ITEM_TITLE);
+
+        return ['type' => 'store_reviews'] + self::heading($data) + ($productsTitle === '' ? [] : ['products_title' => $productsTitle]) + ['count' => $count];
     }
 
     /**
@@ -119,6 +137,42 @@ final class HomeSectionBlocks
         $count = is_numeric($data['count'] ?? null) ? max(1, min(self::MAX_PHOTOS, (int) $data['count'])) : self::DEFAULT_PHOTOS;
 
         return ['type' => 'customer_photos'] + self::heading($data) + ['count' => $count];
+    }
+
+    /**
+     * The gallery strip (spec 095): a heading and a sentence of its own or the gallery page's, the first photos of every gallery group,
+     * or the photos the editor picked, in the picked order. A picked photo is a media id; whether it still belongs to a gallery group is
+     * decided when the page is shown.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array<string, mixed>
+     */
+    public static function gallery(array $data): array
+    {
+        $perGroup = is_numeric($data['per_group'] ?? null) ? max(self::MIN_GALLERY_PER_GROUP, min(self::MAX_GALLERY_PER_GROUP, (int) $data['per_group'])) : self::DEFAULT_GALLERY_PER_GROUP;
+        $picked = array_values(array_unique(array_filter(array_map(
+            static fn (mixed $id): int => is_numeric($id) ? (int) $id : 0,
+            is_array($data['media_ids'] ?? null) ? $data['media_ids'] : [],
+        ), static fn (int $id): bool => $id > 0)));
+        $intro = self::plain($data['intro'] ?? null, self::MAX_INTRO);
+
+        return ['type' => 'gallery'] + self::heading($data) + ($intro === '' ? [] : ['intro' => $intro]) + ['per_group' => $perGroup]
+            + ($picked === [] ? [] : ['media_ids' => array_slice($picked, 0, self::MAX_GALLERY_PHOTOS)]);
+    }
+
+    /**
+     * The article at the foot of the home page (spec 087 design.md, "Teknik Föy"): a heading of its own and the blocks of the shared
+     * content editor, cleaned by the one rule of page content (PageBlocks). Without a heading or a block there is nothing to show.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array{type: string, title: string, blocks: list<array<string, mixed>>}|null
+     */
+    public static function article(array $data): ?array
+    {
+        $title = self::plain($data['title'] ?? null, self::MAX_ITEM_TITLE);
+        $blocks = PageBlocks::document(is_array($data['blocks'] ?? null) ? $data['blocks'] : [])['blocks'];
+
+        return $title === '' || $blocks === [] ? null : ['type' => 'article', 'title' => $title, 'blocks' => $blocks];
     }
 
     /**

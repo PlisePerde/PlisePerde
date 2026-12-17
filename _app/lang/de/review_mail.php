@@ -21,6 +21,10 @@ return [
         'action' => 'Antwort auf der Produktseite ansehen',
         'footer' => 'Sie erhalten diese E-Mail, weil Sie bei :brand eine Frage zu einem Produkt gestellt haben.',
     ],
+    'site_question' => [
+        'action' => 'Seite Ihrer Frage öffnen',
+        'footer' => 'Sie erhalten diese E-Mail, weil Sie bei :brand eine Frage gestellt haben.',
+    ],
     'invite' => [
         'unsubscribe' => 'Keine Bewertungseinladungen mehr erhalten',
     ],

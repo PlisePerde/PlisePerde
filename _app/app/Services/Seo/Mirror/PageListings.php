@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Mirror;
 
+use App\Data\Media\ResponsiveImage;
 use App\Services\Seo\MarkdownEscape;
+use App\Settings\GeneralSettings;
 
 /**
  * The lists and notes a content page draws below its own text: the cards of a hub (usage areas, comparisons, systems, brands …),
@@ -13,6 +15,8 @@ use App\Services\Seo\MarkdownEscape;
  */
 final class PageListings
 {
+    public function __construct(private GeneralSettings $general) {}
+
     /**
      * @param  array<string, mixed>  $view  the page view data (PageController::viewData)
      * @param  \Closure(string): string  $addressOf  the mirror's address for a site path
@@ -102,6 +106,12 @@ final class PageListings
             $sections[] = $this->section($trans('store.corporate.dealer.title'), [], [$trans('store.corporate.dealer.text'), $trans('mirror_pages.dealer_form_on_page')]);
         }
 
+        // The gallery page's photo groups (spec 095): each group under its name with its count, every photo with its alt text and address.
+        foreach ((array) ($view['galleryGroups'] ?? []) as $group) {
+            $photos = array_map(fn (ResponsiveImage $image): string => '- !['.MarkdownEscape::inline($image->alt !== '' ? $image->alt : (string) $group['name']).']('.$this->absolute($image->url).')', $group['pictures']);
+            $sections[] = $this->section((string) $group['name'], [], [trans_choice('store.corporate.gallery.count', (int) $group['count'], ['count' => $group['count']], $locale), implode("\n", $photos)]);
+        }
+
         $sections[] = $this->section($trans('store.service_offerings.heading'), (array) ($view['offeringCards'] ?? []));
 
         foreach ((array) ($view['usageCatalogue'] ?? []) as $group) {
@@ -170,5 +180,13 @@ final class PageListings
         }
 
         return $normal;
+    }
+
+    /**
+     * A file address as the site serves it: the stored address may be a bare path (/media/…), and a mirror is read away from the site.
+     */
+    private function absolute(string $url): string
+    {
+        return str_starts_with($url, '/') ? rtrim($this->general->site_url, '/').$url : $url;
     }
 }

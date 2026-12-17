@@ -11,6 +11,7 @@ use App\Models\Order;
 use App\Services\Audit\AuditLogger;
 use App\Services\Cache\FailSoftCache;
 use App\Services\Services\FittedOrder;
+use Illuminate\Database\Query\Builder;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -21,6 +22,9 @@ use Illuminate\Support\Str;
  */
 final readonly class StoreReviewService
 {
+    /** The sources the trust line counts besides the reviews written on this site: copied from the shop's map listing, or written by its owner. */
+    private const array LISTED_SOURCES = ['google_maps', 'owner'];
+
     public function __construct(private AuditLogger $audit, private ReviewCache $cache, private FittedOrder $fitted) {}
 
     /**
@@ -153,7 +157,7 @@ final readonly class StoreReviewService
     public function summary(): ?array
     {
         // The trust line shows on most pages; an empty array stands for "no approved store review".
-        $summary = app(FailSoftCache::class)->remember(ReviewCache::STORE_SUMMARY_KEY, config()->integer('reviews.summary_cache_seconds'), fn (): array => $this->compute(['google_maps', 'owner']));
+        $summary = app(FailSoftCache::class)->remember(ReviewCache::STORE_SUMMARY_KEY, config()->integer('reviews.summary_cache_seconds'), fn (): array => $this->compute(self::LISTED_SOURCES));
 
         return $summary === [] ? null : $summary;
     }
@@ -180,14 +184,23 @@ final readonly class StoreReviewService
     }
 
     /**
+     * The approved reviews written on this site and those copied from the given sources.
+     *
+     * @param  list<string>  $sources
+     */
+    private function counted(array $sources): Builder
+    {
+        return DB::table('store_reviews')->where('status', 'approved')
+            ->where(static fn ($query) => $query->whereNull('source')->when($sources !== [], static fn ($query) => $query->orWhereIn('source', $sources)));
+    }
+
+    /**
      * @param  list<string>  $sources  the sources counted besides the reviews written on this site
      * @return array{count: int, average: string}|array{}
      */
     private function compute(array $sources): array
     {
-        $total = DB::table('store_reviews')->where('status', 'approved')
-            ->where(static fn ($query) => $query->whereNull('source')->when($sources !== [], static fn ($query) => $query->orWhereIn('source', $sources)))
-            ->selectRaw('COUNT(*) AS review_count, SUM(rating) AS rating_sum')->first();
+        $total = $this->counted($sources)->selectRaw('COUNT(*) AS review_count, SUM(rating) AS rating_sum')->first();
         $count = (int) ($total->review_count ?? 0);
 
         if ($total === null || $count === 0) {

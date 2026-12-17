@@ -11,6 +11,7 @@ use App\ValueObjects\SeoTarget;
 use Filament\Actions\Action;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
+use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 use Illuminate\Support\Facades\Auth;
 
@@ -63,7 +64,17 @@ abstract class SeoRoutePage extends Page
 
     public function form(Schema $schema): Schema
     {
-        return $schema->components([SeoSection::make(static::routeKey())->collapsed(false)])->statePath('data');
+        return $schema->components([SeoSection::make(static::routeKey())->collapsed(false), ...static::moreSections()])->statePath('data');
+    }
+
+    /**
+     * Sections a fixed page shows beside its SEO fields; saved with them as part of `seo.{locale}`.
+     *
+     * @return list<Section>
+     */
+    protected static function moreSections(): array
+    {
+        return [];
     }
 
     public function save(): void

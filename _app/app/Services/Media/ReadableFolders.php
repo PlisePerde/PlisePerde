@@ -102,6 +102,22 @@ final class ReadableFolders
     }
 
     /**
+     * The first free name of a numbered series in the folder: `base-1.ext`, `base-2.ext`… (the gallery pictures, spec 095).
+     */
+    public function numberedName(string $modelType, string $collection, string $base, string $extension): string
+    {
+        $folder = $this->folderOf($modelType, $collection);
+
+        $number = 1;
+
+        while ($this->taken($folder, $base.'-'.$number.'.'.$extension, null)) {
+            $number++;
+        }
+
+        return $base.'-'.$number.'.'.$extension;
+    }
+
+    /**
      * Another file of the same folder already has this name; files of different models may share a folder.
      */
     private function taken(string $folder, string $name, ?int $exceptId): bool

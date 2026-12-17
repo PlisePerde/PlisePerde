@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace App\Services\Seo;
 
+use App\Data\Media\ResponsiveImage;
+use App\Data\Seo\HomeFacts;
 use App\Models\Product;
 use App\Models\ProductVariant;
 use App\Services\Content\RichText;
@@ -134,7 +136,7 @@ final readonly class JsonLdBuilder
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
 
         if ($hub !== null) {
-            $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+            $page['isPartOf'] = [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         }
 
         if ($siblings !== []) {
@@ -243,7 +245,7 @@ final readonly class JsonLdBuilder
         }
 
         if ($hub !== null) {
-            $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+            $page['isPartOf'] = [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         }
 
         return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
@@ -280,7 +282,7 @@ final readonly class JsonLdBuilder
     public function serviceRegion(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $place, bool $isCountry, string $serviceType, ?array $parent, array $children = [], array $faq = []): array
     {
         $page = $this->webPage($children === [] ? 'WebPage' : 'CollectionPage', $title, $url, $locale, $summary);
-        $page['isPartOf'] = [['@id' => $this->context->websiteId()]];
+        $page['isPartOf'] = [['@id' => $this->context->websiteId($locale)]];
 
         if ($parent !== null) {
             $page['isPartOf'][] = ['@id' => $parent['url'].'#webpage'];
@@ -364,7 +366,7 @@ final readonly class JsonLdBuilder
             $page['relatedLink'] = array_map(static fn (array $item): string => $item['url'], $siblings);
         }
 
-        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId($locale)]] : [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = ['@id' => $url.'#service'];
         $page['mainEntity'] = ['@id' => $url.'#service'];
 
@@ -420,7 +422,7 @@ final readonly class JsonLdBuilder
     public function catalog(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, ?array $hub, array $faq = []): array
     {
         $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
-        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId($locale)]] : [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = ['@type' => 'Thing', 'name' => $title];
 
         return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
@@ -452,7 +454,7 @@ final readonly class JsonLdBuilder
     public function mounting(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, ?array $hub, array $faq = [], ?array $steps = null): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
-        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId($locale)]] : [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = array_filter(['@type' => 'Thing', 'name' => $title, 'description' => $summary], static fn (mixed $value): bool => $value !== null && $value !== '');
         $nodes = [$page];
 
@@ -509,7 +511,7 @@ final readonly class JsonLdBuilder
     public function blogCategory(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $blog, array $posts, int $offset = 0): array
     {
         $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
-        $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $blog['url'].'#webpage']];
+        $page['isPartOf'] = [['@id' => $this->context->websiteId($locale)], ['@id' => $blog['url'].'#webpage']];
         $page['about'] = ['@type' => 'Thing', 'name' => $title];
 
         if ($posts !== []) {
@@ -549,7 +551,7 @@ final readonly class JsonLdBuilder
     public function brand(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $name, ?array $hub, array $products, array $faq = []): array
     {
         $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
-        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId($locale)]] : [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = ['@id' => $url.'#brand'];
         $page['mainEntity'] = ['@id' => $url.'#brand'];
 
@@ -580,7 +582,7 @@ final readonly class JsonLdBuilder
     public function serviceOffering(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $serviceType, string $country, ?array $hub, array $faq = []): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
-        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId()]] : [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+        $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId($locale)]] : [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = ['@id' => $url.'#service'];
         $page['mainEntity'] = ['@id' => $url.'#service'];
 
@@ -612,7 +614,7 @@ final readonly class JsonLdBuilder
         $page = $this->webPage($contact ? 'ContactPage' : 'WebPage', $title, $url, $locale, $summary);
 
         if ($hub !== null) {
-            $page['isPartOf'] = [['@id' => $this->context->websiteId()], ['@id' => $hub['url'].'#webpage']];
+            $page['isPartOf'] = [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         }
 
         if ($modified !== null) {
@@ -642,18 +644,25 @@ final readonly class JsonLdBuilder
     }
 
     /**
-     * One corporate page (spec 090): the About page is an `AboutPage` that is about the organisation; every other one is a `WebPage`. Both carry the breadcrumb and the questions.
+     * One corporate page (spec 090): the About page is an `AboutPage` that is about the organisation; the Gallery page with photos is an
+     * `ImageGallery` that lists every photo it shows (spec 095); every other one is a `WebPage`. All carry the breadcrumb and the questions.
      *
      * @param  list<Crumb>  $breadcrumbs
      * @param  list<Question>  $faq
+     * @param  list<ResponsiveImage>  $pictures  the gallery photos in page order
      * @return array<string, mixed>
      */
-    public function corporatePage(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, bool $about, array $faq = []): array
+    public function corporatePage(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, bool $about, array $faq = [], array $pictures = []): array
     {
-        $page = $this->webPage($about ? 'AboutPage' : 'WebPage', $title, $url, $locale, $summary);
+        $page = $this->webPage($about ? 'AboutPage' : ($pictures === [] ? 'WebPage' : 'ImageGallery'), $title, $url, $locale, $summary);
 
         if ($about) {
             $page['about'] = ['@id' => $this->context->organizationId()];
+        }
+
+        if ($pictures !== []) {
+            $page['primaryImageOfPage'] = ['@id' => $pictures[0]->url];
+            $page['image'] = array_map(fn (ResponsiveImage $picture): array => $this->imageObject($picture, $locale), $pictures);
         }
 
         return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
@@ -726,18 +735,25 @@ final readonly class JsonLdBuilder
      * @param  string  $searchUrl  absolute search page address in the page's language
      * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}|null  $models  the model row; item addresses are site paths
      * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}|null  $prices  the price section's products in tab order
+     * @param  HomeFacts|null  $facts  the page's description, main image, last change and price range
+     * @param  list<Question>  $faq  the questions the page shows under its article, word for word (spec 097, SD-52)
      * @return array<string, mixed>
      */
-    public function home(string $homeUrl, string $searchUrl, string $locale, ?array $models = null, ?array $prices = null): array
+    public function home(string $homeUrl, string $searchUrl, string $locale, ?array $models = null, ?array $prices = null, ?HomeFacts $facts = null, array $faq = []): array
     {
         $site = $this->website($locale);
         $site['potentialAction'] = ['@type' => 'SearchAction', 'target' => ['@type' => 'EntryPoint', 'urlTemplate' => $searchUrl.'?q={search_term_string}'], 'query-input' => 'required name=search_term_string'];
-        $page = $this->webPage('WebPage', $this->general->brand_name, $homeUrl, $locale, $this->general->brand_slogan[$locale] ?? null, false);
+        $page = $this->webPage('WebPage', $this->general->brand_name, $homeUrl, $locale, $facts->description ?? $this->general->brand_slogan[$locale] ?? null, false);
+        $page = array_filter($page + [
+            'primaryImageOfPage' => $facts?->image === null ? null : ['@type' => 'ImageObject', 'url' => $facts->image, 'caption' => $facts->imageAlt],
+            'dateModified' => $facts?->modified,
+        ], static fn (mixed $value): bool => $value !== null);
         $list = $models === null || $models['items'] === [] ? null : $this->homeList($homeUrl.'#models', $locale, $models);
         $priceList = $prices === null || $prices['items'] === [] ? null : $this->homeList($homeUrl.'#prices', $locale, $prices);
 
         return ['@context' => 'https://schema.org', '@graph' => array_values(array_filter([
-            $this->organization->toArray(withShipping: true), $site, $this->store->toArray($homeUrl), $page, $list, $priceList,
+            $this->organization->toArray(withShipping: true), $site, $this->store->toArray($homeUrl, $facts?->image), $page, $list, $priceList,
+            ...$this->faq($homeUrl, $locale, $faq),
             ...$this->apps->nodes(),
         ]))];
     }
@@ -813,7 +829,7 @@ final readonly class JsonLdBuilder
         foreach ($node as $key => $value) {
             $node[$key] = match (true) {
                 is_array($value) => $this->absolute($value),
-                in_array($key, ['url', '@id', 'item'], true) && is_string($value) && str_starts_with($value, '/') && ! str_starts_with($value, '//') => $origin.$value,
+                in_array($key, ['url', '@id', 'item', 'contentUrl'], true) && is_string($value) && str_starts_with($value, '/') && ! str_starts_with($value, '//') => $origin.$value,
                 default => $value,
             };
         }
@@ -829,11 +845,25 @@ final readonly class JsonLdBuilder
         $developer = array_filter(['@type' => 'Organization', 'name' => trim($this->general->developer_name), 'url' => trim($this->general->developer_url)], static fn (string $value): bool => $value !== '');
 
         return array_filter([
-            '@type' => 'WebSite', '@id' => $this->context->websiteId(), 'url' => $this->urls->absolute('', $locale), 'name' => $this->general->brand_name,
+            '@type' => 'WebSite', '@id' => $this->context->websiteId($locale), 'url' => $this->urls->absolute('', $locale), 'name' => $this->general->brand_name,
             'inLanguage' => $this->context->languageTag($locale), 'publisher' => ['@id' => $this->context->organizationId()],
             // The company that built the site (general.developer_*); it is named as the site's maker, never as its publisher.
             'creator' => isset($developer['name'], $developer['url']) ? $developer : null,
         ], static fn (mixed $value): bool => $value !== null);
+    }
+
+    /**
+     * A photo the shop took (Google image metadata): its file, size and description, and the shop as its maker, credit and rights holder.
+     *
+     * @return array<string, mixed>
+     */
+    private function imageObject(ResponsiveImage $picture, string $locale): array
+    {
+        return array_filter([
+            '@type' => 'ImageObject', '@id' => $picture->url, 'contentUrl' => $picture->url, 'caption' => $picture->alt, 'width' => $picture->width,
+            'height' => $picture->height, 'inLanguage' => $this->context->languageTag($locale), 'creator' => ['@id' => $this->context->organizationId()],
+            'creditText' => $this->general->brand_name, 'copyrightHolder' => ['@id' => $this->context->organizationId()], 'copyrightNotice' => $this->general->brand_name,
+        ], static fn (mixed $value): bool => $value !== '' && $value !== 0);
     }
 
     /**
@@ -845,7 +875,7 @@ final readonly class JsonLdBuilder
     {
         return array_filter([
             '@type' => $type, '@id' => $url.'#webpage', 'url' => $url, 'name' => $name, 'inLanguage' => $this->context->languageTag($locale),
-            'description' => $description, 'isPartOf' => ['@id' => $this->context->websiteId()], 'provider' => ['@id' => $this->context->storeId()],
+            'description' => $description, 'isPartOf' => ['@id' => $this->context->websiteId($locale)], 'provider' => ['@id' => $this->context->storeId()],
             'breadcrumb' => $hasBreadcrumb ? ['@id' => $url.'#breadcrumb'] : null,
         ], static fn (mixed $value): bool => $value !== null && $value !== '');
     }

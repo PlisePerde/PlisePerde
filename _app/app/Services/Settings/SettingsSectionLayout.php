@@ -81,7 +81,7 @@ final class SettingsSectionLayout
             'product_page' => ['product_share_enabled', 'similar_products_count', 'recently_viewed_count', 'low_stock_threshold', 'new_badge_days', 'made_to_measure_badge_text', 'new_badge_text', 'product_sections_folded', 'recently_viewed_everywhere'],
             'shell' => ['menu_products_enabled', 'menu_products_limit', 'announcement_dismissible', 'footer_hours_enabled', 'footer_newsletter_enabled', 'payment_mark_media_ids'],
             'cards' => ['card_swatches_enabled', 'card_second_image_enabled'],
-            'listing' => ['products_per_page', 'listing_columns', 'product_card_options', 'show_low_stock_badge', 'best_seller_period_days', 'back_in_stock_visibility'],
+            'listing' => ['products_per_page', 'listing_columns', 'listing_filters', 'product_card_options', 'show_low_stock_badge', 'best_seller_period_days', 'back_in_stock_visibility'],
             'app' => ['brand_colour', 'install_prompt_dismiss_days', 'app_badge_enabled', 'tv_mode_enabled'],
         ],
         'automations' => [

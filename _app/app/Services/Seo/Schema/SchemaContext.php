@@ -29,9 +29,13 @@ final readonly class SchemaContext
         return $this->site().'/#store';
     }
 
-    public function websiteId(): string
+    /**
+     * The site in one language: each language has its own home address, so it is its own `WebSite` with its own identifier;
+     * one identifier for every language would give one entity five addresses and five languages (structured-data.md §1).
+     */
+    public function websiteId(?string $locale = null): string
     {
-        return $this->site().'/#website';
+        return $locale === null || $locale === $this->locales->default()->code ? $this->site().'/#website' : $this->site().'/'.$locale.'/#website';
     }
 
     public function languageTag(string $locale): string

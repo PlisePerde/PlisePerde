@@ -18,6 +18,7 @@ return [
     'light_values' => ['sheer' => 'transparant', 'semi_blackout' => 'halfverduisterend', 'blackout' => 'verduisterend'],
     'light_labels' => ['sheer' => 'Transparant', 'semi_blackout' => 'Halfverduisterend', 'blackout' => 'Verduisterend'],
     'groups' => [
+        'categories' => 'Categorieën',
         'features' => 'Kenmerken',
         'color' => 'Kleur', 'light' => 'Lichtdoorlatendheid', 'mechanism' => 'Bediening', 'fabric' => 'Stof', 'mounting' => 'Montagewijze',
         'price' => 'Prijs (:currency)', 'availability' => 'Voorraad en acties', 'rating' => 'Beoordeling', 'size' => 'Geschikt voor mijn afmetingen',
@@ -48,5 +49,11 @@ return [
     'columns_label' => 'Producten per rij',
     'columns_choice' => '{1} :count product per rij|[2,*] :count producten per rij',
     'view_label' => 'Weergave',
+    'picked' => ':count gekozen',
+    'active_filters' => '{1} :count actief filter|[0,*] :count actieve filters',
+    'clear_group' => 'Selectie wissen',
+    'value_count' => '{1} :count product|[0,*] :count producten',
+    'show_all_values' => 'Alles tonen (+:count)',
+    'show_fewer_values' => 'Minder tonen',
     'other_categories' => 'Andere categorieën',
 ];

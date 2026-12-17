@@ -9,17 +9,22 @@ use App\Models\Category;
 use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\Product;
-use App\Models\SeoMetadata;
 use App\Services\Catalog\SoldQuantities;
+use App\Services\Content\BlogPageTexts;
 use App\Services\Content\ContentBlockData;
+use App\Services\Content\HeadingAnchors;
 use App\Services\Content\HomeBlocks;
 use App\Services\Content\HomeFabricFinder;
 use App\Services\Content\HomeSectionBlocks;
 use App\Services\Content\HomeSliderBlock;
+use App\Services\Content\LiveFacts;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\PublishedPosts;
+use App\Services\Content\ReadingTime;
 use App\Services\Reviews\CustomerPhotos;
+use App\Services\Reviews\ProductReviewHighlights;
 use App\Services\Reviews\StoreReviewService;
+use App\Services\Routing\StorePages;
 use App\Services\Social\InstagramFeed;
 use App\Settings\AppearanceSettings;
 use App\Settings\IntegrationSettings;
@@ -50,6 +55,11 @@ final readonly class HomeContent
         private CategoryDescriptions $descriptions,
         private FabricFinderPicks $finder,
         private HomeModelRail $rail,
+        private HomeGallery $gallery,
+        private StorePages $pages,
+        private BlogPageTexts $blogTexts,
+        private LiveFacts $facts,
+        private ProductReviewHighlights $productReviews,
     ) {}
 
     /**
@@ -107,6 +117,16 @@ final readonly class HomeContent
     }
 
     /**
+     * The reviews section of the default layout (no page built yet): the same block an editor adds, under its default words.
+     *
+     * @return array<string, mixed>|null
+     */
+    public function defaultReviews(string $locale): ?array
+    {
+        return $this->resolveAll([['type' => 'store_reviews']], $locale)[0] ?? null;
+    }
+
+    /**
      * Stored blocks as the storefront renders them; a block without anything to show is dropped.
      *
      * @param  array<array-key, mixed>  $blocks
@@ -140,7 +160,7 @@ final readonly class HomeContent
             'campaign' => $this->wrap('campaign', $this->campaign->for($locale)),
             'categories' => $this->rail->resolve($block, $locale),
             'products' => (($block['source'] ?? null) === HomeBlocks::SOURCE_CATEGORY_TABS) ? $this->tabbedProducts($block, $locale) : $this->wrap('cards', $this->products($block, $locale)),
-            'blog' => $this->wrap('posts', $this->posts->latest($locale, max(1, min(HomeBlocks::MAX_BLOG_ITEMS, (int) ($block['count'] ?? HomeBlocks::DEFAULT_BLOG_ITEMS))))),
+            'blog' => $this->blogBlock($block, $locale),
             'instagram' => $this->instagramStrip($locale),
             'text' => is_string($block['text'] ?? null) && trim($block['text']) !== '' ? ['text' => $block['text']] : null,
             'faq' => $this->wrap('items', PageBlocks::faqItems(['blocks' => [$block]])),
@@ -149,9 +169,11 @@ final readonly class HomeContent
             'steps', 'features' => $this->wrap('items', $block['items'] ?? null),
             'ticker' => $this->wrap('items', $this->ticker->items(array_values((array) ($block['items'] ?? [])), $locale)),
             'tiles' => $this->wrap('items', $this->blockData->tiles(array_values((array) ($block['items'] ?? [])))),
-            'store_reviews' => $this->wrap('reviews', $this->storeReviews->latest((int) ($block['count'] ?? HomeSectionBlocks::DEFAULT_REVIEWS), $locale)),
+            'store_reviews' => $this->storeReviewsBlock($block, $locale),
             'customer_photos' => $this->wrap('photos', $this->photos->latest((int) ($block['count'] ?? HomeSectionBlocks::DEFAULT_PHOTOS), $locale)),
             HomeFabricFinder::TYPE => $this->finder->resolve($block, $locale),
+            'gallery' => $this->gallery->resolve($block, $locale),
+            'article' => $this->article($block, $locale),
             'cta' => ['eyebrow' => $block['eyebrow'] ?? null, 'button_label' => (string) ($block['button_label'] ?? ''), 'button_url' => (string) ($block['button_url'] ?? '')],
             default => null,
         };
@@ -160,7 +182,7 @@ final readonly class HomeContent
             return null;
         }
 
-        return ['type' => $type, 'title' => $title] + $data;
+        return ['type' => $type, 'title' => $title ?? (isset($data['title']) && is_string($data['title']) && $data['title'] !== '' ? $data['title'] : null)] + $data;
     }
 
     /**
@@ -184,7 +206,6 @@ final readonly class HomeContent
         $count = max(1, min(HomeBlocks::MAX_ITEMS, (int) ($block['count'] ?? HomeBlocks::DEFAULT_ITEMS)));
         $tabs = [];
         $categories = $this->descriptions->attach($this->rail->shown($block), $locale);
-        $searchNames = $this->searchNames(array_column($categories, 'category'), $locale);
 
         foreach ($categories as $category) {
             $candidates = Product::query()->where('status', PublicationStatus::Published)
@@ -192,7 +213,7 @@ final readonly class HomeContent
                 ->newestFirst()->limit($count * 4)->get();
             $cards = $this->arrivals->buyable($candidates, $locale, $count);
 
-            $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'name' => $searchNames[$category['category']] ?? (string) $category['name'], 'url' => (string) $category['url'], 'cards' => $cards];
+            $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'name' => (string) $category['name'], 'url' => (string) $category['url'], 'cards' => $cards];
         }
 
         $intro = is_string($block['intro'] ?? null) && trim($block['intro']) !== '' ? trim($block['intro']) : (string) __('store.home.new_description', [], $locale);
@@ -201,24 +222,68 @@ final readonly class HomeContent
     }
 
     /**
-     * The name search engines read for each category: the head of its SEO title in the panel, before the first ":" or "|" (the
-     * part after it is a selling line). A category without an SEO title keeps its own name.
+     * The article at the foot of the home page (spec 087 design.md, "Teknik Föy"): its blocks with their live numbers filled
+     * (LiveFacts), the anchors of its headings for the table of contents and its reading time.
      *
-     * @param  list<string>  $publicIds
-     * @return array<string, string>
+     * @param  array<string, mixed>  $block
+     * @return array{blocks: list<array<string, mixed>>, anchors: list<array{id: string, label: string, level: int}>, minutes: int}|null
      */
-    private function searchNames(array $publicIds, string $locale): array
+    private function article(array $block, string $locale): ?array
     {
-        return SeoMetadata::query()->join('categories', 'categories.id', '=', 'seo_metadata.category_id')
-            ->whereIn('categories.public_id', $publicIds)->where('seo_metadata.locale', $locale)->whereNotNull('seo_metadata.meta_title')
-            ->pluck('seo_metadata.meta_title', 'categories.public_id')
-            ->map(static fn (mixed $title): string => trim((string) preg_split('/\s*[:|]\s*/u', (string) $title, 2)[0]))
-            ->filter(static fn (string $name): bool => $name !== '')->all();
+        $blocks = array_values(array_filter($this->facts->fillAll(is_array($block['blocks'] ?? null) ? $block['blocks'] : [], $locale), is_array(...)));
+
+        return $blocks === [] ? null : ['blocks' => $blocks, 'anchors' => HeadingAnchors::of($blocks), 'minutes' => ReadingTime::minutes($blocks)];
     }
 
     /**
+     * The blog shelf of the home page (spec 093 design.md, "Okuma Rafı"): the newest posts with their covers, the first sentence of
+     * the blog page's own introduction and the way to the blog; nothing new is written for it. Without a post the block is dropped.
+     *
+     * @param  array<string, mixed>  $block
+     * @return array{posts: list<array<string, mixed>>, intro: string|null, all: string}|null
+     */
+    private function blogBlock(array $block, string $locale): ?array
+    {
+        $posts = $this->posts->latest($locale, max(1, min(HomeBlocks::MAX_BLOG_ITEMS, (int) ($block['count'] ?? HomeBlocks::DEFAULT_BLOG_ITEMS))));
+
+        if ($posts === []) {
+            return null;
+        }
+
+        $intro = trim((string) ($this->blogTexts->for($locale)['intro'] ?? __('store.blog.intro', [], $locale)));
+
+        return [
+            'posts' => $posts,
+            'intro' => preg_match('/^.+?[.!?](?=\s|$)/u', $intro, $first) === 1 ? $first[0] : ($intro === '' ? null : $intro),
+            'all' => $this->pages->url('blog', locale: $locale),
+        ];
+    }
+
+    /**
+     * The reviews section (spec 087 design.md, "Ana sayfa değerlendirmeler bölümü"): the shop's reviews on the left, the reviews of
+     * its products on the right, each with its rating and its latest reviews; a side without an approved review is left out, and
+     * the section with it when both are empty.
+     *
+     * @param  array<string, mixed>  $block
      * @return array<string, mixed>|null
      */
+    private function storeReviewsBlock(array $block, string $locale): ?array
+    {
+        $count = (int) ($block['count'] ?? HomeSectionBlocks::DEFAULT_REVIEWS);
+        $store = $this->storeReviews->latest($count, $locale);
+        $products = $this->productReviews->latest($count, $locale);
+
+        if ($store === [] && $products === []) {
+            return null;
+        }
+
+        return [
+            'store' => $store === [] ? null : ['reviews' => $store, 'summary' => $this->storeReviews->summary(), 'all' => $this->pages->url('store.reviews', locale: $locale, absolute: false)],
+            'products' => $products === [] ? null : ['reviews' => $products, 'summary' => $this->productReviews->summary()],
+            'products_title' => is_string($block['products_title'] ?? null) && trim($block['products_title']) !== '' ? trim($block['products_title']) : null,
+        ];
+    }
+
     /**
      * An empty value drops the block (ICR-16).
      *

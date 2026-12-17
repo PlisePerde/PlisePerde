@@ -6,10 +6,14 @@ namespace App\Services\Seo;
 
 use App\Data\Seo\ShareImage;
 use App\Models\Category;
+use App\Models\GalleryGroup;
 use App\Models\Media;
+use App\Models\Page;
+use App\Models\PageTranslation;
 use App\Models\Post;
 use App\Models\Product;
 use App\Services\Catalog\PrimaryCategory;
+use App\Services\Content\HomeSliderBlock;
 use App\Services\Media\MediaForLocale;
 use App\Services\Pwa\PwaIcons;
 use App\Settings\GeneralSettings;
@@ -58,7 +62,8 @@ final class ShareImageResolver
     }
 
     /**
-     * The main image of the content itself (a product's gallery, a category's or post's cover), then (for a product) its primary category's cover.
+     * The main image of the content itself (a product's gallery, a category's or post's cover, a gallery page's first photo, the home
+     * page's first slide), then (for a product) its primary category's cover.
      */
     public function contentImage(?SeoTarget $target, string $locale): ?BaseMedia
     {
@@ -74,6 +79,17 @@ final class ShareImageResolver
             return $this->first(Post::class, (int) $target->value, Post::COVER_COLLECTION, $locale);
         }
 
+        if ($target->column === 'page_id') {
+            // A page with photo groups (the Gallery page, spec 095) is shared with its first photo; any other page has no picture of its own.
+            $group = GalleryGroup::query()->where('page_id', (int) $target->value)->where('is_visible', true)->orderBy('sort_order')->orderBy('id')->value('id');
+
+            return $group === null ? null : $this->first(GalleryGroup::class, (int) $group, GalleryGroup::PICTURES_COLLECTION, $locale);
+        }
+
+        if ($target->column === 'route_key' && $target->value === SeoTarget::ROUTE_HOME) {
+            return $this->homePicture($locale);
+        }
+
         if ($target->column !== 'product_id') {
             return null;
         }
@@ -87,6 +103,30 @@ final class ShareImageResolver
         $categoryId = $this->primaryCategory->idOf((int) $target->value);
 
         return $categoryId === null ? null : $this->first(Category::class, $categoryId, self::COVER, $locale);
+    }
+
+    /**
+     * The home page is shared with the picture its slider opens with (in the language shown): a photo of the product, where the
+     * shop-wide card only repeats the brand.
+     */
+    private function homePicture(string $locale): ?BaseMedia
+    {
+        $stored = PageTranslation::query()->whereIn('page_id', Page::query()->select('id')->where('kind', Page::KIND_HOME))->where('locale', $locale)->value('content_blocks');
+        $document = is_string($stored) ? json_decode($stored, true) : $stored;
+
+        foreach (is_array($document) ? (array) ($document['blocks'] ?? []) : [] as $block) {
+            if (! is_array($block) || ($block['type'] ?? null) !== HomeSliderBlock::TYPE) {
+                continue;
+            }
+
+            foreach ((array) ($block['slides'] ?? []) as $slide) {
+                if (is_array($slide) && ($slide['is_enabled'] ?? true) !== false && is_int($slide['media_id'] ?? null)) {
+                    return $this->chosen($slide['media_id']);
+                }
+            }
+        }
+
+        return null;
     }
 
     /**
@@ -113,7 +153,7 @@ final class ShareImageResolver
     }
 
     /**
-     * @param  class-string<Post|Product|Category>  $model
+     * @param  class-string<Post|Product|Category|GalleryGroup>  $model
      */
     private function first(string $model, int $id, string $collection, string $locale): ?BaseMedia
     {

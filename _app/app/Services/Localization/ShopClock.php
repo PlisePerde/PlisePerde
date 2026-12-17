@@ -78,4 +78,13 @@ final readonly class ShopClock
     {
         return CarbonImmutable::parse($moment)->setTimezone($this->general->timezone)->settings(['locale' => $locale ?? app()->getLocale()])->isoFormat('L');
     }
+
+    /**
+     * The same day as `displayDate()` in the machine form a `<time datetime>` carries (YYYY-MM-DD), so the two never differ by
+     * the shop's time zone.
+     */
+    public function machineDate(CarbonInterface|string $moment): string
+    {
+        return CarbonImmutable::parse($moment)->setTimezone($this->general->timezone)->toDateString();
+    }
 }

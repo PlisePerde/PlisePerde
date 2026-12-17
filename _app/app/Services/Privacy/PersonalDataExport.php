@@ -6,6 +6,7 @@ namespace App\Services\Privacy;
 
 use App\Models\CustomerAddress;
 use App\Models\User;
+use App\Services\Identity\EmailKey;
 use Illuminate\Support\Facades\Crypt;
 use Illuminate\Support\Facades\DB;
 
@@ -58,6 +59,8 @@ final readonly class PersonalDataExport
             'reviews' => DB::table('reviews')->where('user_id', $user->id)->orderBy('id')->get(['public_id', 'rating', 'title', 'body', 'status', 'created_at'])->map(static fn (object $row): array => (array) $row)->all(),
             'store_reviews' => DB::table('store_reviews')->where('user_id', $user->id)->orderBy('id')->get(['public_id', 'rating', 'delivery_rating', 'communication_rating', 'installation_rating', 'body', 'status', 'created_at'])->map(static fn (object $row): array => (array) $row)->all(),
             'questions' => DB::table('product_questions')->where('user_id', $user->id)->orderBy('id')->get(['public_id', 'question', 'answer', 'status', 'created_at'])->map(static fn (object $row): array => (array) $row)->all(),
+            // Questions sent from the FAQ search have no account; only a verified address ties them to the member (spec 097).
+            'faq_questions' => $user->email_verified_at === null ? [] : DB::table('faq_questions')->where('asker_email', EmailKey::of((string) $user->email))->orderBy('id')->get(['public_id', 'question', 'answer', 'status', 'asked_on', 'created_at'])->map(static fn (object $row): array => (array) $row)->all(),
             'favorites' => DB::table('favorites as f')->join('products as p', 'p.id', '=', 'f.product_id')->where('f.user_id', $user->id)->orderBy('f.id')->get(['p.public_id as product', 'f.created_at'])->map(static fn (object $row): array => (array) $row)->all(),
             'stock_alerts' => DB::table('back_in_stock_subscriptions')->where('user_id', $user->id)->orderBy('id')->get(['public_id', 'channel', 'status', 'created_at'])->map(static fn (object $row): array => (array) $row)->all(),
             'appointments' => DB::table('appointments')->where('user_id', $user->id)->orderBy('id')->get(['public_id', 'kind', 'status', 'contact_name', 'contact_phone', 'contact_email', 'address_snapshot', 'preferred_date', 'scheduled_start_at', 'note', 'created_at'])->map(static fn (object $row): array => (array) $row)->all(),

@@ -21,6 +21,10 @@ return [
         'action' => 'Antwoord op de productpagina bekijken',
         'footer' => 'U ontvangt deze e-mail omdat u bij :brand een vraag over een product hebt gesteld.',
     ],
+    'site_question' => [
+        'action' => 'Open de pagina van uw vraag',
+        'footer' => 'U ontvangt deze e-mail omdat u bij :brand een vraag hebt gesteld.',
+    ],
     'invite' => [
         'unsubscribe' => 'Geen beoordelingsuitnodigingen meer ontvangen',
     ],

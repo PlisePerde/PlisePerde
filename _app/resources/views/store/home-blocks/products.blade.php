@@ -61,7 +61,7 @@
                             <span aria-hidden="true" class="h-3 w-px shrink-0 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary"></span>
                             <span aria-hidden="true" class="h-px min-w-8 flex-1 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary"></span>
                             <span class="type-label min-w-0 text-end text-balance">{{ __('store.home.prices_all') }}<span class="sr-only">: {{ $tab['name'] }}</span></span>
-                            <x-store.icon name="arrow-right" size="sm" class="shrink-0 text-action-primary motion-safe:transition-transform motion-safe:duration-150 motion-safe:group-hover/all:translate-x-0.5" />
+                            <x-store.icon name="arrow-right" size="sm" class="text-action-primary motion-safe:transition-transform motion-safe:duration-150 motion-safe:group-hover/all:translate-x-0.5" />
                             <span aria-hidden="true" class="h-3 w-px shrink-0 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary"></span>
                         </x-store.link>
                     </div>

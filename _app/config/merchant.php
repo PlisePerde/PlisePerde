@@ -71,8 +71,16 @@ return [
     'columns' => [
         'id', 'item_group_id', 'title', 'description', 'link', 'image_link', 'additional_image_link', 'price', 'sale_price', 'sale_price_effective_date', 'availability', 'brand', 'condition',
         'color', 'size', 'material', 'gtin', 'mpn', 'identifier_exists', 'google_product_category', 'product_type', 'custom_label_0', 'custom_label_1', 'custom_label_2', 'custom_label_3', 'custom_label_4',
-        'shipping', 'min_handling_time', 'max_handling_time',
+        'shipping', 'min_handling_time', 'max_handling_time', 'return_policy_label',
     ],
+
+    /*
+    | The return policy label of a product the buyer cannot withdraw from (made to measure, a fabric sample; ProductType::
+    | isWithdrawalExempt), so Merchant Center applies the "returns not accepted" policy of that label while every other product
+    | keeps the account's default policy, as the JSON-LD of each page says (G3 audit, 16.12.2026; merchant-center.md §2).
+    | The same label is created once in Merchant Center (Settings > Return policies). At most 50 characters.
+    */
+    'return_policy_labels' => ['withdrawal_exempt' => 'made_to_measure'],
 
     /*
     | Merchant API (products_v1), stage 2 (merchant-center.md §3.2). Only these hosts are ever called.

@@ -18,6 +18,7 @@ return [
     'light_values' => ['sheer' => 'sheer', 'semi_blackout' => 'semi-blackout', 'blackout' => 'blackout'],
     'light_labels' => ['sheer' => 'Sheer', 'semi_blackout' => 'Light filtering', 'blackout' => 'Blackout'],
     'groups' => [
+        'categories' => 'Categories',
         'features' => 'Features',
         'color' => 'Color', 'light' => 'Light transmission', 'mechanism' => 'Mechanism', 'fabric' => 'Fabric', 'mounting' => 'Mounting type',
         'price' => 'Price (:currency)', 'availability' => 'Availability and promotions', 'rating' => 'Rating', 'size' => 'Fits my measurements',
@@ -48,5 +49,11 @@ return [
     'columns_label' => 'Products per row',
     'columns_choice' => '{1} :count product per row|[2,*] :count products per row',
     'view_label' => 'View',
+    'picked' => ':count picked',
+    'active_filters' => '{1} :count active filter|[0,*] :count active filters',
+    'clear_group' => 'Clear Selection',
+    'value_count' => '{1} :count product|[0,*] :count products',
+    'show_all_values' => 'Show All (+:count)',
+    'show_fewer_values' => 'Show Fewer',
     'other_categories' => 'Other categories',
 ];

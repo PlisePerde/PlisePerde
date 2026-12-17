@@ -75,6 +75,8 @@ final readonly class MerchantFeedBuilder
 
     public const string REASON_NO_PRICE = 'no_price';
 
+    public const string REASON_FREE = 'free';
+
     public function __construct(
         private StartingPrice $prices,
         private ProductAvailability $availability,
@@ -266,6 +268,13 @@ final readonly class MerchantFeedBuilder
             }
 
             $shown = $this->shownPrices->forBreakdown($product, $breakdown, $zone);
+
+            // Google lists nothing at no cost: a free item (the fabric sample while it is free) never becomes a row (G3 audit).
+            if ($shown->priceMinor <= 0) {
+                $reason = self::REASON_FREE;
+
+                return null;
+            }
             // The shown price is already in the zone's currency (the figure of the page and the JSON-LD); only a feed whose
             // currency is not its zone's is converted here.
             $inFeedCurrency = fn (int $shownMinor): int => $zone?->currency_code === $feed->currency ? $shownMinor : $this->converter->convert($shownMinor, $feed->currency, $rate);
@@ -300,6 +309,7 @@ final readonly class MerchantFeedBuilder
                 'shipping' => $this->shipping($product, $variant, $feed, $zone, $shown->netMinor),
                 'min_handling_time' => (string) (app(ProductLeadTime::class)->of($product)['min'] ?? $product->production_lead_days),
                 'max_handling_time' => (string) $product->production_lead_days,
+                'return_policy_label' => $product->type->isWithdrawalExempt() ? config()->string('merchant.return_policy_labels.withdrawal_exempt') : '',
             ];
         }
 
@@ -385,9 +395,14 @@ final readonly class MerchantFeedBuilder
         return intdiv($minor, $unit).$fraction.' '.$currency;
     }
 
+    /**
+     * The picture on the site's own address, as the `link` beside it (G3 audit): a disk with a relative address is joined to
+     * `site_url` rather than to `APP_URL`, so a feed written by a worker with another host never mixes domains; a disk with an
+     * absolute address (a CDN) keeps it.
+     */
     private function imageUrl(mixed $media): string
     {
-        $url = $media->getFullUrl();
+        $url = $media->getUrl();
 
         return str_starts_with($url, 'http') ? $url : rtrim($this->general->site_url, '/').'/'.ltrim($url, '/');
     }
@@ -454,7 +469,8 @@ final readonly class MerchantFeedBuilder
     {
         $fee = $zone instanceof Zone && $zone->currency_code === $feed->currency ? $this->productShipping->unitFee($product, $unitNetMinor, $zone, $variant) : null;
 
-        return $fee === null ? '' : $feed->country.':::'.config()->string('merchant.shipping_service').':'.$this->money($fee, $feed->currency);
+        // Google reads an unnamed `shipping` value as country:region:service:price; the region stays empty for the whole country.
+        return $fee === null ? '' : $feed->country.'::'.config()->string('merchant.shipping_service').':'.$this->money($fee, $feed->currency);
     }
 
     /**

@@ -22,7 +22,7 @@ foreach (glob(__DIR__.'/design-system-components/*.php') ?: [] as $file) {
 }
 
 $registry = [
-    'version' => '2.5.0',
+    'version' => '2.6.0',
 
     'statuses' => [
         'stable' => 'Production ready, covered by tests and the styleguide, changes follow the versioning policy.',
@@ -1785,6 +1785,13 @@ $registry = [
     ],
 
     'changelog' => [
+        [
+            'version' => '2.6.0',
+            'date' => '2026-12-16',
+            'added' => ['facet-values variant="panel" and foldAfter: the listing panel look (spec 096, DS-45z): the count stands apart, a picked value is a dark surface with a tick, colours are a two-column list of square, name and count, a long group folds after foldAfter values.', 'filter-group count and clear: a dark square count of picked values beside the heading and a "Clear selection" call at the end of the group.'],
+            'changed' => ['facet-values: the toggle call reaches the swatch and chip as a safe string, so a quote in it is escaped once.'],
+            'deprecated' => [],
+        ],
         [
             'version' => '2.5.0',
             'date' => '2026-12-16',

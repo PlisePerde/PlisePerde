@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Llms;
 
+use App\Services\Localization\TurkishText;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\LlmsHeader;
 use App\Services\Seo\LlmsIndex;
@@ -70,10 +71,30 @@ final readonly class LlmsTxtDocument
         $url = match (true) {
             isset($entry['blogCategory']) => $this->mirror->hasBlogCategory($entry['slug'], $locale) ? $this->mirror->blogCategoryUrl($entry['slug'], $locale) : $this->urls->blogCategoryAbsolute($entry['slug'], $locale),
             isset($entry['brand']) => $this->mirror->hasBrand($entry['slug'], $locale) ? $this->mirror->brandUrl($entry['slug'], $locale) : $this->urls->brandAbsolute($entry['slug'], $locale),
-            $this->mirror->for($entry['slug'], $locale) === null => $this->urls->absolute($entry['slug'], $locale),
+            // has() answers without building the mirror: building every mirror here made a cold llms.txt take tens of seconds.
+            ! $this->mirror->has($entry['slug'], $locale) => $this->urls->absolute($entry['slug'], $locale),
             default => $this->mirror->url($entry['slug'], $locale),
         };
 
-        return '- ['.MarkdownEscape::inline($entry['name']).']('.$url.')'.($entry['description'] === null ? '' : ': '.$entry['description']);
+        $description = $this->withoutName($entry['description'], $entry['name'], $locale);
+
+        return '- ['.MarkdownEscape::inline($entry['name']).']('.$url.')'.($description === null ? '' : ': '.$description);
+    }
+
+    /**
+     * A description that opens with the entry's own name ("Düz Plise Perde: …", an SEO habit) loses that opening, because the link
+     * already says it; the line would otherwise read "[Name](…): Name: …".
+     */
+    private function withoutName(?string $description, string $name, string $locale): ?string
+    {
+        $text = app(TurkishText::class);
+
+        if ($description === null || ! str_starts_with($text->lower($description, $locale), $text->lower($name, $locale))) {
+            return $description;
+        }
+
+        $rest = ltrim(mb_substr($description, mb_strlen($name)), " \t:;,.-–—|");
+
+        return $rest === '' ? null : $text->upper(mb_substr($rest, 0, 1), $locale).mb_substr($rest, 1);
     }
 }

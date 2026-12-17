@@ -26,6 +26,8 @@
 @endif
 
 @if ($body !== '')
+## {!! $guideTitle !!}
+
 {!! $body !!}
 
 @endif

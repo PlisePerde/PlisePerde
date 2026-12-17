@@ -9,6 +9,7 @@ use App\Enums\PublicationStatus;
 use App\Filament\Concerns\AddressesRecordsBySlug;
 use App\Filament\Resources\CorporatePages\Pages\EditCorporatePage;
 use App\Filament\Resources\CorporatePages\Pages\ListCorporatePages;
+use App\Filament\Resources\CorporatePages\RelationManagers\GalleryGroupsRelationManager;
 use App\Filament\Schemas\ContentBlocksTabs;
 use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
@@ -109,6 +110,11 @@ final class CorporatePageResource extends Resource
     public static function canCreate(): bool
     {
         return false;
+    }
+
+    public static function getRelations(): array
+    {
+        return [GalleryGroupsRelationManager::class];
     }
 
     public static function getPages(): array

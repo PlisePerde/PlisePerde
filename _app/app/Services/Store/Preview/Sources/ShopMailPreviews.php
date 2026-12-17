@@ -75,6 +75,8 @@ final class ShopMailPreviews implements PreviewSource
             'purchase-order' => static fn (SampleRecords $s): Mailable => new PurchaseOrderMail('PO-2026-0001', '%PDF-sample'),
             'question-received' => fn (SampleRecords $s): Mailable => new QuestionReceivedMail($this->locale(), 'Perde ölçüsünü nasıl almalıyım?'),
             'question-answered' => fn (SampleRecords $s): Mailable => new QuestionAnsweredMail($this->locale(), 'Perde ölçüsünü nasıl almalıyım?', 'Pencere camının iç kenarından en ve boyu ölçmeniz yeterli.', $this->url('/')),
+            // The answer to a question sent from the FAQ search (spec 097): the same mail with the site's own footer.
+            'faq-question-answered' => fn (SampleRecords $s): Mailable => new QuestionAnsweredMail($this->locale(), 'Plise perde balkon kapısına takılır mı?', 'Balkon kapısında dikey sistem kullanılır; perde yana toplanır ve geçiş açık kalır.', $this->url('/'), site: true),
             'review-invite' => fn (SampleRecords $s): Mailable => new ReviewInviteMail($this->locale(), $this->reviewFormUrl(), $this->unsubscribeUrl()),
             'review-reply' => fn (SampleRecords $s): Mailable => new ReviewReplyMail($this->locale(), 'Yorumunuz için teşekkür ederiz.', $this->url('/')),
             'store-review-reply' => fn (SampleRecords $s): Mailable => new StoreReviewReplyMail($this->locale(), 'Geri bildiriminiz için teşekkür ederiz.', $this->url(app(StorePages::class)->path('store.reviews', $this->locale()))),

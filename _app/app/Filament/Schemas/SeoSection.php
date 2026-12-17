@@ -74,9 +74,12 @@ final class SeoSection
     /**
      * The questions the page shows under its text, one tab per active language. They are part of what the visitor reads, so they
      * have a card of their own beside the content, not a place inside the SEO group; the markup (FAQPage) is written from the same
-     * list. The state is `seo.{locale}.faq` and is saved with the rest of the SEO rows by `SavesSeoMetadata`.
+     * list. The state is `seo.{locale}.faq` and is saved with the rest of the SEO rows by `SavesSeoMetadata`, or by the fixed
+     * page's own save when `$routeKey` names one (the home page's questions, spec 097).
+     *
+     * @param  string|null  $routeKey  one of `SeoTarget::ROUTES` for a fixed page; null for a content record
      */
-    public static function faqSection(bool $mainOnly = false): Section
+    public static function faqSection(bool $mainOnly = false, ?string $routeKey = null): Section
     {
         $tabs = [];
 
@@ -85,12 +88,12 @@ final class SeoSection
                 self::hydrated(Repeater::make('seo.'.$locale->code.'.faq')->hiddenLabel()->helperText(__('seo_panel.faq_hint'))->addActionLabel(__('seo_panel.faq_add'))->defaultItems(0)->maxItems(SeoMetadataStore::MAX_QUESTIONS)->columnSpanFull()->schema([
                     TextInput::make('question')->label(__('seo_panel.faq_question'))->required()->maxLength(SeoMetadataStore::MAX_QUESTION_LENGTH),
                     Textarea::make('answer')->label(__('seo_panel.faq_answer'))->required()->rows(3)->maxLength(SeoMetadataStore::MAX_ANSWER_LENGTH),
-                ]), $locale->code, 'faq', null),
+                ]), $locale->code, 'faq', $routeKey),
             ]);
         }
 
         return Section::make(__('seo_panel.faq'))
-            ->visible(static fn (?Model $record): bool => $record instanceof Model)
+            ->visible(static fn (?Model $record): bool => $routeKey !== null || $record instanceof Model)
             ->columnSpanFull()
             ->schema([Tabs::make('faq_languages')->contained(false)->tabs($tabs)->columnSpanFull()]);
     }

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 use App\Models\Banner;
 use App\Models\Category;
+use App\Models\GalleryGroup;
 use App\Models\MediaLibraryItem;
 use App\Models\Option;
 use App\Models\Page;
@@ -59,6 +60,9 @@ return [
     /** Largest video a page block may carry, in kilobytes; the web server's own upload limit applies as well. */
     'content_video_max_kilobytes' => 102400,
 
+    /** Pictures one gallery group may carry (spec 095). */
+    'gallery_group_max_files' => 60,
+
     /** Scene photos one option value may carry for the product gallery. */
     'option_scene_max_files' => 8,
 
@@ -109,6 +113,7 @@ return [
         Post::class => ['collection' => Post::COVER_COLLECTION, 'folder' => 'blog', 'library_folder' => 'Blog', 'max_edge' => 1200, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
         Page::class => ['collection' => Page::COVER_COLLECTION, 'folder' => 'comparisons', 'library_folder' => 'Karşılaştırmalar', 'max_edge' => 1200, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
         Product::class => ['collection' => Product::GALLERY_COLLECTION, 'folder' => 'products', 'library_folder' => 'Ürünler', 'max_edge' => 1920, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
+        GalleryGroup::class => ['collection' => GalleryGroup::PICTURES_COLLECTION, 'folder' => 'gallery', 'library_folder' => 'Galeri', 'max_edge' => 1600, 'conversions' => ['thumbnail' => 160, 'small' => 480]],
     ],
 
     /**

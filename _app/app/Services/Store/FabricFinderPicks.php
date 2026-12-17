@@ -7,19 +7,22 @@ namespace App\Services\Store;
 use App\Data\Media\ResponsiveImage;
 use App\Services\Catalog\Listing\ListingParams;
 use App\Services\Content\HomeFabricFinder;
+use App\Services\Content\MountingPages;
 
 /**
  * Turns the stored fabric finder block into what the page and the markdown mirror show (spec 094). A pick takes its name, address
  * and picture from the category it points at; a category that is not published in the language drops its pick, a need left without
  * a pick drops, and fewer than the least number of needs drops the whole block. One rule, so the page and the mirror never disagree.
+ * The block also carries the mounting hub for the choice card beside the finder.
  *
  * @phpstan-type FinderPick array{name: string, path: string, url: string, picture: ResponsiveImage|null, light_label: string|null, reason: string, facts: list<array{label: string, value: string}>}
  * @phpstan-type FinderNeed array{id: string, icon: string, title: string, text: string|null, popular: bool, picks: list<FinderPick>}
- * @phpstan-type FinderResult array{title: string|null, intro: string|null, sample_url: string|null, initial: string, needs: list<FinderNeed>}
+ * @phpstan-type FinderMounting array{name: string, summary: string|null, url: string, path: string}
+ * @phpstan-type FinderResult array{title: string|null, intro: string|null, sample_url: string|null, initial: string, needs: list<FinderNeed>, mounting: FinderMounting|null}
  */
 final readonly class FabricFinderPicks
 {
-    public function __construct(private StoreMenu $menu, private ListingParams $params) {}
+    public function __construct(private StoreMenu $menu, private ListingParams $params, private MountingPages $mountings) {}
 
     /**
      * @param  array<string, mixed>  $block
@@ -68,6 +71,8 @@ final readonly class FabricFinderPicks
             'sample_url' => isset($block['sample_url']) ? (string) $block['sample_url'] : null,
             'initial' => ($popular ?? $needs[0])['id'],
             'needs' => $needs,
+            // The second choice card beside the finder (spec 094, sixth round): the mounting hub with its own summary.
+            'mounting' => $this->mountings->hub($locale),
         ];
     }
 

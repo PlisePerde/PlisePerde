@@ -72,6 +72,7 @@ return [
         'group_price' => ['one' => 'Grup Fiyatı', 'many' => 'Grup Fiyatları'],
         'legal_version' => ['one' => 'Sürüm', 'many' => 'Sürümler'],
         'option' => ['one' => 'Seçenek', 'many' => 'Seçenekler'],
+        'gallery_group' => ['one' => 'Galeri Grubu', 'many' => 'Galeri Grupları'],
         'price_cell' => ['one' => 'Fiyat Hücresi', 'many' => 'Fiyat Hücreleri'],
         'dimension_limit' => ['one' => 'Ölçü Sınırı', 'many' => 'Ölçü Sınırları'],
         'rate_history' => ['one' => 'Oran Kaydı', 'many' => 'Oran Kayıtları'],

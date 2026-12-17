@@ -74,6 +74,7 @@ use App\Filament\Resources\CustomerGroups\CustomerGroupResource;
 use App\Filament\Resources\Customers\CustomerResource;
 use App\Filament\Resources\DealerApplications\DealerApplicationResource;
 use App\Filament\Resources\FailedJobs\FailedJobResource;
+use App\Filament\Resources\FaqQuestions\FaqQuestionResource;
 use App\Filament\Resources\Faqs\FaqResource;
 use App\Filament\Resources\FxRates\FxRateResource;
 use App\Filament\Resources\Holidays\HolidayResource;
@@ -258,6 +259,7 @@ final class AdminMenuMap
                 ModelsInfoPageResource::class,
                 ReviewsInfoPageResource::class,
                 FaqResource::class,
+                FaqQuestionResource::class,
                 MenuEntry::tabbed('blog', [PostResource::class => 'blog_posts', BlogCategoryResource::class => 'blog_categories', SeoBlogIndexPage::class => 'blog_seo']),
                 MenuEntry::tabbed('home_page', [HomePageEditor::class => 'home_layout', SeoHomePage::class => 'home_seo']),
                 BannerResource::class,

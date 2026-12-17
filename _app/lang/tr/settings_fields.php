@@ -33,6 +33,7 @@ return [
         'announcement_link' => 'Duyuru Bağlantısı',
         'products_per_page' => 'Sayfa Başına Ürün',
         'listing_columns' => 'Satırdaki Ürün Sayısı',
+        'listing_filters' => 'Liste Filtreleri',
         'brand_colour' => 'Marka Rengi',
         'app_badge_enabled' => 'Uygulama Simgesinde Okunmamış Sayısı',
         'tv_mode_enabled' => 'Televizyon Görünümü',

@@ -108,7 +108,7 @@
                     <h2 id="error-categories" class="type-section-title break-words">{{ __('errors.not_found.categories') }}</h2>
                     <ul role="list" class="card-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
                         @foreach ($categories as $category)
-                            <li class="card-tile min-w-0"><x-store.link :href="$category['url']" class="tap type-card-title flex min-h-11 min-w-0 items-center justify-between gap-action p-card hover:text-action-primary"><span class="min-w-0 break-words">{{ $category['name'] }}</span><x-store.icon name="arrow-right" size="sm" class="shrink-0 text-text-muted" /></x-store.link></li>
+                            <li class="card-tile min-w-0"><x-store.link :href="$category['url']" class="tap type-card-title flex min-h-11 min-w-0 items-center justify-between gap-action p-card hover:text-action-primary"><span class="min-w-0 break-words">{{ $category['name'] }}</span><x-store.icon name="arrow-right" size="sm" class="text-text-muted" /></x-store.link></li>
                         @endforeach
                     </ul>
                 </section>

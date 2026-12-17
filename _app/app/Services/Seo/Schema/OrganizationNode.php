@@ -43,7 +43,7 @@ final readonly class OrganizationNode
      */
     public function toArray(bool $withShipping = false): array
     {
-        $sameAs = $this->profiles->urls();
+        $owner = $this->owner();
         $contactPoint = array_filter([
             '@type' => 'ContactPoint',
             'telephone' => $this->contact->phone_e164,
@@ -60,10 +60,10 @@ final readonly class OrganizationNode
             'url' => $this->general->site_url,
             'logo' => $this->logo(),
             'hasShippingService' => $withShipping ? $this->policies->shippingService((string) __('listing.shipping_service')) : null,
-            'sameAs' => $sameAs,
+            'sameAs' => $owner === null ? $this->profiles->urls() : null,
             'contactPoint' => isset($contactPoint['telephone']) || isset($contactPoint['email']) ? $contactPoint : null,
             'taxID' => $this->legal->show_tax_id_in_schema ? trim((string) $this->legal->tax_number) : null,
-            'parentOrganization' => $this->owner(),
+            'parentOrganization' => $owner,
         ], static fn (mixed $value): bool => ! in_array($value, ['', null, []], true));
     }
 
@@ -96,9 +96,10 @@ final readonly class OrganizationNode
 
     /**
      * The company that owns the shop and makes its products (general.owner_*), as a separate organisation under the shop, so the shop
-     * stays the entity the site is about. Left out while its name or address is not set.
+     * stays the entity the site is about. Left out while its name or address is not set. It carries the social profiles of the
+     * settings: they are the owner's accounts, so naming them on the shop would merge two companies into one entity.
      *
-     * @return array<string, string>|null
+     * @return array<string, mixed>|null
      */
     private function owner(): ?array
     {
@@ -112,7 +113,10 @@ final readonly class OrganizationNode
         $logo = $this->head->brandFileUrl($this->general->owner_logo_dark);
         $logo = $logo === null ? '' : (str_starts_with($logo, 'http') ? $logo : $this->context->site().'/'.ltrim($logo, '/'));
 
-        return array_filter(['@type' => 'Organization', 'name' => $name, 'legalName' => trim((string) $this->general->owner_legal_name), 'url' => $url, 'logo' => $logo], static fn (string $value): bool => $value !== '');
+        return array_filter([
+            '@type' => 'Organization', 'name' => $name, 'legalName' => trim((string) $this->general->owner_legal_name), 'url' => $url, 'logo' => $logo,
+            'sameAs' => $this->profiles->urls(),
+        ], static fn (mixed $value): bool => $value !== '' && $value !== []);
     }
 
     /**

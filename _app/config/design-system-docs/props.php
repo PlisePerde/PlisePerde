@@ -805,6 +805,8 @@ return [
         'props' => [
             'facet' => 'Filter definition.',
             'values' => 'Values with counts.',
+            'variant' => 'chips (default) or panel: the listing panel look, with each count apart, a picked value dark with a tick and colours as a two-column list of square, name and count.',
+            'foldAfter' => 'Panel variant: values shown before "Show all"; a picked value is never folded and fewer than three hidden values do not fold.',
         ],
     ],
     'faq' => [
@@ -894,6 +896,8 @@ return [
             'collapsible' => 'Folds the group.',
             'open' => 'Initial fold state.',
             'id' => 'Id of the root element; give each instance its own when the component repeats.',
+            'count' => 'Picked values; above zero a dark square count stands beside the heading.',
+            'clear' => 'Livewire call that drops the picks of the group, offered at its end while count is above zero.',
         ],
         'slots' => [
             'default' => 'Values.',

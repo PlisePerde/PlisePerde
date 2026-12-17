@@ -18,6 +18,7 @@ return [
     'light_values' => ['sheer' => 'transparent', 'semi_blackout' => 'tamisant', 'blackout' => 'occultant'],
     'light_labels' => ['sheer' => 'Transparent', 'semi_blackout' => 'Tamisant', 'blackout' => 'Occultant'],
     'groups' => [
+        'categories' => 'Catégories',
         'features' => 'Caractéristiques',
         'color' => 'Couleur', 'light' => 'Opacité', 'mechanism' => 'Mécanisme', 'fabric' => 'Tissu', 'mounting' => 'Type de fixation',
         'price' => 'Prix (:currency)', 'availability' => 'Stock et promotions', 'rating' => 'Note', 'size' => 'Adapté à mes dimensions',
@@ -48,5 +49,11 @@ return [
     'columns_label' => 'Produits par ligne',
     'columns_choice' => '{1} :count produit par ligne|[2,*] :count produits par ligne',
     'view_label' => 'Affichage',
+    'picked' => '[0,1] :count sélectionné|[2,*] :count sélectionnés',
+    'active_filters' => '[0,1] :count filtre actif|[2,*] :count filtres actifs',
+    'clear_group' => 'Effacer la sélection',
+    'value_count' => '[0,1] :count produit|[2,*] :count produits',
+    'show_all_values' => 'Tout afficher (+:count)',
+    'show_fewer_values' => 'Afficher moins',
     'other_categories' => 'Autres catégories',
 ];

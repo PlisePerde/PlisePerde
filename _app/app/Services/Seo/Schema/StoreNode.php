@@ -22,9 +22,10 @@ final readonly class StoreNode
     public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo, private StoreReviewService $storeReviews) {}
 
     /**
+     * @param  string|null  $image  the full address of a photo of the shop's work (the home page's share picture)
      * @return array<string, mixed>
      */
-    public function toArray(string $url): array
+    public function toArray(string $url, ?string $image = null): array
     {
         $contact = $this->contact;
         $shop = [
@@ -32,6 +33,7 @@ final readonly class StoreNode
             '@id' => $this->context->storeId(),
             'name' => $this->general->brand_name,
             'url' => $url,
+            'image' => $image,
             'telephone' => $contact->phone_e164,
             'email' => $contact->email,
             'address' => ['@type' => 'PostalAddress', 'streetAddress' => trim($contact->address_street.' '.$contact->address_neighbourhood), 'postalCode' => $contact->address_postal_code, 'addressLocality' => $contact->address_district, 'addressRegion' => $contact->address_city, 'addressCountry' => $contact->address_country],

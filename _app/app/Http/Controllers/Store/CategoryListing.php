@@ -17,6 +17,7 @@ use App\Services\Catalog\Listing\ListingSeo;
 use App\Services\Catalog\Listing\ListingService;
 use App\Services\Catalog\Listing\ListingState;
 use App\Services\Content\RichText;
+use App\Services\Content\RichTextOutline;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\JsonLdBuilder;
@@ -124,7 +125,8 @@ final readonly class CategoryListing implements ContentTypePage
             'breadcrumbs' => $this->withParentMenus($this->jsonLd->crumbs($trail), $parents, $locale, (string) parse_url($canonicalUrl, PHP_URL_PATH)),
             // Both belong to the plain first page of the category.
             'subcategories' => $state->page === 1 && $isPlainView ? app(StoreMenu::class)->childrenOf($id, $locale) : [],
-            'lowerText' => $state->page === 1 && $isPlainView ? $category->translated('lower_text', $locale) : null,
+            // The lower text reads as a guide: headings one level down with anchors, a contents list and the reading time (spec 096, G2).
+            'lowerText' => $state->page === 1 && $isPlainView && filled($lower = $category->translated('lower_text', $locale)) ? RichTextOutline::of($lower) : null,
             'jsonLd' => $isPlainView
                 ? $this->jsonLd->category($name, $description, $pageUrl, $locale, $this->jsonLd->trail($locale, $name, $pageUrl, $this->ancestors->of($category, $locale)), $items, ($state->page - 1) * $result['per_page'], $faq)
                 : $this->jsonLd->breadcrumbPage($pageUrl, $locale, $this->jsonLd->trail($locale, $name, $pageUrl, $this->ancestors->of($category, $locale))),

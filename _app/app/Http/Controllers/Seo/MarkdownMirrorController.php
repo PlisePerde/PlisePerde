@@ -51,8 +51,12 @@ final readonly class MarkdownMirrorController
             abort_if($moved->isGone() || $moved->targetPath === null, 410);
             $moved->record?->recordHit();
 
+            $target = rtrim($moved->targetPath, '/');
+            // A page that moved to a home page goes to that language's home mirror (`/index.md`, `/en/index.md`), not to `.md` after the host.
+            $target = $target === '' || in_array(ltrim($target, '/'), $locales->codes(), true) ? $target.'/'.MarkdownMirror::HOME_SLUG : $target;
+
             // Not redirect()->to(): the target is an absolute address on the requested host.
-            return new RedirectResponse($request->getSchemeAndHttpHost().rtrim($moved->targetPath, '/').'.md', $moved->status);
+            return new RedirectResponse($request->getSchemeAndHttpHost().$target.'.md', $moved->status);
         }
 
         $response = response($result['body'], 200, [

@@ -102,7 +102,7 @@
             @endif
             @if ($rating !== null && $ratingCount > 0)
                 <span class="product-card-rating type-caption" data-card-rating>
-                    <x-store.stars :value="$rating" :single="true" class="h-3" />
+                    <x-store.stars :value="$rating" :single="true" />
                     <span class="sr-only">{{ __('product_reviews.card.average') }}</span>
                     <span class="text-text-strong">{{ \App\Services\Reviews\RatingAverage::display($rating, app()->getLocale()) }}</span>
                 </span>

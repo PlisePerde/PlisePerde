@@ -10,7 +10,7 @@
 @if ($progress !== null)
     <div {{ $attributes->class('flex min-w-0 flex-col gap-action') }} data-free-shipping data-state="{{ $progress['achieved'] ? 'achieved' : 'progress' }}">
         <p @class(['type-body flex min-w-0 items-start gap-2', 'text-success' => $progress['achieved']]) aria-live="polite">
-            <x-store.icon :name="$progress['achieved'] ? 'check-circle' : 'truck'" size="size-5 shrink-0" />
+            <x-store.icon :name="$progress['achieved'] ? 'check-circle' : 'truck'" size="size-5" />
             <span class="min-w-0 break-words">
                 @if ($progress['achieved'])
                     <strong class="font-semibold">{{ $progress['message'] }}</strong>

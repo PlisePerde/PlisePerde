@@ -18,6 +18,7 @@ return [
     'light_values' => ['sheer' => 'tul', 'semi_blackout' => 'yari-karartma', 'blackout' => 'tam-karartma'],
     'light_labels' => ['sheer' => 'Tül', 'semi_blackout' => 'Yarı Karartma', 'blackout' => 'Tam Karartma'],
     'groups' => [
+        'categories' => 'Kategoriler',
         'features' => 'Özellikler',
         'color' => 'Renk', 'light' => 'Işık Geçirgenliği', 'mechanism' => 'Mekanizma', 'fabric' => 'Kumaş', 'mounting' => 'Montaj Şekli',
         'price' => 'Fiyat (:currency)', 'availability' => 'Stok ve Kampanya', 'rating' => 'Puan', 'size' => 'Ölçüye Uygun',
@@ -48,5 +49,11 @@ return [
     'columns_label' => 'Satırdaki ürün sayısı',
     'columns_choice' => '{1} Satırda :count ürün|[2,*] Satırda :count ürün',
     'view_label' => 'Görünüm',
+    'picked' => ':count seçili',
+    'active_filters' => ':count etkin filtre',
+    'clear_group' => 'Seçimi Temizle',
+    'value_count' => ':count ürün',
+    'show_all_values' => 'Tümünü Göster (+:count)',
+    'show_fewer_values' => 'Daha Az Göster',
     'other_categories' => 'Diğer Kategoriler',
 ];

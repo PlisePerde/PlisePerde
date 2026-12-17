@@ -39,6 +39,16 @@ final class CorporatePages
     }
 
     /**
+     * One corporate page as a link (its title, summary and address), or null while it is not published and ready in the language.
+     *
+     * @return Link|null
+     */
+    public function link(CorporatePageKey $key, string $locale): ?array
+    {
+        return $this->pageLink($this->pageOfKey($key), $locale);
+    }
+
+    /**
      * The hub's cards, in the order of `config/corporate_hub.php`.
      *
      * @return list<Link>

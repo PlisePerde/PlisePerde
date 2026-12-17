@@ -230,7 +230,7 @@
             <x-store.tab-panel id="delivery" :title="__('storefront_states.delivery_tab')">
                 <div class="type-body flex min-w-0 flex-col gap-stack" data-delivery-tab>
                     @if ($shippingNote !== null)
-                        <p class="flex min-w-0 items-start gap-action text-text-strong" data-shipping-note><x-store.icon name="truck" size="md" class="shrink-0 text-text-muted" /><span class="min-w-0 break-words">{{ $shippingNote }}</span></p>
+                        <p class="flex min-w-0 items-start gap-action text-text-strong" data-shipping-note><x-store.icon name="truck" size="md" class="text-text-muted" /><span class="min-w-0 break-words">{{ $shippingNote }}</span></p>
                     @endif
                     @if ($parcelFacts !== [])
                         <dl @class(['grid gap-px border border-border bg-border', 'sm:grid-cols-2' => count($parcelFacts) > 1]) data-product-parcel>

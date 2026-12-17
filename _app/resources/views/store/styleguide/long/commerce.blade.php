@@ -101,9 +101,12 @@
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="filter-group" id="sg-l-filter-group" lang="{{ $german }}">
     <x-store.filter-group :label="$long['title']" :collapsible="true"><x-store.checkbox name="sg-l-filter" value="a" :label="$long['code']" :count="1234567" /></x-store.filter-group>
+    <x-store.filter-group :label="$long['title']" :collapsible="true" :count="2" clear="clearGroup('features')"><x-store.facet-values facet="features" variant="panel" :values="$sgCommerceValues" /></x-store.filter-group>
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="facet-values" id="sg-l-facet-values" lang="{{ $german }}">
     <x-store.facet-values facet="features" :values="$sgCommerceValues" />
+    <x-store.facet-values facet="features" variant="panel" :fold-after="1" :values="[...$sgCommerceValues, ...$sgCommerceValues, ...$sgCommerceValues]" />
+    <x-store.facet-values facet="color" variant="panel" :values="[['value' => 'sg-l-c', 'label' => $long['word'], 'hex' => $swatchWhite ?? null, 'selected' => true, 'count' => 1234567, 'disabled' => false], ['value' => 'sg-l-d', 'label' => $long['code'], 'hex' => $swatchGrey ?? null, 'selected' => false, 'count' => 0, 'disabled' => true]]" />
 </div>
 <div class="sg-long" data-specimen="long" data-specimen-of="applied-filters" id="sg-l-applied-filters" lang="{{ $german }}">
     <x-store.applied-filters :filters="$sgCommerceFilters" clear-url="#main" />

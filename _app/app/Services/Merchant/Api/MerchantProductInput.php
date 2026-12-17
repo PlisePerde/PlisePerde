@@ -23,6 +23,7 @@ final readonly class MerchantProductInput
      */
     public function from(FeedDefinition $feed, array $row): array
     {
+        $productType = trim($row['product_type'] ?? '');
         $attributes = [
             'title' => $row['title'] ?? '', 'description' => $row['description'] ?? '', 'link' => $row['link'] ?? '', 'imageLink' => $row['image_link'] ?? '',
             'brand' => $row['brand'] ?? '', 'condition' => 'NEW', 'color' => $row['color'] ?? '', 'mpn' => $row['mpn'] ?? '', 'size' => $row['size'] ?? '', 'material' => $row['material'] ?? '', 'itemGroupId' => $row['item_group_id'] ?? '',
@@ -31,11 +32,13 @@ final readonly class MerchantProductInput
             'price' => $this->money($row['price'] ?? ''), 'salePrice' => $this->money($row['sale_price'] ?? ''),
             'salePriceEffectiveDate' => $this->interval($row['sale_price_effective_date'] ?? ''),
             'additionalImageLinks' => $this->list($row['additional_image_link'] ?? ''),
-            'productTypes' => $this->list($row['product_type'] ?? '', '>'),
+            // One full path ("Parent > Child") is one product type; splitting it at ">" would list every level as a type of its own.
+            'productTypes' => $productType === '' ? [] : [$productType],
             'gtins' => $this->list($row['gtin'] ?? ''),
             'identifierExists' => ($row['identifier_exists'] ?? '') === 'no' ? false : null,
             'shipping' => $this->shipping($row['shipping'] ?? ''),
             'minHandlingTime' => $row['min_handling_time'] ?? '', 'maxHandlingTime' => $row['max_handling_time'] ?? '',
+            'returnPolicyLabel' => $row['return_policy_label'] ?? '',
         ];
 
         foreach (range(0, 4) as $index) {

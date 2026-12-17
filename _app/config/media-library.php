@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use App\Models\Category;
+use App\Models\GalleryGroup;
 use App\Models\Option;
 use App\Models\Page;
 use App\Models\Post;
@@ -142,6 +143,7 @@ return [
      */
     'custom_path_generators' => [
         Category::class => ReadableFolderPathGenerator::class,
+        GalleryGroup::class => ReadableFolderPathGenerator::class,
         Option::class => OptionPathGenerator::class,
         Page::class => ReadableFolderPathGenerator::class,
         Post::class => ReadableFolderPathGenerator::class,

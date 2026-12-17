@@ -16,6 +16,7 @@ use App\Services\Settings\Structured\BankAccountsField;
 use App\Services\Settings\Structured\DataTransfersField;
 use App\Services\Settings\Structured\GroupedCredentialsField;
 use App\Services\Settings\Structured\IysCredentialsField;
+use App\Services\Settings\Structured\ListingFiltersField;
 use App\Services\Settings\Structured\MerchantCustomLabelsField;
 use App\Services\Settings\Structured\MoneyByCurrencyField;
 use App\Services\Settings\Structured\OpeningHoursField;
@@ -108,6 +109,7 @@ final readonly class SettingsArrayFields
         'seo.page_type_title_templates' => ArrayFieldKind::Structured,
         'seo.merchant_custom_labels' => ArrayFieldKind::Structured,
         'appearance.back_in_stock_visibility' => ArrayFieldKind::Structured,
+        'appearance.listing_filters' => ArrayFieldKind::Structured,
         'messaging.smtp_credentials' => ArrayFieldKind::Structured,
         'messaging.iys_credentials' => ArrayFieldKind::Structured,
         'backup.destination_credentials' => ArrayFieldKind::Structured,
@@ -126,6 +128,7 @@ final readonly class SettingsArrayFields
         'seo.min_content_words' => PageTypeLimitsField::class,
         'seo.merchant_custom_labels' => MerchantCustomLabelsField::class,
         'appearance.back_in_stock_visibility' => BackInStockVisibilityField::class,
+        'appearance.listing_filters' => ListingFiltersField::class,
         'messaging.smtp_credentials' => SmtpCredentialsField::class,
         'messaging.iys_credentials' => IysCredentialsField::class,
         'backup.destination_credentials' => GroupedCredentialsField::class,

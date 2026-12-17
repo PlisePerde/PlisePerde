@@ -180,6 +180,12 @@ return [
         'page_type' => 'Sayfa Türü',
         'templates' => 'Başlık Şablonları',
     ],
+    'listing_filters' => [
+        'add' => 'Filtre Grubu Ekle',
+        'group' => 'Filtre Grubu',
+        'visible' => 'Vitrinde Göster',
+        'open' => 'Açık Başlasın',
+    ],
     'custom_labels' => [
         'add' => 'Etiket Kuralı Ekle',
         'index' => 'Etiket Sütunu',

@@ -183,7 +183,7 @@ final readonly class PostEditor
         $document = json_decode($encoded, true, flags: JSON_THROW_ON_ERROR);
         $values = [
             'title' => $title, 'excerpt' => $this->plain($row['excerpt'] ?? null),
-            'content_blocks' => $encoded, 'content_version' => PageBlocks::VERSION, 'reading_minutes' => $this->readingMinutes($document), 'is_ready' => $ready, 'updated_at' => now(),
+            'content_blocks' => $encoded, 'content_version' => PageBlocks::VERSION, 'reading_minutes' => ReadingTime::minutes($document['blocks']), 'is_ready' => $ready, 'updated_at' => now(),
         ];
 
         // A save that does not name the box (restoring an older version) keeps the stored review state.
@@ -209,35 +209,5 @@ final readonly class PostEditor
                 throw PageException::slugRefused($locale);
             }
         }
-    }
-
-    /**
-     * @param  array{v: int, blocks: list<array<string, mixed>>}  $document
-     */
-    private function readingMinutes(array $document): int
-    {
-        $words = 0;
-
-        foreach ($document['blocks'] as $block) {
-            $words += $this->words($this->text(array_diff_key($block, ['type' => 1, 'level' => 1, 'ordered' => 1])));
-        }
-
-        return max(1, (int) ceil($words / config()->integer('blog.words_per_minute')));
-    }
-
-    /**
-     * Only the text a reader sees: the values of a block, never the names of its fields (a FAQ block's "question" and "answer" are not words).
-     */
-    private function text(mixed $value): string
-    {
-        return is_array($value) ? implode(' ', array_map($this->text(...), $value)) : (is_scalar($value) ? RichText::plain((string) $value) : '');
-    }
-
-    /**
-     * Counts words in UTF-8 text, Turkish letters included (str_word_count works on bytes).
-     */
-    private function words(string $text): int
-    {
-        return preg_match_all('/[\p{L}\p{N}]+/u', $text) ?: 0;
     }
 }

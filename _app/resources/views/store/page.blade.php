@@ -12,6 +12,10 @@
         </figure>
     @endif
 
+    @if (($galleryGroups ?? []) !== [])
+        @include('store.partials.gallery-groups', ['groups' => $galleryGroups])
+    @endif
+
     @if ($region !== null)
         <section class="container-page section-space-bottom" aria-labelledby="region-status-title" data-region-status="{{ $region['mode'] }}">
             <x-store.info-panel id="region-status" :title="__('store.service_regions.status.'.$region['mode'].'.title', ['place' => $region['place']])" :variant="$region['mode'] === 'cargo' ? 'neutral' : 'highlight'" icon="map-pin" :level="2">

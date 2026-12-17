@@ -21,6 +21,10 @@ return [
         'action' => 'Yanıtı Ürün Sayfasında Gör',
         'footer' => 'Bu e-postayı :brand üzerinde sorduğunuz ürün sorusu için gönderdik.',
     ],
+    'site_question' => [
+        'action' => 'Soruyu Sorduğunuz Sayfayı Aç',
+        'footer' => 'Bu e-postayı :brand sitesinde sorduğunuz soru için gönderdik.',
+    ],
     'invite' => [
         'unsubscribe' => 'Değerlendirme Daveti Almak İstemiyorum',
     ],

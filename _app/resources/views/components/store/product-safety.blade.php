@@ -19,7 +19,7 @@
         @endif
         @if ($content['warning'] !== '')
             @if ($bare)
-                <div class="type-body flex max-w-prose min-w-0 flex-col gap-title-desc-tight break-words border-s-2 border-border-emphasis ps-card" data-safety-warning><span class="type-label inline-flex items-center gap-1.5 text-text-strong"><x-store.icon name="exclamation-triangle" size="sm" class="shrink-0" />{{ __('eu_obligations.safety_warning') }}</span><div class="rich-text">{{ \App\Services\Content\RichText::render($content['warning']) }}</div></div>
+                <div class="type-body flex max-w-prose min-w-0 flex-col gap-title-desc-tight break-words border-s-2 border-border-emphasis ps-card" data-safety-warning><span class="type-label inline-flex items-center gap-1.5 text-text-strong"><x-store.icon name="exclamation-triangle" size="sm" />{{ __('eu_obligations.safety_warning') }}</span><div class="rich-text">{{ \App\Services\Content\RichText::render($content['warning']) }}</div></div>
             @else
             <div class="type-body max-w-prose min-w-0 break-words"><span class="type-label text-text-strong">{{ __('eu_obligations.safety_warning') }}:</span><div class="rich-text">{{ \App\Services\Content\RichText::render($content['warning']) }}</div></div>
             @endif

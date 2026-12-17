@@ -39,9 +39,12 @@ return [
         'mounting' => ['groups' => ['mounting']],
     ],
 
-    // Filter groups a category shows when it has no setup of its own (LST-19), in order; `open` is the initial state of the group.
-    // Keys are the facet names above plus "light", "price", "availability", "rating" and "size".
+    // Every filter group a listing can show and its first default order (LST-19); `open` is the initial state of the group. The order
+    // and visibility staff set live in appearance.listing_filters (seeded from this list, M129); a category may keep its own setup.
+    // Keys are the facet names above plus "categories" (links to the other categories, LST-21), "light", "price", "availability",
+    // "rating" and "size".
     'default_filters' => [
+        ['key' => 'categories', 'open' => true],
         ['key' => 'color', 'open' => true],
         ['key' => 'light', 'open' => true],
         ['key' => 'mechanism', 'open' => true],
@@ -53,6 +56,9 @@ return [
         ['key' => 'rating', 'open' => true],
         ['key' => 'size', 'open' => false],
     ],
+
+    // Values a filter group shows before "Show all" (LST-23); a picked value is never folded away.
+    'folded_after' => 8,
 
     // Largest accepted number of digits in a price or size parameter.
     'max_digits' => 9,

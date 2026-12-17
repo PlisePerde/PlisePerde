@@ -10,7 +10,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 
 /**
- * What a mounting page adds to its CMS page (spec 084): its place among the mounting types on the hub. The hub page has no row.
+ * What a mounting page adds to its CMS page (spec 084): its place among the mounting types on the hub The hub page has no row.
  *
  * @property int $id
  * @property int $page_id

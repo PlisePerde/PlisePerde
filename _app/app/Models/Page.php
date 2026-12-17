@@ -14,6 +14,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\ObservedBy;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Support\Carbon;
 use Spatie\MediaLibrary\HasMedia;
@@ -194,6 +195,16 @@ final class Page extends Model implements HasMedia
     public function corporate(): HasOne
     {
         return $this->hasOne(CorporatePage::class);
+    }
+
+    /**
+     * The picture groups of the gallery page, in the page's order (spec 095).
+     *
+     * @return HasMany<GalleryGroup, $this>
+     */
+    public function galleryGroups(): HasMany
+    {
+        return $this->hasMany(GalleryGroup::class)->orderBy('sort_order')->orderBy('id');
     }
 
     /**

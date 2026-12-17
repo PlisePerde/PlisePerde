@@ -9,6 +9,7 @@ use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Slug;
 use App\Services\Catalog\CategoryAncestors;
+use App\Services\Content\RichTextOutline;
 use App\Services\Pricing\StartingPrice;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\ContentAlternates;
@@ -78,7 +79,9 @@ final readonly class CategoryMirror
             'trail' => $this->trail($category, $locale),
             'facts' => [],
             'products' => $listed,
-            'body' => $this->markdown->convert($category->translated('lower_text', $locale), $this->general->site_url),
+            // The guide reads as on the page: its own heading, the text's headings one level below it (spec 096, G2).
+            'guideTitle' => (string) __('store.category_guide', ['name' => (string) $category->translated('name', $locale)]),
+            'body' => filled($lower = $category->translated('lower_text', $locale)) ? $this->markdown->convert(RichTextOutline::of($lower)['html'], $this->general->site_url) : '',
             'others' => array_values(array_filter(array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $linkTo($link['slug'], true)], $this->related->categories($locale)), static fn (array $link): bool => $link['url'] !== $canonical && $link['name'] !== (string) $category->translated('name', $locale))),
             'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::of($category), $locale)),
             'contextual' => $contextual,

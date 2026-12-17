@@ -72,6 +72,14 @@ final readonly class ListingState
     }
 
     /**
+     * The same state with other stock, sale and rating limits; the panel uses it to count what a flag would leave (spec 096).
+     */
+    public function withFlags(bool $inStock, bool $onSale, int $minRating): self
+    {
+        return new self($this->values, $this->minMinor, $this->maxMinor, $inStock, $onSale, $minRating, $this->widthMm, $this->heightMm, $this->sort, $this->page);
+    }
+
+    /**
      * @param  list<string>  $picked
      */
     public function withValues(string $facet, array $picked): self

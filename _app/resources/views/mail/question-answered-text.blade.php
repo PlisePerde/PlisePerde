@@ -5,7 +5,7 @@
 {!! $brand !!}: {!! $answer !!}
 @if ($link !== null)
 
-{!! __('review_mail.question.action', [], $locale) !!}: {!! $link !!}
+{!! __($texts.'.action', [], $locale) !!}: {!! $link !!}
 @endif
 
-{!! __('review_mail.question.footer', ['brand' => $brand], $locale) !!}
+{!! __($texts.'.footer', ['brand' => $brand], $locale) !!}

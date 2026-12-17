@@ -20,12 +20,13 @@ use App\Services\Catalog\CategoryPaths;
 use App\Services\Catalog\Listing\CategoryFilterPlan;
 use App\Services\Localization\Locales;
 use App\Services\Media\SeoFileName;
-use App\Services\Regions\BaseCurrency;
+use App\Services\Settings\Structured\ListingFiltersField;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\SpatieMediaLibraryFileUpload;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
+use Filament\Schemas\Components\Text;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
 use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
@@ -61,18 +62,26 @@ final class CategoryForm
                 ...TranslationReviewFields::make($prefix, $locale),
             ], withSlug: true, requiresMainName: true),
             FormLayout::card(__('form_layout.cards.filters'), [
+                // An empty card is not an empty panel: the storefront draws the general setup, so the card names it (AGENTS rule 14).
+                Text::make(static fn (): string => (string) __('admin.catalog.filters_general', ['groups' => self::generalFilterNames()]))
+                    ->visible(static fn (Get $get): bool => array_filter((array) $get('filters')) === [])
+                    ->columnSpanFull(),
                 Repeater::make('filters')
                     ->relationship()
                     ->orderColumn('sort_order')
+                    ->reorderableWithButtons()
                     ->defaultItems(0)
+                    ->live()
                     ->label(__('admin.catalog.filters'))
                     ->hiddenLabel()
                     ->addActionLabel(__('admin.catalog.filter_add'))
+                    ->itemLabel(static fn (array $state): ?string => self::filterOptions()[(string) ($state['filter_key'] ?? '')] ?? null)
                     ->schema([
                         Select::make('filter_key')
                             ->label(__('admin.catalog.filter_key'))
                             ->options(self::filterOptions())
                             ->required()
+                            ->live()
                             ->distinct()
                             ->disableOptionsWhenSelectedInSiblingRepeaterItems(),
                         Toggle::make('is_open_by_default')->label(__('admin.catalog.filter_open'))->default(true),
@@ -120,11 +129,17 @@ final class CategoryForm
      */
     private static function filterOptions(): array
     {
-        $currency = app(BaseCurrency::class)->code();
+        return ListingFiltersField::options();
+    }
 
-        return collect(app(CategoryFilterPlan::class)->availableKeys())
-            ->mapWithKeys(static fn (string $key): array => [$key => (string) __('listing.groups.'.$key, ['currency' => $currency])])
-            ->all();
+    /**
+     * The groups of the general setup the storefront draws now, by name and in order.
+     */
+    private static function generalFilterNames(): string
+    {
+        $names = self::filterOptions();
+
+        return implode(', ', array_map(static fn (array $row): string => $names[$row['key']] ?? $row['key'], app(CategoryFilterPlan::class)->defaultPlan()));
     }
 
     /**

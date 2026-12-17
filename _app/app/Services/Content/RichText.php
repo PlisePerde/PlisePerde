@@ -11,7 +11,7 @@ use Symfony\Component\HtmlSanitizer\HtmlSanitizerConfig;
 /**
  * The one door for editor-authored rich text (CK-023): the Filament RichEditor stores HTML, which is cleaned to a short
  * allow-list (no inline style, no class, no comment, no script, only http/https/mailto/tel links) before it is stored and
- * again before it is shown. Text written before the editor existed (plain lines, blank line between paragraphs) is
+ * again before it is shown. Only a link to another website carries rel="noopener noreferrer". Text written before the editor existed (plain lines, blank line between paragraphs) is
  * upgraded to paragraphs on read, so no earlier content is lost.
  */
 final class RichText
@@ -41,7 +41,31 @@ final class RichText
         // The page has its own first heading, and the shop styles three levels below it.
         $html = (string) preg_replace(['~<(/?)h1(?=[\s>/])~i', '~<(/?)h[56](?=[\s>/])~i'], ['<$1h2', '<$1h4'], $html);
 
-        return trim(self::sanitizer()->sanitize($html));
+        return trim(self::markOutsideLinks(self::sanitizer()->sanitize($html)));
+    }
+
+    /**
+     * Only a link to another website gets rel="noopener noreferrer": it must not reach this page through window.opener. A
+     * link inside the site is a plain link, so the referrer of the visitor's own path stays (spec 096, G2).
+     */
+    private static function markOutsideLinks(string $html): string
+    {
+        // Without a booted application (a unit test) no address is the site's own.
+        $siteHost = app()->bound('config') ? parse_url(config()->string('app.url'), PHP_URL_HOST) : null;
+
+        return (string) preg_replace_callback(
+            '~<a href="([^"]*)"~i',
+            static function (array $match) use ($siteHost): string {
+                $parts = parse_url(html_entity_decode($match[1], ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+                $outside = is_array($parts)
+                    && (strcasecmp($parts['scheme'] ?? '', 'http') === 0 || strcasecmp($parts['scheme'] ?? '', 'https') === 0)
+                    && isset($parts['host'])
+                    && strcasecmp($parts['host'], (string) $siteHost) !== 0;
+
+                return $outside ? $match[0].' rel="noopener noreferrer"' : $match[0];
+            },
+            $html,
+        );
     }
 
     /**
@@ -164,7 +188,6 @@ final class RichText
             ->allowAttribute('scope', ['th', 'td'])
             ->allowLinkSchemes(self::LINK_SCHEMES)
             ->allowRelativeLinks()
-            ->forceAttribute('a', 'rel', 'noopener noreferrer')
             ->withMaxInputLength(1_000_000);
 
         return self::$sanitizer = new HtmlSanitizer($config);

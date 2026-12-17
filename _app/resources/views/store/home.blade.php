@@ -25,7 +25,7 @@
                     $finder === null ? null : ['type' => \App\Services\Content\HomeFabricFinder::TYPE] + $finder,
                     \App\Services\Content\DefaultHomeLayout::steps($locale),
                     \App\Services\Content\DefaultHomeLayout::features($locale),
-                    $storeSummary ? ['type' => 'store_reviews', 'reviews' => $storeReviews] : null,
+                    $reviews,
                     $categories === [] ? null : \App\Services\Content\DefaultHomeLayout::callToAction($locale, $categories[0]['url']),
                 ]));
             @endphp
@@ -33,6 +33,8 @@
                 @include('store.home-blocks.'.$block['type'], ['block' => $block, 'number' => sprintf('%02d', $index + 1)])
             @endforeach
         @endif
+
+        @include('store.partials.page-faq', ['count' => count($faq), 'askedOn' => '/'.ltrim((string) parse_url($canonical, PHP_URL_PATH), '/'), 'target' => \App\ValueObjects\SeoTarget::route(\App\ValueObjects\SeoTarget::ROUTE_HOME)->key()])
     </div>
     </div>
 

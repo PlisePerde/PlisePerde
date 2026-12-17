@@ -17,7 +17,7 @@
             </span>
             <span class="type-caption wrap-anywhere">{{ trans_choice('store.footer_google', $count, ['count' => $count]) }} · <span class="whitespace-nowrap">{{ __('store.footer_google_cta') }}</span></span>
         </span>
-        <x-store.icon name="arrow-top-right-on-square" size="sm" class="shrink-0" />
+        <x-store.icon name="arrow-top-right-on-square" size="sm" />
         <span class="sr-only">({{ __('external_link.opens_outside') }})</span>
     </x-store.link>
 @endif

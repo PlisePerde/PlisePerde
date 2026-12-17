@@ -1,0 +1,547 @@
+{
+  "groups": [
+    {
+      "name": {
+        "tr": "Plise Perde",
+        "en": "Pleated Blinds",
+        "de": "Plissees",
+        "fr": "Stores plissés",
+        "nl": "Plisségordijnen"
+      },
+      "pictures": [
+        {
+          "file": "plise-perde/plise-perde-1.webp",
+          "alt": {
+            "tr": "Teşhir alanında gri plise perde ve yanında kırmızı kumaş örneği",
+            "en": "Grey pleated blind in a showroom, with a red fabric sample beside it",
+            "de": "Graues Plissee im Ausstellungsraum, daneben ein rotes Stoffmuster",
+            "fr": "Store plissé gris en salle d’exposition, à côté d’un échantillon de tissu rouge",
+            "nl": "Grijs plisségordijn in een showroom, met een rood stofstaal ernaast"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-2.webp",
+          "alt": {
+            "tr": "Üstte koyu gri, altta beyaz kumaşlı plise perde",
+            "en": "Pleated blind with dark grey fabric above and white fabric below",
+            "de": "Plissee mit dunkelgrauem Stoff oben und weißem Stoff unten",
+            "fr": "Store plissé avec un tissu gris foncé en haut et blanc en bas",
+            "nl": "Plisségordijn met donkergrijze stof boven en witte stof onder"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-3.webp",
+          "alt": {
+            "tr": "Cam tavanlı ofiste tavanda ve pencerelerde açık gri plise perde",
+            "en": "Light grey pleated blinds on the glass roof and windows of an office",
+            "de": "Hellgraue Plissees an Glasdach und Fenstern eines Büros",
+            "fr": "Stores plissés gris clair sous la verrière et aux fenêtres d’un bureau",
+            "nl": "Lichtgrijze plisségordijnen onder het glazen dak en aan de ramen van een kantoor"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-4.webp",
+          "alt": {
+            "tr": "Ahşap pencere önü oturma köşesinde bej plise perde",
+            "en": "Beige pleated blind above a wooden window seat",
+            "de": "Beiges Plissee über einer Fensterbank aus Holz",
+            "fr": "Store plissé beige au-dessus d’une banquette de fenêtre en bois",
+            "nl": "Beige plisségordijn boven een houten vensterbank om op te zitten"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-5.webp",
+          "alt": {
+            "tr": "Koyu yeşil plise perdenin üst profili ve tutamağı, yakın plan",
+            "en": "Close-up of the top rail and handle of a dark green pleated blind",
+            "de": "Nahaufnahme von Oberschiene und Griff eines dunkelgrünen Plissees",
+            "fr": "Gros plan sur le profil haut et la poignée d’un store plissé vert foncé",
+            "nl": "Close-up van het bovenprofiel en de greep van een donkergroen plisségordijn"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-6.webp",
+          "alt": {
+            "tr": "Koyu yeşil plise perdeyi tutamağından elle ayarlama",
+            "en": "Adjusting a dark green pleated blind by its handle",
+            "de": "Ein dunkelgrünes Plissee wird am Griff verstellt",
+            "fr": "Réglage d’un store plissé vert foncé par sa poignée",
+            "nl": "Een donkergroen plisségordijn wordt aan de greep versteld"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-7.webp",
+          "alt": {
+            "tr": "Açık bej kumaşlı plise perde ve alt profili, yakın plan",
+            "en": "Close-up of a light beige pleated blind and its bottom rail",
+            "de": "Nahaufnahme eines hellbeigen Plissees mit Unterschiene",
+            "fr": "Gros plan sur un store plissé beige clair et son profil bas",
+            "nl": "Close-up van een lichtbeige plisségordijn en het onderprofiel"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-8.webp",
+          "alt": {
+            "tr": "Pencere kenarında ince kare desenli beyaz plise kumaş",
+            "en": "White pleated fabric with a fine grid pattern at the edge of a window",
+            "de": "Weißer Plisseestoff mit feinem Gittermuster am Fensterrand",
+            "fr": "Tissu plissé blanc à fin motif quadrillé au bord d’une fenêtre",
+            "nl": "Witte plisséstof met een fijn ruitpatroon aan de rand van een raam"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-9.webp",
+          "alt": {
+            "tr": "Pencere kanadında, kolun yanında kırışık dokulu beyaz plise perde",
+            "en": "Crinkled white pleated blind on a window sash, next to the handle",
+            "de": "Weißes Plissee in Knitteroptik am Fensterflügel, neben dem Griff",
+            "fr": "Store plissé blanc à effet froissé sur un ouvrant, à côté de la poignée",
+            "nl": "Wit plisségordijn met kreukeleffect op een raamvleugel, naast de kruk"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-10.webp",
+          "alt": {
+            "tr": "Karavan penceresinde gri plise perde",
+            "en": "Grey pleated blind on a caravan window",
+            "de": "Graues Plissee an einem Wohnwagenfenster",
+            "fr": "Store plissé gris sur une fenêtre de caravane",
+            "nl": "Grijs plisségordijn voor een caravanraam"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-11.webp",
+          "alt": {
+            "tr": "Yarı açık gri plise perde ve pencere önünde yeşil yaprak",
+            "en": "Half-open grey pleated blind with a green leaf in front of the window",
+            "de": "Halb geöffnetes graues Plissee, davor ein grünes Blatt",
+            "fr": "Store plissé gris à demi ouvert, avec une feuille verte devant la fenêtre",
+            "nl": "Half geopend grijs plisségordijn met een groen blad voor het raam"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-12.webp",
+          "alt": {
+            "tr": "Petrol yeşili plise perde, ip delikleri ve alt profili yakın plan",
+            "en": "Close-up of a teal pleated blind, its cord holes and bottom rail",
+            "de": "Nahaufnahme eines petrolfarbenen Plissees mit Schnurlöchern und Unterschiene",
+            "fr": "Gros plan sur un store plissé bleu pétrole, ses trous de cordon et son profil bas",
+            "nl": "Close-up van een petrolkleurig plisségordijn met koordgaten en onderprofiel"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-13.webp",
+          "alt": {
+            "tr": "Panel kapının yanında açık gri plise perde, yakın plan",
+            "en": "Close-up of a light grey pleated blind next to a panelled door",
+            "de": "Nahaufnahme eines hellgrauen Plissees neben einer Kassettentür",
+            "fr": "Gros plan sur un store plissé gris clair à côté d’une porte à panneaux",
+            "nl": "Close-up van een lichtgrijs plisségordijn naast een paneeldeur"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-14.webp",
+          "alt": {
+            "tr": "Pencere kanadında ışık geçiren antrasit plise perde",
+            "en": "Light-filtering anthracite pleated blind on a window sash",
+            "de": "Lichtdurchlässiges anthrazitfarbenes Plissee am Fensterflügel",
+            "fr": "Store plissé anthracite filtrant la lumière sur un ouvrant",
+            "nl": "Lichtdoorlatend antraciet plisségordijn op een raamvleugel"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-15.webp",
+          "alt": {
+            "tr": "Koyu yeşil plise perdeyi tutamağından indirip dışarı bakan kadın",
+            "en": "Woman lowering a dark green pleated blind by its handle to look outside",
+            "de": "Frau zieht ein dunkelgrünes Plissee am Griff herunter und schaut hinaus",
+            "fr": "Femme abaissant un store plissé vert foncé par sa poignée pour regarder dehors",
+            "nl": "Vrouw trekt een donkergroen plisségordijn aan de greep omlaag en kijkt naar buiten"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-16.webp",
+          "alt": {
+            "tr": "Mavi plise perdenin üst profilindeki tutamak, elle tutarken",
+            "en": "Hand holding the handle on the top rail of a blue pleated blind",
+            "de": "Hand am Griff der Oberschiene eines blauen Plissees",
+            "fr": "Main tenant la poignée du profil haut d’un store plissé bleu",
+            "nl": "Hand aan de greep van het bovenprofiel van een blauw plisségordijn"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-17.webp",
+          "alt": {
+            "tr": "Cam bölme önünde yan yana beyaz ve antrasit plise perde",
+            "en": "White and anthracite pleated blinds side by side in front of a glass partition",
+            "de": "Weißes und anthrazitfarbenes Plissee nebeneinander vor einer Glaswand",
+            "fr": "Stores plissés blanc et anthracite côte à côte devant une cloison vitrée",
+            "nl": "Wit en antraciet plisségordijn naast elkaar voor een glazen wand"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-18.webp",
+          "alt": {
+            "tr": "Siyah doğramalı pencerede üstte siyah, altta beyaz plise perde",
+            "en": "Black pleated fabric above and white below on a black-framed window",
+            "de": "Oben schwarzer, unten weißer Plisseestoff an einem schwarzen Fensterrahmen",
+            "fr": "Tissu plissé noir en haut et blanc en bas sur une fenêtre à cadre noir",
+            "nl": "Zwarte plisséstof boven en witte onder op een raam met zwart kozijn"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-19.webp",
+          "alt": {
+            "tr": "Cam balkon kanadında açık gri plise perde, dışarıda apartman cephesi",
+            "en": "Light grey pleated blind on a glass balcony panel, an apartment front outside",
+            "de": "Hellgraues Plissee an einem Glasbalkonflügel, draußen eine Hausfassade",
+            "fr": "Store plissé gris clair sur un panneau de balcon vitré, une façade d’immeuble au-dehors",
+            "nl": "Lichtgrijs plisségordijn op een glazen balkonpaneel, buiten een gevel"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-20.webp",
+          "alt": {
+            "tr": "Delik desenli beyaz plise kumaş, ışığa karşı yakın plan",
+            "en": "Close-up of white pleated fabric with a perforated pattern against the light",
+            "de": "Nahaufnahme von weißem Plisseestoff mit Lochmuster im Gegenlicht",
+            "fr": "Gros plan sur un tissu plissé blanc à motif perforé, à contre-jour",
+            "nl": "Close-up van witte plisséstof met een gaatjespatroon in tegenlicht"
+          }
+        },
+        {
+          "file": "plise-perde/plise-perde-21.webp",
+          "alt": {
+            "tr": "Stüdyoda plise perdeli pencerenin fotoğraf çekimi",
+            "en": "Photo shoot of a window with a pleated blind in a studio",
+            "de": "Fotoaufnahme eines Fensters mit Plissee im Studio",
+            "fr": "Prise de vue d’une fenêtre équipée d’un store plissé en studio",
+            "nl": "Fotoshoot van een raam met plisségordijn in een studio"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "tr": "Honeycomb Plise Perde",
+        "en": "Honeycomb Pleated Blinds",
+        "de": "Wabenplissees",
+        "fr": "Stores plissés nid d’abeille",
+        "nl": "Honingraat plisségordijnen"
+      },
+      "pictures": [
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-1.webp",
+          "alt": {
+            "tr": "Bahçeye bakan pencerede açık gri honeycomb plise perde",
+            "en": "Light grey honeycomb pleated blind on a window facing the garden",
+            "de": "Hellgraues Wabenplissee an einem Fenster zum Garten",
+            "fr": "Store plissé nid d’abeille gris clair sur une fenêtre côté jardin",
+            "nl": "Lichtgrijs honingraat plisségordijn voor een raam op de tuin"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-2.webp",
+          "alt": {
+            "tr": "Beyaz honeycomb plise perdenin petek kesiti ve alt profili",
+            "en": "Cell edge and bottom rail of a white honeycomb pleated blind",
+            "de": "Wabenkante und Unterschiene eines weißen Wabenplissees",
+            "fr": "Bord alvéolé et profil bas d’un store plissé nid d’abeille blanc",
+            "nl": "Celrand en onderprofiel van een wit honingraat plisségordijn"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-3.webp",
+          "alt": {
+            "tr": "Mutfak pencerelerinde kum rengi honeycomb plise perde",
+            "en": "Sand-coloured honeycomb pleated blinds on kitchen windows",
+            "de": "Sandfarbene Wabenplissees an Küchenfenstern",
+            "fr": "Stores plissés nid d’abeille couleur sable aux fenêtres d’une cuisine",
+            "nl": "Zandkleurige honingraat plisségordijnen voor keukenramen"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-4.webp",
+          "alt": {
+            "tr": "Bej honeycomb kumaşın petek kesiti, yakın plan",
+            "en": "Close-up of the cells of a beige honeycomb fabric",
+            "de": "Nahaufnahme der Waben eines beigen Wabenstoffs",
+            "fr": "Gros plan sur les alvéoles d’un tissu nid d’abeille beige",
+            "nl": "Close-up van de cellen van een beige honingraatstof"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-5.webp",
+          "alt": {
+            "tr": "Dallı bir süs bitkisinin arkasında su yeşili honeycomb plise perde",
+            "en": "Aqua honeycomb pleated blind behind a decorative branch",
+            "de": "Aquafarbenes Wabenplissee hinter einem Zierzweig",
+            "fr": "Store plissé nid d’abeille vert d’eau derrière une branche décorative",
+            "nl": "Aquakleurig honingraat plisségordijn achter een sierlijke tak"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-6.webp",
+          "alt": {
+            "tr": "Yan yana pencerelerde doğal dokulu bej honeycomb plise perde",
+            "en": "Beige honeycomb pleated blinds with a natural texture on adjoining windows",
+            "de": "Beige Wabenplissees mit Naturstruktur an nebeneinanderliegenden Fenstern",
+            "fr": "Stores plissés nid d’abeille beiges à texture naturelle sur des fenêtres voisines",
+            "nl": "Beige honingraat plisségordijnen met natuurlijke structuur voor naast elkaar gelegen ramen"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-7.webp",
+          "alt": {
+            "tr": "Geniş bir kapı boyunca üç parça beyaz honeycomb plise perde",
+            "en": "Three white honeycomb pleated blinds across a wide door",
+            "de": "Drei weiße Wabenplissees über eine breite Tür",
+            "fr": "Trois stores plissés nid d’abeille blancs sur une large porte",
+            "nl": "Drie witte honingraat plisségordijnen over een brede deur"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-8.webp",
+          "alt": {
+            "tr": "Açık gri honeycomb plise perde ve ipi, petek yan kesiti",
+            "en": "Light grey honeycomb pleated blind with its cord and cell edge",
+            "de": "Hellgraues Wabenplissee mit Schnur und Wabenkante",
+            "fr": "Store plissé nid d’abeille gris clair, son cordon et son bord alvéolé",
+            "nl": "Lichtgrijs honingraat plisségordijn met koord en celrand"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-9.webp",
+          "alt": {
+            "tr": "Manzaralı pencerede beyaz honeycomb plise perdenin alt kesiti",
+            "en": "Bottom edge of a white honeycomb pleated blind on a window with a view",
+            "de": "Unterkante eines weißen Wabenplissees an einem Fenster mit Ausblick",
+            "fr": "Bas d’un store plissé nid d’abeille blanc sur une fenêtre avec vue",
+            "nl": "Onderkant van een wit honingraat plisségordijn voor een raam met uitzicht"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-10.webp",
+          "alt": {
+            "tr": "Eğik duvardaki pencerede beyaz honeycomb plise perde",
+            "en": "White honeycomb pleated blind on a window in a sloping wall",
+            "de": "Weißes Wabenplissee an einem Fenster in einer Dachschräge",
+            "fr": "Store plissé nid d’abeille blanc sur une fenêtre de mur incliné",
+            "nl": "Wit honingraat plisségordijn voor een raam in een schuine wand"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-11.webp",
+          "alt": {
+            "tr": "Taş pencere önünde beyaz honeycomb plise perdenin alt profili",
+            "en": "Bottom rail of a white honeycomb pleated blind above a stone sill",
+            "de": "Unterschiene eines weißen Wabenplissees über einer Steinfensterbank",
+            "fr": "Profil bas d’un store plissé nid d’abeille blanc au-dessus d’un rebord en pierre",
+            "nl": "Onderprofiel van een wit honingraat plisségordijn boven een stenen vensterbank"
+          }
+        },
+        {
+          "file": "honeycomb-plise-perde/honeycomb-plise-perde-12.webp",
+          "alt": {
+            "tr": "Antrasit alt profilli bej honeycomb plise perde, petek kesiti",
+            "en": "Beige honeycomb pleated blind with an anthracite bottom rail, cell edge",
+            "de": "Beiges Wabenplissee mit anthrazitfarbener Unterschiene, Wabenkante",
+            "fr": "Store plissé nid d’abeille beige à profil bas anthracite, bord alvéolé",
+            "nl": "Beige honingraat plisségordijn met antraciet onderprofiel, celrand"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "tr": "Düet Perde",
+        "en": "Duette Pleated Blinds",
+        "de": "Duo-Plissees",
+        "fr": "Stores plissés duo",
+        "nl": "Duo plisségordijnen"
+      },
+      "pictures": [
+        {
+          "file": "duet-perde/duet-perde-1.webp",
+          "alt": {
+            "tr": "Siyah doğramalı pencere kanadında beyaz düet perde",
+            "en": "White Duette pleated blind on a black-framed window sash",
+            "de": "Weißes Duo-Plissee an einem schwarz gerahmten Fensterflügel",
+            "fr": "Store plissé duo blanc sur un ouvrant à cadre noir",
+            "nl": "Wit duo plisségordijn op een raamvleugel met zwart kozijn"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-2.webp",
+          "alt": {
+            "tr": "Üst profilleri görünen beyaz düet perdeler",
+            "en": "White Duette pleated blinds with their top rails in view",
+            "de": "Weiße Duo-Plissees mit sichtbaren Oberschienen",
+            "fr": "Stores plissés duo blancs, profils hauts visibles",
+            "nl": "Witte duo plisségordijnen met zichtbare bovenprofielen"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-3.webp",
+          "alt": {
+            "tr": "Pencere kolunun yanında açık gri düet perde",
+            "en": "Light grey Duette pleated blind next to a window handle",
+            "de": "Hellgraues Duo-Plissee neben einem Fenstergriff",
+            "fr": "Store plissé duo gris clair à côté d’une poignée de fenêtre",
+            "nl": "Lichtgrijs duo plisségordijn naast een raamkruk"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-4.webp",
+          "alt": {
+            "tr": "Gül kurusu düet perde, alt profil ve petek kenarı",
+            "en": "Dusty rose Duette pleated blind, bottom rail and cell edge",
+            "de": "Altrosa Duo-Plissee mit Unterschiene und Wabenkante",
+            "fr": "Store plissé duo vieux rose, profil bas et bord alvéolé",
+            "nl": "Oudroze duo plisségordijn met onderprofiel en celrand"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-5.webp",
+          "alt": {
+            "tr": "Taş zeminli yemek alanında geniş pencerelerde bej düet perde",
+            "en": "Beige Duette pleated blinds on tall windows in a dining area with a stone floor",
+            "de": "Beige Duo-Plissees an hohen Fenstern eines Essbereichs mit Steinboden",
+            "fr": "Stores plissés duo beiges aux grandes fenêtres d’un coin repas au sol en pierre",
+            "nl": "Beige duo plisségordijnen voor hoge ramen in een eethoek met stenen vloer"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-6.webp",
+          "alt": {
+            "tr": "Banyo penceresinde yarıya inmiş bej düet perde",
+            "en": "Half-lowered beige Duette pleated blind on a bathroom window",
+            "de": "Halb herabgelassenes beiges Duo-Plissee an einem Badfenster",
+            "fr": "Store plissé duo beige à mi-hauteur sur une fenêtre de salle de bains",
+            "nl": "Half neergelaten beige duo plisségordijn voor een badkamerraam"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-7.webp",
+          "alt": {
+            "tr": "Üstte antrasit, altta beyaz kumaşlı düet perde",
+            "en": "Duette pleated blind with anthracite fabric above and white below",
+            "de": "Duo-Plissee mit anthrazitfarbenem Stoff oben und weißem unten",
+            "fr": "Store plissé duo avec un tissu anthracite en haut et blanc en bas",
+            "nl": "Duo plisségordijn met antraciet stof boven en wit onder"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-8.webp",
+          "alt": {
+            "tr": "Şehre bakan pencerede siyah iç katlı gri düet perde",
+            "en": "Grey Duette pleated blind with a black inner layer on a window facing the city",
+            "de": "Graues Duo-Plissee mit schwarzer Innenlage an einem Fenster zur Stadt",
+            "fr": "Store plissé duo gris à couche intérieure noire sur une fenêtre côté ville",
+            "nl": "Grijs duo plisségordijn met zwarte binnenlaag voor een raam op de stad"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-9.webp",
+          "alt": {
+            "tr": "Merdivenli salonda sürme cam kapılarda açık gri düet perde",
+            "en": "Light grey Duette pleated blinds on sliding glass doors in a living room with stairs",
+            "de": "Hellgraue Duo-Plissees an Glasschiebetüren in einem Wohnraum mit Treppe",
+            "fr": "Stores plissés duo gris clair sur des baies coulissantes dans un séjour avec escalier",
+            "nl": "Lichtgrijze duo plisségordijnen voor glazen schuifdeuren in een woonkamer met trap"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-10.webp",
+          "alt": {
+            "tr": "Pencere köşesinde koyu mavi düet perde, petek kesiti",
+            "en": "Dark blue Duette pleated blind in a window corner, cell edge",
+            "de": "Dunkelblaues Duo-Plissee in einer Fensterecke, Wabenkante",
+            "fr": "Store plissé duo bleu foncé dans un angle de fenêtre, bord alvéolé",
+            "nl": "Donkerblauw duo plisségordijn in een raamhoek, celrand"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-11.webp",
+          "alt": {
+            "tr": "Beyaz düet perdenin üst profili ve petek kenarı",
+            "en": "Top rail and cell edge of a white Duette pleated blind",
+            "de": "Oberschiene und Wabenkante eines weißen Duo-Plissees",
+            "fr": "Profil haut et bord alvéolé d’un store plissé duo blanc",
+            "nl": "Bovenprofiel en celrand van een wit duo plisségordijn"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-12.webp",
+          "alt": {
+            "tr": "Gri düet perdenin petek kesiti, arkada şehir",
+            "en": "Cell edge of a grey Duette pleated blind, the city behind",
+            "de": "Wabenkante eines grauen Duo-Plissees, dahinter die Stadt",
+            "fr": "Bord alvéolé d’un store plissé duo gris, la ville en arrière-plan",
+            "nl": "Celrand van een grijs duo plisségordijn, met de stad op de achtergrond"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-13.webp",
+          "alt": {
+            "tr": "Kafesli pencerelerde krem rengi düet perde",
+            "en": "Cream Duette pleated blind on mullioned windows",
+            "de": "Cremefarbenes Duo-Plissee an Sprossenfenstern",
+            "fr": "Store plissé duo crème sur des fenêtres à petits bois",
+            "nl": "Crèmekleurig duo plisségordijn voor ramen met roeden"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-14.webp",
+          "alt": {
+            "tr": "Duvara takılı beyaz düet perdenin üst kasası, yakın plan",
+            "en": "Close-up of the headrail of a wall-mounted white Duette pleated blind",
+            "de": "Nahaufnahme der Kopfschiene eines weißen Duo-Plissees an der Wand",
+            "fr": "Gros plan sur le coffre d’un store plissé duo blanc fixé au mur",
+            "nl": "Close-up van de bovenkast van een wit duo plisségordijn aan de muur"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-15.webp",
+          "alt": {
+            "tr": "Bahçeye bakan geniş pencerede kum rengi düet perde ve kanepede oturan kadın",
+            "en": "Sand-coloured Duette pleated blind on a wide garden window, a woman on the sofa",
+            "de": "Sandfarbenes Duo-Plissee an einem breiten Gartenfenster, eine Frau auf dem Sofa",
+            "fr": "Store plissé duo couleur sable sur une large baie côté jardin, une femme sur le canapé",
+            "nl": "Zandkleurig duo plisségordijn voor een breed tuinraam, een vrouw op de bank"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-16.webp",
+          "alt": {
+            "tr": "Bahçe manzaralı ofis pencerelerinde beyaz düet perde",
+            "en": "White Duette pleated blinds on office windows overlooking a garden",
+            "de": "Weiße Duo-Plissees an Bürofenstern mit Blick ins Grüne",
+            "fr": "Stores plissés duo blancs aux fenêtres d’un bureau donnant sur un jardin",
+            "nl": "Witte duo plisségordijnen voor kantoorramen met uitzicht op een tuin"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-17.webp",
+          "alt": {
+            "tr": "Açık mavi düet perdenin petek kesiti, yakın plan",
+            "en": "Close-up of the cell edge of a light blue Duette pleated blind",
+            "de": "Nahaufnahme der Wabenkante eines hellblauen Duo-Plissees",
+            "fr": "Gros plan sur le bord alvéolé d’un store plissé duo bleu clair",
+            "nl": "Close-up van de celrand van een lichtblauw duo plisségordijn"
+          }
+        },
+        {
+          "file": "duet-perde/duet-perde-18.webp",
+          "alt": {
+            "tr": "Işığa karşı keten dokulu bej düet perde",
+            "en": "Beige Duette pleated blind with a linen texture against the light",
+            "de": "Beiges Duo-Plissee in Leinenoptik im Gegenlicht",
+            "fr": "Store plissé duo beige à texture lin, à contre-jour",
+            "nl": "Beige duo plisségordijn met linnenstructuur in tegenlicht"
+          }
+        }
+      ]
+    }
+  ]
+}

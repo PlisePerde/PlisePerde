@@ -17,7 +17,7 @@ final class HomeBlocks
 
     public const int MAX_BYTES = 524288;
 
-    public const array TYPES = [HomeSliderBlock::TYPE, 'campaign', 'categories', 'products', 'blog', 'instagram', 'text', 'image_text', 'faq', 'contact', 'steps', 'features', 'ticker', 'store_reviews', 'customer_photos', 'tiles', 'cta', HomeFabricFinder::TYPE];
+    public const array TYPES = [HomeSliderBlock::TYPE, 'campaign', 'categories', 'products', 'blog', 'instagram', 'text', 'image_text', 'faq', 'contact', 'steps', 'features', 'ticker', 'store_reviews', 'customer_photos', 'tiles', 'cta', HomeFabricFinder::TYPE, 'gallery', 'article'];
 
     public const string SOURCE_NEWEST = 'newest';
 
@@ -80,6 +80,8 @@ final class HomeBlocks
                 'ticker' => HomeSectionBlocks::ticker($data),
                 'store_reviews' => HomeSectionBlocks::storeReviews($data),
                 'customer_photos' => HomeSectionBlocks::customerPhotos($data),
+                'gallery' => HomeSectionBlocks::gallery($data),
+                'article' => HomeSectionBlocks::article($data),
                 'cta' => HomeSectionBlocks::callToAction($data),
                 'tiles' => HomeSectionBlocks::tiles($data),
                 // One finder is enough; a second would offer the same choice twice.
