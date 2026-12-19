@@ -41,13 +41,21 @@ final readonly class SeoTarget
         }
 
         return match (true) {
-            $model instanceof Product => new self('product_id', $key, 'product'),
+            $model instanceof Product => self::product($key),
             $model instanceof Category => new self('category_id', $key, 'category'),
             $model instanceof Page => new self('page_id', $key, 'page'),
             $model instanceof Post => new self('post_id', $key, 'blog-post'),
             $model instanceof LegalDocument => self::legal($model->code_key),
             default => throw new InvalidArgumentException('No SEO fields for '.$model::class),
         };
+    }
+
+    /**
+     * The target of a product known only by its id, for lists that read many rows at once.
+     */
+    public static function product(int $productId): self
+    {
+        return new self('product_id', $productId, 'product');
     }
 
     /**

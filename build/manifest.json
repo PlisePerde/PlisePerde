@@ -4,7 +4,7 @@
     "name": "keyboard"
   },
   "resources/css/app.css": {
-    "file": "assets/app-DNTrrr-p.css",
+    "file": "assets/app-CtXLHNwP.css",
     "name": "app",
     "names": [
       "app.css"
@@ -37,7 +37,7 @@
     "isEntry": true
   },
   "resources/css/filament/customer/theme.css": {
-    "file": "assets/theme-9tqFCX7h.css",
+    "file": "assets/theme-mXM0gvmE.css",
     "name": "theme",
     "names": [
       "theme.css"
@@ -122,7 +122,7 @@
     "src": "resources/images/social/youtube.svg"
   },
   "resources/js/app.js": {
-    "file": "assets/app-BpYYBZil.js",
+    "file": "assets/app-CBtmHg0W.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true,

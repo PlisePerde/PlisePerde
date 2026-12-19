@@ -1,20 +1,21 @@
-<div @if ($phone) data-shell-cart-count="{{ $this->count }}" x-on:open-mini-cart.window="$wire.show()" @endif data-toast-surface="cart" x-data x-on:cart-line-added.window="if (window.matchMedia(@js($phone ? '(max-width: 1023px)' : '(min-width: 1024px)')).matches) { $wire.showAdded($event.detail?.line ?? null, $event.detail?.quantity ?? 1) }">
+@php
+    $cartMarkup = app(\App\Services\Cart\CartCountMarkup::class);
+@endphp
+<div @if ($phone) data-shell-cart-count="{{ $cartMarkup->number($this->count) }}" x-on:open-mini-cart.window="$wire.show()" @endif data-toast-surface="cart" x-data x-on:cart-line-added.window="if (window.matchMedia(@js($phone ? '(max-width: 1023px)' : '(min-width: 1024px)')).matches) { $wire.showAdded($event.detail?.line ?? null, $event.detail?.quantity ?? 1) }">
     {{-- Said once for screen readers when a product went into the cart (accessibility.md live regions). --}}
     <p class="sr-only" role="status" aria-live="polite">@if ($justAdded){{ __('store.cart.added') }}@endif</p>
     {{-- Read once for the panel and the preview; a page that opened neither holds no line of the cart. --}}
     @php $lines = $open || $previewing ? $this->lines() : []; @endphp
     @unless ($phone)
         @php
-            $cartLabel = trans_choice('store.cart_with_count', $this->count, ['count' => $this->count]);
+            $cartLabel = $cartMarkup->headerName($this->count);
             $previewLimit = config()->integer('store.header_preview.limit');
         @endphp
         <x-store.header-flyout name="cart" :label="__('store_header.cart.label')">
             <x-slot:trigger>
                 {{-- A press opens the whole cart panel; resting on the icon or focusing it shows the short preview. --}}
                 <x-store.icon-button icon="shopping-bag" :label="$cartLabel" class="relative" wire:click="show" data-flyout-trigger aria-controls="header-flyout-cart" aria-expanded="false" x-bind:aria-expanded="shown">
-                    @if ($this->count > 0)
-                        <span aria-hidden="true" class="type-data absolute top-1 inset-e-0 bg-action-primary px-1 text-action-primary-fg">{{ $this->count }}</span>
-                    @endif
+                    <span aria-hidden="true" {{ $cartMarkup->hidden($this->count) }} class="type-data absolute top-1 inset-e-0 bg-action-primary px-1 text-action-primary-fg">{{ $cartMarkup->number($this->count) }}</span>
                 </x-store.icon-button>
             </x-slot:trigger>
             <div x-data x-on:header-flyout-shown.window="if ($event.detail === 'cart' && ! $wire.previewing) $wire.preview()" data-cart-preview>

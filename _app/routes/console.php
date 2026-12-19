@@ -61,8 +61,8 @@ Schedule::command('ops:reconcile', [PurchaseReceiptsCheck::KEY, ShipmentQuantiti
 Schedule::command('ops:reconcile', [OpenReservationsCheck::KEY])->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
 // Related-link suggestions follow the content (ADR-0789); only pages whose text or pool of targets changed are recomputed, before the warm-up renders them.
 Schedule::command('related-links:refresh')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.long'))->when(config()->boolean('internal_links.enabled'));
-// Content changes and releases empty the page cache; asking every sitemap page once an hour keeps the first visitor of any page and language off a cold render.
-Schedule::command('pages:warm', ['--concurrency' => config('page_cache.warm_concurrency')])->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.long'))->runInBackground();
+// Content, price and stock changes and releases empty the page cache. Asking every sitemap page again minutes later keeps visitors off a cold render; without a change it runs once an hour.
+Schedule::command('pages:warm', ['--when-due', '--concurrency' => config('page_cache.warm_concurrency')])->everyFiveMinutes()->withoutOverlapping(config()->integer('ops.overlap_minutes.long'))->runInBackground();
 Schedule::command('carts:expire')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('shipping:poll-tracking')->everyMinute()->when(static fn (): bool => app(TrackingSchedule::class)->isDue())->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'))->runInBackground();
 Schedule::command('outbox:relay')->everyMinute()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));

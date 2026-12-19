@@ -75,10 +75,12 @@ final class ColourSeriesFamilies
             return null;
         }
 
-        $ids = $series->products->modelKeys();
+        $ids = array_values(array_map(static fn (Product $product): int => $product->id, $series->products->all()));
         $slugs = Slug::query()->whereIn('product_id', $ids)->where('locale', $locale)->pluck('slug', 'product_id');
         $variants = DB::table('product_variants')->whereIn('product_id', $ids)->where('status', VariantStatus::Active->value)->groupBy('product_id')->selectRaw('product_id, count(*) as total')->pluck('total', 'product_id');
         $members = [];
+        $this->colours->primeMany($ids);
+        $this->indexing->primeProducts($ids);
 
         foreach ($series->products->sortBy([['catalog_sort_key', 'asc'], ['id', 'asc']]) as $product) {
             $slug = $slugs[$product->id] ?? null;

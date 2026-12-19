@@ -19,9 +19,40 @@ final readonly class CurrentCart
     /** Session key that carries to the cart page how many lines a sign-in merge cut to the line limit (SPT-13). */
     public const string MERGE_CAPPED_SESSION_KEY = 'cart.merge_capped_lines';
 
+    /** The request attribute that says the page shows something of the cart besides its count, so it is no page for another visitor. */
+    public const string READ_ATTRIBUTE = 'cart_read';
+
     public function __construct(private CartService $carts, private CartMerger $merger, private Request $request) {}
 
     public function find(): ?Cart
+    {
+        $this->request->attributes->set(self::READ_ATTRIBUTE, true);
+
+        return $this->lookUp();
+    }
+
+    /**
+     * Whether the request names a guest cart; nothing is read.
+     */
+    public function isNamed(): bool
+    {
+        return $this->token() !== null;
+    }
+
+    /**
+     * The service district chosen for this cart (HZM-05), null without one. The page cache asks the same before it serves a copy, so a
+     * product page that starts with the district does not count as a page that shows the cart.
+     *
+     * @return array{int, int|null}|null province id and district id
+     */
+    public function serviceArea(): ?array
+    {
+        $cart = $this->lookUp();
+
+        return $cart?->service_province_id === null ? null : [$cart->service_province_id, $cart->service_district_id];
+    }
+
+    private function lookUp(): ?Cart
     {
         $user = Auth::user();
         $token = $this->token();
@@ -75,7 +106,7 @@ final readonly class CurrentCart
 
     public function count(): int
     {
-        $cart = $this->find();
+        $cart = $this->lookUp();
 
         return $cart instanceof Cart ? (int) $cart->items()->sum('quantity') : 0;
     }

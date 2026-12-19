@@ -31,8 +31,6 @@ return [
         ['name' => '_ga_*', 'provider' => 'Google', 'category' => 'analytics', 'purpose' => 'statistics', 'duration' => ['unit' => 'years', 'count' => 2], 'party' => 'first'],
         ['name' => '_gid', 'provider' => 'Google', 'category' => 'analytics', 'purpose' => 'statistics', 'duration' => ['unit' => 'days', 'count' => 1], 'party' => 'first'],
         ['name' => '_fbp', 'provider' => 'Meta', 'category' => 'marketing', 'purpose' => 'advertising', 'duration' => ['unit' => 'months', 'count' => 3], 'party' => 'first'],
-        ['name' => '__gads', 'provider' => 'Google', 'category' => 'marketing', 'purpose' => 'advertising', 'duration' => ['unit' => 'months', 'count' => 13], 'party' => 'first'],
-        ['name' => '__gpi', 'provider' => 'Google', 'category' => 'marketing', 'purpose' => 'advertising', 'duration' => ['unit' => 'months', 'count' => 13], 'party' => 'first'],
         ['name' => '_fbc', 'provider' => 'Meta', 'category' => 'marketing', 'purpose' => 'advertising', 'duration' => ['unit' => 'months', 'count' => 3], 'party' => 'first'],
     ],
 

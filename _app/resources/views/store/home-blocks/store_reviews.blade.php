@@ -66,54 +66,56 @@
                 </header>
                 <div x-ref="track" x-on:scroll.debounce.100ms="scrolled" x-on:keydown="key" x-bind:aria-live="live" tabindex="0" role="group" aria-roledescription="{{ __('media.carousel_role') }}" aria-label="{{ $column['title'] }}" class="relative flex min-w-0 gap-group overflow-x-auto focus-visible:focus-ring-inset" data-rotator-track>
                     @foreach ($column['reviews'] as $review)
-                        <figure role="group" aria-roledescription="{{ __('media.slide_role') }}" aria-label="{{ __('media.slide_position', ['current' => $loop->iteration, 'total' => $total]) }}" class="m-0 flex min-w-0 flex-col gap-stack" data-home-review="{{ $kind }}">
-                            <p class="flex items-center gap-2">
-                                <x-store.stars :value="$review['rating']" />
-                                <span class="type-label tabular-nums text-text-strong" aria-hidden="true">{{ $review['rating'] }}</span>
-                                <span class="sr-only">{{ __('product_reviews.rating_of', ['rating' => $review['rating']]) }}</span>
-                            </p>
-                            <blockquote class="flex min-w-0 flex-col gap-title-desc" lang="{{ $review['locale'] }}">
-                                @if ($kind === 'products')
-                                    @if ($review['title'] !== null)
-                                        <h3 class="type-page-title line-clamp-2 break-words">{{ $review['title'] }}</h3>
+                        <div role="group" aria-roledescription="{{ __('media.slide_role') }}" aria-label="{{ __('media.slide_position', ['current' => $loop->iteration, 'total' => $total]) }}" class="flex min-w-0 flex-col gap-stack" data-home-review="{{ $kind }}">
+                            <figure class="contents">
+                                <p class="flex items-center gap-2">
+                                    <x-store.stars :value="$review['rating']" />
+                                    <span class="type-label tabular-nums text-text-strong" aria-hidden="true">{{ $review['rating'] }}</span>
+                                    <span class="sr-only">{{ __('product_reviews.rating_of', ['rating' => $review['rating']]) }}</span>
+                                </p>
+                                <blockquote class="flex min-w-0 flex-col gap-title-desc" lang="{{ $review['locale'] }}">
+                                    @if ($kind === 'products')
+                                        @if ($review['title'] !== null)
+                                            <h3 class="type-page-title line-clamp-2 break-words">{{ $review['title'] }}</h3>
+                                        @endif
+                                        @if ($review['body'] !== null)
+                                            <p class="type-prose line-clamp-3 break-words">{{ $review['body'] }}</p>
+                                        @endif
+                                    @elseif ($review['body'] !== null)
+                                        <p class="type-page-title line-clamp-4 break-words">{{ $review['body'] }}</p>
                                     @endif
-                                    @if ($review['body'] !== null)
-                                        <p class="type-prose line-clamp-3 break-words">{{ $review['body'] }}</p>
-                                    @endif
-                                @elseif ($review['body'] !== null)
-                                    <p class="type-page-title line-clamp-4 break-words">{{ $review['body'] }}</p>
-                                @endif
-                            </blockquote>
-                            <figcaption class="flex min-w-0 flex-col gap-stack">
-                                <div class="flex min-w-0 items-center gap-3">
-                                    <x-store.avatar :name="$review['author']" size="md" />
-                                    <span class="flex min-w-0 flex-col gap-0.5">
-                                        <span class="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
-                                            <cite class="type-label break-words not-italic text-text-strong">{{ $review['author'] }}</cite>
-                                            @if ($kind === 'products')
-                                                <x-store.verified-mark />
+                                </blockquote>
+                                <figcaption class="flex min-w-0 flex-col gap-stack">
+                                    <div class="flex min-w-0 items-center gap-3">
+                                        <x-store.avatar :name="$review['author']" size="md" />
+                                        <span class="flex min-w-0 flex-col gap-0.5">
+                                            <span class="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-0.5">
+                                                <cite class="type-label break-words not-italic text-text-strong">{{ $review['author'] }}</cite>
+                                                @if ($kind === 'products')
+                                                    <x-store.verified-mark />
+                                                @endif
+                                            </span>
+                                            <span class="type-caption"><time datetime="{{ $clock->machineDate($review['date']) }}">{{ $clock->displayDate($review['date']) }}</time>@if (in_array($review['source'] ?? null, ['google_maps', 'owner'], true)) · {{ __('store.store_reviews.source_'.$review['source']) }}@endif</span>
+                                            @if ($review['locale'] !== $locale)
+                                                <span class="type-caption">{{ __('product_reviews.written_in', ['language' => \App\Services\Localization\LanguageLabel::of($review['locale'], $locale)]) }}</span>
                                             @endif
                                         </span>
-                                        <span class="type-caption"><time datetime="{{ $clock->machineDate($review['date']) }}">{{ $clock->displayDate($review['date']) }}</time>@if (in_array($review['source'] ?? null, ['google_maps', 'owner'], true)) · {{ __('store.store_reviews.source_'.$review['source']) }}@endif</span>
-                                        @if ($review['locale'] !== $locale)
-                                            <span class="type-caption">{{ __('product_reviews.written_in', ['language' => \App\Services\Localization\LanguageLabel::of($review['locale'], $locale)]) }}</span>
-                                        @endif
-                                    </span>
-                                </div>
-                                @if ($kind === 'products')
-                                    <x-store.link :href="$review['path']" class="tap group/product flex min-w-0 items-center gap-3 border-t border-border-subtle pt-stack" data-home-cta="product-review-product">
-                                        @if ($review['image'] !== null)
-                                            <img src="{{ $review['image']->thumb }}" srcset="{{ $review['image']->srcset }}" sizes="48px" alt="" width="48" height="48" loading="lazy" decoding="async" class="size-12 shrink-0 border border-border-subtle object-cover">
-                                        @endif
-                                        <span class="flex min-w-0 flex-1 flex-col">
-                                            <span class="type-caption">{{ __('store.offers.view') }}</span>
-                                            <span class="type-label break-words text-text-strong">{{ $review['product'] }}</span>
-                                        </span>
-                                        <span class="grid size-8 shrink-0 place-items-center border border-border-strong group-hover/product:bg-surface-inverse group-hover/product:text-text-inverse" aria-hidden="true"><x-store.icon name="arrow-right" size="sm" class="rtl:rotate-180" /></span>
-                                    </x-store.link>
-                                @endif
-                            </figcaption>
-                        </figure>
+                                    </div>
+                                    @if ($kind === 'products')
+                                        <x-store.link :href="$review['path']" class="tap group/product flex min-w-0 items-center gap-3 border-t border-border-subtle pt-stack" data-home-cta="product-review-product">
+                                            @if ($review['image'] !== null)
+                                                <img src="{{ $review['image']->thumb }}" srcset="{{ $review['image']->srcset }}" sizes="48px" alt="" width="48" height="48" loading="lazy" decoding="async" class="size-12 shrink-0 border border-border-subtle object-cover">
+                                            @endif
+                                            <span class="flex min-w-0 flex-1 flex-col">
+                                                <span class="type-caption">{{ __('store.offers.view') }}</span>
+                                                <span class="type-label break-words text-text-strong">{{ $review['product'] }}</span>
+                                            </span>
+                                            <span class="grid size-8 shrink-0 place-items-center border border-border-strong group-hover/product:bg-surface-inverse group-hover/product:text-text-inverse" aria-hidden="true"><x-store.icon name="arrow-right" size="sm" class="rtl:rotate-180" /></span>
+                                        </x-store.link>
+                                    @endif
+                                </figcaption>
+                            </figure>
+                        </div>
                     @endforeach
                 </div>
             </section>

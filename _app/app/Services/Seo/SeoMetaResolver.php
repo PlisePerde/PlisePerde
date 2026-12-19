@@ -228,6 +228,30 @@ final class SeoMetaResolver
         $this->rows = [];
     }
 
+    /**
+     * Reads the rows of a whole list of products with one query, so asking for each of them costs none.
+     *
+     * @param  list<int>  $productIds
+     */
+    public function primeProducts(array $productIds): void
+    {
+        $targets = array_filter(array_map(SeoTarget::product(...), $productIds), fn (SeoTarget $target): bool => ! array_key_exists($target->key().'@'.$this->seo()->indexable_locales[0], $this->rows));
+
+        if ($targets === []) {
+            return;
+        }
+
+        $found = SeoMetadata::query()->whereIn('product_id', array_map(static fn (SeoTarget $target): mixed => $target->value, $targets))->get()->groupBy('product_id');
+
+        foreach ($targets as $target) {
+            $own = $found->get($target->value)?->keyBy('locale');
+
+            foreach ($this->seo()->indexable_locales as $code) {
+                $this->rows[$target->key().'@'.$code] = $own?->get($code);
+            }
+        }
+    }
+
     public function row(SeoTarget $target, string $locale): ?SeoMetadata
     {
         $key = $target->key().'@'.$locale;

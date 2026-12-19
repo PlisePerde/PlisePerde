@@ -10,8 +10,7 @@
 @endphp
 
 @php
-    // The drawing file repeats aria-hidden and carries two attributes inline SVG does not need, and the round line ends of every path are set once in app-feel.css; a page prints about a hundred icons.
-    $drawing = new \Illuminate\Support\HtmlString(str_replace([' xmlns="http://www.w3.org/2000/svg"', ' aria-hidden="true" data-slot="icon"', ' stroke-linecap="round" stroke-linejoin="round"'], '', svg('heroicon-o-'.$name, $attributes->get('class'), $attributes->except('class')->getAttributes())->toHtml()));
+    $drawing = new \Illuminate\Support\HtmlString(app(\App\Services\Store\IconDrawing::class)->outline($name, (string) $attributes->get('class'), $attributes->except('class')->getAttributes()));
 @endphp
 
 {{ $drawing }}

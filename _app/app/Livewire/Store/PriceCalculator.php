@@ -24,8 +24,9 @@ use Livewire\Component;
  * The price calculator workbench of the price calculator page (spec 104, ADR-0841): the visitor picks a model, one of its products, a
  * size in centimetres, a mounting and a quantity, and reads the sum step by step the way the cart would price it (WindowQuote, the
  * same path as the prices page's receipt). The sum can go to the product page with the wizard filled in, into a list of the home's
- * windows (kept in the session), to a copied link or to a WhatsApp message. Choices live in the address under the language's names
- * (config/wizard.php `calculator_query`), never as amounts or ids; no page draws that address as a link (ADR-0836).
+ * windows (kept in the session), to a copied link or to a WhatsApp message. The page's own address always stays clean (owner's decision
+ * 19.12.2026, ADR-0858): a copied link carries the choices under the language's names (config/wizard.php `calculator_query`), is read
+ * once when it is opened and is then taken off the address. No page draws such an address as a link (ADR-0836).
  *
  * @phpstan-import-type Window from WindowQuote
  * @phpstan-import-type CalculatorModel from CalculatorCatalog
@@ -84,6 +85,7 @@ final class PriceCalculator extends Component
         $this->defaultWidth = (string) $preset['width'];
         $this->defaultHeight = (string) $preset['height'];
 
+        $this->readSharedChoices();
         $entry = $catalog->find($this->product, $locale);
 
         if ($entry === null) {
@@ -198,19 +200,22 @@ final class PriceCalculator extends Component
     }
 
     /**
-     * @return array<string, array{as: string, except: string|int, history: bool}>
+     * The choices of a copied link; mount() checks every value the way a typed one is checked.
      */
-    protected function queryString(): array
+    private function readSharedChoices(): void
     {
         $names = $this->names('calculator_query');
+        $text = static function (string $name): string {
+            $value = request()->query($name);
 
-        return [
-            'product' => ['as' => $names['product'], 'except' => $this->defaultProduct, 'history' => false],
-            'widthCm' => ['as' => $names['width'], 'except' => $this->defaultWidth, 'history' => false],
-            'heightCm' => ['as' => $names['height'], 'except' => $this->defaultHeight, 'history' => false],
-            'mounting' => ['as' => $names['mounting'], 'except' => '', 'history' => false],
-            'quantity' => ['as' => $names['quantity'], 'except' => 1, 'history' => false],
-        ];
+            return is_string($value) ? $value : '';
+        };
+
+        $this->product = $text($names['product']);
+        $this->widthCm = $text($names['width']);
+        $this->heightCm = $text($names['height']);
+        $this->chooseMounting($text($names['mounting']));
+        $this->quantity = (int) $text($names['quantity']);
     }
 
     public function render(CalculatorCatalog $catalog, WindowQuote $quotes, WizardPriceLimiter $limiter, PriceAtlas $atlas): View
@@ -249,6 +254,7 @@ final class PriceCalculator extends Component
             'maxWindows' => self::MAX_WINDOWS,
             'updated' => $updated === null ? null : ['date' => app(ShopClock::class)->displayDate($updated, $locale), 'iso' => $updated->toDateString()],
             'shareUrl' => $this->shareUrl(),
+            'sharedNames' => array_values($this->names('calculator_query')),
             'whatsappUrl' => $window === null ? null : $this->whatsappUrl($chosen, $window),
             'orderHref' => $chosen['url'] ?? null,
         ]);

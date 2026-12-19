@@ -20,8 +20,8 @@ return [
 
     /*
     | Query-string names of the price calculator per language (ADR-0841): the product (its slug), width and height in centimetres,
-    | the mounting (a value key) and the quantity. The calculator writes them as the visitor works, so a copied link reopens the same
-    | sum; no page draws them as a link, and the page's canonical address carries none of them (ADR-0836).
+    | the mounting (a value key) and the quantity. Only a link the visitor copies or sends carries them; the page's own
+    | address stays clean (ADR-0858). No page draws them as a link, and the page's canonical address carries none of them (ADR-0836).
     */
     'calculator_query' => [
         'tr' => ['product' => 'urun', 'width' => 'en', 'height' => 'boy', 'mounting' => 'montaj', 'quantity' => 'adet'],

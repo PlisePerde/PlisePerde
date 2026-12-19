@@ -194,8 +194,6 @@ return [
         'gtm_container_id' => 'GTM Kapsayıcı Kimliği',
         'ahrefs_analytics_key' => 'Ahrefs Web Analytics Anahtarı',
         'meta_pixel_id' => 'Meta Piksel Kimliği',
-        'adsense_publisher_id' => 'AdSense Yayıncı Kimliği',
-        'adsense_without_consent' => 'AdSense Betiği Onay Beklemeden Yüklensin',
         'meta_capi_access_token' => 'Meta Conversions API Erişim Anahtarı',
         'instagram_user_id' => 'Instagram Kullanıcı Kimliği',
         'instagram_access_token' => 'Instagram Erişim Anahtarı',

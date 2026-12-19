@@ -211,6 +211,38 @@ final readonly class ProductColours
     }
 
     /**
+     * Reads the colours of a whole list with one query, so asking for each of its products costs none.
+     *
+     * @param  list<int>  $productIds
+     */
+    public function primeMany(array $productIds): void
+    {
+        $missing = array_values(array_filter($productIds, fn (int $id): bool => ! $this->memo->has('product-colours:'.$id)));
+
+        if ($missing === []) {
+            return;
+        }
+
+        $rows = array_fill_keys($missing, []);
+
+        foreach ($this->offeredRows($missing, null) as $row) {
+            $rows[(int) $row->product_id][] = $row;
+        }
+
+        $colourIds = static fn (array $own): array => array_values(array_unique(array_map(static fn (\stdClass $row): int => (int) $row->colour_id, $own)));
+        $colours = [];
+
+        foreach ($this->records($colourIds(array_merge(...array_values($rows)))) as $colour) {
+            $colours[$colour->id] = $colour;
+        }
+
+        foreach ($rows as $productId => $own) {
+            $known = array_values(array_filter(array_map(static fn (int $id): ?Colour => $colours[$id] ?? null, $colourIds($own))));
+            $this->memo->remember('product-colours:'.$productId, static fn (): array => ['rows' => $own, 'colours' => $known]);
+        }
+    }
+
+    /**
      * The colour rows of one product and their colours, read once for everything a page says about them.
      *
      * @return array{rows: list<\stdClass>, colours: list<Colour>}

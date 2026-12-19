@@ -6,6 +6,7 @@ namespace App\Services\Regions;
 
 use App\Models\Zone;
 use App\Models\ZoneCountry;
+use App\Services\Cache\RequestMemo;
 use App\Settings\RegionSettings;
 use Illuminate\Container\Attributes\Singleton;
 
@@ -65,8 +66,8 @@ final class CountryZones
      */
     public function sellableCountries(): array
     {
-        return array_values(array_map(strval(...), ZoneCountry::query()
+        return app(RequestMemo::class)->remember('regions:sellable-countries', static fn (): array => array_values(array_map(strval(...), ZoneCountry::query()
             ->whereIn('zone_id', Zone::query()->where('is_active', true)->select('id'))
-            ->orderBy('country_code')->pluck('country_code')->all()));
+            ->orderBy('country_code')->pluck('country_code')->all())));
     }
 }

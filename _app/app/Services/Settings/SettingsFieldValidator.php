@@ -65,7 +65,6 @@ final readonly class SettingsFieldValidator
         'general.app_store_link' => '/^(?:#|https:\/\/\S+)$/D',
         'general.google_play_link' => '/^(?:#|https:\/\/\S+)$/D',
         'integrations.meta_pixel_id' => '/^\d{3,20}$/D',
-        'integrations.adsense_publisher_id' => '/^ca-pub-\d{10,20}$/D',
         'integrations.ahrefs_analytics_key' => '/^[A-Za-z0-9_-]{8,64}$/D',
         // A GSM alphanumeric sender name has at most eleven characters (CR-02).
         'messaging.sms_sender_header' => '/^.{3,11}$/Du',

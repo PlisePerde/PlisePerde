@@ -16,6 +16,7 @@ use App\Services\Pricing\PriceDisplay;
 use App\Services\Pricing\PricingReads;
 use App\Services\Pricing\ProductAvailability;
 use App\Services\Pricing\ShownPriceResolver;
+use App\Services\Promotions\ProductCategoryIds;
 use App\Services\Reviews\RatingAverage;
 use App\Services\Routing\ContentUrl;
 use App\ValueObjects\Money;
@@ -35,7 +36,7 @@ final readonly class NewArrivals
     /** The home page fills two rows of five cards on a wide screen (spec 070). */
     public const int HOME_COUNT = 10;
 
-    public function __construct(private ContentUrl $urls, private ShownPriceResolver $prices, private PriceDisplay $display, private ProductAvailability $availability, private ProductCardMedia $pictures, private BackInStockCardLink $notifyLinks, private PricingReads $reads) {}
+    public function __construct(private ContentUrl $urls, private ShownPriceResolver $prices, private PriceDisplay $display, private ProductAvailability $availability, private ProductCardMedia $pictures, private BackInStockCardLink $notifyLinks, private PricingReads $reads, private ProductCategoryIds $categories) {}
 
     /**
      * @return list<array{id: int, productId: int, inStock: bool, name: string, url: string, price: Money, compareAt: Money|null, sku: string|null, publicId: string, image: ResponsiveImage|null, notifyUrl: string|null, rating: float|null, ratingCount: int, size: string|null, extras: array{colours: list<string>, moreColours: int, secondImage: string|null}}>
@@ -107,6 +108,7 @@ final readonly class NewArrivals
     {
         $cards = [];
         $zone = $this->display->zone();
+        $this->categories->primeMany(array_values($products->map(static fn (Product $product): int => $product->id)->all()));
 
         // One translations query and one slug query for the whole list, not one per product (strict lazy loading would fail the page).
         new EloquentCollection($products->all())->loadMissing(['translations' => static function (Relation $translations) use ($locale): void {
@@ -165,6 +167,10 @@ final readonly class NewArrivals
      */
     private function inStock(Product $product): bool
     {
+        if ($this->reads->holds($product->id)) {
+            return $this->availability->isInStock($product);
+        }
+
         return app(FailSoftCache::class)->remember('card:in-stock:'.$product->id, config()->integer('search.stock_cache_seconds'), fn (): bool => $this->availability->isInStock($product));
     }
 }

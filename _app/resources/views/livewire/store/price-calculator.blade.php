@@ -4,7 +4,7 @@
     $taxLine = $window !== null && $window['tax'] !== null;
 @endphp
 
-<div class="flex min-w-0 flex-col gap-section" data-price-calculator>
+<div class="flex min-w-0 flex-col gap-section" x-data="sharedChoices(@js($sharedNames))" data-price-calculator>
     <div class="calc-bench">
         <form class="calc-inputs" wire:submit.prevent novalidate data-calculator-inputs>
             <fieldset class="calc-step">

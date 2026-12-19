@@ -23,6 +23,11 @@ final readonly class StockAvailability
 
     public function isSellable(ValidConfiguration $configuration): bool
     {
+        // Inside a list the rows are already read: working the answer out is cheaper than a cache read for every product.
+        if ($this->reads->holds($configuration->product->id)) {
+            return $this->compute($configuration);
+        }
+
         $key = 'availability:'.sha1(json_encode([$configuration->product->id, $configuration->variant->id, $configuration->widthMm, $configuration->heightMm, $configuration->optionIds(), $configuration->quantity], JSON_THROW_ON_ERROR));
 
         return app(FailSoftCache::class)->remember($key, max(0, $this->settings->availability_cache_seconds), fn (): bool => $this->compute($configuration));

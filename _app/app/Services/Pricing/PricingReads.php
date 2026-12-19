@@ -55,6 +55,14 @@ final class PricingReads
         }
     }
 
+    /**
+     * Whether the rows of a product are already in hand, so working out its price or stock costs no query.
+     */
+    public function holds(int $productId): bool
+    {
+        return $this->batch($productId) instanceof PricingBatch;
+    }
+
     public function product(int $productId): ?Product
     {
         return $this->batch($productId)?->products->get($productId) ?? Product::query()->whereKey($productId)->first();

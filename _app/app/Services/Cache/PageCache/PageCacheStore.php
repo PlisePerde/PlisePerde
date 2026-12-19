@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Cache\PageCache;
 
 use App\Services\Cache\FailSoftCache;
+use App\Services\Cart\CurrentCart;
 use App\Services\Store\AnnouncementBar;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Vite;
@@ -22,7 +23,7 @@ final readonly class PageCacheStore
     public function __construct(private FailSoftCache $cache) {}
 
     /**
-     * @return array{body: string, headers: array<string, string>}|null
+     * @return array{body: string, headers: array<string, string>, cart: bool}|null
      */
     public function get(string $key): ?array
     {
@@ -32,8 +33,8 @@ final readonly class PageCacheStore
             return null;
         }
 
-        /** @var array{body: string, headers: array<string, string>} $entry */
-        return $entry;
+        /** @var array{body: string, headers: array<string, string>, cart?: bool} $entry */
+        return ['body' => $entry['body'], 'headers' => $entry['headers'], 'cart' => $entry['cart'] ?? true];
     }
 
     public function put(string $key, Request $request, Response $response): void
@@ -56,11 +57,11 @@ final readonly class PageCacheStore
         $maxAge = $request->attributes->get(self::MAX_AGE_ATTRIBUTE);
         $ttl = is_int($maxAge) ? min($ttl, $maxAge) : $ttl;
 
-        $this->cache->put($key, ['body' => $body, 'headers' => $headers], $change === null ? $ttl : min($ttl, $change));
+        $this->cache->put($key, ['body' => $body, 'headers' => $headers, 'cart' => $request->attributes->getBoolean(CurrentCart::READ_ATTRIBUTE)], $change === null ? $ttl : min($ttl, $change));
     }
 
     /**
-     * @param  array{body: string, headers: array<string, string>}  $entry
+     * @param  array{body: string, headers: array<string, string>, cart: bool}  $entry
      */
     public function body(array $entry, Request $request): string
     {

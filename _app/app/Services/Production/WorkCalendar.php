@@ -7,7 +7,6 @@ namespace App\Services\Production;
 use App\Enums\ProductionJobStatus;
 use App\Services\Cache\RequestMemo;
 use Carbon\CarbonImmutable;
-use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
@@ -56,12 +55,37 @@ final readonly class WorkCalendar
     {
         $date = $day->toDateString();
 
-        return $this->memo->remember('work-calendar:planned:'.$date.':'.($exceptJobId ?? 0), static function () use ($date, $exceptJobId): array {
+        if ($exceptJobId === null) {
+            return $this->loadsOfMonth($day)[$date] ?? ['units' => 0, 'area_mm2' => 0];
+        }
+
+        return $this->memo->remember('work-calendar:planned:'.$date.':'.$exceptJobId, static function () use ($date, $exceptJobId): array {
             $row = DB::table('production_jobs')->where('scheduled_date', $date)->where('status', '<>', ProductionJobStatus::Cancelled->value)
-                ->when($exceptJobId !== null, static fn (Builder $query) => $query->where('id', '<>', $exceptJobId))
+                ->where('id', '<>', $exceptJobId)
                 ->selectRaw('coalesce(sum(capacity_units), 0) as units, coalesce(sum(capacity_area_mm2), 0) as area_mm2')->first();
 
             return ['units' => (int) ($row->units ?? 0), 'area_mm2' => (int) ($row->area_mm2 ?? 0)];
+        });
+    }
+
+    /**
+     * A delivery date walks over many days, so the days of a month are read together.
+     *
+     * @return array<string, array{units: int, area_mm2: int}> date => load; a day without a job is absent
+     */
+    private function loadsOfMonth(CarbonImmutable $day): array
+    {
+        return $this->memo->remember('work-calendar:loads:'.$day->format('Y-m'), static function () use ($day): array {
+            $loads = [];
+            $rows = DB::table('production_jobs')->whereBetween('scheduled_date', [$day->startOfMonth()->toDateString(), $day->endOfMonth()->toDateString()])
+                ->where('status', '<>', ProductionJobStatus::Cancelled->value)->groupBy('scheduled_date')
+                ->selectRaw('scheduled_date, coalesce(sum(capacity_units), 0) as units, coalesce(sum(capacity_area_mm2), 0) as area_mm2')->get();
+
+            foreach ($rows as $row) {
+                $loads[substr((string) $row->scheduled_date, 0, 10)] = ['units' => (int) $row->units, 'area_mm2' => (int) $row->area_mm2];
+            }
+
+            return $loads;
         });
     }
 

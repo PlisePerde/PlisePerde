@@ -32,6 +32,30 @@ final readonly class ProductCategoryIds
         $this->memo->remember($this->key($productId), static fn (): array => $categoryIds);
     }
 
+    /**
+     * Reads the categories of a whole list with one query.
+     *
+     * @param  list<int>  $productIds
+     */
+    public function primeMany(array $productIds): void
+    {
+        $missing = array_values(array_filter($productIds, fn (int $id): bool => ! $this->memo->has($this->key($id))));
+
+        if ($missing === []) {
+            return;
+        }
+
+        $found = array_fill_keys($missing, []);
+
+        foreach (DB::table('category_product')->whereIn('product_id', $missing)->get(['product_id', 'category_id']) as $row) {
+            $found[(int) $row->product_id][] = (int) $row->category_id;
+        }
+
+        foreach ($found as $productId => $categoryIds) {
+            $this->prime($productId, $categoryIds);
+        }
+    }
+
     private function key(int $productId): string
     {
         return 'product-categories:'.$productId;

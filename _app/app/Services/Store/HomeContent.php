@@ -21,6 +21,7 @@ use App\Services\Content\LiveFacts;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\PublishedPosts;
 use App\Services\Content\ReadingTime;
+use App\Services\Pricing\PricingReads;
 use App\Services\Reviews\CustomerPhotos;
 use App\Services\Reviews\ProductReviewHighlights;
 use App\Services\Reviews\StoreReviewService;
@@ -30,6 +31,7 @@ use App\Settings\AppearanceSettings;
 use App\Settings\IntegrationSettings;
 use App\ValueObjects\Money;
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 
 /**
  * Turns the home page blocks of a language into what the storefront renders (ICR-15, ICR-16). A block without anything to show
@@ -44,6 +46,7 @@ final readonly class HomeContent
         private HomeTicker $ticker,
         private HomeCampaign $campaign,
         private NewArrivals $arrivals,
+        private PricingReads $reads,
         private PublishedPosts $posts,
         private InstagramFeed $instagram,
         private IntegrationSettings $integrations,
@@ -208,11 +211,20 @@ final readonly class HomeContent
         $tabs = [];
         $categories = $this->descriptions->attach($this->rail->shown($block), $locale);
 
+        $candidates = [];
+
         foreach ($categories as $category) {
-            $candidates = Product::query()->where('status', PublicationStatus::Published)
+            $candidates[(string) $category['category']] = Product::query()->where('status', PublicationStatus::Published)
                 ->whereHas('categories', static fn (Builder $categories): Builder => $categories->where('public_id', $category['category']))
                 ->newestFirst()->limit($count * 4)->get();
-            $cards = $this->arrivals->buyable($candidates, $locale, $count);
+        }
+
+        // The price and stock rows of every tab are read together, not once per tab (LST-14).
+        $ids = array_values(array_unique(array_merge(...array_values(array_map(static fn (EloquentCollection $products): array => array_map(static fn (Product $product): int => $product->id, $products->all()), $candidates)))));
+        $shown = $this->reads->during($ids, fn (): array => array_map(fn (EloquentCollection $products): array => $this->arrivals->buyable($products, $locale, $count), $candidates));
+
+        foreach ($categories as $category) {
+            $cards = $shown[(string) $category['category']];
 
             $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'name' => (string) $category['name'], 'url' => (string) $category['url'], 'cards' => $cards];
         }

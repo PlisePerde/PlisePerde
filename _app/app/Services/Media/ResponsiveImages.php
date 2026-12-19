@@ -6,6 +6,7 @@ namespace App\Services\Media;
 
 use App\Data\Media\ResponsiveImage;
 use App\Models\Media as LibraryMedia;
+use App\Services\Cache\RequestMemo;
 use Illuminate\Database\Eloquent\Model;
 use Spatie\MediaLibrary\MediaCollections\Models\Media;
 
@@ -25,12 +26,23 @@ final class ResponsiveImages
     /** The translated column that names a record: products, categories and options have a name, pages, posts and banners a title. */
     private const array OWNER_NAME_FIELDS = ['name', 'title'];
 
+    /**
+     * The same picture stands on a page many times (the default product picture, a product in several lists), so it is worked out once
+     * per request and language. A changed file has another time of change.
+     */
     public function for(?Media $media): ?ResponsiveImage
     {
         if (! $media instanceof Media) {
             return null;
         }
 
+        $key = 'responsive-image:'.$media->getKey().':'.($media->updated_at?->getTimestamp() ?? 0).':'.app()->getLocale();
+
+        return $media->exists ? app(RequestMemo::class)->remember($key, fn (): ?ResponsiveImage => $this->build($media)) : $this->build($media);
+    }
+
+    private function build(Media $media): ?ResponsiveImage
+    {
         $widths = $this->generated($media);
 
         if ($widths === []) {

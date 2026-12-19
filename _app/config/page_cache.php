@@ -14,6 +14,11 @@ return [
     // Seconds one request of `pages:warm` may take (a cold page renders in about a second or two).
     'warm_timeout_seconds' => 30,
 
+    // `pages:warm --when-due`: a change of content, price or stock orphans every stored page; they are asked for again this many minutes
+    // after the last run began at the earliest, and without a change once in `warm_full_minutes`.
+    'warm_gap_minutes' => 10,
+    'warm_full_minutes' => 60,
+
     // Safety net only: content changes orphan entries earlier by bumping a cache version.
     'ttl_seconds' => 86400,
 
@@ -25,7 +30,12 @@ return [
 
     // Tracking parameters that never change the page and never reach the key. Besides these, only the page number and the sort order of the
     // page's language may be in a cached address (PageCacheQuery); any other name bypasses the cache.
-    'ignored_query' => ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'msclkid'],
+    // `srsltid` comes with every Merchant Center listing in the search results, the `gad_`, `gbraid` and `wbraid` names with Google Ads.
+    'ignored_query' => [
+        'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'utm_id', 'utm_source_platform', 'utm_creative_format', 'utm_marketing_tactic',
+        'gclid', 'gclsrc', 'dclid', 'gbraid', 'wbraid', 'gad_source', 'gad_campaignid', 'srsltid', '_gl',
+        'fbclid', 'igshid', 'igsh', 'msclkid', 'ttclid', 'twclid', 'yclid', 'epik', 'mc_cid', 'mc_eid',
+    ],
 
     // Response headers kept with the body; everything else (cookies, CSP nonce header) is rebuilt per request.
     'stored_headers' => ['Content-Type', 'Content-Language', 'Link', 'X-Robots-Tag'],

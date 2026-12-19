@@ -39,10 +39,7 @@ trait ManagesWizardServices
         $address = $userId === null ? null : CustomerAddress::defaultShippingOf((int) $userId);
 
         // What was chosen for this cart wins over the address book (HZM-05).
-        $cart = app(CurrentCart::class)->find();
-        [$province, $district] = $cart?->service_province_id !== null
-            ? [$cart->service_province_id, $cart->service_district_id]
-            : [$address?->province_id, $address?->district_id];
+        [$province, $district] = app(CurrentCart::class)->serviceArea() ?? [$address?->province_id, $address?->district_id];
 
         if ($province !== null && $district !== null) {
             $this->serviceProvinceId = (string) $province;

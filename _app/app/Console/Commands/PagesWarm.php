@@ -5,16 +5,23 @@ declare(strict_types=1);
 namespace App\Console\Commands;
 
 use App\Services\Cache\PageCache\PageCacheWarmer;
+use App\Services\Cache\PageCache\WarmUpDue;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
 
-#[Signature('pages:warm {--base= : Address of the shop to ask, without a trailing slash (default: the application URL)} {--concurrency=4 : Pages asked at the same time}')]
+#[Signature('pages:warm {--base= : Address of the shop to ask, without a trailing slash (default: the application URL)} {--concurrency=4 : Pages asked at the same time} {--when-due : Only when the stored pages were orphaned since the last run, or that run is an hour old}')]
 #[Description('Fill the full-page cache by asking for every page of the sitemaps once')]
 final class PagesWarm extends Command
 {
-    public function handle(): int
+    public function handle(WarmUpDue $due): int
     {
+        if ($this->option('when-due') && ! $due->isDue()) {
+            return self::SUCCESS;
+        }
+
+        // Noted before the first request: a change during the run makes the next run due again.
+        $due->begin();
         $base = rtrim((string) ($this->option('base') ?: config()->string('app.url')), '/');
         $warmer = new PageCacheWarmer(
             array_values(array_map(strval(...), config()->array('store_pages.prefixed_locales'))),

@@ -77,15 +77,6 @@ return [
             'script-src' => ['https://analytics.ahrefs.com'],
             'connect-src' => ['https://analytics.ahrefs.com'],
         ],
-        // Google AdSense (auto ads): the library, the ad frames and the beacons of the ad network; added only while a publisher id is set.
-        // The library sizes its frames with a style attribute, so attributes alone are let in; a <style> block still needs the nonce.
-        'adsense' => [
-            'style-src-attr' => ["'unsafe-inline'"],
-            'script-src' => ['https://pagead2.googlesyndication.com', 'https://partner.googleadservices.com', 'https://tpc.googlesyndication.com', 'https://www.googletagservices.com'],
-            'connect-src' => ['https://pagead2.googlesyndication.com', 'https://*.g.doubleclick.net', 'https://*.google.com', 'https://*.google.com.tr', 'https://*.adtrafficquality.google'],
-            'img-src' => ['https://pagead2.googlesyndication.com', 'https://*.g.doubleclick.net', 'https://*.google.com', 'https://*.google.com.tr', 'https://*.adtrafficquality.google'],
-            'frame-src' => ['https://googleads.g.doubleclick.net', 'https://tpc.googlesyndication.com', 'https://www.google.com', 'https://*.adtrafficquality.google'],
-        ],
         'meta' => [
             'script-src' => ['https://connect.facebook.net'],
             'connect-src' => ['https://connect.facebook.net', 'https://www.facebook.com'],

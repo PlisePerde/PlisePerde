@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Services\Cache\PageCache;
 
+use App\Services\Cart\CurrentCart;
 use App\Services\Identity\AuthGuards;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -12,11 +13,13 @@ use Symfony\Component\HttpFoundation\Response;
 
 /**
  * Decides whether a request may be answered from, and a response stored in, the guest page cache (ONB-07, CRW-16).
- * A visitor who is signed in or already holds a cart cookie sees personal values (tab bar badge, account link), so they never touch it.
+ * A visitor who is signed in sees personal values (account link, notifications), so they never touch it. A guest with a cart is answered
+ * from it too (ADR-0857): the count is filled in as the copy is served, a page that shows more of the cart is never handed to them, and
+ * a cart with a chosen service district is left out because the product page starts with it.
  */
 final readonly class PageCacheEligibility
 {
-    public function __construct(private PageCacheQuery $query) {}
+    public function __construct(private PageCacheQuery $query, private CurrentCart $cart) {}
 
     public function allowsRequest(Request $request): bool
     {
@@ -24,7 +27,7 @@ final readonly class PageCacheEligibility
             return false;
         }
 
-        if (Auth::check() || Auth::guard(AuthGuards::STAFF)->check() || $request->cookies->has(config()->string('cart.cookie'))) {
+        if (Auth::check() || Auth::guard(AuthGuards::STAFF)->check()) {
             return false;
         }
 
@@ -39,7 +42,11 @@ final readonly class PageCacheEligibility
             return false;
         }
 
-        return $this->query->keyPart($request->query(), app()->getLocale()) !== null;
+        if ($this->query->keyPart($request->query(), app()->getLocale()) === null) {
+            return false;
+        }
+
+        return ! $this->cart->isNamed() || $this->cart->serviceArea() === null;
     }
 
     public function allowsStoring(Request $request, Response $response): bool
