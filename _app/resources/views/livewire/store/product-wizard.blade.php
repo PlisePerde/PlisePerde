@@ -110,7 +110,7 @@
                     <p class="type-body text-danger" role="alert">{{ $areaError }}</p>
                 @endif
                 @if ($fitting = $this->fittingModelsUrl())
-                    <x-store.link :href="$fitting" standalone class="type-body w-fit underline" data-fitting-models>{{ __('wizard_details.fitting_models') }}</x-store.link>
+                    <x-store.link :href="$fitting" standalone class="type-body w-fit" data-fitting-models>{{ __('wizard_details.fitting_models') }}</x-store.link>
                 @endif
                 @php($colours = $this->previewColours())
                 @php($helpVideos = app(\App\Services\Store\ProductVideo::class)->helpVideos($product))
@@ -206,7 +206,7 @@
                             <p class="type-caption" role="note">
                                 {{ __('store.wizard.services.'.$offer->unavailableReason, ['provinces' => $this->serviceProvinceNames]) }}
                                 @if ($offer->unavailableReason === 'outside_area' && $this->whatsappLink !== null)
-                                    <x-store.link class="underline" :href="$this->whatsappLink" rel="noopener">{{ __('store.appointment.whatsapp') }}</x-store.link>
+                                    <x-store.link :href="$this->whatsappLink" rel="noopener">{{ __('store.appointment.whatsapp') }}</x-store.link>
                                 @endif
                             </p>
                         @endif
@@ -239,7 +239,7 @@
                 @endif
                 {{-- Sold out: another variant above, or the similar products further down (error-empty-states.md §4). --}}
                 @if ($this->unavailable || $this->inStock === false)
-                    <x-store.link href="#similar-heading" standalone class="type-body w-fit underline" x-show="hasSimilar" x-cloak data-similar-alternatives>{{ __('storefront_states.similar_alternatives') }}</x-store.link>
+                    <x-store.link href="#similar-heading" standalone class="type-body w-fit" x-show="hasSimilar" x-cloak data-similar-alternatives>{{ __('storefront_states.similar_alternatives') }}</x-store.link>
                 @endif
                 @if ($addedQuantity !== null)
                     <x-store.added-to-cart-confirmation :name="$product->translatedOrDefault('name', $locale) ?? ''" :quantity="$addedQuantity" :cart-url="app(\App\Services\Routing\StorePages::class)->url('cart')" data-wizard-added />

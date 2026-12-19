@@ -9,7 +9,7 @@
     <section class="container-page section-space">
         <livewire:store.cart-page />
         <x-store.saved-configurations class="pt-10" />
-        <x-store.store-rating class="pt-8 text-text-body" />
+        <x-store.store-rating class="mx-auto mt-8 max-w-md border border-border p-card-compact text-text-body" />
     </section>
 
     <x-store.recently-viewed />

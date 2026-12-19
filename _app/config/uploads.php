@@ -26,6 +26,29 @@ return [
         'xlsx' => ['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/zip'],
     ],
 
+    /**
+     * Videos the staff may put into the media library (spec 110): extension => acceptable real MIME types. Kept apart from
+     * `extensions` above, which also governs what visitors may upload (a visitor never uploads a video here).
+     *
+     * @var array<string, list<string>>
+     */
+    'library_video_extensions' => [
+        'mp4' => ['video/mp4'],
+        'webm' => ['video/webm'],
+    ],
+
+    /** Largest library video in kilobytes (the web server's own upload limit applies as well). */
+    'library_video_max_kilobytes' => 102400,
+
+    /** The top-level library folder a video lands in when no folder is chosen. */
+    'library_video_folder' => 'Video',
+
+    /** The second of the video the cover picture is taken from (cut back to the middle of a shorter video). */
+    'library_video_poster_second' => 1,
+
+    /** Longest the ffprobe and ffmpeg calls may run, in seconds. */
+    'library_video_tool_timeout' => 60,
+
     /** Most entries and most expanded bytes an .xlsx package may have before a public upload is refused (OfficeUploadGuard). */
     'office_max_entries' => 2000,
 

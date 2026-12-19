@@ -25,7 +25,7 @@
                 <div role="alert" tabindex="-1" class="type-caption flex min-w-0 flex-col items-start text-danger" data-line-issue>
                     <p class="min-w-0 wrap-anywhere">{{ is_array($issue) ? $issue['message'] : $issue }}</p>
                     @if (is_array($issue) && filled($issue['url'] ?? null))
-                        <x-store.link :href="$issue['url']" :standalone="true" class="underline">{{ $issue['label'] ?? __('store.cart.fix') }}</x-store.link>
+                        <x-store.link :href="$issue['url']" :standalone="true">{{ $issue['label'] ?? __('store.cart.fix') }}</x-store.link>
                     @endif
                 </div>
             @endforeach
@@ -56,7 +56,7 @@
         <div class="flex min-w-0 flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
             <p class="type-item-title min-w-0 wrap-anywhere">
                 @if ($href !== null)
-                    <x-store.link :href="$href" :mark="false" class="">{{ $name }}</x-store.link>
+                    <x-store.link :href="$href" :mark="false">{{ $name }}</x-store.link>
                 @else
                     {{ $name }}
                 @endif
@@ -76,7 +76,7 @@
             <div role="alert" tabindex="-1" class="type-body flex min-w-0 flex-col items-start text-danger" data-line-issue>
                 <p class="min-w-0 wrap-anywhere">{{ is_array($issue) ? $issue['message'] : $issue }}</p>
                 @if (is_array($issue) && filled($issue['url'] ?? null))
-                    <x-store.link :href="$issue['url']" :standalone="true" class="underline">{{ $issue['label'] ?? __('store.cart.fix') }}</x-store.link>
+                    <x-store.link :href="$issue['url']" :standalone="true">{{ $issue['label'] ?? __('store.cart.fix') }}</x-store.link>
                 @endif
             </div>
         @endforeach

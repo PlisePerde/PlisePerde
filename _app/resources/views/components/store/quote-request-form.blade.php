@@ -53,7 +53,7 @@
             <div class="flex min-w-0 flex-col gap-title-desc-tight">
                 <x-store.checkbox :name="$field('consent')" :label="__('corporate.quote_form.consent')" value="1" required :aria-describedby="$consentDescribed" :id="$field('consent')" :error="$error('consent')" />
                 @if ($privacyHref !== null)
-                    <p id="{{ $field('consent') }}-note"><x-store.link :href="$privacyHref" :standalone="true" class="type-body underline">{{ __('corporate.form.privacy') }}</x-store.link></p>
+                    <p id="{{ $field('consent') }}-note"><x-store.link :href="$privacyHref" :standalone="true" class="type-body">{{ __('corporate.form.privacy') }}</x-store.link></p>
                 @endif
             </div>
         </x-store.fieldset>

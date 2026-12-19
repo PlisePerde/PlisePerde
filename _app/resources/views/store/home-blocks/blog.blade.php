@@ -32,13 +32,13 @@
                             @endif
                         </div>
                         <div class="flex min-w-0 flex-1 flex-col gap-title-desc p-card lg:p-panel">
-                            <h3 class="type-section-title line-clamp-2 break-words underline decoration-transparent underline-offset-4 transition-colors duration-150 group-hover/post:decoration-text-strong">{{ $post['title'] }}</h3>
+                            <h3 class="type-section-title line-clamp-2 break-words">{{ $post['title'] }}</h3>
                             @if (filled($post['excerpt']))
                                 <p class="type-description line-clamp-3 text-text-muted">{{ $post['excerpt'] }}</p>
                             @endif
                             <span class="mt-auto flex min-w-0 pt-group"><span class="flex min-w-0 flex-1 items-center justify-between gap-3 border-t border-border-subtle pt-stack">
                                 <span class="type-caption min-w-0">{{ implode(' · ', array_filter([$post['minutes'] === null ? null : __('store.blog.minutes', ['count' => $post['minutes']]), $post['date'] === null ? null : $clock->displayDate($post['date'])])) }}</span>
-                                <span aria-hidden="true" class="grid size-8 shrink-0 place-items-center border border-border-strong transition-colors duration-150 group-hover/post:bg-surface-inverse group-hover/post:text-text-inverse"><x-store.icon name="arrow-right" size="sm" class="rtl:rotate-180" /></span>
+                                <span aria-hidden="true" class="grid size-8 shrink-0 place-items-center border border-border-strong group-hover/post:bg-surface-inverse group-hover/post:text-text-inverse"><x-store.icon name="arrow-right" size="sm" class="rtl:rotate-180" /></span>
                             </span></span>
                         </div>
                         {{-- The focus ring is drawn over the whole card, cover included, which would paint over a ring on the link itself. --}}

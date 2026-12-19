@@ -62,7 +62,8 @@ return [
         'contracts' => ['index' => 'contracts_index', 'documents' => ['terms_of_use', 'distance_sales_contract', 'preliminary_information_form', 'site_terms', 'order_terms', 'installation_terms', 'measurement_info']],
         // `pages`: content pages (CorporatePageKey values) the group lists after its documents, on its group page, in its mirror, in its
         // breadcrumb menu and in its sitemap file; they are edited under Settings › Legal (ADR-0827, user decision 17.12.2026).
-        'policies' => ['index' => 'policies_index', 'documents' => ['return_policy', 'delivery_policy', 'international_delivery_policy', 'payment_policy', 'warranty_policy', 'imprint', 'privacy_policy', 'kvkk_notice', 'cookie_policy', 'explicit_consent_text', 'marketing_consent_text'], 'pages' => ['child_safety']],
+        // `sitemap_routes`: fixed storefront pages (`store_pages.php` keys) listed in the group's sitemap file only (ADR-0838).
+        'policies' => ['index' => 'policies_index', 'documents' => ['return_policy', 'delivery_policy', 'international_delivery_policy', 'payment_policy', 'warranty_policy', 'imprint', 'privacy_policy', 'kvkk_notice', 'cookie_policy', 'explicit_consent_text', 'marketing_consent_text'], 'pages' => ['child_safety'], 'sitemap_routes' => ['cookie.preferences', 'privacy.request']],
     ],
 
     /** The documents the footer of every page links to (YSL-03); the other documents are reached through their group page. */

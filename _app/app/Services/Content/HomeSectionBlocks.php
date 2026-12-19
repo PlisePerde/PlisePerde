@@ -15,6 +15,9 @@ final class HomeSectionBlocks
 
     public const int MAX_STEPS = 6;
 
+    /** The brand's words in the about section: two short paragraphs. */
+    public const int MAX_ABOUT_TEXT = 1600;
+
     public const int MAX_TILES = 12;
 
     public const int MAX_FEATURES = 8;
@@ -158,6 +161,23 @@ final class HomeSectionBlocks
 
         return ['type' => 'gallery'] + self::heading($data) + ($intro === '' ? [] : ['intro' => $intro]) + ['per_group' => $perGroup]
             + ($picked === [] ? [] : ['media_ids' => array_slice($picked, 0, self::MAX_GALLERY_PHOTOS)]);
+    }
+
+    /**
+     * The about section (ADR-0853): a heading, an optional subheading and the brand's own words in two short paragraphs; the facts beside them (founding year,
+     * address, hours, telephone) are read from the settings when the page is built, so they are never written twice.
+     *
+     * @param  array<string, mixed>  $data
+     * @return array{type: 'about', title: string, subtitle?: string, text: string}|null
+     */
+    public static function about(array $data): ?array
+    {
+        $title = self::plain($data['title'] ?? null, self::MAX_ITEM_TITLE);
+        $text = trim(preg_replace('/\R{3,}/u', "\n\n", str_replace("\r", '', (string) ($data['text'] ?? ''))) ?? '');
+
+        $subtitle = self::plain($data['subtitle'] ?? null, self::MAX_ITEM_TITLE);
+
+        return $title === '' || $text === '' ? null : ['type' => 'about', 'title' => $title] + ($subtitle === '' ? [] : ['subtitle' => $subtitle]) + ['text' => mb_substr($text, 0, self::MAX_ABOUT_TEXT)];
     }
 
     /**

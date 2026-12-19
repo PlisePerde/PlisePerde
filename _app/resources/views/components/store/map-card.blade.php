@@ -20,7 +20,7 @@
             <{{ $tag }} id="{{ $headingId }}" class="type-card-title break-words">{{ $name }}</{{ $tag }}>
             <p class="type-description wrap-anywhere">{{ $address }}</p>
             @if ($phone !== null)
-                <p class="type-body"><x-store.link :href="'tel:'.$phone" class="tap inline-flex min-h-11 items-center underline" :mark="false"><bdi dir="ltr">{{ $phone }}</bdi></x-store.link></p>
+                <p class="type-body"><x-store.link :href="'tel:'.$phone" class="tap inline-flex min-h-11 items-center" :mark="false"><bdi dir="ltr">{{ $phone }}</bdi></x-store.link></p>
             @endif
         </address>
         @if ($hours !== [])

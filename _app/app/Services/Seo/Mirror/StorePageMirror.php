@@ -105,15 +105,15 @@ final readonly class StorePageMirror
     }
 
     /**
-     * A public page without personal data that crawlers must not index (the cart, the search, the sign-in …): what it is for and what
-     * a visitor can do there, never anything of the visitor's own.
+     * A public helper page without personal data (the cart, the search, the favourites …): what it is for and what a visitor can do
+     * there, never anything of the visitor's own. The note that crawlers must not index it is left out of an indexable one (ADR-0838).
      *
      * @param  list<array{string, string}>  $related  label and address of the pages it links
      * @param  list<array{0: string|null, 1: string|null, 2: list<string>}>  $content  sections the page itself shows, placed before its actions
      */
-    public function utility(string $id, string $locale, string $canonical, array $related, array $content = []): string
+    public function utility(string $id, string $locale, string $canonical, array $related, array $content = [], bool $indexable = false): string
     {
-        return $this->renderer->inLocale($locale, function () use ($id, $locale, $canonical, $related, $content): string {
+        return $this->renderer->inLocale($locale, function () use ($id, $locale, $canonical, $related, $content, $indexable): string {
             $lines = array_map(strval(...), (array) __('mirror_utility.'.$id.'.lines'));
             $purpose = array_shift($lines);
 
@@ -122,12 +122,12 @@ final readonly class StorePageMirror
                 'summary' => $purpose,
                 'canonical' => $canonical,
                 'facts' => [],
-                'sections' => SectionList::of([
+                'sections' => SectionList::of(array_values(array_filter([
                     ...$content,
                     [(string) __('mirror_pages.utility_actions'), null, $lines],
                     [(string) __('mirror_pages.utility_related'), null, array_map(static fn (array $link): string => '['.$link[0].']('.$link[1].')', $related)],
-                    [null, (string) __('mirror_pages.utility_note'), []],
-                ]),
+                    $indexable ? null : [null, (string) __('mirror_pages.utility_note'), []],
+                ]))),
                 'withContact' => true,
             ]);
         });

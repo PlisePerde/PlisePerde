@@ -1,4 +1,4 @@
-<x-store.layout :title="__('privacy_request.form.title')" store-page="privacy.request" robots="noindex, follow" page-type="privacy-request">
+<x-store.layout :title="__('privacy_request.form.title')" store-page="privacy.request" page-type="privacy-request">
     <x-slot:header>
         <x-store.header />
     </x-slot:header>

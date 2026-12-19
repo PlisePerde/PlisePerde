@@ -104,7 +104,7 @@
             @endforeach
         </ul>
         @if ($clearUrl !== null && $selected !== null)
-            <x-store.link :href="$clearUrl" class="tap type-label inline-flex items-center underline" data-rating-clear>{{ __('shopping.rating.clear') }}</x-store.link>
+            <x-store.link :href="$clearUrl" class="tap type-label inline-flex items-center" data-rating-clear>{{ __('shopping.rating.clear') }}</x-store.link>
         @endif
     @endif
 </div>

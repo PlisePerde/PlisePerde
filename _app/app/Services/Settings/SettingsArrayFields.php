@@ -53,6 +53,9 @@ final readonly class SettingsArrayFields
         'catalog.listing_sorts' => ArrayFieldKind::StringList,
         'catalog.size_units' => ArrayFieldKind::StringList,
         'pricing.atlas_sizes' => ArrayFieldKind::StringList,
+        'pricing.calculator_examples' => ArrayFieldKind::StringList,
+        'pricing.grid_widths_cm' => ArrayFieldKind::IntList,
+        'pricing.grid_heights_cm' => ArrayFieldKind::IntList,
         'returns.measure_guarantee_terms' => ArrayFieldKind::LocalizedLongText,
         'services.sample_dispatch_text' => ArrayFieldKind::LocalizedText,
         'appearance.payment_mark_media_ids' => ArrayFieldKind::IntList,
@@ -85,6 +88,8 @@ final readonly class SettingsArrayFields
         'seo.indexable_locales' => ArrayFieldKind::StringList,
         'seo.previous_brand_names' => ArrayFieldKind::StringList,
         'general.dealer_code_previous_prefixes' => ArrayFieldKind::StringList,
+        'general.dealer_extra_countries' => ArrayFieldKind::StringList,
+        'general.dealer_featured_countries' => ArrayFieldKind::StringList,
         // File paths; the upload field itself comes from SettingsPickerFields.
         'general.pwa_screenshots' => ArrayFieldKind::StringList,
         'services.excluded_districts' => ArrayFieldKind::StringList,
@@ -239,8 +244,9 @@ final readonly class SettingsArrayFields
             return TagsInput::make($key)->label($label)->reorderable()->trim()->nestedRecursiveRules(['regex:/^[A-Z]+$/D'])->helperText(__('settings_form.list_hint'));
         }
 
-        if ($key === 'pricing.atlas_sizes') {
-            // ADR-0826: "width x height" in whole centimetres, the first one opens the price map.
+        if ($key === 'pricing.atlas_sizes' || $key === 'pricing.calculator_examples') {
+            // ADR-0826, ADR-0841: "width x height" in whole centimetres; the price map opens at the first, the calculator's example
+            // table lists them in this order.
             return TagsInput::make($key)->label($label)->reorderable()->trim()->nestedRecursiveRules(['regex:/^[1-9][0-9]{0,2}x[1-9][0-9]{0,2}$/D'])->helperText(__('settings_form.list_hint'));
         }
 

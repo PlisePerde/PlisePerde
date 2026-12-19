@@ -144,7 +144,8 @@ final class BlocksMarkdown
     }
 
     /**
-     * Rich text (paragraph, answer, picture text) keeps its paragraph breaks and list items as lines.
+     * Rich text (paragraph, answer, picture text) keeps its paragraph breaks; a link stays a link and a list item a `- ` item, so a
+     * list written inside a text reads as a list in the mirror as well.
      */
     private static function rich(mixed $text): string
     {
@@ -152,6 +153,6 @@ final class BlocksMarkdown
             return '';
         }
 
-        return stripos($text, '<a ') === false ? RichText::plain($text) : RichText::markdown($text, app(GeneralSettings::class)->site_url);
+        return stripos($text, '<a ') === false && stripos($text, '<li') === false ? RichText::plain($text) : RichText::markdown($text, app(GeneralSettings::class)->site_url);
     }
 }

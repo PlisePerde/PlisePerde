@@ -44,7 +44,7 @@
                 <p class="type-caption">
                     {{ __('contact_form.privacy') }}
                     @if ($privacyLink = app(\App\Services\Legal\LegalPages::class)->link('privacy_policy', app()->getLocale()))
-                        <x-store.link :href="$privacyLink['url']" class="tap inline-flex items-center underline">{{ $privacyLink['label'] }}</x-store.link>
+                        <x-store.link :href="$privacyLink['url']" class="tap inline-flex items-center">{{ $privacyLink['label'] }}</x-store.link>
                     @endif
                 </p>
                 <x-store.button type="submit" variant="primary" class="w-full" wire:loading.attr="disabled" data-contact-submit>{{ __('contact_form.send') }}</x-store.button>

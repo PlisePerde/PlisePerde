@@ -53,14 +53,7 @@ final class HomeSectionFields
             self::block('tiles')->schema([
                 self::heading(),
                 Repeater::make('items')->label(__('admin.pages.items'))->schema([
-                    Select::make('media_id')->label(__('content_block_fields.media'))->searchable()
-                        ->getSearchResultsUsing(static fn (string $search): array => app(MediaPicker::class)->search($search))
-                        ->getOptionLabelUsing(static fn (mixed $value): ?string => app(MediaPicker::class)->label($value))
-                        ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {
-                            if (filled($value) && (! is_numeric($value) || ! app(MediaPicker::class)->accepts((int) $value))) {
-                                $fail(__('content_block_fields.media_invalid'));
-                            }
-                        }),
+                    self::picture(),
                     TextInput::make('label')->label(__('home_content.admin.home_page.sections.title'))->required()->maxLength(HomeSectionBlocks::MAX_ITEM_TITLE),
                     self::link('url'),
                 ])->columns(3)->defaultItems(2)->minItems(1)->maxItems(HomeSectionBlocks::MAX_TILES)->columnSpanFull(),
@@ -71,6 +64,11 @@ final class HomeSectionFields
                 self::heading()->required(),
                 ContentEditorField::make('blocks', (string) __('home_content.admin.home_page.article.content'))->required()
                     ->helperText(__('content_block_fields.editor.hint').' '.__('home_content.admin.home_page.article.tokens_help', ['tokens' => implode(' ', LiveFacts::TOKENS)])),
+            ])->columns(1),
+            self::block('about')->schema([
+                self::heading()->required(),
+                TextInput::make('subtitle')->label(__('home_content.admin.home_page.about.subtitle'))->helperText(__('home_content.admin.home_page.about.subtitle_help'))->maxLength(HomeSectionBlocks::MAX_ITEM_TITLE),
+                Textarea::make('text')->label(__('home_content.admin.home_page.about.text'))->helperText(__('home_content.admin.home_page.about.text_help'))->rows(8)->required()->maxLength(HomeSectionBlocks::MAX_ABOUT_TEXT),
             ])->columns(1),
             self::block('cta')->schema([
                 TextInput::make('eyebrow')->label(__('home_content.admin.home_page.sections.eyebrow'))->maxLength(HomeSectionBlocks::MAX_SHORT_LABEL),
@@ -219,5 +217,18 @@ final class HomeSectionFields
             TextInput::make('title')->label(__('home_content.admin.home_page.sections.title'))->required()->maxLength(HomeSectionBlocks::MAX_ITEM_TITLE),
             Textarea::make('text')->label(__('home_content.admin.home_page.sections.item_text'))->required()->rows(3)->maxLength(HomeSectionBlocks::MAX_ITEM_TEXT),
         ])->defaultItems(1)->minItems(1)->maxItems($max)->columnSpanFull();
+    }
+
+    /** One picture of the library, searched by name. */
+    private static function picture(): Select
+    {
+        return Select::make('media_id')->label(__('content_block_fields.media'))->searchable()
+            ->getSearchResultsUsing(static fn (string $search): array => app(MediaPicker::class)->search($search))
+            ->getOptionLabelUsing(static fn (mixed $value): ?string => app(MediaPicker::class)->label($value))
+            ->rule(static fn (): Closure => static function (string $attribute, mixed $value, Closure $fail): void {
+                if (filled($value) && (! is_numeric($value) || ! app(MediaPicker::class)->accepts((int) $value))) {
+                    $fail(__('content_block_fields.media_invalid'));
+                }
+            });
     }
 }

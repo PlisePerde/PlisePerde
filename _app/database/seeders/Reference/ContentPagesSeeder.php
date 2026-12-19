@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\DB;
 
 /**
  * Publishes the general-knowledge content pages of the storefront in every active language (T-4.10.02, ADR 0162): the
- * pleated / honeycomb / duo comparison, the measuring guide and the FAQ, plus drafts an editor fills in: the company page, installation guide, help centre, warranty, child safety and accessibility (the contact
+ * pleated / honeycomb / duo comparison, the measuring guide and the FAQ, plus drafts an editor fills in: the company page, installation guide, help centre, child safety and accessibility (the contact
  * page is a storefront page fed by the settings). Texts live in `database/seeders/data/pages/`.
  * Brand, price, lead time, warranty and contact data are never in them. An address or a language that already exists is
  * left alone, so an editor's changes are never overwritten and the seeder can be repeated. The system slugs (`sss`,
@@ -24,7 +24,7 @@ use Illuminate\Support\Facades\DB;
  */
 final class ContentPagesSeeder extends Seeder
 {
-    private const array FILES = ['measuring-guide', 'faq', 'about', 'installation-guide', 'help-center', 'warranty', 'child-safety', 'accessibility-statement'];
+    private const array FILES = ['measuring-guide', 'faq', 'about', 'installation-guide', 'help-center', 'child-safety', 'accessibility-statement'];
 
     public function run(): void
     {

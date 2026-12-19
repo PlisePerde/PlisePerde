@@ -48,7 +48,7 @@
                                 </x-slot:quantity>
                                 <x-slot:actions>
                                     @if ($line['editUrl'])
-                                        <x-store.link :standalone="true" class="type-body text-text-strong underline" :href="$line['editUrl']" data-edit-line>{{ __('checkout_flow.edit_line') }}<span class="sr-only">: {{ $lineName }}</span></x-store.link>
+                                        <x-store.link :standalone="true" class="type-body text-text-strong" :href="$line['editUrl']" data-edit-line>{{ __('checkout_flow.edit_line') }}<span class="sr-only">: {{ $lineName }}</span></x-store.link>
                                     @endif
                                     @if ($line['keepUrl'] !== null && app(\App\Settings\CartSettings::class)->saved_list_enabled)
                                         <x-store.button variant="link" x-data="keepCartLine({{ \Illuminate\Support\Js::from($lineName) }}, {{ \Illuminate\Support\Js::from($line['keepUrl']) }}, {{ \Illuminate\Support\Js::from(__('saved.saved')) }}, {{ $line['id'] }}, {{ \Illuminate\Support\Js::from((string) $line['room']) }})" x-on:click="later()" data-keep-line>{{ __('saved.later') }}<span class="sr-only">: {{ $line['name'] }}</span></x-store.button>

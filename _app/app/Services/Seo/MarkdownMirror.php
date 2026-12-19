@@ -20,11 +20,13 @@ use App\Services\Content\AuthorPages;
 use App\Services\Content\BlogCategoryPages;
 use App\Services\Content\BrandPages;
 use App\Services\Content\FaqItems;
+use App\Services\Content\LiveFacts;
 use App\Services\Content\PageBlocks;
 use App\Services\Content\PublishedPosts;
 use App\Services\Content\RelatedLinks\RelatedLink;
 use App\Services\Content\RelatedLinks\RelatedLinkSets;
 use App\Services\Content\RichText;
+use App\Services\Content\StorePageTexts;
 use App\Services\Legal\LegalGroupMembers;
 use App\Services\Legal\LegalPages;
 use App\Services\Legal\LegalSectionHeadings;
@@ -44,6 +46,7 @@ use App\Services\Seo\Mirror\HomeMirror;
 use App\Services\Seo\Mirror\MirrorRenderer;
 use App\Services\Seo\Mirror\PageListings;
 use App\Services\Seo\Mirror\ProductMirror;
+use App\Services\Seo\Mirror\RichTextMarkdown;
 use App\Services\Seo\Mirror\StorePageMirror;
 use App\Services\Seo\Mirror\UtilityPages;
 use App\Services\Store\VersionHistory;
@@ -379,7 +382,8 @@ final readonly class MarkdownMirror
     }
 
     /**
-     * A public page without personal data that is `noindex` (AI-04): its mirror answers too, but is itself marked `noindex`.
+     * A public helper page without personal data (AI-04): a `noindex` one's mirror is itself marked `noindex`; the favourites and the
+     * comparison mirror also carry the guide below the page's tool (spec 101).
      *
      * @return Mirror
      */
@@ -391,11 +395,23 @@ final readonly class MarkdownMirror
             [(string) __('contact_page.title', [], $locale), $this->hasPage('contact', $locale) ? $this->pageUrl('contact', $locale) : $this->routes->canonical('contact', $locale)],
             [(string) __('layout.sitemap.title', [], $locale), $this->hasPage('site-map', $locale) ? $this->pageUrl('site-map', $locale) : $this->routes->canonical('site-map', $locale)],
         ];
-        $content = $id === self::VERSION_HISTORY ? $this->releaseSections($locale) : [];
-        $body = $this->cached('utility-'.$id, 0, $locale, fn (): string => $this->storePages->utility($id, $locale, $canonical, $related, $content), $id === self::VERSION_HISTORY ? app(VersionHistory::class)->fingerprint() : '');
+        $page = (string) config('seo.mirror.utility_pages.'.$id.'.page');
+        $guide = in_array($page, StorePageTexts::PAGES, true) ? app(StorePageTexts::class)->article($page, $locale) : null;
+        $content = match (true) {
+            $id === self::VERSION_HISTORY => $this->releaseSections($locale),
+            $guide !== null => [[$guide['title'], app(RichTextMarkdown::class)->convert($guide['html'], $this->general->site_url), []]],
+            default => [],
+        };
+        $version = match (true) {
+            $id === self::VERSION_HISTORY => app(VersionHistory::class)->fingerprint(),
+            $guide !== null => app(StorePageTexts::class)->fingerprint($page, $locale),
+            default => '',
+        };
+        $noindex = $this->utility->noindex($id);
+        $body = $this->cached('utility-'.$id, 0, $locale, fn (): string => $this->storePages->utility($id, $locale, $canonical, $related, $content, ! $noindex), $version);
         $modified = $this->freshness->observe('route', 'utility-'.$id, $locale, $this->fingerprints->hash([$body]), Carbon::now());
 
-        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified, 'noindex' => $this->utility->noindex($id)];
+        return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified, 'noindex' => $noindex];
     }
 
     /**
@@ -573,7 +589,10 @@ final readonly class MarkdownMirror
         return $this->renderer->inLocale($locale, function () use ($model, $locale, $canonical, $slug, $contextual): string {
             $translation = $model->translation($locale);
             $summary = $translation?->getAttribute($model instanceof Page ? 'summary' : 'excerpt');
-            $blocks = (array) ($translation?->getAttribute('content_blocks')['blocks'] ?? []);
+            // The tokens of the text (`{year}`, `{size_step}` …) read as on the page (LiveFacts).
+            $liveFacts = app(LiveFacts::class);
+            $summary = is_string($summary) ? $liveFacts->fill($summary, $locale) : $summary;
+            $blocks = $liveFacts->fillAll((array) ($translation?->getAttribute('content_blocks')['blocks'] ?? []), $locale);
             $facts = [];
 
             if ($model instanceof Post) {
@@ -592,11 +611,13 @@ final readonly class MarkdownMirror
             if ($model instanceof Page && $translation instanceof PageTranslation) {
                 $viewData = app(PageController::class)->viewData($model, $translation, $slug, $locale);
                 $listings = $this->listings->markdown($viewData, $locale, fn (string $path): string => $this->addressOfPath($path, $locale));
-                // The gallery shows its photo groups first and its text below them as a guide under its own heading (ADR-0824).
-                $guide = $viewData['galleryGuide'] ?? null;
+                // The gallery, the models page and the prices page show their figures first and their text below them as a guide under
+                // its own heading (ADR-0824, spec 102, spec 103); the mirror keeps that order.
+                $guide = $viewData['galleryGuide'] ?? $viewData['infoGuide'] ?? null;
                 $body = is_array($guide)
                     ? trim($listings."\n\n## ".MarkdownEscape::inline((string) $guide['title'])."\n\n".BlocksMarkdown::render(BlocksMarkdown::lowered(BlocksMarkdown::withoutFaq($blocks))))
-                    : trim($body."\n\n".$listings);
+                    // The reviews page shows its scale, rules and ledger above its guide (spec 109); the mirror keeps that order.
+                    : (is_array($viewData['info']['ledger'] ?? null) ? trim($listings."\n\n".$body) : trim($body."\n\n".$listings));
                 // The path the visitor sees above the title, one line: the same items, in the same order (the page's breadcrumb).
                 $trail = implode(' › ', array_map(fn (array $crumb): string => isset($crumb['url']) ? '['.$crumb['label'].']('.$this->addressOfPath($crumb['url'], $locale).')' : $crumb['label'], $viewData['breadcrumbs']));
             }
@@ -608,7 +629,7 @@ final readonly class MarkdownMirror
                 'trail' => $trail,
                 'facts' => $facts,
                 'body' => $body,
-                'faq' => array_map(static fn (array $item): array => ['question' => $item['question'], 'answer' => RichText::plain($item['answer'])], [...PageBlocks::faqItems(['blocks' => $blocks]), ...$this->resolver->faqOf($this->resolver->row(SeoTarget::of($model), $locale)), ...($model instanceof Page ? $this->faqs->forPage($model->kind, $locale) : [])]),
+                'faq' => array_map(static fn (array $item): array => ['question' => $liveFacts->fill($item['question'], $locale), 'answer' => RichText::plain($liveFacts->fill($item['answer'], $locale))], [...PageBlocks::faqItems(['blocks' => $blocks]), ...$this->resolver->faqOf($this->resolver->row(SeoTarget::of($model), $locale)), ...($model instanceof Page ? $this->faqs->forPage($model->kind, $locale) : [])]),
                 'related' => $this->withoutRepeats([...($model instanceof Post ? array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->url($link['slug'], $locale)], $this->related->categories($locale)) : []), ...$contextual]),
             ]);
         });

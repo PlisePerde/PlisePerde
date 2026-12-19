@@ -32,6 +32,12 @@ final class TurkishText
     /** Turkish conjunctions stay lower case inside a title (turkish-writing.md 13.4, ADR 0095). */
     private const array TITLE_CONJUNCTIONS = ['ve', 'ile', 'veya'];
 
+    /** Short forms a heading writes in lower case on purpose: "Plise Perde vs Stor Perde", a unit, a brand spelled in lower case. */
+    private const array LOWER_CASE_FORMS = ['vs', 'vs.', 'm²', 'mm', 'cm', 'iyzico'];
+
+    /** Punctuation around a word that does not change which word it is. */
+    private const string HEADING_PUNCTUATION = '.,:;!?()"“”‘’«»';
+
     /** @var array<string, Transliterator> */
     private array $transliterators = [];
 
@@ -87,6 +93,31 @@ final class TurkishText
         }
 
         return implode('', $titled);
+    }
+
+    /**
+     * A Turkish heading as TRK-07 writes it, without touching what is already upper case: every word, and every part of a hyphenated
+     * word, starts with a capital ("Karabük plise perde: ölçü ve kargo" → "Karabük Plise Perde: Ölçü ve Kargo", "E-posta" → "E-Posta");
+     * the conjunctions after the first word stay lower case, and the other letters keep their case, so "KDV", "WhatsApp" and "m²"
+     * are kept (TRK-07a). The short forms written in lower case on purpose ("vs") and the live tokens ("{year}") are kept too.
+     */
+    public function heading(string $text, string $locale = 'tr'): string
+    {
+        $isFirstWord = true;
+        $parts = preg_split('/(\s+)/u', $text, -1, PREG_SPLIT_DELIM_CAPTURE | PREG_SPLIT_NO_EMPTY) ?: [];
+
+        foreach ($parts as $index => $part) {
+            if (trim($part) === '') {
+                continue;
+            }
+
+            $bare = $this->lower(trim($part, self::HEADING_PUNCTUATION), $locale);
+            $keep = (! $isFirstWord && in_array($bare, self::TITLE_CONJUNCTIONS, true)) || in_array($bare, self::LOWER_CASE_FORMS, true) || str_contains($part, '{');
+            $parts[$index] = $keep ? $part : (string) preg_replace_callback('/(^|-)([\p{P}]*)(\p{Ll})/u', fn (array $match): string => $match[1].$match[2].$this->upper($match[3], $locale), $part);
+            $isFirstWord = false;
+        }
+
+        return implode('', $parts);
     }
 
     /**

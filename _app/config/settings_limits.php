@@ -117,6 +117,7 @@ return [
     ],
     'general' => [
         'admin_table_page_size' => ['min' => 5, 'max' => 100],
+        'founding_year' => ['min' => 1900, 'max' => 2100],
         'dealer_code_min_digits' => ['min' => 1],
         'dealer_number_start' => ['min' => 1],
     ],

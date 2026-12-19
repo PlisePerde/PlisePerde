@@ -19,7 +19,7 @@
             @if (($item['picture'] ?? null) !== null)
                 <x-store.link :href="$item['url']" class="tap block"><img src="{{ $item['picture']->url }}" srcset="{{ $item['picture']->srcset }}" sizes="18rem" alt="{{ $item['label'] }}" @if (filled($item['label'])) title="{{ $item['label'] }}" @endif width="{{ $item['picture']->width }}" height="{{ $item['picture']->height }}" loading="lazy" decoding="async" class="aspect-4/3 w-full border border-border object-cover"></x-store.link>
             @endif
-            <x-store.link :href="$item['url']" class="tap inline-flex items-center gap-2 text-sm underline">{{ __('store.see_all', ['name' => $item['label']]) }}<x-store.icon name="arrow-right" size="sm" /></x-store.link>
+            <x-store.link :href="$item['url']" class="tap inline-flex items-center gap-2 text-sm">{{ __('store.see_all', ['name' => $item['label']]) }}<x-store.icon name="arrow-right" size="sm" /></x-store.link>
         </div>
     </div>
 </div>

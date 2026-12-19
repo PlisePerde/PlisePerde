@@ -33,7 +33,7 @@
                     <p class="type-body">{{ $request['account'] }}</p>
                 @endif
                 @if ($request['exchange_url'])
-                    <x-store.link :href="$request['exchange_url']" :standalone="true" class="type-body self-start underline">{{ __('returns.page.exchange_link') }}</x-store.link>
+                    <x-store.link :href="$request['exchange_url']" :standalone="true" class="type-body self-start">{{ __('returns.page.exchange_link') }}</x-store.link>
                 @endif
                 @if ($request['can_reply'])
                     <form wire:submit="reply('{{ $request['id'] }}')" class="flex min-w-0 flex-col gap-stack" data-error-title-prefix="{{ __('ds2_checkout.error_title_prefix') }}" novalidate>

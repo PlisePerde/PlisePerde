@@ -86,7 +86,7 @@ final readonly class ComparisonPages
                 $path = $paths[trim((string) ($row[0] ?? ''))] ?? null;
 
                 if (is_string($path)) {
-                    $row[0] = new HtmlString(Blade::render('<x-store.link :href="$href" class="underline">{{ $text }}</x-store.link>', ['href' => $path, 'text' => $row[0]]));
+                    $row[0] = new HtmlString(Blade::render('<x-store.link :href="$href">{{ $text }}</x-store.link>', ['href' => $path, 'text' => $row[0]]));
                 }
 
                 return $row;

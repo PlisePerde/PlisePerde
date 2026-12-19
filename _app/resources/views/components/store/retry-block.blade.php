@@ -23,7 +23,7 @@
             <span>{{ $retryText }}</span>
         </x-store.button>
         @if ($reportUrl !== null)
-            <x-store.link :href="$reportUrl" class="tap inline-flex items-center text-text-strong underline underline-offset-2" data-report>{{ __('states.report') }}</x-store.link>
+            <x-store.link :href="$reportUrl" class="tap inline-flex items-center text-text-strong" data-report>{{ __('states.report') }}</x-store.link>
         @endif
     </div>
 </div>

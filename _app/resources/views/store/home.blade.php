@@ -35,6 +35,10 @@
         @endif
 
         @include('store.partials.page-faq', ['count' => count($faq), 'askedOn' => '/'.ltrim((string) parse_url($canonical, PHP_URL_PATH), '/'), 'target' => \App\ValueObjects\SeoTarget::route(\App\ValueObjects\SeoTarget::ROUTE_HOME)->key()])
+        @foreach ($blocks ?? [] as $index => $block)
+            @continue($block['type'] !== 'article')
+            @include('store.home-blocks.article', ['block' => $block, 'number' => sprintf('%02d', $index + 1)])
+        @endforeach
     </div>
     </div>
 

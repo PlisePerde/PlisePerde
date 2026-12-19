@@ -63,12 +63,7 @@ final readonly class LlmsHeader
             return null;
         }
 
-        $provinces = Province::query()
-            ->whereIn('official_code', Province::officialCodes($this->services->service_provinces))
-            ->where('is_active', true)
-            ->orderBy('sort_order')
-            ->pluck('name')
-            ->all();
+        $provinces = Province::namesInOrder($this->services->service_provinces);
 
         return $provinces === [] ? null : (string) __('llms.service_area', ['provinces' => implode(', ', $provinces)], $locale);
     }

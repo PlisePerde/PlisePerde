@@ -189,7 +189,12 @@ final class MediaFilesTable
     private static function thumbnail(): ImageColumn
     {
         // ImageColumn treats anything that is not an absolute URL as a path on a disk and drops it, so the relative media URL is made absolute.
-        return ImageColumn::make('thumbnail')->label('')->state(static fn (Media $record): ?string => $record->hasGeneratedConversion('thumbnail') ? url($record->getUrl('thumbnail')) : null)->square();
+        return ImageColumn::make('thumbnail')->label('')->state(static function (Media $record): ?string {
+            // A video shows the cover picture that was taken from it (spec 110).
+            $source = $record->isVideo() && $record->videoPosterId() !== null ? Media::query()->find($record->videoPosterId()) : $record;
+
+            return $source instanceof Media && $source->hasGeneratedConversion('thumbnail') ? url($source->getUrl('thumbnail')) : null;
+        })->square();
     }
 
     private static function fileName(): TextColumn

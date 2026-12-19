@@ -16,7 +16,7 @@ return [
     'services' => [
         'booking_horizon_days' => 'Gün, en çok 730. Alınabilir ilk günden sonra sayılır. Boş bırakılırsa :horizon gün uygulanır. Personelin girdiği talepler bu sınıra bağlı değildir.',
         'travel_buffer_minutes' => 'Dakika, en çok 480. Aynı ekibin iki randevusu arasında yol için boş kalması gereken süre. Daha yakın planlama için gerekçe istenir; 0 yazılırsa denetlenmez.',
-        'installation_product_id' => 'Montaj hizmeti olarak satılan hizmet ürünü.',
+        'installation_product_id' => 'Montaj hizmeti olarak satılan hizmet ürünü. Boşsa montaj sepette satılmaz, randevuyla yapılır.',
         'measurement_product_id' => 'Ölçü alma hizmeti olarak satılan hizmet ürünü.',
         'appointment_lead_days' => 'Gün. Müşteri bugünden en az bu kadar sonrasına randevu isteyebilir.',
         'customer_cancel_cutoff_hours' => 'Saat. Randevuya bundan az süre kalınca müşteri iptal edemez; boşsa varsayılan uygulanır.',
@@ -186,6 +186,8 @@ return [
         'dealer_code_min_digits' => 'Hane. Bayi kodunun sayı bölümü kısaysa başına sıfır eklenir.',
         'admin_table_page_size' => 'Satır sayısı (5–100). Yönetim panelindeki listelerin ve tabloların açılışta kaç satır göstereceği; tablonun üstündeki “Sayfa Başına” menüsü 10, 25, 50, 100 ve seçtiğiniz sayıyı sunar. Kendi sayfa boyutunu seçen birkaç özel tablo bundan etkilenmez.',
         'dealer_number_start' => 'Sayı. Henüz bayi numarası yokken ilk bayiye bu numara verilir; sonrakiler en büyük numaradan devam eder.',
+        'dealer_extra_countries' => 'Satış bölgelerinde olmayan, bayilik başvurusu kabul edilen ülkeler. Bayilik sayfasında bayraklarıyla "koşullar başvuruda belirlenir" notuyla görünür; bu ülkelere sitede satış açılmaz.',
+        'dealer_featured_countries' => 'Bayilik sayfasında büyük kartla, bu sırayla gösterilen ülkeler. Bayilik ağında olmayan ülke atlanır.',
     ],
     'inventory' => [
         'count_variance_threshold_basis_points' => 'Kayıtlı miktara göre fark bu oranı aşarsa sayımı, satırları saymamış başka bir kişi onaylar. 1000 = %10. Boş bırakılırsa kural uygulanmaz.',
@@ -225,6 +227,11 @@ return [
         'size_step_mm' => 'Milimetre. En ve boy, fiyat için bu basamağın katına yukarı yuvarlanır.',
         'flat_price_area_mm2' => 'mm² (1 m² = 1.000.000). Bu alana kadar olan ölçü sabit alanla, üstü gerçek alanla fiyatlanır.',
         'atlas_sizes' => 'Santimetre, "en x boy" biçiminde (örnek 100x150). Fiyatlar sayfasındaki harita ilk ölçüyle açılır; fiyat listesi tablosu 1 m²\'den büyük olanları küçük alandan büyüğe gösterir.',
+        'receipt_size' => 'Santimetre, "en x boy" biçiminde (örnek 87x143). Fiyatlar sayfasındaki fiş bu pencereyi satır satır fiyatlar. Yuvarlama görünsün diye tam olmayan bir ölçü seçin.',
+        'receipt_mounting' => 'Fişte ek ücretiyle görünen montaj şekli. Ürün bu montajı sunmuyorsa ürünün varsayılan montajı yazılır.',
+        'grid_widths_cm' => 'Santimetre. Fiyatlar sayfasındaki en × boy tablosunun sütunları; soldan sağa bu sırayla.',
+        'calculator_examples' => 'Santimetre, "en x boy" biçiminde (örnek 87x143). Fiyat Hesaplama sayfasındaki Örnek Hesaplar tablosu bu ölçüleri bu sırayla, ilk modelin ilk ürünüyle satır satır hesaplar; formül bandı yuvarlanan ilk ölçüyü kullanır.',
+        'grid_heights_cm' => 'Santimetre. En × boy tablosunun satırları; yukarıdan aşağı bu sırayla.',
     ],
     'production' => [
         'packing_days' => 'İş günü. Üretim bitişinden sonra teslim tahminine eklenir.',

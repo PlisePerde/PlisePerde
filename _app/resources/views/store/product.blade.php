@@ -139,7 +139,7 @@
                             <x-store.production-line :days="$leadDays" :text="$leadText" :estimated-date="$estimatedDelivery" />
                         @endif
                         @if ($brandLink !== null)
-                            <p class="type-data break-words" data-product-brand>{{ __('store.brands.by') }} <x-store.link class="font-semibold underline" :href="$brandLink['path']">{{ $brandLink['name'] }}</x-store.link></p>
+                            <p class="type-data break-words" data-product-brand>{{ __('store.brands.by') }} <x-store.link class="font-semibold" :href="$brandLink['path']">{{ $brandLink['name'] }}</x-store.link></p>
                         @endif
                         @if ($sku)
                             <p class="type-data break-words">{{ __('product_page.sku') }}: <bdi dir="ltr" class="inline-block font-semibold" data-product-sku x-data="{ sku: @js($sku) }" x-on:product-sku-changed.window="sku = $event.detail.sku" x-text="sku">{{ $sku }}</bdi></p>
@@ -152,7 +152,7 @@
                 @if (! $isMadeToMeasure && $withdrawalDays !== null)
                     <p class="type-body" data-withdrawal-period>{{ trans_choice('store.wizard.withdrawal_period', $withdrawalDays, ['days' => $withdrawalDays]) }}</p>
                 @endif
-                <x-store.store-rating class="text-text-body" />
+                <x-store.store-rating class="border border-border p-card-compact text-text-body" />
             </div>
 
             <div class="min-w-0">
@@ -250,12 +250,12 @@
                     @if ($deliveryLinks !== [])
                         <ul role="list" class="flex min-w-0 flex-wrap gap-x-group gap-y-title-desc">
                             @foreach ($deliveryLinks as $link)
-                                <li class="min-w-0"><x-store.link :href="$link['url']" class="tap inline-flex items-center gap-1.5 underline">{{ $link['label'] }}<x-store.icon name="arrow-right" size="sm" /></x-store.link></li>
+                                <li class="min-w-0"><x-store.link :href="$link['url']" class="tap inline-flex items-center gap-1.5">{{ $link['label'] }}<x-store.icon name="arrow-right" size="sm" /></x-store.link></li>
                             @endforeach
                         </ul>
                     @else
                         <p>{{ __('storefront_states.delivery_ask') }}</p>
-                        <p><x-store.link :href="app(\App\Services\Routing\StorePages::class)->url('contact')" class="tap inline-flex items-center underline">{{ __('storefront_states.contact') }}</x-store.link></p>
+                        <p><x-store.link :href="app(\App\Services\Routing\StorePages::class)->url('contact')" class="tap inline-flex items-center">{{ __('storefront_states.contact') }}</x-store.link></p>
                     @endif
                 </div>
             </x-store.tab-panel>
@@ -328,7 +328,7 @@
             <h2 id="guides-heading" class="type-section-title">{{ __('seo.guides') }}</h2>
             <ul role="list" class="flex flex-wrap gap-x-6 gap-y-2">
                 @foreach ($guides as $guide)
-                    <li><x-store.link :href="$guide['url']" class="tap inline-flex min-h-11 items-center break-words underline">{{ $guide['name'] }}</x-store.link></li>
+                    <li><x-store.link :href="$guide['url']" class="tap inline-flex min-h-11 items-center break-words">{{ $guide['name'] }}</x-store.link></li>
                 @endforeach
             </ul>
         </nav>

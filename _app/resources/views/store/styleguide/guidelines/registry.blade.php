@@ -18,7 +18,7 @@
     <section class="flex flex-col gap-4" aria-labelledby="registry-intro">
         <x-store.section-heading number="R1" eyebrow="Registry" title="Component registry" />
         <p id="registry-intro" class="max-w-prose text-gray-700">Every storefront component has a registry entry in <code class="tabular-nums">config/design-system.php</code>: status, the version it first shipped in, its parts, when to use it and when not to, and the accessibility contract. Design system version {{ $components->version() }}.</p>
-        <p><x-store.link class="tabular-nums text-sm underline" :href="route('store.styleguide.tokens')" download="tokens.json" data-tokens-download>Download tokens.json (W3C DTCG)</x-store.link></p>
+        <p><x-store.link class="tabular-nums text-sm" :href="route('store.styleguide.tokens')" download="tokens.json" data-tokens-download>Download tokens.json (W3C DTCG)</x-store.link></p>
 
         <div class="specimens">
             <h3 class="heading-card">Status legend</h3>
@@ -35,7 +35,7 @@
 
         <nav aria-label="Registry categories" class="flex flex-wrap gap-2" data-registry-nav>
             @foreach ($groups as $category => $entries)
-                <x-store.link class="tap inline-flex items-center border border-border px-3 text-sm underline" href="#registry-{{ \Illuminate\Support\Str::slug($category) }}">{{ $category }} ({{ count($entries) }})</x-store.link>
+                <x-store.link class="tap inline-flex items-center border border-border px-3 text-sm" href="#registry-{{ \Illuminate\Support\Str::slug($category) }}">{{ $category }} ({{ count($entries) }})</x-store.link>
             @endforeach
         </nav>
     </section>

@@ -19,7 +19,7 @@
                     <div class="flex min-h-11 min-w-0 flex-wrap items-center justify-between gap-x-group gap-y-1">
                         <h2 id="{{ $column['id'] }}" class="type-section-title min-w-0 break-words">{{ $column['title'] }}</h2>
                         @if (($column['all'] ?? null) !== null)
-                            <x-store.link :href="$column['all']" class="tap group/all type-label inline-flex min-w-0 items-center gap-1 text-text-strong" data-home-cta="store-reviews-all"><span class="underline decoration-border-strong underline-offset-4 transition-colors duration-150 group-hover/all:decoration-text-strong">{{ __('product_reviews.page.all') }}</span><x-store.icon name="arrow-right" size="sm" class="transition-transform duration-150 group-hover/all:translate-x-0.5 rtl:rotate-180" /></x-store.link>
+                            <x-store.link :href="$column['all']" class="tap group/all type-label inline-flex min-w-0 items-center gap-1 text-text-strong" data-home-cta="store-reviews-all"><span>{{ __('product_reviews.page.all') }}</span><x-store.icon name="arrow-right" size="sm" class="transition-transform duration-150 group-hover/all:translate-x-0.5 rtl:rotate-180" /></x-store.link>
                         @endif
                     </div>
                     {{-- The measure and the time line on one row: the rating at the start, the line that turns the reviews across from it; on a phone the line goes under the rating. --}}
@@ -42,21 +42,21 @@
                                     @for ($i = 0; $i < $total; $i++)
                                         <li class="flex-1">
                                             <button type="button" class="group/seg flex h-11 w-full items-center" aria-label="{{ __('media.go_to_slide', ['number' => $i + 1]) }}" @if ($i === 0) aria-current="true" @endif x-bind:aria-current="markFor({{ $i }})" x-bind:data-done="{{ $i }} < index ? 'true' : null" x-on:click="go({{ $i }})" data-rotator-segment>
-                                                <span class="relative block h-0.5 w-full overflow-hidden bg-border-strong transition-colors duration-150 group-hover/seg:bg-text-muted"><span class="absolute inset-0 bg-text-strong" x-on:animationend="filled({{ $i }})" data-rotator-fill></span></span>
+                                                <span class="relative block h-0.5 w-full overflow-hidden bg-border-strong group-hover/seg:bg-text-muted"><span class="absolute inset-0 bg-text-strong" x-on:animationend="filled({{ $i }})" data-rotator-fill></span></span>
                                             </button>
                                         </li>
                                     @endfor
                                 </ul>
                                 <div class="flex shrink-0">
                                     <button type="button" class="tap group/arrow grid size-11 place-items-center" aria-label="{{ __('media.pause_autoplay') }}" x-bind:aria-label="toggleLabel" x-on:click="toggle" data-rotator-pause>
-                                        <span class="grid size-8 place-items-center transition-colors duration-150 group-hover/arrow:bg-surface-inverse group-hover/arrow:text-text-inverse">
+                                        <span class="grid size-8 place-items-center group-hover/arrow:bg-surface-inverse group-hover/arrow:text-text-inverse">
                                             <x-store.icon name="pause" size="sm" x-show="! stopped" />
                                             <x-store.icon name="play" size="sm" x-show="stopped" x-cloak />
                                         </span>
                                     </button>
                                     @foreach (['previous' => 'chevron-left', 'next' => 'chevron-right'] as $step => $icon)
                                         <button type="button" class="tap group/arrow grid size-11 place-items-center" aria-label="{{ __('media.'.$step.'_slide') }}" x-on:click="{{ $step }}">
-                                            <span class="grid size-8 place-items-center border border-border-strong transition-colors duration-150 group-hover/arrow:bg-surface-inverse group-hover/arrow:text-text-inverse"><x-store.icon :name="$icon" size="sm" class="rtl:rotate-180" /></span>
+                                            <span class="grid size-8 place-items-center border border-border-strong group-hover/arrow:bg-surface-inverse group-hover/arrow:text-text-inverse"><x-store.icon :name="$icon" size="sm" class="rtl:rotate-180" /></span>
                                         </button>
                                     @endforeach
                                 </div>
@@ -107,9 +107,9 @@
                                         @endif
                                         <span class="flex min-w-0 flex-1 flex-col">
                                             <span class="type-caption">{{ __('store.offers.view') }}</span>
-                                            <span class="type-label break-words text-text-strong underline decoration-transparent underline-offset-4 transition-colors duration-150 group-hover/product:decoration-text-strong">{{ $review['product'] }}</span>
+                                            <span class="type-label break-words text-text-strong">{{ $review['product'] }}</span>
                                         </span>
-                                        <span class="grid size-8 shrink-0 place-items-center border border-border-strong transition-colors duration-150 group-hover/product:bg-surface-inverse group-hover/product:text-text-inverse" aria-hidden="true"><x-store.icon name="arrow-right" size="sm" class="rtl:rotate-180" /></span>
+                                        <span class="grid size-8 shrink-0 place-items-center border border-border-strong group-hover/product:bg-surface-inverse group-hover/product:text-text-inverse" aria-hidden="true"><x-store.icon name="arrow-right" size="sm" class="rtl:rotate-180" /></span>
                                     </x-store.link>
                                 @endif
                             </figcaption>

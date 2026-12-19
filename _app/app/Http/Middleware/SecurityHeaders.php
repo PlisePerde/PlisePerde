@@ -92,6 +92,8 @@ final readonly class SecurityHeaders
             'img-src' => [config()->string('uploads.product_video.cover_host')],
         ]);
 
+        $sources = $this->merged($sources, (array) $request->attributes->get('video_hosts', []));
+
         return $this->merged($this->merged($sources, $this->turnstileSources($request)), app(ViteDevCspSources::class)->sources());
     }
 

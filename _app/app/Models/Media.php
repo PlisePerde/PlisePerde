@@ -53,6 +53,28 @@ final class Media extends BaseMedia
     }
 
     /**
+     * A video of the library (spec 110): its cover, length and size are kept in the custom properties when it was uploaded.
+     */
+    public function isVideo(): bool
+    {
+        return str_starts_with((string) $this->mime_type, 'video/');
+    }
+
+    public function videoPosterId(): ?int
+    {
+        $id = $this->getCustomProperty('poster_media_id');
+
+        return is_int($id) ? $id : null;
+    }
+
+    public function videoSeconds(): ?int
+    {
+        $seconds = $this->getCustomProperty('duration_seconds');
+
+        return is_int($seconds) && $seconds > 0 ? $seconds : null;
+    }
+
+    /**
      * @param  Builder<Media>  $query
      * @return Builder<Media>
      */

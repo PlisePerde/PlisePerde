@@ -82,6 +82,7 @@ final readonly class HomeMirror
             'guides' => array_map(fn (array $link): array => ['name' => $link['name'], 'url' => $this->mirrorUrl($link['slug'], $locale)], $this->related->guides($locale)),
             'blog' => $this->blog($locale),
             'article' => $this->article($locale),
+            'about' => $this->about($locale),
             // The questions under the article (spec 097), as the page shows them.
             'faq' => $this->seo->faqOf($this->seo->row(SeoTarget::route(SeoTarget::ROUTE_HOME), $locale)),
         ]));
@@ -184,6 +185,30 @@ final readonly class HomeMirror
         }
 
         return array_values(array_unique(array_map(static fn (array $block): string => (string) ($block['type'] ?? ''), $blocks)));
+    }
+
+    /**
+     * The about section as the page shows it: the heading, the brand's paragraphs and the facts beside them (ADR-0853).
+     *
+     * @return array{title: string, paragraphs: list<string>, facts: list<array{label: string, value: string}>, link: array{label: string, url: string}|null}|null
+     */
+    private function about(string $locale): ?array
+    {
+        $block = collect($this->home->blocks($locale) ?? [])->first(static fn (array $block): bool => ($block['type'] ?? null) === 'about');
+
+        if (! is_array($block)) {
+            return null;
+        }
+
+        $link = $block['link'] ?? null;
+
+        return [
+            'title' => (string) $block['title'],
+            'subtitle' => $block['subtitle'] ?? null,
+            'paragraphs' => array_values(array_map(strval(...), (array) $block['paragraphs'])),
+            'facts' => array_values(array_map(static fn (array $fact): array => ['label' => (string) $fact['label'], 'value' => implode('; ', (array) $fact['lines'])], (array) $block['facts'])),
+            'link' => is_array($link) ? ['label' => (string) $link['label'], 'url' => url((string) $link['url'])] : null,
+        ];
     }
 
     /**
@@ -337,7 +362,7 @@ final readonly class HomeMirror
      * The price section as the page shows it: heading, sentence and, tab by tab, the category with its products and their
      * starting prices; null while the page shows no such section (the mirror then lists the newest products).
      *
-     * @return array{title: string, intro: string, groups: list<array{name: string, url: string, products: list<array{name: string, url: string, price: string|null}>}>}|null
+     * @return array{title: string, intro: string, groups: list<array{name: string, url: string, guide: array{title: string, url: string}|null, products: list<array{name: string, url: string, price: string|null}>}>}|null
      */
     private function prices(string $locale): ?array
     {
@@ -351,6 +376,7 @@ final readonly class HomeMirror
         $groups = array_values(array_map(fn (array $tab): array => [
             'name' => (string) $tab['name'],
             'url' => $mirror((string) $tab['url']),
+            'guide' => $block['guide_title'] === null || $tab['guide_url'] === null ? null : ['title' => (string) $block['guide_title'], 'url' => $mirror(explode('#', (string) $tab['guide_url'])[0])],
             'products' => array_values(array_map(fn (array $card): array => [
                 'name' => (string) $card['name'],
                 'url' => $mirror((string) $card['url']),

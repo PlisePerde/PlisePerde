@@ -78,7 +78,7 @@
                 @foreach ($groups as $group)
                     <section class="flex min-w-0 flex-col gap-group" aria-labelledby="sample-set-{{ $group['id'] }}" wire:key="sample-set-{{ $group['id'] }}" data-sample-set="{{ $group['id'] }}">
                         <div class="flex min-w-0 flex-wrap items-baseline justify-between gap-x-stack gap-y-title-desc border-b border-border pb-title-desc">
-                            <h3 id="sample-set-{{ $group['id'] }}" class="type-card-title break-words"><x-store.link :href="$group['path']" class="hover:underline" data-sample-set-link>{{ $group['name'] }}</x-store.link></h3>
+                            <h3 id="sample-set-{{ $group['id'] }}" class="type-card-title break-words"><x-store.link :href="$group['path']" data-sample-set-link>{{ $group['name'] }}</x-store.link></h3>
                             <p class="type-caption text-text-muted">{{ trans_choice('samples.set_count', $group['total'], ['count' => $group['total']]) }}</p>
                         </div>
                         <x-store.grid min="sm">

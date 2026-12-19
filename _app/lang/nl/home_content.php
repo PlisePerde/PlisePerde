@@ -58,6 +58,8 @@ return [
             'categories_link_label' => 'Linktekst (optioneel)',
             'categories_link_label_help' => 'Blijft het veld leeg, dan staat er ‘Alle modellen bekijken’.',
             'hidden_tabs' => 'Categorieën die niet in de tabs staan',
+            'tabs_guide_page' => 'Pagina ‘Modellengids’ (optioneel)',
+            'tabs_guide_page_help' => 'Het linkeruiteinde van de lijn onder elke tab linkt naar het deel van die categorie op deze pagina; de linktekst is de paginatitel. Blijft het veld leeg, dan staat alleen ‘Alles bekijken’ rechts.',
             'open_categories' => 'Naar categorieën',
             'starting_notice' => 'Deze talen tonen de kant-en-klare indeling van de winkel: :languages. Wijzig een onderdeel en publiceer.',
             'sources' => [
@@ -166,6 +168,11 @@ return [
         'faq_title' => 'Veelgestelde vragen',
         'contact_title' => 'Contact',
         'phone' => 'Telefoon',
+        'about_link' => 'Maak kennis met het merk',
+        'about_founded' => 'Opgericht',
+        'about_place' => 'Winkeladres',
+        'about_hours' => 'Openingstijden',
+        'about_phone' => 'Telefoon',
         'email' => 'E-mail',
     ],
 ];

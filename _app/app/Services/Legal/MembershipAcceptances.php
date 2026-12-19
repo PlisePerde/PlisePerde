@@ -40,7 +40,7 @@ final class MembershipAcceptances
 
         $slug = config()->string('legal.pages.'.self::DOCUMENT.'.'.$locale, '');
         $name = e((string) __('store.legal.documents.'.self::DOCUMENT, [], $locale));
-        $label = $slug === '' ? $name : '<a href="'.e(app(ContentUrl::class)->path($slug, $locale)).'" target="_blank" rel="noopener" class="underline">'.$name.'</a>';
+        $label = $slug === '' ? $name : '<a href="'.e(app(ContentUrl::class)->path($slug, $locale)).'" target="_blank" rel="noopener">'.$name.'</a>';
 
         return new HtmlString((string) __('membership_terms.accept', ['name' => $label], $locale));
     }

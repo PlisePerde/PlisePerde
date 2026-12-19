@@ -44,8 +44,8 @@
             ],
             [
               "Kancalı",
-              "Kancalar pencere kanadının profiline takılır",
-              "Açılır pencere ve cam balkon kanatları",
+              "Kancalar cam balkon kanadının profiline takılır",
+              "Yalnız cam balkon kanatları",
               "Hayır"
             ],
             [
@@ -84,7 +84,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "Delik açmanıza izin var mı? Kiracıysanız ya da profile dokunmak istemiyorsanız bant, kanca ya da mıknatıs öne çıkar.",
+            "Delik açmanıza izin var mı? Kiracıysanız ya da profile dokunmak istemiyorsanız bant ya da mıknatıs öne çıkar; kanca yalnız cam balkonda kullanılır.",
             "Perde nereye tutunacak? Kanat, cam çıtası, duvar ve tavan ayrı yöntemler ister.",
             "Perde geniş mi, ağır mı? Geniş açıklıkta genellikle vida ya da braket daha güvenlidir.",
             "Elle mi, uzaktan mı çalışsın? Motor istiyorsanız güç yolunu en baştan planlayın."
@@ -105,7 +105,7 @@
           "items": [
             "Vidalı: profile kalıcı delik açar; söküldüğünde vida izi kalır.",
             "Yapışkanlı: yüzey tozlu, nemli ya da çok sıcaksa bant tutmaz; söküm iz bırakabilir.",
-            "Kancalı: yalnız açılır kanatlarda çalışır; kancanın oturacağı düz bir profil ister.",
+            "Kancalı: yalnız cam balkon kanadında çalışır; kancanın oturacağı düz bir profil ister.",
             "Portraylı: tutucuya uygun doğrama gerekir; terim üreticiden üreticiye değişir.",
             "Braketli: duvar malzemesine uygun dübel ister; alçıpanın taşıma gücü sınırlıdır.",
             "Mıknatıslı: yalnız uygun zeminde tutar; alüminyum, ahşap ve paslanmaz çelik kapı mıknatısı kavramaz.",
@@ -143,11 +143,11 @@
       "faq": [
         {
           "question": "Delik açmadan hangi montaj tipleri kullanılabilir?",
-          "answer": "Yapışkanlı tip bantla zemine tutunur, kancalı tip açılır kanadın profiline asılır, mıknatıslı tip çıtadaki eşe ya da demir yüzeye kenetlenir. Üçü de matkap istemez. Yapışkanlıda zemin temiz, kuru ve düz olmalıdır; kancalıda profil kancayı taşımalıdır; mıknatıslıda zemin çekimi tutmalıdır."
+          "answer": "Yapışkanlı tip bantla zemine tutunur, kancalı tip cam balkon kanadının profiline asılır, mıknatıslı tip çıtadaki eşe ya da demir yüzeye kenetlenir. Üçü de matkap istemez. Yapışkanlıda zemin temiz, kuru ve düz olmalıdır; kancalıda profil kancayı taşımalıdır; mıknatıslıda zemin çekimi tutmalıdır."
         },
         {
           "question": "Kiralık evde hangi montaj tipi uygundur?",
-          "answer": "Delik açmak istemiyorsanız yapışkanlı, kancalı ya da mıknatıslı tip uygundur. Kancalı tip kolay çıkar. Yapışkanlıda bant sökülürken iz kalabilir; bunu baştan bilmek gerekir."
+          "answer": "Delik açmak istemiyorsanız yapışkanlı ya da mıknatıslı tip uygundur. Mıknatıslı tip kolay çıkar. Yapışkanlıda bant sökülürken iz kalabilir; bunu baştan bilmek gerekir."
         },
         {
           "question": "Çatı penceresi ve eğimli camlar için hangi tip gerekir?",
@@ -206,8 +206,8 @@
             ],
             [
               "Hook",
-              "Hooks attach to the profile of the window sash",
-              "Opening windows and glazed balcony sashes",
+              "Hooks attach to the profile of the glass balcony sash",
+              "Glazed balcony sashes only",
               "No"
             ],
             [
@@ -246,7 +246,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "Are you allowed to drill? If you rent or do not want to touch the profile, tape, hooks or magnets come first.",
+            "Are you allowed to drill? If you rent or do not want to touch the profile, tape or magnets come first; hooks are used only on glass balconies.",
             "What will the blind attach to? A sash, a glazing bead, a wall and a ceiling each call for a different method.",
             "Is the blind wide or heavy? On a wide opening, screws or brackets are usually safer.",
             "Should it work by hand or by remote? If you want a motor, plan the power route from the start."
@@ -267,7 +267,7 @@
           "items": [
             "Screwed: drills permanent holes in the profile; screw marks remain after removal.",
             "Adhesive: tape does not hold if the surface is dusty, damp or very hot; removal may leave marks.",
-            "Hook: works only on opening sashes; needs a flat profile for the hook to sit on.",
+            "Hook: works only on glass balcony sashes; needs a flat profile for the hook to sit on.",
             "Portray: needs a frame that suits the holder; the term varies from maker to maker.",
             "Bracket: needs a wall plug suited to the wall material; drywall has limited load capacity.",
             "Magnetic: holds only on a suitable surface; aluminum, wood and stainless steel doors do not grip a magnet.",
@@ -305,11 +305,11 @@
       "faq": [
         {
           "question": "Which mounting types can be used without drilling?",
-          "answer": "The adhesive type holds to the surface with tape, the hook type hangs on the profile of an opening sash, and the magnetic type locks onto a counterpart on the bead or an iron surface. None needs a drill. With adhesive, the surface must be clean, dry and flat; with hooks, the profile must be able to carry the hook; with magnets, the surface must hold the pull."
+          "answer": "The adhesive type holds to the surface with tape, the hook type hangs on the profile of a glass balcony sash, and the magnetic type locks onto a counterpart on the bead or an iron surface. None needs a drill. With adhesive, the surface must be clean, dry and flat; with hooks, the profile must be able to carry the hook; with magnets, the surface must hold the pull."
         },
         {
           "question": "Which mounting type suits a rented home?",
-          "answer": "If you do not want to drill, the adhesive, hook or magnetic type is suitable. The hook type comes off easily. With adhesive, marks may remain when the tape is removed; it is best to know this in advance."
+          "answer": "If you do not want to drill, the adhesive or magnetic type is suitable. The magnetic type comes off easily. With adhesive, marks may remain when the tape is removed; it is best to know this in advance."
         },
         {
           "question": "Which type is needed for roof windows and sloped glass?",
@@ -368,8 +368,8 @@
             ],
             [
               "Haken",
-              "Die Haken werden in das Profil des Fensterflügels eingehängt",
-              "Öffnende Fenster- und Glasbalkonflügel",
+              "Die Haken werden in das Profil des Glasbalkonflügels eingehängt",
+              "Nur Glasbalkonflügel",
               "Nein"
             ],
             [
@@ -408,7 +408,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "Dürfen Sie bohren? Als Mieter oder bei Rahmen, die Sie nicht anfassen möchten, bieten sich Klebeband, Haken oder Magnet an.",
+            "Dürfen Sie bohren? Als Mieter oder bei Rahmen, die Sie nicht anfassen möchten, bieten sich Klebeband oder Magnet an; Haken gibt es nur am Glasbalkon.",
             "Woran soll das Plissee halten? Flügel, Glasleiste, Wand und Decke verlangen unterschiedliche Methoden.",
             "Ist das Plissee breit oder schwer? Bei großen Öffnungen sind Schrauben oder Winkel meist sicherer.",
             "Manuell oder per Fernbedienung? Wer einen Motor möchte, plant den Stromweg von Anfang an."
@@ -429,7 +429,7 @@
           "items": [
             "Schrauben: Sie hinterlassen dauerhafte Löcher im Profil; nach dem Ausbau bleiben Schraubspuren.",
             "Klebeband: Bei staubigem, feuchtem oder sehr heißem Untergrund haftet das Band nicht; beim Entfernen können Spuren bleiben.",
-            "Haken: Sie funktionieren nur an öffnenden Flügeln und brauchen ein ebenes Profil für den Haken.",
+            "Haken: Sie funktionieren nur an Glasbalkonflügeln und brauchen ein ebenes Profil für den Haken.",
             "Portray: Der Rahmen muss zu den Haltern passen; der Begriff wechselt von Hersteller zu Hersteller.",
             "Winkel: Sie brauchen Dübel passend zum Wandmaterial; die Tragkraft von Gipskarton ist begrenzt.",
             "Magnet: Er hält nur auf geeignetem Untergrund; Aluminium, Holz und Edelstahl halten keinen Magneten.",
@@ -467,11 +467,11 @@
       "faq": [
         {
           "question": "Welche Montagearten funktionieren ohne Bohren?",
-          "answer": "Der Typ mit Klebeband haftet per Band am Untergrund, der Typ mit Haken hängt im Profil des Flügels, der Typ mit Magnet rastet an einem Gegenstück an der Leiste oder an einer Eisenfläche ein. Keiner braucht eine Bohrmaschine. Beim Klebeband muss der Untergrund sauber, trocken und eben sein; beim Haken muss das Profil den Haken tragen; beim Magnet muss der Untergrund die Anziehung halten."
+          "answer": "Der Typ mit Klebeband haftet per Band am Untergrund, der Typ mit Haken hängt im Profil des Glasbalkonflügels, der Typ mit Magnet rastet an einem Gegenstück an der Leiste oder an einer Eisenfläche ein. Keiner braucht eine Bohrmaschine. Beim Klebeband muss der Untergrund sauber, trocken und eben sein; beim Haken muss das Profil den Haken tragen; beim Magnet muss der Untergrund die Anziehung halten."
         },
         {
           "question": "Welche Montageart passt für eine Mietwohnung?",
-          "answer": "Wer nicht bohren möchte, wählt Klebeband, Haken oder Magnet. Der Typ mit Haken lässt sich leicht entfernen. Beim Klebeband können nach dem Abziehen Spuren bleiben; das sollten Sie vorher wissen."
+          "answer": "Wer nicht bohren möchte, wählt Klebeband oder Magnet. Der Typ mit Magnet lässt sich leicht entfernen. Beim Klebeband können nach dem Abziehen Spuren bleiben; das sollten Sie vorher wissen."
         },
         {
           "question": "Welcher Typ passt für Dachfenster und schräge Gläser?",
@@ -530,8 +530,8 @@
             ],
             [
               "Haken",
-              "De haken worden aan het profiel van de raamvleugel gehangen",
-              "Draaiende raam- en glazen-balkonvleugels",
+              "De haken worden aan het vleugelprofiel van een glazen balkon gehangen",
+              "Alleen vleugels van glazen balkons",
               "Nee"
             ],
             [
@@ -570,7 +570,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "Mag u boren? Huurt u, of wilt u het profiel niet aanraken? Dan komen tape, haken of een magneet naar voren.",
+            "Mag u boren? Huurt u, of wilt u het profiel niet aanraken? Dan komen tape of een magneet naar voren; haken worden alleen bij een glazen balkon gebruikt.",
             "Waaraan komt het gordijn te hangen? Raamvleugel, glaslat, muur en plafond vragen elk een andere methode.",
             "Is het gordijn breed of zwaar? Bij een brede opening zijn schroeven of beugels meestal veiliger.",
             "Moet het met de hand of op afstand werken? Wilt u een motor, plan dan de voeding vooraf."
@@ -591,7 +591,7 @@
           "items": [
             "Schroeven: er komen blijvende gaten in het profiel; na demontage blijven schroefsporen achter.",
             "Tape: bij een stoffige, vochtige of erg warme ondergrond blijft de tape niet zitten; bij demontage kan een spoor achterblijven.",
-            "Haken: werkt alleen op draaiende vleugels en vraagt een vlak profiel waarop de haak kan rusten.",
+            "Haken: werkt alleen op de vleugel van een glazen balkon en vraagt een vlak profiel waarop de haak kan rusten.",
             "Portray: vraagt een kozijn dat bij de houder past; de term verschilt per fabrikant.",
             "Beugels: vragen een plug die bij het muurmateriaal past; het draagvermogen van gipsplaat is beperkt.",
             "Magneet: houdt alleen op een geschikt oppervlak; aluminium, hout en roestvrij staal houden geen magneet vast.",
@@ -629,11 +629,11 @@
       "faq": [
         {
           "question": "Welke montagetypes kunnen zonder te boren?",
-          "answer": "Het type met tape plakt aan de ondergrond, het type met haken hangt aan het profiel van een draaiende vleugel en het type met magneet klikt vast op een tegenstuk op de glaslat of op een ijzeren oppervlak. Geen van drieën heeft een boormachine nodig. Bij tape moet de ondergrond schoon, droog en vlak zijn; bij haken moet het profiel de haak kunnen dragen; bij een magneet moet de ondergrond de aantrekking vasthouden."
+          "answer": "Het type met tape plakt aan de ondergrond, het type met haken hangt aan het vleugelprofiel van een glazen balkon en het type met magneet klikt vast op een tegenstuk op de glaslat of op een ijzeren oppervlak. Geen van drieën heeft een boormachine nodig. Bij tape moet de ondergrond schoon, droog en vlak zijn; bij haken moet het profiel de haak kunnen dragen; bij een magneet moet de ondergrond de aantrekking vasthouden."
         },
         {
           "question": "Welk montagetype past bij een huurwoning?",
-          "answer": "Wilt u niet boren, dan zijn de types met tape, haken of magneet geschikt. Het type met haken is eenvoudig te verwijderen. Bij tape kan er bij het losmaken een spoor achterblijven; dat is goed om vooraf te weten."
+          "answer": "Wilt u niet boren, dan zijn de types met tape of magneet geschikt. Het type met magneet is eenvoudig te verwijderen. Bij tape kan er bij het losmaken een spoor achterblijven; dat is goed om vooraf te weten."
         },
         {
           "question": "Welk type is nodig voor dakramen en schuine ruiten?",
@@ -692,8 +692,8 @@
             ],
             [
               "À crochets",
-              "Les crochets s'accrochent au profilé de l'ouvrant",
-              "Ouvrants de fenêtre et de balcon vitré",
+              "Les crochets s'accrochent au profilé de l'ouvrant d'un balcon vitré",
+              "Ouvrants de balcon vitré uniquement",
               "Non"
             ],
             [
@@ -732,7 +732,7 @@
           "type": "list",
           "ordered": true,
           "items": [
-            "Avez-vous le droit de percer ? Si vous êtes locataire ou ne voulez pas toucher au profilé, le ruban adhésif, les crochets ou l'aimant s'imposent.",
+            "Avez-vous le droit de percer ? Si vous êtes locataire ou ne voulez pas toucher au profilé, le ruban adhésif ou l'aimant s'imposent ; les crochets servent uniquement sur un balcon vitré.",
             "Où le store va-t-il se fixer ? L'ouvrant, la parclose, le mur et le plafond demandent chacun une méthode différente.",
             "Le store est-il large ou lourd ? Sur une grande ouverture, la vis ou la console est généralement plus sûre.",
             "Faut-il une manœuvre manuelle ou à distance ? Si vous voulez un moteur, prévoyez l'alimentation dès le départ."
@@ -753,7 +753,7 @@
           "items": [
             "Vissé : perce le profilé de façon permanente ; les trous de vis restent visibles après la dépose.",
             "Adhésif : le ruban ne tient pas si le support est poussiéreux, humide ou très chaud ; la dépose peut laisser des traces.",
-            "À crochets : ne fonctionne que sur les ouvrants ; exige un profilé plat pour poser le crochet.",
+            "À crochets : ne fonctionne que sur l'ouvrant d'un balcon vitré ; exige un profilé plat pour poser le crochet.",
             "Portray : exige un châssis compatible avec le support ; le terme varie d'un fabricant à l'autre.",
             "À consoles : exige une cheville adaptée au mur ; la plaque de plâtre porte peu de charge.",
             "Magnétique : ne tient que sur un support adapté ; l'aluminium, le bois et l'inox ne retiennent pas l'aimant.",
@@ -791,11 +791,11 @@
       "faq": [
         {
           "question": "Quels types de pose évitent le perçage ?",
-          "answer": "Le type adhésif se fixe au support par ruban, le type à crochets s'accroche au profilé de l'ouvrant, le type magnétique s'enclenche sur une contre-pièce de la parclose ou sur une surface en fer. Aucun ne demande de perceuse. Avec l'adhésif, le support doit être propre, sec et plat ; avec les crochets, le profilé doit pouvoir les porter ; avec l'aimant, le support doit retenir l'attraction."
+          "answer": "Le type adhésif se fixe au support par ruban, le type à crochets s'accroche au profilé de l'ouvrant d'un balcon vitré, le type magnétique s'enclenche sur une contre-pièce de la parclose ou sur une surface en fer. Aucun ne demande de perceuse. Avec l'adhésif, le support doit être propre, sec et plat ; avec les crochets, le profilé doit pouvoir les porter ; avec l'aimant, le support doit retenir l'attraction."
         },
         {
           "question": "Quel type de pose convient à un logement en location ?",
-          "answer": "Si vous ne voulez pas percer, le type adhésif, à crochets ou magnétique convient. Le type à crochets se retire facilement. Avec l'adhésif, des traces peuvent rester à la dépose ; mieux vaut le savoir dès le départ."
+          "answer": "Si vous ne voulez pas percer, le type adhésif ou magnétique convient. Le type magnétique se retire facilement. Avec l'adhésif, des traces peuvent rester à la dépose ; mieux vaut le savoir dès le départ."
         },
         {
           "question": "Quel type faut-il pour une fenêtre de toit ou un vitrage incliné ?",

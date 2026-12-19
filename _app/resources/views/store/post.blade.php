@@ -14,7 +14,7 @@
         @endif
             <x-store.content-blocks :blocks="$blocks" anchored />
             <p class="type-caption" data-byline>
-                @if ($author)@if ($authorUrl)<x-store.link :href="$authorUrl" rel="author" class="tap inline-flex min-h-11 items-center underline">{{ __('store.blog.by', ['author' => $author]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $author]) }}@endif · @endif
+                @if ($author)@if ($authorUrl)<x-store.link :href="$authorUrl" rel="author" class="tap inline-flex min-h-11 items-center">{{ __('store.blog.by', ['author' => $author]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $author]) }}@endif · @endif
                 <time datetime="{{ $published?->toDateString() }}">{{ $published ? app(\App\Services\Localization\ShopClock::class)->displayDate($published) : '' }}</time>
                 @if ($updated) · {{ __('store.blog.updated') }} <time datetime="{{ $updated->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($updated) }}</time>@endif
                 @if ($minutes) · {{ __('store.blog.minutes', ['count' => $minutes]) }}@endif
@@ -49,7 +49,7 @@
             <h2 id="post-categories-heading" class="type-section-title">{{ __('seo.related_categories') }}</h2>
             <ul role="list" class="flex flex-wrap gap-x-6 gap-y-2">
                 @foreach ($categories as $category)
-                    <li><x-store.link :href="$category['url']" class="tap inline-flex min-h-11 items-center break-words underline">{{ $category['name'] }}</x-store.link></li>
+                    <li><x-store.link :href="$category['url']" class="tap inline-flex min-h-11 items-center break-words">{{ $category['name'] }}</x-store.link></li>
                 @endforeach
             </ul>
         </nav>

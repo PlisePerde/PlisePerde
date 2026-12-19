@@ -5,255 +5,1430 @@
         "tr": {
             "title": "Plise Perde Bayilik",
             "slug": "plise-perde-bayilik",
-            "summary": "Ölçüye özel plise perde satışında iş ortağı olmak için bayilik sürecini ve başvuru adımlarını öğrenin.",
-            "meta_title": "Plise Perde Bayilik ve İş Ortaklığı",
-            "meta_description": "Ölçüye özel plise perde bayilik ağına katılmak için başvuru adımları, istenen bilgiler ve iş ortaklığı süreci.",
+            "summary": "Plise Perde Bayilik için Türkiye’de {dealer_province_count} ilden ve {dealer_europe_count} Avrupa ülkesinden başvuru alınır. Bayi fiyatının işleyişi, gümrük kuralları ve başvurunun beş durağı bu sayfadadır.",
+            "meta_title": "Plise Perde Bayilik: {dealer_province_count} İl ve {dealer_europe_count} Avrupa Ülkesinden Başvuru",
+            "meta_description": "Plise Perde Bayilik: {dealer_province_count} il ve {dealer_europe_count} Avrupa ülkesinden başvuru alınır. Bayi fiyatı, Gümrük Birliği, EFTA kuralları ve beş duraklı başvuru yolu tek sayfada.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "İş Ortaklığı"
+                    "text": "Plise Perde Bayiliği Kimlere Açık?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Bayilik ağımıza katılarak ölçüye özel üretim, şeffaf fiyatlandırma ve lojistik altyapımızdan yararlanabilirsiniz. Yurt içi ve yurt dışı gönderim yapılır.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Başvuru Adımları"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Başvuru formunu doldurun; sistem başvurunuza otomatik bir kod verir.",
-                        "Satış ekibimiz belgelerinizi ön değerlendirmeden geçirir.",
-                        "Ürün gamı, özel fiyat ve lojistik planı sizinle paylaşılır.",
-                        "Onay sonrası özel giriş ve eğitim içerikleri açılır."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Başvuruda İstenenler"
+                    "text": "<p>Kimler başvurabilir? Ölçüye özel plise perdeyi ölçerek, takarak ya da projesine yazarak satan her işletme. Perde mağazası pencereyi yerinde ölçer, siparişi kendi hesabından girer. Cam balkoncu plise perdeyi kurduğu sistemin tamamlayıcısı olarak sunar. İç mimar kumaşı çizimine işler, uygulamayı ustasına bırakır. Yurt dışındaki ithalatçı ürünü kendi pazarında yeniden satar. Hepsinde iş bölümü değişmez: alıcıyla yüz yüze ilişki iş ortağında kalır, üretimle sevkiyat merkezde. Böylece kimse makine, kesim tezgâhı ya da top kumaş stoklamak zorunda kalmaz. Formdaki vergi alanı boş bırakılabilir; şirketi henüz kurulmamış bir montaj ustası da formu gönderebilir.</p>"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Vergi levhası veya şirket bilgisi",
-                        "Planlanan satış kanalları ve ekip büyüklüğü",
-                        "İhtiyaç duyulan ürün gamı ve sipariş hacmi"
+                        "Perde ve ev tekstili mağazası: ölçü, satış ve montaj kendi ekibindedir.",
+                        "Cam balkon ve doğrama firması: kancalı montaj yalnız cam balkon profilinde kullanılır.",
+                        "İç mimar ve dekorasyon ofisi: renk ve kumaş kararı projeyle birlikte verilir.",
+                        "Otel, ofis ya da site tedarikçisi: çok pencereli işler tek hesaptan sipariş edilir.",
+                        "Avrupa’daki ithalatçı ya da mağaza: AB içinde fiyat avro olarak görünür."
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bayi Fiyatı Nasıl Oluşur?"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>Vergi levhası, referans proje veya showroom görselleri gibi belgeleri başvuruya ekleyebilirsiniz; bu belgeler süreci hızlandırır.</p>"
+                    "text": "<p>Üç katmanlı bir oran düzeni bayi fiyatını belirler. Genel oran bütün kataloğa uygulanır. Kategori oranı yalnız bir aileye, örneğin petekli seriye bağlanır. Ürün oranıysa tek modele özgüdür. Bir satıra birden çok kural uyduğunda <strong>en dar kural geçerli olur, oranlar toplanmaz</strong>. Kampanya varsa kendi payını bu tutarın üzerinden ayrıca işler. Kuponun bu düzenle birleşip birleşmeyeceğine her kuponun kendi ayarı karar verir. Sonuç listede, ürün sayfasında ve sepette “Bayi Fiyatı” etiketiyle çıkar. Herkese açık sayfalar, arama motorları ve <em>yapay zekâ için hazırlanan dosyalar</em> bu rakamı hiçbir zaman taşımaz.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Kural",
+                        "Kapsadığı ürünler",
+                        "Hangi durumda uygulanır"
+                    ],
+                    "rows": [
+                        [
+                            "Grup fiyat listesi",
+                            "Listede kaydı bulunan ürünler",
+                            "Kayıt varsa yüzde indirim devreye girmez"
+                        ],
+                        [
+                            "Ürün oranı",
+                            "Tek bir model",
+                            "Kategori ve genel oranın önüne geçer"
+                        ],
+                        [
+                            "Kategori oranı",
+                            "Bir ürün ailesi",
+                            "Üründe ayrı oran tanımlı değilse"
+                        ],
+                        [
+                            "Genel oran",
+                            "Bütün ürünler",
+                            "Daha dar bir kural bulunmuyorsa"
+                        ]
+                    ],
+                    "caption": "Bayi indiriminde kuralların önceliği"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Türkiye’de Bayilik: Ölçüden Teslime"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Plaka panosundaki {dealer_province_count} ilin hiçbiri kapalı tutulmaz. Sipariş her ilde aynı yolu izler. İş ortağı ölçüyü kendisi alır, en ve boyu sitedeki sihirbaza girer. Tutar o anda belirlenir; tanımlı oran satıra kendiliğinden işlenir. Üretim girilen ölçüye göre yapılır, koli kargoyla bayinin adresine yola çıkar. Montaj ve randevu yerel ekibin işidir. Hangi aşamada olunduğu hesaptaki siparişler ekranında görünür, kargo takip bilgisi de oraya düşer. Ölçü tekniği için <a href=\"/olcu-rehberi/\">ölçü rehberi</a> esas alınır: genişlik üç noktadan ölçülür, <u>en küçük değer</u> not edilir.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Adım",
+                        "Sorumlu",
+                        "Ayrıntı"
+                    ],
+                    "rows": [
+                        [
+                            "Ölçü",
+                            "Bayi",
+                            "En ve boy her pencere için ayrı alınır"
+                        ],
+                        [
+                            "Sipariş",
+                            "Bayi hesabı",
+                            "Sepet bayi indirimini satır satır uygular"
+                        ],
+                        [
+                            "Üretim",
+                            "Merkez",
+                            "Her perde girilen ölçüye göre kesilir"
+                        ],
+                        [
+                            "Sevkiyat",
+                            "Merkez",
+                            "Koli kargoyla bayinin adresine gider"
+                        ],
+                        [
+                            "Montaj",
+                            "Bayi",
+                            "Randevu ve müşteri ilişkisi bayidedir"
+                        ]
+                    ],
+                    "caption": "Türkiye’deki bir siparişte iş bölümü"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Avrupa Birliği’ne Ölçüye Özel Perde Göndermek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Türkiye ile Avrupa Birliği arasındaki Gümrük Birliği, sanayi ürünlerini vergiden muaf tutar. Tekstil ürünü olan plise perde de bu çerçeveye girer. Muafiyetin kanıtı A.TR dolaşım belgesidir; Avrupa Komisyonu’nun pazara erişim portalı belgeyi böyle tanımlar. Tarife sıfırlanır, fakat varış ülkesinin <strong>ithalat KDV’si alıcıya düşer</strong>. KDV mükellefi bir firma bu tutarı beyannamesinde indirim konusu yapabilir. Ayrıca bir EORI kaydı taşımak şarttır. Sitedeki AB fiyatı avro cinsindendir, KDV hariç gösterilir. Avro karşılığı Türk lirası listesinden Merkez Bankası kuruyla çevrilir. Kullanılan kur, o alışverişin kaydında değişmeden saklanır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "İsviçre ve Lihtenştayn Neden Ayrı Duruyor?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>İsviçre AB üyesi değildir; bu tek ayrıntı bütün evrakı değiştirir. Türkiye ile ticaretini Gümrük Birliği değil, Türkiye–EFTA Serbest Ticaret Anlaşması düzenler. Burada muafiyet, ürünün <em>Türk menşeli</em> olduğunun ispatına bağlıdır. Lihtenştayn İsviçre ile ortak bir gümrük alanı paylaşır, dolayısıyla iki ülkeye giden koli tek kurala tabidir. Norveç ile İzlanda da EFTA üyesidir. Birleşik Krallık kendi serbest ticaret anlaşmasıyla benzer bir menşe mantığı kurar. Bu beş ülkede sitenin satış bölgesi açık değildir. Teslim yolu, para birimi ve gerekli belge bu yüzden <strong>başvuru sırasında karşılıklı</strong> kararlaştırılır.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Konu",
+                        "Avrupa Birliği",
+                        "EFTA ülkeleri",
+                        "Birleşik Krallık"
+                    ],
+                    "rows": [
+                        [
+                            "Dayanak",
+                            "Gümrük Birliği",
+                            "Türkiye–EFTA Serbest Ticaret Anlaşması",
+                            "Türkiye–Birleşik Krallık Serbest Ticaret Anlaşması"
+                        ],
+                        [
+                            "Gümrük vergisi",
+                            "Uygulanmaz",
+                            "Menşe ispatıyla uygulanmaz",
+                            "Menşe ispatıyla uygulanmaz"
+                        ],
+                        [
+                            "Belge",
+                            "A.TR dolaşım belgesi",
+                            "Menşe belgesi ya da fatura beyanı",
+                            "Menşe belgesi ya da fatura beyanı"
+                        ],
+                        [
+                            "Varışta vergi",
+                            "Ülkenin ithalat KDV’si",
+                            "Ülkenin ithalat vergisi",
+                            "İthalat KDV’si"
+                        ],
+                        [
+                            "Sitede sipariş",
+                            "Açık, avro ve KDV hariç",
+                            "Koşullar başvuruda belirlenir",
+                            "Koşullar başvuruda belirlenir"
+                        ]
+                    ],
+                    "caption": "Avrupa’da üç ticaret çerçevesi"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Başvuruyu Güçlü Kılan Bilgiler"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Formda dört alan zorunludur: firma, yetkili, e-posta ve telefon. Kalan üç alan isteğe bağlıdır, yine de kararı hızlandıran onlardır. Türk vergi numarası on ya da on bir hanelidir. Yurt dışından gelen başvuruda ülke önekiyle başlayan KDV numarası kullanılır. Şehir ile ülke bilgisi, ekibin bölgeyi ve sevkiyat yolunu baştan görmesine yarar. Not kutusu işletmenin nasıl sattığını anlatır: mağaza, cam balkon montajı, proje ya da internet. Bir ayda kabaca kaç pencere ölçüldüğü de orada anlam kazanır. Formda dosya yükleme yoktur; referans projelerin adı ya da web adresi nota eklenir. Eksik görülen bir nokta için satış ekibi e-postayla ek bilgi ister.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Firma unvanı vergi levhasındaki biçimiyle yazılır.",
+                        "Vergi ya da KDV numarası boşluk bırakılmadan girilir.",
+                        "Şehir ile ülke aynı alana yazılır: “Köln, Almanya” gibi.",
+                        "Not alanında satış kanalı ve aylık tahmini pencere sayısı belirtilir.",
+                        "Referans projelerin adı ya da adresi nota eklenir.",
+                        "Gönderimden sonra alındı iletisi e-posta kutusunda aranır; gelmediyse istenmeyen klasörü kontrol edilir."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bayilikte Sık Yapılan Hatalar"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye özel üretimde hatanın çoğu imalattan önce, ölçü anında doğar. Genişliği tek noktadan almak buna en tanıdık örnektir; kasa düz görünse bile ortası daralmış olabilir. Montaj türünü yanlış seçmek ikinci sıradadır. Kanca yalnız cam balkon profiline uyar; pencerede vidalı, yapıştırma ya da braketli sistem kullanılır. Yurt dışına satan iş ortağı için başka bir tuzak vardır. Sitedeki avro tutarı KDV’siz gösterilir; ithalat KDV’sini eklemeyen hesap, son fiyatı aşağı çeker. İsviçre’ye AB evrakıyla koli göndermek de aynı türden bir yanlıştır. Aşağıdaki tablo her hatanın sonucunu ve <u>önlemini</u> yan yana koyar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Hata",
+                        "Sonucu",
+                        "Önlem"
+                    ],
+                    "rows": [
+                        [
+                            "Genişliği tek noktadan ölçmek",
+                            "Perde kasaya sığmaz ya da boşluk bırakır",
+                            "Üç noktadan ölçülür, en küçük değer yazılır"
+                        ],
+                        [
+                            "Pencerede kancalı montaj önermek",
+                            "Kanca pencere profiline oturmaz",
+                            "Vidalı, yapıştırma ya da braketli montaj seçilir"
+                        ],
+                        [
+                            "Avro fiyatını son maliyet saymak",
+                            "İthalat KDV’si hesaptan düşer",
+                            "Varış ülkesinin oranı fiyata eklenir"
+                        ],
+                        [
+                            "İsviçre’ye A.TR ile göndermek",
+                            "Belge orada vergisiz girişi sağlamaz",
+                            "Menşe ispatı önceden hazırlanır"
+                        ]
+                    ],
+                    "caption": "Bayilikte sık görülen hatalar ve önlemleri"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bayinin Elindeki Araçlar"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vitrindeki alıcı kumaşı elinde görmek ister. Numune bu yüzden satış masasının ilk aracıdır; <a href=\"/ucretsiz-kumas-numuneleri/\">ücretsiz kumaş numuneleri</a> kargo bedeli alınmadan gönderilir. Renk sorusunda <a href=\"/plise-perde-renkleri/\">Plise Perde Renkleri</a> kartelası her tonun hangi modelde üretildiğini tek tabloda toplar. Aileler arasındaki farkı anlatmak için <a href=\"/plise-perde-modelleri/\">Plise Perde Modelleri</a> sayfası seçenekleri yan yana dizer. Üçü de herkese açıktır; indirimli rakam ise yalnız giriş yapılmış hesapta belirir. Bayi aynı ekranı tezgâhın öbür yanındaki kişiye çevirip gösterebilir. Kendi kâr payını açığa vurmadan görüşmeyi rahatça sürdürür.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Plise perde bayiliği için üyelik gerekir mi?",
+                    "answer": "Hayır. Başvuru formu üyelik istemez. Onaydan sonra bayi hesabı açılır, yeni hesaba parola belirleme bağlantısı e-postayla gelir."
+                },
+                {
+                    "question": "Bayilik başvurusu hangi illerden kabul edilir?",
+                    "answer": "Türkiye’nin {dealer_province_count} ilinin tamamından. Plaka panosundaki hiçbir il kapalı değildir ve başvuru yolu her ilde aynıdır."
+                },
+                {
+                    "question": "Avrupa’da hangi ülkelerden bayi olunabilir?",
+                    "answer": "Toplam {dealer_europe_count} Avrupa ülkesinden başvuru alınır. AB üyelerinde sitede avroyla sipariş açıktır. İsviçre, Lihtenştayn, Norveç, İzlanda ve Birleşik Krallık için koşullar başvuruda belirlenir."
+                },
+                {
+                    "question": "Bayi fiyatı nerede görünür?",
+                    "answer": "Bayi hesabıyla giriş yapıldığında listede, ürün sayfasında ve sepette “Bayi Fiyatı” etiketiyle görünür. Herkese açık sayfalarda, aramalarda ve paylaşılan dosyalarda bu tutar yer almaz."
+                },
+                {
+                    "question": "Bayi indirimleri üst üste eklenir mi?",
+                    "answer": "Eklenmez. Ürün, kategori ve genel oran arasından kapsamı en dar olanı uygulanır. Ürünün grup fiyat listesinde kaydı varsa yüzde indirim hiç devreye girmez."
+                },
+                {
+                    "question": "Bayi kodu ne işe yarar?",
+                    "answer": "Onaylanan her hesaba bir bayi kodu atanır. Kod bayiyi siparişlerde ve yazışmalarda tanıtır. Giriş ekranında e-posta yerine de kullanılabilir."
+                },
+                {
+                    "question": "AB’ye gönderilen perdede gümrük vergisi ödenir mi?",
+                    "answer": "Ödenmez. Türkiye ile AB arasındaki Gümrük Birliği sanayi ürünlerini vergiden muaf tutar; kanıtı A.TR belgesidir. Varış ülkesinin ithalat KDV’si ise alıcı firmaya aittir."
+                },
+                {
+                    "question": "İsviçre’den bayilik başvurusu yapılabilir mi?",
+                    "answer": "Evet. İsviçre AB üyesi olmadığı için ticaret Türkiye–EFTA anlaşmasına dayanır. Vergisiz giriş menşe ispatı ister. Teslim ve fatura koşulları başvuruda konuşulur."
+                },
+                {
+                    "question": "Başvuruda vergi numarası zorunlu mu?",
+                    "answer": "Zorunlu değildir. Türkiye’den on ya da on bir haneli vergi numarası, yurt dışından ülke önekli KDV numarası yazılabilir. Numara kararı hızlandırır."
+                },
+                {
+                    "question": "Başvurunun sonucu nasıl bildirilir?",
+                    "answer": "Sonuç e-postayla gelir. Eksik bilgi varsa önce ek bilgi istenir. Onay ya da ret tek kez verilir ve sonradan değişmez."
                 }
             ]
         },
         "en": {
             "title": "Pleated Blind Dealership",
             "slug": "dealership",
-            "summary": "Learn about the dealership process and how to apply to become a partner in selling made-to-measure pleated blinds.",
-            "meta_title": "Pleated Blind Dealership and Partnership",
-            "meta_description": "Application steps, the information we ask for and the partnership process for joining our made-to-measure pleated blind dealer network.",
+            "summary": "Pleated Blind Dealership applications come from {dealer_province_count} provinces of Türkiye and {dealer_europe_count} European countries. Dealer pricing, customs rules and the five stops of an application follow.",
+            "meta_title": "Pleated Blind Dealership: Türkiye and {dealer_europe_count} European Countries",
+            "meta_description": "Pleated Blind Dealership: apply from {dealer_province_count} provinces of Türkiye or {dealer_europe_count} European countries. Dealer pricing, customs union, EFTA rules, five steps.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Partnership"
+                    "text": "Who Can Become a Pleated Blind Dealer?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>By joining our dealer network you can use our made-to-measure production, transparent pricing and logistics. We ship within the country and abroad.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Application Steps"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Fill in the application form; the system gives your application a code automatically.",
-                        "Our sales team reviews your documents in a first evaluation.",
-                        "The product range, special pricing and logistics plan are shared with you.",
-                        "After approval, private access and training content are opened."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What We Ask For"
+                    "text": "<p>Who qualifies? Any business selling made-to-measure pleated blinds by sizing, installing or specifying them. A curtain shop checks the window on site, then places the order under its own account. A glass balcony firm offers the blind as the finishing piece of its enclosure. An interior designer writes the fabric into a drawing. A trusted installer handles the job afterwards. An importer abroad resells the range in a home market. The split of work never changes. Local businesses keep the face-to-face relationship; production and dispatch stay central. Nobody has to stock machines, cutting tables or rolls of cloth. The tax field may stay empty, so a craftsman without a registered company can still apply.</p>"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Tax certificate or company information",
-                        "Planned sales channels and team size",
-                        "The product range and order volume you need"
+                        "Curtain and home textile shop: sizing, sales and installation stay with its own team.",
+                        "Glass balcony and joinery firm: hook mounting is used only on glass balcony profiles.",
+                        "Interior design office: color and fabric are chosen alongside the project.",
+                        "Hotel, office or residential supplier: jobs covering many windows go through one account.",
+                        "Importer or shop in Europe: inside the EU, prices appear in euros."
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Is the Dealer Price Set?"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>You can attach documents such as a tax certificate, reference projects or showroom photos to your application; they speed up the process.</p>"
+                    "text": "<p>Three layers of discounts shape what a reseller pays. A general percentage covers the whole catalog. A category discount attaches to one family, such as the honeycomb series. A model rate belongs to a single item. When several rules match one line, <strong>the narrowest rule wins</strong> and percentages never stack. A running campaign takes its share of the reduced amount. Coupons carry their own setting for combining. The result appears in listings, on item pages and in the cart. Its label reads “Dealer Price”. Public pages, search engines and <em>files prepared for AI systems</em> never carry this figure.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Rule",
+                        "Products covered",
+                        "When it applies"
+                    ],
+                    "rows": [
+                        [
+                            "Group price list",
+                            "Products listed in it",
+                            "A listed product gets no percentage discount"
+                        ],
+                        [
+                            "Product rate",
+                            "One model",
+                            "Overrides the category and general rates"
+                        ],
+                        [
+                            "Category rate",
+                            "One product family",
+                            "When the product has no rate of its own"
+                        ],
+                        [
+                            "General rate",
+                            "Every product",
+                            "When no narrower rule exists"
+                        ]
+                    ],
+                    "caption": "Priority of rules in the dealer discount"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dealing in Türkiye: From Measurement to Delivery"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>None of the {dealer_province_count} provinces on the plate board is closed. An order takes one path nationwide. The partner records the sizes personally and types width and height into the configurator. The amount is fixed at once, and the assigned discount lands on the line automatically. Production follows the entered size. Then a courier carries the parcel to the shop’s address. Installation and appointments belong to the local crew. An orders screen shows the current stage; tracking details arrive there too. For technique, the <a href=\"/en/measuring-guide/\">measuring guide</a> is the reference. Width is checked at top, middle and bottom, and <u>the smallest value</u> is written down.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Step",
+                        "Responsible",
+                        "Detail"
+                    ],
+                    "rows": [
+                        [
+                            "Measuring",
+                            "Dealer",
+                            "Width and height are taken for each window"
+                        ],
+                        [
+                            "Ordering",
+                            "Dealer account",
+                            "The cart applies the dealer discount line by line"
+                        ],
+                        [
+                            "Production",
+                            "Head office",
+                            "Each blind is cut to the entered size"
+                        ],
+                        [
+                            "Shipping",
+                            "Head office",
+                            "The parcel goes by courier to the dealer"
+                        ],
+                        [
+                            "Fitting",
+                            "Dealer",
+                            "Appointments and the customer relationship stay local"
+                        ]
+                    ],
+                    "caption": "Division of work in an order within Türkiye"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Shipping Made-to-Measure Blinds to the European Union"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A customs union between Türkiye and the European Union exempts industrial goods from duty. A pleated blind, being a textile item, falls inside this frame. Proof comes from the A.TR movement certificate, as the European Commission’s market access portal explains. Duty disappears, yet <strong>import VAT falls on the buyer</strong> in the destination. A VAT-registered firm can normally reclaim it on its own return. An EORI registration is also required for clearance. EU prices online are shown in euros and exclude VAT. They are converted out of the Turkish lira list at the central bank rate. Every purchase record keeps the exchange quote it used.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Why Do Switzerland and Liechtenstein Stand Apart?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Switzerland is not an EU member, and this single detail changes every document. Its trade with Türkiye runs on a free trade agreement signed by EFTA. The customs union plays no part. Duty-free entry depends on documenting <em>Turkish origin</em> instead. Liechtenstein shares one customs territory alongside Switzerland, so either destination follows one rule. Norway and Iceland are EFTA members as well. Britain applies a similar origin logic under its own agreement. No open sales zone exists in these five places. Delivery route, currency and paperwork are therefore <strong>agreed during the application</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Topic",
+                        "European Union",
+                        "EFTA states",
+                        "United Kingdom"
+                    ],
+                    "rows": [
+                        [
+                            "Basis",
+                            "Customs union",
+                            "Türkiye–EFTA Free Trade Agreement",
+                            "Türkiye–United Kingdom Free Trade Agreement"
+                        ],
+                        [
+                            "Customs duty",
+                            "None",
+                            "None with proof of origin",
+                            "None with proof of origin"
+                        ],
+                        [
+                            "Document",
+                            "A.TR movement certificate",
+                            "Origin certificate or invoice declaration",
+                            "Origin certificate or invoice declaration"
+                        ],
+                        [
+                            "Tax on arrival",
+                            "Import VAT of the destination",
+                            "Import tax of the destination",
+                            "Import VAT"
+                        ],
+                        [
+                            "Ordering on the site",
+                            "Open, in euros, VAT excluded",
+                            "Terms set on application",
+                            "Terms set on application"
+                        ]
+                    ],
+                    "caption": "Three trade frameworks in Europe"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Makes an Application Strong"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Four fields are required: company, contact person, email and phone. The remaining fields are optional, yet they speed up a decision. A Turkish tax number has ten or eleven digits. Applicants abroad enter a VAT number starting with the national prefix. City and country help our team see the region and the shipping route early. The note explains how the business sells: a shop, balcony enclosures, projects or online. A rough monthly figure for measured windows means a lot here. No upload field exists. Reference projects go into the note by name or web address. If something looks missing, the sales team asks by email.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "The company name is written as it appears on the tax certificate.",
+                        "The tax or VAT number is entered without spaces.",
+                        "City and country share one field, for example “Cologne, Germany”.",
+                        "The note names the sales channel and a rough monthly window total.",
+                        "Reference projects are added to the note by name or address.",
+                        "After sending, the inbox is checked for the receipt, spam folder included."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Common Mistakes in a Dealership"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In made-to-order work, most errors are born before manufacturing, at the moment of sizing. Taking the width at one point is the classic case. A frame can look straight yet narrow in the middle. Choosing the wrong mounting comes second. A hook suits only a glass balcony profile; windows take screwed, adhesive or bracket systems. Partners selling abroad meet another trap. The euro amount excludes VAT. A quote missing import VAT pushes the final price too low. Sending a parcel to Switzerland under EU paperwork belongs to the same family of errors. The table below sets each mistake beside its outcome and its <u>remedy</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Mistake",
+                        "Outcome",
+                        "Remedy"
+                    ],
+                    "rows": [
+                        [
+                            "Measuring the width at one point",
+                            "The blind misses the frame or leaves a gap",
+                            "Measure at three points and record the smallest"
+                        ],
+                        [
+                            "Offering hook mounting on a window",
+                            "The hook does not sit on a window profile",
+                            "Choose screwed, adhesive or bracket mounting"
+                        ],
+                        [
+                            "Treating the euro price as the final cost",
+                            "Import VAT is left out",
+                            "Add the destination’s rate"
+                        ],
+                        [
+                            "Shipping to Switzerland with an A.TR",
+                            "The document gives no duty-free entry there",
+                            "Prepare proof of origin in advance"
+                        ]
+                    ],
+                    "caption": "Frequent dealer mistakes and their remedies"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Tools in a Dealer’s Hands"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A shopper at the counter wants to hold the fabric. Samples are therefore the first tool on the sales desk. <a href=\"/en/free-fabric-samples/\">Free fabric samples</a> ship without a delivery charge. For color questions, the <a href=\"/en/pleated-blind-colors/\">Pleated Blind Colors</a> chart is the answer. It gathers every shade and its models in one table. To explain how the families differ, <a href=\"/en/pleated-blind-models/\">Pleated Blind Models</a> lines the options up side by side. All three pages are public. The reduced figure appears only in a signed-in account. A seller can turn the same screen toward the person across the desk. The margin stays hidden while the conversation goes on.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Do I need an account to apply for a dealership?",
+                    "answer": "No. The application form needs no account. After approval, a dealer account is opened. A link for setting the password arrives by email."
+                },
+                {
+                    "question": "Which provinces in Türkiye can apply?",
+                    "answer": "All {dealer_province_count} provinces. No province on the plate board is closed, and the application path is the same everywhere."
+                },
+                {
+                    "question": "Which European countries can become dealers?",
+                    "answer": "Applications come from {dealer_europe_count} European countries. EU members can order online in euros. For Switzerland, Liechtenstein, Norway, Iceland and the United Kingdom, terms are set during the application."
+                },
+                {
+                    "question": "Where does the dealer price appear?",
+                    "answer": "Once a dealer signs in, it appears in listings, on product pages and in the cart. Its label reads “Dealer Price”. Public pages, search results and shared files never show it."
+                },
+                {
+                    "question": "Do dealer discounts stack?",
+                    "answer": "No. Among the product, category and general rates, the narrowest one applies. A product listed in the group price list gets no percentage discount at all."
+                },
+                {
+                    "question": "What is the dealer code for?",
+                    "answer": "Every approved account receives a dealer code. It identifies the dealer in orders and correspondence. It also works in place of an email address on the sign-in screen."
+                },
+                {
+                    "question": "Is customs duty paid on blinds shipped to the EU?",
+                    "answer": "No. The customs union between Türkiye and the EU exempts industrial goods from duty. The A.TR certificate proves it. Import VAT in the destination country falls on the buying firm."
+                },
+                {
+                    "question": "Can a business in Switzerland apply?",
+                    "answer": "Yes. Switzerland is not in the EU, so trade runs on the Türkiye–EFTA agreement. Duty-free entry requires proof of origin. Delivery and invoicing terms are agreed during the application."
+                },
+                {
+                    "question": "Is a tax number required to apply?",
+                    "answer": "No. Applicants in Türkiye can enter a tax number of ten or eleven digits. Applicants abroad can enter a VAT number with the country prefix. A number speeds up the decision."
+                },
+                {
+                    "question": "How is the result of an application shared?",
+                    "answer": "The result arrives by email. If information is missing, it is requested first. Approval or rejection is given once and does not change later."
                 }
             ]
         },
         "de": {
             "title": "Plissee-Partnerprogramm",
             "slug": "partnerprogramm",
-            "summary": "Erfahren Sie, wie das Partnerprogramm abläuft und wie Sie sich als Partner für den Verkauf von Plissees nach Maß bewerben.",
-            "meta_title": "Plissee-Partnerprogramm und Zusammenarbeit",
-            "meta_description": "Bewerbungsschritte, benötigte Angaben und Ablauf der Zusammenarbeit für den Einstieg in unser Händlernetz für Plissees nach Maß.",
+            "summary": "Für das Plissee-Partnerprogramm gehen Bewerbungen aus {dealer_province_count} türkischen Provinzen und {dealer_europe_count} europäischen Ländern ein. Händlerpreis, Zollregeln und die fünf Stationen der Bewerbung folgen hier.",
+            "meta_title": "Plissee-Partnerprogramm: Türkei und {dealer_europe_count} Länder in Europa",
+            "meta_description": "Plissee-Partnerprogramm: Bewerbung aus {dealer_province_count} türkischen Provinzen oder {dealer_europe_count} Ländern Europas. Händlerpreis, Zollunion, EFTA-Regeln und fünf Schritte.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Zusammenarbeit"
+                    "text": "Für wen eignet sich das Plissee-Partnerprogramm?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Als Partner nutzen Sie unsere Fertigung nach Maß, transparente Preise und unsere Logistik. Wir liefern im Inland und ins Ausland.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Bewerbungsschritte"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Füllen Sie das Bewerbungsformular aus; das System vergibt automatisch einen Code.",
-                        "Unser Vertriebsteam prüft Ihre Unterlagen in einer ersten Bewertung.",
-                        "Sortiment, Sonderpreise und Logistikplan werden mit Ihnen besprochen.",
-                        "Nach der Freigabe werden Ihr Zugang und die Schulungsinhalte freigeschaltet."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Das benötigen wir"
+                    "text": "<p>Wer kommt infrage? Jeder Betrieb, der Plissees nach Maß verkauft und dabei misst, montiert oder plant. Ein Gardinengeschäft nimmt das Fenster vor Ort auf und bestellt über sein eigenes Konto. Ein Glasbalkonbauer ergänzt seine Verglasung um den passenden Sonnenschutz. Innenarchitekten zeichnen den Stoff ins Projekt ein. Die Montage übernimmt anschließend ein vertrauter Handwerker. Ein Importeur im Ausland vertreibt das Sortiment auf seinem Heimatmarkt. Die Arbeitsteilung bleibt immer gleich. Kundennähe liegt beim Betrieb vor Ort; Fertigung samt Versand läuft zentral. Niemand muss Maschinen, Zuschnitttische oder Rollenware lagern. Das Steuerfeld darf leer bleiben, also darf auch ein Monteur ohne eingetragene Firma teilnehmen.</p>"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Gewerbenachweis oder Firmenangaben",
-                        "Geplante Vertriebskanäle und Teamgröße",
-                        "Benötigtes Sortiment und Bestellvolumen"
+                        "Gardinen- und Heimtextilgeschäft: Aufmaß, Verkauf und Montage bleiben im eigenen Team.",
+                        "Glasbalkon- und Fensterbaubetrieb: Hakenmontage gibt es nur am Glasbalkonprofil.",
+                        "Innenarchitektur- und Dekorationsbüro: Farbe und Stoff werden zusammen mit dem Projekt gewählt.",
+                        "Lieferant für Hotels, Büros oder Wohnanlagen: Aufträge mit vielen Fenstern laufen über ein Konto.",
+                        "Importeur oder Geschäft in Europa: innerhalb der EU erscheinen Preise in Euro."
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie entsteht der Händlerpreis?"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>Sie können der Bewerbung Unterlagen wie einen Gewerbenachweis, Referenzprojekte oder Bilder Ihres Showrooms beifügen; das beschleunigt das Verfahren.</p>"
+                    "text": "<p>Drei Rabattebenen bestimmen den Händlerpreis. Ein allgemeiner Satz gilt für den ganzen Katalog. Ein Kategoriesatz hängt an einer Familie, etwa an der Wabenserie. Ein Produktsatz deckt genau ein Modell ab. Treffen mehrere Regeln auf dieselbe Zeile zu, <strong>gewinnt die engste Regel</strong>; Rabatte werden nie addiert. Laufende Aktionen rechnen ihren Anteil vom bereits reduzierten Wert. Ob ein Gutschein mitgilt, legt jeder Gutschein selbst fest. Sichtbar ist das Ergebnis in Listen, auf Produktseiten sowie im Warenkorb. Dort steht es mit dem Etikett „Händlerpreis“. Öffentliche Seiten, Suchmaschinen und <em>Dateien für KI-Systeme</em> zeigen diesen Betrag nie.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Regel",
+                        "Erfasste Produkte",
+                        "Wann sie greift"
+                    ],
+                    "rows": [
+                        [
+                            "Gruppenpreisliste",
+                            "In der Liste geführte Produkte",
+                            "Bei einem Eintrag gilt kein Prozentrabatt"
+                        ],
+                        [
+                            "Produktsatz",
+                            "Ein Modell",
+                            "Geht dem Kategorie- und dem allgemeinen Satz vor"
+                        ],
+                        [
+                            "Kategoriesatz",
+                            "Eine Produktfamilie",
+                            "Wenn das Produkt keinen eigenen Satz hat"
+                        ],
+                        [
+                            "Allgemeiner Satz",
+                            "Alle Produkte",
+                            "Wenn keine engere Regel besteht"
+                        ]
+                    ],
+                    "caption": "Rangfolge der Regeln beim Händlerrabatt"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Händler in der Türkei: vom Aufmaß bis zur Lieferung"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Keine der {dealer_province_count} Provinzen auf der Kennzeichentafel ist ausgeschlossen. Jede Bestellung nimmt landesweit denselben Weg. Der Betrieb misst selbst und gibt Breite sowie Höhe in den Konfigurator ein. Die Summe steht sofort fest; der hinterlegte Rabatt landet automatisch in der Zeile. Die Fertigung folgt dem eingegebenen Maß. Danach bringt ein Kurier das Paket zur Adresse des Geschäfts. Montage und Termine übernimmt das Team vor Ort. Im Konto zeigt die Auftragsübersicht den aktuellen Stand, auch die Sendungsverfolgung erscheint dort. Für die Technik gilt die <a href=\"/de/messanleitung/\">Messanleitung</a>. Gemessen wird oben, mittig und unten; notiert wird <u>der kleinste Wert</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Schritt",
+                        "Zuständig",
+                        "Einzelheit"
+                    ],
+                    "rows": [
+                        [
+                            "Aufmaß",
+                            "Händler",
+                            "Breite und Höhe je Fenster getrennt"
+                        ],
+                        [
+                            "Bestellung",
+                            "Händlerkonto",
+                            "Der Warenkorb rechnet den Rabatt pro Zeile"
+                        ],
+                        [
+                            "Fertigung",
+                            "Zentrale",
+                            "Jedes Plissee wird nach dem Maß zugeschnitten"
+                        ],
+                        [
+                            "Versand",
+                            "Zentrale",
+                            "Das Paket geht per Kurier an den Händler"
+                        ],
+                        [
+                            "Montage",
+                            "Händler",
+                            "Termin und Kundenbeziehung bleiben vor Ort"
+                        ]
+                    ],
+                    "caption": "Arbeitsteilung bei einer Bestellung in der Türkei"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Maßgefertigte Plissees in die Europäische Union liefern"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Zollunion zwischen der Türkei und der Europäischen Union befreit gewerbliche Waren vom Zoll. Ein Plissee gehört als Textilerzeugnis dazu. Den Nachweis liefert die Warenverkehrsbescheinigung A.TR; so beschreibt es auch das Marktzugangsportal der Europäischen Kommission. Der Zoll entfällt, doch <strong>die Einfuhrumsatzsteuer trägt der Käufer</strong> im Bestimmungsland. Ein vorsteuerabzugsberechtigtes Unternehmen holt sie in der Regel über seine Erklärung zurück. Für die Abfertigung braucht es außerdem eine EORI-Nummer. EU-Preise erscheinen online in Euro und ohne Mehrwertsteuer. Umgerechnet wird aus der Lira-Liste zum Kurs der Zentralbank. Jeder Kaufdatensatz speichert den verwendeten Kurs.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Warum stehen die Schweiz und Liechtenstein gesondert?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Schweiz ist kein EU-Mitglied, und dieses Detail allein ändert jedes Dokument. Ihr Handel mit der Türkei folgt einem Freihandelsabkommen der EFTA. Die Zollunion spielt keine Rolle. Zollfreiheit hängt hier vom Nachweis <em>türkischen Ursprungs</em> ab. Liechtenstein bildet mit der Schweiz ein gemeinsames Zollgebiet, also gilt für beide dieselbe Regel. Norwegen und Island gehören ebenfalls zur EFTA. Großbritannien wendet unter seinem eigenen Abkommen eine ähnliche Ursprungslogik an. Ein offenes Verkaufsgebiet gibt es in diesen fünf Ländern nicht. Lieferweg, Währung und Papiere werden deshalb <strong>während der Bewerbung vereinbart</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Thema",
+                        "Europäische Union",
+                        "EFTA-Staaten",
+                        "Vereinigtes Königreich"
+                    ],
+                    "rows": [
+                        [
+                            "Grundlage",
+                            "Zollunion",
+                            "Freihandelsabkommen Türkei–EFTA",
+                            "Freihandelsabkommen Türkei–Vereinigtes Königreich"
+                        ],
+                        [
+                            "Zoll",
+                            "Entfällt",
+                            "Entfällt mit Ursprungsnachweis",
+                            "Entfällt mit Ursprungsnachweis"
+                        ],
+                        [
+                            "Dokument",
+                            "Warenverkehrsbescheinigung A.TR",
+                            "Ursprungszeugnis oder Erklärung auf der Rechnung",
+                            "Ursprungszeugnis oder Erklärung auf der Rechnung"
+                        ],
+                        [
+                            "Steuer bei Ankunft",
+                            "Einfuhrumsatzsteuer des Landes",
+                            "Einfuhrsteuer des Landes",
+                            "Einfuhrumsatzsteuer"
+                        ],
+                        [
+                            "Bestellung im Shop",
+                            "Offen, in Euro, ohne Mehrwertsteuer",
+                            "Bedingungen bei der Bewerbung",
+                            "Bedingungen bei der Bewerbung"
+                        ]
+                    ],
+                    "caption": "Drei Handelsrahmen in Europa"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was eine Bewerbung stark macht"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vier Felder sind Pflicht: Firma, Ansprechperson, E-Mail und Telefon. Die übrigen drei sind freiwillig, beschleunigen aber die Entscheidung. Türkische Steuernummern haben zehn beziehungsweise elf Stellen. Aus dem Ausland kommt die USt-IdNr. mit Länderkürzel. Stadt und Land zeigen dem Vertrieb früh Region und Versandweg. Die Notiz erklärt, wie das Geschäft arbeitet: Laden, Glasbalkonmontage, Objektgeschäft, online. Die grobe Monatszahl gemessener Fenster sagt hier viel. Ein Upload-Feld fehlt. Referenzprojekte kommen mit Namen und Webadresse in die Notiz. Fehlt etwas, fragt das Team per E-Mail nach.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Der Firmenname steht so wie auf der Steuerbescheinigung.",
+                        "Die Steuer- oder USt-IdNr. wird ohne Leerzeichen eingetragen.",
+                        "Stadt und Land teilen sich ein Feld, etwa „Köln, Deutschland“.",
+                        "Die Notiz nennt den Vertriebsweg und die ungefähre Fensterzahl pro Monat.",
+                        "Referenzprojekte werden mit Namen oder Adresse ergänzt.",
+                        "Nach dem Absenden wird das Postfach auf die Eingangsbestätigung geprüft, auch der Spamordner."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fehler im Händlergeschäft"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bei Maßanfertigung entstehen die meisten Fehler vor der Produktion, nämlich beim Messen. Die Breite an nur einer Stelle zu nehmen, ist der klassische Fall. Ein Rahmen wirkt gerade und ist in der Mitte doch schmaler. Die falsche Befestigung folgt an zweiter Stelle. Haken passen ausschließlich auf ein Glasbalkonprofil; Fenster bekommen Schraub-, Klebe- oder Klemmträgermontage. Wer ins Ausland verkauft, trifft auf eine weitere Falle. Der Euro-Betrag versteht sich netto. Ein Angebot ohne Einfuhrumsatzsteuer drückt den Endpreis zu tief. Ein Paket mit EU-Papieren in die Schweiz zu schicken, gehört in dieselbe Kategorie. Die Tabelle stellt jedem Fehler Folge und <u>Abhilfe</u> gegenüber.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Fehler",
+                        "Folge",
+                        "Abhilfe"
+                    ],
+                    "rows": [
+                        [
+                            "Breite an nur einer Stelle messen",
+                            "Das Plissee passt nicht oder lässt eine Lücke",
+                            "An drei Stellen messen, den kleinsten Wert notieren"
+                        ],
+                        [
+                            "Hakenmontage am Fenster anbieten",
+                            "Der Haken sitzt nicht auf dem Fensterprofil",
+                            "Schraub-, Klebe- oder Klemmträgermontage wählen"
+                        ],
+                        [
+                            "Den Euro-Preis als Endkosten ansehen",
+                            "Die Einfuhrumsatzsteuer fehlt",
+                            "Den Satz des Ziellandes aufschlagen"
+                        ],
+                        [
+                            "Mit A.TR in die Schweiz liefern",
+                            "Das Dokument bringt dort keine Zollfreiheit",
+                            "Ursprungsnachweis vorab vorbereiten"
+                        ]
+                    ],
+                    "caption": "Häufige Händlerfehler und ihre Abhilfe"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Werkzeuge in der Hand des Händlers"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Am Ladentisch möchte die Kundschaft den Stoff anfassen. Muster bilden deshalb das erste Werkzeug am Tresen. <a href=\"/de/kostenlose-stoffmuster/\">Kostenlose Stoffmuster</a> werden versandkostenfrei verschickt. Bei Farbfragen hilft die Karte <a href=\"/de/plissee-farben/\">Plissee-Farben</a>. Sie bündelt jeden Ton samt seinen Modellen in einer Tabelle. Um Unterschiede zwischen den Familien zu zeigen, stellt die Seite <a href=\"/de/plissee-modelle/\">Plissee-Modelle</a> alle Varianten nebeneinander. Alle drei Seiten sind öffentlich. Der reduzierte Betrag erscheint nur in einem angemeldeten Konto. So lässt sich derselbe Bildschirm zum Gegenüber drehen. Die eigene Marge bleibt dabei verborgen, während das Gespräch weiterläuft.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Brauche ich ein Kundenkonto für die Bewerbung?",
+                    "answer": "Nein. Das Bewerbungsformular verlangt kein Konto. Nach der Freigabe wird ein Händlerkonto eröffnet. Ein Link zum Festlegen des Passworts kommt per E-Mail."
+                },
+                {
+                    "question": "Aus welchen Provinzen der Türkei kann man sich bewerben?",
+                    "answer": "Aus allen {dealer_province_count} Provinzen. Keine Provinz auf der Kennzeichentafel ist ausgeschlossen, und der Bewerbungsweg ist überall gleich."
+                },
+                {
+                    "question": "Aus welchen europäischen Ländern ist eine Partnerschaft möglich?",
+                    "answer": "Bewerbungen kommen aus {dealer_europe_count} europäischen Ländern. EU-Mitglieder bestellen online in Euro. Für die Schweiz, Liechtenstein, Norwegen, Island und Großbritannien gelten Bedingungen aus der Bewerbung."
+                },
+                {
+                    "question": "Wo erscheint der Händlerpreis?",
+                    "answer": "Nach der Anmeldung mit einem Händlerkonto erscheint er in Listen, auf Produktseiten und im Warenkorb. Das Etikett lautet „Händlerpreis“. Öffentliche Seiten, Suchergebnisse und geteilte Dateien zeigen ihn nie."
+                },
+                {
+                    "question": "Addieren sich Händlerrabatte?",
+                    "answer": "Nein. Von Produkt-, Kategorie- und allgemeinem Satz gilt der engste. Steht ein Produkt in der Gruppenpreisliste, greift überhaupt kein Prozentrabatt."
+                },
+                {
+                    "question": "Wofür ist der Händlercode da?",
+                    "answer": "Jedes freigegebene Konto erhält einen Händlercode. Er kennzeichnet den Händler in Bestellungen und Korrespondenz. Bei der Anmeldung ersetzt er auf Wunsch die E-Mail-Adresse."
+                },
+                {
+                    "question": "Fällt Zoll auf Plissees in die EU an?",
+                    "answer": "Nein. Die Zollunion zwischen der Türkei und der EU befreit gewerbliche Waren vom Zoll. Den Nachweis liefert die Bescheinigung A.TR. Die Einfuhrumsatzsteuer im Bestimmungsland trägt das kaufende Unternehmen."
+                },
+                {
+                    "question": "Kann sich ein Betrieb aus der Schweiz bewerben?",
+                    "answer": "Ja. Die Schweiz gehört nicht zur EU, daher gilt das Abkommen zwischen der Türkei und der EFTA. Zollfreiheit verlangt einen Ursprungsnachweis. Liefer- und Rechnungsbedingungen werden bei der Bewerbung vereinbart."
+                },
+                {
+                    "question": "Ist eine Steuernummer Pflicht?",
+                    "answer": "Nein. Aus der Türkei passt eine Steuernummer mit zehn oder elf Stellen. Aus dem Ausland passt eine USt-IdNr. mit Länderkürzel. Eine Nummer beschleunigt die Entscheidung."
+                },
+                {
+                    "question": "Wie wird das Ergebnis der Bewerbung mitgeteilt?",
+                    "answer": "Das Ergebnis kommt per E-Mail. Fehlen Angaben, werden sie zuerst nachgefragt. Zusage oder Absage erfolgt einmalig und ändert sich danach nicht."
                 }
             ]
         },
         "fr": {
             "title": "Concession de stores plissés",
             "slug": "concession",
-            "summary": "Découvrez le déroulement de la concession et les étapes pour devenir partenaire de la vente de stores plissés sur mesure.",
-            "meta_title": "Concession et partenariat pour stores plissés",
-            "meta_description": "Étapes de candidature, informations demandées et déroulement du partenariat pour rejoindre notre réseau de revendeurs de stores plissés sur mesure.",
+            "summary": "La concession de stores plissés accueille des candidats de {dealer_province_count} provinces turques et {dealer_europe_count} pays européens. Prix revendeur, règles douanières et cinq étapes de candidature sont détaillés ici.",
+            "meta_title": "Concession de stores plissés : Turquie et {dealer_europe_count} pays d’Europe",
+            "meta_description": "Concession de stores plissés : candidature depuis {dealer_province_count} provinces turques ou {dealer_europe_count} pays d’Europe. Prix revendeur, union douanière, règles AELE et cinq étapes.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Partenariat"
+                    "text": "À qui s’adresse la concession de stores plissés ?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>En rejoignant notre réseau de revendeurs, vous profitez de notre fabrication sur mesure, de tarifs transparents et de notre logistique. Nous expédions au niveau national et à l’international.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Étapes de candidature"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Remplissez le formulaire de candidature ; le système attribue automatiquement un code à votre demande.",
-                        "Notre équipe commerciale examine vos documents lors d’une première évaluation.",
-                        "La gamme, les tarifs spéciaux et le plan logistique vous sont présentés.",
-                        "Après validation, un accès privé et des contenus de formation sont ouverts."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Ce que nous demandons"
+                    "text": "<p>Qui peut postuler ? Toute enseigne vendant des stores plissés sur mesure, qu’elle les pose ou les prescrive. Un magasin de rideaux relève la fenêtre chez le client. Il commande ensuite depuis son propre compte. Un poseur de vérandas vitrées complète son ouvrage par la protection solaire assortie. Un architecte d’intérieur inscrit le tissu sur ses plans. Un artisan de confiance réalise ensuite l’installation. Un importateur étranger revend la gamme sur son marché national. Le partage des rôles ne change jamais. La relation directe demeure locale ; fabrication et envoi se font au siège. Personne ne stocke machines ni rouleaux de toile. Le champ fiscal accepte le vide. Un installateur sans structure immatriculée a lui aussi le droit de postuler.</p>"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Un justificatif d’entreprise ou les informations de la société",
-                        "Les canaux de vente prévus et la taille de l’équipe",
-                        "La gamme de produits et le volume de commandes souhaités"
+                        "Magasin de rideaux et de linge de maison : relevé, vente et pose restent internes.",
+                        "Entreprise de vérandas et de menuiserie : le crochet sert uniquement sur un balcon vitré.",
+                        "Agence d’architecture intérieure : couleur et tissu se choisissent avec le projet.",
+                        "Fournisseur d’hôtels, de bureaux ou de résidences : un compte unique gère les grands chantiers.",
+                        "Importateur ou magasin en Europe : dans l’UE, les prix s’affichent en euros."
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment se forme le prix revendeur ?"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>Vous pouvez joindre à votre candidature des documents tels qu’un justificatif d’entreprise, des projets de référence ou des photos de votre showroom ; ils accélèrent la procédure.</p>"
+                    "text": "<p>Trois niveaux de remise fixent le tarif revendeur. Un taux général couvre tout le catalogue. Un pourcentage de catégorie s’attache à une famille, par exemple la série alvéolaire. Un barème produit vise un unique modèle. Quand plusieurs règles touchent une ligne, <strong>la règle la plus étroite l’emporte</strong>. Les pourcentages ne s’additionnent jamais. Une promotion en cours prélève sa part sur le montant déjà réduit. Chaque coupon précise lui-même s’il se cumule. Le résultat apparaît sur les listes, les fiches et le panier. Son étiquette indique « Prix revendeur ». Pages publiques, moteurs de recherche et <em>fichiers destinés à l’IA</em> ne montrent jamais ce chiffre.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Règle",
+                        "Produits concernés",
+                        "Quand elle s’applique"
+                    ],
+                    "rows": [
+                        [
+                            "Liste de prix du groupe",
+                            "Produits inscrits dans la liste",
+                            "Une inscription exclut toute remise en pourcentage"
+                        ],
+                        [
+                            "Taux produit",
+                            "Un seul modèle",
+                            "Passe avant le taux de catégorie et le taux général"
+                        ],
+                        [
+                            "Taux de catégorie",
+                            "Une famille de produits",
+                            "Si le produit n’a pas de taux propre"
+                        ],
+                        [
+                            "Taux général",
+                            "Tous les produits",
+                            "Si aucune règle plus étroite n’existe"
+                        ]
+                    ],
+                    "caption": "Ordre de priorité des règles de remise revendeur"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Revendre en Turquie : de la mesure à la livraison"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Aucune des {dealer_province_count} provinces du tableau des plaques n’est exclue. Toute commande suit un chemin identique d’un bout à l’autre du territoire. Le revendeur prend personnellement les cotes, puis saisit largeur et hauteur sur le configurateur. Le total s’affiche aussitôt ; la remise attribuée s’applique automatiquement. La fabrication suit la cote saisie. Un transporteur achemine ensuite le colis jusqu’au magasin. Installation et rendez-vous incombent à l’équipe locale. L’espace client montre l’étape atteinte, ainsi que le suivi du colis. Côté technique, le <a href=\"/fr/guide-de-mesure/\">guide de mesure</a> fait référence. La largeur se prend en haut, au milieu puis en bas. On retient <u>la plus petite valeur</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Étape",
+                        "Responsable",
+                        "Détail"
+                    ],
+                    "rows": [
+                        [
+                            "Mesure",
+                            "Revendeur",
+                            "Largeur et hauteur relevées pour chaque fenêtre"
+                        ],
+                        [
+                            "Commande",
+                            "Compte revendeur",
+                            "Le panier applique la remise ligne par ligne"
+                        ],
+                        [
+                            "Fabrication",
+                            "Siège",
+                            "Chaque store est coupé à la cote saisie"
+                        ],
+                        [
+                            "Expédition",
+                            "Siège",
+                            "Le colis part par transporteur vers le revendeur"
+                        ],
+                        [
+                            "Pose",
+                            "Revendeur",
+                            "Rendez-vous et relation client restent locaux"
+                        ]
+                    ],
+                    "caption": "Partage des tâches pour une commande en Turquie"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Livrer des stores sur mesure dans l’Union européenne"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>L’union douanière entre la Turquie et l’Union européenne exonère de droits les produits industriels. Un store plissé, article textile, entre dans ce cadre. La preuve repose sur le certificat de circulation A.TR. Le portail d’accès aux marchés de la Commission européenne le décrit ainsi. Les droits disparaissent, mais <strong>la TVA à l’importation</strong> revient à l’acheteur à destination. Une société assujettie la récupère normalement via sa déclaration. Le dédouanement exige aussi un numéro EORI. En ligne, les tarifs pour l’UE s’affichent en euros, hors TVA. On les convertit depuis la liste en livres turques au taux de la banque centrale. Ce taux reste enregistré sur l’achat.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Pourquoi la Suisse et le Liechtenstein sont-ils à part ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>La Suisse ne fait pas partie de l’UE, et ce seul détail change tous les documents. Son commerce avec la Turquie repose sur un accord de libre-échange conclu par l’AELE. L’union douanière n’y joue aucun rôle. L’entrée en franchise dépend ici de la preuve d’<em>origine turque</em>. Le Liechtenstein partage un territoire douanier avec la Suisse. Une règle unique vaut alors pour les deux. La Norvège et l’Islande sont également membres de l’AELE. Le Royaume-Uni suit une logique d’origine semblable sous son propre accord. Aucune zone de vente ouverte n’existe sur ces cinq territoires. Itinéraire, devise et papiers se fixent par conséquent <strong>pendant la candidature</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Sujet",
+                        "Union européenne",
+                        "États de l’AELE",
+                        "Royaume-Uni"
+                    ],
+                    "rows": [
+                        [
+                            "Base",
+                            "Union douanière",
+                            "Accord de libre-échange Turquie–AELE",
+                            "Accord de libre-échange Turquie–Royaume-Uni"
+                        ],
+                        [
+                            "Droits de douane",
+                            "Aucun",
+                            "Aucun avec preuve d’origine",
+                            "Aucun avec preuve d’origine"
+                        ],
+                        [
+                            "Document",
+                            "Certificat de circulation A.TR",
+                            "Certificat d’origine ou déclaration sur facture",
+                            "Certificat d’origine ou déclaration sur facture"
+                        ],
+                        [
+                            "Taxe à l’arrivée",
+                            "TVA à l’importation du pays",
+                            "Taxe à l’importation du pays",
+                            "TVA à l’importation"
+                        ],
+                        [
+                            "Commande sur le site",
+                            "Ouverte, en euros, hors TVA",
+                            "Conditions fixées à la candidature",
+                            "Conditions fixées à la candidature"
+                        ]
+                    ],
+                    "caption": "Trois cadres commerciaux en Europe"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ce qui rend une candidature solide"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Quatre champs sont obligatoires : société, interlocuteur, e-mail et téléphone. Les trois autres restent facultatifs, pourtant ils accélèrent la décision. Un numéro fiscal turc compte dix ou onze chiffres. Depuis l’étranger, on indique un numéro de TVA précédé du code national. Ville et pays montrent tôt la région et la route d’envoi. La note explique la manière de travailler : boutique, pose de vérandas, projets ou internet. Un volume mensuel approximatif de fenêtres relevées en dit long. Le formulaire n’accepte aucun fichier. Les projets de référence figurent sur la note, avec nom et adresse web. S’il manque un élément, l’équipe de vente le réclame par e-mail.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "La raison sociale s’écrit comme sur l’attestation fiscale.",
+                        "Le numéro fiscal ou de TVA se saisit sans espaces.",
+                        "Ville et pays partagent un champ, par exemple « Lyon, France ».",
+                        "La note précise le canal de vente et le nombre mensuel approximatif de fenêtres.",
+                        "Les projets de référence s’ajoutent avec leur nom ou leur adresse.",
+                        "Après l’envoi, on cherche l’accusé de réception, dossier des indésirables compris."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Erreurs fréquentes chez un revendeur"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>En sur-mesure, la plupart des erreurs naissent avant la fabrication, lors de la prise de cotes. Prendre la largeur en un point unique reste le cas classique. Un cadre peut sembler droit tout en se resserrant au milieu. Le mauvais mode de fixation arrive en second. Le crochet convient seulement à un profilé de balcon vitré. Une fenêtre reçoit une pose vissée, adhésive ou sur équerres. Qui vend à l’étranger rencontre un autre piège. Le montant en euros s’entend hors taxes. Un devis sans TVA à l’importation tire le total final vers le bas. Envoyer un colis en Suisse sous papiers européens appartient à la même famille d’erreurs. Le tableau associe chaque faute à sa conséquence et à son <u>remède</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Erreur",
+                        "Conséquence",
+                        "Remède"
+                    ],
+                    "rows": [
+                        [
+                            "Mesurer la largeur en un seul point",
+                            "Le store ne rentre pas ou laisse un jour",
+                            "Mesurer en trois points, garder la plus petite valeur"
+                        ],
+                        [
+                            "Proposer la pose à crochets sur une fenêtre",
+                            "Le crochet ne tient pas sur le profilé",
+                            "Choisir une pose vissée, adhésive ou sur équerres"
+                        ],
+                        [
+                            "Prendre le prix en euros pour le coût final",
+                            "La TVA à l’importation manque",
+                            "Ajouter le taux du pays de destination"
+                        ],
+                        [
+                            "Expédier en Suisse avec un A.TR",
+                            "Le document n’y ouvre pas la franchise",
+                            "Préparer la preuve d’origine à l’avance"
+                        ]
+                    ],
+                    "caption": "Erreurs courantes de revendeur et remèdes"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Les outils du revendeur"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Au comptoir, le client veut toucher le tissu. Les échantillons forment donc le premier outil de vente. Les <a href=\"/fr/echantillons-de-tissu-gratuits/\">échantillons de tissu gratuits</a> partent sans frais de port. Pour les questions de teinte, le nuancier <a href=\"/fr/couleurs-stores-plisses/\">Couleurs de stores plissés</a> répond. Il réunit tous les tons et leurs modèles en un tableau. La page <a href=\"/fr/modeles-de-stores-plisses/\">Modèles de stores plissés</a> aligne les familles côte à côte. Elle aide à expliquer leurs écarts. Ces trois pages sont publiques. Le montant réduit n’apparaît que sur un compte connecté. Le vendeur tourne ainsi l’écran vers son interlocuteur. Sa marge demeure cachée durant toute la discussion.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Faut-il un compte pour postuler à la concession ?",
+                    "answer": "Non. Le formulaire de candidature ne demande aucun compte. Après validation, un compte revendeur est ouvert. Un lien pour définir le mot de passe arrive par e-mail."
+                },
+                {
+                    "question": "Quelles provinces de Turquie peuvent postuler ?",
+                    "answer": "Les {dealer_province_count} provinces. Aucune province du tableau des plaques n’est exclue, et la démarche reste identique partout."
+                },
+                {
+                    "question": "Depuis quels pays européens devenir revendeur ?",
+                    "answer": "Les candidatures viennent de {dealer_europe_count} pays européens. Les membres de l’UE commandent en ligne en euros. Suisse, Liechtenstein, Norvège, Islande et Royaume-Uni : les conditions se fixent à la candidature."
+                },
+                {
+                    "question": "Où apparaît le prix revendeur ?",
+                    "answer": "Après connexion du revendeur, il apparaît dans les listes, sur les fiches produit et au panier. L’étiquette indique « Prix revendeur ». Pages publiques, résultats de recherche et fichiers partagés ne l’affichent jamais."
+                },
+                {
+                    "question": "Les remises revendeur se cumulent-elles ?",
+                    "answer": "Non. Entre taux produit, taux de catégorie et taux général, le plus étroit s’applique. Un produit inscrit dans la liste de prix du groupe ne reçoit aucune remise en pourcentage."
+                },
+                {
+                    "question": "À quoi sert le code revendeur ?",
+                    "answer": "Chaque compte validé reçoit un code revendeur. Il identifie le revendeur dans les commandes et les échanges. À la connexion, il peut aussi remplacer l’adresse e-mail."
+                },
+                {
+                    "question": "Des droits de douane s’appliquent-ils aux stores livrés dans l’UE ?",
+                    "answer": "Non. L’union douanière entre la Turquie et l’UE exonère de droits les produits industriels. Le certificat A.TR en apporte la preuve. La TVA à l’importation du pays de destination revient à l’entreprise acheteuse."
+                },
+                {
+                    "question": "Une entreprise suisse peut-elle postuler ?",
+                    "answer": "Oui. La Suisse n’est pas dans l’UE. Le commerce repose donc sur l’accord entre la Turquie et l’AELE. La franchise exige une preuve d’origine. Livraison et facturation se conviennent pendant la candidature."
+                },
+                {
+                    "question": "Le numéro fiscal est-il obligatoire ?",
+                    "answer": "Non. Depuis la Turquie, un numéro fiscal de dix ou onze chiffres convient. Depuis l’étranger, un numéro de TVA avec le code pays convient. Un numéro accélère la décision."
+                },
+                {
+                    "question": "Comment le résultat est-il communiqué ?",
+                    "answer": "Le résultat arrive par e-mail. S’il manque une information, elle est d’abord demandée. L’acceptation ou le refus est donné une seule fois et ne change plus."
                 }
             ]
         },
         "nl": {
             "title": "Plissé-dealerschap",
             "slug": "dealerschap",
-            "summary": "Lees hoe het dealerschap werkt en hoe u zich aanmeldt als partner voor de verkoop van plissé op maat.",
-            "meta_title": "Plissé-dealerschap en samenwerking",
-            "meta_description": "Aanmeldstappen, gevraagde gegevens en het samenwerkingsproces om aan te sluiten bij ons dealernetwerk voor plissé op maat.",
+            "summary": "Het plissé-dealerschap ontvangt aanmeldingen uit {dealer_province_count} Turkse provincies en {dealer_europe_count} Europese landen. Dealerprijs, douaneregels en de vijf stappen van een aanmelding staan hier.",
+            "meta_title": "Plissé-dealerschap in Turkije en {dealer_europe_count} Europese landen",
+            "meta_description": "Plissé-dealerschap: aanmelden vanuit {dealer_province_count} Turkse provincies of {dealer_europe_count} Europese landen. Dealerprijs, douane-unie, EVA-regels en vijf stappen tot bestelling.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Samenwerking"
+                    "text": "Voor wie is het plissé-dealerschap bedoeld?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Als dealer maakt u gebruik van onze productie op maat, transparante prijzen en onze logistiek. Wij leveren in binnen- en buitenland.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Aanmeldstappen"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Vul het aanmeldformulier in; het systeem geeft uw aanvraag automatisch een code.",
-                        "Ons verkoopteam beoordeelt uw documenten in een eerste beoordeling.",
-                        "Het assortiment, bijzondere prijzen en het logistieke plan worden met u gedeeld.",
-                        "Na goedkeuring wordt een eigen toegang met trainingsmateriaal geopend."
-                    ]
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wat wij vragen"
+                    "text": "<p>Wie komt in aanmerking? Elk bedrijf dat plissés op maat verkoopt en ze inmeet, monteert of voorschrijft. Een gordijnwinkel meet het raam bij de klant op. Daarna bestelt de winkel vanuit het dealeraccount. Een glazen-balkonbouwer vult de beglazing aan met passende zonwering. Een interieurarchitect tekent de stof in het ontwerp. Een vertrouwde vakman verzorgt vervolgens de montage. Een importeur in het buitenland brengt het assortiment op de thuismarkt. De taakverdeling verandert nooit. Het persoonlijke contact blijft lokaal; productie en verzending gebeuren centraal. Niemand hoeft machines, snijtafels of stofrollen op voorraad te houden. Het belastingveld mag leeg blijven. Ook een monteur zonder ingeschreven onderneming kan dus aanmelden.</p>"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Inschrijving of bedrijfsgegevens",
-                        "Geplande verkoopkanalen en teamgrootte",
-                        "Het gewenste assortiment en bestelvolume"
+                        "Gordijn- en woontextielwinkel: inmeten, verkoop en montage blijven bij het eigen team.",
+                        "Bedrijf voor glazen balkons en kozijnen: haakmontage hoort uitsluitend bij een glazen balkon.",
+                        "Bureau voor interieurarchitectuur: kleur en stof worden samen met het project gekozen.",
+                        "Leverancier voor hotels, kantoren of wooncomplexen: grote projecten lopen via één account.",
+                        "Importeur of winkel in Europa: binnen de EU verschijnen prijzen in euro."
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe komt de dealerprijs tot stand?"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>U kunt documenten zoals een bedrijfsinschrijving, referentieprojecten of foto’s van uw showroom bij de aanvraag voegen; dat versnelt de procedure.</p>"
+                    "text": "<p>Drie kortingslagen bepalen de dealerprijs. Een algemeen percentage geldt voor de hele catalogus. Een categoriepercentage hoort bij één familie, bijvoorbeeld de honingraatserie. Een modelpercentage betreft precies één uitvoering. Passen meerdere regels op dezelfde orderlijn, dan <strong>wint de smalste regel</strong>. Percentages tellen nooit bij elkaar op. Een lopende actie neemt haar deel van het al verlaagde bedrag. Elke kortingscode bepaalt zelf of ze combineert. Het resultaat staat in lijsten, op productpagina’s en in de winkelwagen. Het label luidt „Dealerprijs”. Openbare pagina’s, zoekmachines en <em>bestanden voor AI-systemen</em> tonen dit bedrag nooit.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Regel",
+                        "Betrokken producten",
+                        "Wanneer ze geldt"
+                    ],
+                    "rows": [
+                        [
+                            "Groepsprijslijst",
+                            "Producten met een vermelding in de lijst",
+                            "Een vermelding sluit procentuele korting uit"
+                        ],
+                        [
+                            "Productpercentage",
+                            "Eén model",
+                            "Gaat voor het categorie- en het algemene percentage"
+                        ],
+                        [
+                            "Categoriepercentage",
+                            "Eén productfamilie",
+                            "Als het product geen eigen percentage heeft"
+                        ],
+                        [
+                            "Algemeen percentage",
+                            "Alle producten",
+                            "Als er geen smallere regel bestaat"
+                        ]
+                    ],
+                    "caption": "Volgorde van de regels bij de dealerkorting"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dealer in Turkije: van inmeten tot levering"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Geen van de {dealer_province_count} provincies op het kentekenbord is uitgesloten. Een bestelling neemt overal in het land hetzelfde pad. De dealer meet zelf in en voert breedte en hoogte in de configurator in. Het totaal staat meteen vast; de toegekende korting verschijnt automatisch op de orderlijn. Gesneden wordt op de ingevoerde maat. Daarna bezorgt een koerier het pakket op het winkeladres. Montage en afspraken liggen bij het lokale team. Het accountoverzicht toont de huidige stap, inclusief de track-and-trace. Qua techniek geldt de <a href=\"/nl/meetgids/\">meetgids</a> als leidraad. Gemeten wordt boven, midden en onder. Genoteerd wordt <u>de kleinste waarde</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Stap",
+                        "Verantwoordelijk",
+                        "Toelichting"
+                    ],
+                    "rows": [
+                        [
+                            "Inmeten",
+                            "Dealer",
+                            "Breedte en hoogte per raam apart"
+                        ],
+                        [
+                            "Bestellen",
+                            "Dealeraccount",
+                            "De winkelwagen past de korting per regel toe"
+                        ],
+                        [
+                            "Productie",
+                            "Hoofdkantoor",
+                            "Elk plissé wordt op de ingevoerde maat gesneden"
+                        ],
+                        [
+                            "Verzending",
+                            "Hoofdkantoor",
+                            "Het pakket gaat per koerier naar de dealer"
+                        ],
+                        [
+                            "Montage",
+                            "Dealer",
+                            "Afspraak en klantrelatie blijven lokaal"
+                        ]
+                    ],
+                    "caption": "Taakverdeling bij een bestelling in Turkije"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Maatwerkplissés leveren in de Europese Unie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De douane-unie tussen Turkije en de Europese Unie stelt industriële goederen vrij van invoerrechten. Een plissé valt als textielproduct binnen dat kader. Het bewijs is het goederenverkeerscertificaat A.TR. Het markttoegangsportaal van de Europese Commissie beschrijft dat zo. De rechten vervallen, maar <strong>de koper draagt de invoer-btw</strong> in het bestemmingsland. Een btw-plichtig bedrijf trekt die normaal af via de eigen aangifte. Inklaring vraagt bovendien een EORI-nummer. Online staan EU-prijzen in euro, exclusief btw. Ze worden omgerekend vanuit de lirelijst tegen de koers van de centrale bank. Elk aankooprecord bewaart de gebruikte koers.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waarom staan Zwitserland en Liechtenstein apart?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Zwitserland hoort niet bij de EU, en dat ene detail verandert elk document. De handel met Turkije steunt op een vrijhandelsakkoord van de EVA. De douane-unie speelt daar geen rol. Vrijstelling van rechten hangt hier af van het bewijs van <em>Turkse oorsprong</em>. Liechtenstein deelt één douanegebied met Zwitserland. Beide volgen dus dezelfde regel. Noorwegen en IJsland horen eveneens bij de EVA. Het Verenigd Koninkrijk volgt onder een eigen akkoord een vergelijkbare oorsprongslogica. In deze vijf landen bestaat geen open verkoopgebied. Route, valuta en papieren worden daarom <strong>tijdens de aanmelding afgesproken</strong>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Onderwerp",
+                        "Europese Unie",
+                        "EVA-landen",
+                        "Verenigd Koninkrijk"
+                    ],
+                    "rows": [
+                        [
+                            "Basis",
+                            "Douane-unie",
+                            "Vrijhandelsakkoord Turkije–EVA",
+                            "Vrijhandelsakkoord Turkije–Verenigd Koninkrijk"
+                        ],
+                        [
+                            "Invoerrechten",
+                            "Geen",
+                            "Geen met oorsprongsbewijs",
+                            "Geen met oorsprongsbewijs"
+                        ],
+                        [
+                            "Document",
+                            "Goederenverkeerscertificaat A.TR",
+                            "Oorsprongscertificaat of factuurverklaring",
+                            "Oorsprongscertificaat of factuurverklaring"
+                        ],
+                        [
+                            "Belasting bij aankomst",
+                            "Invoer-btw van het land",
+                            "Invoerbelasting van het land",
+                            "Invoer-btw"
+                        ],
+                        [
+                            "Bestellen op de site",
+                            "Open, in euro, exclusief btw",
+                            "Voorwaarden bij de aanmelding",
+                            "Voorwaarden bij de aanmelding"
+                        ]
+                    ],
+                    "caption": "Drie handelskaders in Europa"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat een aanmelding sterk maakt"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vier velden zijn verplicht: bedrijf, contactpersoon, e-mail en telefoon. De overige drie blijven vrijwillig, toch versnellen juist zij het besluit. Een Turks belastingnummer telt tien of elf cijfers. Vanuit het buitenland komt een btw-nummer met landcode. Stad en land tonen de afdeling vroeg de regio en de verzendroute. De notitie legt uit hoe de zaak werkt: winkel, balkonbeglazing, projecten of online. Een ruwe maandschatting van ingemeten ramen zegt hier veel. Een uploadveld ontbreekt. Referentieprojecten gaan met naam en webadres in de notitie. Mist er iets, dan vraagt het team het per e-mail op.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "De bedrijfsnaam staat zoals op het belastingbewijs.",
+                        "Het belasting- of btw-nummer wordt zonder spaties ingevoerd.",
+                        "Stad en land delen één veld, bijvoorbeeld „Utrecht, Nederland”.",
+                        "De notitie noemt het verkoopkanaal en het geschatte aantal ramen per maand.",
+                        "Referentieprojecten worden met naam of adres toegevoegd.",
+                        "Na verzending wordt de inbox gecontroleerd op de ontvangstbevestiging, spammap inbegrepen."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgemaakte fouten als dealer"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bij maatwerk ontstaan de meeste fouten vóór de productie, op het moment van inmeten. De breedte op één punt opnemen is het klassieke geval. Een kozijn oogt recht en is in het midden toch smaller. Een verkeerde bevestiging volgt op de tweede plaats. Haken passen alleen op een profiel van een glazen balkon. Ramen krijgen schroef-, plak- of klembeugelmontage. Wie naar het buitenland verkoopt, stuit op nog een valkuil. Het eurobedrag is exclusief btw. Een offerte zonder invoer-btw drukt de eindprijs te laag. Een pakket met EU-papieren naar Zwitserland sturen hoort bij dezelfde soort vergissing. De tabel zet elke fout naast het gevolg en de <u>oplossing</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Fout",
+                        "Gevolg",
+                        "Oplossing"
+                    ],
+                    "rows": [
+                        [
+                            "Breedte op één punt meten",
+                            "Het plissé past niet of laat een kier",
+                            "Op drie punten meten, de kleinste waarde noteren"
+                        ],
+                        [
+                            "Haakmontage op een raam aanbieden",
+                            "De haak zit niet op het raamprofiel",
+                            "Schroef-, plak- of klembeugelmontage kiezen"
+                        ],
+                        [
+                            "De europrijs als eindkosten zien",
+                            "De invoer-btw ontbreekt",
+                            "Het tarief van het bestemmingsland optellen"
+                        ],
+                        [
+                            "Met een A.TR naar Zwitserland sturen",
+                            "Het document geeft daar geen vrijstelling",
+                            "Oorsprongsbewijs vooraf klaarmaken"
+                        ]
+                    ],
+                    "caption": "Veelgemaakte dealerfouten en oplossingen"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Gereedschap in handen van de dealer"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Aan de toonbank wil de klant de stof voelen. Stalen vormen daarom het eerste hulpmiddel. <a href=\"/nl/gratis-stofstalen/\">Gratis stofstalen</a> worden zonder verzendkosten gestuurd. Bij kleurvragen biedt de kaart <a href=\"/nl/plissegordijn-kleuren/\">Kleuren van plisségordijnen</a> uitkomst. Die bundelt elke tint met de bijbehorende modellen in één tabel. De pagina <a href=\"/nl/plissegordijn-modellen/\">Plisségordijn modellen</a> zet de families naast elkaar. Zo springt het verschil meteen in het oog. Alle drie de pagina’s zijn openbaar. Het verlaagde bedrag verschijnt alleen in een ingelogd account. De dealer draait hetzelfde scherm richting de klant. De eigen marge blijft verborgen tijdens het gesprek.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Is een account nodig om je als dealer aan te melden?",
+                    "answer": "Nee. Het aanmeldformulier vraagt geen account. Na goedkeuring wordt een dealeraccount geopend. Een link om het wachtwoord in te stellen komt per e-mail."
+                },
+                {
+                    "question": "Uit welke provincies van Turkije kun je je aanmelden?",
+                    "answer": "Uit alle {dealer_province_count} provincies. Geen enkele provincie op het kentekenbord is uitgesloten, en de aanmelding verloopt overal gelijk."
+                },
+                {
+                    "question": "Vanuit welke Europese landen kun je dealer worden?",
+                    "answer": "Aanmeldingen komen uit {dealer_europe_count} Europese landen. EU-leden bestellen online in euro. Voor Zwitserland, Liechtenstein, Noorwegen, IJsland en het Verenigd Koninkrijk gelden voorwaarden uit de aanmelding."
+                },
+                {
+                    "question": "Waar verschijnt de dealerprijs?",
+                    "answer": "Na inloggen met een dealeraccount verschijnt hij in lijsten, op productpagina’s en in de winkelwagen. Het label luidt „Dealerprijs”. Openbare pagina’s, zoekresultaten en gedeelde bestanden tonen hem nooit."
+                },
+                {
+                    "question": "Worden dealerkortingen opgeteld?",
+                    "answer": "Nee. Van product-, categorie- en algemeen percentage geldt het smalste. Staat een product in de groepsprijslijst, dan geldt helemaal geen procentuele korting."
+                },
+                {
+                    "question": "Waarvoor dient de dealercode?",
+                    "answer": "Elk goedgekeurd account krijgt een dealercode. Die identificeert de dealer in bestellingen en correspondentie. Bij het inloggen kan hij ook het e-mailadres vervangen."
+                },
+                {
+                    "question": "Betaal je invoerrechten op plissés naar de EU?",
+                    "answer": "Nee. De douane-unie tussen Turkije en de EU stelt industriële goederen vrij van invoerrechten. Het certificaat A.TR levert het bewijs. De invoer-btw van het bestemmingsland is voor het kopende bedrijf."
+                },
+                {
+                    "question": "Kan een bedrijf uit Zwitserland zich aanmelden?",
+                    "answer": "Ja. Zwitserland hoort niet bij de EU, dus geldt het akkoord tussen Turkije en de EVA. Vrijstelling vraagt een oorsprongsbewijs. Leverings- en factuurvoorwaarden worden bij de aanmelding afgesproken."
+                },
+                {
+                    "question": "Is een belastingnummer verplicht?",
+                    "answer": "Nee. Vanuit Turkije past een belastingnummer van tien of elf cijfers. Vanuit het buitenland past een btw-nummer met landcode. Een nummer versnelt het besluit."
+                },
+                {
+                    "question": "Hoe wordt de uitkomst van de aanmelding gemeld?",
+                    "answer": "De uitkomst komt per e-mail. Ontbreekt er informatie, dan wordt die eerst opgevraagd. Goedkeuring of afwijzing volgt één keer en verandert daarna niet."
                 }
             ]
         }

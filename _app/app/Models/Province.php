@@ -40,6 +40,20 @@ final class Province extends Model
         return array_values(array_map(static fn (mixed $code): string => str_pad((string) (is_numeric($code) ? (int) $code : 0), self::PLATE_CODE_DIGITS, '0', STR_PAD_LEFT), $plateCodes));
     }
 
+    /**
+     * The names of the active provinces among these plate codes, in the order of the list: the owner sets that order in the service settings.
+     *
+     * @param  array<int|string, mixed>  $plateCodes
+     * @return list<string>
+     */
+    public static function namesInOrder(array $plateCodes): array
+    {
+        $codes = self::officialCodes($plateCodes);
+        $names = self::query()->whereIn('official_code', $codes)->where('is_active', true)->pluck('name', 'official_code')->all();
+
+        return array_values(array_filter(array_map(static fn (string $code): string => (string) ($names[$code] ?? ''), $codes)));
+    }
+
     protected function casts(): array
     {
         return ['is_active' => 'boolean'];

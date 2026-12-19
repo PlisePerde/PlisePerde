@@ -19,6 +19,7 @@ use App\Services\Content\PublishedPosts;
 use App\Services\Routing\ContentUrl;
 use App\Services\Routing\StorePages;
 use App\Services\Seo\ContentAlternates;
+use App\Services\Seo\HowToSteps;
 use App\Services\Seo\JsonLdBuilder;
 use App\Services\Seo\MarkdownMirror;
 use App\Services\Seo\RelatedLinks;
@@ -91,7 +92,7 @@ final readonly class PostController implements ContentTypePage
             'article' => ['published' => $published, 'modified' => $modified],
             'markdownUrl' => $this->mirror->offers($post, $locale) ? $this->mirror->url($slug, $locale) : null,
             'breadcrumbs' => app(BreadcrumbMenus::class)->attach($this->jsonLd->crumbs($trail), 1, app(PublishedPosts::class)->latest($locale, self::MENU_POSTS), (string) parse_url($url, PHP_URL_PATH)),
-            'jsonLd' => $this->jsonLd->post($translation->title, $translation->excerpt, $url, $locale, $trail, null, $published, $modified, $seo->ogImage?->url, null, [...PageBlocks::faqItems(['blocks' => $blocks]), ...$seo->faq], array_column(array_filter(HeadingAnchors::of($blocks), static fn (array $heading): bool => $heading['level'] === 2), 'label')),
+            'jsonLd' => $this->jsonLd->post($translation->title, $translation->excerpt, $url, $locale, $trail, null, $published, $modified, $seo->ogImage?->url, null, [...PageBlocks::faqItems(['blocks' => $blocks]), ...$seo->faq], array_column(array_filter(HeadingAnchors::of($blocks), static fn (array $heading): bool => $heading['level'] === 2), 'label'), app(HowToSteps::class)->of($post, $translation->title, $blocks)),
         ];
     }
 

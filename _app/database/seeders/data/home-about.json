@@ -1,0 +1,27 @@
+{
+ "tr": {
+  "title": "Plise Perde Hakkında",
+  "subtitle": "Ölçüden Montaja Tek Muhatap",
+  "text": "Hazır ölçüde stok tutulmaz; her perde tek bir pencere için üretilir. Önce en ile boy girilir, fiyat o anda belirir. Makas kumaşa ancak onaydan sonra değer. Renkte kararsız kalan, numuneyi kendi camına tutup gün ışığında bakar.\n\n{service_provinces} adreslerinde keşif, ölçüm, montaj tek ekibin işidir. Öteki illere kargo çıkar; takma adımları rehberde sırasıyla anlatılır. Saat {order_cutoff} öncesinde onaylanan sipariş, atölyede yer varsa aynı gün sıraya girer. Takıldığınız bir nokta mı var? Telefonda da WhatsApp'ta da perdeyi bilen biri yanıt verir."
+ },
+ "en": {
+  "title": "About Plise Perde",
+  "subtitle": "One Contact from Measuring to Fitting",
+  "text": "No standard sizes are kept in stock; every blind is made for one window. Enter the width and height and the price appears at once; the fabric is cut only after you confirm. Unsure about the colour? Hold the sample against your own glass and look at it in daylight.\n\nIn {service_provinces}, one team handles the visit, the measuring and the mounting. Everywhere else the blind travels by parcel, and the guide walks you through fitting it. An order confirmed before {order_cutoff} joins the same day's queue if the workshop has room. Stuck on something? By phone or on WhatsApp, someone who knows blinds will answer."
+ },
+ "de": {
+  "title": "Über Plise Perde",
+  "subtitle": "Ein Ansprechpartner vom Aufmaß bis zur Montage",
+  "text": "Standardgrößen werden nicht auf Lager gehalten; jedes Plissee entsteht für ein einziges Fenster. Breite und Höhe eingeben, schon erscheint der Preis; zugeschnitten wird erst nach Ihrer Bestätigung. Unsicher bei der Farbe? Halten Sie das Muster an Ihre eigene Scheibe und prüfen Sie es bei Tageslicht.\n\nIn {service_provinces} übernimmt ein einziges Team Besichtigung, Aufmaß und Montage. Überall sonst kommt das Plissee per Paket, die Anleitung führt durch den Einbau. Eine vor {order_cutoff} Uhr bestätigte Bestellung kommt noch am selben Tag an die Reihe, wenn in der Werkstatt Platz ist. Eine Frage offen? Am Telefon und auf WhatsApp antwortet jemand, der Plissees kennt."
+ },
+ "fr": {
+  "title": "À propos de Plise Perde",
+  "subtitle": "Un seul interlocuteur, de la mesure à la pose",
+  "text": "Aucune taille standard n'est gardée en stock : chaque store est fabriqué pour une seule fenêtre. Saisissez la largeur et la hauteur, le prix s'affiche aussitôt ; le tissu n'est coupé qu'après votre confirmation. Une hésitation sur la couleur ? Posez l'échantillon contre votre vitre et regardez-le à la lumière du jour.\n\nÀ {service_provinces}, une seule équipe assure la visite, les mesures et la pose. Ailleurs, le store part en colis et le guide accompagne la pose. Une commande confirmée avant {order_cutoff} entre dans la file du jour si l'atelier a de la place. Une question ? Au téléphone comme sur WhatsApp, c'est quelqu'un du métier qui répond."
+ },
+ "nl": {
+  "title": "Over Plise Perde",
+  "subtitle": "Eén aanspreekpunt, van inmeten tot montage",
+  "text": "Standaardmaten liggen niet op voorraad; elk gordijn wordt voor één raam gemaakt. Vul breedte en hoogte in en de prijs verschijnt meteen; de stof wordt pas na uw bevestiging gesneden. Twijfelt u over de kleur? Houd het staal tegen uw eigen ruit en bekijk het bij daglicht.\n\nIn {service_provinces} verzorgt één team het bezoek, het opmeten en de montage. Elders reist het gordijn per pakket en helpt de gids u bij het monteren. Een bestelling die vóór {order_cutoff} is bevestigd, sluit dezelfde dag aan als er plaats is in het atelier. Loopt u ergens vast? Aan de telefoon en op WhatsApp antwoordt iemand die plisségordijnen kent."
+ }
+}

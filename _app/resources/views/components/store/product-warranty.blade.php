@@ -22,7 +22,7 @@
                 @endforeach
             </dl>
             @if ($link !== null)
-                <x-store.link :href="$link['url']" class="tap inline-flex items-center gap-1.5 self-start underline" data-warranty-link>{{ $link['label'] }}<x-store.icon name="arrow-right" size="sm" /></x-store.link>
+                <x-store.link :href="$link['url']" class="tap inline-flex items-center gap-1.5 self-start" data-warranty-link>{{ $link['label'] }}<x-store.icon name="arrow-right" size="sm" /></x-store.link>
             @endif
         @else
         <dl class="card-tile type-body grid grid-cols-2">

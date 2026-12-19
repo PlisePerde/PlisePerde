@@ -23,6 +23,29 @@ final class PricingSettings extends Settings
      */
     public array $atlas_sizes = [];
 
+    /** The window the prices page's price receipt prices line by line, "width x height" in centimetres (ADR-0840). */
+    public string $receipt_size = '87x143';
+
+    /** The value key of the mounting option the price receipt carries; the product's default mounting when it does not offer it. */
+    public string $receipt_mounting = 'adhesive';
+
+    /**
+     * The widths and the heights of the prices page's width × height price grid, in centimetres (ADR-0840).
+     *
+     * @var list<int>
+     */
+    public array $grid_widths_cm = [];
+
+    /** @var list<int> */
+    public array $grid_heights_cm = [];
+
+    /**
+     * The windows the price calculator page prices step by step in its example table, "width x height" in centimetres (ADR-0841).
+     *
+     * @var list<string>
+     */
+    public array $calculator_examples = [];
+
     public static function group(): string
     {
         return 'pricing';

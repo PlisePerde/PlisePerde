@@ -1,0 +1,336 @@
+{
+ "overview": [
+  [
+   "yalnızca beş ilde çalışır",
+   "yalnızca altı ilde çalışır"
+  ],
+  [
+   "İstanbul, Kocaeli, Sakarya, Düzce, Bolu",
+   "İstanbul, Kocaeli, Sakarya, Düzce, Bolu, Yalova"
+  ],
+  [
+   "Ekibin Geldiği Beş İl",
+   "Ekibin Geldiği Altı İl"
+  ],
+  [
+   "Beş ilde bu riski",
+   "Altı ilde bu riski"
+  ],
+  [
+   "beş ilde",
+   "altı ilde"
+  ],
+  [
+   "Beş ildeki adresler",
+   "Altı ildeki adresler"
+  ],
+  [
+   "Diğer 76 il",
+   "Diğer 75 il"
+  ],
+  [
+   "5 İlde Montaj",
+   "6 İlde Montaj"
+  ],
+  [
+   "İstanbul, Kocaeli, Sakarya, Düzce ve Bolu'da",
+   "İstanbul, Kocaeli, Sakarya, Düzce, Bolu ve Yalova'da"
+  ]
+ ],
+ "regions": {
+  "Yalova": [
+   [
+    "Kargo 3-7 iş günü sürer.",
+    "Ölçüye ekip gelir, teslim 2-4 iş günüdür."
+   ],
+   [
+    "Rehberin gösterdiği noktalardan ölçüleri okuyun.",
+    "Randevu gününde ekip camları yerinde ölçer."
+   ],
+   [
+    "Dokuyu seçip değerleri forma yazın.",
+    "Dokuyu seçip siparişi onaylayın."
+   ],
+   [
+    "Paket, kargoyla 3-7 iş gününde elinize ulaşır.",
+    "Teslim 2-4 iş günü sürer; montajı ekip yapar."
+   ],
+   [
+    "Yalova'da kurulum ev sahibine aittir; kapıya ekip gelmez. Kutuda braket, vida ve kılavuz bulunur.",
+    "Yalova'da keşif ücretsizdir; ölçüm, montaj ekibin işidir. Ekip <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">randevu</a> gününde adrese gelir. Braket ile vida kutudan çıkar."
+   ],
+   [
+    "Yolculuk 3-7 iş gününü alır",
+    "Teslim 2-4 iş günü sürer"
+   ],
+   [
+    "ölçü rehberi aynı yöntemi gösterir",
+    "ekip aynı ölçüm yöntemini izler"
+   ],
+   [
+    "Merkez ve Beş İlçeye Kargoyla Teslim",
+    "Yerinde Ölçüm, Ekiple Montaj"
+   ],
+   [
+    "Beş ilçede de süre kargoyla 3-7",
+    "Beş ilçede de süre 2-4"
+   ],
+   [
+    "Ölçüyü evin sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günü içinde gelir",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günüdür",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "Ürün ölçüye göre üretilir ve kargoyla 3-7 iş günü içinde teslim edilir.",
+    "Ürün ölçüye göre üretilir, 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçüyü ev sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "3-7 iş günü",
+    "2-4 iş günü"
+   ]
+  ],
+  "Altınova": [
+   [
+    "Ölçü rehberle alınır; kargo 3-7 iş günüdür.",
+    "Ölçüyü ekip alır; teslim 2-4 iş günüdür."
+   ],
+   [
+    "Kargoyla gelen bir perde, doğru değerle başlar. Altınova'da yerinde ekip yoktur; ölçüyü ev sahibi alır. Bu iş için <a href=\"/olcu-rehberi/\" rel=\"noopener noreferrer\">ölçü rehberi</a> hazırdır.",
+    "Ölçüye özel bir perde, doğru değerle başlar. Altınova'da ekip <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">randevuyla</a> gelir, camı yerinde ölçer. Yöntemi önceden görmek isteyene <a href=\"/olcu-rehberi/\" rel=\"noopener noreferrer\">ölçü rehberi</a> açıktır."
+   ],
+   [
+    "Teslim: ürün kargoyla 3-7 iş günü içinde gelir, kurulum rehberle yapılır.",
+    "Teslim: ürün 2-4 iş günü içinde gelir, montajı ekip yapar."
+   ],
+   [
+    "Pakette braketler, vidalar ve resimli kılavuz bulunur.",
+    "Montajı ekip yapar; braketler ile vidalar paketten çıkar."
+   ],
+   [
+    "Rehberle Ölçü, Kargoyla Teslim",
+    "Ölçüsü de Montajı da Ekipten"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günü içinde gelir",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günüdür",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "Ürün ölçüye göre üretilir ve kargoyla 3-7 iş günü içinde teslim edilir.",
+    "Ürün ölçüye göre üretilir, 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçüyü ev sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "3-7 iş günü",
+    "2-4 iş günü"
+   ]
+  ],
+  "Armutlu": [
+   [
+    "Ölçü rehberle alınır; ürün kargoyla 3-7 iş günü içinde gelir.",
+    "Ölçüye ekip gelir; ürün 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçü için <a href=\"/olcu-rehberi/\" rel=\"noopener noreferrer\">ölçü rehberi</a> kullanılır; genişlik",
+    "Ölçüyü ekip yerinde alır, <a href=\"/olcu-rehberi/\" rel=\"noopener noreferrer\">ölçü rehberi</a> aynı yolu gösterir; genişlik"
+   ],
+   [
+    "Teslim: kutu 3-7 iş günü içinde kargoyla gelir.",
+    "Teslim: kutu 2-4 iş günü içinde gelir, montajı ekip yapar."
+   ],
+   [
+    "Armutlu'da yerinde ekip yoktur; kurulum ev sahibine aittir.",
+    "Armutlu'da montaj ekibin işidir; <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">randevu</a> gününde adrese gelir."
+   ],
+   [
+    "Yazlıklara 3-7 Günde Kargo",
+    "Yazlıklara Yerinde Ölçüm ve Montaj"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günü içinde gelir",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günüdür",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "Ürün ölçüye göre üretilir ve kargoyla 3-7 iş günü içinde teslim edilir.",
+    "Ürün ölçüye göre üretilir, 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçüyü ev sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "3-7 iş günü",
+    "2-4 iş günü"
+   ]
+  ],
+  "Çiftlikköy": [
+   [
+    "Ölçü rehberle alınır; teslim kargoyla 3-7 iş günüdür.",
+    "Ölçü yerinde alınır; teslim 2-4 iş günüdür."
+   ],
+   [
+    "Ölçüm: ölçü rehberi ile genişlik üç, yükseklik iki noktadan okunur.",
+    "Ölçüm: ekip genişliği üç, yüksekliği iki noktadan okur."
+   ],
+   [
+    "Teslim: ürün 3-7 iş günü içinde kargoyla kapıya gelir.",
+    "Teslim: ürün 2-4 iş günü içinde kapıya gelir."
+   ],
+   [
+    "Yerinde ekip olmadan kurulum",
+    "Kurulum ekibin işi"
+   ],
+   [
+    "Çiftlikköy'de yerinde ekip yoktur; kurulum rehberle ev sahibi tarafından yapılır.",
+    "Çiftlikköy'de kurulumu ekip üstlenir; gün, <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">randevuyla</a> belirlenir."
+   ],
+   [
+    "Bahçeli Evlere Kargo ile Gönderim",
+    "Bahçeli Evlere Ekiple Montaj"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günü içinde gelir",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günüdür",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "Ürün ölçüye göre üretilir ve kargoyla 3-7 iş günü içinde teslim edilir.",
+    "Ürün ölçüye göre üretilir, 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçüyü ev sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "3-7 iş günü",
+    "2-4 iş günü"
+   ]
+  ],
+  "Çınarcık": [
+   [
+    "Ölçü rehberle alınır; kargo 3-7 iş günüdür.",
+    "Camları ekip ölçer; teslim 2-4 iş günüdür."
+   ],
+   [
+    "Rakamlar alınır: ölçü rehberi şerit metreyle adımları gösterir.",
+    "Rakamlar alınır: ekip camları şerit metreyle yerinde ölçer."
+   ],
+   [
+    "Paket gelir: kargo 3-7 iş günü içinde adrese ulaşır.",
+    "Paket gelir: teslim 2-4 iş günü sürer, montajı ekip yapar."
+   ],
+   [
+    "Çınarcık'ta yerinde ekip yoktur; kurulum ev sahibi tarafından, rehberle yapılır.",
+    "Çınarcık'ta montaj için ekip <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">randevu</a> saatinde adrese gelir."
+   ],
+   [
+    "Sahil Sitelerine Kargoyla Teslim",
+    "Sahil Sitelerine Ekiple Kurulum"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günü içinde gelir",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günüdür",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "Ürün ölçüye göre üretilir ve kargoyla 3-7 iş günü içinde teslim edilir.",
+    "Ürün ölçüye göre üretilir, 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçüyü ev sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "3-7 iş günü",
+    "2-4 iş günü"
+   ]
+  ],
+  "Termal": [
+   [
+    "Ölçü rehberle alınır, ürün ölçüye göre üretilir; kargo 3-7 iş günü içinde gelir.",
+    "Ölçüyü ekip yerinde alır; teslim 2-4 iş günü sürer."
+   ],
+   [
+    "Teslim: kutu kargoyla 3-7 iş günü içinde adrese gelir.",
+    "Teslim: kutu 2-4 iş günü içinde gelir, montajı ekip yapar."
+   ],
+   [
+    "Termal'de yerinde ekip yoktur; kurulum rehberle ev sahibine aittir.",
+    "Termal'de ölçüm de kurulum da <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">randevuyla</a> gelen ekibindir."
+   ],
+   [
+    "Ölçüye Özel Üretim, Kapıya Kargo",
+    "Ölçüye Özel Üretim, Yerinde Montaj"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günü içinde gelir",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "ölçü rehberle alınır, kargo 3-7 iş günüdür",
+    "ölçüyü ekip yerinde alır, teslim 2-4 iş günüdür"
+   ],
+   [
+    "Ürün ölçüye göre üretilir ve kargoyla 3-7 iş günü içinde teslim edilir.",
+    "Ürün ölçüye göre üretilir, 2-4 iş günü içinde teslim edilir."
+   ],
+   [
+    "Ölçüyü ev sahibi alır; yerinde ekip yoktur. Ölçü rehberi şerit metreyle adımları gösterir.",
+    "Ölçüyü ekip yerinde alır; randevu sitedeki formdan istenir."
+   ],
+   [
+    "3-7 iş günü",
+    "2-4 iş günü"
+   ]
+  ]
+ },
+ "home": {
+  "tr": [
+   "Bolu, Düzce, İstanbul, Kocaeli ve Sakarya adreslerinde ekip keşif, yerinde ölçüm ve kurulum",
+   "Bolu, Düzce, İstanbul, Kocaeli, Sakarya ve Yalova adreslerinde ekip keşif, ölçüm ve kurulum"
+  ],
+  "en": [
+   "Bolu, Düzce, Istanbul, Kocaeli and Sakarya",
+   "Bolu, Düzce, Istanbul, Kocaeli, Sakarya and Yalova"
+  ],
+  "de": [
+   "Bolu, Düzce, Istanbul, Kocaeli und Sakarya",
+   "Bolu, Düzce, Istanbul, Kocaeli, Sakarya und Yalova"
+  ],
+  "fr": [
+   "Bolu, Düzce, Istanbul, Kocaeli et Sakarya",
+   "Bolu, Düzce, Istanbul, Kocaeli, Sakarya et Yalova"
+  ],
+  "nl": [
+   "Bolu, Düzce, Istanbul, Kocaeli en Sakarya",
+   "Bolu, Düzce, Istanbul, Kocaeli, Sakarya en Yalova"
+  ]
+ }
+}

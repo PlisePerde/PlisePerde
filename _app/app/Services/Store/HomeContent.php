@@ -174,6 +174,7 @@ final readonly class HomeContent
             HomeFabricFinder::TYPE => $this->finder->resolve($block, $locale),
             'gallery' => $this->gallery->resolve($block, $locale),
             'article' => $this->article($block, $locale),
+            'about' => app(HomeAbout::class)->resolve($block, $locale),
             'cta' => ['eyebrow' => $block['eyebrow'] ?? null, 'button_label' => (string) ($block['button_label'] ?? ''), 'button_url' => (string) ($block['button_url'] ?? '')],
             default => null,
         };
@@ -197,15 +198,18 @@ final readonly class HomeContent
 
     /**
      * The newest buyable products of each category card of the home page, one tab for each; a category with none keeps its tab and says so.
+     * With a guide page chosen (`link_page_id`, the Plise Perde Modelleri page), each tab also leads to that page's part about its
+     * category: the fragment is the category's slug in the language, the id the page gives that part.
      *
      * @param  array<string, mixed>  $block
-     * @return array{tabs: list<array{id: string, label: string, name: string, url: string, cards: list<array<string, mixed>>}>, intro: string}|null
+     * @return array{tabs: list<array{id: string, label: string, name: string, url: string, guide_url: string|null, cards: list<array<string, mixed>>}>, intro: string, guide_title: string|null}|null
      */
     private function tabbedProducts(array $block, string $locale): ?array
     {
         $count = max(1, min(HomeBlocks::MAX_ITEMS, (int) ($block['count'] ?? HomeBlocks::DEFAULT_ITEMS)));
         $tabs = [];
         $categories = $this->descriptions->attach($this->rail->shown($block), $locale);
+        $guide = $this->rail->page($block['link_page_id'] ?? null, $locale);
 
         foreach ($categories as $category) {
             $candidates = Product::query()->where('status', PublicationStatus::Published)
@@ -213,12 +217,14 @@ final readonly class HomeContent
                 ->newestFirst()->limit($count * 4)->get();
             $cards = $this->arrivals->buyable($candidates, $locale, $count);
 
-            $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'name' => (string) $category['name'], 'url' => (string) $category['url'], 'cards' => $cards];
+            $url = (string) $category['url'];
+            $fragment = basename(rtrim($url, '/'));
+            $tabs[] = ['id' => $category['category'], 'label' => (string) ($category['tile_title'] ?? $category['name']), 'name' => (string) $category['name'], 'url' => $url, 'guide_url' => $guide === null || $fragment === '' ? null : $guide['url'].'#'.$fragment, 'cards' => $cards];
         }
 
         $intro = is_string($block['intro'] ?? null) && trim($block['intro']) !== '' ? trim($block['intro']) : (string) __('store.home.new_description', [], $locale);
 
-        return $tabs === [] ? null : ['tabs' => $tabs, 'intro' => $intro];
+        return $tabs === [] ? null : ['tabs' => $tabs, 'intro' => $intro, 'guide_title' => $guide['title'] ?? null];
     }
 
     /**

@@ -5,6 +5,10 @@ declare(strict_types=1);
 return [
     'title' => 'Medya Kütüphanesi',
     'upload' => 'Yükle',
+    'upload_video' => 'Video Yükle',
+    'video_files' => 'Video Dosyaları',
+    'video_files_hint' => 'mp4 veya webm; en çok :size MB. Kapak görseli ve süre kendiliğinden çıkarılır.',
+    'video_folder_hint' => 'Boş bırakılırsa videolar "Video" klasörüne konur.',
     'files' => 'Dosyalar',
     'folder' => 'Klasör',
     'locale' => 'Dil',

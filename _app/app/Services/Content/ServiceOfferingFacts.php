@@ -42,8 +42,8 @@ final readonly class ServiceOfferingFacts
             'lines' => match ($key) {
                 ServiceOfferingKey::Sample => $this->sample($locale),
                 ServiceOfferingKey::Survey => [(string) __('store.service_offerings.facts.survey.free'), ...$this->where()],
-                ServiceOfferingKey::Measurement => [(string) __('store.service_offerings.facts.measurement.'.($this->settings->measurement_enabled ? 'on' : 'off')), ...$this->where()],
-                ServiceOfferingKey::Installation => [(string) __('store.service_offerings.facts.installation.'.($this->settings->installation_enabled ? 'on' : 'off')), ...$this->where()],
+                ServiceOfferingKey::Measurement => [(string) __('store.service_offerings.facts.measurement.'.$this->offered($this->settings->measurement_enabled, $this->settings->measurement_product_id)), ...$this->where()],
+                ServiceOfferingKey::Installation => [(string) __('store.service_offerings.facts.installation.'.$this->offered($this->settings->installation_enabled, $this->settings->installation_product_id)), ...$this->where()],
                 ServiceOfferingKey::Project => [(string) __('store.service_offerings.facts.project.contact')],
             },
             'route' => $key->routeName(),
@@ -83,8 +83,20 @@ final readonly class ServiceOfferingFacts
             return [];
         }
 
-        $names = Province::query()->whereIn('official_code', $this->coverage->provinceCodes())->where('is_active', true)->orderBy('sort_order')->pluck('name')->all();
+        $names = Province::namesInOrder($this->coverage->provinceCodes());
 
         return $names === [] ? [] : [(string) __('store.service_offerings.facts.where', ['provinces' => implode(', ', $names)])];
+    }
+
+    /**
+     * How a visit is asked for: in the basket while a service product sells it, by appointment while the switch is on without one.
+     */
+    private function offered(bool $enabled, ?int $productId): string
+    {
+        return match (true) {
+            ! $enabled => 'off',
+            $productId === null => 'visit',
+            default => 'on',
+        };
     }
 }

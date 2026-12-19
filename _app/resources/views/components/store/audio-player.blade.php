@@ -20,7 +20,7 @@
 {{-- A native audio element with accessible custom controls (design-system.md §8). Without a script the browser's own controls stay. The transcript is a native disclosure, so it works without a script too. --}}
 <div role="group" aria-label="{{ __('media.audio_label', ['title' => $title]) }}" x-data="storeAudioPlayer(@js($config))" x-bind:aria-busy="busy" {{ $attributes->class('flex min-w-0 flex-col gap-action border border-border p-card') }} @if ($disabled) aria-disabled="true" @endif data-audio-player>
     <audio x-ref="audio" preload="metadata" @unless ($disabled) src="{{ $src }}" controls @endunless class="w-full" x-on:loadedmetadata="meta" x-on:durationchange="meta" x-on:timeupdate="sync" x-on:play="started" x-on:playing="started" x-on:pause="stopped" x-on:ended="stopped" x-on:waiting="waiting" x-on:canplay="meta" x-on:error="broken" x-on:volumechange="volumeChanged">
-        <p>{{ __('media.audio_fallback') }} <x-store.link :href="$src" download :file-type="''" class="underline underline-offset-2">{{ __('media.download') }}</x-store.link></p>
+        <p>{{ __('media.audio_fallback') }} <x-store.link :href="$src" download :file-type="''">{{ __('media.download') }}</x-store.link></p>
     </audio>
     <div class="flex flex-wrap items-center gap-x-3 gap-y-1" data-audio-controls>
         <x-store.icon-button variant="outline" :label="__('media.play')" x-bind:aria-label="playLabel" x-bind:disabled="inactive" x-on:click="toggle" :disabled="$disabled">

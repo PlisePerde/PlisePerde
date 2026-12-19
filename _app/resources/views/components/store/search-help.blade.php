@@ -29,13 +29,13 @@
         <h3 class="type-eyebrow">{{ __('search_results.contact') }}</h3>
         <ul role="list" class="flex flex-col gap-list-item">
             @if ($help['whatsapp'] !== null)
-                <li><x-store.link class="tap inline-flex items-center break-words underline" :href="$help['whatsapp']" rel="noopener" data-search-whatsapp>{{ __('search_results.whatsapp') }}</x-store.link></li>
+                <li><x-store.link class="tap inline-flex items-center break-words" :href="$help['whatsapp']" rel="noopener" data-search-whatsapp>{{ __('search_results.whatsapp') }}</x-store.link></li>
             @endif
             @if ($help['phone'] !== null)
-                <li><x-store.link class="tap inline-flex items-center break-words underline" :href="$help['phone']['url']">{{ __('search_results.call', ['phone' => $help['phone']['label']]) }}</x-store.link></li>
+                <li><x-store.link class="tap inline-flex items-center break-words" :href="$help['phone']['url']">{{ __('search_results.call', ['phone' => $help['phone']['label']]) }}</x-store.link></li>
             @endif
             @if ($help['email'] !== null)
-                <li><a class="tap inline-flex min-w-0 items-center break-all underline" href="mailto:{{ $help['email'] }}">{{ __('search_results.email', ['email' => $help['email']]) }}</a></li>
+                <li><a class="tap inline-flex min-w-0 items-center break-all" href="mailto:{{ $help['email'] }}">{{ __('search_results.email', ['email' => $help['email']]) }}</a></li>
             @endif
         </ul>
     </div>

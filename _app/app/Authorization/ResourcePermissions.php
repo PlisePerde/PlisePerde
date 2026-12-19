@@ -100,6 +100,9 @@ final class ResourcePermissions
         'Banner' => [
             'admin' => self::FULL, 'content_editor' => self::FULL,
         ],
+        'Video' => [
+            'admin' => self::FULL, 'content_editor' => self::FULL,
+        ],
         'Colour' => [
             'admin' => self::FULL, 'content_editor' => self::FULL,
         ],

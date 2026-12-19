@@ -132,7 +132,17 @@ final class RichText
             (string) $value,
         );
 
-        $structured = (string) preg_replace(['~<p>\s*<strong>([^<]{1,120})</strong>\s*</p>~iu', '~<li[^>]*>~i'], ["<h3>$1</h3>\n\n### $1\n\n", '- '], $linked);
+        // An ordered list keeps its numbers (1. 2. 3.); every other item becomes a dash.
+        $numbered = (string) preg_replace_callback('~<ol[^>]*>(.*?)</ol>~isu', static function (array $match): string {
+            $number = 0;
+
+            return '<ol>'.preg_replace_callback('~<li[^>]*>~i', static function () use (&$number): string {
+                $number++;
+
+                return $number.'. ';
+            }, $match[1]).'</ol>';
+        }, $linked);
+        $structured = (string) preg_replace(['~<p>\s*<strong>([^<]{1,120})</strong>\s*</p>~iu', '~<li[^>]*>~i'], ["<h3>$1</h3>\n\n### $1\n\n", '- '], $numbered);
         $structured = (string) preg_replace('~<h3>[^<]*</h3>\n\n~u', '', $structured);
 
         return str_replace(['[%', '%]('], ['[', ']('], self::plain($structured, $paragraphs));

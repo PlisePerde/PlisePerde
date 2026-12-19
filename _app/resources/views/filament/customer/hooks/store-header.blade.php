@@ -8,6 +8,6 @@
 @if ($announcement !== null)
     <x-store.announcement-bar :left="$announcement['text']" :href="$announcement['url']" :phone="$contact->phone_display" :phone-e164="$contact->phone_e164" :dismissible="app(\App\Settings\AppearanceSettings::class)->announcement_dismissible" />
 @endif
-<x-store.header :menu="$menu" />
+<x-store.header :menu="$menu" :sticky="false" />
 <x-store.app-bar :title="$general->brand_name" :cart-count="app(\App\Services\Cart\CurrentCart::class)->count()" :shareable="false" />
 <x-store.shell-menu :menu="$menu" />

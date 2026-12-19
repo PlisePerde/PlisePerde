@@ -11,7 +11,7 @@
         <x-store.empty-state :title="__($products === [] ? 'product_compare.empty' : 'product_compare.one_more')">
             @foreach ($products as $product)
                 <p class="flex min-w-0 flex-wrap items-center justify-center gap-action" wire:key="single-{{ $product['id'] }}">
-                    <x-store.link :href="$product['url']" class="tap type-body inline-flex min-h-11 items-center break-words underline">{{ $product['name'] }}</x-store.link>
+                    <x-store.link :href="$product['url']" class="tap type-body inline-flex min-h-11 items-center break-words">{{ $product['name'] }}</x-store.link>
                     <x-store.button variant="link" class="px-2" data-compare-remove="{{ $product['id'] }}" x-on:click="remove($el.dataset.compareRemove)">{{ __('commerce.compare.remove', ['name' => $product['name']]) }}</x-store.button>
                 </p>
             @endforeach

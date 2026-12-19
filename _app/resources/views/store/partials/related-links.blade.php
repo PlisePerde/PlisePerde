@@ -11,7 +11,7 @@
         <nav aria-label="{{ __('related_links.label') }}">
             <ul role="list" class="flex flex-wrap gap-x-6 gap-y-2">
                 @foreach ($links as $link)
-                    <li><x-store.link :href="$link->url" class="tap inline-flex min-h-11 items-center break-words underline">{{ $link->name }}</x-store.link></li>
+                    <li><x-store.link :href="$link->url" class="tap inline-flex min-h-11 items-center break-words">{{ $link->name }}</x-store.link></li>
                 @endforeach
             </ul>
         </nav>

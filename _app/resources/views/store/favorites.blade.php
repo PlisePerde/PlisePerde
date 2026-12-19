@@ -1,4 +1,4 @@
-<x-store.layout :title="__('store.favorites.title')" store-page="favorites" robots="noindex, follow" page-type="favorites">
+<x-store.layout :title="__('store.favorites.title')" store-page="favorites" page-type="favorites">
     <x-slot:header>
         <x-store.header />
     </x-slot:header>
@@ -11,6 +11,8 @@
         <x-store.saved-configurations />
         <noscript><p>{{ __('store.favorites.needs_script') }}</p></noscript>
     </section>
+
+    @include('store.partials.page-guide', ['page' => 'favorites'])
 
     <x-slot:footer>
         <x-store.footer />

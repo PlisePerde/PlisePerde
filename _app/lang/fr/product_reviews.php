@@ -29,7 +29,9 @@ return [
         'intro' => 'Avis sur la boutique laissés par des clients qui ont reçu leur commande.',
         'empty' => 'Aucun avis sur la boutique n’est encore publié.',
         'badge' => ':average / 5 · :count',
-        'store_label' => 'Note de la boutique',
+        'score' => ':average / 5',
+        'store_label' => 'Avis sur la boutique',
+        'product_label' => 'Avis sur les produits',
         'all' => 'Tous les avis des clients',
     ],
     'form' => [

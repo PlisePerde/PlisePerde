@@ -10,7 +10,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Stor perde dokumayı üstteki bir boruya sarar; plise perde ise harmonika gibi katlanır. Dikdörtgen bir camda iki sistem de görevini yapar. Ayrım yüzeyin biçiminde ve ışıktan beklentide ortaya çıkar. Eğimli ya da üçgen camda plise ölçüye göre üretilir. Zincir ve renk seçimine önem veren biri için stor güçlü bir adaydır. Delik açamayan kiracı, plisenin kancalı ya da klemmfix seçeneğine bakar. Tablo ölçütleri sırayla tartar, üç soru da seçimi daraltır. Kendi evinizdeki pencereyi aklınızda tutarak okuyun; cevaplar netleşir.</p>"
+     "text": "<p>Stor perde dokumayı üstteki bir boruya sarar; plise perde ise harmonika gibi katlanır. Dikdörtgen bir camda iki sistem de görevini yapar. Ayrım yüzeyin biçiminde ve ışıktan beklentide ortaya çıkar. Eğimli ya da üçgen camda plise ölçüye göre üretilir. Zincir ve renk seçimine önem veren biri için stor güçlü bir adaydır. Delik açamayan kiracı, plisenin yapışkanlı ya da klemmfix seçeneğine bakar. Tablo ölçütleri sırayla tartar, üç soru da seçimi daraltır. Kendi evinizdeki pencereyi aklınızda tutarak okuyun; cevaplar netleşir.</p>"
     },
     {
      "type": "table",
@@ -87,7 +87,7 @@
      "items": [
       "<strong>Camınız dikdörtgen mi?</strong> Hayırsa plise tek yoldur; evetse ikinci soruya geçin.",
       "<strong>Zinciri ve tonu siz mi seçmek istersiniz?</strong> Evetse stora bakın; hayırsa üçüncü soruya geçin.",
-      "<strong>Matkap kullanabilir misiniz?</strong> Hayırsa kancalı ya da klemmfix plise çözer; evetse iki ürün de montajda eşittir."
+      "<strong>Matkap kullanabilir misiniz?</strong> Hayırsa yapışkanlı ya da klemmfix plise çözer; evetse iki ürün de montajda eşittir."
      ]
     },
     {
@@ -119,7 +119,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Perdeyi duvara mı takacaksınız, cama mı? Stor genellikle çerçeveye ya da üst kısma vidalanan bir boru düzenidir. Plise ise cam kanadına delmeden de tutturulabilir. Kancalı tip açılır camlara kolayca takılıp çıkarılır. Vidalı tip PVC doğramada ve açılmayan cam balkon camında kullanılır. Üçüncü bir yol, yapıştırarak tutturmaktır. Boyut iç cam ölçüsünden alınır; her açılır kanat için ayrı en ve boy yazılır. Hizmet bölgelerinde <u>keşif randevusu</u> ücretsizdir, ölçü rehberi ise sitede hazırdır. Kiralık dairede bu ayrım belirleyici olur.</p>"
+     "text": "<p>Perdeyi duvara mı takacaksınız, cama mı? Stor genellikle çerçeveye ya da üst kısma vidalanan bir boru düzenidir. Plise ise cam kanadına delmeden de tutturulabilir. Kancalı tip cam balkon kanadına kolayca takılıp çıkarılır. Vidalı tip PVC doğramada ve açılmayan cam balkon camında kullanılır. Üçüncü bir yol, yapıştırarak tutturmaktır. Boyut iç cam ölçüsünden alınır; her açılır kanat için ayrı en ve boy yazılır. Hizmet bölgelerinde <u>keşif randevusu</u> ücretsizdir, ölçü rehberi ise sitede hazırdır. Kiralık dairede bu ayrım belirleyici olur.</p>"
     },
     {
      "type": "heading",
@@ -146,7 +146,7 @@
      "items": [
       "Dikdörtgen olmayan camlara ölçüye göre hazırlanır.",
       "İki yönlü kontrol sayesinde camın yalnız dilediğiniz kısmı açılır.",
-      "Delmeden takılabilen kancalı, yapışkanlı ve klemmfix seçenekleri vardır.",
+      "Delmeden takılabilen yapışkanlı ve klemmfix seçenekleri vardır.",
       "Katlanınca kapladığı yer azdır; cam çerçevesiyle görünür kalır.",
       "Nemli bezle silinir."
      ]
@@ -223,7 +223,7 @@
       },
       {
        "question": "Kiralık evde hangisi daha uygun?",
-       "answer": "<p>Matkap kullanamayan kiracı için plisede kancalı, yapışkanlı ve klemmfix yollar var. Stor perde genellikle vidayla sabitlenen bir boru mekanizmasıdır.</p>"
+       "answer": "<p>Matkap kullanamayan kiracı için plisede yapışkanlı ve klemmfix yollar var. Stor perde genellikle vidayla sabitlenen bir boru mekanizmasıdır.</p>"
       }
      ]
     }
@@ -238,7 +238,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>A roller blind winds the fabric onto a tube at the top; a pleated blind folds like an accordion. On a rectangular window, both systems do their job. The difference shows in the shape of the surface and in what you expect from the light. On sloped or triangular glass, pleated is made to measure. For someone who cares about chain and color choice, a roller is a strong candidate. A tenant who cannot drill looks at the hook-on or klemmfix option of pleated. The table weighs the criteria one by one, and three questions narrow the choice. Read with your own window in mind; the answers become clear.</p>"
+     "text": "<p>A roller blind winds the fabric onto a tube at the top; a pleated blind folds like an accordion. On a rectangular window, both systems do their job. The difference shows in the shape of the surface and in what you expect from the light. On sloped or triangular glass, pleated is made to measure. For someone who cares about chain and color choice, a roller is a strong candidate. A tenant who cannot drill looks at the adhesive or klemmfix option of pleated. The table weighs the criteria one by one, and three questions narrow the choice. Read with your own window in mind; the answers become clear.</p>"
     },
     {
      "type": "table",
@@ -315,7 +315,7 @@
      "items": [
       "<strong>Is your glass rectangular?</strong> If not, pleated is the only way; if it is, go to question two.",
       "<strong>Do you want to pick the chain and the tone yourself?</strong> If so, look at a roller; if not, go to question three.",
-      "<strong>Can you use a drill?</strong> If not, a hook-on or klemmfix pleated blind solves it; if so, the two products are equal on installation."
+      "<strong>Can you use a drill?</strong> If not, an adhesive or klemmfix pleated blind solves it; if so, the two products are equal on installation."
      ]
     },
     {
@@ -347,7 +347,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Will you mount the blind on the wall or on the glass? A roller is usually a tube setup screwed to the frame or the top. Pleated, on the other hand, can be attached to the sash without drilling. The hook-on type is easy to put up and take down on opening windows. The screw-mounted type is used on PVC frames and fixed balcony glass. A third way is to attach it with adhesive. The size comes from the inner glass measurement; width and height are written separately for each opening sash. The <u>survey appointment</u> is free in the service areas, and the measuring guide is ready on the site. In a rented flat this difference decides.</p>"
+     "text": "<p>Will you mount the blind on the wall or on the glass? A roller is usually a tube setup screwed to the frame or the top. Pleated, on the other hand, can be attached to the sash without drilling. The hook-on type is easy to put up and take down on glass balcony sashes. The screw-mounted type is used on PVC frames and fixed balcony glass. A third way is to attach it with adhesive. The size comes from the inner glass measurement; width and height are written separately for each opening sash. The <u>survey appointment</u> is free in the service areas, and the measuring guide is ready on the site. In a rented flat this difference decides.</p>"
     },
     {
      "type": "heading",
@@ -374,7 +374,7 @@
      "items": [
       "Made to measure for non-rectangular glass.",
       "Thanks to two-way control, only the part of the glass you want is opened.",
-      "Hook-on, adhesive and klemmfix options can be fitted without drilling.",
+      "Adhesive and klemmfix options can be fitted without drilling.",
       "Takes little room when folded; the glass stays visible with its frame.",
       "Wipes clean with a damp cloth."
      ]
@@ -451,7 +451,7 @@
       },
       {
        "question": "Which is better in a rented home?",
-       "answer": "<p>For a tenant who cannot use a drill, pleated offers hook-on, adhesive and klemmfix ways. A roller blind is usually a tube mechanism fixed with screws.</p>"
+       "answer": "<p>For a tenant who cannot use a drill, pleated offers adhesive and klemmfix ways. A roller blind is usually a tube mechanism fixed with screws.</p>"
       }
      ]
     }
@@ -466,7 +466,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Das Rollo wickelt den Stoff auf eine Welle oben auf; das Plissee faltet sich wie eine Ziehharmonika. An einem rechteckigen Fenster erfüllen beide Systeme ihren Zweck. Der Unterschied zeigt sich bei der Form der Fläche und bei den Erwartungen ans Licht. Auf schrägem oder dreieckigem Glas wird das Plissee nach Maß gefertigt. Wer Wert auf Kette und Farbwahl legt, findet im Rollo einen starken Kandidaten. Wer nicht bohren darf, sieht sich die Variante des Plissees mit Haken oder Klemmfix an. Die Tabelle wägt die Kriterien nacheinander ab, drei Fragen grenzen die Wahl ein. Lesen Sie mit Ihrem eigenen Fenster im Kopf; die Antworten werden klar.</p>"
+     "text": "<p>Das Rollo wickelt den Stoff auf eine Welle oben auf; das Plissee faltet sich wie eine Ziehharmonika. An einem rechteckigen Fenster erfüllen beide Systeme ihren Zweck. Der Unterschied zeigt sich bei der Form der Fläche und bei den Erwartungen ans Licht. Auf schrägem oder dreieckigem Glas wird das Plissee nach Maß gefertigt. Wer Wert auf Kette und Farbwahl legt, findet im Rollo einen starken Kandidaten. Wer nicht bohren darf, sieht sich die Variante des Plissees mit Klebeband oder Klemmfix an. Die Tabelle wägt die Kriterien nacheinander ab, drei Fragen grenzen die Wahl ein. Lesen Sie mit Ihrem eigenen Fenster im Kopf; die Antworten werden klar.</p>"
     },
     {
      "type": "table",
@@ -543,7 +543,7 @@
      "items": [
       "<strong>Ist Ihre Scheibe rechteckig?</strong> Wenn nicht, ist das Plissee der einzige Weg; wenn ja, weiter zu Frage zwei.",
       "<strong>Möchten Sie Kette und Farbton selbst wählen?</strong> Wenn ja, sehen Sie sich das Rollo an; wenn nicht, weiter zu Frage drei.",
-      "<strong>Können Sie bohren?</strong> Wenn nicht, löst ein Plissee mit Haken oder Klemmfix das Problem; wenn ja, sind beide Produkte bei der Montage gleichauf."
+      "<strong>Können Sie bohren?</strong> Wenn nicht, löst ein Plissee mit Klebeband oder Klemmfix das Problem; wenn ja, sind beide Produkte bei der Montage gleichauf."
      ]
     },
     {
@@ -575,7 +575,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Soll das Rollo an die Wand oder ans Glas? Das Rollo ist meist eine Wellenkonstruktion, die an den Rahmen oder oben angeschraubt wird. Das Plissee lässt sich dagegen auch ohne Bohren am Fensterflügel befestigen. Die Variante mit Haken lässt sich an Fenstern zum Öffnen leicht einhängen und abnehmen. Die Variante zum Schrauben kommt an PVC-Rahmen und an feststehender Balkonverglasung zum Einsatz. Ein dritter Weg ist das Befestigen mit Klebeband. Die Maße werden innen am Glas genommen; für jeden zu öffnenden Flügel werden Breite und Höhe getrennt notiert. Der <u>Aufmaß-Termin</u> ist in den Servicegebieten kostenlos, die Messanleitung liegt auf der Website bereit. In der Mietwohnung ist dieser Unterschied entscheidend.</p>"
+     "text": "<p>Soll das Rollo an die Wand oder ans Glas? Das Rollo ist meist eine Wellenkonstruktion, die an den Rahmen oder oben angeschraubt wird. Das Plissee lässt sich dagegen auch ohne Bohren am Fensterflügel befestigen. Die Variante mit Haken lässt sich am Glasbalkonflügel leicht einhängen und abnehmen. Die Variante zum Schrauben kommt an PVC-Rahmen und an feststehender Balkonverglasung zum Einsatz. Ein dritter Weg ist das Befestigen mit Klebeband. Die Maße werden innen am Glas genommen; für jeden zu öffnenden Flügel werden Breite und Höhe getrennt notiert. Der <u>Aufmaß-Termin</u> ist in den Servicegebieten kostenlos, die Messanleitung liegt auf der Website bereit. In der Mietwohnung ist dieser Unterschied entscheidend.</p>"
     },
     {
      "type": "heading",
@@ -602,7 +602,7 @@
      "items": [
       "Wird für nicht rechteckige Scheiben nach Maß gefertigt.",
       "Dank Bedienung in beide Richtungen wird nur der gewünschte Teil des Glases geöffnet.",
-      "Varianten mit Haken, Klebeband und Klemmfix lassen sich ohne Bohren anbringen.",
+      "Varianten mit Klebeband und Klemmfix lassen sich ohne Bohren anbringen.",
       "Braucht zusammengefaltet wenig Platz; das Glas bleibt mit seinem Rahmen sichtbar.",
       "Lässt sich mit einem feuchten Tuch abwischen."
      ]
@@ -679,7 +679,7 @@
       },
       {
        "question": "Was passt besser in eine Mietwohnung?",
-       "answer": "<p>Für Mieter, die nicht bohren können, bietet das Plissee Wege mit Haken, Klebeband und Klemmfix. Ein Rollo ist meist ein Wellenmechanismus, der mit Schrauben befestigt wird.</p>"
+       "answer": "<p>Für Mieter, die nicht bohren können, bietet das Plissee Wege mit Klebeband und Klemmfix. Ein Rollo ist meist ein Wellenmechanismus, der mit Schrauben befestigt wird.</p>"
       }
      ]
     }
@@ -694,7 +694,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Le store enrouleur enroule le tissu sur un tube en partie haute ; le store plissé se plie comme un accordéon. Sur une fenêtre rectangulaire, les deux systèmes remplissent leur rôle. La différence tient à la forme de la surface et à ce que vous attendez de la lumière. Sur un vitrage incliné ou triangulaire, le plissé est fabriqué sur mesure. Pour qui tient au choix de la chaînette et de la teinte, l’enrouleur est un candidat solide. Le locataire qui ne peut pas percer regarde l’option à crochets ou klemmfix du plissé. Le tableau pèse les critères un à un, et trois questions resserrent le choix. Lisez en gardant à l’esprit votre propre fenêtre ; les réponses deviennent nettes.</p>"
+     "text": "<p>Le store enrouleur enroule le tissu sur un tube en partie haute ; le store plissé se plie comme un accordéon. Sur une fenêtre rectangulaire, les deux systèmes remplissent leur rôle. La différence tient à la forme de la surface et à ce que vous attendez de la lumière. Sur un vitrage incliné ou triangulaire, le plissé est fabriqué sur mesure. Pour qui tient au choix de la chaînette et de la teinte, l’enrouleur est un candidat solide. Le locataire qui ne peut pas percer regarde l’option adhésive ou klemmfix du plissé. Le tableau pèse les critères un à un, et trois questions resserrent le choix. Lisez en gardant à l’esprit votre propre fenêtre ; les réponses deviennent nettes.</p>"
     },
     {
      "type": "table",
@@ -771,7 +771,7 @@
      "items": [
       "<strong>Votre vitrage est-il rectangulaire ?</strong> Sinon, le plissé est la seule voie ; si oui, passez à la deuxième question.",
       "<strong>Voulez-vous choisir vous-même la chaînette et la teinte ?</strong> Si oui, regardez l’enrouleur ; sinon, passez à la troisième question.",
-      "<strong>Pouvez-vous utiliser une perceuse ?</strong> Sinon, un plissé à crochets ou klemmfix règle le problème ; si oui, les deux produits sont à égalité pour la pose."
+      "<strong>Pouvez-vous utiliser une perceuse ?</strong> Sinon, un plissé adhésif ou klemmfix règle le problème ; si oui, les deux produits sont à égalité pour la pose."
      ]
     },
     {
@@ -803,7 +803,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Allez-vous fixer le store au mur ou à la vitre ? L’enrouleur est le plus souvent un tube vissé au dormant ou en partie haute. Le plissé, lui, peut aussi se fixer à l’ouvrant sans percer. Le type à crochets se met en place et se retire facilement sur les fenêtres ouvrantes. Le type vissé s’utilise sur les dormants en PVC et les vitrages fixes de balcon. Une troisième voie consiste à le fixer par adhésif. La dimension se prend sur le vitrage intérieur ; largeur et hauteur s’inscrivent séparément pour chaque ouvrant. La <u>visite de relevé</u> est gratuite dans les zones de service, et le guide de mesure est prêt sur le site. En location, cette différence est décisive.</p>"
+     "text": "<p>Allez-vous fixer le store au mur ou à la vitre ? L’enrouleur est le plus souvent un tube vissé au dormant ou en partie haute. Le plissé, lui, peut aussi se fixer à l’ouvrant sans percer. Le type à crochets se met en place et se retire facilement sur l’ouvrant d’un balcon vitré. Le type vissé s’utilise sur les dormants en PVC et les vitrages fixes de balcon. Une troisième voie consiste à le fixer par adhésif. La dimension se prend sur le vitrage intérieur ; largeur et hauteur s’inscrivent séparément pour chaque ouvrant. La <u>visite de relevé</u> est gratuite dans les zones de service, et le guide de mesure est prêt sur le site. En location, cette différence est décisive.</p>"
     },
     {
      "type": "heading",
@@ -830,7 +830,7 @@
      "items": [
       "Se prépare sur mesure pour les vitrages non rectangulaires.",
       "Grâce à la commande dans les deux sens, seule la partie voulue du vitrage s’ouvre.",
-      "Les options à crochets, adhésives et klemmfix se posent sans percer.",
+      "Les options adhésives et klemmfix se posent sans percer.",
       "Occupe peu de place une fois plié ; la vitre reste visible avec son cadre.",
       "S’essuie avec un chiffon humide."
      ]
@@ -907,7 +907,7 @@
       },
       {
        "question": "Lequel convient le mieux en location ?",
-       "answer": "<p>Pour le locataire qui ne peut pas percer, le plissé propose des voies à crochets, adhésives et klemmfix. Le store enrouleur est le plus souvent un mécanisme à tube fixé par vis.</p>"
+       "answer": "<p>Pour le locataire qui ne peut pas percer, le plissé propose des voies adhésives et klemmfix. Le store enrouleur est le plus souvent un mécanisme à tube fixé par vis.</p>"
       }
      ]
     }
@@ -922,7 +922,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Een rolgordijn rolt de stof op een buis bovenaan; een plisségordijn vouwt als een harmonica. Op een rechthoekig raam doen beide systemen hun werk. Het verschil zit in de vorm van het vlak en in wat u van het licht verwacht. Op schuin of driehoekig glas wordt plissé op maat gemaakt. Wie waarde hecht aan keuze in ketting en kleur, vindt in een rolgordijn een sterke kandidaat. Een huurder die niet mag boren, kijkt naar de optie met haken of klemmfix van plissé. De tabel weegt de criteria een voor een, en drie vragen vernauwen de keuze. Lees met uw eigen raam in gedachten; de antwoorden worden dan helder.</p>"
+     "text": "<p>Een rolgordijn rolt de stof op een buis bovenaan; een plisségordijn vouwt als een harmonica. Op een rechthoekig raam doen beide systemen hun werk. Het verschil zit in de vorm van het vlak en in wat u van het licht verwacht. Op schuin of driehoekig glas wordt plissé op maat gemaakt. Wie waarde hecht aan keuze in ketting en kleur, vindt in een rolgordijn een sterke kandidaat. Een huurder die niet mag boren, kijkt naar de optie met tape of klemmfix van plissé. De tabel weegt de criteria een voor een, en drie vragen vernauwen de keuze. Lees met uw eigen raam in gedachten; de antwoorden worden dan helder.</p>"
     },
     {
      "type": "table",
@@ -999,7 +999,7 @@
      "items": [
       "<strong>Is uw glas rechthoekig?</strong> Zo niet, dan is plissé de enige weg; zo ja, ga naar vraag twee.",
       "<strong>Wilt u ketting en tint zelf kiezen?</strong> Zo ja, kijk dan naar een rolgordijn; zo niet, ga naar vraag drie.",
-      "<strong>Kunt u een boor gebruiken?</strong> Zo niet, dan lost plissé met haken of klemmfix het op; zo ja, dan zijn beide producten bij montage gelijk."
+      "<strong>Kunt u een boor gebruiken?</strong> Zo niet, dan lost plissé met tape of klemmfix het op; zo ja, dan zijn beide producten bij montage gelijk."
      ]
     },
     {
@@ -1031,7 +1031,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Gaat u het gordijn aan de muur of aan het glas bevestigen? Een rolgordijn is meestal een buisconstructie die aan het kozijn of bovenaan wordt geschroefd. Plissé kan daarentegen ook zonder boren aan de raamvleugel worden bevestigd. Het type met haken is op openslaande ramen eenvoudig te plaatsen en weer weg te nemen. Het type met schroeven wordt gebruikt op PVC-kozijnen en vast balkonglas. Een derde weg is bevestigen met tape. De maat wordt aan de binnenkant van het glas genomen; voor elke openslaande vleugel worden breedte en hoogte apart genoteerd. De <u>opmeetafspraak</u> is in de servicegebieden gratis, en de meetgids staat klaar op de site. In een huurwoning is dit verschil doorslaggevend.</p>"
+     "text": "<p>Gaat u het gordijn aan de muur of aan het glas bevestigen? Een rolgordijn is meestal een buisconstructie die aan het kozijn of bovenaan wordt geschroefd. Plissé kan daarentegen ook zonder boren aan de raamvleugel worden bevestigd. Het type met haken is op de vleugel van een glazen balkon eenvoudig te plaatsen en weer weg te nemen. Het type met schroeven wordt gebruikt op PVC-kozijnen en vast balkonglas. Een derde weg is bevestigen met tape. De maat wordt aan de binnenkant van het glas genomen; voor elke openslaande vleugel worden breedte en hoogte apart genoteerd. De <u>opmeetafspraak</u> is in de servicegebieden gratis, en de meetgids staat klaar op de site. In een huurwoning is dit verschil doorslaggevend.</p>"
     },
     {
      "type": "heading",
@@ -1058,7 +1058,7 @@
      "items": [
       "Wordt op maat gemaakt voor niet-rechthoekig glas.",
       "Dankzij bediening in twee richtingen opent alleen het deel van het glas dat u wilt.",
-      "Opties met haken, tape en klemmfix zijn zonder boren te plaatsen.",
+      "Opties met tape en klemmfix zijn zonder boren te plaatsen.",
       "Neemt opgevouwen weinig plaats in; het glas blijft met zijn kozijn zichtbaar.",
       "Met een vochtige doek af te nemen."
      ]
@@ -1135,7 +1135,7 @@
       },
       {
        "question": "Wat past beter in een huurwoning?",
-       "answer": "<p>Voor een huurder die niet kan boren, biedt plissé wegen met haken, tape en klemmfix. Een rolgordijn is meestal een buismechanisme dat met schroeven wordt bevestigd.</p>"
+       "answer": "<p>Voor een huurder die niet kan boren, biedt plissé wegen met tape en klemmfix. Een rolgordijn is meestal een buismechanisme dat met schroeven wordt bevestigd.</p>"
       }
      ]
     }

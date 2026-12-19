@@ -7,6 +7,8 @@ namespace App\Services\Seo;
 use App\Data\Seo\SeoMeta;
 use App\Data\Seo\ShareImage;
 use App\Models\SeoMetadata;
+use App\Services\Content\LiveFacts;
+use App\Services\Localization\ShopClock;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
@@ -33,6 +35,9 @@ final class SeoMetaResolver
     private const string INDEX_PREVIEW = 'max-image-preview:large';
 
     private const string TEMPLATE_SEPARATORS = " \t—–|-·:";
+
+    /** The year variable of a title, a description or a title template (ADR-0840). */
+    public const string YEAR = '{year}';
 
     /** @var array<string, SeoMetadata|null> */
     private array $rows = [];
@@ -69,12 +74,12 @@ final class SeoMetaResolver
             description: $description,
             robots: $this->composeRobots($baseRobots, $locale, $row),
             canonicalOverride: $this->canonicalOverride($row, $locale, $target),
-            ogTitle: $this->notCut($row?->og_title) ?? $title,
-            ogDescription: $this->notCut($row?->og_description) ?? $description,
+            ogTitle: $this->dated($this->notCut($row?->og_title), $locale) ?? $title,
+            ogDescription: $this->dated($this->notCut($row?->og_description), $locale) ?? $description,
             ogImage: $image,
             twitterCard: $this->filled($row?->twitter_card) ?? 'summary_large_image',
-            twitterTitle: $this->filled($row?->twitter_title),
-            twitterDescription: $this->filled($row?->twitter_description),
+            twitterTitle: $this->dated($this->filled($row?->twitter_title), $locale),
+            twitterDescription: $this->dated($this->filled($row?->twitter_description), $locale),
             twitterImage: $twitterImage === null ? null : new ShareImage($twitterImage->getFullUrl(), $fallbackTitle),
             includeInSitemap: $row->include_in_sitemap ?? true,
             markdownMirrorEnabled: $row->markdown_mirror_enabled ?? true,
@@ -93,16 +98,16 @@ final class SeoMetaResolver
      */
     public function text(?string $metaTitle, ?string $metaDescription, string $fallbackTitle, string|array|null $fallbackDescription, string $pageType, string $locale, int $page = 1): array
     {
-        $own = $this->filled($metaTitle);
+        $own = $this->dated($this->filled($metaTitle), $locale);
         $title = match (true) {
-            $own !== null => $page > 1 ? $own.' — '.__('seo.page_label', [], $locale).' '.$page : $own,
+            $own !== null => $page > 1 ? $own.TitleSeparator::GLUE.__('seo.page_label', [], $locale).' '.$page : $own,
             $page > 1 => $this->fill($this->pagedTemplate($locale), $fallbackTitle, $locale, $page),
             default => $this->templated($fallbackTitle, $pageType, $locale),
         };
 
         return [
             'title' => $this->withoutRepeatedBrand($title, $locale),
-            'description' => $this->notCut($metaDescription) ?? $this->summarise($fallbackDescription) ?? $this->defaultDescription($locale, $fallbackTitle),
+            'description' => $this->dated($this->notCut($metaDescription), $locale) ?? $this->summarise($fallbackDescription) ?? $this->defaultDescription($locale, $fallbackTitle),
         ];
     }
 
@@ -309,6 +314,21 @@ final class SeoMetaResolver
         return FoldedText::of(trim($parts[1]), $locale) === $folded && FoldedText::of(trim($parts[2]), $locale) === $folded ? trim($parts[1]) : $title;
     }
 
+    /**
+     * The live tokens of a title or description an editor wrote (LiveFacts): `{year}` is the shop's calendar year when the page is
+     * built, so "Plise Perde Fiyatları {year}" reads 2026 now and 2027 from the first of January without anyone editing it, and a
+     * price token quotes the price list (ADR-0840).
+     */
+    private function dated(?string $text, string $locale): ?string
+    {
+        return $text === null || ! str_contains($text, '{') ? $text : app(LiveFacts::class)->fill($text, $locale);
+    }
+
+    private function year(): string
+    {
+        return app(ShopClock::class)->now()->format('Y');
+    }
+
     private function fill(string $template, string $title, string $locale, int $page): string
     {
         $filled = strtr($template, [
@@ -317,6 +337,7 @@ final class SeoMetaResolver
             '{slogan}' => trim((string) ($this->general()->brand_slogan[$locale] ?? '')),
             '{page_label}' => (string) __('seo.page_label', [], $locale),
             '{n}' => (string) $page,
+            self::YEAR => $this->year(),
         ]);
 
         // A variable without a value must not leave its separator behind ("Brand — ").
@@ -333,7 +354,7 @@ final class SeoMetaResolver
 
     private function pagedTemplate(string $locale): string
     {
-        return $this->typedTemplate('paged', $locale) ?? $this->configTemplate('paged') ?? '{title} — {page_label} {n} | {brand}';
+        return $this->typedTemplate('paged', $locale) ?? $this->configTemplate('paged') ?? '{title} | {page_label} {n} | {brand}';
     }
 
     private function configTemplate(string $pageType): ?string

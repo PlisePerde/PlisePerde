@@ -38,18 +38,18 @@
                             <x-store.search-option :id="$prefix.'search-option-'.(++$option)" :item="$item" :product="$group === 'products'" x-on:click="remember(); $wire.recordPick({{ $total }})" />
                             @if (($item['notifyUrl'] ?? null) !== null)
                                 @php($notifyLabel = trans('search_results.notify_for', ['name' => $item['name']]))
-                                <x-store.link :id="$prefix.'search-option-'.(++$option)" role="option" aria-selected="false" tabindex="-1" :href="$item['notifyUrl']" :aria-label="$notifyLabel" class="tap type-label flex min-h-11 items-center px-3 underline aria-selected:bg-surface-sunken" data-search-notify>{{ __('store.stock_alert.card_link') }}</x-store.link>
+                                <x-store.link :id="$prefix.'search-option-'.(++$option)" role="option" aria-selected="false" tabindex="-1" :href="$item['notifyUrl']" :aria-label="$notifyLabel" class="tap type-label flex min-h-11 items-center px-3 aria-selected:bg-surface-sunken" data-search-notify>{{ __('store.stock_alert.card_link') }}</x-store.link>
                             @endif
                         </div>
                     @endforeach
                 </div>
             @endforeach
-            <x-store.link :id="$prefix.'search-option-'.(++$option)" role="option" aria-selected="false" tabindex="-1" :href="$queryUrl" class="tap type-label flex min-h-11 items-center border-t border-border px-3 underline hover:bg-surface-muted aria-selected:bg-surface-sunken" wire:key="search-see-all" x-on:click="remember()" data-search-all>{{ __('search_results.see_all', ['count' => $total]) }}</x-store.link>
+            <x-store.link :id="$prefix.'search-option-'.(++$option)" role="option" aria-selected="false" tabindex="-1" :href="$queryUrl" class="tap type-label flex min-h-11 items-center border-t border-border px-3 hover:bg-surface-muted aria-selected:bg-surface-sunken" wire:key="search-see-all" x-on:click="remember()" data-search-all>{{ __('search_results.see_all', ['count' => $total]) }}</x-store.link>
         </div>
     @elseif ($empty)
         <div id="{{ $prefix }}search-suggestions" wire:key="search-suggestions-empty" role="status" x-show="! dismissed && longEnough()" class="pb-safe type-body absolute inset-x-0 top-full z-(--z-sheet) border border-border-subtle bg-surface p-card-compact" data-search-layer data-search-empty>
             <p>{{ __('search_results.no_suggestions') }}</p>
-            <x-store.link :href="$queryUrl" class="tap type-label mt-title-desc inline-flex min-h-11 items-center underline">{{ __('search_results.show_all') }}</x-store.link>
+            <x-store.link :href="$queryUrl" class="tap type-label mt-title-desc inline-flex min-h-11 items-center">{{ __('search_results.show_all') }}</x-store.link>
         </div>
     @endif
     <div x-show="open && ! longEnough()" x-cloak class="pb-safe absolute inset-x-0 top-full z-(--z-sheet) max-h-(--sheet-max-height) overflow-y-auto overscroll-contain border border-border-subtle bg-surface" data-search-layer data-search-idle>

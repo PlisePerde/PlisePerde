@@ -42,7 +42,7 @@
                     <x-store.icon-button icon="x-mark" label="{{ __('store.close') }}" x-on:click="close" />
                 </div>
                 <iframe x-bind:src="frameSource" title="{{ __('media.preview_dialog_label', ['name' => $name]) }}" class="min-h-0 w-full flex-1 border-0"></iframe>
-                <p class="type-caption border-t border-border px-card py-title-desc">{{ __('media.preview_fallback') }} <x-store.link :href="$url" download :file-type="''" class="underline underline-offset-2">{{ __('media.download') }}</x-store.link></p>
+                <p class="type-caption border-t border-border px-card py-title-desc">{{ __('media.preview_fallback') }} <x-store.link :href="$url" download :file-type="''">{{ __('media.download') }}</x-store.link></p>
             </div>
         </dialog>
     @endif

@@ -29,7 +29,9 @@ return [
         'intro' => 'Siparişini teslim alan müşterilerimizin mağaza yorumları.',
         'empty' => 'Henüz yayınlanmış mağaza yorumu yok.',
         'badge' => ':average / 5 · :count',
-        'store_label' => 'Mağaza Puanı',
+        'score' => ':average / 5',
+        'store_label' => 'Mağaza Yorumları',
+        'product_label' => 'Ürün Yorumları',
         'all' => 'Tüm Müşteri Yorumları',
     ],
     'form' => [

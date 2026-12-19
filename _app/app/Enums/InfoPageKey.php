@@ -8,7 +8,7 @@ use App\Enums\Concerns\HasTranslatedLabel;
 use Filament\Support\Contracts\HasLabel;
 
 /**
- * The eight single information pages (spec 087). The order of the cases is the order of their menu entries. Each is one page on
+ * The nine single information pages (spec 087, the video page spec 110). The order of the cases is the order of their menu entries. Each is one page on
  * its own screen, with no hub; the frequently asked questions page is the `faq` page that already existed. The name of a page
  * is a language string (`admin.info_pages.keys`).
  */
@@ -23,6 +23,7 @@ enum InfoPageKey: string implements HasLabel
     case Varieties = 'varieties';
     case Models = 'models';
     case Reviews = 'reviews';
+    case Videos = 'videos';
 
     public static function labelGroup(): string
     {

@@ -6,6 +6,7 @@
     <h1 class="type-display max-w-(--container-prose) break-words">{{ $slogan ?? $brand }}</h1>
 @endif
 @foreach ($blocks as $index => $block)
-    @continue(! in_array($block['type'], \App\Services\Content\HomeBlocks::TYPES, true))
+    {{-- The article closes the page, below the questions (home.blade.php). --}}
+    @continue($block['type'] === 'article' || ! in_array($block['type'], \App\Services\Content\HomeBlocks::TYPES, true))
     @include('store.home-blocks.'.$block['type'], ['block' => $block, 'number' => sprintf('%02d', $index + 1), 'isLead' => $index === $lead])
 @endforeach

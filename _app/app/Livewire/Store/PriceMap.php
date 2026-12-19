@@ -20,7 +20,7 @@ use Livewire\Component;
 /**
  * The price map of the prices page (spec 087, ADR-0826): the visitor gives one size and reads every line of the range priced at it,
  * cheapest first, beside a drawing of the size against the flat price area. It opens at the first ready-made size, or at the size the
- * address names (the form works without a script as a plain GET). Nothing is added to a cart; the next step is the calculator page.
+ * address names (the form works without a script as a plain GET). Nothing is added to a cart; the next step is the calculator page, reached by its clean address (ADR-0836).
  */
 final class PriceMap extends Component
 {
@@ -140,12 +140,11 @@ final class PriceMap extends Component
     }
 
     /**
-     * The calculator page with this size filled in, or null while that page is not published in the language shown.
+     * The calculator page's own clean address, or null while that page is not published in the language shown. No size rides in the
+     * address: a parameterised copy of the page would be a crawlable duplicate whose canonical and hreflang disagree (ADR-0836).
      */
     private function calculatorUrl(InfoPages $pages): ?string
     {
-        $path = $pages->path(InfoPageKey::PriceCalculator, app()->getLocale());
-
-        return $path === null ? null : $path.'?'.http_build_query(['en' => $this->shownWidth, 'boy' => $this->shownHeight]);
+        return $pages->path(InfoPageKey::PriceCalculator, app()->getLocale());
     }
 }

@@ -57,6 +57,10 @@ trait HomeBlockFields
                     ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->categories($search))
                     ->getOptionLabelsUsing(static fn (array $values): array => app(TranslatedChoices::class)->categories(null, $values))
                     ->visible(static fn (Get $get): bool => $get('source') === HomeBlocks::SOURCE_CATEGORY_TABS),
+                Select::make('link_page_id')->label(__('home_content.admin.home_page.tabs_guide_page'))->helperText(__('home_content.admin.home_page.tabs_guide_page_help'))->searchable()
+                    ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->pages($search))
+                    ->getOptionLabelUsing(static fn (?string $value): ?string => $value === null ? null : (app(TranslatedChoices::class)->pages(null, [$value])[$value] ?? null))
+                    ->visible(static fn (Get $get): bool => $get('source') === HomeBlocks::SOURCE_CATEGORY_TABS),
                 Select::make('product_ids')->label(__('home_content.admin.home_page.products'))->multiple()->searchable()
                     ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->products($search))
                     ->getOptionLabelsUsing(static fn (array $values): array => app(TranslatedChoices::class)->products(null, $values))

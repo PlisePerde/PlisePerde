@@ -70,22 +70,22 @@
         <p class="max-w-prose text-sm text-text-body">The shared link keeps its automatic behaviour and gains three optional props: external (new tab with a mark and spoken note), download (file type and size after the text) and icon (leading or trailing). Focus: every link shows the shared focus ring; use Tab to review it.</p>
         <div class="specimens">
             <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
-                <x-store.link href="#main" class="tap inline-flex items-center underline underline-offset-2">Plain link</x-store.link>
-                <x-store.link href="https://www.example.org/" class="tap inline-flex items-center underline underline-offset-2">Other website, detected</x-store.link>
-                <x-store.link href="#main" :external="true" class="underline underline-offset-2">Forced new tab</x-store.link>
-                <x-store.link href="#main" :external="true" :mark="false" class="underline underline-offset-2">New tab without mark</x-store.link>
+                <x-store.link href="#main" class="tap inline-flex items-center">Plain link</x-store.link>
+                <x-store.link href="https://www.example.org/" class="tap inline-flex items-center">Other website, detected</x-store.link>
+                <x-store.link href="#main" :external="true">Forced new tab</x-store.link>
+                <x-store.link href="#main" :external="true" :mark="false">New tab without mark</x-store.link>
             </div>
             <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
-                <x-store.link href="{{ $samples }}sample.pdf" :download="true" :file-size="1258291" class="tap inline-flex items-center underline underline-offset-2">Download the brochure</x-store.link>
-                <x-store.link href="{{ $samples }}sample.pdf" download="brochure.pdf" file-size="1.2 MB" class="tap inline-flex items-center underline underline-offset-2">Named download, text size</x-store.link>
-                <x-store.link href="{{ $samples }}price-list.csv" :download="true" file-type="" class="tap inline-flex items-center underline underline-offset-2">Download without details</x-store.link>
-                <x-store.link href="{{ $samples }}very-long-file-name-of-the-installation-instructions-for-pleated-blinds.pdf" :download="true" :file-size="2048000" class="tap inline-flex items-center underline underline-offset-2">Download the installation instructions with a very long link text that wraps</x-store.link>
+                <x-store.link href="{{ $samples }}sample.pdf" :download="true" :file-size="1258291" class="tap inline-flex items-center">Download the brochure</x-store.link>
+                <x-store.link href="{{ $samples }}sample.pdf" download="brochure.pdf" file-size="1.2 MB" class="tap inline-flex items-center">Named download, text size</x-store.link>
+                <x-store.link href="{{ $samples }}price-list.csv" :download="true" file-type="" class="tap inline-flex items-center">Download without details</x-store.link>
+                <x-store.link href="{{ $samples }}very-long-file-name-of-the-installation-instructions-for-pleated-blinds.pdf" :download="true" :file-size="2048000" class="tap inline-flex items-center">Download the installation instructions with a very long link text that wraps</x-store.link>
             </div>
             <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
-                <x-store.link href="#main" icon="arrow-left" class="tap inline-flex items-center underline underline-offset-2">Leading icon</x-store.link>
-                <x-store.link href="#main" icon="arrow-right" icon-position="end" class="tap inline-flex items-center underline underline-offset-2">Trailing icon</x-store.link>
-                <x-store.link href="https://www.example.org/" icon="globe-alt" class="tap inline-flex items-center underline underline-offset-2">Icon and external</x-store.link>
-                <x-store.link href="#main" aria-disabled="true" tabindex="-1" class="tap inline-flex items-center text-text-subtle underline underline-offset-2">Disabled link</x-store.link>
+                <x-store.link href="#main" icon="arrow-left" class="tap inline-flex items-center">Leading icon</x-store.link>
+                <x-store.link href="#main" icon="arrow-right" icon-position="end" class="tap inline-flex items-center">Trailing icon</x-store.link>
+                <x-store.link href="https://www.example.org/" icon="globe-alt" class="tap inline-flex items-center">Icon and external</x-store.link>
+                <x-store.link href="#main" aria-disabled="true" tabindex="-1" class="tap inline-flex items-center text-text-subtle">Disabled link</x-store.link>
             </div>
         </div>
     </section>

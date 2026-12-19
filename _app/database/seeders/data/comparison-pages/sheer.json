@@ -119,7 +119,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Tül asılırken duvara ya da tavana sabit bir korniş veya ray şarttır. Plisede ise delmeden tutturulan çözümler vardır. Kancalı tip açılır camlara oturur; klemmfix adlı kablosuz yay gergili sistem delik açmaz. Vidalı tip, PVC pencereye ve sabit balkon camına uygulanır. Yapışkanlı seçenek de mevcuttur. Ölçü, camın iç boyundan alınır. Çerçevenin dışını değil, iç tarafı ölçün. Kanat sayısı kadar en-boy çifti girilir; böylece her cam bağımsız hesaplanır. Hizmet bölgelerinde <u>ücretsiz keşif</u> randevusu alınabilir. Kiralık dairede bu fark belirleyicidir.</p>"
+     "text": "<p>Tül asılırken duvara ya da tavana sabit bir korniş veya ray şarttır. Plisede ise delmeden tutturulan çözümler vardır. Kancalı tip yalnız cam balkon kanadına oturur; klemmfix adlı kablosuz yay gergili sistem delik açmaz. Vidalı tip, PVC pencereye ve sabit balkon camına uygulanır. Yapışkanlı seçenek de mevcuttur. Ölçü, camın iç boyundan alınır. Çerçevenin dışını değil, iç tarafı ölçün. Kanat sayısı kadar en-boy çifti girilir; böylece her cam bağımsız hesaplanır. Hizmet bölgelerinde <u>ücretsiz keşif</u> randevusu alınabilir. Kiralık dairede bu fark belirleyicidir.</p>"
     },
     {
      "type": "heading",
@@ -144,7 +144,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Cam kanadı delinmeden takılır; kancalı, vidalı ya da yapışkanlı seçilebilir.",
+      "Cam kanadı delinmeden takılabilir; pencerede yapışkanlı, cam balkonda kancalı tip seçilir.",
       "Üçgen ya da yuvarlak camlarda ölçüye göre kesilir.",
       "Alt ve üst yönden hareket eder; yalnız gereken bölüm açılır.",
       "Blackout kumaşla ışığı büyük ölçüde keser.",
@@ -224,7 +224,7 @@
       },
       {
        "question": "Kiralık evde hangisi daha uygun?",
-       "answer": "<p>Matkap kullanamıyorsanız plisenin kancalı, yapışkanlı ya da klemmfix türlerine bakın. Tül genelde korniş ya da rayda asılır; bunun için duvara ya da tavana sabit bir taşıyıcı gerekir.</p>"
+       "answer": "<p>Matkap kullanamıyorsanız plisenin yapışkanlı ya da klemmfix türlerine bakın. Tül genelde korniş ya da rayda asılır; bunun için duvara ya da tavana sabit bir taşıyıcı gerekir.</p>"
       }
      ]
     }
@@ -348,7 +348,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>A sheer needs a curtain rod or track fixed to the wall or ceiling. Pleated blinds have options that attach without drilling. The hook-on type sits on opening windows; the cordless spring-tension system called Klemmfix makes no holes. The screw-mounted type is for PVC windows and fixed balcony glass. An adhesive option is also available. Measure the inside of the glass. Take the inner measurement, not the outside of the frame. Enter one width-and-height pair per sash, so each pane is calculated independently. A <u>free survey</u> appointment can be booked in service areas. In a rented apartment, this difference is decisive.</p>"
+     "text": "<p>A sheer needs a curtain rod or track fixed to the wall or ceiling. Pleated blinds have options that attach without drilling. The hook-on type sits only on glass balcony sashes; the cordless spring-tension system called Klemmfix makes no holes. The screw-mounted type is for PVC windows and fixed balcony glass. An adhesive option is also available. Measure the inside of the glass. Take the inner measurement, not the outside of the frame. Enter one width-and-height pair per sash, so each pane is calculated independently. A <u>free survey</u> appointment can be booked in service areas. In a rented apartment, this difference is decisive.</p>"
     },
     {
      "type": "heading",
@@ -373,7 +373,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Fits without drilling the window sash; choose hook-on, screw-mounted or adhesive.",
+      "Fits without drilling the sash; choose adhesive on windows and hook-on on glass balconies.",
       "Cut to measure for triangular or round windows.",
       "Moves from the bottom and the top; only the section you need opens.",
       "Blocks most of the light with blackout fabric.",
@@ -453,7 +453,7 @@
       },
       {
        "question": "Which is more suitable in a rented home?",
-       "answer": "<p>If you cannot drill, look at the hook-on, adhesive or Klemmfix types of the pleated blind. A sheer usually hangs on a rod or track, which needs a support fixed to the wall or ceiling.</p>"
+       "answer": "<p>If you cannot drill, look at the adhesive or Klemmfix types of the pleated blind. A sheer usually hangs on a rod or track, which needs a support fixed to the wall or ceiling.</p>"
       }
      ]
     }
@@ -577,7 +577,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Store braucht eine Gardinenstange oder Schiene, die an Wand oder Decke befestigt wird. Beim Plissee gibt es Lösungen, die ohne Bohren halten. Die Variante zum Einhängen passt auf zu öffnende Fenster; das schnurlose, federgespannte System Klemmfix kommt ohne Löcher aus. Die verschraubte Variante eignet sich für PVC-Fenster und feststehende Balkonverglasung. Eine Klebevariante gibt es ebenfalls. Gemessen wird die Innenseite der Scheibe. Nehmen Sie das Innenmaß, nicht die Außenseite des Rahmens. Pro Flügel tragen Sie ein Paar aus Breite und Höhe ein, sodass jede Scheibe einzeln berechnet wird. In den Servicegebieten lässt sich ein <u>kostenloser Aufmaß-Termin</u> buchen. In einer Mietwohnung ist dieser Unterschied ausschlaggebend.</p>"
+     "text": "<p>Ein Store braucht eine Gardinenstange oder Schiene, die an Wand oder Decke befestigt wird. Beim Plissee gibt es Lösungen, die ohne Bohren halten. Die Variante zum Einhängen passt nur auf Glasbalkonflügel; das schnurlose, federgespannte System Klemmfix kommt ohne Löcher aus. Die verschraubte Variante eignet sich für PVC-Fenster und feststehende Balkonverglasung. Eine Klebevariante gibt es ebenfalls. Gemessen wird die Innenseite der Scheibe. Nehmen Sie das Innenmaß, nicht die Außenseite des Rahmens. Pro Flügel tragen Sie ein Paar aus Breite und Höhe ein, sodass jede Scheibe einzeln berechnet wird. In den Servicegebieten lässt sich ein <u>kostenloser Aufmaß-Termin</u> buchen. In einer Mietwohnung ist dieser Unterschied ausschlaggebend.</p>"
     },
     {
      "type": "heading",
@@ -602,7 +602,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Wird ohne Bohren am Fensterflügel angebracht; zur Wahl stehen Einhängen, Verschrauben oder Kleben.",
+      "Lässt sich ohne Bohren am Fensterflügel anbringen; am Fenster wird geklebt, am Glasbalkon eingehängt.",
       "Wird für dreieckige oder runde Fenster nach Maß zugeschnitten.",
       "Lässt sich von unten und von oben bewegen; nur der benötigte Teil öffnet sich.",
       "Hält mit Verdunkelungsstoff den größten Teil des Lichts ab.",
@@ -682,7 +682,7 @@
       },
       {
        "question": "Was passt besser in eine Mietwohnung?",
-       "answer": "<p>Wenn Sie nicht bohren dürfen, sehen Sie sich die Varianten des Plissees zum Einhängen, Kleben oder mit Klemmfix an. Ein Store hängt meist an Stange oder Schiene; dafür ist ein fester Träger an Wand oder Decke nötig.</p>"
+       "answer": "<p>Wenn Sie nicht bohren dürfen, sehen Sie sich die Varianten des Plissees zum Kleben oder mit Klemmfix an. Ein Store hängt meist an Stange oder Schiene; dafür ist ein fester Träger an Wand oder Decke nötig.</p>"
       }
      ]
     }
@@ -806,7 +806,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Un voilage demande une tringle ou un rail fixé au mur ou au plafond. Le store plissé propose des solutions qui se fixent sans perçage. Le modèle à crochets se pose sur les fenêtres ouvrantes ; Klemmfix, un système sans cordon à tension par ressort, ne fait aucun trou. Le modèle à visser convient aux fenêtres en PVC et aux vitrages fixes de balcon. Une option adhésive existe aussi. Mesurez l’intérieur de la vitre. Prenez la mesure intérieure, et non l’extérieur du cadre. Saisissez un couple largeur-hauteur par ouvrant, afin que chaque vitre soit calculée séparément. Une <u>visite de relevé gratuite</u> peut être réservée dans les zones de service. Dans un logement loué, cette différence est décisive.</p>"
+     "text": "<p>Un voilage demande une tringle ou un rail fixé au mur ou au plafond. Le store plissé propose des solutions qui se fixent sans perçage. Le modèle à crochets se pose uniquement sur l’ouvrant d’un balcon vitré ; Klemmfix, un système sans cordon à tension par ressort, ne fait aucun trou. Le modèle à visser convient aux fenêtres en PVC et aux vitrages fixes de balcon. Une option adhésive existe aussi. Mesurez l’intérieur de la vitre. Prenez la mesure intérieure, et non l’extérieur du cadre. Saisissez un couple largeur-hauteur par ouvrant, afin que chaque vitre soit calculée séparément. Une <u>visite de relevé gratuite</u> peut être réservée dans les zones de service. Dans un logement loué, cette différence est décisive.</p>"
     },
     {
      "type": "heading",
@@ -831,7 +831,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Se pose sans percer l’ouvrant ; au choix à crochets, à visser ou adhésif.",
+      "Se pose sans percer l’ouvrant ; adhésif sur une fenêtre, à crochets sur un balcon vitré.",
       "Découpé sur mesure pour les vitrages triangulaires ou ronds.",
       "Se déplace par le bas et par le haut ; seule la partie utile s’ouvre.",
       "Coupe l’essentiel de la lumière avec un tissu occultant.",
@@ -911,7 +911,7 @@
       },
       {
        "question": "Que choisir dans un logement loué ?",
-       "answer": "<p>Si vous ne pouvez pas percer, regardez les modèles de store plissé à crochets, adhésifs ou Klemmfix. Un voilage s’accroche en général à une tringle ou un rail, ce qui demande un support fixé au mur ou au plafond.</p>"
+       "answer": "<p>Si vous ne pouvez pas percer, regardez les modèles de store plissé adhésifs ou Klemmfix. Un voilage s’accroche en général à une tringle ou un rail, ce qui demande un support fixé au mur ou au plafond.</p>"
       }
      ]
     }
@@ -1035,7 +1035,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Een store heeft een roede of rail nodig die aan de muur of het plafond is bevestigd. Bij het plisségordijn zijn er oplossingen die zonder boren vastzitten. Het type met haken past op te openen ramen; het koordloze, veergespannen systeem Klemmfix maakt geen gaten. Het type met schroeven is voor pvc-ramen en vast balkonglas. Er is ook een plakoptie. Meet de binnenkant van het glas. Neem de binnenmaat, niet de buitenkant van het kozijn. Voer per vleugel één paar breedte en hoogte in, zodat elke ruit apart wordt berekend. In servicegebieden kunt u een <u>gratis opmeetafspraak</u> maken. In een huurwoning is dit verschil doorslaggevend.</p>"
+     "text": "<p>Een store heeft een roede of rail nodig die aan de muur of het plafond is bevestigd. Bij het plisségordijn zijn er oplossingen die zonder boren vastzitten. Het type met haken past alleen op de vleugel van een glazen balkon; het koordloze, veergespannen systeem Klemmfix maakt geen gaten. Het type met schroeven is voor pvc-ramen en vast balkonglas. Er is ook een plakoptie. Meet de binnenkant van het glas. Neem de binnenmaat, niet de buitenkant van het kozijn. Voer per vleugel één paar breedte en hoogte in, zodat elke ruit apart wordt berekend. In servicegebieden kunt u een <u>gratis opmeetafspraak</u> maken. In een huurwoning is dit verschil doorslaggevend.</p>"
     },
     {
      "type": "heading",
@@ -1060,7 +1060,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Wordt zonder boren aan de raamvleugel bevestigd; kies uit haken, schroeven of plakken.",
+      "Is zonder boren aan de vleugel te bevestigen; bij een raam met plakken, bij een glazen balkon met haken.",
       "Wordt op maat gesneden voor driehoekige of ronde ramen.",
       "Beweegt van onder en van boven; alleen het deel dat nodig is gaat open.",
       "Houdt met verduisterende stof het grootste deel van het licht tegen.",
@@ -1140,7 +1140,7 @@
       },
       {
        "question": "Wat past beter in een huurwoning?",
-       "answer": "<p>Mag u niet boren, kijk dan naar de typen met haken, plakbevestiging of Klemmfix van het plisségordijn. Een store hangt meestal aan een roede of rail, en daarvoor is een vaste drager aan de muur of het plafond nodig.</p>"
+       "answer": "<p>Mag u niet boren, kijk dan naar de typen met plakbevestiging of Klemmfix van het plisségordijn. Een store hangt meestal aan een roede of rail, en daarvoor is een vaste drager aan de muur of het plafond nodig.</p>"
       }
      ]
     }

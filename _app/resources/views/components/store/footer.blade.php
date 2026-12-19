@@ -47,7 +47,7 @@
                     @endif
                 </div>
                 <x-store.google-rating />
-                <x-store.store-rating class="border border-text-inverse/20 p-card-compact" />
+                <x-store.store-rating class="border border-text-inverse/20 bg-surface-inverse-sunken p-card-compact" />
                 @if (app(\App\Settings\AppearanceSettings::class)->footer_hours_enabled && ($hourWeek = app(\App\Services\Store\OpeningHoursText::class)->week($locale)) !== [] && array_filter($hourWeek, static fn (array $day): bool => $day['hours'] !== '') !== [])
                     <div class="group/hours flex flex-col gap-title-desc border border-text-inverse/20 bg-surface-inverse-sunken p-card-compact" data-footer-hours data-hours="{{ json_encode($contact->opening_hours, JSON_THROW_ON_ERROR) }}" data-timezone="{{ $general->timezone }}" data-locale="{{ $locale }}" data-soon-minutes="{{ config()->integer('store.hours_soon_minutes') }}" data-open="{{ __('store.hours.open') }}" data-closing="{{ __('store.hours.closing') }}" data-opening="{{ __('store.hours.opening') }}" data-closed="{{ __('store.hours.closed') }}" data-closed-only="{{ __('store.hours.closed_only') }}" data-today="{{ __('store.hours.today') }}" data-tomorrow="{{ __('store.hours.tomorrow') }}" data-day="{{ __('store.hours.day') }}">
                         <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">

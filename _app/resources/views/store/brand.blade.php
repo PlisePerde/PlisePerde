@@ -39,7 +39,7 @@
     @endif
 
     @if ($hub !== null)
-        <p class="container-page section-space-bottom type-caption" data-brand-hub>{{ __('store.brands.all') }}: <x-store.link class="underline" :href="$hub['url']">{{ $hub['name'] }}</x-store.link></p>
+        <p class="container-page section-space-bottom type-caption" data-brand-hub>{{ __('store.brands.all') }}: <x-store.link :href="$hub['url']">{{ $hub['name'] }}</x-store.link></p>
     @endif
 
     @include('store.partials.related-links', ['type' => 'page', 'id' => $relatedSourceId])

@@ -9,7 +9,7 @@
             <p class="break-words">{{ __('checkout_pricing.country_contact') }}</p>
             <ul role="list" class="flex flex-wrap gap-x-4">
                 @foreach ($channels as $channel)
-                    <li class="min-w-0"><x-store.link class="underline wrap-anywhere" :standalone="true" :href="$channel['url']">{{ $channel['label'] }}</x-store.link></li>
+                    <li class="min-w-0"><x-store.link class="wrap-anywhere" :standalone="true" :href="$channel['url']">{{ $channel['label'] }}</x-store.link></li>
                 @endforeach
             </ul>
         @endif

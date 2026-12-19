@@ -7,7 +7,7 @@
     <address class="flex min-w-0 flex-col gap-title-desc not-italic">
         <h2 class="type-section-title">{{ __('store.showroom.address') }}</h2>
         <p class="type-body wrap-anywhere">{{ $shop->address() }}</p>
-        <x-store.link class="tap inline-flex w-fit items-center underline" :href="$shop->mapShareUrl()" rel="noopener">{{ __('store.showroom.directions') }}</x-store.link>
+        <x-store.link class="tap inline-flex w-fit items-center" :href="$shop->mapShareUrl()" rel="noopener">{{ __('store.showroom.directions') }}</x-store.link>
     </address>
 
     <div class="flex min-w-0 flex-col gap-title-desc">
@@ -39,7 +39,7 @@
     {{ $slot }}
 
     <div x-data="{ loaded: false }" class="border border-border">
-        <button type="button" x-show="!loaded" x-on:click="loaded = true" class="tap flex w-full items-center justify-center px-card py-section text-sm underline">{{ __('store.showroom.load_map') }}</button>
+        <button type="button" x-show="!loaded" x-on:click="loaded = true" class="tap flex w-full items-center justify-center px-card py-section text-sm">{{ __('store.showroom.load_map') }}</button>
         <template x-if="loaded">
             <iframe src="{{ $shop->mapEmbedUrl() }}" title="{{ $heading }}" class="h-80 w-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </template>

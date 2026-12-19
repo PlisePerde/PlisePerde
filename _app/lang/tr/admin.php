@@ -1298,6 +1298,7 @@ return [
             'varieties' => 'Çeşitler',
             'models' => 'Modeller',
             'reviews' => 'Kullanıcı Yorumları',
+            'videos' => 'Videolar Sayfası',
         ],
     ],
     'corporate' => [
@@ -1315,6 +1316,8 @@ return [
             'bank_accounts' => 'Banka Hesapları',
         ],
         'bank_hint' => 'Banka hesapları Ayarlar → Ödeme bölümündeki havale hesaplarından gelir; bu sayfada yalnız metin düzenlenir.',
+        'dealer_hint_title' => 'Bayilik Ağı Kayıtlardan Gelir',
+        'dealer_hint' => 'Plaka panosu Türkiye’nin etkin illerinden, Avrupa duvarı bayiliğe açık satış bölgelerinin ülkelerinden (Bölge ve Dil → Bölgeler ve Para Birimi → Satış Bölgeleri) ve Mağaza → Genel ve Marka → Bayilik Ağı bölümündeki ek ülkelerden gelir; öne çıkan ülkelerin sırası da oradadır. Başvurudan bayi fiyatına uzanan beş durak sistemin işleyişidir, bayi kodu örneği Bayi Numaralandırma ayarından okunur. Metinde, başlıkta ve açıklamada {dealer_province_count}, {dealer_europe_count} ve {dealer_country_count} yazılabilir; sayfa kurulurken gerçek sayıya dönüşür.',
         'gallery' => [
             'title' => 'Galeri Grupları',
             'name' => 'Grup Adı',

@@ -7,7 +7,7 @@
         <p class="type-caption flex min-w-0 flex-1 flex-wrap items-center gap-x-6 text-text-inverse">
             @foreach ($messages as $message)
                 @if ($href !== null && $loop->first)
-                    <x-store.link :href="$href" class="tap inline-flex min-h-11 max-w-full items-center wrap-anywhere underline hover:no-underline">{{ $message }}</x-store.link>
+                    <x-store.link :href="$href" class="tap inline-flex min-h-11 max-w-full items-center wrap-anywhere">{{ $message }}</x-store.link>
                 @else
                     <span @class(['min-w-0 wrap-anywhere py-1', 'max-md:hidden' => ! $loop->first])>{{ $message }}</span>
                 @endif

@@ -62,6 +62,8 @@ final class CorporatePageResource extends Resource
                 ->visible(static fn (Get $get, ?Page $record): bool => $record instanceof Page && $record->status === PublicationStatus::Published && $get('status') !== PublicationStatus::Published->value),
             Callout::make(__('admin.corporate.bank_hint'))->info()->columnSpanFull()
                 ->visible(static fn (?Page $record): bool => $record?->corporate?->corporate_key === CorporatePageKey::BankAccounts),
+            Callout::make(__('admin.corporate.dealer_hint_title'))->info()->columnSpanFull()->description(__('admin.corporate.dealer_hint'))
+                ->visible(static fn (?Page $record): bool => $record?->corporate?->corporate_key === CorporatePageKey::Dealership),
             ContentBlocksTabs::card('admin.pages', 'summary'),
             SeoSection::faqSection(),
             RelatedLinksSection::make(),

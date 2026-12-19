@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Filament\Schemas;
 
+use App\Rules\TurkishHeading;
 use Closure;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
@@ -23,8 +24,8 @@ final class ContentBlocksTabs
      */
     public static function card(string $labelGroup, string $summaryField, ?Closure $extra = null, bool $mainOnly = false): Section
     {
-        return TranslationTabs::card(static fn (string $prefix): array => [
-            TextInput::make($prefix.'.title')->label(__($labelGroup.'.title_field'))->maxLength(255),
+        return TranslationTabs::card(static fn (string $prefix, string $locale): array => [
+            TextInput::make($prefix.'.title')->label(__($labelGroup.'.title_field'))->maxLength(255)->rule(new TurkishHeading($locale)),
             TextInput::make($prefix.'.slug')->label(__($labelGroup.'.slug'))->helperText(__('admin.catalog.slug_hint'))->maxLength(150)->regex('/^[a-z0-9]+(-[a-z0-9]+)*$/'),
             Textarea::make($prefix.'.'.$summaryField)->label(__($labelGroup.'.'.$summaryField))->maxLength(500)->rows(2),
             ...($extra instanceof Closure ? $extra($prefix) : []),

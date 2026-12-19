@@ -17,7 +17,7 @@
                         @php($when = ($item['date'] ?? null) === null ? null : $dates->parts($item['date']))
                         <p class="type-eyebrow">{{ $item['type'] ?? '' }}@if ($when !== null)@if (($item['type'] ?? null) !== null) · @endif<time datetime="{{ $when['iso'] }}">{{ $when['long'] }}</time>@endif</p>
                     @endif
-                    <x-store.link :href="$item['href']" class="stretch-link type-item-title break-words underline">{{ $item['title'] }}</x-store.link>
+                    <x-store.link :href="$item['href']" class="stretch-link type-item-title break-words">{{ $item['title'] }}</x-store.link>
                 </li>
             @endforeach
         </ul>

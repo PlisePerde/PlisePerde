@@ -6,6 +6,7 @@ namespace App\Services\Seo;
 
 use App\Models\Page;
 use App\Services\Content\PublishedPosts;
+use App\Services\Content\StorePageTexts;
 use App\Services\Legal\LegalPages;
 use App\Services\Seo\Freshness\ContentFingerprint;
 use App\Services\Seo\Freshness\ContentFreshnessTracker;
@@ -26,7 +27,7 @@ final readonly class SitemapPageEntries
     private const int BLOG_FINGERPRINT_POSTS = 100;
 
     /** @var array<string, string> indexable store pages that are not footer links: page-map key => title translation key */
-    private const array LABELS = ['version.history' => 'version_history.title'];
+    private const array LABELS = ['version.history' => 'version_history.title', 'favorites' => 'store.favorites.title', 'compare' => 'product_compare.title', 'cookie.preferences' => 'store.cookies.preferences', 'privacy.request' => 'privacy_request.form.title'];
 
     public function __construct(
         private HomeAlternates $home,
@@ -39,6 +40,7 @@ final readonly class SitemapPageEntries
         private PublishedPosts $posts,
         private GeneralSettings $general,
         private SitemapPictures $pictures,
+        private StorePageTexts $texts,
     ) {}
 
     /**
@@ -70,9 +72,21 @@ final readonly class SitemapPageEntries
      */
     public function corporate(string $locale): array
     {
+        return $this->routes(config()->array('corporate_hub.sitemap_routes'), $locale);
+    }
+
+    /**
+     * Fixed store routes listed in another type file: the contact page in the corporate one, the cookie preferences and the personal
+     * data request in the policies one (`legal.groups.{group}.sitemap_routes`, ADR-0838).
+     *
+     * @param  array<array-key, mixed>  $pages  `store_pages.php` keys
+     * @return list<Entry>
+     */
+    public function routes(array $pages, string $locale): array
+    {
         $entries = [];
 
-        foreach (config()->array('corporate_hub.sitemap_routes') as $page) {
+        foreach ($pages as $page) {
             $entry = $this->routeEntry((string) $page, $locale);
 
             if ($entry !== null) {
@@ -89,11 +103,18 @@ final readonly class SitemapPageEntries
     private function routeEntry(string $page, string $locale): ?array
     {
         $loc = $this->routes->canonical($page, $locale);
-        $listed = $page === 'blog'
-            ? $this->listed(SeoTarget::ROUTE_BLOG_INDEX, $locale, $loc)
-            : $this->resolver->isIndexableLocale($locale);
+        $listed = match (true) {
+            $page === 'blog' => $this->listed(SeoTarget::ROUTE_BLOG_INDEX, $locale, $loc),
+            in_array($page, SeoTarget::STORE_PAGES, true) => $this->listed(SeoTarget::STORE_PAGE_PREFIX.$page, $locale, $loc),
+            default => $this->resolver->isIndexableLocale($locale),
+        };
+        $parts = match (true) {
+            $page === 'blog' => [$this->posts->latest($locale, self::BLOG_FINGERPRINT_POSTS)],
+            in_array($page, StorePageTexts::PAGES, true) => [$loc, $this->texts->fingerprint($page, $locale)],
+            default => [$loc],
+        };
 
-        return $listed ? $this->entry($page, $locale, $loc, $this->routes->all($page), $page === 'blog' ? [$this->posts->latest($locale, self::BLOG_FINGERPRINT_POSTS)] : [$loc], (string) __(FooterPageLinks::FIXED[$page] ?? self::LABELS[$page], [], $locale)) : null;
+        return $listed ? $this->entry($page, $locale, $loc, $this->routes->all($page), $parts, (string) __(FooterPageLinks::FIXED[$page] ?? self::LABELS[$page], [], $locale)) : null;
     }
 
     /**

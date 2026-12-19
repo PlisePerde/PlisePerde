@@ -27,7 +27,7 @@
     $iconHtml = static fn (string $name, string $classes, string $marker): \Illuminate\Support\HtmlString => new \Illuminate\Support\HtmlString(\Illuminate\Support\Facades\Blade::render('<x-store.icon :name="$name" :size="$classes" '.$marker.' />', ['name' => $name, 'classes' => $classes]));
     $leading = $hasIcon && $iconPosition !== 'end' ? $iconHtml((string) $icon, 'sm', 'data-link-icon="start"') : '';
     $trailing = $hasIcon && $iconPosition === 'end' ? $iconHtml((string) $icon, 'sm', 'data-link-icon="end"') : '';
-    $detailText = $details !== [] ? new \Illuminate\Support\HtmlString('<span class="ms-1 text-text-muted no-underline" data-file-details>('.e(implode(', ', $details)).')</span>') : '';
+    $detailText = $details !== [] ? new \Illuminate\Support\HtmlString('<span class="ms-1 text-text-muted" data-file-details>('.e(implode(', ', $details)).')</span>') : '';
     $markHtml = ($outside || $forced) && $mark ? new \Illuminate\Support\HtmlString(\Illuminate\Support\Facades\Blade::render('<x-store.icon name="arrow-top-right-on-square" size="sm" class="ms-1 inline-block" data-external-mark />').'<span class="sr-only"> ('.e($forced ? __('media.opens_new_tab') : __('external_link.opens_outside')).')</span>') : '';
 @endphp
 <a href="{{ $href }}" {{ $bag }}>{{ $leading }}{{ $content }}{{ $trailing }}{{ $detailText }}{{ $markHtml }}</a>

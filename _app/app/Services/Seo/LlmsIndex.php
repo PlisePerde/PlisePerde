@@ -10,6 +10,7 @@ use App\Models\Page;
 use App\Models\Post;
 use App\Models\Product;
 use App\Models\Slug;
+use App\Services\Content\LiveFacts;
 use App\Services\Content\PageEditor;
 use App\Services\Legal\LegalPages;
 use App\Services\Store\ProductText;
@@ -116,7 +117,8 @@ final readonly class LlmsIndex
             $model instanceof Page => $model->translation($locale)?->getAttribute('summary'),
             default => $model instanceof Post ? $model->translation($locale)?->getAttribute('excerpt') : null,
         };
-        $text = $this->text->plain(is_string($text) ? $text : null);
+        // A live token (`{year}`, a price) reads as on the page (LiveFacts, ADR-0840).
+        $text = $this->text->plain(is_string($text) ? app(LiveFacts::class)->fill($text, $locale) : null);
 
         return $text === null ? null : WordLimit::of($text, self::DESCRIPTION_LIMIT);
     }

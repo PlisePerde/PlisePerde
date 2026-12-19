@@ -34,7 +34,7 @@ final class InfoPagesSeeder extends Seeder
         $active = app(Locales::class)->codes();
 
         foreach (InfoPageKey::cases() as $key) {
-            /** @var array{kind: string, locales: array<string, array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>}>, faqs?: list<array<string, array{question: string, answer: string}>>} $definition */
+            /** @var array{kind: string, locales: array<string, array{title: string, slug: string, summary: string|null, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>, faq?: list<array{question: string, answer: string}>}>, faqs?: list<array<string, array{question: string, answer: string}>>} $definition */
             $definition = json_decode((string) file_get_contents(database_path('seeders/data/info-pages/'.$key->file().'.json')), true, flags: JSON_THROW_ON_ERROR);
             $rows = array_intersect_key($definition['locales'], array_flip($active));
 
@@ -84,7 +84,7 @@ final class InfoPagesSeeder extends Seeder
     }
 
     /**
-     * @param  array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>}  $row
+     * @param  array{title: string, slug: string, summary: string|null, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>, faq?: list<array{question: string, answer: string}>}  $row
      */
     private function translate(Page $page, InfoPageKey $key, string $locale, array $row): void
     {
@@ -119,8 +119,8 @@ final class InfoPagesSeeder extends Seeder
             Slug::query()->create(['locale' => $locale, 'slug' => $row['slug'], 'page_id' => $page->id, 'is_reserved' => false]);
         }
 
-        if ($row['meta_title'] !== null || $row['meta_description'] !== null) {
-            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description']]);
+        if ($row['meta_title'] !== null || $row['meta_description'] !== null || ($row['faq'] ?? []) !== []) {
+            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description'], 'faq' => ($row['faq'] ?? []) === [] ? null : $row['faq']]);
         }
     }
 

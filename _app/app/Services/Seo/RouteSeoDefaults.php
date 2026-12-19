@@ -27,6 +27,10 @@ final readonly class RouteSeoDefaults
             SeoTarget::STORE_PAGE_PREFIX.'contact' => ['title' => (string) __('contact_page.title', [], $locale), 'description' => (string) __('contact_page.intro', [], $locale), 'page_type' => 'content'],
             SeoTarget::STORE_PAGE_PREFIX.'site-map' => ['title' => (string) __('layout.sitemap.title', [], $locale), 'description' => (string) __('layout.sitemap.intro', [], $locale), 'page_type' => 'content'],
             SeoTarget::STORE_PAGE_PREFIX.'appointment.request' => ['title' => (string) __('store.appointment.title', [], $locale), 'description' => null, 'page_type' => 'appointment'],
+            SeoTarget::STORE_PAGE_PREFIX.'favorites' => ['title' => (string) __('store.favorites.title', [], $locale), 'description' => (string) __('page_header.descriptions.favorites', [], $locale), 'page_type' => 'favorites'],
+            SeoTarget::STORE_PAGE_PREFIX.'compare' => ['title' => (string) __('product_compare.title', [], $locale), 'description' => (string) __('page_header.descriptions.compare', [], $locale), 'page_type' => 'compare'],
+            SeoTarget::STORE_PAGE_PREFIX.'cookie.preferences' => ['title' => (string) __('store.cookies.preferences', [], $locale), 'description' => (string) __('page_header.descriptions.cookie_preferences', [], $locale), 'page_type' => 'content'],
+            SeoTarget::STORE_PAGE_PREFIX.'privacy.request' => ['title' => (string) __('privacy_request.form.title', [], $locale), 'description' => (string) __('privacy_request.form.intro', [], $locale), 'page_type' => 'privacy-request'],
             default => throw new InvalidArgumentException("The fixed page {$routeKey} has no SEO defaults."),
         };
     }

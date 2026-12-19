@@ -29,7 +29,9 @@ return [
         'intro' => 'Shop-Bewertungen von Kundinnen und Kunden, die ihre Bestellung erhalten haben.',
         'empty' => 'Es wurden noch keine Shop-Bewertungen veröffentlicht.',
         'badge' => ':average / 5 · :count',
-        'store_label' => 'Shop-Bewertung',
+        'score' => ':average / 5',
+        'store_label' => 'Shop-Bewertungen',
+        'product_label' => 'Produktbewertungen',
         'all' => 'Alle Kundenbewertungen',
     ],
     'form' => [

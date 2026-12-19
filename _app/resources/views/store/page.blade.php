@@ -4,10 +4,34 @@
         <x-store.header :alternates="$alternates" />
     </x-slot:header>
 
-    <x-store.page-header :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
+    @if (($about ?? null) === null)
+        <x-store.page-header :schema="false" :title="$title" :description="$summary" :breadcrumbs="$breadcrumbs" />
+    @endif
+
+    @if (($info['showcase'] ?? null) !== null)
+        @include('store.partials.model-showcase', ['showcase' => $info['showcase']])
+    @endif
 
     @if (($info['atlas'] ?? null) !== null)
         @include('store.partials.price-atlas', ['atlas' => $info['atlas']])
+        @include('store.partials.price-anatomy', ['info' => $info])
+    @endif
+
+    @if ($info['calculator'] ?? false)
+        @include('store.partials.price-calculator-page', ['info' => $info])
+    @endif
+
+    @if (($info['features'] ?? null) !== null)
+        @include('store.partials.feature-sheet', ['info' => $info])
+    @endif
+    @if (($info['varietyAtlas'] ?? null) !== null)
+        @include('store.partials.variety-atlas', ['atlas' => $info['varietyAtlas']])
+    @endif
+    @if (($info['colourChart'] ?? null) !== null)
+        @include('store.partials.colour-chart', ['chart' => $info['colourChart']])
+    @endif
+    @if (($info['videos'] ?? null) !== null)
+        @include('store.partials.video-hall', ['videos' => $info['videos']])
     @endif
 
     @if ($cover ?? null)
@@ -120,10 +144,21 @@
             <x-store.folded-article name="gallery-guide" class="container-page section-space-bottom min-w-0" :title="$galleryGuide['title']" :minutes="$galleryGuide['minutes']" :anchors="$galleryGuide['anchors']" :levels="['h3', 'h4']">
                 <x-store.content-blocks :blocks="$blocks" :anchored="true" :level="2" :base="3" />
             </x-store.folded-article>
+        @elseif (($infoGuide ?? null) !== null)
+            <div class="container-page section-space-bottom flex min-w-0 flex-col gap-stack" data-info-guide="{{ $infoGuide['name'] }}">
+                <x-store.folded-article :name="$infoGuide['name']" class="min-w-0" :title="$infoGuide['title']" :minutes="$infoGuide['minutes']" :anchors="$infoGuide['anchors']" :levels="['h3', 'h4']">
+                    <x-store.content-blocks :blocks="$blocks" :anchored="true" :level="2" :base="3" />
+                </x-store.folded-article>
+                @if ($byline)
+                    @include('store.partials.page-byline', ['byline' => $byline])
+                @endif
+            </div>
         @elseif (($referenceGroups ?? []) !== [])
             @include('store.partials.corporate.references', ['groups' => $referenceGroups])
+        @elseif (($about ?? null) !== null)
+            @include('store.partials.corporate.about', ['about' => $about])
         @elseif ($corporate !== null && $corporate['dealer'])
-            @include('store.partials.corporate.dealership', ['regions' => $dealerRegions ?? []])
+            @include('store.partials.corporate.dealership', ['network' => $dealerNetwork ?? null, 'networkTitle' => $dealerNetworkTitle ?? ''])
         @elseif ($catalogCards !== [])
             @include('store.partials.corporate.text-parts', ['label' => $title])
         @elseif ($corporate !== null && $corporate['accounts'] !== [])
@@ -133,11 +168,7 @@
             <div class="flex min-w-0 flex-col gap-stack">
                 <x-store.content-blocks :blocks="$blocks" />
             @if ($byline)
-                <p class="type-caption" data-byline>
-                    @if ($byline['author'])@if ($byline['authorUrl'])<x-store.link class="underline" rel="author" :href="$byline['authorUrl']">{{ __('store.blog.by', ['author' => $byline['author']]) }}</x-store.link>@else{{ __('store.blog.by', ['author' => $byline['author']]) }}@endif · @endif
-                    @if ($byline['published'])<time datetime="{{ $byline['published']->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($byline['published']) }}</time>@endif
-                    @if ($byline['updated'])@if ($byline['author'] || $byline['published']) · @endif{{ __('store.blog.updated') }} <time datetime="{{ $byline['updated']->toDateString() }}">{{ app(\App\Services\Localization\ShopClock::class)->displayDate($byline['updated']) }}</time>@endif
-                </p>
+                @include('store.partials.page-byline', ['byline' => $byline])
             @endif
             </div>
         </article>
@@ -216,7 +247,7 @@
             @endif
         @endforeach
         @if ($region['parent'] !== null)
-            <p class="container-page section-space-bottom type-caption" data-region-parent>{{ __('store.service_regions.parent') }}: <x-store.link class="underline" :href="$region['parent']['path']">{{ $region['parent']['name'] }}</x-store.link></p>
+            <p class="container-page section-space-bottom type-caption" data-region-parent>{{ __('store.service_regions.parent') }}: <x-store.link :href="$region['parent']['path']">{{ $region['parent']['name'] }}</x-store.link></p>
         @endif
     @endif
 
@@ -287,7 +318,7 @@
             </section>
         @endif
         @if ($offering['hub'] !== null)
-            <p class="container-page section-space-bottom type-caption" data-offering-hub>{{ __('store.service_offerings.all') }}: <x-store.link class="underline" :href="$offering['hub']['url']">{{ $offering['hub']['name'] }}</x-store.link></p>
+            <p class="container-page section-space-bottom type-caption" data-offering-hub>{{ __('store.service_offerings.all') }}: <x-store.link :href="$offering['hub']['url']">{{ $offering['hub']['name'] }}</x-store.link></p>
         @endif
     @endif
 
@@ -317,7 +348,7 @@
             </section>
         @endif
         @if ($usageArea['hub'] !== null)
-            <p class="container-page section-space-bottom type-caption" data-usage-hub>{{ __('store.usage_areas.all') }}: <x-store.link class="underline" :href="$usageArea['hub']['url']">{{ $usageArea['hub']['name'] }}</x-store.link></p>
+            <p class="container-page section-space-bottom type-caption" data-usage-hub>{{ __('store.usage_areas.all') }}: <x-store.link :href="$usageArea['hub']['url']">{{ $usageArea['hub']['name'] }}</x-store.link></p>
         @endif
     @endif
 
@@ -332,7 +363,7 @@
                         @endforeach
                     </x-store.grid>
                     @if ($catalog['category'] !== null)
-                        <p><x-store.link class="underline" :href="$catalog['category']['url']">{{ $catalog['category']['label'] }}</x-store.link></p>
+                        <p><x-store.link :href="$catalog['category']['url']">{{ $catalog['category']['label'] }}</x-store.link></p>
                     @endif
                 </div>
             </section>
@@ -350,7 +381,7 @@
             </section>
         @endif
         @if ($catalog['hub'] !== null)
-            <p class="container-page section-space-bottom type-caption" data-catalog-hub>{{ __('store.catalogs.all') }}: <x-store.link class="underline" :href="$catalog['hub']['url']">{{ $catalog['hub']['name'] }}</x-store.link></p>
+            <p class="container-page section-space-bottom type-caption" data-catalog-hub>{{ __('store.catalogs.all') }}: <x-store.link :href="$catalog['hub']['url']">{{ $catalog['hub']['name'] }}</x-store.link></p>
         @endif
     @endif
 
@@ -379,19 +410,11 @@
             </section>
         @endif
         @if ($mounting['hub'] !== null)
-            <p class="container-page section-space-bottom type-caption" data-mounting-hub>{{ __('store.mountings.all') }}: <x-store.link class="underline" :href="$mounting['hub']['url']">{{ $mounting['hub']['name'] }}</x-store.link></p>
+            <p class="container-page section-space-bottom type-caption" data-mounting-hub>{{ __('store.mountings.all') }}: <x-store.link :href="$mounting['hub']['url']">{{ $mounting['hub']['name'] }}</x-store.link></p>
         @endif
     @endif
 
     @if ($info !== null)
-        @if ($info['calculator'])
-            <section class="container-page section-space-bottom" aria-labelledby="info-calculator-heading" data-info-calculator>
-                <div class="flex min-w-0 flex-col gap-group">
-                    <x-store.title-block :title="__('store.info_pages.calculator')" :level="2" id="info-calculator-heading" />
-                    <livewire:store.price-calculator />
-                </div>
-            </section>
-        @endif
         @if ($info['products'] !== [])
             <section class="container-page section-space-bottom" aria-labelledby="info-products-heading" data-info-products>
                 <div class="flex min-w-0 flex-col gap-group">
@@ -401,33 +424,6 @@
                             <li><x-store.product-card :card="$card" /></li>
                         @endforeach
                     </x-store.grid>
-                </div>
-            </section>
-        @endif
-        @if ($info['varieties'] !== [])
-            <section class="container-page section-space-bottom" aria-labelledby="info-varieties-heading" data-info-varieties>
-                <div class="flex min-w-0 flex-col gap-group">
-                    <x-store.title-block :title="__('store.info_pages.varieties')" :level="2" id="info-varieties-heading" />
-                    <x-store.card-group :columns="3">
-                        @foreach ($info['varieties'] as $variety)
-                            <x-store.service-card :title="$variety['name']" :summary="$variety['summary']" :href="$variety['path']" :link-label="__('store.catalogs.open')" />
-                        @endforeach
-                    </x-store.card-group>
-                </div>
-            </section>
-        @endif
-        @if ($info['colours'] !== [])
-            <section class="container-page section-space-bottom" aria-labelledby="info-colours-heading" data-info-colours>
-                <div class="flex min-w-0 flex-col gap-group">
-                    <x-store.title-block :title="__('store.info_pages.colours')" :level="2" id="info-colours-heading" />
-                    <ul class="flex flex-wrap gap-stack">
-                        @foreach ($info['colours'] as $colour)
-                            <li class="flex items-center gap-title-desc-tight">
-                                <svg aria-hidden="true" viewBox="0 0 28 28" class="size-7 border border-border-strong"><rect width="28" height="28" fill="{{ $colour['hex'] }}" /></svg>
-                                <span class="type-body">{{ $colour['name'] }}</span>
-                            </li>
-                        @endforeach
-                    </ul>
                 </div>
             </section>
         @endif

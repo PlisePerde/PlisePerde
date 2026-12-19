@@ -9,6 +9,7 @@ use App\Filament\Resources\Categories\CategoryResource;
 use App\Filament\Resources\Pages\PageResource;
 use App\Filament\Resources\Posts\PostResource;
 use App\Filament\Resources\Products\ProductResource;
+use App\Filament\Resources\Videos\VideoResource;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Str;
 
@@ -20,7 +21,7 @@ final class MediaUseRows
 {
     private const array RESOURCES = [
         'Product' => ProductResource::class, 'Category' => CategoryResource::class, 'Page' => PageResource::class,
-        'Post' => PostResource::class, 'Banner' => BannerResource::class,
+        'Post' => PostResource::class, 'Banner' => BannerResource::class, 'Video' => VideoResource::class,
     ];
 
     /**

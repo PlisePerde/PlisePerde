@@ -10,6 +10,7 @@ use App\Filament\Schemas\EnumOptions;
 use App\Models\Product;
 use App\Models\Province;
 use App\Services\Localization\Locales;
+use App\Services\Localization\TurkishText;
 use App\Services\Media\MediaPicker;
 use App\Services\Services\DistrictChoices;
 use App\Services\Shipping\CarrierNames;
@@ -19,6 +20,7 @@ use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
 use Filament\Schemas\Components\Component;
 use Filament\Schemas\Components\Fieldset;
+use ResourceBundle;
 
 /**
  * Pickers for settings that hold record ids or code lists, so staff never type a product id, a plate code or a carrier code.
@@ -27,6 +29,12 @@ use Filament\Schemas\Components\Fieldset;
 final readonly class SettingsPickerFields
 {
     private const string HOME_COUNTRY = 'TR';
+
+    /** @var list<string> settings that hold ISO country codes picked from every country in the world */
+    private const array COUNTRY_LISTS = ['general.dealer_extra_countries', 'general.dealer_featured_countries'];
+
+    /** @var list<string> two-letter codes ICU names that are groupings or placeholders, not countries */
+    private const array NOT_COUNTRIES = ['EU', 'EZ', 'UN', 'ZZ', 'QO', 'XA', 'XB'];
 
     private const string SCREENSHOTS = 'general.pwa_screenshots';
 
@@ -90,6 +98,11 @@ final readonly class SettingsPickerFields
 
         if ($key === SettingsFieldValidator::EXCLUDED_DISTRICTS_KEY) {
             return $this->districts($key, $label);
+        }
+
+        if (in_array($key, self::COUNTRY_LISTS, true)) {
+            // Countries are found by name; the order they are picked in is the order the dealership page shows them.
+            return Select::make($key)->label($label)->options($this->worldCountries())->multiple()->reorderable()->searchable()->native(false);
         }
 
         $options = match ($key) {
@@ -192,6 +205,26 @@ final readonly class SettingsPickerFields
     private function carriers(): array
     {
         return app(CarrierNames::class)->selectable();
+    }
+
+    /**
+     * Every country ICU names, in the panel language, sorted the Turkish way; the setting keeps the two-letter code.
+     *
+     * @return array<string, string> ISO code => name
+     */
+    private function worldCountries(): array
+    {
+        $locale = $this->locales->default()->code;
+        $bundle = ResourceBundle::create($locale, 'ICUDATA-region')?->get('Countries');
+        $names = [];
+
+        foreach ($bundle instanceof ResourceBundle ? $bundle : [] as $code => $name) {
+            if (is_string($code) && preg_match('/^[A-Z]{2}$/', $code) === 1 && ! in_array($code, self::NOT_COUNTRIES, true) && is_string($name)) {
+                $names[$code] = $name;
+            }
+        }
+
+        return app(TurkishText::class)->sortLabels($names, $locale);
     }
 
     /**

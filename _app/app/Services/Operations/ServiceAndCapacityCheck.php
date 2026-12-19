@@ -4,12 +4,13 @@ declare(strict_types=1);
 
 namespace App\Services\Operations;
 
+use App\Enums\ProductType;
 use App\Services\Production\CapacityWeek;
 use App\Settings\ServiceSettings;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Launch gaps that leave a switched-on feature silently empty: a service switched on without its product (no line can be sold),
+ * Launch gaps that leave a switched-on feature silently empty: a service switched on with a product that cannot be sold (without a product the visit is by appointment),
  * and production capacity rows that the planner never reads (TD-181, TD-213).
  */
 final readonly class ServiceAndCapacityCheck
@@ -26,8 +27,10 @@ final readonly class ServiceAndCapacityCheck
         $problems = [];
 
         foreach (self::SERVICE_PRODUCTS as $switch => $product) {
-            if ($this->services->{$switch} && blank($this->services->{$product})) {
-                $problems[] = "services.{$switch} is on but services.{$product} is empty: the service cannot be sold (TD-213).";
+            $id = $this->services->{$product};
+
+            if ($this->services->{$switch} && $id !== null && DB::table('products')->where('id', $id)->where('type', ProductType::Service->value)->where('status', 'published')->doesntExist()) {
+                $problems[] = "services.{$switch} is on but services.{$product} is not a published service product: the service cannot be sold (TD-213).";
             }
         }
 

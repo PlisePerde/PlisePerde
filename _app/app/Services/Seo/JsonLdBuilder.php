@@ -10,6 +10,7 @@ use App\Models\Product;
 use App\Models\ProductVariant;
 use App\Services\Content\RichText;
 use App\Services\Routing\ContentUrl;
+use App\Services\Seo\Schema\BrandNames;
 use App\Services\Seo\Schema\MobileApplicationNode;
 use App\Services\Seo\Schema\OrganizationNode;
 use App\Services\Seo\Schema\ProductGroupNode;
@@ -40,6 +41,7 @@ final readonly class JsonLdBuilder
         private ProductNode $products,
         private ProductGroupNode $families,
         private MobileApplicationNode $apps,
+        private BrandNames $brandNames,
     ) {}
 
     /**
@@ -695,22 +697,25 @@ final readonly class JsonLdBuilder
     }
 
     /**
-     * The dealership page (spec 098 §5): a `WebPage` whose main entity is the list of countries a dealer may apply from, each a
-     * `Country` with its ISO 3166-1 code, grouped as the page draws them.
+     * The dealership page (spec 098 §5, spec 108): a `WebPage` whose main entity is the list of countries a dealer may apply from, each
+     * a `Country` with its ISO 3166-1 code, in the order the board draws them; the home country carries its provinces as
+     * `AdministrativeArea`s with their plate codes.
      *
      * @param  list<Crumb>  $breadcrumbs
-     * @param  list<array{name: string, currency_code: string, countries: list<array{code: string, name: string}>}>  $regions
+     * @param  array{home: array{code: string, name: string}|null, provinces: list<array{code: string, name: string}>, featured: list<array{code: string, name: string}>, others: list<array{code: string, name: string}>}|null  $network
      * @param  list<Question>  $faq
      * @return array<string, mixed>
      */
-    public function dealershipPage(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $networkName, array $regions, array $faq = []): array
+    public function dealershipPage(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $networkName, ?array $network, array $faq = []): array
     {
         $page = $this->webPage('WebPage', $title, $url, $locale, $summary);
-        $countries = array_merge([], ...array_column($regions, 'countries'));
+        $countries = $network === null ? [] : [...($network['home'] === null ? [] : [$network['home']]), ...$network['featured'], ...$network['others']];
+        $home = $network['home']['code'] ?? null;
 
         if ($countries !== []) {
             $page['mainEntity'] = ['@type' => 'ItemList', '@id' => $url.'#dealer-countries', 'name' => $networkName, 'numberOfItems' => count($countries), 'itemListElement' => array_map(
-                static fn (array $country, int $position): array => ['@type' => 'ListItem', 'position' => $position + 1, 'item' => ['@type' => 'Country', 'name' => $country['name'], 'identifier' => $country['code']]],
+                static fn (array $country, int $position): array => ['@type' => 'ListItem', 'position' => $position + 1, 'item' => ['@type' => 'Country', 'name' => $country['name'], 'identifier' => $country['code']]
+                    + ($country['code'] === $home && $network['provinces'] !== [] ? ['containsPlace' => array_map(static fn (array $province): array => ['@type' => 'AdministrativeArea', 'name' => $province['name'], 'identifier' => $province['code']], $network['provinces'])] : [])],
                 $countries,
                 array_keys($countries),
             )];
@@ -762,14 +767,222 @@ final readonly class JsonLdBuilder
     }
 
     /**
+     * The price calculator page (spec 104, ADR-0841): the information page's document with the calculator as a free `WebApplication`
+     * beside the page node, which names it as its main entity and is dated by the last price change. No `offers`: the tool costs
+     * nothing, and a price of zero on a shop's page would read as a product price.
+     *
+     * @param  array<string, mixed>  $document  what infoPage() gave
+     * @return array<string, mixed>
+     */
+    public function withCalculator(array $document, string $name, ?string $description, string $url, string $locale, ?string $modified): array
+    {
+        $graph = (array) ($document['@graph'] ?? []);
+        $id = $url.'#calculator';
+
+        foreach ($graph as $index => $node) {
+            if (is_array($node) && ($node['@id'] ?? null) === $url.'#webpage') {
+                $graph[$index] = array_filter([...$node, 'mainEntity' => ['@id' => $id], 'dateModified' => $modified], static fn (mixed $value): bool => $value !== null);
+            }
+        }
+
+        $graph[] = array_filter([
+            '@type' => 'WebApplication',
+            '@id' => $id,
+            'name' => $name,
+            'description' => $description,
+            'url' => $url,
+            'inLanguage' => $locale,
+            'applicationCategory' => 'UtilitiesApplication',
+            'operatingSystem' => 'Web',
+            'browserRequirements' => 'HTML5',
+            'isAccessibleForFree' => true,
+        ], static fn (mixed $value): bool => $value !== null && $value !== '');
+        $document['@graph'] = array_values($graph);
+
+        return $document;
+    }
+
+    /**
+     * The features page (spec 105, ADR-0842): the information page's document whose page node is also a `TechArticle`, signed by its
+     * author and dated by whichever changed last, its text or the products behind its sheet. Its main entity is the technical sheet as
+     * an `ItemList` of `PropertyValue` rows (part, label, value), so a reader or an assistant gets the figures without the markup. No
+     * `Product` node: the product rich result stays with the product pages.
+     *
+     * @param  array<string, mixed>  $document  what infoPage() gave
+     * @param  array{parts: list<array{name: string, rows: list<array{label: string, value: string}>}>, updated: array{iso: string}|null}  $sheet
+     * @param  array{name: string, url: string|null}|null  $author
+     * @return array<string, mixed>
+     */
+    public function withFeatureSheet(array $document, array $sheet, string $title, string $url, string $listName, ?array $author, ?string $published, ?string $textModified): array
+    {
+        $graph = (array) ($document['@graph'] ?? []);
+        $id = $url.'#feature-sheet';
+        $modified = max(array_filter([$textModified, $sheet['updated']['iso'] ?? null], static fn (?string $date): bool => $date !== null) ?: [null]);
+        $properties = [];
+
+        foreach ($sheet['parts'] as $part) {
+            foreach ($part['rows'] as $row) {
+                $properties[] = ['@type' => 'PropertyValue', 'name' => $part['name'].' · '.$row['label'], 'value' => $row['value']];
+            }
+        }
+
+        foreach ($graph as $index => $node) {
+            if (is_array($node) && ($node['@id'] ?? null) === $url.'#webpage') {
+                $graph[$index] = array_filter([
+                    ...$node,
+                    '@type' => ['WebPage', 'TechArticle'],
+                    'headline' => $title,
+                    'author' => $author === null ? ['@id' => $this->context->organizationId()] : array_filter(['@type' => 'Person', 'name' => $author['name'], 'url' => $author['url']], static fn (mixed $value): bool => $value !== null),
+                    'publisher' => ['@id' => $this->context->organizationId()],
+                    'datePublished' => $published,
+                    'dateModified' => $modified,
+                    'mainEntity' => $properties === [] ? null : ['@id' => $id],
+                ], static fn (mixed $value): bool => $value !== null);
+            }
+        }
+
+        if ($properties !== []) {
+            $graph[] = [
+                '@type' => 'ItemList',
+                '@id' => $id,
+                'name' => $listName,
+                'numberOfItems' => count($properties),
+                'itemListElement' => array_map(static fn (array $property, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'item' => $property], $properties, array_keys($properties)),
+            ];
+        }
+
+        $document['@graph'] = array_values($graph);
+
+        return $document;
+    }
+
+    /**
+     * The colours page's chart (spec 107, ADR-0845): the page becomes a signed, dated collection whose main entity is the list of its
+     * tones, each a set of colour terms with the colour's code and the place on the page that shows it.
+     *
+     * @param  array<string, mixed>  $document
+     * @param  array{tones: list<array{key: string, name: string, shades: list<array{anchor: string, name: string, hex: string}>}>}  $chart
+     * @param  array{name: string, url: string|null}|null  $author
+     * @return array<string, mixed>
+     */
+    public function withColourChart(array $document, array $chart, string $title, string $url, string $listName, ?array $author, ?string $published, ?string $modified): array
+    {
+        $atlas = ['axes' => array_map(static fn (array $tone): array => [
+            'key' => 'tone-'.$tone['key'],
+            'name' => $tone['name'],
+            'leaves' => array_map(static fn (array $shade): array => ['name' => $shade['name'], 'url' => $url.'#'.$shade['anchor'], 'code' => $shade['hex']], $tone['shades']),
+            'groups' => [],
+        ], $chart['tones'])];
+
+        return $this->withVarietyAtlas($document, $atlas, $title, $url, $listName, $author, $published, $modified, '#colour-chart');
+    }
+
+    /**
+     * The video page (spec 110): the information page's document with a `VideoObject` for every published video and the page as a
+     * `CollectionPage` whose parts they are. A video kept in the library names its file (`contentUrl`), one kept with a provider its
+     * player (`embedUrl`); the cover is the picture of the media library, never a picture of the provider.
+     *
+     * @param  array<string, mixed>  $document  what infoPage() gave
+     * @param  list<array<string, mixed>>  $videos  VideoHall items
+     * @return array<string, mixed>
+     */
+    public function withVideos(array $document, array $videos, string $url, string $locale): array
+    {
+        $graph = (array) ($document['@graph'] ?? []);
+        $nodes = [];
+
+        foreach ($videos as $video) {
+            $nodes[] = array_filter([
+                '@type' => 'VideoObject',
+                '@id' => $url.'#video-'.$video['id'],
+                'name' => $video['title'],
+                'description' => $video['description'] ?? $video['title'],
+                'thumbnailUrl' => $video['coverUrl'],
+                'uploadDate' => $video['published'],
+                'duration' => $video['iso'],
+                'contentUrl' => $video['file'],
+                'embedUrl' => $video['embed'],
+                'inLanguage' => $locale,
+                'transcript' => $video['transcript'],
+            ], static fn (mixed $value): bool => $value !== null && $value !== '');
+        }
+
+        foreach ($graph as $index => $node) {
+            if (is_array($node) && ($node['@id'] ?? null) === $url.'#webpage') {
+                $graph[$index] = [...$node, 'hasPart' => array_map(static fn (array $video): array => ['@id' => $video['@id']], $nodes)];
+            }
+        }
+
+        return [...$document, '@graph' => [...$graph, ...$nodes]];
+    }
+
+    /**
+     * The varieties page (spec 106, ADR-0843): the information page's document with its classification atlas beside the page node. The
+     * page is a `CollectionPage` whose main entity is an `ItemList` of the axes; every axis is a `DefinedTermSet` and every variety a
+     * `DefinedTerm` with the address of the page that owns it, so the list names the kinds without speaking for their pages.
+     *
+     * @param  array<string, mixed>  $document  what infoPage() gave
+     * @param  array{axes: list<array{key: string, name: string, leaves: list<array{name: string, url: string, code?: string}>, groups: list<array{name: string, leaves: list<array{name: string, url: string}>}>}>}  $atlas
+     * @param  array{name: string, url: string|null}|null  $author
+     * @return array<string, mixed>
+     */
+    public function withVarietyAtlas(array $document, array $atlas, string $title, string $url, string $listName, ?array $author, ?string $published, ?string $modified, string $fragment = '#variety-atlas'): array
+    {
+        $graph = (array) ($document['@graph'] ?? []);
+        $id = $url.$fragment;
+        $absolute = fn (string $path): string => str_starts_with($path, 'http') ? $path : $this->context->site().$path;
+        $sets = [];
+
+        foreach ($atlas['axes'] as $axis) {
+            $leaves = $axis['leaves'] !== [] ? $axis['leaves'] : array_merge([], ...array_column($axis['groups'], 'leaves'));
+            $sets[] = [
+                '@type' => 'DefinedTermSet',
+                '@id' => $url.'#variety-'.$axis['key'],
+                'name' => $axis['name'],
+                'hasDefinedTerm' => array_map(static fn (array $leaf): array => array_filter(['@type' => 'DefinedTerm', 'name' => $leaf['name'], 'termCode' => $leaf['code'] ?? null, 'url' => $absolute($leaf['url'])], static fn (mixed $value): bool => $value !== null), $leaves),
+            ];
+        }
+
+        foreach ($graph as $index => $node) {
+            if (is_array($node) && ($node['@id'] ?? null) === $url.'#webpage') {
+                $graph[$index] = array_filter([
+                    ...$node,
+                    '@type' => ['WebPage', 'CollectionPage'],
+                    'headline' => $title,
+                    'author' => $author === null ? ['@id' => $this->context->organizationId()] : array_filter(['@type' => 'Person', 'name' => $author['name'], 'url' => $author['url']], static fn (mixed $value): bool => $value !== null),
+                    'publisher' => ['@id' => $this->context->organizationId()],
+                    'datePublished' => $published,
+                    'dateModified' => $modified,
+                    'mainEntity' => $sets === [] ? null : ['@id' => $id],
+                ], static fn (mixed $value): bool => $value !== null);
+            }
+        }
+
+        if ($sets !== []) {
+            $graph[] = [
+                '@type' => 'ItemList',
+                '@id' => $id,
+                'name' => $listName,
+                'numberOfItems' => count($sets),
+                'itemListElement' => array_map(static fn (array $set, int $index): array => ['@type' => 'ListItem', 'position' => $index + 1, 'item' => $set], $sets, array_keys($sets)),
+            ];
+        }
+
+        $document['@graph'] = array_values($graph);
+
+        return $document;
+    }
+
+    /**
      * A blog post: its page, the `BlogPosting` with author, picture and dates, and its questions (SD-50).
      *
      * @param  list<Crumb>  $breadcrumbs
      * @param  list<Question>  $faq
      * @param  list<string>  $sections  the second-level headings of the article, the same ones its table of contents lists
+     * @param  array{name: string, steps: list<string>}|null  $steps  the numbered steps an instruction post shows, for the how-to node (ADR-0851)
      * @return array<string, mixed>
      */
-    public function post(string $title, ?string $excerpt, string $url, string $locale, array $breadcrumbs, ?string $author, ?string $published, ?string $modified, ?string $image = null, ?string $authorUrl = null, array $faq = [], array $sections = []): array
+    public function post(string $title, ?string $excerpt, string $url, string $locale, array $breadcrumbs, ?string $author, ?string $published, ?string $modified, ?string $image = null, ?string $authorUrl = null, array $faq = [], array $sections = [], ?array $steps = null): array
     {
         $article = array_filter([
             '@type' => 'BlogPosting', '@id' => $url.'#article', 'headline' => $title, 'url' => $url, 'inLanguage' => $this->context->languageTag($locale),
@@ -781,7 +994,12 @@ final readonly class JsonLdBuilder
             'mainEntityOfPage' => ['@id' => $url.'#webpage'],
         ], static fn (mixed $value): bool => $value !== null);
 
-        return $this->document($url, $locale, $breadcrumbs, [$this->webPage('WebPage', $title, $url, $locale, $excerpt), $article, ...$this->faq($url, $locale, $faq)]);
+        $howTo = $steps === null ? [] : [[
+            '@type' => 'HowTo', '@id' => $url.'#howto', 'name' => $steps['name'], 'inLanguage' => $this->context->languageTag($locale), 'mainEntityOfPage' => ['@id' => $url.'#webpage'],
+            'step' => array_map(static fn (string $text, int $index): array => ['@type' => 'HowToStep', 'position' => $index + 1, 'text' => $text], $steps['steps'], array_keys($steps['steps'])),
+        ]];
+
+        return $this->document($url, $locale, $breadcrumbs, [$this->webPage('WebPage', $title, $url, $locale, $excerpt), $article, ...$howTo, ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
@@ -925,7 +1143,7 @@ final readonly class JsonLdBuilder
         $developer = array_filter(['@type' => 'Organization', 'name' => trim($this->general->developer_name), 'url' => trim($this->general->developer_url)], static fn (string $value): bool => $value !== '');
 
         return array_filter([
-            '@type' => 'WebSite', '@id' => $this->context->websiteId($locale), 'url' => $this->urls->absolute('', $locale), 'name' => $this->general->brand_name,
+            '@type' => 'WebSite', '@id' => $this->context->websiteId($locale), 'url' => $this->urls->absolute('', $locale), 'name' => $this->general->brand_name, 'alternateName' => $this->brandNames->alternates() ?: null,
             'inLanguage' => $this->context->languageTag($locale), 'publisher' => ['@id' => $this->context->organizationId()],
             // The company that built the site (general.developer_*); it is named as the site's maker, never as its publisher.
             'creator' => isset($developer['name'], $developer['url']) ? $developer : null,

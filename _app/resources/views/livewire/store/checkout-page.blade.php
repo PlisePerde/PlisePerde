@@ -122,7 +122,7 @@
                         <div class="flex flex-col items-start gap-action">
                             <p class="min-w-0 break-words">{{ $formError }}</p>
                             @if ($blocked !== null)
-                                <x-store.link :href="'#'.$blocked" :standalone="true" class="underline">{{ __('ds2_checkout.go_to_field') }}</x-store.link>
+                                <x-store.link :href="'#'.$blocked" :standalone="true">{{ __('ds2_checkout.go_to_field') }}</x-store.link>
                             @endif
                             @if ($serviceBlocked)
                                 <x-store.button type="button" variant="secondary" wire:click="removeServiceLines" data-remove-services>{{ __('service_visits.remove_services') }}</x-store.button>
@@ -137,7 +137,7 @@
                     <x-store.alert variant="danger" data-line-problems>
                         <ul role="list" class="flex flex-col gap-action">
                             @foreach ($lineProblems as $problem)
-                                <li class="min-w-0 break-words"><span class="type-label">{{ $problem['name'] }}</span>: {{ $problem['message'] }} <x-store.link class="underline" :standalone="true" :href="$problem['url']">{{ __('store.cart.fix') }}</x-store.link></li>
+                                <li class="min-w-0 break-words"><span class="type-label">{{ $problem['name'] }}</span>: {{ $problem['message'] }} <x-store.link :standalone="true" :href="$problem['url']">{{ __('store.cart.fix') }}</x-store.link></li>
                             @endforeach
                         </ul>
                     </x-store.alert>
@@ -150,7 +150,7 @@
                             <x-store.input :placeholder="__('store.checkout.email') . ' *'" name="email" type="email" wire:model.blur="email" inputmode="email" autocomplete="email" enterkeyhint="next" class="pe-12" :error="$errors->first('email') ?: null" />
                             <div class="absolute inset-y-0 end-0 flex items-center" data-email-tip>
                                 <x-store.tooltip id="email-tip" :text="__('ds2_checkout.email_tip')">
-                                    <x-store.button variant="link" type="button" aria-describedby="email-tip" :aria-label="__('ds2_checkout.email_tip_label')" class="min-w-11 justify-center no-underline"><span aria-hidden="true" class="type-eyebrow inline-flex size-5 items-center justify-center border border-border-strong text-text-muted">?</span></x-store.button>
+                                    <x-store.button variant="link" type="button" aria-describedby="email-tip" :aria-label="__('ds2_checkout.email_tip_label')" class="min-w-11 justify-center"><span aria-hidden="true" class="type-eyebrow inline-flex size-5 items-center justify-center border border-border-strong text-text-muted">?</span></x-store.button>
                                 </x-store.tooltip>
                             </div>
                         </div>
@@ -326,7 +326,7 @@
                         @empty
                             <p role="alert" class="text-danger">{{ __('store.checkout.no_shipping') }}</p>
                             @if (($whatsapp = app(\App\Settings\ContactSettings::class)->whatsapp_e164) !== '')
-                                <x-store.link class="tap inline-flex items-center underline" :href="app(\App\Services\Messaging\WhatsAppChatLink::class)->to($whatsapp)" rel="noopener" data-shipping-whatsapp>{{ __('storefront_states.shipping_whatsapp') }}</x-store.link>
+                                <x-store.link class="tap inline-flex items-center" :href="app(\App\Services\Messaging\WhatsAppChatLink::class)->to($whatsapp)" rel="noopener" data-shipping-whatsapp>{{ __('storefront_states.shipping_whatsapp') }}</x-store.link>
                             @endif
                         @endforelse
                         @if ($bar = $this->freeShippingBar())
@@ -426,7 +426,7 @@
                 </x-store.field>
 
                 @unless ($this->isOpenInLocale())
-                    <x-store.alert variant="danger">{{ $this->closedNotice() }}@if (app()->getLocale() !== app(\App\Services\Localization\Locales::class)->default()->code) <x-store.link :href="$this->closedNoticeUrl()" :hreflang="app(\App\Services\Localization\Locales::class)->default()->language_tag" :standalone="true" class="underline" data-closed-language-switch>{{ app(\App\Services\Localization\Locales::class)->defaultLanguageName(app()->getLocale()) }}</x-store.link>@endif</x-store.alert>
+                    <x-store.alert variant="danger">{{ $this->closedNotice() }}@if (app()->getLocale() !== app(\App\Services\Localization\Locales::class)->default()->code) <x-store.link :href="$this->closedNoticeUrl()" :hreflang="app(\App\Services\Localization\Locales::class)->default()->language_tag" :standalone="true" data-closed-language-switch>{{ app(\App\Services\Localization\Locales::class)->defaultLanguageName(app()->getLocale()) }}</x-store.link>@endif</x-store.alert>
                 @endunless
 
                 @if ($lateLabel = $this->lateDeliveryConsentLabel())
@@ -451,7 +451,7 @@
                             @php $filled = $filledDocuments->get($document['code']); @endphp
                             @if ($filled)
                                 <details class="border border-border" data-legal-preview="{{ $filled->code }}" wire:key="legal-preview-{{ $filled->code }}" wire:ignore.self>
-                                    <summary class="tap flex min-w-0 cursor-pointer items-center px-card underline break-words">{{ $filled->title }}</summary>
+                                    <summary class="tap flex min-w-0 cursor-pointer items-center px-card break-words">{{ $filled->title }}</summary>
                                     <div role="region" aria-label="{{ $filled->title }}" tabindex="0" class="type-prose flex max-h-96 flex-col gap-paragraph overflow-y-auto border-t border-border p-card break-words">
                                         @foreach ($filled->paragraphs as $paragraph)
                                             <p class="whitespace-pre-line">{{ $paragraph }}</p>
@@ -484,7 +484,7 @@
                 @endif
 
                 @if ($this->privacyNoticeLink())
-                    <p class="type-caption" data-privacy-notice>{{ __('checkout_flow.privacy_read') }} <x-store.link :href="$this->privacyNoticeLink()['url']" :external="true" :standalone="true" class="underline">{{ $this->privacyNoticeLink()['label'] }}</x-store.link></p>
+                    <p class="type-caption" data-privacy-notice>{{ __('checkout_flow.privacy_read') }} <x-store.link :href="$this->privacyNoticeLink()['url']" :external="true" :standalone="true">{{ $this->privacyNoticeLink()['label'] }}</x-store.link></p>
                 @endif
                 </x-store.checkout-stage>
 
@@ -511,7 +511,7 @@
                 @if ($orderLinks !== [])
                     <ul role="list" class="type-body flex flex-wrap gap-x-4" data-order-policy-links>
                         @foreach ($orderLinks as $policy)
-                            <li class="min-w-0"><x-store.link :href="$policy['url']" :external="true" :standalone="true" class="underline">{{ $policy['label'] }}</x-store.link></li>
+                            <li class="min-w-0"><x-store.link :href="$policy['url']" :external="true" :standalone="true">{{ $policy['label'] }}</x-store.link></li>
                         @endforeach
                     </ul>
                 @endif

@@ -5,530 +5,1365 @@
         "tr": {
             "title": "Plise Perde Çeşitleri",
             "slug": "plise-perde-cesitleri",
-            "summary": "Düz, karartma, gece gündüz, honeycomb, düet ve cam balkon plise perdenin farklarını ve hangi mekâna uyduğunu anlatan rehber.",
-            "meta_title": "Plise Perde Çeşitleri ve Farkları: Hangisi Uygun?",
-            "meta_description": "Düz, karartma, gece gündüz, honeycomb, düet ve cam balkon plise perdenin ışık, yalıtım ve kullanım farkları. Size uygun çeşidi seçin.",
+            "summary": "Plise perde çeşitleri dört eksende: kumaş, cam biçimi, montaj, kullanım yeri. Standardın hareket sınıfları, katalog kodları ve karıştırılan adlar.",
+            "meta_title": "Plise Perde Çeşitleri {year}: Kumaş, Cam, Montaj ve Mekân",
+            "meta_description": "Plise perde çeşitleri dört eksende: {model_count} kumaş ailesi, {system_count} cam biçimi, {mounting_method_count} montaj tipi, {usage_area_count} mekân. Standardın hareket sınıfları, VS kodları, terim sözlüğü.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Plise Perde Çeşitleri Birbirinden Nasıl Ayrılır?"
+                    "type": "paragraph",
+                    "text": "<p>Kaç çeşit plise perde vardır? Tek sıralık bir dökümle verilen yanıt genellikle yanıltır. Kimi satıcı karartmayı, cam balkonu ve motorluyu aynı satırda sayar. Oysa bu üç ad, üç farklı sorunun cevabıdır. Bu rehber her soruyu kendi eksenine yerleştirir: ışık, cam biçimi, tutturma yöntemi, mekân. Yukarıdaki atlas bu ayrımı yayındaki kayıtlardan çizer. Yeni bir sistem sayfası açıldığında ilgili dal kendiliğinden uzar. Her pencere, eksenlerin her birinden tek seçim taşır. Bir çatı katı yatak odasında bile adın dört parçası vardır: <em>karartan bez, eğimli cam, vidalı bağlantı.</em> Eksik kalan parçayı görmek, siparişi sağlam kurmanın ilk adımıdır.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Plise perde çeşitleri arasındaki temel fark kumaşın yapısı ve ışığı ne kadar kontrol ettiğidir. Bunun yanında perdenin kaç bölümden oluştuğu, nasıl hareket ettiği ve hangi pencere tipine uyduğu da çeşidi belirler. Hepsi katlanan kumaşın ray üzerinde toplanması ilkesiyle çalışır ve hepsi pencerenizin ölçüsüne göre üretilir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Seçerken üç soruyu yanıtlamak yeterlidir: O odada ne kadar ışık istiyorsunuz? Ne kadar mahremiyet gerekiyor? Isı yalıtımı sizin için önemli mi? Aşağıdaki başlıklar bu soruların her çeşitte nasıl karşılandığını anlatır.</p>"
+                    "text": "<ul><li>Kumaş ve ışık: odaya giren aydınlığın miktarını, hava katmanını, dokuyu belirler.</li><li>Cam biçimi: dikdörtgen, üçgen, yay, eğimli ya da tavan camına uyan sistemi seçer.</li><li>Montaj ve çalıştırma: perdenin doğramaya, duvara ya da profile nasıl tutunacağını söyler.</li><li>Kullanım yeri: konuttan araca kadar mekânın beklentisini tarif eder.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Işık Geçirgenliğine Göre Çeşitler"
+                    "text": "Plise Perde Kaç Çeşittir?"
                 },
                 {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Düz plise: ışığı süzerek içeri alan tek katmanlı kumaşla ışık filtreler. Gündüz aydınlık istenen salon ve mutfak için uygundur.",
-                        "Karartma (blackout) plise: ışığı geçirmeyen kumaşıyla odayı karartır. Yatak odası ve sinema odası için tercih edilir.",
-                        "Gece gündüz plise: iki katmanlı kumaşı sayesinde gün içinde ışığı ayarlamaya, gece mahremiyeti sağlamaya olanak verir."
+                    "type": "paragraph",
+                    "text": "<p>Üç sayının çarpımı kâğıt üstündeki olasılığı verir: {model_count} × {system_count} × {mounting_method_count}. Gerçekte her ikili bir araya gelemez. Tavan camı kılavuzsuz bir düzenle çalışmaz. Kancalı tutturma da cam balkon profili dışında anlam taşımaz. Sağlıklı sayım, raftaki ürün adı yerine sorulan soruyla başlar. Önce pencerenin şekli, sonra tutunma zemini netleşir. Ardından odanın işi, en son bez ailesi gelir. Akış bozulunca tanıdık bir hata doğar. Rengi seçilmiş bir perde, eğimli cama uymayan bir sistemle siparişe girer. Tablo her eksenin ayırdığı özelliği, seçenek sayısını ve ayrıntının bulunduğu adresi bir arada sunar.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Dört Eksen ve Ayırdıkları",
+                    "columns": [
+                        "Eksen",
+                        "Ayırdığı Özellik",
+                        "Seçenek",
+                        "Ayrıntı"
+                    ],
+                    "rows": [
+                        [
+                            "Kumaş ve ışık",
+                            "Işık geçirgenliği, hava katmanı, doku",
+                            "{model_count} aile",
+                            "Plise Perde Modelleri"
+                        ],
+                        [
+                            "Cam biçimi",
+                            "Camın şekli ve açısı",
+                            "{system_count} sistem",
+                            "Plise Perde Sistemleri"
+                        ],
+                        [
+                            "Montaj ve çalıştırma",
+                            "Tutunma zemini, açma yolu",
+                            "{mounting_method_count} tip",
+                            "Plise Perde Montajı"
+                        ],
+                        [
+                            "Kullanım yeri",
+                            "Mekânın ışık, nem, güvenlik beklentisi",
+                            "{usage_area_count} alan",
+                            "Plise Perde Kullanım Alanları"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Yalıtım ve Yapıya Göre Çeşitler"
+                    "text": "Hareket Biçimine Göre: Standardın Dört Sınıfı"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Honeycomb (petek) plise, kumaşın hücreli yapısıyla pencere önünde hava tutar. Bu yapı ısı kaybını azaltmaya katkı verir; bu yüzden kış aylarında ve ısı konforunun önemli olduğu odalarda öne çıkar. Düz plise ise yalnızca ışık kontrolü sağlar.</p>"
+                    "text": "<p>Avrupa'da iç mekân perdelerinin güvenlik ve performans koşulları <u>EN 13120 standardında</u> toplanır. Metin, plise ile hücreli perdeyi hareket biçimine göre dört sınıfa ayırır. Liste kısadır: serbest asılı, kılavuzlu, yana hareketli, gergili. Ayrım, bezin neye yaslandığını anlatır. Serbest asılı tür başlıktan sarkar, kendi ağırlığıyla iner. Gergin ipli düzende alt ile üst profil arasında ipler uzanır; perde bırakıldığı noktada kalır. Kılavuzlu tipte yan teller ya da raylar kumaşı yüzeye yakın tutar. Yana açılan yapıda katlar dikey durur, paket bir kenarda toplanır. İki camın arasındaki kapalı ünitede çalışan perde ise standardın dışında kalır.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Düet plise, perdenin alt ve üst bölümünün birbirinden bağımsız hareket edebildiği çeşittir. Pencerenin üstünü açıp altını kapalı tutabilir ya da tersini yapabilirsiniz. Gün ışığını alırken dışarıdan görünmek istemeyenler için kullanışlıdır.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Cam Balkon ve Özel Pencereler İçin Çeşit"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Cam balkon plise perde, eğimli ya da sabit cam yüzeyler için özel bir montaj sistemiyle üretilir. Bu yüzeylerde standart bir perde yerine bu çeşidi seçmek gerekir. Kış bahçesi, çatı penceresi ve benzer eğimli camlar için de montaj tipini ayrıca belirlemeniz gerekir; montaj tipleri ayrı bir rehberde anlatılır.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Kontrol Şekli: Elle ya da Motorla"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Çeşitlerin çoğu elle, ip ve tutamakla kullanılır. Ulaşması zor pencerelerde ya da konfor istediğinizde motorlu mekanizmayı değerlendirebilirsiniz; kumanda seçenekleri sipariş sırasında belirlenir. Kumaş çeşidinden bağımsız olarak seçilen bu mekanizma, perdenin nasıl kullanıldığını değiştirir, ışık davranışını değil.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Çeşidi Seçtikten Sonra"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Bütün çeşitler ölçüye özel üretilir; hazır standart ölçü satılmaz. Pencerenizin ölçüsünü sipariş sırasında girersiniz. Kumaşı görmek isterseniz numuneyi sepete ekleyerek isteyebilirsiniz. Hizmet bölgelerinde ücretsiz keşif randevusu alıp ekiple çeşidi yerinde seçebilirsiniz; diğer illere ürünler kargoyla gönderilir.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Sık Sorulan Sorular"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Hangi plise perde çeşidi en çok ışık geçirir?",
-                            "answer": "<p>Işığı süzen tül yapıdaki düz plise perde en çok ışık geçiren çeşittir. Gündüz aydınlık istenen salon ve mutfaklar için uygundur.</p>"
-                        },
-                        {
-                            "question": "Yatak odası için hangi çeşit uygundur?",
-                            "answer": "<p>Tam karanlık istiyorsanız karartma plise perde uygundur. Gün içinde esneklik isteyenler iki katmanlı gece gündüz plise perdeyi de değerlendirebilir.</p>"
-                        },
-                        {
-                            "question": "Honeycomb ile düz plise arasındaki fark nedir?",
-                            "answer": "<p>Honeycomb kumaşın hücreli yapısı sayesinde ısı kaybını azaltmaya katkı verir; düz plise yalnızca ışığı kontrol eder. Isı konforu önemliyse honeycomb öne çıkar.</p>"
-                        },
-                        {
-                            "question": "Düet plise perde nedir?",
-                            "answer": "<p>Düet plise perde, alt ve üst bölümü birbirinden bağımsız hareket eden çeşittir. Pencerenin bir bölümünü açık, öteki bölümünü kapalı tutmanıza olanak verir.</p>"
-                        },
-                        {
-                            "question": "Cam balkona hangi plise perde uygulanır?",
-                            "answer": "<p>Cam balkon plise perde, eğimli ve sabit cam yüzeyler için özel bir montaj sistemiyle üretilir. Bu tür yüzeylerde cam balkon çeşidini seçmeniz gerekir.</p>"
-                        }
+                    "type": "table",
+                    "caption": "Hareket Sınıfı ve Sitedeki Karşılığı",
+                    "columns": [
+                        "Sınıf",
+                        "Kumaşı Ne Tutar",
+                        "Sitedeki Karşılığı"
+                    ],
+                    "rows": [
+                        [
+                            "Serbest asılı",
+                            "Başlıktaki mekanizma, ip ya da zincir",
+                            "Kordonlu düzen; mekanizma yazısında başlıkta kaldırma"
+                        ],
+                        [
+                            "Gergili",
+                            "Alt ve üst profil arasında gerili ipler",
+                            "Yatay Plise Perde Sistemi"
+                        ],
+                        [
+                            "Kılavuzlu",
+                            "Yan teller ya da raylar",
+                            "Eğimli ve Tavan Plise Perde Sistemi"
+                        ],
+                        [
+                            "Yana hareketli",
+                            "Üst ve alt ray; katlar yana toplanır",
+                            "Dikey Plise Perde Sistemi"
+                        ],
+                        [
+                            "Kapsam dışı",
+                            "Isıcam ünitesinin iç aralığı",
+                            "Çift Cam Arası Plise Perde Sistemi"
+                        ]
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sınıfı bilmek neden işe yarar? Aynı dokuma, iki farklı sınıfta bambaşka davranır. Gergili bir perde camın ortasında durabilir. Serbest sarkan ise yalnız alttan açılır. Çatı penceresinde bezi cama paralel tutan şey yan tellerdir, dokunun kendisi değil. Sürme kapı önünde katların kenara kayması geçişi açık bırakır. Teklifler kıyaslanırken bu yüzden önce sınıf sorulur, renk ondan sonra konuşulur. İp yolu, kilit ve yay gibi iç işleyiş ayrıntıları <a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">plise perde mekanizması yazısında</a> işlenir. Bu rehber yalnız adlandırmayı üstlenir. Böylece hangi parçanın hangi gruba ait olduğu tek bakışta okunur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Katalog Kodları: VS1, VS2, F1 Ne Anlatır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Alman üretici kataloglarında plise perde çoğunlukla bir harf ve rakamla anılır. VS kısaltması gerdirilmiş anlamındaki “verspannt” sözcüğünden gelir. F ise başlıktan sarkan düzeni gösterir. Bu işaretler resmî bir norm sayılmaz, sektörün yerleşik alışkanlığıdır. Yine de aynı harf, birbirinden habersiz yayınlarda aynı yapıyı tarif eder. Tablo yalnız en az iki bağımsız katalogda doğrulanan kodları içerir. Tek kaynakta geçen kısaltmalar bilinçli olarak dışarıda tutuldu. Yurt dışı bir teklifte bu koda rastlanırsa çeviri kolaydır: hangi profil sabit, <em>hangisi hareketli?</em> Bu iki sorunun cevabı kodun söylediği her şeydir.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Üretici Kodları ve Anlamları",
+                    "columns": [
+                        "Kod",
+                        "Sınıf",
+                        "Yapı"
+                    ],
+                    "rows": [
+                        [
+                            "VS1",
+                            "Gergili",
+                            "Üst profil sabit, alt profil hareketli"
+                        ],
+                        [
+                            "VS2",
+                            "Gergili",
+                            "İki profil de hareketli; perde üstte, ortada ya da altta durur"
+                        ],
+                        [
+                            "VS3",
+                            "Gergili",
+                            "İki ayrı kumaş tek sistemde; gece gündüz düzeni"
+                        ],
+                        [
+                            "F1",
+                            "Serbest asılı",
+                            "Üst sabit, alt profil iple çekilir, ip kilidi tutar"
+                        ],
+                        [
+                            "F3",
+                            "Serbest asılı",
+                            "Orta profil var; üst ve alt bölüm ayrı açılır"
+                        ],
+                        [
+                            "FK",
+                            "Serbest asılı",
+                            "Zincirle kumanda edilir"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Aynı Ad, Farklı Perde: Düet, Duette, Petek"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bir sözcük, üç ürün. “Duette” ilk kez 1985'te bir Amerikan üreticisinin hücreli perde markası olarak piyasaya çıktı. Avrupa'da bu ad zamanla bal peteği yapının genel karşılığına dönüştü. Türkiye'de ise bazı satıcılar, iki dokumanın tek rayda buluştuğu modele “düet” der. Bu katalogda Düet adı, <strong>hücreli gövde ile ışık geçiren tülün birleşimini</strong> tanımlar. Üst üste iki bez taşıyan perdenin adı Gece Gündüz'dür; çiftli plise diye de bilinir. Karışıklık en çok fiyat kıyasında doğar. Aynı adı taşıyan iki ilan, gerçekte ayrı yapıda olabilir. Şüphe varsa ilan başlığına değil kesite bakılır.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Karıştırılan Adlar Sözlüğü",
+                    "columns": [
+                        "Ad",
+                        "Bu Sitede Anlamı",
+                        "Başka Yerde Karşılaşılan Anlam"
+                    ],
+                    "rows": [
+                        [
+                            "Plise",
+                            "Kalıcı katlı tek kat kumaş",
+                            "Pileli: fon perde başlığındaki büzgü"
+                        ],
+                        [
+                            "Petekli (honeycomb)",
+                            "İki kat arasında hava odacıklı yapı",
+                            "Bal peteği perde, hücreli perde"
+                        ],
+                        [
+                            "Düet",
+                            "Petek yapı ile tülün birleşimi",
+                            "Duette: petek yapının genel adı; iki kumaşlı perde"
+                        ],
+                        [
+                            "Gece Gündüz",
+                            "İki ayrı kumaş tek sistemde, bağımsız hareket",
+                            "Çiftli plise; katalog kodlarında VS3"
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kesit ne gösterir? Kumaşı yandan gören göz, yapıyı hemen ayırt eder. Tek katlı plisede tela zikzak bir çizgi çizer. Petekli türde iki çizgi altıgen odacıklar kurar; bu boşluk camın önünde ek bir hava tabakası tutar. Gece Gündüz'de iki ayrı zikzak, aynı rayda alt alta durur. Ücretsiz numune bu kesiti elde incelemeyi sağlar. Ailelerin farkı, fiyatı ve renk sayısı <a href=\"/plise-perde-modelleri/\">plise perde modelleri</a> sayfasında toplanır. İki türün doğrudan kıyası <a href=\"/plise-perde-vs-duet-perde/\">plise perde ile düet perde karşılaştırmasında</a> okunabilir. Böylece ad tartışması, gözle görülen bir farka iner.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Eksenler Birbirini Nasıl Sınırlar?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bazı seçimler, bir sonrakinin kapısını kapatır. Tutturma yöntemi cam biçiminden bağımsız düşünülürse sipariş keşif aşamasında geri döner. Aşağıdaki kurallar sistem ve montaj sayfalarındaki sınırlardan derlendi. Her madde gerçek bir uyumsuzluğu anlatır; hiçbiri zevk meselesi değildir. Listede bir tercih belirlendiğinde ötekinin nasıl daraldığı görülür. Kısıtlar ilk bakışta sert gelebilir. Fakat çoğu, perdenin yıllarca düzgün çalışmasını sağlayan fiziksel bir zorunluluktur. Ölçü almadan önce bu satırlara göz atmak, yanlış ürünün kargoya çıkmasını önler. Kuşku duyulursa keşif sırasında ekibe danışılır.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Kancalı montaj yalnız cam balkon profiline</strong> uyar. Pencere kanadında vidalı, yapışkanlı, braketli ya da portraylı tip seçilir.</li><li>Eğimli ve tavan camında kumaş kendi ağırlığıyla sarkar; bu camlar yan telli kılavuzlu sistem ister.</li><li>Çift cam arası sistemde montaj ekseni boş kalır: perde cam ünitesinin parçasıdır, üretimde yerleşir.</li><li>Mıknatıslı tip delik açmadan çalışır, fakat çıta ya da metal bir yüzey gerektirir.</li><li>Motorlu çalıştırmada siparişten önce hat ve priz yeri planlanır.</li><li>Üçgen, yuvarlak ve oval camlarda perde camın hattına göre şablonla kesilir; standart dikdörtgen ölçü kullanılmaz.</li></ul>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Çeşit Seçiminde Eksen Sırası"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Seçim nereden başlamalı? Rengi ilk sıraya koyan ziyaretçi, uyumsuzluğu çoğu zaman en sona bırakır. Dört adımlık sıra bu riski ortadan kaldırır. Her adım, bir sonrakinin seçeneklerini daraltır. Sırayı izleyen biri, kartelaya geldiğinde yalnız uygun ailelerle karşılaşır. Adımların her biri atlastaki bir harfe denk düşer. A harfi ışığı gösterse de karar sırasında en sona kalır. Atlas sınıflandırır, sıra ise seçtirir. Ölçü alma, numune isteme ve fiyat hesaplama bu adımların ardından başlar. Hizmet bölgelerinde ücretsiz keşif de aynı akışı izler.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Cam biçimini belirleyin: dikdörtgen, eğimli, tavan, üçgen ya da yay; B ekseni sistemi seçer.</li><li>Tutunma zeminine bakın: doğrama, duvar, cam balkon profili ya da metal çıta; C ekseni montajı verir.</li><li>Mekânın işini tanımlayın: uyku, çalışma, nem ya da araç; D ekseni beklentiyi netleştirir.</li><li>Kumaş ailesini seçin: ışığın ne kadarının gireceği şimdi kararlaştırılır; A ekseni son adımdır.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Plise perde çeşitleri nelerdir?",
+                    "answer": "Çeşitler dört eksende sayılır. Kumaş ve ışıkta {model_count} aile, cam biçiminde {system_count} sistem bulunur. Montaj ile çalıştırmada {mounting_method_count} tip, kullanım yerinde {usage_area_count} alan listelenir. Her perde her eksenden bir seçim taşır; ürünün adı bu seçimlerin toplamıdır."
+                },
+                {
+                    "question": "Gergili ve serbest asılı plise arasındaki fark nedir?",
+                    "answer": "Gergili düzende alt ile üst profil arasında gerili ipler uzanır. Perde camın ortasında bile bırakıldığı yerde kalır. Serbest asılı perde başlıktan sarkar, ip ya da zincirle kaldırılır ve yalnız alttan açılır."
+                },
+                {
+                    "question": "EN 13120 standardı plise perdeyi nasıl sınıflandırır?",
+                    "answer": "Avrupa'nın iç mekân perdeleri standardı plise ile petek perdeyi dört sınıfa ayırır: serbest asılı, kılavuzlu, yana hareketli, gergili. İki camın arasındaki kapalı ünitede çalışan perdeler bu kapsamın dışında tutulur."
+                },
+                {
+                    "question": "VS1 ve VS2 ne demek?",
+                    "answer": "Alman üretici kataloglarında kullanılan gergili sistem kodlarıdır. VS1'de üst profil sabit, alt profil hareketlidir. VS2'de iki profil de hareket eder; perde pencerenin üstünde, ortasında ya da altında durabilir. Bu kodlar resmî bir standart değildir."
+                },
+                {
+                    "question": "Düet ile petekli plise aynı şey mi?",
+                    "answer": "Bu katalogda değil. Petekli plise iki kat arasında hava odacıkları taşır. Düet ise petek yapıyı ışık geçiren tülle birleştirir. Başka satıcılar düet adını iki kumaşlı perde için de kullanabilir; bu yüzden kesite bakmak gerekir."
+                },
+                {
+                    "question": "Duette perde nedir?",
+                    "answer": "Duette, 1985'te bir Amerikan üreticisinin piyasaya sürdüğü petek perde markasıdır. Avrupa'da ad zamanla petek yapının genel karşılığı oldu. Türkçedeki düet sözcüğüyle aynı ürünü anlatmayabilir."
+                },
+                {
+                    "question": "Gece gündüz plise ile düet plise arasındaki fark nedir?",
+                    "answer": "Gece gündüz plise aynı rayda iki ayrı kumaş taşır; biri ışığı süzer, öbürü karartır. İkisi birbirinden bağımsız hareket eder. Düet plise ise tek parça bir yapıdır: petek gövde ile tül birlikte çalışır."
+                },
+                {
+                    "question": "Kancalı plise perde hangi camda kullanılır?",
+                    "answer": "Kancalı montaj yalnız cam balkon profiline uyar. Pencere kanadında vidalı, yapışkanlı, braketli ya da portraylı tip seçilir. Delik açmadan takmak gerekiyorsa çıta ya da metal yüzey üstünde mıknatıslı tip değerlendirilir."
+                },
+                {
+                    "question": "Çatı penceresine hangi plise çeşidi uyar?",
+                    "answer": "Eğimli ve tavan camlarında kumaş kendi ağırlığıyla sarkar. Bu camlarda yan telli kılavuzlu sistem kullanılır; teller kumaşı cama paralel tutar. Eğimli sistem açılı camlara, tavan sistemi başın üstündeki yatay camlara uyar."
+                },
+                {
+                    "question": "Plise perde çeşidi seçerken nereden başlanmalı?",
+                    "answer": "Önce cam biçimi belirlenir, ardından tutunma zemini. Üçüncü adımda mekânın işi tanımlanır. Kumaş ailesi en sona kalır, çünkü önceki seçimler uygun aileleri daraltır. Bu sıra yanlış sistemle sipariş verme riskini ortadan kaldırır."
                 }
             ]
         },
         "en": {
             "title": "Pleated Blind Types",
             "slug": "pleated-blind-types",
-            "summary": "How plain, blackout, day-and-night, honeycomb, duet and glazed balcony pleated blinds differ, and which room each one suits.",
-            "meta_title": "Pleated Blind Types and Differences: Which Fits?",
-            "meta_description": "Compare plain, blackout, day-and-night, honeycomb, duet and glazed balcony pleated blinds by light, insulation and use, and pick the right type.",
+            "summary": "Pleated blind types on four axes: fabric, glass shape, mounting and place of use. The standard's movement classes, catalogue codes and confused names.",
+            "meta_title": "Pleated Blind Types {year}: Fabric, Glass, Fitting and Room",
+            "meta_description": "Pleated blind types on four axes: {model_count} fabric families, {system_count} glass shapes, {mounting_method_count} mounting types, {usage_area_count} spaces. Standard movement classes, VS codes and a glossary.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "How Do Pleated Blind Types Differ?"
+                    "type": "paragraph",
+                    "text": "<p>How many kinds of pleated blind exist? A single list tends to mislead. Some sellers put blackout, glass balcony and motorised side by side. Yet those labels answer three separate questions. This guide gives each question its own axis: light, pane shape, fixing method, room. The atlas above builds the split out of published records. Once a new system page goes live, its branch grows automatically. Each window carries one pick per axis. Even a loft bedroom has a four-part name: darkening cloth, <em>sloped pane, screwed fixing.</em> Spotting the missing part is how a sound order begins.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>The main difference between pleated blind types is the fabric construction and how much light it controls. The number of sections, the way the blind moves and the window type it suits also set the types apart. All of them work on the same principle of folded fabric gathering on a rail, and all are made to the measurements of your window.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Three questions are enough to choose: How much light do you want in that room? How much privacy do you need? Is thermal insulation important to you? The sections below show how each type answers them.</p>"
+                    "text": "<ul><li>Fabric and light: sets how much daylight enters, the air layer and the texture.</li><li>Window shape: picks the system for rectangular, triangular, arched, sloped or ceiling glass.</li><li>Mounting and operation: says how the blind holds to the frame, wall or profile.</li><li>Place of use: describes what a space expects, from a home to a vehicle.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Types by Light Transmission"
+                    "text": "How Many Pleated Blind Types Are There?"
                 },
                 {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Plain pleated: a single-layer fabric that filters and softens incoming light. Suited to living rooms and kitchens that should stay bright by day.",
-                        "Blackout pleated: a fabric that blocks light and darkens the room. Preferred for bedrooms and media rooms.",
-                        "Day-and-night pleated: a two-layer fabric that lets you adjust light during the day and keep privacy at night."
+                    "type": "paragraph",
+                    "text": "<p>Three figures multiplied give the paper total: {model_count} × {system_count} × {mounting_method_count}. In practice not all pairings can happen. Ceiling panes will not work without guide wires. Hook fitting means nothing beyond a balcony profile. A sound tally therefore starts at the question asked, not a shelf label. Settle the window outline first, then the surface it hangs on. The room's job follows, and fabric family comes last. Reverse that sequence and a familiar mistake appears. A blind with its colour already picked reaches checkout on a mechanism unfit for slanted panes. The table sets out every axis, its options and the page holding the detail.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Four Axes and What They Separate",
+                    "columns": [
+                        "Axis",
+                        "What It Separates",
+                        "Options",
+                        "Detail"
+                    ],
+                    "rows": [
+                        [
+                            "Fabric and light",
+                            "Light transmission, air layer, texture",
+                            "{model_count} families",
+                            "Pleated Blind Models"
+                        ],
+                        [
+                            "Window shape",
+                            "Outline and angle of the glass",
+                            "{system_count} systems",
+                            "Pleated Blind Systems"
+                        ],
+                        [
+                            "Mounting and operation",
+                            "Fixing surface, way of opening",
+                            "{mounting_method_count} types",
+                            "Pleated Blind Installation"
+                        ],
+                        [
+                            "Place of use",
+                            "Light, humidity and safety needs of the space",
+                            "{usage_area_count} spaces",
+                            "Pleated Blind Use Cases"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Types by Insulation and Structure"
+                    "text": "By Movement: The Standard's Four Classes"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>A honeycomb pleated blind traps a layer of air in front of the window through its cellular fabric. This helps reduce heat loss, so it stands out in winter and in rooms where thermal comfort matters. A plain pleated blind controls light only.</p>"
+                    "text": "<p>In Europe, safety and performance rules for internal blinds sit in the <u>EN 13120 standard</u>. It sorts pleated and honeycomb blinds into four classes by movement. They are free hanging, guided, laterally moving and tensioned. The split tells what the material leans on. A free-hanging blind drops from its headrail and lowers under its own weight. In a tensioned build, taut cords link the upper and lower rails. Released anywhere, it stays put. Guided models keep the textile near the surface on wires or tracks. Upright pleats mark the laterally moving kind, gathering at one edge. Sealed double-glazed units sit outside the standard's scope altogether.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>A duet pleated blind has a top and a bottom section that move independently. You can open the upper part and keep the lower part closed, or the other way round. It is handy if you want daylight without being seen from outside.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "A Type for Glazed Balconies and Special Windows"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>The glazed balcony pleated blind is made with a special mounting system for sloped or fixed glass. For such surfaces, choose this type instead of a standard blind. For conservatories, roof windows and similar sloped glass, the mounting type also needs to be chosen; mounting types are covered in a separate guide.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Control: Manual or Motorised"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Most types are operated by hand with a cord and handle. For hard-to-reach windows or added comfort, consider a motorised mechanism; the remote options are set when you order. This mechanism is chosen independently of the fabric type and changes how the blind is operated, not how it handles light.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "After You Have Chosen a Type"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Every type is made to measure; no ready-made standard sizes are sold. You enter your window measurements when you order. To see the fabric, add a swatch to your cart. In our service areas you can book a free survey visit and choose the type on site with the team; orders to other provinces are shipped by cargo.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Frequently Asked Questions"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Which pleated blind type lets in the most light?",
-                            "answer": "<p>The plain pleated blind with a sheer fabric lets in the most light. It suits living rooms and kitchens that should stay bright during the day.</p>"
-                        },
-                        {
-                            "question": "Which type suits a bedroom?",
-                            "answer": "<p>If you want full darkness, a blackout pleated blind is the right choice. Those who want flexibility during the day can also consider the two-layer day-and-night type.</p>"
-                        },
-                        {
-                            "question": "What is the difference between honeycomb and plain pleated blinds?",
-                            "answer": "<p>The cellular fabric of a honeycomb blind helps reduce heat loss, while a plain pleated blind only controls light. If thermal comfort matters, honeycomb stands out.</p>"
-                        },
-                        {
-                            "question": "What is a duet pleated blind?",
-                            "answer": "<p>A duet pleated blind has a top and a bottom section that move independently. You can keep part of the window open and the other part closed.</p>"
-                        },
-                        {
-                            "question": "Which pleated blind is used on a glazed balcony?",
-                            "answer": "<p>The glazed balcony pleated blind is made with a special mounting system for sloped and fixed glass. On such surfaces you should choose the glazed balcony type.</p>"
-                        }
+                    "type": "table",
+                    "caption": "Movement Class and Its Match on This Site",
+                    "columns": [
+                        "Class",
+                        "What Holds the Fabric",
+                        "Match on This Site"
+                    ],
+                    "rows": [
+                        [
+                            "Free hanging",
+                            "Head mechanism, cord or chain",
+                            "Corded layout; head lift in the mechanism article"
+                        ],
+                        [
+                            "Tensioned",
+                            "Cords stretched between top and bottom profiles",
+                            "Horizontal Pleated Blind System"
+                        ],
+                        [
+                            "Guided",
+                            "Side wires or rails",
+                            "Sloped and Ceiling Pleated Blind Systems"
+                        ],
+                        [
+                            "Laterally moving",
+                            "Top and bottom rail; pleats gather sideways",
+                            "Vertical Pleated Blind System"
+                        ],
+                        [
+                            "Out of scope",
+                            "Cavity inside the insulated glass unit",
+                            "Between-Glass Pleated Blind System"
+                        ]
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Why does the class matter? Identical cloth behaves quite differently across two classes. A tensioned blind can pause mid-pane. A free-hanging one opens only upward, off the sill. On roof glazing, lateral wires hold the material parallel, not the textile itself. At a sliding door, sideways pleats leave the passage clear. When comparing quotes, ask about movement first and colour afterwards. Cord routes, locks and springs are covered in the <a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">pleated blind mechanism article</a>. This guide handles naming alone. It becomes obvious at a glance which piece belongs where.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Catalogue Codes: What Do VS1, VS2 and F1 Mean?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>German manufacturers' catalogues often label a pleated blind with a letter and a number. VS comes from “verspannt”, the German for taut. F marks the “freihängend” layout, where nothing holds the bottom rail. These labels are no formal norm, just a settled trade habit. Still, one letter describes one build across unrelated publications. The table lists only codes confirmed in at least two independent catalogues. Abbreviations met in a single source were deliberately left out. Spot such a code in a foreign quote? Translation takes two checks: which part stays fixed, and <em>which one slides?</em> Those answers hold everything the code says.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Manufacturer Codes and Their Meaning",
+                    "columns": [
+                        "Code",
+                        "Class",
+                        "Build"
+                    ],
+                    "rows": [
+                        [
+                            "VS1",
+                            "Tensioned",
+                            "Top profile fixed, bottom profile moves"
+                        ],
+                        [
+                            "VS2",
+                            "Tensioned",
+                            "Both profiles move; the blind stops at the top, middle or bottom"
+                        ],
+                        [
+                            "VS3",
+                            "Tensioned",
+                            "Two fabrics in one system; day and night layout"
+                        ],
+                        [
+                            "F1",
+                            "Free hanging",
+                            "Top fixed, bottom profile drawn by cord, held by a cord lock"
+                        ],
+                        [
+                            "F3",
+                            "Free hanging",
+                            "Middle profile; top and bottom sections open separately"
+                        ],
+                        [
+                            "FK",
+                            "Free hanging",
+                            "Operated by chain"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "One Name, Different Blinds: Duette, Duo, Honeycomb"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>One word, three products. “Duette” reached the market in 1985 as an American maker's cellular brand. Across Europe the name slowly came to mean any honeycomb build. Some sellers elsewhere say “duo” for two fabrics sharing one rail. In this catalogue, Duette describes <strong>a cellular body joined with a light-filtering sheer</strong>. A blind stacking two separate fabrics is called Day and Night. Confusion mostly arises in price comparisons. Two listings bearing one name may differ underneath. When in doubt, look at the cross-section rather than the listing title.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Glossary of Confused Names",
+                    "columns": [
+                        "Name",
+                        "Meaning on This Site",
+                        "Meaning Met Elsewhere"
+                    ],
+                    "rows": [
+                        [
+                            "Pleated",
+                            "Single layer of permanently creased fabric",
+                            "Pleated curtain heading on drapes"
+                        ],
+                        [
+                            "Honeycomb",
+                            "Air cells between two layers",
+                            "Cellular shade"
+                        ],
+                        [
+                            "Duette",
+                            "Cellular body joined with a sheer",
+                            "Brand name for honeycomb; general word for cellular"
+                        ],
+                        [
+                            "Day and Night",
+                            "Two separate fabrics in one system, moving independently",
+                            "Duo blind; VS3 in catalogue codes"
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>What does a cross-section reveal? Viewed edge-on, any blind gives away its structure at once. A single-layer pleat draws one zigzag. Honeycomb traces two lines forming hexagonal cells. That gap holds an extra air layer against the glass. Day and Night shows two zigzags on one rail, stacked. A complimentary sample lets you study the profile in hand. Family differences, prices and colour counts are gathered on the <a href=\"/en/pleated-blind-models/\">pleated blind models</a> page. A direct head-to-head sits in the <a href=\"/en/pleated-blind-vs-duette-blind/\">pleated blind versus Duette comparison</a>. The naming debate then shrinks to a visible difference.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Do the Axes Limit Each Other?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Some choices close the door on the next. Pick a fixing method before knowing the glass shape, and the order returns at survey stage. The rules below come straight off the system and installation pages. Every line marks a real mismatch; none is a matter of taste. Settle one choice and the list shows another narrowing. These limits may look strict at first. Most, however, are physical needs keeping a blind running true for years. Reading the lines before measuring stops the wrong product shipping. Doubts are best raised during the survey itself, while the fitter is on site.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Hook mounting fits glass balcony profiles only.</strong> On a window sash, choose screwed, adhesive, bracket or portray fixing.</li><li>On sloped and ceiling glass the fabric sags under its own weight. Such glass needs a guided system with side wires.</li><li>In the between-glass system the mounting axis stays empty. The blind is part of the glass unit, fitted during production.</li><li>The magnetic type works without drilling but needs a glazing bead or a steel surface.</li><li>For motorised operation, the cable route and socket are planned before ordering.</li><li>On triangular, round and oval glass the blind follows a template of the outline. No standard rectangle is used.</li></ul>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "The Order of Axes When Choosing"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Where should the choice begin? Visitors starting at a shade usually meet the mismatch last. A staged sequence removes that risk. One step narrows the next one's options. Following it, a visitor reaches the swatch card facing suitable families alone. The stages match letters in the atlas. Letter A means brightness, though it is settled last. The atlas sorts; the sequence makes you decide. Measuring, sample requests and price calculation start once the stages finish. In service regions the complimentary visit follows the same path.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Name the glass shape: rectangular, sloped, ceiling, triangular or arched. Axis B picks the system.</li><li>Check the fixing surface: frame, wall, balcony profile or steel bead. Axis C gives the mounting.</li><li>Define the room's job: sleep, work, humidity or vehicle. Axis D sharpens the need.</li><li>Choose the fabric family; the amount of daylight is decided now. Axis A comes last.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "What types of pleated blind are there?",
+                    "answer": "Types are counted on four axes. Fabric and light offer {model_count} families, window shape {system_count} systems. Mounting and operation list {mounting_method_count} types, place of use {usage_area_count} spaces. Every blind carries one choice per axis; its full name is the sum of those choices."
+                },
+                {
+                    "question": "What is the difference between tensioned and free-hanging pleated blinds?",
+                    "answer": "In a tensioned blind, taut cords run between the top and bottom profiles. It stays wherever it is released, even mid-window. A free-hanging blind drops from its headrail. Lifted by cord or chain, it opens from the bottom only."
+                },
+                {
+                    "question": "How does EN 13120 classify pleated blinds?",
+                    "answer": "The European standard for internal blinds splits pleated and honeycomb blinds into four classes: free hanging, guided, laterally moving and tensioned. Blinds working inside a sealed double-glazed unit fall outside its scope."
+                },
+                {
+                    "question": "What do VS1 and VS2 mean?",
+                    "answer": "They are tensioned-system codes used in German manufacturers' catalogues. In VS1 the top profile is fixed and the bottom one moves. In VS2 both profiles move, so the blind can stop at the top, middle or bottom. These codes are not a formal standard."
+                },
+                {
+                    "question": "Is a Duette blind the same as a honeycomb blind?",
+                    "answer": "Not in this catalogue. A honeycomb blind holds air cells between two layers. The Duette blind sold here joins that cellular body with a light-filtering sheer. Elsewhere, Duette may simply mean honeycomb, so the cross-section is worth checking."
+                },
+                {
+                    "question": "Where does the name Duette come from?",
+                    "answer": "Duette was launched in 1985 as an American manufacturer's cellular blind brand. Across Europe the name gradually became a general word for honeycomb build. Products sold under it can therefore differ from seller to seller."
+                },
+                {
+                    "question": "What is the difference between Day and Night and Duette pleated blinds?",
+                    "answer": "A Day and Night blind carries two separate fabrics on one rail; one filters light, the other darkens. Both move independently. A Duette blind is a single build: cellular body and sheer work together."
+                },
+                {
+                    "question": "Which windows suit a hook-mounted pleated blind?",
+                    "answer": "Hook mounting fits glass balcony profiles only. On a window sash, screwed, adhesive, bracket or portray fixing is used. Where drilling is ruled out, a magnetic type suits a glazing bead or steel surface."
+                },
+                {
+                    "question": "Which pleated blind type suits a roof window?",
+                    "answer": "On sloped and ceiling glass the fabric sags under its own weight. These panes need a guided system. Its side wires keep the fabric parallel to the glass. The sloped system suits angled glass, the ceiling system overhead horizontal glass."
+                },
+                {
+                    "question": "Where should I start when choosing a pleated blind type?",
+                    "answer": "Start with the glass shape, then the fixing surface. Third, define what the room needs. The fabric family comes last, because earlier choices narrow the suitable families. This order removes the risk of ordering an unfit system."
                 }
             ]
         },
         "de": {
             "title": "Plissee-Arten",
             "slug": "plissee-arten",
-            "summary": "Unterschiede zwischen Standard-, Verdunkelungs-, Tag-und-Nacht-, Wabenplissee, Duette und Plissee für Glasbalkone.",
-            "meta_title": "Plissee-Arten und ihre Unterschiede im Überblick",
-            "meta_description": "Standard-, Verdunkelungs-, Tag-und-Nacht-, Waben-, Duette- und Glasbalkon-Plissee im Vergleich: Licht, Dämmung, Bedienung. Finden Sie die passende Art.",
+            "summary": "Plissee-Arten auf vier Achsen: Stoff, Fensterform, Montage und Einsatzort. Die Bewegungsklassen der Norm, Katalogcodes und verwechselte Namen.",
+            "meta_title": "Plissee-Arten {year}: Stoff, Fensterform, Montage und Raum",
+            "meta_description": "Plissee-Arten auf vier Achsen: {model_count} Stofffamilien, {system_count} Fensterformen, {mounting_method_count} Montagearten, {usage_area_count} Einsatzbereiche. Bewegungsklassen, VS-Codes und ein Glossar.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Wodurch unterscheiden sich Plissee-Arten?"
+                    "type": "paragraph",
+                    "text": "<p>Wie viele Plissee-Arten gibt es? Eine einzige Liste führt meist in die Irre. Manche Händler zählen Verdunkelung, Glasbalkon und Motor in einem Atemzug auf. Dabei beantworten diese drei Begriffe verschiedene Fragen. Dieser Ratgeber legt jede Frage auf ihre eigene Achse: Licht, Glasform, Befestigung, Raum. Der Atlas oben zeichnet die Aufteilung direkt aus veröffentlichten Datensätzen. Sobald neue Systemseiten online gehen, wächst ihr Zweig von selbst. Jedes Fenster trägt pro Achse genau ein Merkmal. Sogar ein Schlafzimmer unterm Dach hat einen vierteiligen Namen: abdunkelndes Gewebe, <em>schräge Scheibe, verschraubte Halterung.</em> Wer den fehlenden Teil erkennt, legt das Fundament einer stimmigen Bestellung.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Der wichtigste Unterschied zwischen den Plissee-Arten liegt im Aufbau des Stoffs und darin, wie stark er das Licht steuert. Hinzu kommen die Zahl der Segmente, die Bewegung des Plissees und der Fenstertyp, für den es gedacht ist. Alle Arten arbeiten nach demselben Prinzip des gefalteten Stoffs, der sich an einer Schiene sammelt, und alle werden nach den Maßen Ihres Fensters gefertigt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Für die Wahl genügen drei Fragen: Wie viel Licht möchten Sie in diesem Raum? Wie viel Privatsphäre brauchen Sie? Ist Wärmedämmung für Sie wichtig? Die folgenden Abschnitte zeigen, wie jede Art darauf antwortet.</p>"
+                    "text": "<ul><li>Stoff und Licht: bestimmt Tageslichtmenge, Luftschicht und Struktur.</li><li>Fensterform: wählt das System für rechteckiges, dreieckiges, gewölbtes, schräges oder waagerechtes Glas.</li><li>Montage und Bedienung: sagt, wie das Plissee am Rahmen, an der Wand oder am Profil hält.</li><li>Einsatzort: beschreibt die Erwartung eines Raumes, vom Wohnhaus bis zum Fahrzeug.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Arten nach Lichtdurchlässigkeit"
+                    "text": "Wie viele Plissee-Arten gibt es?"
                 },
                 {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Standard-Plissee: einlagiger Stoff, der das einfallende Licht filtert und mildert. Geeignet für Wohnzimmer und Küchen, die tagsüber hell bleiben sollen.",
-                        "Verdunkelungsplissee: lichtundurchlässiger Stoff, der den Raum abdunkelt. Beliebt für Schlafzimmer und Heimkino.",
-                        "Tag-und-Nacht-Plissee: zweilagiger Stoff, mit dem Sie tagsüber das Licht regulieren und nachts Privatsphäre wahren."
+                    "type": "paragraph",
+                    "text": "<p>Drei Zahlen ergeben multipliziert die theoretische Summe: {model_count} × {system_count} × {mounting_method_count}. Praktisch passt längst nicht jedes Paar zusammen. Deckenglas funktioniert ohne Führungsseile kaum. Hakenbefestigung ergibt außerhalb von Glasbalkonprofilen keinen Sinn. Saubere Zählung beginnt deshalb bei der gestellten Frage, statt am Produktnamen im Regal. Zuerst klärt man den Umriss des Glases, danach die Haltefläche. Es folgt die Aufgabe des Zimmers, erst zuletzt die Gewebefamilie. Wer diese Reihenfolge umdreht, erlebt einen bekannten Fehler. Ein Behang mit fertig gewählter Farbe landet samt ungeeigneter Mechanik im Warenkorb. Die Tabelle zeigt jede Achse, ihre Optionen samt Detailseite.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Vier Achsen und was sie trennen",
+                    "columns": [
+                        "Achse",
+                        "Was sie trennt",
+                        "Optionen",
+                        "Details"
+                    ],
+                    "rows": [
+                        [
+                            "Stoff und Licht",
+                            "Lichtdurchlässigkeit, Luftschicht, Struktur",
+                            "{model_count} Familien",
+                            "Plissee-Modelle"
+                        ],
+                        [
+                            "Fensterform",
+                            "Umriss und Neigung des Glases",
+                            "{system_count} Systeme",
+                            "Plissee-Systeme"
+                        ],
+                        [
+                            "Montage und Bedienung",
+                            "Befestigungsfläche, Öffnungsweise",
+                            "{mounting_method_count} Arten",
+                            "Plissee-Montage"
+                        ],
+                        [
+                            "Einsatzort",
+                            "Licht-, Feuchte- und Sicherheitsbedarf des Raumes",
+                            "{usage_area_count} Bereiche",
+                            "Einsatzbereiche für Plissees"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Arten nach Dämmung und Aufbau"
+                    "text": "Nach Bewegung: die vier Klassen der Norm"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Ein Wabenplissee hält durch seinen zellenartigen Stoff eine Luftschicht vor dem Fenster. Das trägt dazu bei, Wärmeverluste zu verringern, und macht es im Winter und in Räumen mit hohem Komfortanspruch interessant. Ein Standard-Plissee steuert dagegen nur das Licht.</p>"
+                    "text": "<p>In Europa regelt die <u>Norm EN 13120</u> Sicherheit und Leistung innenliegender Sonnenschutzanlagen. Sie teilt plissierte Behänge und Wabenbehänge nach ihrer Bewegung in vier Klassen. Die Liste ist kurz: freihängend, geführt, seitlich verfahrbar, verspannt. Die Einteilung beschreibt, worauf das Gewebe sich stützt. Freihängende Modelle fallen von der Kopfschiene herab und senken sich durch Eigengewicht. Bei verspannter Bauweise verbinden straffe Schnüre obere und untere Profilschiene. Losgelassen bleibt der Stoff genau dort stehen. Geführte Typen halten das Textil über Drähte oder Laufschienen nah an der Fläche. Aufrechte Falten kennzeichnen die seitlich verfahrbare Variante. Anlagen im versiegelten Isolierglas liegen außerhalb des Geltungsbereichs.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Beim Duette-Plissee lassen sich der obere und der untere Teil unabhängig voneinander bewegen. Sie können oben öffnen und unten geschlossen halten oder umgekehrt. Das ist praktisch, wenn Sie Tageslicht wünschen, aber nicht von außen einsehbar sein möchten.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Die Art für Glasbalkone und Sonderfenster"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Das Plissee für Glasbalkone wird mit einem besonderen Montagesystem für geneigte oder feststehende Verglasungen gefertigt. Für solche Flächen wählen Sie diese Art statt eines Standardmodells. Auch bei Wintergärten, Dachfenstern und ähnlichen geneigten Gläsern ist der Montagetyp gesondert festzulegen; die Montagearten werden in einem eigenen Ratgeber erklärt.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Bedienung: von Hand oder motorisiert"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Die meisten Arten werden von Hand mit Schnur und Griff bedient. Bei schwer erreichbaren Fenstern oder für mehr Komfort kommt ein motorisierter Antrieb infrage; die Steuerungsoptionen legen Sie bei der Bestellung fest. Diese Wahl ist unabhängig von der Stoffart und ändert die Bedienung, nicht den Umgang mit dem Licht.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Nach der Wahl der Art"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Jede Art wird nach Maß gefertigt; Standardgrößen von der Stange gibt es nicht. Die Fenstermaße geben Sie bei der Bestellung ein. Um den Stoff zu sehen, legen Sie ein Muster in den Warenkorb. In unseren Servicegebieten können Sie einen kostenlosen Beratungstermin vereinbaren und die Art vor Ort mit dem Team wählen; in andere Provinzen versenden wir per Paketdienst.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Häufige Fragen"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Welche Plissee-Art lässt am meisten Licht durch?",
-                            "answer": "<p>Das Standard-Plissee mit transparentem Stoff lässt am meisten Licht durch. Es passt zu Wohnzimmern und Küchen, die tagsüber hell bleiben sollen.</p>"
-                        },
-                        {
-                            "question": "Welche Art eignet sich für das Schlafzimmer?",
-                            "answer": "<p>Wenn Sie völlige Dunkelheit wünschen, ist ein Verdunkelungsplissee die richtige Wahl. Wer tagsüber flexibel bleiben möchte, kann auch das zweilagige Tag-und-Nacht-Plissee in Betracht ziehen.</p>"
-                        },
-                        {
-                            "question": "Worin unterscheiden sich Wabenplissee und Standard-Plissee?",
-                            "answer": "<p>Der zellenartige Stoff des Wabenplissees trägt dazu bei, Wärmeverluste zu verringern, während ein Standard-Plissee nur das Licht steuert. Ist Wärmekomfort wichtig, spricht vieles für das Wabenplissee.</p>"
-                        },
-                        {
-                            "question": "Was ist ein Duette-Plissee?",
-                            "answer": "<p>Beim Duette-Plissee lassen sich der obere und der untere Teil unabhängig voneinander bewegen. So bleibt ein Teil des Fensters offen und der andere geschlossen.</p>"
-                        },
-                        {
-                            "question": "Welches Plissee eignet sich für einen Glasbalkon?",
-                            "answer": "<p>Das Glasbalkon-Plissee wird mit einem besonderen Montagesystem für geneigte und feststehende Verglasungen gefertigt. Für solche Flächen sollten Sie diese Art wählen.</p>"
-                        }
+                    "type": "table",
+                    "caption": "Bewegungsklasse und Entsprechung auf dieser Website",
+                    "columns": [
+                        "Klasse",
+                        "Was den Stoff hält",
+                        "Entsprechung hier"
+                    ],
+                    "rows": [
+                        [
+                            "Freihängend",
+                            "Kopfmechanik, Schnur oder Kette",
+                            "Schnurzug; im Mechanik-Artikel als Kopfzug beschrieben"
+                        ],
+                        [
+                            "Verspannt",
+                            "Zwischen Ober- und Unterprofil gespannte Schnüre",
+                            "Horizontales Plissee-System"
+                        ],
+                        [
+                            "Geführt",
+                            "Seitliche Drähte oder Schienen",
+                            "Schrägplissee- und Deckenplissee-System"
+                        ],
+                        [
+                            "Seitlich verfahrbar",
+                            "Ober- und Unterschiene; Falten sammeln sich seitlich",
+                            "Vertikales Plissee-System"
+                        ],
+                        [
+                            "Außerhalb der Norm",
+                            "Zwischenraum der Isolierglaseinheit",
+                            "Zwischenverglasungsplissee-System"
+                        ]
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Warum zählt die Klasse? Derselbe Stoff verhält sich in zwei Klassen völlig anders. Ein gespanntes Plissee hält mitten im Fenster an. Ein frei hängendes öffnet nur von unten. Am Dachfenster sorgen Spanndrähte für die Parallelität zur Scheibe, nicht das Textil selbst. Vor einer Schiebetür lassen seitlich wandernde Falten den Durchgang frei. Beim Angebotsvergleich fragt man deshalb zuerst nach der Klasse, danach nach dem Farbton. Schnurführung, Bremse und Federn behandelt der <a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">Artikel zur Plissee-Mechanik</a>. Dieser Ratgeber übernimmt allein die Benennung. So erkennt man sofort, welches Bauteil wohin gehört.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Katalogcodes: Was bedeuten VS1, VS2 und F1?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Deutsche Herstellerkataloge benennen ein Plissee häufig mit Buchstabe plus Ziffer. VS steht für „verspannt“, F für „freihängend“. Solche Kürzel bilden keine amtliche Norm, eher eine gewachsene Gewohnheit der Branche. Trotzdem beschreibt derselbe Buchstabe in voneinander unabhängigen Katalogen denselben Aufbau. Die Tabelle nennt nur Codes, die mindestens zwei getrennte Quellen bestätigen. Abkürzungen aus bloß einem Verzeichnis blieben bewusst draußen. Steht so ein Code im Angebot, genügt schnelles Übersetzen: Welches Profil ist fest, <em>welches beweglich?</em> Mehr verrät die Kennung kaum.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Herstellercodes und ihre Bedeutung",
+                    "columns": [
+                        "Code",
+                        "Klasse",
+                        "Aufbau"
+                    ],
+                    "rows": [
+                        [
+                            "VS1",
+                            "Verspannt",
+                            "Oberprofil fest, Unterprofil beweglich"
+                        ],
+                        [
+                            "VS2",
+                            "Verspannt",
+                            "Beide Profile beweglich; Behang oben, mittig oder unten positionierbar"
+                        ],
+                        [
+                            "VS3",
+                            "Verspannt",
+                            "Zwei Stoffe in einer Anlage; Tag-und-Nacht-Aufbau"
+                        ],
+                        [
+                            "F1",
+                            "Freihängend",
+                            "Oben fest, Unterprofil per Schnur, Schnurbremse hält"
+                        ],
+                        [
+                            "F3",
+                            "Freihängend",
+                            "Mittelprofil; oberer und unterer Teil öffnen getrennt"
+                        ],
+                        [
+                            "FK",
+                            "Freihängend",
+                            "Bedienung per Kette"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Gleicher Name, anderes Plissee: Duo, Duette, Wabe"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Wort, drei Produkte. „Duette“ kam 1985 als Wabenmarke eines amerikanischen Herstellers auf den Markt. In Europa wurde der Name bald zum Sammelbegriff für Wabenplissees. Andernorts heißt ein Behang mit zwei Stoffen auf derselben Schiene gelegentlich ebenfalls Duo. In diesem Katalog meint Duo-Plissee <strong>einen zellenförmigen Körper verbunden mit lichtdurchlässigem Voile</strong>. Doppelt übereinanderliegende Bahnen kennzeichnen dagegen das Tag-und-Nacht-Plissee. Verwirrung entsteht vor allem beim Preisvergleich. Gleichnamige Angebote können im Aufbau abweichen. Im Zweifel entscheidet der Querschnitt, nicht die Artikelüberschrift.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Glossar verwechselter Namen",
+                    "columns": [
+                        "Name",
+                        "Bedeutung hier",
+                        "Bedeutung anderswo"
+                    ],
+                    "rows": [
+                        [
+                            "Plissee",
+                            "Einlagiger, dauerhaft gefalteter Stoff",
+                            "Plisseerock, gefaltetes Kleidungsstück"
+                        ],
+                        [
+                            "Wabenplissee",
+                            "Luftkammern zwischen zwei Lagen",
+                            "Duette, Honeycomb, Zellenplissee"
+                        ],
+                        [
+                            "Duo-Plissee",
+                            "Wabenkörper verbunden mit Voile",
+                            "Zwei Stoffe auf einer Schiene"
+                        ],
+                        [
+                            "Tag-und-Nacht-Plissee",
+                            "Zwei getrennte Stoffe, unabhängig beweglich",
+                            "Duo-Plissee; in Katalogcodes VS3"
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Was zeigt ein Querschnitt? Von der Seite betrachtet, verrät jedes Plissee sofort seine Bauart. Einlagiges Material zeichnet bloß ein Zickzack. Die Wabe formt aus doppelter Linie sechseckige Kammern; dieser Hohlraum hält zusätzlich Luft vor dem Glas. Beim Tag-und-Nacht-Modell laufen getrennte Zickzacks übereinander auf gemeinsamer Schiene. Ein kostenloses Muster macht diesen Aufbau greifbar. Wer Proben vergleicht, hält sie am besten gegen das Fensterlicht. Familienunterschiede, Preise samt Farbanzahl versammelt die Seite <a href=\"/de/plissee-modelle/\">Plissee-Modelle</a>. Den direkten Vergleich bietet <a href=\"/de/plissee-vs-duette-plissee/\">Plissee gegen Duette-Plissee</a>. Damit schrumpft der Namensstreit auf sichtbare Abweichung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie begrenzen sich die Achsen gegenseitig?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Manche Entscheidung verschließt die nächste Tür. Wählt man die Befestigung losgelöst von der Glasform, kommt der Auftrag spätestens zum Aufmaß zurück. Die Regeln unten stammen aus den Grenzen der System- und Montageseiten. Jede Zeile benennt echte Unverträglichkeit; Geschmack spielt keine Rolle. Ist das Erste gewählt, zeigt die Liste, wie das Zweite schrumpft. Auf den ersten Blick wirken diese Grenzen streng. Meist steckt jedoch physikalische Notwendigkeit dahinter, die den Behang jahrelang gerade laufen lässt. Ein Blick darauf vor dem Messen verhindert den Versand des falschen Produkts. Zweifel klärt man am besten direkt mit dem Monteur vor Ort.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Hakenmontage passt ausschließlich auf Glasbalkonprofile.</strong> Am Fensterflügel kommen Schraub-, Klebe-, Winkel- oder Klemmträgermontage infrage.</li><li>An Schräg- und Deckenglas hängt der Stoff durch Eigengewicht durch. Solche Scheiben brauchen ein geführtes System mit Seitendrähten.</li><li>Beim Zwischenverglasungssystem bleibt die Montageachse leer. Der Behang gehört zur Glaseinheit und wird bei der Fertigung eingesetzt.</li><li>Die magnetische Variante kommt ohne Bohren aus, braucht aber Glasleiste oder Stahlfläche.</li><li>Für motorischen Betrieb werden Kabelweg und Steckdose vor der Bestellung geplant.</li><li>Dreieckige, runde und ovale Scheiben erhalten einen Zuschnitt nach Schablone. Ein Standardrechteck kommt nicht zum Einsatz.</li></ul>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Reihenfolge der Achsen bei der Wahl"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wo sollte die Auswahl beginnen? Wer mit dem Farbton startet, stößt meist zuletzt auf die Unverträglichkeit. Eine gestufte Abfolge beseitigt dieses Risiko. Jeder Schritt verengt die Optionen des folgenden. So erreicht man die Musterkarte nur noch mit passenden Familien. Die Stufen entsprechen den Buchstaben im Atlas. A steht zwar für Helligkeit, kommt bei der Entscheidung aber zuletzt. Der Atlas ordnet, die Abfolge führt zum Ergebnis. Aufmaß, Musterbestellung sowie Preisberechnung folgen erst danach. In den Servicegebieten folgt auch der kostenlose Vor-Ort-Termin diesem Weg.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Glasform bestimmen: rechteckig, schräg, Decke, Dreieck oder Bogen. Achse B wählt das System.</li><li>Untergrund prüfen: Rahmen, Wand, Glasbalkonprofil oder Stahlleiste. Achse C liefert die Montage.</li><li>Aufgabe des Raumes festlegen: Schlaf, Arbeit, Feuchte oder Fahrzeug. Achse D schärft den Bedarf.</li><li>Stofffamilie wählen; jetzt fällt die Entscheidung über das Tageslicht. Achse A kommt zuletzt.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Welche Plissee-Arten gibt es?",
+                    "answer": "Plissee-Arten werden auf vier Achsen gezählt. Stoff und Licht bieten {model_count} Familien, die Fensterform {system_count} Systeme. Montage und Bedienung umfassen {mounting_method_count} Arten, der Einsatzort {usage_area_count} Bereiche. Jedes Plissee trägt pro Achse eine Wahl; sein voller Name ergibt sich aus diesen Entscheidungen."
+                },
+                {
+                    "question": "Was ist der Unterschied zwischen verspanntem und freihängendem Plissee?",
+                    "answer": "Beim verspannten Plissee laufen straffe Schnüre zwischen Ober- und Unterprofil. Es bleibt überall stehen, wo man es loslässt, auch mitten im Fenster. Ein freihängendes Plissee hängt an der Kopfschiene. Es wird per Schnur oder Kette gezogen und öffnet nur von unten."
+                },
+                {
+                    "question": "Wie teilt die EN 13120 Plissees ein?",
+                    "answer": "Die europäische Norm für innenliegenden Sonnenschutz teilt Plissee- und Wabenanlagen in vier Klassen: freihängend, geführt, seitlich verfahrbar und verspannt. Behänge im versiegelten Isolierglas liegen außerhalb ihres Geltungsbereichs."
+                },
+                {
+                    "question": "Was bedeuten VS1 und VS2?",
+                    "answer": "Es sind Codes für verspannte Anlagen aus deutschen Herstellerkatalogen. Bei VS1 ist das Oberprofil fest, das Unterprofil beweglich. Bei VS2 bewegen sich beide Profile; der Behang steht oben, mittig oder unten. Eine amtliche Norm sind diese Codes nicht."
+                },
+                {
+                    "question": "Ist ein Duo-Plissee dasselbe wie ein Wabenplissee?",
+                    "answer": "In diesem Katalog nicht. Ein Wabenplissee hat Luftkammern zwischen zwei Lagen. Das hier angebotene Duo-Plissee verbindet diesen Wabenkörper mit lichtdurchlässigem Voile. Andere Händler nennen auch Behänge mit zwei Stoffen Duo; ein Blick auf den Querschnitt klärt es."
+                },
+                {
+                    "question": "Woher kommt der Name Duette?",
+                    "answer": "Duette kam 1985 als Wabenmarke eines amerikanischen Herstellers auf den Markt. In Europa wurde der Name bald zum Sammelbegriff für Wabenplissees. Was unter diesem Namen verkauft wird, kann daher je nach Händler abweichen."
+                },
+                {
+                    "question": "Was unterscheidet Tag-und-Nacht-Plissee und Duo-Plissee?",
+                    "answer": "Das Tag-und-Nacht-Plissee trägt zwei getrennte Stoffe auf einer Schiene; einer filtert, der andere verdunkelt. Beide bewegen sich unabhängig. Das Duo-Plissee ist ein einziger Aufbau: Wabenkörper und Voile arbeiten zusammen."
+                },
+                {
+                    "question": "Für welche Fenster eignet sich ein Plissee mit Hakenmontage?",
+                    "answer": "Hakenmontage passt ausschließlich auf Glasbalkonprofile. Am Fensterflügel wird geschraubt, geklebt, mit Winkeln oder mit Klemmträgern montiert. Soll nicht gebohrt werden, eignet sich die magnetische Variante auf Glasleiste oder Stahlfläche."
+                },
+                {
+                    "question": "Welche Plissee-Art passt ins Dachfenster?",
+                    "answer": "An Schräg- und Deckenglas hängt der Stoff durch sein Eigengewicht durch. Diese Scheiben brauchen ein geführtes System. Seitendrähte halten den Stoff parallel zum Glas. Das Schrägsystem passt zu geneigtem Glas, das Deckensystem zu waagerechten Scheiben über Kopf."
+                },
+                {
+                    "question": "Womit beginnt man bei der Wahl der Plissee-Art?",
+                    "answer": "Zuerst mit der Glasform, dann mit dem Untergrund. Danach wird die Aufgabe des Raumes festgelegt. Die Stofffamilie kommt zuletzt, weil frühere Entscheidungen die passenden Familien eingrenzen. So landet kein ungeeignetes System im Auftrag."
                 }
             ]
         },
         "fr": {
             "title": "Types de stores plissés",
             "slug": "types-de-stores-plisses",
-            "summary": "Différences entre stores plissés classiques, occultants, jour-nuit, nid d'abeille, duo et pour balcon vitré, et pièces adaptées.",
-            "meta_title": "Types de stores plissés et leurs différences",
-            "meta_description": "Plissé classique, occultant, jour-nuit, nid d'abeille, duo et balcon vitré : lumière, isolation et usage. Choisissez le type qui vous convient.",
+            "summary": "Types de stores plissés sur quatre axes : tissu, fenêtre, pose et lieu d'usage. Classes de mouvement, codes de catalogue et noms confondus.",
+            "meta_title": "Types de stores plissés {year} : tissu, vitre, pose, pièce",
+            "meta_description": "Types de stores plissés sur quatre axes : {model_count} familles de tissu, {system_count} formes de vitre, {mounting_method_count} poses, {usage_area_count} espaces. Classes de la norme, codes VS, glossaire.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Comment distinguer les types de stores plissés"
+                    "type": "paragraph",
+                    "text": "<p>Combien de types de stores plissés existe-t-il ? Une liste unique induit presque toujours en erreur. Certains vendeurs alignent occultant, balcon vitré et motorisation sur une seule ligne. Or ces trois mots répondent à des questions différentes. Ce guide range chaque interrogation sur son propre axe : lumière, forme de vitre, fixation, pièce. L'atlas ci-dessus trace ce découpage à partir des fiches publiées. Dès qu'une page système paraît, sa branche s'allonge toute seule. Toute fenêtre porte un choix par axe. Pour une chambre sous les toits, cela donne : toile occultante, <em>vitre inclinée, fixation vissée</em>, sommeil. Repérer l'élément manquant, c'est le premier pas d'une commande solide.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>La principale différence entre les types de stores plissés tient à la structure du tissu et à la façon dont il contrôle la lumière. Le nombre de parties, le mouvement du store et le type de fenêtre concerné les distinguent aussi. Tous fonctionnent selon le même principe d'un tissu plié qui se rassemble sur un rail, et tous sont fabriqués aux dimensions de votre fenêtre.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Trois questions suffisent pour choisir : quelle lumière voulez-vous dans la pièce ? De quelle intimité avez-vous besoin ? L'isolation thermique compte-t-elle pour vous ? Les rubriques suivantes montrent comment chaque type y répond.</p>"
+                    "text": "<ul><li>Tissu et lumière : fixe la quantité de jour, la lame d'air et la texture.</li><li>Forme de fenêtre : choisit le système pour un vitrage rectangulaire, triangulaire, cintré, incliné ou de plafond.</li><li>Pose et commande : indique comment le store tient au cadre, au mur ou au profilé.</li><li>Lieu d'usage : décrit l'attente d'un espace, du logement au véhicule.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Types selon le passage de la lumière"
+                    "text": "Combien de types de stores plissés existe-t-il ?"
                 },
                 {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Plissé classique : un tissu à une couche qui filtre et adoucit la lumière. Adapté aux salons et cuisines qui doivent rester lumineux le jour.",
-                        "Plissé occultant : un tissu qui ne laisse pas passer la lumière et assombrit la pièce. Apprécié pour les chambres et les salles de cinéma.",
-                        "Plissé jour-nuit : un tissu à deux couches qui permet de régler la lumière le jour et de préserver l'intimité la nuit."
+                    "type": "paragraph",
+                    "text": "<p>Trois nombres multipliés donnent le total théorique : {model_count} × {system_count} × {mounting_method_count}. En pratique, toutes les paires ne se rencontrent pas. Un toit vitré refuse tout montage dépourvu de fils de guidage. La pose à crochets n'a de sens que sur un profilé de balcon. Un décompte sérieux part donc de la question posée, non du nom affiché en rayon. On précise d'abord le contour du verre, puis le support. Viennent ensuite l'usage de la pièce, enfin la famille de tissu. Inverser cet ordre produit une erreur bien connue. Une teinte déjà retenue arrive au panier avec un mécanisme inadapté au rampant. Le tableau présente chaque axe, ses options et la page détaillée.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Quatre axes et ce qu'ils séparent",
+                    "columns": [
+                        "Axe",
+                        "Ce qu'il sépare",
+                        "Options",
+                        "Détail"
+                    ],
+                    "rows": [
+                        [
+                            "Tissu et lumière",
+                            "Transmission lumineuse, lame d'air, texture",
+                            "{model_count} familles",
+                            "Modèles de stores plissés"
+                        ],
+                        [
+                            "Forme de fenêtre",
+                            "Contour et angle du vitrage",
+                            "{system_count} systèmes",
+                            "Systèmes de stores plissés"
+                        ],
+                        [
+                            "Pose et commande",
+                            "Support de fixation, mode d'ouverture",
+                            "{mounting_method_count} types",
+                            "Montage de stores plissés"
+                        ],
+                        [
+                            "Lieu d'usage",
+                            "Besoins de lumière, d'humidité, de sécurité",
+                            "{usage_area_count} espaces",
+                            "Domaines d'utilisation des plissés"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Types selon l'isolation et la structure"
+                    "text": "Selon le mouvement : les quatre classes de la norme"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le store plissé nid d'abeille retient une couche d'air devant la fenêtre grâce à son tissu alvéolé. Cela contribue à limiter les pertes de chaleur ; il se distingue donc en hiver et dans les pièces où le confort thermique compte. Un plissé classique ne contrôle que la lumière.</p>"
+                    "text": "<p>En Europe, la <u>norme EN 13120</u> encadre la sécurité et la performance des protections solaires intérieures. Elle répartit plissés et alvéolaires en quatre classes selon leur mouvement. La liste est brève : libre, guidé, à déplacement latéral, tendu. Cette répartition décrit l'appui de la toile. Un modèle libre descend du rail supérieur sous son propre poids. En version tendue, des cordons serrés relient les barres haute et basse. Lâché n'importe où, l'écran reste immobile. Les versions guidées maintiennent l'étoffe près de la surface grâce à des fils ou des rails. Des plis verticaux signalent la variante latérale. Un habillage logé dans un double vitrage scellé sort du champ de la norme.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Le plissé duo possède une partie haute et une partie basse qui se déplacent indépendamment. Vous pouvez ouvrir le haut et garder le bas fermé, ou l'inverse. C'est pratique pour profiter de la lumière du jour sans être vu de l'extérieur.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Un type pour balcons vitrés et fenêtres particulières"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Le store plissé pour balcon vitré est fabriqué avec un système de fixation spécial pour vitrages inclinés ou fixes. Pour ces surfaces, choisissez ce type plutôt qu'un modèle standard. Pour les vérandas, fenêtres de toit et vitrages inclinés similaires, il faut aussi choisir le type de pose ; les types de pose sont présentés dans un guide à part.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Commande : manuelle ou motorisée"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>La plupart des types se manœuvrent à la main, avec cordon et poignée. Pour une fenêtre difficile d'accès ou plus de confort, pensez à la motorisation ; les options de télécommande se précisent à la commande. Ce choix est indépendant du type de tissu : il change la manœuvre du store, pas son comportement face à la lumière.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Une fois le type choisi"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Chaque type est fabriqué sur mesure ; il n'existe pas de dimensions standard toutes faites. Vous saisissez les dimensions de votre fenêtre lors de la commande. Pour voir le tissu, ajoutez un échantillon au panier. Dans nos zones de service, vous pouvez prendre rendez-vous pour une visite de repérage gratuite et choisir le type sur place avec l'équipe ; les autres provinces sont livrées par transporteur.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Questions fréquentes"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Quel type de store plissé laisse passer le plus de lumière ?",
-                            "answer": "<p>Le plissé classique en tissu léger laisse passer le plus de lumière. Il convient aux salons et cuisines qui doivent rester lumineux pendant la journée.</p>"
-                        },
-                        {
-                            "question": "Quel type choisir pour une chambre ?",
-                            "answer": "<p>Pour une obscurité totale, le plissé occultant est le bon choix. Ceux qui veulent de la souplesse en journée peuvent aussi envisager le plissé jour-nuit à deux couches.</p>"
-                        },
-                        {
-                            "question": "Quelle différence entre le nid d'abeille et le plissé classique ?",
-                            "answer": "<p>Le tissu alvéolé du nid d'abeille contribue à limiter les pertes de chaleur, alors que le plissé classique ne contrôle que la lumière. Si le confort thermique compte, le nid d'abeille se démarque.</p>"
-                        },
-                        {
-                            "question": "Qu'est-ce qu'un store plissé duo ?",
-                            "answer": "<p>Le plissé duo a une partie haute et une partie basse qui bougent indépendamment. Vous pouvez laisser une partie de la fenêtre ouverte et l'autre fermée.</p>"
-                        },
-                        {
-                            "question": "Quel plissé poser sur un balcon vitré ?",
-                            "answer": "<p>Le plissé pour balcon vitré est fabriqué avec un système de fixation spécial pour vitrages inclinés et fixes. Sur ce type de surface, il faut choisir ce modèle.</p>"
-                        }
+                    "type": "table",
+                    "caption": "Classe de mouvement et équivalent sur ce site",
+                    "columns": [
+                        "Classe",
+                        "Ce qui tient le tissu",
+                        "Équivalent ici"
+                    ],
+                    "rows": [
+                        [
+                            "Libre",
+                            "Mécanisme de tête, cordon ou chaînette",
+                            "Version à cordon ; levage en tête dans l'article sur le mécanisme"
+                        ],
+                        [
+                            "Tendu",
+                            "Cordons tendus entre profil haut et profil bas",
+                            "Système de store plissé horizontal"
+                        ],
+                        [
+                            "Guidé",
+                            "Fils latéraux ou rails",
+                            "Systèmes incliné et de plafond"
+                        ],
+                        [
+                            "Déplacement latéral",
+                            "Rail haut et rail bas ; plis regroupés sur le côté",
+                            "Système de store plissé vertical"
+                        ],
+                        [
+                            "Hors champ",
+                            "Espace intérieur du double vitrage",
+                            "Système de store plissé entre vitrages"
+                        ]
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pourquoi connaître la classe ? Une toile identique se comporte tout autrement d'une catégorie à l'autre. Tendue, elle s'arrête au milieu de la fenêtre. Libre, elle s'ouvre uniquement par le bas. Sur une fenêtre de toit, ce sont les fils qui gardent le textile parallèle au carreau. Devant une baie coulissante, des plis qui glissent de côté libèrent le passage. Face à plusieurs devis, on interroge d'abord la classe, la couleur ensuite. Cheminement des cordons, freins et ressorts figurent dans l'<a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">article consacré au mécanisme</a>. Ce guide se limite au vocabulaire. Ainsi, chaque pièce trouve sa famille au premier regard.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Codes de catalogue : que signifient VS1, VS2 et F1 ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les catalogues des fabricants allemands désignent souvent un plissé par une lettre suivie d'un chiffre. VS vient de « verspannt », c'est-à-dire tendu. F renvoie à « freihängend » : rien ne retient le profil bas. Ces sigles ne constituent aucune norme officielle ; ils traduisent une habitude ancienne du métier. Pourtant, une lettre identique décrit la même construction chez des éditeurs indépendants. Le tableau retient uniquement les codes confirmés par au moins deux catalogues distincts. Les abréviations relevées dans une source isolée restent volontairement à l'écart. Un tel code apparaît sur un devis étranger ? Deux questions suffisent : quel profil est fixe, <em>lequel bouge ?</em> Le code ne dit rien de plus.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Codes fabricants et leur signification",
+                    "columns": [
+                        "Code",
+                        "Classe",
+                        "Construction"
+                    ],
+                    "rows": [
+                        [
+                            "VS1",
+                            "Tendu",
+                            "Profil haut fixe, profil bas mobile"
+                        ],
+                        [
+                            "VS2",
+                            "Tendu",
+                            "Deux profils mobiles ; le store s'arrête en haut, au milieu ou en bas"
+                        ],
+                        [
+                            "VS3",
+                            "Tendu",
+                            "Deux tissus dans un seul système ; montage jour et nuit"
+                        ],
+                        [
+                            "F1",
+                            "Libre",
+                            "Haut fixe, profil bas tiré au cordon, retenu par un bloqueur"
+                        ],
+                        [
+                            "F3",
+                            "Libre",
+                            "Profil central ; parties haute et basse s'ouvrent séparément"
+                        ],
+                        [
+                            "FK",
+                            "Libre",
+                            "Manœuvre par chaînette"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Même nom, autre store : duo, Duette, nid d'abeille"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un mot, trois produits. « Duette » est apparu en 1985, marque alvéolaire d'un fabricant américain. En Europe, ce nom a fini par couvrir l'ensemble des structures en nid d'abeille. Ailleurs, certains vendeurs appellent « duo » un habillage portant une paire de tissus sur un rail commun. Ici, le plissé duo correspond à <strong>un corps cellulaire associé à un voilage</strong>. Deux étoffes superposées et indépendantes caractérisent en revanche le modèle jour et nuit. La confusion naît surtout lors des comparaisons de prix. Des annonces portant la même appellation peuvent cacher des constructions différentes. En cas de doute, la coupe tranche, pas le titre de l'annonce.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Glossaire des noms confondus",
+                    "columns": [
+                        "Nom",
+                        "Sens sur ce site",
+                        "Sens rencontré ailleurs"
+                    ],
+                    "rows": [
+                        [
+                            "Plissé",
+                            "Tissu simple à plis permanents",
+                            "Rideau plissé, tête de rideau froncée"
+                        ],
+                        [
+                            "Nid d'abeille",
+                            "Alvéoles d'air entre deux couches",
+                            "Store alvéolaire, store cellulaire"
+                        ],
+                        [
+                            "Duo",
+                            "Corps alvéolaire associé à un voilage",
+                            "Duette : nid d'abeille en général ; store à deux tissus"
+                        ],
+                        [
+                            "Jour et nuit",
+                            "Deux tissus distincts, mouvements indépendants",
+                            "Store double ; VS3 dans les codes de catalogue"
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Que montre une coupe ? Vu de côté, n'importe quel écran révèle aussitôt sa structure. Une étoffe simple dessine un zigzag unique. L'alvéole trace des cellules hexagonales ; ce creux retient une couche d'air contre le verre. Le jour et nuit superpose une paire de zigzags sur un rail commun. Un échantillon gratuit rend cette coupe palpable. Tenu face au jour, il révèle aussi sa densité. Écarts entre familles, prix et coloris sont réunis sur la page <a href=\"/fr/modeles-de-stores-plisses/\">modèles de stores plissés</a>. La confrontation directe se trouve sur le <a href=\"/fr/store-plisse-vs-store-plisse-duo/\">comparatif plissé contre duo</a>. Le débat de noms se réduit alors à une différence visible.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment les axes se limitent-ils entre eux ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Certains choix ferment la porte au suivant. Choisir la fixation sans regarder la forme du verre renvoie la commande au relevé. Les règles ci-dessous proviennent des limites indiquées sur les pages système et montage. Toute ligne signale une incompatibilité réelle ; aucune ne relève du goût. Un critère arrêté, la liste montre comment l'autre se resserre. Ces contraintes semblent sévères au départ. La plupart traduisent pourtant une nécessité physique qui garde l'ensemble droit pendant des années. Les parcourir avant de mesurer évite l'expédition d'un produit inadapté. Le moindre doute se règle directement avec le poseur sur place.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Pose à crochets : balcon vitré uniquement.</strong> Sur un ouvrant, on retient vis, adhésif, équerre ou support portray.</li><li>Sur vitrage incliné ou de plafond, le tissu fléchit sous son poids. Ces vitres exigent un système guidé à fils latéraux.</li><li>Dans le système entre vitrages, l'axe de pose reste vide. Le store fait partie du vitrage et s'installe en usine.</li><li>La version magnétique se passe de perçage mais demande une parclose ou une surface en acier.</li><li>Pour une commande motorisée, le passage du câble et la prise se planifient avant l'achat.</li><li>Vitrages triangulaires, ronds et ovales reçoivent une découpe sur gabarit. Aucun rectangle standard n'est utilisé.</li></ul>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "L'ordre des axes au moment du choix"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Par où commencer ? Qui débute par la couleur découvre souvent l'incompatibilité en dernier. Une progression par étapes supprime ce risque. Tout palier restreint les options du suivant. En la suivant, on arrive au nuancier face aux seules gammes adaptées. Les étapes correspondent aux lettres de l'atlas. La lettre A désigne la clarté, pourtant ce choix vient à la fin. L'atlas classe, la progression fait trancher. Mesure, demande d'échantillons et calcul du prix viennent seulement après. En zone desservie, la visite technique gratuite suit le même chemin.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Identifier la forme du vitrage : rectangulaire, incliné, plafond, triangle ou cintre. L'axe B choisit le système.</li><li>Vérifier le support : dormant, mur, profilé de balcon ou parclose en acier. L'axe C donne la pose.</li><li>Définir la fonction de la pièce : sommeil, travail, humidité ou véhicule. L'axe D précise le besoin.</li><li>Choisir la famille de tissu ; la quantité de jour se décide maintenant. L'axe A vient en dernier.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Quels sont les types de stores plissés ?",
+                    "answer": "Les types se comptent sur quatre axes. Tissu et lumière offrent {model_count} familles, la forme de fenêtre {system_count} systèmes. Pose et commande réunissent {mounting_method_count} types, le lieu d'usage {usage_area_count} espaces. Chaque store porte un choix par axe ; son nom complet additionne ces choix."
+                },
+                {
+                    "question": "Quelle différence entre store plissé tendu et store plissé libre ?",
+                    "answer": "Dans un store tendu, des cordons serrés courent entre profil haut et profil bas. Il reste là où on le lâche, même au milieu de la fenêtre. Un store libre pend depuis son rail supérieur. Tiré au cordon ou à la chaînette, il s'ouvre seulement par le bas."
+                },
+                {
+                    "question": "Comment la norme EN 13120 classe-t-elle les stores plissés ?",
+                    "answer": "La norme européenne des stores intérieurs répartit plissés et alvéolaires en quatre classes : libre, guidé, à déplacement latéral et tendu. Les stores placés dans un double vitrage scellé sortent de son champ."
+                },
+                {
+                    "question": "Que signifient VS1 et VS2 ?",
+                    "answer": "Ce sont des codes de systèmes tendus issus des catalogues de fabricants allemands. En VS1, le profil haut est fixe et le profil bas mobile. En VS2, les deux profils bougent ; le store s'arrête en haut, au milieu ou en bas. Ces codes ne forment pas une norme officielle."
+                },
+                {
+                    "question": "Un store plissé duo est-il un store nid d'abeille ?",
+                    "answer": "Pas dans ce catalogue. Le nid d'abeille garde des alvéoles d'air entre deux couches. Le store duo proposé ici associe ce corps alvéolaire à un voilage filtrant. D'autres vendeurs nomment duo un store à deux tissus ; la coupe lève le doute."
+                },
+                {
+                    "question": "D'où vient le nom Duette ?",
+                    "answer": "Duette est apparu en 1985 comme marque alvéolaire d'un fabricant américain. En Europe, le nom a fini par désigner toute structure en nid d'abeille. Les produits vendus sous ce nom varient donc d'un vendeur à l'autre."
+                },
+                {
+                    "question": "Quelle différence entre store plissé jour et nuit et store plissé duo ?",
+                    "answer": "Le jour et nuit porte deux tissus distincts sur un même rail ; l'un filtre, l'autre occulte. Les deux bougent indépendamment. Le duo forme une seule construction : corps alvéolaire et voilage travaillent ensemble."
+                },
+                {
+                    "question": "Sur quelles fenêtres poser un store plissé à crochets ?",
+                    "answer": "La pose à crochets convient uniquement aux profilés de balcon vitré. Sur un ouvrant, on choisit vis, adhésif, équerre ou support portray. Sans perçage possible, la version magnétique se fixe sur une parclose ou une surface en acier."
+                },
+                {
+                    "question": "Quel type de store plissé pour une fenêtre de toit ?",
+                    "answer": "Sur vitrage incliné ou de plafond, le tissu fléchit sous son poids. Ces vitres exigent un système guidé. Des fils latéraux gardent le tissu parallèle au verre. Le système incliné sert aux vitrages en pente, celui de plafond aux verrières horizontales."
+                },
+                {
+                    "question": "Par quoi commencer pour choisir un type de store plissé ?",
+                    "answer": "D'abord la forme du vitrage, puis le support. Vient ensuite la fonction de la pièce. La famille de tissu passe en dernier, car les choix précédents réduisent les familles adaptées. Cet ordre évite de commander un système inadapté."
                 }
             ]
         },
         "nl": {
             "title": "Soorten plisségordijnen",
             "slug": "soorten-plissegordijnen",
-            "summary": "De verschillen tussen standaard, verduisterende, dag-en-nacht, honingraat, duet en plisségordijnen voor glazen balkons.",
-            "meta_title": "Soorten plisségordijnen en hun verschillen",
-            "meta_description": "Standaard, verduisterend, dag-en-nacht, honingraat, duet en glazen balkon: licht, isolatie en gebruik vergeleken. Kies het soort dat bij u past.",
+            "summary": "Soorten plisségordijnen op vier assen: stof, raamvorm, montage en gebruiksplek. Bewegingsklassen uit de norm, cataloguscodes en verwarde namen.",
+            "meta_title": "Soorten plisségordijnen {year}: stof, raam, montage, ruimte",
+            "meta_description": "Soorten plisségordijnen op vier assen: {model_count} stoffamilies, {system_count} raamvormen, {mounting_method_count} montages, {usage_area_count} ruimtes. Bewegingsklassen, VS-codes en een woordenlijst.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Waarin verschillen soorten plisségordijnen?"
+                    "type": "paragraph",
+                    "text": "<p>Hoeveel soorten plisségordijnen bestaan er? Eén enkele lijst zet lezers meestal op het verkeerde been. Sommige verkopers noemen verduistering, glazen balkon en motor in één adem. Toch beantwoorden die drie begrippen uiteenlopende vragen. Deze gids legt elke vraag op een eigen as: licht, glasvorm, bevestiging, ruimte. De atlas hierboven tekent die indeling direct uit gepubliceerde gegevens. Gaat er een nieuwe systeempagina online, dan groeit haar tak vanzelf. Elk raam draagt per as precies één keuze. Een zolderslaapkamer krijgt zo een naam in vier delen: verduisterend doek, <em>schuin glas, geschroefde houder.</em> Wie het ontbrekende deel ziet, legt de basis van een kloppende bestelling.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Het belangrijkste verschil tussen soorten plisségordijnen zit in de opbouw van de stof en in hoe sterk die het licht regelt. Ook het aantal delen, de beweging van het gordijn en het raamtype waarvoor het bedoeld is, maken onderscheid. Alle soorten werken volgens hetzelfde principe van gevouwen stof die zich op een rail verzamelt, en alle worden op maat van uw raam gemaakt.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Drie vragen volstaan om te kiezen: hoeveel licht wilt u in die kamer? Hoeveel privacy hebt u nodig? Is thermische isolatie voor u belangrijk? De volgende onderdelen laten zien hoe elk soort daarop antwoordt.</p>"
+                    "text": "<ul><li>Stof en licht: bepaalt hoeveel daglicht binnenkomt, de luchtlaag en de textuur.</li><li>Raamvorm: kiest het systeem voor rechthoekig, driehoekig, gebogen, schuin of horizontaal plafondglas.</li><li>Montage en bediening: zegt hoe het gordijn aan kozijn, muur of profiel blijft hangen.</li><li>Gebruiksplek: beschrijft wat een ruimte verwacht, van woning tot voertuig.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Soorten naar lichtdoorlatendheid"
+                    "text": "Hoeveel soorten plisségordijnen zijn er?"
                 },
                 {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Standaard plissé: enkellaagse stof die binnenvallend licht filtert en verzacht. Geschikt voor woonkamers en keukens die overdag licht moeten blijven.",
-                        "Verduisterend plissé: stof die geen licht doorlaat en de kamer verduistert. Geliefd voor slaapkamers en thuisbioscopen.",
-                        "Dag-en-nacht plissé: tweelaagse stof waarmee u overdag het licht regelt en 's nachts uw privacy bewaart."
+                    "type": "paragraph",
+                    "text": "<p>Drie getallen vermenigvuldigd geven het theoretische totaal: {model_count} × {system_count} × {mounting_method_count}. In de praktijk past lang niet elk paar samen. Plafondglas werkt alleen met geleidedraden. Haakmontage heeft buiten een balkonprofiel geen zin. Een eerlijke telling begint daarom bij de gestelde vraag, nooit bij een productnaam in het schap. Eerst ligt de omtrek van het glas vast, daarna de ondergrond. Dan volgt de taak van de kamer, pas als laatste de stoffamilie. Wie die volgorde omdraait, maakt een bekende fout. Een exemplaar met al gekozen kleur belandt met een ongeschikt mechaniek in het winkelmandje. De tabel toont iedere as, haar opties en de pagina met details.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Vier assen en wat ze scheiden",
+                    "columns": [
+                        "As",
+                        "Wat ze scheidt",
+                        "Opties",
+                        "Details"
+                    ],
+                    "rows": [
+                        [
+                            "Stof en licht",
+                            "Lichtdoorlatendheid, luchtlaag, textuur",
+                            "{model_count} families",
+                            "Plisségordijn modellen"
+                        ],
+                        [
+                            "Raamvorm",
+                            "Omtrek en hoek van het glas",
+                            "{system_count} systemen",
+                            "Plisségordijnsystemen"
+                        ],
+                        [
+                            "Montage en bediening",
+                            "Bevestigingsvlak, manier van openen",
+                            "{mounting_method_count} soorten",
+                            "Montage van plisségordijnen"
+                        ],
+                        [
+                            "Gebruiksplek",
+                            "Behoefte aan licht, vochtbestendigheid en veiligheid",
+                            "{usage_area_count} ruimtes",
+                            "Toepassingsgebieden voor plisségordijnen"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Soorten naar isolatie en opbouw"
+                    "text": "Naar beweging: de vier klassen van de norm"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Een honingraatplissé houdt dankzij de cellenstructuur van de stof een luchtlaag voor het raam vast. Dat helpt warmteverlies te beperken en maakt het vooral interessant in de winter en in kamers waar thermisch comfort telt. Een standaard plissé regelt alleen het licht.</p>"
+                    "text": "<p>In Europa bundelt de <u>norm EN 13120</u> de eisen voor veiligheid en prestaties van binnenzonwering. Ze verdeelt plissé en honingraat volgens hun beweging in vier klassen. De lijst is kort: vrijhangend, geleid, zijdelings verschuifbaar, gespannen. Die indeling beschrijft waarop het weefsel steunt. Een vrijhangend exemplaar zakt vanaf de bovenrail door eigen gewicht. Bij een strakke bouw verbinden koorden de boven- en benedenrail. Losgelaten blijft het doek gewoon staan. Geleide uitvoeringen houden het textiel via draden of rails dicht bij het vlak. Opstaande vouwen kenmerken de zijdelings schuivende variant. Zonwering binnenin verzegelde dubbele beglazing valt buiten het toepassingsgebied.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Bij een duetplissé bewegen het bovenste en het onderste deel onafhankelijk van elkaar. U kunt boven openen en onder gesloten houden, of andersom. Handig als u daglicht wilt zonder van buitenaf zichtbaar te zijn.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Een soort voor glazen balkons en bijzondere ramen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Het plissé voor glazen balkons wordt gemaakt met een speciaal montagesysteem voor schuine of vaste beglazing. Kies voor zulke vlakken dit soort in plaats van een standaardmodel. Ook voor serres, dakramen en vergelijkbare schuine ruiten moet het montagetype apart worden gekozen; de montagetypen worden in een aparte gids uitgelegd.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Bediening: handmatig of gemotoriseerd"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>De meeste soorten bedient u met de hand, met koord en handgreep. Voor moeilijk bereikbare ramen of extra gemak kunt u een gemotoriseerd mechanisme overwegen; de bedieningsopties legt u bij het bestellen vast. Deze keuze staat los van het stoftype en verandert hoe het gordijn wordt bediend, niet hoe het met licht omgaat.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Nadat u een soort hebt gekozen"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Elk soort wordt op maat gemaakt; standaardmaten van de plank bestaan niet. De maten van uw raam voert u in bij het bestellen. Wilt u de stof zien, leg dan een monster in uw winkelwagen. In onze servicegebieden kunt u een gratis opmetafspraak maken en het soort ter plaatse met het team kiezen; naar andere provincies verzenden wij per pakketdienst.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Veelgestelde vragen"
-                },
-                {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Welk soort plisségordijn laat het meeste licht door?",
-                            "answer": "<p>Het standaard plissé met een transparante stof laat het meeste licht door. Het past bij woonkamers en keukens die overdag licht moeten blijven.</p>"
-                        },
-                        {
-                            "question": "Welk soort past bij een slaapkamer?",
-                            "answer": "<p>Wilt u volledige duisternis, dan is een verduisterend plissé de juiste keuze. Wie overdag flexibel wil blijven, kan ook het tweelaagse dag-en-nacht plissé overwegen.</p>"
-                        },
-                        {
-                            "question": "Wat is het verschil tussen honingraat en standaard plissé?",
-                            "answer": "<p>De cellenstof van een honingraatplissé helpt warmteverlies te beperken, terwijl een standaard plissé alleen het licht regelt. Is thermisch comfort belangrijk, dan valt honingraat op.</p>"
-                        },
-                        {
-                            "question": "Wat is een duetplissé?",
-                            "answer": "<p>Bij een duetplissé bewegen het bovenste en het onderste deel onafhankelijk van elkaar. Zo kunt u een deel van het raam open en het andere deel gesloten houden.</p>"
-                        },
-                        {
-                            "question": "Welk plissé gebruikt u voor een glazen balkon?",
-                            "answer": "<p>Het plissé voor glazen balkons wordt gemaakt met een speciaal montagesysteem voor schuine en vaste beglazing. Voor zulke vlakken kiest u dit soort.</p>"
-                        }
+                    "type": "table",
+                    "caption": "Bewegingsklasse en tegenhanger op deze site",
+                    "columns": [
+                        "Klasse",
+                        "Wat de stof houdt",
+                        "Tegenhanger hier"
+                    ],
+                    "rows": [
+                        [
+                            "Vrijhangend",
+                            "Kopmechaniek, koord of ketting",
+                            "Koordbediening; kopbediening in het artikel over het mechanisme"
+                        ],
+                        [
+                            "Gespannen",
+                            "Koorden strak tussen boven- en onderprofiel",
+                            "Horizontaal plisségordijnsysteem"
+                        ],
+                        [
+                            "Geleid",
+                            "Zijdraden of rails",
+                            "Schuin en plafondplisségordijnsysteem"
+                        ],
+                        [
+                            "Zijdelings verschuifbaar",
+                            "Boven- en onderrail; vouwen schuiven opzij",
+                            "Verticaal plisségordijnsysteem"
+                        ],
+                        [
+                            "Buiten de norm",
+                            "Spouw van de isolatieglaseenheid",
+                            "Plisségordijnsysteem tussen het glas"
+                        ]
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Waarom telt de klasse? Hetzelfde doek gedraagt zich in twee klassen totaal anders. Een gespannen gordijn stopt halverwege het raam. Een vrijhangend model opent uitsluitend van beneden. Bij een dakraam houden spandraden de stof evenwijdig aan de ruit, niet het textiel zelf. Bij een schuifpui laten opzij glijdende vouwen de doorgang vrij. Wie offertes vergelijkt, vraagt dus eerst naar de klasse; de kleur komt later. Koordloop, rem en veren staan in het <a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">artikel over het plissémechanisme</a>. Deze gids beperkt zich tot de benaming. Zo ziet iedereen in één oogopslag welk deel waar thuishoort.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Cataloguscodes: wat betekenen VS1, VS2 en F1?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Duitse fabriekscatalogi noemen een plissé vaak met een letter en een cijfer. VS komt van „verspannt”, gespannen dus. F verwijst naar „freihängend”: niets houdt het benedenprofiel vast. Zulke afkortingen vormen geen officiële norm, eerder een gegroeide gewoonte in de branche. Toch beschrijft dezelfde letter bij onafhankelijke uitgevers dezelfde opbouw. De tabel vermeldt uitsluitend codes die minstens twee aparte catalogi bevestigen. Afkortingen uit één enkele bron bleven bewust buiten beeld. Duikt zo'n code op in een buitenlandse offerte? Een paar vragen volstaat: welk profiel zit vast, <em>welk profiel beweegt?</em> Meer zegt de code niet.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Fabriekscodes en hun betekenis",
+                    "columns": [
+                        "Code",
+                        "Klasse",
+                        "Opbouw"
+                    ],
+                    "rows": [
+                        [
+                            "VS1",
+                            "Gespannen",
+                            "Bovenprofiel vast, onderprofiel beweegbaar"
+                        ],
+                        [
+                            "VS2",
+                            "Gespannen",
+                            "Beide profielen beweegbaar; gordijn boven, midden of onder te plaatsen"
+                        ],
+                        [
+                            "VS3",
+                            "Gespannen",
+                            "Twee stoffen in één systeem; dag-en-nachtopbouw"
+                        ],
+                        [
+                            "F1",
+                            "Vrijhangend",
+                            "Boven vast, onderprofiel aan koord, koordrem houdt"
+                        ],
+                        [
+                            "F3",
+                            "Vrijhangend",
+                            "Middenprofiel; boven- en onderdeel openen apart"
+                        ],
+                        [
+                            "FK",
+                            "Vrijhangend",
+                            "Bediening met ketting"
+                        ]
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Zelfde naam, ander gordijn: duo, Duette, honingraat"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Eén woord, drie producten. „Duette” kwam in 1985 op de markt als cellenmerk van een Amerikaanse fabrikant. In Europa werd de naam gaandeweg een verzamelterm voor elke honingraatbouw. Elders noemen sommige verkopers een gordijn met dubbele stof op één rail eveneens duo. In deze catalogus betekent duo <strong>een cellenlichaam gecombineerd met lichtdoorlatende vitrage</strong>. Losse, gestapelde doeken vormen daarentegen het dag-en-nachtmodel. Verwarring ontstaat vooral bij prijsvergelijking. Advertenties met gelijke naam kunnen in opbouw uiteenlopen. Bij twijfel beslist de doorsnede, nooit de titel van de advertentie.</p>"
+                },
+                {
+                    "type": "table",
+                    "caption": "Woordenlijst van verwarde namen",
+                    "columns": [
+                        "Naam",
+                        "Betekenis hier",
+                        "Betekenis elders"
+                    ],
+                    "rows": [
+                        [
+                            "Plissé",
+                            "Enkellaagse stof met blijvende vouwen",
+                            "Plooigordijn, geplooide gordijnkop"
+                        ],
+                        [
+                            "Honingraat",
+                            "Luchtkamers tussen twee lagen",
+                            "Duette, cellulair gordijn"
+                        ],
+                        [
+                            "Duo",
+                            "Cellenlichaam gecombineerd met vitrage",
+                            "Gordijn met twee stoffen op één rail"
+                        ],
+                        [
+                            "Dag en nacht",
+                            "Twee aparte stoffen, onafhankelijk beweegbaar",
+                            "Duo-gordijn; VS3 in cataloguscodes"
+                        ]
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wat laat een doorsnede zien? Van opzij bekeken verraadt elk gordijn meteen zijn bouw. Enkellaags materiaal tekent één zigzag. De honingraat vormt zeshoekige kamers; die holte houdt extra lucht bij het glas. Bij dag en nacht lopen gescheiden zigzags boven elkaar op een gedeelde rail. Een gratis staal maakt die opbouw tastbaar. In daglicht gehouden, toont het ook de dichtheid. Families, prijzen en kleuraantallen staan samen op de pagina <a href=\"/nl/plissegordijn-modellen/\">plisségordijn modellen</a>. De directe vergelijking leest men in <a href=\"/nl/plissegordijn-vs-duette-plisse/\">plissé tegenover duo</a>. Het naamdebat krimpt dan tot een zichtbaar verschil.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe beperken de assen elkaar?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sommige keuzes sluiten de volgende deur. Wie de bevestiging los van de glasvorm kiest, krijgt de opdracht terug bij het inmeten. De regels hieronder komen uit de grenzen op de systeem- en montagepagina's. Iedere regel benoemt een echte onverenigbaarheid; smaak speelt geen rol. Is één keuze gemaakt, dan toont de lijst hoe de andere krimpt. Op het eerste gezicht lijken die grenzen streng. Meestal gaat het echter om een fysieke noodzaak die het weefsel jarenlang strak laat lopen. Wie ze vóór het meten doorleest, voorkomt verzending van het verkeerde product. Twijfel bespreekt men het best ter plekke met de monteur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Haakmontage past uitsluitend op profielen van glazen balkons.</strong> Op een raamvleugel kies je schroef-, kleef-, beugel- of klemsteunmontage.</li><li>Op schuin glas en plafondglas zakt de stof door onder eigen gewicht. Zulk glas vraagt een geleid systeem met zijdraden.</li><li>Bij het systeem tussen het glas blijft de montage-as leeg. Het gordijn hoort bij de glaseenheid en wordt in de fabriek geplaatst.</li><li>De magnetische uitvoering werkt zonder boren, maar vraagt een glaslat of stalen vlak.</li><li>Bij motorbediening worden kabelroute en stopcontact vóór de bestelling gepland.</li><li>Driehoekig, rond en ovaal glas krijgt een snit op mal. Een standaardrechthoek komt niet aan bod.</li></ul>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Volgorde van de assen bij het kiezen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Waar begint de keuze? Wie bij de tint start, stuit meestal pas aan het eind op de onverenigbaarheid. Een getrapte volgorde neemt dat risico weg. Elke stap vernauwt de opties van de volgende. Zo komt men bij de stalenkaart met uitsluitend passende families. De stappen komen overeen met de letters in de atlas. Letter A staat weliswaar voor helderheid, maar die beslissing valt pas als laatste. De atlas ordent, de volgorde laat kiezen. Inmeten, stalen aanvragen en prijsberekening volgen daarna. In de servicegebieden volgt ook het gratis bezoek aan huis dezelfde weg.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Glasvorm bepalen: rechthoekig, schuin, plafond, driehoek of boog. As B kiest het systeem.</li><li>Ondergrond nagaan: kozijn, muur, balkonprofiel of stalen lat. As C levert de montage.</li><li>Taak van de ruimte vastleggen: slaap, werk, vocht of voertuig. As D scherpt de behoefte aan.</li><li>Stoffamilie kiezen; nu valt het besluit over het daglicht. As A komt als laatste.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Welke soorten plisségordijnen zijn er?",
+                    "answer": "Soorten worden op vier assen geteld. Stof en licht bieden {model_count} families, de raamvorm {system_count} systemen. Montage en bediening omvatten {mounting_method_count} soorten, de gebruiksplek {usage_area_count} ruimtes. Elk gordijn draagt per as één keuze; de volledige naam is de som van die keuzes."
+                },
+                {
+                    "question": "Wat is het verschil tussen een gespannen en een vrijhangend plisségordijn?",
+                    "answer": "Bij een gespannen gordijn lopen strakke koorden tussen boven- en onderprofiel. Het blijft staan waar het wordt losgelaten, ook halverwege het raam. Een vrijhangend gordijn hangt aan de bovenrail. Het wordt met koord of ketting bediend en opent alleen van onderen."
+                },
+                {
+                    "question": "Hoe deelt EN 13120 plisségordijnen in?",
+                    "answer": "De Europese norm voor binnenzonwering verdeelt plissé en honingraat in vier klassen: vrijhangend, geleid, zijdelings verschuifbaar en gespannen. Gordijnen in verzegelde dubbele beglazing vallen buiten het toepassingsgebied."
+                },
+                {
+                    "question": "Wat betekenen VS1 en VS2?",
+                    "answer": "Het zijn codes voor gespannen systemen uit Duitse fabriekscatalogi. Bij VS1 staat het bovenprofiel vast en beweegt het onderprofiel. Bij VS2 bewegen beide profielen; het gordijn stopt boven, in het midden of onder. Een officiële norm zijn deze codes niet."
+                },
+                {
+                    "question": "Is een duo plisségordijn hetzelfde als een honingraatgordijn?",
+                    "answer": "Niet in deze catalogus. Een honingraatgordijn heeft luchtkamers tussen twee lagen. Het duo gordijn uit dit assortiment combineert die cellenbouw met lichtdoorlatende vitrage. Andere verkopers noemen ook een gordijn met twee stoffen duo; de doorsnede brengt uitsluitsel."
+                },
+                {
+                    "question": "Waar komt de naam Duette vandaan?",
+                    "answer": "Duette kwam in 1985 op de markt als honingraatmerk van een Amerikaanse fabrikant. In Europa werd de naam gaandeweg een verzamelterm voor honingraatbouw. Wat onder die naam wordt verkocht, verschilt daarom per verkoper."
+                },
+                {
+                    "question": "Wat is het verschil tussen een dag-en-nacht en een duo plisségordijn?",
+                    "answer": "Het dag-en-nachtgordijn draagt twee aparte stoffen op één rail; de ene filtert, de andere verduistert. Beide bewegen onafhankelijk. Het duo gordijn is één enkele opbouw: cellenlichaam en vitrage werken samen."
+                },
+                {
+                    "question": "Voor welke ramen is een plisségordijn met haken geschikt?",
+                    "answer": "Haakmontage past uitsluitend op profielen van glazen balkons. Op een raamvleugel wordt geschroefd, geplakt, met beugels of met klemsteunen gemonteerd. Mag er niet geboord worden, dan past de magnetische uitvoering op een glaslat of stalen vlak."
+                },
+                {
+                    "question": "Welk plisségordijn past in een dakraam?",
+                    "answer": "Op schuin glas en plafondglas zakt de stof door onder eigen gewicht. Zulk glas vraagt een geleid systeem. Zijdraden houden de stof evenwijdig aan het glas. Het schuine systeem past bij hellend glas, het plafondsysteem bij horizontaal glas boven het hoofd."
+                },
+                {
+                    "question": "Waarmee begint de keuze van een plisségordijn?",
+                    "answer": "Eerst met de glasvorm, daarna met de ondergrond. Vervolgens wordt de taak van de ruimte bepaald. De stoffamilie komt als laatste, omdat eerdere keuzes de passende families beperken. Zo belandt er geen ongeschikt systeem in de bestelling."
                 }
             ]
         }

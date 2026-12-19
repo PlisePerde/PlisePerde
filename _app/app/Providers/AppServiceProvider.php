@@ -89,6 +89,7 @@ use App\Services\Security\ProductionGuard;
 use App\Services\Security\RateLimits;
 use App\Services\Seo\ShareImageResolver;
 use App\Services\Social\InstagramGraphProvider;
+use App\Services\Store\FlagArt;
 use App\Services\Store\MarkupIndentation;
 use App\Settings\MessagingSettings;
 use App\Settings\RegionSettings;
@@ -157,6 +158,8 @@ final class AppServiceProvider extends ServiceProvider
         }
 
         $this->app->singleton(OverriddenTexts::class);
+        // One read of each flag drawing per request, however many times a page prints it (spec 108).
+        $this->app->singleton(FlagArt::class);
         // The shop's replaced storefront texts sit on top of the language files (ADR-0334).
         $this->app->extend('translation.loader', static fn (Loader $files): Loader => new OverridingTranslationLoader($files));
 

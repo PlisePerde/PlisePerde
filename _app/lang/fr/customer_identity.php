@@ -25,7 +25,7 @@ return [
         'consent_whatsapp' => 'Je souhaite recevoir les offres et actualités sur WhatsApp',
     ],
     'register' => [
-        'privacy_notice' => 'Le traitement de vos données personnelles est expliqué ici : <a href=":url" target="_blank" rel="noopener" class="underline">:name</a>.',
+        'privacy_notice' => 'Le traitement de vos données personnelles est expliqué ici : <a href=":url" target="_blank" rel="noopener">:name</a>.',
     ],
     'security' => [
         'other_devices' => 'Se déconnecter des autres appareils',

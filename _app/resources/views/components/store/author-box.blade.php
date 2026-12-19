@@ -7,7 +7,7 @@
         <p class="type-eyebrow">{{ __('corporate.author.written_by') }}</p>
         <p class="type-card-title break-words">
             @if ($href !== null)
-                <x-store.link :href="$href" class="tap inline-flex max-w-full items-center underline">{{ $name }}</x-store.link>
+                <x-store.link :href="$href" class="tap inline-flex max-w-full items-center">{{ $name }}</x-store.link>
             @else
                 {{ $name }}
             @endif

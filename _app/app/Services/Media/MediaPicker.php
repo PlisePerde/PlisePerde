@@ -33,6 +33,33 @@ final class MediaPicker
     }
 
     /**
+     * The videos of the library a video record may choose from (spec 110), found by name or file name.
+     *
+     * @return array<int, string> media id => label with the length
+     */
+    public function searchVideos(string $search): array
+    {
+        $term = '%'.addcslashes($search, '%_\\').'%';
+
+        return Media::query()->pickable()->where('mime_type', 'like', 'video/%')
+            ->where(static fn ($query) => $query->where('name', 'like', $term)->orWhere('file_name', 'like', $term))
+            ->orderByDesc('id')->limit(self::LIMIT)->get()
+            ->mapWithKeys(fn (Media $media): array => [$media->id => $this->describeVideo($media)])->all();
+    }
+
+    public function videoLabel(mixed $value): ?string
+    {
+        $media = is_numeric($value) ? Media::query()->find((int) $value) : null;
+
+        return $media instanceof Media && $media->isVideo() ? $this->describeVideo($media) : null;
+    }
+
+    public function acceptsVideo(int $id): bool
+    {
+        return Media::query()->whereKey($id)->notTrashed()->where('mime_type', 'like', 'video/%')->exists();
+    }
+
+    /**
      * @return array<int, string> media id => label
      */
     public function search(string $search): array
@@ -58,6 +85,13 @@ final class MediaPicker
     public function accepts(int $id): bool
     {
         return Media::query()->whereKey($id)->notTrashed()->where('mime_type', 'like', 'image/%')->exists();
+    }
+
+    private function describeVideo(Media $media): string
+    {
+        $seconds = $media->videoSeconds();
+
+        return $this->describe($media).($seconds === null ? '' : ' · '.intdiv($seconds, 60).':'.str_pad((string) ($seconds % 60), 2, '0', STR_PAD_LEFT));
     }
 
     private function describe(Media $media): string

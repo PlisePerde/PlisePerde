@@ -46,10 +46,10 @@
                 @if ($outside)
                     <x-store.alert variant="danger">{{ __('store.appointment.outside', ['provinces' => $areaNames]) }}
                         @if ($guideUrl !== null)
-                            <x-store.link class="tap inline-flex min-h-11 items-center underline" :href="$guideUrl" data-measure-guide>{{ __('service_visits.measure_guide') }}</x-store.link>
+                            <x-store.link class="tap inline-flex min-h-11 items-center" :href="$guideUrl" data-measure-guide>{{ __('service_visits.measure_guide') }}</x-store.link>
                         @endif
                         @if ($whatsappUrl !== null)
-                            <x-store.link class="tap inline-flex min-h-11 items-center underline" :href="$whatsappUrl">{{ __('store.appointment.whatsapp') }}</x-store.link>
+                            <x-store.link class="tap inline-flex min-h-11 items-center" :href="$whatsappUrl">{{ __('store.appointment.whatsapp') }}</x-store.link>
                         @endif
                     </x-store.alert>
                 @endif

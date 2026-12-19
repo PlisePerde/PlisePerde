@@ -142,7 +142,7 @@
                 <span class="type-eyebrow" data-dealer-price>{{ __('store.cart.dealer_price') }}</span>
             @endif
             @if ($notifyUrl !== null)
-                <x-store.link :href="$notifyUrl" class="tap type-label flex min-w-0 items-center break-words underline">{{ __('store.stock_alert.card_link') }}</x-store.link>
+                <x-store.link :href="$notifyUrl" class="tap type-label flex min-w-0 items-center break-words">{{ __('store.stock_alert.card_link') }}</x-store.link>
             @endif
         </div>
         {{ $slot }}

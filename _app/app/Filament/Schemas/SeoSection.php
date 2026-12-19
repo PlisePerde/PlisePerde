@@ -7,6 +7,7 @@ namespace App\Filament\Schemas;
 use App\Filament\Support\RecordMemo;
 use App\Models\Product;
 use App\Rules\JsonLdFragment;
+use App\Rules\TurkishHeading;
 use App\Services\Localization\Locales;
 use App\Services\Media\MediaPicker;
 use App\Services\Routing\ContentUrl;
@@ -21,6 +22,8 @@ use App\Services\Seo\SeoContentText;
 use App\Services\Seo\SeoMetadataStore;
 use App\Services\Seo\SeoMetaResolver;
 use App\Services\Seo\SerpTitleWidth;
+use App\Services\Seo\TitleSeparator;
+use App\Settings\GeneralSettings;
 use App\ValueObjects\SeoTarget;
 use Filament\Forms\Components\Checkbox;
 use Filament\Forms\Components\Repeater;
@@ -124,6 +127,14 @@ final class SeoSection
 
         return [
             self::hydrated(TextInput::make($path('meta_title'))->label(__('seo_panel.meta_title'))->helperText(__('seo_panel.meta_title_hint'))->maxLength(255)->live(debounce: 800)
+                // A Turkish title starts every word with a capital (TRK-07, ADR-0849).
+                ->rule(new TurkishHeading($locale))
+                // The brand at the end of a title follows the pipe, as every generated title does (ADR-0848).
+                ->rule(static fn (): \Closure => static function (string $attribute, mixed $value, \Closure $fail) use ($locale): void {
+                    if (TitleSeparator::brandAfterOther((string) $value, app(GeneralSettings::class)->brand_name, $locale)) {
+                        $fail((string) __('seo_panel.title_separator', ['brand' => app(GeneralSettings::class)->brand_name]));
+                    }
+                })
                 ->hint(static fn (Get $get): string => app(SeoFieldAdvice::class)->titleHint((string) $get('seo.'.$locale.'.meta_title'), $locale))
                 ->hintColor(static fn (Get $get): string => app(SerpTitleWidth::class)->fits((string) $get('seo.'.$locale.'.meta_title')) ? 'success' : 'warning')
                 ->belowContent(static fn (Get $get, ?Model $record): ?string => match (true) {

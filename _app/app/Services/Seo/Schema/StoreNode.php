@@ -19,7 +19,7 @@ final readonly class StoreNode
 {
     private const array DAYS = ['mon' => 'Monday', 'tue' => 'Tuesday', 'wed' => 'Wednesday', 'thu' => 'Thursday', 'fri' => 'Friday', 'sat' => 'Saturday', 'sun' => 'Sunday'];
 
-    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo, private StoreReviewService $storeReviews) {}
+    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo, private StoreReviewService $storeReviews, private BrandNames $names) {}
 
     /**
      * @param  string|null  $image  the full address of a photo of the shop's work (the home page's share picture)
@@ -32,12 +32,14 @@ final readonly class StoreNode
             '@type' => $this->seo->local_business_type !== '' ? $this->seo->local_business_type : config()->string('seo.local_business_type'),
             '@id' => $this->context->storeId(),
             'name' => $this->general->brand_name,
+            'alternateName' => $this->names->alternates(),
             'url' => $url,
             'image' => $image,
             'telephone' => $contact->phone_e164,
             'email' => $contact->email,
             'address' => ['@type' => 'PostalAddress', 'streetAddress' => trim($contact->address_street.' '.$contact->address_neighbourhood), 'postalCode' => $contact->address_postal_code, 'addressLocality' => $contact->address_district, 'addressRegion' => $contact->address_city, 'addressCountry' => $contact->address_country],
             'hasMap' => $contact->maps_url,
+            'sameAs' => $this->names->businessProfile(),
             'parentOrganization' => ['@id' => $this->context->organizationId()],
             'geo' => is_numeric($contact->latitude) && is_numeric($contact->longitude) ? ['@type' => 'GeoCoordinates', 'latitude' => (float) $contact->latitude, 'longitude' => (float) $contact->longitude] : null,
             'openingHoursSpecification' => $this->weekly(),

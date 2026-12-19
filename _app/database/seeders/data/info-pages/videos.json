@@ -1,0 +1,666 @@
+{
+    "kind": "info",
+    "key": "videos",
+    "locales": {
+        "tr": {
+            "title": "Plise Perde Video",
+            "slug": "plise-perde-video",
+            "summary": "Plise perde videoları tek sayfada: ebat alma, montaj, doku ve günlük kullanım çekimleri. Öne çıkan film oynatıcıda açılır, diğerleri kapaktan seçilir. Yazıya dökülmüş metinler filmin altında açılır.",
+            "meta_title": "Plise Perde Video: Ölçü, Montaj, Kullanım Çekimleri",
+            "meta_description": "Plise perde video sayfasında ölçü alma, montaj, kumaş ve kullanım çekimleri bir arada. Filmi izleyin, yazılı rehberle karşılaştırın, ölçünüzden emin olun.",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Perdeyi almadan önce en çok neyi görmek istersiniz? Çoğu alıcı, kumaşın ışığı süzüşüne ve rayın camda duruşuna bakar. Fotoğraf bunu yarım gösterir. Hareketli görüntü ise <strong>katların toplanışını</strong>, ipin gerginliğini ve tek elle yapılan işi anlatır. Burada kısa çekimler tek yerde toplanır: ebat almadan asmaya, doku seçiminden günlük kullanıma kadar. Üstteki oynatıcı öne çıkan filmi açar. Alttaki kapaklar sırayla diğerlerine geçirir. Yazıya dökülmüş metni olan filmlerde ayrıca açılır bir döküm bölümü bulunur. Böylece sesi kapalı izleyen biri de aynı bilgiye ulaşır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Videolar Hangi Konuları Gösterir?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beş başlık akışın omurgasıdır. Her biri, satın almadan önce en sık takılınan noktayı filme alır. Klipler kısadır; amaç bir işin tek adımını anlatmaktır. Dizilim, sihirbazdaki alanların sırasını izler. İzlediğiniz an ile doldurduğunuz kutu böylece yan yana düşer. Ürüne özgü sınırlar ve notlar, ürün sayfasında kalır. Klip genel yöntemi yansıtır, kural koymaz. Bir klip size uymuyorsa camın fotoğrafını göndererek ekipten görüş isteyebilirsiniz. Böylece tereddüt, sipariş öncesinde çözülür. Her klibin altında kısa bir açıklama yer alır; hangi pencere tipinin gösterildiği orada yazılıdır.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Ebat alma: cam kanadının eni ve boyu, okumanın hangi noktadan yapıldığı.",
+                        "Takma: vidalı, yapıştırmalı ve braketli yöntemlerin sırası; kancalı tip yalnız cam balkonda kullanılır.",
+                        "Doku ve renk: ışık geçirgenliği, yüzey görünümü, kartelada gördüğünüz tonun camda nasıl durduğu.",
+                        "Günlük kullanım: açma, kapama ve ip gerginliğini eşitleme.",
+                        "Bakım: toz alma ve leke karşısında yapılacak ilk hareket."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ölçü Filmi İzlerken Nelere Bakılır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Rakam, siparişin geri dönüşü olmayan tek verisidir. Perde ölçüye özel kesildiğinden, girilen en ve boy sonucu doğrudan belirler. Sihirbazda hazır bir varsayılan değer bulunmaz; her sayıyı camın karşısında durarak siz yazarsınız. İzleyeceğiniz klipte iki ayrım öne çıkar. <em>Cam içi</em> kurulumda perde çerçevenin iç boşluğuna oturur. <em>Cam dışı</em> kurulumda duvara ya da çerçevenin üstüne takılır. Aşağıdaki tablo, izlerken kendinize yöneltmeniz gereken dört soruyu iki yöntem için yan yana koyar. Anlatımı karşılaştırırken satır satır ilerlemeniz yeterlidir. Her satır tek bir kararı temsil eder.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Soru",
+                        "Cam içi",
+                        "Cam dışı"
+                    ],
+                    "rows": [
+                        [
+                            "Perde nereye oturur?",
+                            "Çerçevenin iç boşluğuna",
+                            "Duvara ya da çerçevenin üstüne"
+                        ],
+                        [
+                            "Görünüm nasıldır?",
+                            "Daha derli toplu",
+                            "Pencereyi daha geniş kapatır"
+                        ],
+                        [
+                            "Işık sızması",
+                            "Kenarlarda kalabilir",
+                            "Azalır"
+                        ],
+                        [
+                            "Okuma nereden yapılır?",
+                            "İç boşluğun eninden ve boyundan",
+                            "Kapatılacak alanın dışından"
+                        ]
+                    ],
+                    "caption": "Cam içi ve cam dışı kurulumun karşılaştırması"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Okuma noktaları üründen ürüne değişebilir. Görüntüyle ürün notu çelişirse not geçer. Ürün kartındaki sınırlar, her modelin üretim koşuluna göre yazılmıştır. Emin olunmayan bir değerle sipariş verilmez. WhatsApp yazışması ya da iletişim formu ile önceden sormak mümkündür. Eğimli, üçgen, trapez ve yuvarlak camlar standart kalıba girmez. Bu camlarda <u>özel ölçü</u> gerekir; tereddüt varsa önce yazışın. Mesafeli satışta bu nitelikteki mallar cayma hakkının dışında kalır. Karar tek seferde verildiği için son bir kontrol, sonradan düzeltmeye yeğdir; bunu unutmayın.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Takma Çekimlerini İzleme Sırası"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Takma filminin işe yaraması için önce zemini tanımak gerekir. Temiz, kuru ve sağlam bir yüzey üç yöntemde de ortak şarttır. Vida delik açar, bağı kalıcıdır. Yapıştırma iz bırakmadan çıkar; yine de yağdan arınmış bir yüzey ister. Braket rayı duvara, tavana ya da hareketsiz cama taşır. Önce baştan sona izleyin. Ardından aynı sırayı elinizde aletlerle yineleyin. Kanatsız camda askı uygulanamaz. Delik açılmasını istemeyen kiracılar için yapıştırmalı seçenek öne çıkar. Pencere kolunun ve menteşelerin perdeye engel olmadığını da baştan denetleyin.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Ambalajı açın; bantları sökerken ipleri kesmeyin.",
+                        "Parçaları sipariş kaydındaki ölçülerle karşılaştırın.",
+                        "Yüzeyi silin ve tamamen kurumasını bekleyin.",
+                        "Bağlantı noktalarını işaretleyip düz durduklarını görün.",
+                        "Perdeyi birkaç kez açıp kapatın; katlar eşit toplanmalıdır."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hizmet bölgelerinde ekip hem ölçümü hem de montajı üstlenir. Bu bölgeler site içinde ayrı bir sayfada sıralanır. Diğer illerde paket kargoyla ulaşır, uygulama filmdeki sıraya göre ilerler. Eğimli, tavan ve motorlu uygulamalarda uzman desteği, tek başına denemekten daha güvenlidir. Montaj bittiğinde perdenin bıraktığınız yerde kalıp kalmadığına bakın. Yamuk duruyorsa iki taraftaki ip gerginliğini eşitleyin. Alt kenar boydan boya aynı hizada kalmalıdır; bir köşe düşükse ayar yeniden yapılır. Bu <strong>küçük denetim</strong>, sonradan gelecek bir <strong>servis talebini</strong> önler.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Görüntüyü Yazılı Kaynaklarla Birlikte Kullanmak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Hareket hızlı öğretir, yazı ise ayrıntıyı saklar. İkisini birleştirmek en sağlam yoldur. Rakam filmini bitirince <a href=\"/olcu-rehberi/\">Plise Perde Ölçü Alma Rehberi</a> içindeki noktaları denetleyin. Takmadan önce <a href=\"/montaj-rehberi/\">Plise Perde Montaj Rehberi</a> yazısını açın. Renk kararında <a href=\"/ucretsiz-kumas-numuneleri/\">Ücretsiz Kumaş Numunesi ve Kartela</a> bölümü, ekrandaki tonla gerçek malzeme arasındaki farkı gösterir. Posta ile gelen küçük örnek, pencere ışığında incelenir; karar kolaylaşır. Ürünle birlikte gelen talimat, buradaki yazıların ve filmlerin önünde gelir. Çelişki görürseniz talimata uyun. Bu ayrım <strong>güvenli kurulumun</strong> temelidir.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Plise perde videosu yazılı rehberin yerini tutar mı?",
+                    "answer": "Hayır. Film genel yöntemi gösterir, ayrıntı yazılı rehberde durur. Ürünle gelen talimat ve ürün sayfasındaki not ikisinin de önündedir. Çelişki olursa talimat geçer."
+                },
+                {
+                    "question": "Ölçüyü videodan izleyerek kendim alabilir miyim?",
+                    "answer": "Evet. Sihirbazda hazır ölçü yoktur; değerleri siz girersiniz. Emin olmadığınız bir sayıyı WhatsApp ya da iletişim sayfası ile önceden sorabilirsiniz. Hizmet bölgelerinde ölçümü ekip de alır."
+                },
+                {
+                    "question": "Videolar neden kapağa basınca açılıyor?",
+                    "answer": "Sağlayıcının oynatıcısı sayfayla birlikte yüklenmez; kapağa basınca kurulur. Sayfa böylece hızlı açılır. Siz basmadan hiçbir video sağlayıcısıyla bağlantı kurulmaz."
+                },
+                {
+                    "question": "Montaj videosu her pencere için geçerli mi?",
+                    "answer": "Genel sırayı gösterir. Cam balkon, PVC ve ahşap doğrama farklı zemin ister. Kancalı tip yalnız cam balkonda kullanılır. Eğimli ve motorlu uygulamalarda uzman desteği alın."
+                },
+                {
+                    "question": "Videodaki renk gerçek kumaşla aynı mı?",
+                    "answer": "Ekrandaki ton cihaza göre değişir. Kesin karar için ücretsiz kumaş numunesi ve kartela isteyin, pencere ışığında inceleyin."
+                }
+            ]
+        },
+        "en": {
+            "title": "Pleated Blind Videos",
+            "slug": "pleated-blind-videos",
+            "summary": "Pleated blind videos on one page: dimension, mounting, texture and everyday-use clips. The featured film opens in the player; the others are picked from their covers. A written transcript unfolds under the film.",
+            "meta_title": "Pleated Blind Videos: Measuring, Mounting, Everyday Use",
+            "meta_description": "Pleated blind videos on measuring, mounting, fabric and everyday use in one place. Watch the film, compare it with the written guide, be sure of your sizes.",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>What do you most want to see before buying a blind? Most buyers look at how the fabric filters light and how the rail sits on the glass. A photo shows half of that. Moving pictures show <strong>how the pleats stack</strong>, how taut the cord runs and what one hand can do. This page gathers short clips in one place, from taking dimensions to mounting, from picking a texture to everyday use. The player on top opens the featured film. The covers below switch to the others in turn. Films with a written transcript also carry a folding transcript panel, so someone watching on mute gets the same information.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Do the Pleated Blind Videos Show?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Five topics form the backbone. Each one films the spot where buyers most often stall before ordering. Clips stay short; the aim is to show a single step of a job. The sequence follows the order of the fields in the order wizard, so what you watch sits beside the box you fill in. Product-specific limits and notes stay on the product page. A clip shows the general method and sets no rules. If a clip does not fit your window, send a photo of the glass and ask the team for a view. Doubt is settled before the order. A short description under every clip says which window type is shown.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Dimensions: the width and height of the glass sash, and the point from which each reading is taken.",
+                        "Mounting: the sequence for screw, adhesive and bracket methods; the hook type is used only on glass balconies.",
+                        "Texture and colour: light transmission, surface look, and how the tone on the swatch book sits against the glass.",
+                        "Everyday use: opening, closing and levelling the cord tension.",
+                        "Care: dusting, and the first move when a stain appears."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What to Look for in a Measuring Film"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The numbers are the one part of an order that cannot be undone. Because the blind is cut to measure, the width and height you enter decide the result directly. The wizard holds no default value; you type each figure while standing at the glass. Two distinctions stand out in the clip. With <em>inside-recess</em> fitting, the blind sits in the inner opening of the frame. With <em>outside-recess</em> fitting, it is fixed to the wall or above the frame. The table below puts four questions to ask while watching side by side for both methods. Going row by row is enough when you compare the narration with your own window. Each row stands for one decision.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Question",
+                        "Inside the recess",
+                        "Outside the recess"
+                    ],
+                    "rows": [
+                        [
+                            "Where does the blind sit?",
+                            "In the inner opening of the frame",
+                            "On the wall or above the frame"
+                        ],
+                        [
+                            "How does it look?",
+                            "Neater and more compact",
+                            "Covers the window more widely"
+                        ],
+                        [
+                            "Light leakage",
+                            "May remain at the edges",
+                            "Reduced"
+                        ],
+                        [
+                            "Where is the reading taken?",
+                            "From the width and height of the inner opening",
+                            "From outside the area to be covered"
+                        ]
+                    ],
+                    "caption": "Inside-recess and outside-recess fitting compared"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Reading points can change from product to product. If a clip and the product note disagree, the note applies. The limits on a product card are written for the production terms of each model. An order is not placed with a value you doubt. You can ask beforehand by WhatsApp or through the contact form. Sloped, triangular, trapezoid and round glass does not fit the standard template. Such glass needs a <u>special measurement</u>; write first if you are unsure. Under distance-selling rules, goods of this kind fall outside the right of withdrawal. The decision is made once, so a final check beats a later correction; do not forget it.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "The Order for Watching Mounting Clips"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A mounting film only helps if you first know the surface. A clean, dry and sound base is a condition for all three methods. A screw makes a hole, and the bond is permanent. Adhesive leaves no trace when removed; even so, it wants a surface free of grease. A bracket carries the rail to a wall, a ceiling or a fixed pane. Watch once from start to finish. Then repeat the same order with your tools in hand. Glass without a sash cannot take a hanger. For tenants who want no holes, the adhesive option stands out. Also check beforehand that the window handle and hinges do not obstruct the blind.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Open the packaging; do not cut the cords while removing the tapes.",
+                        "Compare the parts with the dimensions on the order record.",
+                        "Wipe the surface and wait until it is completely dry.",
+                        "Mark the fixing points and check that they sit level.",
+                        "Open and close the blind a few times; the pleats should stack evenly."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In service areas the team takes the measurement and does the mounting. These areas are listed on a separate page of the site. In other provinces the parcel arrives by cargo, and the work follows the order shown in the film. For sloped, ceiling and motorised installations, expert help is safer than trying alone. When the job is done, check that the blind stays where you leave it. If it hangs crooked, even out the cord tension on both sides. The bottom edge should stay level along its whole length; this <strong>small check</strong> prevents a later <strong>service request</strong>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Using Film Together With Written Sources"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Motion teaches fast, while text keeps the detail. Combining the two is the soundest way. After the measuring film, check the points in the <a href=\"/en/measuring-guide/\">Measuring Guide for Pleated Blinds</a>. Before you mount, open the <a href=\"/en/installation-guide/\">Installation Guide for Pleated Blinds</a>. For the colour decision, the <a href=\"/en/free-fabric-samples/\">Free Fabric Sample and Swatch Book</a> section shows the gap between the tone on screen and the real material. The small sample that arrives by post is judged in window light; the decision gets easier. The instruction supplied with the product comes before the texts and films here. If you see a conflict, follow the instruction. This rule is the base of a <strong>safe installation</strong>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Does a pleated blind video replace the written guide?",
+                    "answer": "No. The film shows the general method; the detail stays in the written guide. The instruction supplied with the product and the product note come before both. If they conflict, the instruction applies."
+                },
+                {
+                    "question": "Can I take the measurements myself by watching the video?",
+                    "answer": "Yes. The wizard holds no default measurement; you enter the values. Ask by WhatsApp or the contact page about any number you doubt. In service areas the team can also take the measurement."
+                },
+                {
+                    "question": "Why do the videos open only after I press the cover?",
+                    "answer": "The provider’s player is not loaded with the page; it is built when you press the cover. The page opens faster that way. No connection to a video provider is made before you press."
+                },
+                {
+                    "question": "Does the mounting video apply to every window?",
+                    "answer": "It shows the general order. Glass balconies, PVC and wooden frames ask for different bases. The hook type is used only on glass balconies. For sloped and motorised installations, get expert help."
+                },
+                {
+                    "question": "Is the colour in the video the same as the real fabric?",
+                    "answer": "The tone on screen varies with the device. For a firm decision, request the free fabric sample and swatch book and judge them in window light."
+                }
+            ]
+        },
+        "de": {
+            "title": "Plissee-Videos",
+            "slug": "plissee-videos",
+            "summary": "Plissee-Videos auf einer Seite: Clips zu Maßnehmen, Montage, Stoff und Alltag. Der hervorgehobene Film öffnet im Player, die übrigen wählen Sie über ihre Cover. Ein Transkript klappt unter dem Film auf.",
+            "meta_title": "Plissee-Videos: Messen, Montage, Alltag im Film",
+            "meta_description": "Plissee-Videos zu Messen, Montage, Stoff und Alltag an einem Ort. Film ansehen, mit der schriftlichen Anleitung vergleichen und beim Maß sicher sein.",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Was möchten Sie vor dem Kauf eines Plissees am liebsten sehen? Die meisten Käufer achten darauf, wie der Stoff das Licht filtert und wie die Schiene am Glas sitzt. Ein Foto zeigt davon nur die Hälfte. Bewegte Bilder zeigen, <strong>wie sich die Falten stapeln</strong>, wie straff die Schnur läuft und was eine Hand ausrichtet. Hier sind kurze Clips an einem Ort versammelt: vom Maßnehmen bis zur Montage, von der Stoffwahl bis zum Alltag. Der Player oben öffnet den hervorgehobenen Film. Die Cover darunter schalten nacheinander auf die übrigen um. Filme mit Transkript haben zusätzlich einen aufklappbaren Textbereich, sodass auch stumm Zuschauende dieselbe Information erhalten.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welche Themen zeigen die Plissee-Videos?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Fünf Themen bilden das Rückgrat. Jedes filmt die Stelle, an der Käufer vor der Bestellung am häufigsten stocken. Die Clips bleiben kurz; gezeigt wird jeweils nur ein Arbeitsschritt. Die Reihenfolge folgt den Feldern im Bestell-Assistenten, sodass der Film neben dem Eingabefeld steht. Produktspezifische Grenzen und Hinweise bleiben auf der Produktseite. Ein Clip zeigt die allgemeine Methode und setzt keine Regeln. Passt ein Clip nicht zu Ihrem Fenster, schicken Sie ein Foto des Glases und bitten das Team um eine Einschätzung. So klärt sich Zweifel vor der Bestellung. Unter jedem Clip steht eine kurze Beschreibung, die den gezeigten Fenstertyp nennt.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Maßnehmen: Breite und Höhe des Glasflügels und der Punkt, an dem abgelesen wird.",
+                        "Montage: die Abfolge bei Schrauben, Kleben und Winkelhalterung; der Haken-Typ wird nur an Glasbalkonen eingesetzt.",
+                        "Stoff und Farbe: Lichtdurchlass, Oberflächenbild und die Wirkung des Musterbuch-Tons am Glas.",
+                        "Alltag: Öffnen, Schließen und Ausgleichen der Schnurspannung.",
+                        "Pflege: Abstauben und der erste Handgriff bei einem Fleck."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Worauf Sie im Messfilm achten sollten"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Zahlen sind der einzige Teil einer Bestellung, den man nicht zurücknehmen kann. Da das Plissee nach Maß geschnitten wird, bestimmen Breite und Höhe das Ergebnis unmittelbar. Der Assistent enthält keinen Vorgabewert; jede Zahl tippen Sie vor dem Glas stehend ein. Im Clip fallen zwei Unterscheidungen auf. Bei der <em>Montage in der Glasleiste</em> sitzt das Plissee in der inneren Öffnung des Rahmens. Bei der <em>Montage vor der Glasleiste</em> wird es an der Wand oder über dem Rahmen befestigt. Die Tabelle stellt vier Fragen für beide Methoden nebeneinander. Zeile für Zeile vergleichen reicht völlig aus. Jede Zeile steht für eine Entscheidung.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Frage",
+                        "In der Glasleiste",
+                        "Vor der Glasleiste"
+                    ],
+                    "rows": [
+                        [
+                            "Wo sitzt das Plissee?",
+                            "In der inneren Rahmenöffnung",
+                            "An der Wand oder über dem Rahmen"
+                        ],
+                        [
+                            "Wie wirkt es?",
+                            "Aufgeräumter",
+                            "Deckt das Fenster großzügiger ab"
+                        ],
+                        [
+                            "Lichtspalt",
+                            "Kann an den Rändern bleiben",
+                            "Geringer"
+                        ],
+                        [
+                            "Wo wird gemessen?",
+                            "An Breite und Höhe der inneren Öffnung",
+                            "Außerhalb der abzudeckenden Fläche"
+                        ]
+                    ],
+                    "caption": "Montage in der Glasleiste und davor im Vergleich"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Messpunkte können je nach Produkt abweichen. Widerspricht ein Clip dem Produkthinweis, gilt der Hinweis. Die Grenzen auf der Produktkarte sind für die Fertigungsbedingungen jedes Modells geschrieben. Mit einem Wert, an dem Sie zweifeln, wird nicht bestellt. Vorab fragen können Sie per WhatsApp oder über das Kontaktformular. Schräge, dreieckige, trapezförmige und runde Gläser passen nicht in die Standardschablone. Solche Gläser brauchen ein <u>Sondermaß</u>; schreiben Sie bei Unsicherheit zuerst. Im Fernabsatz sind Waren dieser Art vom Widerrufsrecht ausgenommen. Die Entscheidung fällt nur einmal, daher ist eine letzte Kontrolle besser als eine spätere Korrektur; vergessen Sie das nicht.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Reihenfolge beim Ansehen der Montage-Clips"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Montagefilm hilft nur, wenn man zuerst den Untergrund kennt. Eine saubere, trockene und tragfähige Fläche ist bei allen drei Methoden Bedingung. Eine Schraube macht ein Loch, die Bindung ist dauerhaft. Klebeband löst sich spurlos; trotzdem verlangt es eine fettfreie Fläche. Ein Winkel trägt die Schiene an Wand, Decke oder feststehende Scheibe. Sehen Sie den Film einmal von Anfang bis Ende. Danach wiederholen Sie dieselbe Reihenfolge mit Werkzeug in der Hand. An Glas ohne Flügel lässt sich kein Aufhänger anbringen. Für Mieter, die keine Löcher wollen, ist die Klebevariante naheliegend. Prüfen Sie vorab auch, ob Fenstergriff und Scharniere nicht im Weg sind.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Verpackung öffnen; beim Lösen der Bänder die Schnüre nicht durchtrennen.",
+                        "Teile mit den Maßen im Bestellvorgang vergleichen.",
+                        "Fläche abwischen und vollständig trocknen lassen.",
+                        "Befestigungspunkte markieren und prüfen, ob sie waagerecht liegen.",
+                        "Plissee mehrmals öffnen und schließen; die Falten sollen sich gleichmäßig stapeln."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In den Servicegebieten übernimmt das Team Messung und Montage. Diese Gebiete sind auf einer eigenen Seite der Website aufgeführt. In anderen Provinzen kommt das Paket per Fracht, die Arbeit folgt der Reihenfolge aus dem Film. Bei schrägen, Decken- und motorisierten Anlagen ist fachkundige Hilfe sicherer als ein Alleingang. Nach der Montage prüfen Sie, ob das Plissee dort bleibt, wo Sie es loslassen. Hängt es schief, gleichen Sie die Schnurspannung beider Seiten an. Die Unterkante soll über die ganze Länge auf gleicher Höhe bleiben; diese <strong>kleine Kontrolle</strong> erspart eine spätere <strong>Serviceanfrage</strong>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Film und schriftliche Quellen zusammen nutzen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bewegung lehrt schnell, Text bewahrt das Detail. Beides zu verbinden ist der sicherste Weg. Nach dem Messfilm prüfen Sie die Punkte in der <a href=\"/de/messanleitung/\">Messanleitung für Plissees</a>. Vor der Montage öffnen Sie die <a href=\"/de/montageanleitung/\">Montageanleitung für Plissees</a>. Bei der Farbwahl zeigt der Abschnitt <a href=\"/de/kostenlose-stoffmuster/\">Kostenlose Stoffmuster und Musterbuch</a> den Abstand zwischen Bildschirmton und echtem Material. Das kleine Muster per Post prüfen Sie im Fensterlicht; die Entscheidung fällt leichter. Die mit dem Produkt gelieferte Anleitung geht den Texten und Filmen hier vor. Sehen Sie einen Widerspruch, folgen Sie der Anleitung. Diese Regel ist die Grundlage einer <strong>sicheren Montage</strong>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Ersetzt ein Plissee-Video die schriftliche Anleitung?",
+                    "answer": "Nein. Der Film zeigt die allgemeine Methode, das Detail steht in der schriftlichen Anleitung. Die mitgelieferte Anleitung und der Produkthinweis gehen beiden vor. Bei Widerspruch gilt die Anleitung."
+                },
+                {
+                    "question": "Kann ich das Maß selbst nehmen, indem ich das Video ansehe?",
+                    "answer": "Ja. Der Assistent enthält kein Vorgabemaß; Sie geben die Werte ein. Fragen Sie bei einer unsicheren Zahl vorab per WhatsApp oder über die Kontaktseite. In Servicegebieten nimmt auch das Team das Maß."
+                },
+                {
+                    "question": "Warum öffnen die Videos erst nach Druck auf das Cover?",
+                    "answer": "Der Player des Anbieters wird nicht mit der Seite geladen, sondern beim Druck auf das Cover aufgebaut. So öffnet die Seite schneller. Vor Ihrem Druck entsteht keine Verbindung zu einem Videoanbieter."
+                },
+                {
+                    "question": "Gilt das Montagevideo für jedes Fenster?",
+                    "answer": "Es zeigt die allgemeine Reihenfolge. Glasbalkon, PVC und Holzrahmen verlangen unterschiedliche Untergründe. Der Haken-Typ wird nur am Glasbalkon eingesetzt. Bei schrägen und motorisierten Anlagen holen Sie fachkundige Hilfe."
+                },
+                {
+                    "question": "Entspricht die Farbe im Video dem echten Stoff?",
+                    "answer": "Der Bildschirmton hängt vom Gerät ab. Für eine sichere Entscheidung fordern Sie das kostenlose Stoffmuster und Musterbuch an und prüfen es im Fensterlicht."
+                }
+            ]
+        },
+        "fr": {
+            "title": "Vidéos Stores Plissés",
+            "slug": "videos-stores-plisses",
+            "summary": "Les vidéos de stores plissés sur une page : extraits de mesure, de pose, de texture et d’usage quotidien. Le film mis en avant s’ouvre dans le lecteur, les autres se choisissent par leur vignette. Une transcription se déplie sous le film.",
+            "meta_title": "Vidéos de stores plissés : mesure, pose, usage",
+            "meta_description": "Vidéos de stores plissés sur la mesure, la pose, le tissu et l’usage au même endroit. Regardez le film, comparez-le au guide écrit et soyez sûr de vos mesures.",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Que voulez-vous voir avant d’acheter un store ? La plupart des acheteurs regardent comment le tissu filtre la lumière et comment le rail se pose sur la vitre. Une photo n’en montre que la moitié. L’image animée montre <strong>comment les plis s’empilent</strong>, la tension du cordon et ce que fait une seule main. Cette page réunit de courts extraits au même endroit, de la prise de mesure à la pose, du choix de la texture à l’usage quotidien. Le lecteur du haut ouvre le film mis en avant. Les vignettes en dessous passent aux autres tour à tour. Les films dotés d’une transcription ont aussi un volet dépliant, afin que celui qui regarde sans le son reçoive la même information.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Que montrent les vidéos de stores plissés ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Cinq thèmes forment l’ossature. Chacun filme l’endroit où les acheteurs hésitent le plus avant de commander. Les extraits restent courts ; le but est de montrer une seule étape d’un travail. L’ordre suit celui des champs de l’assistant de commande, si bien que le film se place à côté de la case à remplir. Les limites propres à un produit restent sur sa fiche. Un extrait montre la méthode générale et ne fixe aucune règle. Si un extrait ne convient pas à votre fenêtre, envoyez une photo de la vitre et demandez l’avis de l’équipe. Le doute se règle avant la commande. Une courte description sous chaque extrait précise le type de fenêtre montré.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Mesure : largeur et hauteur de l’ouvrant vitré, et le point où chaque lecture est prise.",
+                        "Pose : l’ordre pour les méthodes à vis, adhésive et à équerre ; le type à crochet ne sert que sur les balcons vitrés.",
+                        "Texture et couleur : transmission de la lumière, aspect de surface, et effet du ton du nuancier contre la vitre.",
+                        "Usage quotidien : ouvrir, fermer et égaliser la tension du cordon.",
+                        "Entretien : dépoussiérer, et le premier geste face à une tache."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "À quoi faire attention dans un film de mesure"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les chiffres sont la seule donnée d’une commande qu’on ne peut pas reprendre. Le store étant coupé sur mesure, la largeur et la hauteur saisies décident directement du résultat. L’assistant ne propose aucune valeur par défaut ; vous tapez chaque chiffre devant la vitre. Deux distinctions ressortent de l’extrait. En pose <em>dans l’embrasure</em>, le store se loge dans l’ouverture intérieure du cadre. En pose <em>hors de l’embrasure</em>, il se fixe au mur ou au-dessus du cadre. Le tableau place côte à côte quatre questions à vous poser pour les deux méthodes. Avancer ligne par ligne suffit pour comparer le commentaire à votre fenêtre. Chaque ligne représente une décision.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Question",
+                        "Dans l’embrasure",
+                        "Hors de l’embrasure"
+                    ],
+                    "rows": [
+                        [
+                            "Où se place le store ?",
+                            "Dans l’ouverture intérieure du cadre",
+                            "Sur le mur ou au-dessus du cadre"
+                        ],
+                        [
+                            "Quel aspect ?",
+                            "Plus net et plus compact",
+                            "Couvre la fenêtre plus largement"
+                        ],
+                        [
+                            "Fuite de lumière",
+                            "Peut subsister sur les bords",
+                            "Réduite"
+                        ],
+                        [
+                            "Où lit-on la mesure ?",
+                            "Sur la largeur et la hauteur de l’ouverture intérieure",
+                            "À l’extérieur de la zone à couvrir"
+                        ]
+                    ],
+                    "caption": "Pose dans l’embrasure et hors de l’embrasure comparées"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les points de lecture peuvent varier d’un produit à l’autre. Si un extrait contredit la note du produit, la note l’emporte. Les limites d’une fiche sont rédigées selon les conditions de fabrication de chaque modèle. On ne commande pas avec une valeur dont on doute. Vous pouvez demander à l’avance par WhatsApp ou par le formulaire de contact. Les vitres inclinées, triangulaires, trapézoïdales et rondes n’entrent pas dans le gabarit standard. Ces vitres demandent une <u>mesure spéciale</u> ; écrivez d’abord en cas de doute. En vente à distance, ces biens sont exclus du droit de rétractation. La décision se prend une seule fois, donc un dernier contrôle vaut mieux qu’une correction tardive ; ne l’oubliez pas.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dans quel ordre regarder les extraits de pose"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un film de pose n’aide que si l’on connaît d’abord le support. Une surface propre, sèche et solide est une condition commune aux trois méthodes. La vis perce un trou, le lien est durable. L’adhésif part sans trace ; il exige tout de même une surface dégraissée. L’équerre porte le rail sur un mur, un plafond ou une vitre fixe. Regardez le film une fois du début à la fin. Reprenez ensuite le même ordre, outils en main. Sur une vitre sans ouvrant, aucune suspension n’est possible. Pour les locataires qui refusent les trous, l’option adhésive se distingue. Vérifiez aussi d’avance que la poignée et les charnières ne gênent pas le store.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Ouvrez l’emballage ; en retirant les rubans, ne coupez pas les cordons.",
+                        "Comparez les pièces aux dimensions du dossier de commande.",
+                        "Essuyez la surface et attendez qu’elle soit entièrement sèche.",
+                        "Repérez les points de fixation et vérifiez qu’ils sont de niveau.",
+                        "Ouvrez et fermez le store plusieurs fois ; les plis doivent s’empiler uniformément."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Dans les zones de service, l’équipe prend la mesure et assure la pose. Ces zones sont listées sur une page distincte du site. Dans les autres provinces, le colis arrive par transporteur et le travail suit l’ordre du film. Pour les poses inclinées, au plafond ou motorisées, l’aide d’un spécialiste est plus sûre qu’un essai en solitaire. Une fois le travail fini, vérifiez que le store reste là où vous le lâchez. S’il pend de travers, égalisez la tension du cordon des deux côtés. Le bord inférieur doit rester de niveau sur toute sa longueur ; ce <strong>petit contrôle</strong> évite une <strong>demande de service</strong> ultérieure.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Associer le film aux sources écrites"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le mouvement enseigne vite, le texte garde le détail. Réunir les deux est la voie la plus sûre. Après le film de mesure, vérifiez les points du <a href=\"/fr/guide-de-mesure/\">Guide de mesure des stores plissés</a>. Avant la pose, ouvrez le <a href=\"/fr/guide-de-pose/\">Guide de pose des stores plissés</a>. Pour le choix de la couleur, la section <a href=\"/fr/echantillons-de-tissu-gratuits/\">Échantillons de tissu et nuancier gratuits</a> montre l’écart entre le ton à l’écran et la matière réelle. Le petit échantillon reçu par la poste s’examine à la lumière de la fenêtre ; la décision devient plus facile. La notice fournie avec le produit passe avant les textes et les films d’ici. En cas de contradiction, suivez la notice. Cette règle fonde une <strong>pose sûre</strong>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Une vidéo de store plissé remplace-t-elle le guide écrit ?",
+                    "answer": "Non. Le film montre la méthode générale, le détail reste dans le guide écrit. La notice fournie avec le produit et la note du produit passent avant les deux. En cas de contradiction, la notice l’emporte."
+                },
+                {
+                    "question": "Puis-je prendre la mesure moi-même en regardant la vidéo ?",
+                    "answer": "Oui. L’assistant ne propose aucune mesure par défaut ; vous saisissez les valeurs. Pour un chiffre douteux, demandez d’avance par WhatsApp ou via la page de contact. Dans les zones de service, l’équipe peut aussi prendre la mesure."
+                },
+                {
+                    "question": "Pourquoi les vidéos s’ouvrent-elles seulement après un appui sur la vignette ?",
+                    "answer": "Le lecteur du fournisseur n’est pas chargé avec la page ; il se construit à l’appui sur la vignette. La page s’ouvre ainsi plus vite. Aucune connexion à un fournisseur vidéo n’est établie avant votre appui."
+                },
+                {
+                    "question": "La vidéo de pose vaut-elle pour toutes les fenêtres ?",
+                    "answer": "Elle montre l’ordre général. Balcon vitré, PVC et menuiserie bois demandent des supports différents. Le type à crochet ne sert que sur les balcons vitrés. Pour les poses inclinées et motorisées, faites appel à un spécialiste."
+                },
+                {
+                    "question": "La couleur de la vidéo est-elle celle du vrai tissu ?",
+                    "answer": "Le ton à l’écran varie selon l’appareil. Pour décider sûrement, demandez l’échantillon de tissu et le nuancier gratuits et examinez-les à la lumière de la fenêtre."
+                }
+            ]
+        },
+        "nl": {
+            "title": "Plissegordijn Video's",
+            "slug": "plissegordijn-videos",
+            "summary": "Plisségordijn-video’s op één pagina: fragmenten over meten, monteren, stof en dagelijks gebruik. De uitgelichte film opent in de speler, de andere kiest u via hun cover. Een uitgeschreven tekst klapt onder de film open.",
+            "meta_title": "Plisségordijn-video’s: meten, monteren, gebruik",
+            "meta_description": "Plisségordijn-video’s over meten, monteren, stof en dagelijks gebruik op één plek. Bekijk de film, vergelijk met de geschreven gids en wees zeker van uw maten.",
+            "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wat wilt u vóór de aankoop van een plisségordijn het liefst zien? De meeste kopers letten op hoe de stof het licht filtert en hoe de rail op het glas zit. Een foto toont daarvan maar de helft. Bewegend beeld laat zien <strong>hoe de plooien zich opstapelen</strong>, hoe strak het koord loopt en wat één hand kan. Deze pagina bundelt korte fragmenten op één plek, van meten tot monteren, van stofkeuze tot dagelijks gebruik. De speler bovenaan opent de uitgelichte film. De covers eronder schakelen een voor een naar de andere. Films met een uitgeschreven tekst hebben ook een uitklapbaar tekstvak, zodat wie zonder geluid kijkt dezelfde informatie krijgt.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welke onderwerpen laten de plisségordijn-video’s zien?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Vijf onderwerpen vormen de ruggengraat. Elk filmt de plek waar kopers vóór het bestellen het vaakst blijven haken. De fragmenten blijven kort; het doel is één stap van een klus te tonen. De volgorde volgt de velden van de bestelwizard, zodat de film naast het in te vullen vak staat. Productspecifieke grenzen en opmerkingen blijven op de productpagina. Een fragment toont de algemene methode en stelt geen regels. Past een fragment niet bij uw raam, stuur dan een foto van het glas en vraag het team om een oordeel. Twijfel wordt zo vóór de bestelling weggenomen. Onder elk fragment staat een korte beschrijving van het getoonde raamtype.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Meten: breedte en hoogte van het glasvlak en het punt waar wordt afgelezen.",
+                        "Monteren: de volgorde bij schroef-, kleef- en beugelmethode; het haaktype wordt alleen op glazen balkons gebruikt.",
+                        "Stof en kleur: lichtdoorlating, oppervlak en hoe de toon uit het stalenboek tegen het glas staat.",
+                        "Dagelijks gebruik: openen, sluiten en de koordspanning gelijktrekken.",
+                        "Onderhoud: afstoffen en de eerste handeling bij een vlek."
+                    ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Waar u op let in een meetfilm"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De cijfers zijn het enige deel van een bestelling dat niet terug te draaien is. Omdat het gordijn op maat wordt gesneden, bepalen de ingevoerde breedte en hoogte direct het resultaat. De wizard kent geen standaardwaarde; elk getal typt u zelf in terwijl u bij het glas staat. In het fragment vallen twee onderscheiden op. Bij montage <em>in de dag</em> zit het gordijn in de binnenopening van het kozijn. Bij montage <em>op de dag</em> wordt het aan de muur of boven het kozijn bevestigd. De tabel zet vier vragen voor beide methoden naast elkaar. Rij voor rij vergelijken volstaat. Elke rij staat voor één beslissing.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Vraag",
+                        "In de dag",
+                        "Op de dag"
+                    ],
+                    "rows": [
+                        [
+                            "Waar zit het gordijn?",
+                            "In de binnenopening van het kozijn",
+                            "Op de muur of boven het kozijn"
+                        ],
+                        [
+                            "Hoe ziet het eruit?",
+                            "Netter en compacter",
+                            "Bedekt het raam ruimer"
+                        ],
+                        [
+                            "Lichtlek",
+                            "Kan aan de randen blijven",
+                            "Minder"
+                        ],
+                        [
+                            "Waar wordt gemeten?",
+                            "Aan breedte en hoogte van de binnenopening",
+                            "Buiten de te bedekken ruimte"
+                        ]
+                    ],
+                    "caption": "Montage in de dag en op de dag vergeleken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De meetpunten kunnen per product verschillen. Spreekt een fragment de productnotitie tegen, dan geldt de notitie. De grenzen op een productkaart zijn geschreven voor de productievoorwaarden van elk model. Met een waarde waaraan u twijfelt, bestelt u niet. Vooraf vragen kan via WhatsApp of het contactformulier. Schuine, driehoekige, trapeziumvormige en ronde ruiten passen niet in de standaardmal. Zulke ruiten vragen om een <u>speciale maat</u>; schrijf eerst bij twijfel. Bij verkoop op afstand vallen dergelijke goederen buiten het herroepingsrecht. De beslissing valt maar één keer, dus een laatste controle is beter dan een latere correctie; vergeet dat niet.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "In welke volgorde kijkt u naar de montagefragmenten"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een montagefilm helpt alleen als u eerst de ondergrond kent. Een schoon, droog en stevig oppervlak is bij alle drie de methoden een voorwaarde. Een schroef maakt een gat, de verbinding is blijvend. Kleefband laat los zonder sporen; toch vraagt het een vetvrij oppervlak. Een beugel draagt de rail naar een muur, plafond of vaste ruit. Bekijk de film één keer van begin tot eind. Herhaal daarna dezelfde volgorde met gereedschap in de hand. Op glas zonder raamvleugel is geen ophanging mogelijk. Voor huurders die geen gaten willen, springt de kleefvariant eruit. Controleer vooraf ook of de raamgreep en de scharnieren het gordijn niet hinderen.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                        "Open de verpakking; snijd bij het losmaken van de banden de koorden niet door.",
+                        "Vergelijk de onderdelen met de maten in het bestelrecord.",
+                        "Veeg het oppervlak af en wacht tot het helemaal droog is.",
+                        "Markeer de bevestigingspunten en controleer of ze waterpas liggen.",
+                        "Open en sluit het gordijn enkele keren; de plooien moeten gelijkmatig opstapelen."
+                    ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>In de servicegebieden neemt het team meting en montage voor zijn rekening. Deze gebieden staan op een aparte pagina van de site. In andere provincies komt het pakket per vracht en volgt het werk de volgorde uit de film. Bij schuine, plafond- en gemotoriseerde installaties is deskundige hulp veiliger dan alleen proberen. Controleer na afloop of het gordijn blijft hangen waar u het loslaat. Hangt het scheef, trek dan de koordspanning aan beide kanten gelijk. De onderkant moet over de hele lengte op dezelfde hoogte blijven; deze <strong>kleine controle</strong> voorkomt een latere <strong>servicevraag</strong>.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Film en geschreven bronnen samen gebruiken"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Beweging leert snel, tekst bewaart het detail. Beide combineren is de veiligste weg. Controleer na de meetfilm de punten in de <a href=\"/nl/meetgids/\">Meetgids voor plisségordijnen</a>. Open vóór het monteren de <a href=\"/nl/montagehandleiding/\">Montagehandleiding voor plisségordijnen</a>. Bij de kleurkeuze toont het onderdeel <a href=\"/nl/gratis-stofstalen/\">Gratis stofstalen en stalenboek</a> het verschil tussen de toon op het scherm en het echte materiaal. Het kleine staal dat per post komt, beoordeelt u in het licht van het raam; de keuze wordt makkelijker. De meegeleverde instructie gaat boven de teksten en films hier. Ziet u een tegenstrijdigheid, volg dan de instructie. Deze regel is de basis van een <strong>veilige montage</strong>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Vervangt een plisségordijn-video de geschreven gids?",
+                    "answer": "Nee. De film toont de algemene methode, het detail staat in de geschreven gids. De bij het product geleverde instructie en de productnotitie gaan voor beide. Bij tegenstrijdigheid geldt de instructie."
+                },
+                {
+                    "question": "Kan ik zelf meten door de video te bekijken?",
+                    "answer": "Ja. De wizard kent geen standaardmaat; u voert de waarden in. Vraag bij een twijfelachtig getal vooraf via WhatsApp of de contactpagina. In servicegebieden neemt ook het team de maat op."
+                },
+                {
+                    "question": "Waarom openen de video’s pas na een druk op de cover?",
+                    "answer": "De speler van de aanbieder wordt niet met de pagina geladen, maar opgebouwd zodra u op de cover drukt. De pagina opent zo sneller. Vóór uw druk wordt geen verbinding met een videoaanbieder gemaakt."
+                },
+                {
+                    "question": "Geldt de montagevideo voor elk raam?",
+                    "answer": "Hij toont de algemene volgorde. Glazen balkon, pvc en houten kozijnen vragen om verschillende ondergronden. Het haaktype wordt alleen op glazen balkons gebruikt. Haal bij schuine en gemotoriseerde installaties deskundige hulp."
+                },
+                {
+                    "question": "Is de kleur in de video gelijk aan de echte stof?",
+                    "answer": "De toon op het scherm verschilt per apparaat. Vraag voor een zekere keuze het gratis stofstaal en stalenboek aan en beoordeel ze in het licht van het raam."
+                }
+            ]
+        }
+    }
+}

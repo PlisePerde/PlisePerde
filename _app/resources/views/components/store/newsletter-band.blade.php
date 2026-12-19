@@ -6,7 +6,7 @@
     // The same markup works as a plain form posted to the server and, with JavaScript, as the Livewire form that answers in place.
     $form = new \Illuminate\View\ComponentAttributeBag($live ? ['wire:submit' => 'submit'] : []);
     $emailBinding = $live ? ['wire:model' => 'email'] : ['value' => old('email')];
-    $noticeLink = $notice === null ? null : new \Illuminate\Support\HtmlString('<a href="'.e($notice['url']).'" class="tap inline-flex items-center underline">'.e(__('newsletter.form.notice')).'</a>');
+    $noticeLink = $notice === null ? null : new \Illuminate\Support\HtmlString('<a href="'.e($notice['url']).'" class="tap inline-flex items-center">'.e(__('newsletter.form.notice')).'</a>');
 @endphp
 
 {{-- The footer newsletter strip (IYS-08): a title and a line of text, an address and one button; the privacy notice is named under the form and the permission itself is given by the confirmation link (double opt-in). It is a real form, so it works without JavaScript. --}}

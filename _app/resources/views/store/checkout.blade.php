@@ -7,7 +7,7 @@
     <x-store.page-header :breadcrumbs="[]" :title="__('store.checkout.title')" :description="__('page_header.descriptions.checkout')">
         @guest
             <x-slot:aside>
-                <p class="type-body">{{ __('ds2_checkout.have_account') }} <x-store.link :href="app(\App\Services\Routing\CustomerPanelPaths::class)->signIn()" class="font-semibold underline">{{ __('ds2_checkout.sign_in') }}</x-store.link></p>
+                <p class="type-body">{{ __('ds2_checkout.have_account') }} <x-store.link :href="app(\App\Services\Routing\CustomerPanelPaths::class)->signIn()" class="font-semibold">{{ __('ds2_checkout.sign_in') }}</x-store.link></p>
             </x-slot:aside>
         @endguest
     </x-store.page-header>

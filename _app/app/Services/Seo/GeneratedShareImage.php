@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Services\Appearance\BrandColour;
+use App\Services\Localization\TurkishText;
 use App\Services\Settings\RasterLogo;
 use App\Settings\GeneralSettings;
 use GdImage;
@@ -13,7 +14,8 @@ use Illuminate\Support\Facades\Storage;
 /**
  * The shop-wide share picture while none is uploaded in the SEO settings: a 1200x630 PNG (the size social networks and search
  * engines expect for a large preview) made from the brand data alone, the logo on white when one is set, else the brand name in white
- * on the theme colour. The file name carries a fingerprint of everything it is made from, so a brand change gets a new address.
+ * on the theme colour. The file is named after the brand (`seo/{brand}-og-image.png`, no fingerprint in the name); a newer logo redraws it
+ * and the address carries the file's time, so a shared card never shows the old picture from a cache.
  */
 final readonly class GeneratedShareImage
 {
@@ -28,9 +30,9 @@ final readonly class GeneratedShareImage
 
         $disk = Storage::disk(config()->string('pwa.disk'));
         $logo = $this->logoPath();
-        $path = config()->string('seo.share_image.folder').'/share-'.substr(sha1(implode('|', [$this->general->brand_name, app(BrandColour::class)->primary(), $logo ?? '', $logo === null ? '' : (string) filemtime($logo)])), 0, 12).'.png';
+        $path = config()->string('seo.share_image.folder').'/'.app(TurkishText::class)->slug($this->general->brand_name).'-og-image.png';
 
-        if (! $disk->exists($path)) {
+        if (! $disk->exists($path) || ($logo !== null && filemtime($logo) > $disk->lastModified($path))) {
             $png = $this->render($logo);
 
             if ($png === '') {
@@ -40,7 +42,7 @@ final readonly class GeneratedShareImage
             $disk->put($path, $png, 'public');
         }
 
-        return $disk->url($path);
+        return $disk->url($path).'?v='.$disk->lastModified($path);
     }
 
     private function render(?string $logo): string

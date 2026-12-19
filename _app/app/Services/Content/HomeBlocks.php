@@ -17,7 +17,7 @@ final class HomeBlocks
 
     public const int MAX_BYTES = 524288;
 
-    public const array TYPES = [HomeSliderBlock::TYPE, 'campaign', 'categories', 'products', 'blog', 'instagram', 'text', 'image_text', 'faq', 'contact', 'steps', 'features', 'ticker', 'store_reviews', 'customer_photos', 'tiles', 'cta', HomeFabricFinder::TYPE, 'gallery', 'article'];
+    public const array TYPES = [HomeSliderBlock::TYPE, 'campaign', 'categories', 'products', 'blog', 'instagram', 'text', 'image_text', 'faq', 'contact', 'steps', 'features', 'ticker', 'store_reviews', 'customer_photos', 'tiles', 'cta', HomeFabricFinder::TYPE, 'gallery', 'article', 'about'];
 
     public const string SOURCE_NEWEST = 'newest';
 
@@ -82,6 +82,7 @@ final class HomeBlocks
                 'customer_photos' => HomeSectionBlocks::customerPhotos($data),
                 'gallery' => HomeSectionBlocks::gallery($data),
                 'article' => HomeSectionBlocks::article($data),
+                'about' => HomeSectionBlocks::about($data),
                 'cta' => HomeSectionBlocks::callToAction($data),
                 'tiles' => HomeSectionBlocks::tiles($data),
                 // One finder is enough; a second would offer the same choice twice.
@@ -161,7 +162,9 @@ final class HomeBlocks
         }
 
         if ($source === self::SOURCE_CATEGORY_TABS) {
-            return $block + self::hiddenCategories($data);
+            $page = self::publicId($data['link_page_id'] ?? null);
+
+            return $block + self::hiddenCategories($data) + ($page === '' ? [] : ['link_page_id' => $page]);
         }
 
         if ($source === self::SOURCE_CATEGORY) {

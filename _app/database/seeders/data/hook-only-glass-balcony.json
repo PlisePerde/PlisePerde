@@ -1,0 +1,1444 @@
+{
+    "tr": [
+        [
+            "Delik açamayan kiracı için <strong>kancalı ve klemmfix seçenekleri</strong> vardır.",
+            "Delik açamayan kiracı için <strong>yapışkanlı ve klemmfix seçenekleri</strong> vardır."
+        ],
+        [
+            "Açamıyorsanız kancalı ya da klemmfix model çözer;",
+            "Açamıyorsanız yapışkanlı ya da klemmfix model çözer;"
+        ],
+        [
+            "Kancalı model açılır camlara tutturulur, kolayca takılıp çıkarılır.",
+            "Kancalı model yalnız cam balkon kanadına tutturulur, kolayca takılıp çıkarılır."
+        ],
+        [
+            "Kiralık dairede bu ayrım belirleyicidir: kancalı ya da klemmfix seçenek doğramada iz bırakmaz.",
+            "Kiralık dairede bu ayrım belirleyicidir: yapışkanlı ya da klemmfix seçenek doğramada delik açmaz."
+        ],
+        [
+            "Cam kanadına delmeden takılabilir; kancalı, vidalı ve yapışkanlı çeşitleri bulunur.",
+            "Cam kanadına yapışkanlı tiple delmeden takılabilir; cam balkonda kancalı tip vardır."
+        ],
+        [
+            "Delik açamayan kiracı, plisenin kancalı ya da klemmfix seçeneğine bakar.",
+            "Delik açamayan kiracı, plisenin yapışkanlı ya da klemmfix seçeneğine bakar."
+        ],
+        [
+            "Hayırsa kancalı ya da klemmfix plise çözer;",
+            "Hayırsa yapışkanlı ya da klemmfix plise çözer;"
+        ],
+        [
+            "Kancalı tip açılır camlara kolayca takılıp çıkarılır.",
+            "Kancalı tip cam balkon kanadına kolayca takılıp çıkarılır."
+        ],
+        [
+            "Delmeden takılabilen kancalı, yapışkanlı ve klemmfix seçenekleri vardır.",
+            "Delmeden takılabilen yapışkanlı ve klemmfix seçenekleri vardır."
+        ],
+        [
+            "Kancalı tip açılır camlara takılıp sökülür.",
+            "Kancalı tip yalnız cam balkon kanadına takılıp sökülür."
+        ],
+        [
+            "Matkapsız montaj mümkündür; tutturma biçimi kancalı, vidalı ya da yapışkanlı olabilir.",
+            "Matkapsız montaj mümkündür; pencerede yapışkanlı, cam balkonda kancalı tip kullanılır."
+        ],
+        [
+            "Kancalı tip açılır camlara oturur;",
+            "Kancalı tip yalnız cam balkon kanadına oturur;"
+        ],
+        [
+            "Cam kanadı delinmeden takılır; kancalı, vidalı ya da yapışkanlı seçilebilir.",
+            "Cam kanadı delinmeden takılabilir; pencerede yapışkanlı, cam balkonda kancalı tip seçilir."
+        ],
+        [
+            "Açamıyorsanız kancalı, yapışkanlı ya da klemmfix plise çözer.",
+            "Açamıyorsanız yapışkanlı ya da klemmfix plise çözer."
+        ],
+        [
+            "Açılır camlarda kancalı çeşit işi görür; sökmek kolaydır.",
+            "Cam balkon kanadında kancalı çeşit işi görür; sökmek kolaydır."
+        ],
+        [
+            "Kancalı, yapışkanlı ve klemmfix seçeneklerle delmeden takılabilir.",
+            "Yapışkanlı ve klemmfix seçeneklerle delmeden takılabilir."
+        ],
+        [
+            "Kancalı model açılır camlarda kolay takılıp çıkarılır.",
+            "Kancalı model cam balkon kanadında kolay takılıp çıkarılır."
+        ],
+        [
+            "Matkap istemeyen üç yol sunar: kancalı, yapışkanlı ve klemmfix.",
+            "Matkap istemeyen yollar sunar: yapışkanlı, klemmfix ve cam balkonda kancalı."
+        ],
+        [
+            "Açılır camlarda kancalı tip iş görür.",
+            "Cam balkon kanadında kancalı tip iş görür."
+        ],
+        [
+            "Delik açmadan çözmek isteyenler önce klemmfix ile kancalı tiplere bakabilir.",
+            "Delik açmadan çözmek isteyenler önce klemmfix ile yapışkanlı tiplere bakabilir."
+        ],
+        [
+            "Matkap istemeyen çeşitleri vardır: kancalı, vidalı, yapışkanlı.",
+            "Matkap istemeyen çeşitleri vardır: yapışkanlı, klemmfix ve cam balkonda kancalı."
+        ],
+        [
+            "Matkap yasaksa plisenin kanca, yapışkan ve klemmfix yolları devrededir.",
+            "Matkap yasaksa plisenin yapışkan ve klemmfix yolları devrededir."
+        ],
+        [
+            "Kancalı model açılır camlarda kolayca takılıp çıkarılır.",
+            "Kancalı model cam balkon kanadında kolayca takılıp çıkarılır."
+        ],
+        [
+            "Kiracılar için kancalı, klemmfix çeşitler doğramada iz bırakmaz.",
+            "Kiracılar için yapışkanlı ve klemmfix çeşitler doğramada delik açmaz."
+        ],
+        [
+            "Kanca, yapışkan ya da klemmfix ile matkapsız monte edilir.",
+            "Yapışkan ya da klemmfix ile matkapsız monte edilir."
+        ],
+        [
+            "Kancalı tip açılır camlara takılır, kolayca takılıp çıkarılır.",
+            "Kancalı tip yalnız cam balkon kanadına takılır, kolayca çıkarılır."
+        ],
+        [
+            "Delik açmadan takmak için kanca, yapışkan ya da klemmfix yolu vardır.",
+            "Delik açmadan takmak için yapışkan ya da klemmfix yolu vardır."
+        ],
+        [
+            "yanıt plisedir; kancalı ve klemmfix modeller delmeden takılır.",
+            "yanıt plisedir; yapışkanlı ve klemmfix modeller delmeden takılır."
+        ],
+        [
+            "Açılır camda kancalı çeşit işe yarar, söküp yeniden takmak da kolaydır.",
+            "Cam balkon kanadında kancalı çeşit işe yarar, söküp yeniden takmak da kolaydır."
+        ],
+        [
+            "Klemmfix, kanca ve yapışkan seçenekleri cam kanadına delik açmadan oturur.",
+            "Klemmfix ve yapışkan seçenekleri cam kanadına delik açmadan oturur."
+        ],
+        [
+            "Kanca ile asılan çeşit, açılır camlarda sökülüp yeniden takılabilir.",
+            "Kanca ile asılan çeşit, cam balkon kanadında sökülüp yeniden takılabilir."
+        ],
+        [
+            "Delmeden asılabilen kanca, yapışkan ve klemmfix tipleri bulunur.",
+            "Delmeden takılabilen yapışkan ve klemmfix tipleri bulunur."
+        ],
+        [
+            "Kancalı, yapışkanlı ya da klemmfix ile delmeden",
+            "Yapışkanlı ya da klemmfix ile delmeden"
+        ],
+        [
+            "Açılır pencerede kanca tipi tutunur, kolayca sökülür.",
+            "Cam balkon kanadında kanca tipi tutunur, kolayca sökülür."
+        ],
+        [
+            "Delik açılmadan cam kanadına oturur; kanca, vida ve yapışkan seçenekleri vardır.",
+            "Delik açılmadan cam kanadına yapışkanla oturur; cam balkonda kanca tipi de vardır."
+        ],
+        [
+            "Plisede matkapsız yol vardır: <em>kancalı</em> model açılır camlara takılır, vidalı model PVC doğramaya girer.",
+            "Plisede matkapsız yol vardır: <em>yapışkanlı</em> model düz kasaya tutunur, vidalı model PVC doğramaya girer."
+        ],
+        [
+            "Plisede kancalı model açılır camlara iliştirilir.",
+            "Plisede kancalı model yalnız cam balkon kanadına iliştirilir."
+        ],
+        [
+            "Açılır camlarda kancalı plise kolayca takılıp sökülür.",
+            "Cam balkon kanadında kancalı plise kolayca takılıp sökülür."
+        ],
+        [
+            "Delik açmak istemeyen kiracı için kancalı ya da yapışkanlı seçenekler bulunur.",
+            "Delik açmak istemeyen kiracı için yapışkanlı seçenek bulunur."
+        ],
+        [
+            "plise perdenin kancalı, yapışkanlı ya da klemmfix seçenekleri uygundur.",
+            "plise perdenin yapışkanlı ya da klemmfix seçenekleri uygundur."
+        ],
+        [
+            "plisede kancalı, yapışkanlı ve klemmfix yollar var.",
+            "plisede yapışkanlı ve klemmfix yollar var."
+        ],
+        [
+            "plisenin kancalı, yapışkanlı ve klemmfix tipleri matkap istemez.",
+            "plisenin yapışkanlı ve klemmfix tipleri matkap istemez."
+        ],
+        [
+            "plisenin kancalı, yapışkanlı ya da klemmfix türlerine bakın.",
+            "plisenin yapışkanlı ya da klemmfix türlerine bakın."
+        ],
+        [
+            "plisenin kancalı, yapışkanlı ya da klemmfix seçenekleri uygundur.",
+            "plisenin yapışkanlı ya da klemmfix seçenekleri uygundur."
+        ],
+        [
+            "plisenin kancalı, yapışkanlı ya da klemmfix tipleri çözümdür.",
+            "plisenin yapışkanlı ya da klemmfix tipleri çözümdür."
+        ],
+        [
+            "plisenin kancalı, yapışkanlı veya klemmfix modeli iş görür.",
+            "plisenin yapışkanlı veya klemmfix modeli iş görür."
+        ],
+        [
+            "Matkap kullanılamıyorsa klemmfix, kanca ve yapışkan çeşitleri plisede devreye girer.",
+            "Matkap kullanılamıyorsa klemmfix ve yapışkan çeşitleri plisede devreye girer."
+        ],
+        [
+            "Plisede kancalı ve klemmfix seçenekleri cam kanadına delmeden kurulur.",
+            "Plisede yapışkanlı ve klemmfix seçenekleri cam kanadına delmeden kurulur."
+        ],
+        [
+            "Kancalı tip açılır camlara, yapışkanlı çeşit düz yüzeylere takılır.",
+            "Kancalı tip cam balkon kanadına, yapışkanlı çeşit düz yüzeylere takılır."
+        ],
+        [
+            "Seçenekler kancalı, yapışkanlı ya da klemmfix sistemidir.",
+            "Seçenekler yapışkanlı ya da klemmfix sistemidir."
+        ],
+        [
+            "Kiracıysanız ya da profile dokunmak istemiyorsanız bant, kanca ya da mıknatıs öne çıkar.",
+            "Kiracıysanız ya da profile dokunmak istemiyorsanız bant ya da mıknatıs öne çıkar; kanca yalnız cam balkonda kullanılır."
+        ],
+        [
+            "Kancalı: yalnız açılır kanatlarda çalışır;",
+            "Kancalı: yalnız cam balkon kanadında çalışır;"
+        ],
+        [
+            "Delik istemeyen kiracılar için uygun olan tip yapışkanlı ya da kancalıdır.",
+            "Delik istemeyen kiracılar için pencerede uygun olan tip yapışkanlıdır."
+        ],
+        [
+            "<a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">Yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\" rel=\"noopener noreferrer\">kancalı</a> tipe göz atın.",
+            "<a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">Yapışkanlı</a> ya da <a href=\"/portrayli-plise-perde/\" rel=\"noopener noreferrer\">portraylı</a> tipe göz atın."
+        ],
+        [
+            "zorlanıyorsanız vidalı ya da kancalı tipi düşünün.",
+            "zorlanıyorsanız vidalı ya da braketli tipi düşünün."
+        ],
+        [
+            "<a href=\"/vidali-plise-perde/\" rel=\"noopener noreferrer\">vidalı</a> ya da <a href=\"/kancali-plise-perde/\" rel=\"noopener noreferrer\">kancalı</a> tip, yapışkanın zayıf kaldığı yerde",
+            "<a href=\"/vidali-plise-perde/\" rel=\"noopener noreferrer\">vidalı</a> ya da <a href=\"/braketli-plise-perde/\" rel=\"noopener noreferrer\">braketli</a> tip, yapışkanın zayıf kaldığı yerde"
+        ],
+        [
+            "Delik açtırmayan bir tip istiyorsanız <a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\" rel=\"noopener noreferrer\">kancalı</a> seçeneğe bakın.",
+            "Delik açtırmayan bir tip istiyorsanız <a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">yapışkanlı</a> seçeneğe bakın."
+        ],
+        [
+            "Yapı uymuyorsa yapışkanlı ya da kancalı tip değerlendirilir.",
+            "Yapı uymuyorsa yapışkanlı ya da vidalı tip değerlendirilir."
+        ],
+        [
+            "Delik açmak istemeyen kişi <a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\" rel=\"noopener noreferrer\">kancalı</a> tipe bakmalıdır.",
+            "Delik açmak istemeyen kişi <a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">yapışkanlı</a> ya da <a href=\"/portrayli-plise-perde/\" rel=\"noopener noreferrer\">portraylı</a> tipe bakmalıdır."
+        ],
+        [
+            "Sorun sürerse <a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">yapışkanlı</a> ya da <a href=\"/kancali-plise-perde/\" rel=\"noopener noreferrer\">kancalı</a> tipe bakın.",
+            "Sorun sürerse <a href=\"/yapiskanli-plise-perde/\" rel=\"noopener noreferrer\">yapışkanlı</a> ya da <a href=\"/vidali-plise-perde/\" rel=\"noopener noreferrer\">vidalı</a> tipe bakın."
+        ],
+        [
+            "Delik açmak istemiyorsanız yapışkanlı, kancalı ya da mıknatıslı tip uygundur. Kancalı tip kolay çıkar.",
+            "Delik açmak istemiyorsanız yapışkanlı ya da mıknatıslı tip uygundur. Mıknatıslı tip kolay çıkar."
+        ],
+        [
+            "Delik açmak istemiyorsanız yapışkanlı, kancalı ya da mıknatıslı tip uygundur.",
+            "Delik açmak istemiyorsanız yapışkanlı ya da mıknatıslı tip uygundur."
+        ],
+        [
+            "kancalı tip açılır kanadın profiline asılır,",
+            "kancalı tip cam balkon kanadının profiline asılır,"
+        ],
+        [
+            "Delik istemiyorsanız yapışkanlı ya da kancalı tipi seçin.",
+            "Delik istemiyorsanız yapışkanlı tipi seçin."
+        ],
+        [
+            "Delik istemiyorsanız yapışkanlı ya da kancalı tip uygundur.",
+            "Delik istemiyorsanız yapışkanlı tip uygundur."
+        ],
+        [
+            "Kanat olmadığından kancalı tip uygulanamaz.",
+            "Kancalı tip yalnız cam balkona özgüdür, burada kullanılmaz."
+        ],
+        [
+            "Vidalı, kancalı ve klipsli tiplerde perde taşıyıcıdan ayrılır, aynı pencereye geri takılır.",
+            "Vidalı, kancalı ve klipsli tiplerde perde taşıyıcıdan ayrılır, aynı yere geri takılır."
+        ],
+        [
+            "Yapışkanlı, kancalı ve portraylı tipler delik açmadan kurulur.",
+            "Yapışkanlı ve portraylı tipler delik açmadan kurulur; cam balkonda kancalı tip de vardır."
+        ],
+        [
+            "Kanat üstü (vidalı, kancalı, yapışkanlı)",
+            "Kanat üstü (vidalı, yapışkanlı; cam balkonda kancalı)"
+        ],
+        [
+            "Delik açmadan takmanın bir başka yolu kancalı sistemdir;",
+            "Cam balkonda delik açmadan takmanın bir başka yolu kancalı sistemdir;"
+        ],
+        [
+            "Kancalar pencere kanadının profiline takılır",
+            "Kancalar cam balkon kanadının profiline takılır"
+        ],
+        [
+            "Açılır pencere ve cam balkon kanatları",
+            "Yalnız cam balkon kanatları"
+        ],
+        [
+            "Evde delik açılmayacaksa plise, asılan ve yapıştırılan çeşitleriyle kolay bir yoldur.",
+            "Evde delik açılmayacaksa plise, yapıştırılan çeşidiyle kolay bir yoldur."
+        ]
+    ],
+    "en": [
+        [
+            "Tenants who cannot drill have <strong>hook-on and klemmfix options</strong>.",
+            "Tenants who cannot drill have <strong>adhesive and klemmfix options</strong>."
+        ],
+        [
+            "If you cannot, a hook-on or klemmfix model solves it;",
+            "If you cannot, an adhesive or klemmfix model solves it;"
+        ],
+        [
+            "The hook-on model attaches to opening sashes and is easy to put up and take down.",
+            "The hook-on model attaches only to glass balcony sashes and is easy to put up and take down."
+        ],
+        [
+            "In a rented flat this difference decides: a hook-on or klemmfix option leaves no mark on the frame.",
+            "In a rented flat this difference decides: an adhesive or klemmfix option drills no holes in the frame."
+        ],
+        [
+            "Can be fitted without drilling into the sash; hook-on, screw-mounted and adhesive types are available.",
+            "Can be fitted to the sash without drilling with the adhesive type; glass balconies have a hook-on type."
+        ],
+        [
+            "A tenant who cannot drill looks at the hook-on or klemmfix option of pleated.",
+            "A tenant who cannot drill looks at the adhesive or klemmfix option of pleated."
+        ],
+        [
+            "If not, a hook-on or klemmfix pleated blind solves it;",
+            "If not, an adhesive or klemmfix pleated blind solves it;"
+        ],
+        [
+            "The hook-on type is easy to put up and take down on opening windows.",
+            "The hook-on type is easy to put up and take down on glass balcony sashes."
+        ],
+        [
+            "Hook-on, adhesive and klemmfix options can be fitted without drilling.",
+            "Adhesive and klemmfix options can be fitted without drilling."
+        ],
+        [
+            "The hook-on type is hung on opening windows and taken down.",
+            "The hook-on type is hung only on glass balcony sashes and taken down."
+        ],
+        [
+            "Installation without a drill is possible; the fixing can be hook-on, screw-mounted or adhesive.",
+            "Installation without a drill is possible; windows use the adhesive type, glass balconies the hook-on type."
+        ],
+        [
+            "The hook-on type sits on opening windows;",
+            "The hook-on type sits only on glass balcony sashes;"
+        ],
+        [
+            "Fits without drilling the window sash; choose hook-on, screw-mounted or adhesive.",
+            "Fits without drilling the sash; choose adhesive on windows and hook-on on glass balconies."
+        ],
+        [
+            "If not, a hook-on, adhesive or Klemmfix pleated blind solves it.",
+            "If not, an adhesive or Klemmfix pleated blind solves it."
+        ],
+        [
+            "On opening windows the hook-on type does the job; it is easy to remove.",
+            "On glass balcony sashes the hook-on type does the job; it is easy to remove."
+        ],
+        [
+            "Can be fitted without drilling with hook-on, adhesive and Klemmfix options.",
+            "Can be fitted without drilling with adhesive and Klemmfix options."
+        ],
+        [
+            "The hook-on model is easy to mount and remove on opening windows.",
+            "The hook-on model is easy to mount and remove on glass balcony sashes."
+        ],
+        [
+            "It offers three ways to avoid a drill: hook-on, adhesive and klemmfix.",
+            "It offers ways to avoid a drill: adhesive, klemmfix and, on glass balconies, hook-on."
+        ],
+        [
+            "The hook-on type works on opening windows.",
+            "The hook-on type works on glass balcony sashes."
+        ],
+        [
+            "If you want to solve it without drilling, first look at the Klemmfix and hook-on types.",
+            "If you want to solve it without drilling, first look at the Klemmfix and adhesive types."
+        ],
+        [
+            "Some types need no drill: hook-on, screw-mounted, adhesive.",
+            "Some types need no drill: adhesive, Klemmfix and, on glass balconies, hook-on."
+        ],
+        [
+            "If a drill is out, the pleated blind’s hook-on, adhesive and klemmfix routes come into play.",
+            "If a drill is out, the pleated blind’s adhesive and klemmfix routes come into play."
+        ],
+        [
+            "For renters, the hook-on and klemmfix types leave no marks on the frame.",
+            "For renters, the adhesive and klemmfix types drill no holes in the frame."
+        ],
+        [
+            "It is mounted without a drill using hooks, adhesive or klemmfix.",
+            "It is mounted without a drill using adhesive or klemmfix."
+        ],
+        [
+            "The hook-on type attaches to opening windows and is easy to mount and remove.",
+            "The hook-on type attaches only to glass balcony sashes and is easy to mount and remove."
+        ],
+        [
+            "To mount it without drilling, there are hook-on, adhesive or klemmfix options.",
+            "To mount it without drilling, there are adhesive or klemmfix options."
+        ],
+        [
+            "If the shape is irregular or you cannot drill, the answer is pleated; hook-on and klemmfix models go up without drilling.",
+            "If the shape is irregular or you cannot drill, the answer is pleated; adhesive and klemmfix models go up without drilling."
+        ],
+        [
+            "On a tilt-and-turn window the hook-on type works, and it is easy to take down and put back.",
+            "On a glass balcony sash the hook-on type works, and it is easy to take down and put back."
+        ],
+        [
+            "Klemmfix, hook-on and adhesive options sit on the sash without drilling.",
+            "Klemmfix and adhesive options sit on the sash without drilling."
+        ],
+        [
+            "The hook-on type can be taken down and put back on tilt-and-turn windows.",
+            "The hook-on type can be taken down and put back on glass balcony sashes."
+        ],
+        [
+            "Hook-on, adhesive and klemmfix types go up without drilling.",
+            "Adhesive and klemmfix types go up without drilling."
+        ],
+        [
+            "Without drilling, with hook-on, adhesive or klemmfix",
+            "Without drilling, with adhesive or klemmfix"
+        ],
+        [
+            "On a tilt-and-turn window the hook-on type holds and comes off easily.",
+            "On a glass balcony sash the hook-on type holds and comes off easily."
+        ],
+        [
+            "Sits on the sash without drilling; hook-on, screw-mounted and adhesive options exist.",
+            "Sits on the sash without drilling with adhesive; glass balconies also have a hook-on option."
+        ],
+        [
+            "A pleated blind has a way without drilling: the <em>hook-on</em> model attaches to tilting windows, and the screw-mounted model goes into PVC frames.",
+            "A pleated blind has a way without drilling: the <em>adhesive</em> model holds on a flat frame, and the screw-mounted model goes into PVC frames."
+        ],
+        [
+            "For a pleated blind, the hook-on model attaches to tilting windows.",
+            "For a pleated blind, the hook-on model attaches only to glass balcony sashes."
+        ],
+        [
+            "On tilting windows, a hook-on pleated blind goes up and comes off easily.",
+            "On glass balcony sashes, a hook-on pleated blind goes up and comes off easily."
+        ],
+        [
+            "For tenants who do not want to drill, hook-on or adhesive options exist.",
+            "For tenants who do not want to drill, an adhesive option exists."
+        ],
+        [
+            "The options are hook-on, adhesive, or klemmfix systems.",
+            "The options are adhesive or klemmfix systems."
+        ],
+        [
+            "If you do not want to drill, the hook-on, adhesive or klemmfix options of a pleated blind are suitable.",
+            "If you do not want to drill, the adhesive or klemmfix options of a pleated blind are suitable."
+        ],
+        [
+            "For a tenant who cannot use a drill, pleated offers hook-on, adhesive and klemmfix ways.",
+            "For a tenant who cannot use a drill, pleated offers adhesive and klemmfix ways."
+        ],
+        [
+            "If you are a tenant, the hook-on, adhesive and klemmfix types of pleated need no drill.",
+            "If you are a tenant, the adhesive and klemmfix types of pleated need no drill."
+        ],
+        [
+            "If you cannot drill, look at the hook-on, adhesive or Klemmfix types of the pleated blind.",
+            "If you cannot drill, look at the adhesive or Klemmfix types of the pleated blind."
+        ],
+        [
+            "If you do not want to drill, the hook-on, adhesive or klemmfix options of the pleated blind are suitable.",
+            "If you do not want to drill, the adhesive or klemmfix options of the pleated blind are suitable."
+        ],
+        [
+            "If the landlord does not allow it, the hook-on, adhesive or Klemmfix types of the pleated blind are the answer.",
+            "If the landlord does not allow it, the adhesive or Klemmfix types of the pleated blind are the answer."
+        ],
+        [
+            "If you cannot drill, the hook-on, adhesive or klemmfix model of the pleated blind does the job.",
+            "If you cannot drill, the adhesive or klemmfix model of the pleated blind does the job."
+        ],
+        [
+            "If you cannot drill, the klemmfix, hook-on and adhesive types of pleated blind come into play.",
+            "If you cannot drill, the klemmfix and adhesive types of pleated blind come into play."
+        ],
+        [
+            "If you will not drill holes, a pleated blind with its hook-on and adhesive types is an easy route.",
+            "If you will not drill holes, a pleated blind with its adhesive type is an easy route."
+        ],
+        [
+            "Hook-on and klemmfix pleated blinds go up without drilling into the sash.",
+            "Adhesive and klemmfix pleated blinds go up without drilling into the sash."
+        ],
+        [
+            "The hook-on type goes on tilt-and-turn windows, and the adhesive type on flat surfaces.",
+            "The hook-on type goes on glass balcony sashes, and the adhesive type on flat surfaces."
+        ],
+        [
+            "If you rent or do not want to touch the profile, tape, hooks or magnets come first.",
+            "If you rent or do not want to touch the profile, tape or magnets come first; hooks are used only on glass balconies."
+        ],
+        [
+            "Hook: works only on opening sashes;",
+            "Hook: works only on glass balcony sashes;"
+        ],
+        [
+            "Hooks attach to the profile of the window sash",
+            "Hooks attach to the profile of the glass balcony sash"
+        ],
+        [
+            "Opening windows and glazed balcony sashes",
+            "Glazed balcony sashes only"
+        ],
+        [
+            "the hook type hangs on the profile of an opening sash",
+            "the hook type hangs on the profile of a glass balcony sash"
+        ],
+        [
+            "If you do not want to drill, the adhesive, hook or magnetic type is suitable. The hook type comes off easily.",
+            "If you do not want to drill, the adhesive or magnetic type is suitable. The magnetic type comes off easily."
+        ],
+        [
+            "If you do not want to drill, the adhesive, hook or magnetic type is suitable.",
+            "If you do not want to drill, the adhesive or magnetic type is suitable."
+        ],
+        [
+            "For tenants who want no holes, the adhesive or hook type is the better fit.",
+            "For tenants who want no holes on a window, the adhesive type is the better fit."
+        ],
+        [
+            "Look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\" rel=\"noopener noreferrer\">hook</a> type.",
+            "Look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/portrait-pleated-blind/\" rel=\"noopener noreferrer\">portray</a> type."
+        ],
+        [
+            "If you want no holes, choose the adhesive or hook type.",
+            "If you want no holes, choose the adhesive type."
+        ],
+        [
+            "If you struggle with one of these conditions, consider the screwed or hook type.",
+            "If you struggle with one of these conditions, consider the screwed or bracket type."
+        ],
+        [
+            "the <a href=\"/en/screwed-pleated-blind/\" rel=\"noopener noreferrer\">screwed</a> or <a href=\"/en/hook-pleated-blind/\" rel=\"noopener noreferrer\">hook</a> type is the safe route where adhesive is weak.",
+            "the <a href=\"/en/screwed-pleated-blind/\" rel=\"noopener noreferrer\">screwed</a> or <a href=\"/en/bracket-pleated-blind/\" rel=\"noopener noreferrer\">bracket</a> type is the safe route where adhesive is weak."
+        ],
+        [
+            "If you want a type that needs no drilling, look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\" rel=\"noopener noreferrer\">hook</a> option.",
+            "If you want a type that needs no drilling, look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> option."
+        ],
+        [
+            "If the structure does not fit, the adhesive or hook type is considered.",
+            "If the structure does not fit, the adhesive or screwed type is considered."
+        ],
+        [
+            "If you want no holes, the adhesive or hook type is suitable.",
+            "If you want no holes, the adhesive type is suitable."
+        ],
+        [
+            "Anyone who does not want to drill should look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\" rel=\"noopener noreferrer\">hook</a> type.",
+            "Anyone who does not want to drill should look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/portrait-pleated-blind/\" rel=\"noopener noreferrer\">portray</a> type."
+        ],
+        [
+            "The hook type cannot be used because there is no sash.",
+            "The hook type is specific to glass balconies and is not used here."
+        ],
+        [
+            "If the problem persists, look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/hook-pleated-blind/\" rel=\"noopener noreferrer\">hook</a> type.",
+            "If the problem persists, look at the <a href=\"/en/adhesive-pleated-blind/\" rel=\"noopener noreferrer\">adhesive</a> or <a href=\"/en/screwed-pleated-blind/\" rel=\"noopener noreferrer\">screwed</a> type."
+        ],
+        [
+            "On screwed, hook and clip-on types the blind separates from the bracket and goes back on the same window.",
+            "On screwed, hook and clip-on types the blind separates from the bracket and goes back in the same place."
+        ],
+        [
+            "Adhesive, hook and portray types go in without drilling.",
+            "Adhesive and portray types go in without drilling; glass balconies also have a hook type."
+        ],
+        [
+            "On the sash (screwed, hook, adhesive)",
+            "On the sash (screwed, adhesive; hook on glass balconies)"
+        ],
+        [
+            "Another way to fit without drilling is the hook system;",
+            "On glass balconies, another way to fit without drilling is the hook system;"
+        ]
+    ],
+    "de": [
+        [
+            "Wer nicht bohren darf, hat mit <strong>Haken- und Klemmfix-Varianten</strong> eine Lösung.",
+            "Wer nicht bohren darf, hat mit <strong>Klebe- und Klemmfix-Varianten</strong> eine Lösung."
+        ],
+        [
+            "Wenn nicht, löst ein Modell mit Haken oder Klemmfix das Problem;",
+            "Wenn nicht, löst ein Modell mit Klebeband oder Klemmfix das Problem;"
+        ],
+        [
+            "Das Modell mit Haken wird an Fensterflügeln eingehängt und lässt sich leicht anbringen und abnehmen.",
+            "Das Modell mit Haken wird nur an Glasbalkonflügeln eingehängt und lässt sich leicht anbringen und abnehmen."
+        ],
+        [
+            "In der Mietwohnung ist dieser Unterschied entscheidend: Eine Variante mit Haken oder Klemmfix hinterlässt keine Spuren am Rahmen.",
+            "In der Mietwohnung ist dieser Unterschied entscheidend: Eine Variante mit Klebeband oder Klemmfix hinterlässt keine Bohrlöcher am Rahmen."
+        ],
+        [
+            "Lässt sich ohne Bohren am Fensterflügel anbringen; es gibt Varianten mit Haken, Schrauben und Klebeband.",
+            "Lässt sich mit der Klebevariante ohne Bohren am Fensterflügel anbringen; am Glasbalkon gibt es die Variante mit Haken."
+        ],
+        [
+            "Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Haken, Klebeband oder Klemmfix.",
+            "Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Klebeband oder Klemmfix."
+        ],
+        [
+            "Wer nicht bohren darf, sieht sich die Variante des Plissees mit Haken oder Klemmfix an.",
+            "Wer nicht bohren darf, sieht sich die Variante des Plissees mit Klebeband oder Klemmfix an."
+        ],
+        [
+            "Wenn nicht, löst ein Plissee mit Haken oder Klemmfix das Problem;",
+            "Wenn nicht, löst ein Plissee mit Klebeband oder Klemmfix das Problem;"
+        ],
+        [
+            "Die Variante mit Haken lässt sich an Fenstern zum Öffnen leicht einhängen und abnehmen.",
+            "Die Variante mit Haken lässt sich am Glasbalkonflügel leicht einhängen und abnehmen."
+        ],
+        [
+            "Varianten mit Haken, Klebeband und Klemmfix lassen sich ohne Bohren anbringen.",
+            "Varianten mit Klebeband und Klemmfix lassen sich ohne Bohren anbringen."
+        ],
+        [
+            "Für Mieter, die nicht bohren können, bietet das Plissee Wege mit Haken, Klebeband und Klemmfix.",
+            "Für Mieter, die nicht bohren können, bietet das Plissee Wege mit Klebeband und Klemmfix."
+        ],
+        [
+            "Die Variante mit Haken wird an Fenstern zum Öffnen eingehängt und wieder abgenommen.",
+            "Die Variante mit Haken wird nur am Glasbalkonflügel eingehängt und wieder abgenommen."
+        ],
+        [
+            "Montage ohne Bohrer ist möglich; die Befestigung kann mit Haken, Schrauben oder Klebeband erfolgen.",
+            "Montage ohne Bohrer ist möglich; am Fenster wird geklebt, am Glasbalkon kommen Haken zum Einsatz."
+        ],
+        [
+            "Als Mieter brauchen Sie für die Plissee-Varianten mit Haken, Klebeband und Klemmfix keinen Bohrer.",
+            "Als Mieter brauchen Sie für die Plissee-Varianten mit Klebeband und Klemmfix keinen Bohrer."
+        ],
+        [
+            "Die Variante zum Einhängen passt auf zu öffnende Fenster;",
+            "Die Variante zum Einhängen passt nur auf Glasbalkonflügel;"
+        ],
+        [
+            "Wird ohne Bohren am Fensterflügel angebracht; zur Wahl stehen Einhängen, Verschrauben oder Kleben.",
+            "Lässt sich ohne Bohren am Fensterflügel anbringen; am Fenster wird geklebt, am Glasbalkon eingehängt."
+        ],
+        [
+            "Wenn Sie nicht bohren dürfen, sehen Sie sich die Varianten des Plissees zum Einhängen, Kleben oder mit Klemmfix an.",
+            "Wenn Sie nicht bohren dürfen, sehen Sie sich die Varianten des Plissees zum Kleben oder mit Klemmfix an."
+        ],
+        [
+            "Wenn nicht, löst ein Plissee zum Einhängen, Kleben oder mit Klemmfix das Problem.",
+            "Wenn nicht, löst ein Plissee zum Kleben oder mit Klemmfix das Problem."
+        ],
+        [
+            "An zu öffnenden Fenstern erledigt die Variante zum Einhängen die Aufgabe;",
+            "Am Glasbalkonflügel erledigt die Variante zum Einhängen die Aufgabe;"
+        ],
+        [
+            "Lässt sich mit den Optionen Einhängen, Kleben und Klemmfix ohne Bohren anbringen.",
+            "Lässt sich mit den Optionen Kleben und Klemmfix ohne Bohren anbringen."
+        ],
+        [
+            "Das Modell mit Haken lässt sich an Fenstern zum Öffnen leicht anbringen und abnehmen.",
+            "Das Modell mit Haken lässt sich am Glasbalkonflügel leicht anbringen und abnehmen."
+        ],
+        [
+            "Es bietet drei Wege ohne Bohrer: mit Haken, Klebung und Klemmfix.",
+            "Es bietet Wege ohne Bohrer: Klebung, Klemmfix und am Glasbalkon Haken."
+        ],
+        [
+            "Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Haken, Klebung oder Klemmfix.",
+            "Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Klebung oder Klemmfix."
+        ],
+        [
+            "Die Variante zum Einhängen funktioniert auf zu öffnenden Fenstern.",
+            "Die Variante zum Einhängen funktioniert am Glasbalkonflügel."
+        ],
+        [
+            "Wer ohne Bohren auskommen möchte, sieht sich zuerst die Varianten Klemmfix und zum Einhängen an.",
+            "Wer ohne Bohren auskommen möchte, sieht sich zuerst die Varianten Klemmfix und zum Kleben an."
+        ],
+        [
+            "Es gibt Varianten ohne Bohrer: zum Einhängen, Verschrauben oder Kleben.",
+            "Es gibt Varianten ohne Bohrer: zum Kleben, mit Klemmfix und am Glasbalkon zum Einhängen."
+        ],
+        [
+            "Erlaubt der Vermieter kein Bohren, sind die Varianten des Plissees zum Einhängen, Kleben oder mit Klemmfix die Lösung.",
+            "Erlaubt der Vermieter kein Bohren, sind die Varianten des Plissees zum Kleben oder mit Klemmfix die Lösung."
+        ],
+        [
+            "Ist der Bohrer tabu, kommen die Wege des Plissees mit Haken, Klebung und Klemmfix ins Spiel.",
+            "Ist der Bohrer tabu, kommen die Wege des Plissees mit Klebung und Klemmfix ins Spiel."
+        ],
+        [
+            "Für Mieter hinterlassen die Varianten mit Haken und Klemmfix keine Spuren am Rahmen.",
+            "Für Mieter hinterlassen die Varianten mit Klebung und Klemmfix keine Bohrlöcher am Rahmen."
+        ],
+        [
+            "Es wird mit Haken, Klebung oder Klemmfix ohne Bohrer montiert.",
+            "Es wird mit Klebung oder Klemmfix ohne Bohrer montiert."
+        ],
+        [
+            "Darf nicht gebohrt werden, leistet das Plissee mit Haken, Klebung oder Klemmfix gute Dienste.",
+            "Darf nicht gebohrt werden, leistet das Plissee mit Klebung oder Klemmfix gute Dienste."
+        ],
+        [
+            "Die Variante mit Haken hält an Fenstern zum Öffnen und lässt sich leicht anbringen und abnehmen.",
+            "Die Variante mit Haken hält nur am Glasbalkonflügel und lässt sich leicht anbringen und abnehmen."
+        ],
+        [
+            "Zur Montage ohne Bohren gibt es Haken, Klebung oder Klemmfix.",
+            "Zur Montage ohne Bohren gibt es Klebung oder Klemmfix."
+        ],
+        [
+            "Modelle mit Haken und Klemmfix lassen sich ohne Bohren anbringen.",
+            "Modelle mit Klebung und Klemmfix lassen sich ohne Bohren anbringen."
+        ],
+        [
+            "Am Kippfenster funktioniert die Hakenvariante, und sie lässt sich leicht abnehmen und wieder einhängen.",
+            "Am Glasbalkonflügel funktioniert die Hakenvariante, und sie lässt sich leicht abnehmen und wieder einhängen."
+        ],
+        [
+            "Klemmfix, Haken und Klebevarianten sitzen ohne Bohren am Flügel.",
+            "Klemmfix- und Klebevarianten sitzen ohne Bohren am Flügel."
+        ],
+        [
+            "Wenn Sie nicht bohren dürfen, kommen beim Plissee die Klemmfix-, Haken- und Klebevarianten ins Spiel.",
+            "Wenn Sie nicht bohren dürfen, kommen beim Plissee die Klemmfix- und Klebevarianten ins Spiel."
+        ],
+        [
+            "Die Hakenvariante lässt sich an Kippfenstern abnehmen und wieder einhängen.",
+            "Die Hakenvariante lässt sich am Glasbalkonflügel abnehmen und wieder einhängen."
+        ],
+        [
+            "Varianten mit Haken, Klebung und Klemmfix gehen ohne Bohren an.",
+            "Varianten mit Klebung und Klemmfix gehen ohne Bohren an."
+        ],
+        [
+            "Wenn nicht gebohrt wird, ist das Plissee mit seinen Haken- und Klebevarianten ein einfacher Weg.",
+            "Wenn nicht gebohrt wird, ist das Plissee mit seinen Klebevarianten ein einfacher Weg."
+        ],
+        [
+            "Ohne Bohren mit Haken, Klebung oder Klemmfix",
+            "Ohne Bohren mit Klebung oder Klemmfix"
+        ],
+        [
+            "Am Kippfenster hält die Hakenvariante und lässt sich leicht abnehmen.",
+            "Am Glasbalkonflügel hält die Hakenvariante und lässt sich leicht abnehmen."
+        ],
+        [
+            "Sitzt ohne Bohren am Flügel; es gibt Varianten mit Haken, Schrauben und Klebung.",
+            "Sitzt mit Klebung ohne Bohren am Flügel; am Glasbalkon gibt es auch die Hakenvariante."
+        ],
+        [
+            "Beim Plissee werden die Varianten mit Haken und Klemmfix ohne Bohren am Flügel angebracht.",
+            "Beim Plissee werden die Varianten mit Klebung und Klemmfix ohne Bohren am Flügel angebracht."
+        ],
+        [
+            "Die Hakenvariante passt an Kippfenster, die Klebevariante auf glatte Flächen.",
+            "Die Hakenvariante passt an Glasbalkonflügel, die Klebevariante auf glatte Flächen."
+        ],
+        [
+            "Als Mieter oder bei Rahmen, die Sie nicht anfassen möchten, bieten sich Klebeband, Haken oder Magnet an.",
+            "Als Mieter oder bei Rahmen, die Sie nicht anfassen möchten, bieten sich Klebeband oder Magnet an; Haken gibt es nur am Glasbalkon."
+        ],
+        [
+            "Haken: Sie funktionieren nur an öffnenden Flügeln",
+            "Haken: Sie funktionieren nur an Glasbalkonflügeln"
+        ],
+        [
+            "der Typ mit Haken hängt im Profil des Flügels,",
+            "der Typ mit Haken hängt im Profil des Glasbalkonflügels,"
+        ],
+        [
+            "Wer nicht bohren möchte, wählt Klebeband, Haken oder Magnet. Der Typ mit Haken lässt sich leicht entfernen.",
+            "Wer nicht bohren möchte, wählt Klebeband oder Magnet. Der Typ mit Magnet lässt sich leicht entfernen."
+        ],
+        [
+            "Mieter, die nicht bohren möchten, sind mit Klebeband oder Haken besser bedient.",
+            "Mieter, die nicht bohren möchten, sind am Fenster mit Klebeband besser bedient."
+        ],
+        [
+            "Schauen Sie sich den Typ <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\" rel=\"noopener noreferrer\">mit Haken</a> an.",
+            "Schauen Sie sich den Typ <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-portrait/\" rel=\"noopener noreferrer\">mit Portray</a> an."
+        ],
+        [
+            "Wenn Sie nicht bohren möchten, wählen Sie den Typ mit Klebeband oder Haken.",
+            "Wenn Sie nicht bohren möchten, wählen Sie den Typ mit Klebeband."
+        ],
+        [
+            "Bereitet Ihnen eine dieser Bedingungen Probleme, denken Sie an den Typ mit Schrauben oder Haken.",
+            "Bereitet Ihnen eine dieser Bedingungen Probleme, denken Sie an den Typ mit Schrauben oder Winkel."
+        ],
+        [
+            "Im Zweifel sind der Typ <a href=\"/de/plissee-mit-schrauben/\" rel=\"noopener noreferrer\">mit Schrauben</a> oder <a href=\"/de/plissee-mit-haken/\" rel=\"noopener noreferrer\">mit Haken</a> der sichere Weg, wo Klebeband zu schwach bleibt.",
+            "Im Zweifel sind der Typ <a href=\"/de/plissee-mit-schrauben/\" rel=\"noopener noreferrer\">mit Schrauben</a> oder <a href=\"/de/plissee-mit-winkel/\" rel=\"noopener noreferrer\">mit Winkel</a> der sichere Weg, wo Klebeband zu schwach bleibt."
+        ],
+        [
+            "Wenn Sie einen Typ ohne Bohrung möchten, sehen Sie sich die Variante <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\" rel=\"noopener noreferrer\">mit Haken</a> an.",
+            "Wenn Sie einen Typ ohne Bohrung möchten, sehen Sie sich die Variante <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> an."
+        ],
+        [
+            "Passt die Bauart nicht, kommt der Typ mit Klebeband oder Haken infrage.",
+            "Passt die Bauart nicht, kommt der Typ mit Klebeband oder Schrauben infrage."
+        ],
+        [
+            "Wer nicht bohren möchte, wählt den Typ mit Klebeband oder Haken.",
+            "Wer nicht bohren möchte, wählt den Typ mit Klebeband."
+        ],
+        [
+            "Wer nicht bohren möchte, schaut sich die Typen <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\" rel=\"noopener noreferrer\">mit Haken</a> an.",
+            "Wer nicht bohren möchte, schaut sich die Typen <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-portrait/\" rel=\"noopener noreferrer\">mit Portray</a> an."
+        ],
+        [
+            "Da es keinen Flügel gibt, ist der Typ mit Haken nicht anwendbar.",
+            "Der Typ mit Haken ist dem Glasbalkon vorbehalten und hier nicht anwendbar."
+        ],
+        [
+            "Beim Plissee gibt es einen Weg ohne Bohren: Das <em>Haken-Modell</em> wird an Kippfenstern befestigt, das verschraubte Modell geht in PVC-Rahmen.",
+            "Beim Plissee gibt es einen Weg ohne Bohren: Das <em>Klebe-Modell</em> haftet am glatten Rahmen, das verschraubte Modell geht in PVC-Rahmen."
+        ],
+        [
+            "Zur Wahl stehen Haken-, Klebe- oder Klemmfix-Systeme.",
+            "Zur Wahl stehen Klebe- oder Klemmfix-Systeme."
+        ],
+        [
+            "Beim Plissee wird das Haken-Modell an Kippfenstern befestigt.",
+            "Beim Plissee wird das Haken-Modell nur an Glasbalkonflügeln befestigt."
+        ],
+        [
+            "An Kippfenstern lässt sich das Haken-Plissee leicht anbringen und abnehmen.",
+            "Am Glasbalkonflügel lässt sich das Haken-Plissee leicht anbringen und abnehmen."
+        ],
+        [
+            "Wer nicht bohren möchte, etwa als Mieter, findet Optionen zum Einhängen oder Aufkleben.",
+            "Wer nicht bohren möchte, etwa als Mieter, findet eine Option zum Aufkleben."
+        ],
+        [
+            "Bleibt das Problem, schauen Sie sich den Typ <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-haken/\" rel=\"noopener noreferrer\">mit Haken</a> an.",
+            "Bleibt das Problem, schauen Sie sich den Typ <a href=\"/de/plissee-mit-klebeband/\" rel=\"noopener noreferrer\">mit Klebeband</a> oder <a href=\"/de/plissee-mit-schrauben/\" rel=\"noopener noreferrer\">mit Schrauben</a> an."
+        ],
+        [
+            "Bei Typen mit Schrauben, Haken und Clips wird das Plissee vom Halter getrennt und am selben Fenster wieder eingesetzt.",
+            "Bei Typen mit Schrauben, Haken und Clips wird das Plissee vom Halter getrennt und an derselben Stelle wieder eingesetzt."
+        ],
+        [
+            "Typen mit Klebeband, Haken und Portrait werden ohne Bohrlöcher montiert.",
+            "Typen mit Klebeband und Portrait werden ohne Bohrlöcher montiert; am Glasbalkon gibt es auch den Typ mit Haken."
+        ],
+        [
+            "Auf dem Fensterflügel (mit Schrauben, Haken oder Klebeband)",
+            "Auf dem Fensterflügel (mit Schrauben oder Klebeband; am Glasbalkon mit Haken)"
+        ],
+        [
+            "Eine weitere Montage ohne Bohren ist das Hakensystem;",
+            "Am Glasbalkon ist das Hakensystem eine weitere Montage ohne Bohren;"
+        ],
+        [
+            "Die Haken werden in das Profil des Fensterflügels eingehängt",
+            "Die Haken werden in das Profil des Glasbalkonflügels eingehängt"
+        ],
+        [
+            "Öffnende Fenster- und Glasbalkonflügel",
+            "Nur Glasbalkonflügel"
+        ]
+    ],
+    "fr": [
+        [
+            "Les crochets s'accrochent au profilé de l'ouvrant",
+            "Les crochets s'accrochent au profilé de l'ouvrant d'un balcon vitré"
+        ],
+        [
+            "Si vous ne pouvez pas percer, il existe des <strong>options à crochets et klemmfix</strong>.",
+            "Si vous ne pouvez pas percer, il existe des <strong>options adhésives et klemmfix</strong>."
+        ],
+        [
+            "un modèle à crochets ou klemmfix règle le problème",
+            "un modèle adhésif ou klemmfix règle le problème"
+        ],
+        [
+            "Le modèle à crochets se fixe aux ouvrants, il se met en place et se retire facilement.",
+            "Le modèle à crochets se fixe uniquement à l’ouvrant d’un balcon vitré, il se met en place et se retire facilement."
+        ],
+        [
+            "En location, cette différence est décisive : une option à crochets ou klemmfix ne laisse aucune trace sur le dormant.",
+            "En location, cette différence est décisive : une option adhésive ou klemmfix ne perce pas le dormant."
+        ],
+        [
+            "Se pose sans percer l’ouvrant ; des versions à crochets, vissées et adhésives existent.",
+            "Se pose sans percer l’ouvrant avec la version adhésive ; sur un balcon vitré, il existe une version à crochets."
+        ],
+        [
+            "Le locataire qui ne peut pas percer regarde l’option à crochets ou klemmfix du plissé.",
+            "Le locataire qui ne peut pas percer regarde l’option adhésive ou klemmfix du plissé."
+        ],
+        [
+            "un plissé à crochets ou klemmfix règle le problème",
+            "un plissé adhésif ou klemmfix règle le problème"
+        ],
+        [
+            "Le type à crochets se met en place et se retire facilement sur les fenêtres ouvrantes.",
+            "Le type à crochets se met en place et se retire facilement sur l’ouvrant d’un balcon vitré."
+        ],
+        [
+            "Les options à crochets, adhésives et klemmfix se posent sans percer.",
+            "Les options adhésives et klemmfix se posent sans percer."
+        ],
+        [
+            "Le type à crochets se suspend aux fenêtres ouvrantes et se retire.",
+            "Le type à crochets se suspend uniquement à l’ouvrant d’un balcon vitré et se retire."
+        ],
+        [
+            "Une pose sans perceuse est possible ; la fixation peut se faire à crochets, par vis ou par adhésif.",
+            "Une pose sans perceuse est possible ; on utilise l'adhésif sur une fenêtre et les crochets sur un balcon vitré."
+        ],
+        [
+            "Le modèle à crochets se pose sur les fenêtres ouvrantes ;",
+            "Le modèle à crochets se pose uniquement sur l’ouvrant d’un balcon vitré ;"
+        ],
+        [
+            "Se pose sans percer l’ouvrant ; au choix à crochets, à visser ou adhésif.",
+            "Se pose sans percer l’ouvrant ; adhésif sur une fenêtre, à crochets sur un balcon vitré."
+        ],
+        [
+            "Si non, un store plissé à crochets, adhésif ou Klemmfix règle la question.",
+            "Si non, un store plissé adhésif ou Klemmfix règle la question."
+        ],
+        [
+            "Sur les fenêtres ouvrantes, le modèle à crochets fait l’affaire ; il se retire facilement.",
+            "Sur l’ouvrant d’un balcon vitré, le modèle à crochets fait l’affaire ; il se retire facilement."
+        ],
+        [
+            "Se pose sans percer avec les options à crochets, adhésive et Klemmfix.",
+            "Se pose sans percer avec les options adhésive et Klemmfix."
+        ],
+        [
+            "Le modèle à crochets se pose et se retire facilement sur les fenêtres ouvrantes.",
+            "Le modèle à crochets se pose et se retire facilement sur l’ouvrant d’un balcon vitré."
+        ],
+        [
+            "Il offre trois solutions sans perceuse : à crochets, adhésive et klemmfix.",
+            "Il offre des solutions sans perceuse : adhésive, klemmfix et, sur un balcon vitré, à crochets."
+        ],
+        [
+            "Le modèle à crochets convient aux fenêtres ouvrantes.",
+            "Le modèle à crochets convient à l’ouvrant d’un balcon vitré."
+        ],
+        [
+            "Pour éviter de percer, regardez d’abord les modèles Klemmfix et à crochets.",
+            "Pour éviter de percer, regardez d’abord les modèles Klemmfix et adhésifs."
+        ],
+        [
+            "Certains modèles se passent de perceuse : à crochets, à visser, adhésifs.",
+            "Certains modèles se passent de perceuse : adhésifs, Klemmfix et, sur un balcon vitré, à crochets."
+        ],
+        [
+            "Si la perceuse est interdite, les voies du plissé à crochets, adhésive et klemmfix entrent en jeu.",
+            "Si la perceuse est interdite, les voies du plissé adhésive et klemmfix entrent en jeu."
+        ],
+        [
+            "Pour les locataires, les versions à crochets et klemmfix ne laissent pas de traces sur le cadre.",
+            "Pour les locataires, les versions adhésive et klemmfix ne percent pas le cadre."
+        ],
+        [
+            "Il se monte sans perceuse avec des crochets, de l’adhésif ou du klemmfix.",
+            "Il se monte sans perceuse avec de l’adhésif ou du klemmfix."
+        ],
+        [
+            "Le type à crochets se fixe sur les fenêtres ouvrantes et se pose et se retire facilement.",
+            "Le type à crochets se fixe uniquement sur l’ouvrant d’un balcon vitré et se pose et se retire facilement."
+        ],
+        [
+            "Pour une pose sans perçage, il y a les crochets, l’adhésif ou le klemmfix.",
+            "Pour une pose sans perçage, il y a l’adhésif ou le klemmfix."
+        ],
+        [
+            "les modèles à crochets et klemmfix se posent sans perçage.",
+            "les modèles adhésifs et klemmfix se posent sans perçage."
+        ],
+        [
+            "Sur une fenêtre ouvrante, le modèle à crochets convient et se démonte et se remet facilement.",
+            "Sur l’ouvrant d’un balcon vitré, le modèle à crochets convient et se démonte et se remet facilement."
+        ],
+        [
+            "Les modèles klemmfix, à crochets et adhésifs se posent sur le battant sans perçage.",
+            "Les modèles klemmfix et adhésifs se posent sur le battant sans perçage."
+        ],
+        [
+            "Le modèle à crochets se retire et se remet sur les fenêtres ouvrantes.",
+            "Le modèle à crochets se retire et se remet sur l’ouvrant d’un balcon vitré."
+        ],
+        [
+            "Les types à crochets, adhésifs et klemmfix se posent sans perçage.",
+            "Les types adhésifs et klemmfix se posent sans perçage."
+        ],
+        [
+            "Sans perçage, avec crochets, adhésif ou klemmfix",
+            "Sans perçage, avec adhésif ou klemmfix"
+        ],
+        [
+            "Sur une fenêtre ouvrante, le modèle à crochets tient et se retire facilement.",
+            "Sur l’ouvrant d’un balcon vitré, le modèle à crochets tient et se retire facilement."
+        ],
+        [
+            "Se pose sur le battant sans perçage ; il existe des versions à crochets, à vis et adhésives.",
+            "Se pose sur le battant sans perçage avec la version adhésive ; sur un balcon vitré, il existe aussi une version à crochets."
+        ],
+        [
+            "Ouvrants de fenêtre et de balcon vitré",
+            "Ouvrants de balcon vitré uniquement"
+        ],
+        [
+            "Si vous êtes locataire ou ne voulez pas toucher au profilé, le ruban adhésif, les crochets ou l'aimant s'imposent.",
+            "Si vous êtes locataire ou ne voulez pas toucher au profilé, le ruban adhésif ou l'aimant s'imposent ; les crochets servent uniquement sur un balcon vitré."
+        ],
+        [
+            "À crochets : ne fonctionne que sur les ouvrants ; exige un profilé plat pour poser le crochet.",
+            "À crochets : ne fonctionne que sur l'ouvrant d'un balcon vitré ; exige un profilé plat pour poser le crochet."
+        ],
+        [
+            "Pour les locataires qui refusent de percer, le type adhésif ou à crochets convient mieux.",
+            "Pour les locataires qui refusent de percer une fenêtre, le type adhésif convient mieux."
+        ],
+        [
+            "Regardez le type <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésif</a> ou <a href=\"/fr/store-plisse-a-crochets/\" rel=\"noopener noreferrer\">à crochets</a>.",
+            "Regardez le type <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésif</a> ou <a href=\"/fr/store-plisse-portrait/\" rel=\"noopener noreferrer\">portray</a>."
+        ],
+        [
+            "Si l&#039;une de ces conditions vous gêne, envisagez le type vissé ou à crochets.",
+            "Si l&#039;une de ces conditions vous gêne, envisagez le type vissé ou à consoles."
+        ],
+        [
+            "le type <a href=\"/fr/store-plisse-visse/\" rel=\"noopener noreferrer\">vissé</a> ou <a href=\"/fr/store-plisse-a-crochets/\" rel=\"noopener noreferrer\">à crochets</a> est la voie sûre",
+            "le type <a href=\"/fr/store-plisse-visse/\" rel=\"noopener noreferrer\">vissé</a> ou <a href=\"/fr/store-plisse-a-consoles/\" rel=\"noopener noreferrer\">à consoles</a> est la voie sûre"
+        ],
+        [
+            "Si vous voulez un type sans perçage, regardez l&#039;option <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésive</a> ou <a href=\"/fr/store-plisse-a-crochets/\" rel=\"noopener noreferrer\">à crochets</a>.",
+            "Si vous voulez un type sans perçage, regardez l&#039;option <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésive</a>."
+        ],
+        [
+            "Si la structure ne convient pas, on envisage le type adhésif ou à crochets.",
+            "Si la structure ne convient pas, on envisage le type adhésif ou vissé."
+        ],
+        [
+            "Qui ne veut pas percer doit regarder le type <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésif</a> ou <a href=\"/fr/store-plisse-a-crochets/\" rel=\"noopener noreferrer\">à crochets</a>.",
+            "Qui ne veut pas percer doit regarder le type <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésif</a> ou <a href=\"/fr/store-plisse-portrait/\" rel=\"noopener noreferrer\">portray</a>."
+        ],
+        [
+            "Le store plissé offre une voie sans perçage : le modèle <em>à crochets</em> se fixe sur les fenêtres oscillo-battantes, le modèle vissé entre dans les cadres en PVC.",
+            "Le store plissé offre une voie sans perçage : le modèle <em>adhésif</em> tient sur un cadre plat, le modèle vissé entre dans les cadres en PVC."
+        ],
+        [
+            "Pour le store plissé, le modèle à crochets se fixe sur les fenêtres oscillo-battantes.",
+            "Pour le store plissé, le modèle à crochets se fixe uniquement sur l’ouvrant d’un balcon vitré."
+        ],
+        [
+            "Sur les fenêtres oscillo-battantes, le store plissé à crochets se pose et se retire facilement.",
+            "Sur l’ouvrant d’un balcon vitré, le store plissé à crochets se pose et se retire facilement."
+        ],
+        [
+            "Pour le locataire qui ne veut pas percer, il existe des options à crochets ou adhésives.",
+            "Pour le locataire qui ne veut pas percer, il existe une option adhésive."
+        ],
+        [
+            "Si le problème persiste, regardez le type <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésif</a> ou <a href=\"/fr/store-plisse-a-crochets/\" rel=\"noopener noreferrer\">à crochets</a>.",
+            "Si le problème persiste, regardez le type <a href=\"/fr/store-plisse-adhesif/\" rel=\"noopener noreferrer\">adhésif</a> ou <a href=\"/fr/store-plisse-visse/\" rel=\"noopener noreferrer\">vissé</a>."
+        ],
+        [
+            "Pour les types vissé, à crochets et à clips, le store se sépare du support et se remet sur la même fenêtre.",
+            "Pour les types vissé, à crochets et à clips, le store se sépare du support et se remet au même endroit."
+        ],
+        [
+            "Les types adhésif, à crochets et portrait se posent sans perçage.",
+            "Les types adhésif et portrait se posent sans perçage ; sur un balcon vitré, il existe aussi le type à crochets."
+        ],
+        [
+            "Si vous ne voulez pas percer, les options à crochets, adhésives ou klemmfix du store plissé conviennent.",
+            "Si vous ne voulez pas percer, les options adhésives ou klemmfix du store plissé conviennent."
+        ],
+        [
+            "Pour le locataire qui ne peut pas percer, le plissé propose des voies à crochets, adhésives et klemmfix.",
+            "Pour le locataire qui ne peut pas percer, le plissé propose des voies adhésives et klemmfix."
+        ],
+        [
+            "Si vous êtes locataire, les types à crochets, adhésifs et klemmfix du plissé n’exigent pas de perceuse.",
+            "Si vous êtes locataire, les types adhésifs et klemmfix du plissé n’exigent pas de perceuse."
+        ],
+        [
+            "Si vous ne pouvez pas percer, regardez les modèles de store plissé à crochets, adhésifs ou Klemmfix.",
+            "Si vous ne pouvez pas percer, regardez les modèles de store plissé adhésifs ou Klemmfix."
+        ],
+        [
+            "Si vous ne voulez pas percer, les versions du plissé à crochets, adhésive ou klemmfix conviennent.",
+            "Si vous ne voulez pas percer, les versions du plissé adhésive ou klemmfix conviennent."
+        ],
+        [
+            "Si le propriétaire ne l’autorise pas, les modèles de store plissé à crochets, adhésifs ou Klemmfix sont la solution.",
+            "Si le propriétaire ne l’autorise pas, les modèles de store plissé adhésifs ou Klemmfix sont la solution."
+        ],
+        [
+            "Si l’on ne peut pas percer, le plissé à crochets, adhésif ou klemmfix fait l’affaire.",
+            "Si l’on ne peut pas percer, le plissé adhésif ou klemmfix fait l’affaire."
+        ],
+        [
+            "Si vous ne pouvez pas percer, les versions klemmfix, à crochets et adhésives du store plissé sont adaptées.",
+            "Si vous ne pouvez pas percer, les versions klemmfix et adhésives du store plissé sont adaptées."
+        ],
+        [
+            "Si l’on ne perce pas, le store plissé, avec ses versions à crochets et adhésives, est une solution simple.",
+            "Si l’on ne perce pas, le store plissé, avec sa version adhésive, est une solution simple."
+        ],
+        [
+            "Pour le plissé, les versions à crochets et klemmfix se posent sur le battant sans perçage.",
+            "Pour le plissé, les versions adhésive et klemmfix se posent sur le battant sans perçage."
+        ],
+        [
+            "Le type à crochets se pose sur les fenêtres ouvrantes, le type adhésif sur les surfaces lisses.",
+            "Le type à crochets se pose sur l'ouvrant d'un balcon vitré, le type adhésif sur les surfaces lisses."
+        ],
+        [
+            "le type à crochets s'accroche au profilé de l'ouvrant,",
+            "le type à crochets s'accroche au profilé de l'ouvrant d'un balcon vitré,"
+        ],
+        [
+            "Si vous ne voulez pas percer, le type adhésif, à crochets ou magnétique convient. Le type à crochets se retire facilement.",
+            "Si vous ne voulez pas percer, le type adhésif ou magnétique convient. Le type magnétique se retire facilement."
+        ],
+        [
+            "Si vous ne voulez pas percer, choisissez le type adhésif ou à crochets.",
+            "Si vous ne voulez pas percer, choisissez le type adhésif."
+        ],
+        [
+            "Si vous ne voulez pas percer, le type adhésif ou à crochets convient.",
+            "Si vous ne voulez pas percer, le type adhésif convient."
+        ],
+        [
+            "Faute d'ouvrant, le type à crochets est inapplicable.",
+            "Le type à crochets est réservé au balcon vitré ; il ne s'utilise pas ici."
+        ],
+        [
+            "Les options sont les systèmes à crochets, adhésifs ou klemmfix.",
+            "Les options sont les systèmes adhésifs ou klemmfix."
+        ],
+        [
+            "Sur l'ouvrant (vissé, à crochets, adhésif)",
+            "Sur l'ouvrant (vissé, adhésif ; à crochets sur balcon vitré)"
+        ],
+        [
+            "Une autre façon de poser sans percer est le système à crochets ;",
+            "Sur un balcon vitré, une autre façon de poser sans percer est le système à crochets ;"
+        ]
+    ],
+    "nl": [
+        [
+            "Wie niet mag boren, heeft <strong>opties met haken en klemmfix</strong>.",
+            "Wie niet mag boren, heeft <strong>opties met tape en klemmfix</strong>."
+        ],
+        [
+            "Zo niet, dan lost een model met haken of klemmfix het op;",
+            "Zo niet, dan lost een model met tape of klemmfix het op;"
+        ],
+        [
+            "Het model met haken wordt aan raamvleugels gehangen en is eenvoudig te plaatsen en weer weg te nemen.",
+            "Het model met haken wordt alleen aan de vleugel van een glazen balkon gehangen en is eenvoudig te plaatsen en weer weg te nemen."
+        ],
+        [
+            "In een huurwoning is dit verschil doorslaggevend: een optie met haken of klemmfix laat geen sporen achter op het kozijn.",
+            "In een huurwoning is dit verschil doorslaggevend: een optie met tape of klemmfix vraagt geen boorgaten in het kozijn."
+        ],
+        [
+            "Te plaatsen zonder in de raamvleugel te boren; er zijn typen met haken, schroeven en tape.",
+            "Met het type met tape te plaatsen zonder in de raamvleugel te boren; bij een glazen balkon is er het type met haken."
+        ],
+        [
+            "Een huurder die niet mag boren, kijkt naar de optie met haken of klemmfix van plissé.",
+            "Een huurder die niet mag boren, kijkt naar de optie met tape of klemmfix van plissé."
+        ],
+        [
+            "Zo niet, dan lost plissé met haken of klemmfix het op;",
+            "Zo niet, dan lost plissé met tape of klemmfix het op;"
+        ],
+        [
+            "Het type met haken is op openslaande ramen eenvoudig te plaatsen en weer weg te nemen.",
+            "Het type met haken is op de vleugel van een glazen balkon eenvoudig te plaatsen en weer weg te nemen."
+        ],
+        [
+            "Opties met haken, tape en klemmfix zijn zonder boren te plaatsen.",
+            "Opties met tape en klemmfix zijn zonder boren te plaatsen."
+        ],
+        [
+            "Het type met haken wordt aan openslaande ramen gehangen en weer weggenomen.",
+            "Het type met haken wordt alleen aan de vleugel van een glazen balkon gehangen en weer weggenomen."
+        ],
+        [
+            "Montage zonder boor is mogelijk; de bevestiging kan met haken, schroeven of tape.",
+            "Montage zonder boor is mogelijk; bij een raam met tape, bij een glazen balkon met haken."
+        ],
+        [
+            "Het type met haken past op te openen ramen;",
+            "Het type met haken past alleen op de vleugel van een glazen balkon;"
+        ],
+        [
+            "Wordt zonder boren aan de raamvleugel bevestigd; kies uit haken, schroeven of plakken.",
+            "Is zonder boren aan de vleugel te bevestigen; bij een raam met plakken, bij een glazen balkon met haken."
+        ],
+        [
+            "Zo niet, dan lost een plisségordijn met haken, plakbevestiging of Klemmfix het op.",
+            "Zo niet, dan lost een plisségordijn met plakbevestiging of Klemmfix het op."
+        ],
+        [
+            "Op te openen ramen doet het type met haken het werk;",
+            "Op de vleugel van een glazen balkon doet het type met haken het werk;"
+        ],
+        [
+            "Zonder boren te monteren met de opties haken, plakken en Klemmfix.",
+            "Zonder boren te monteren met de opties plakken en Klemmfix."
+        ],
+        [
+            "Het model met haken is bij te openen ramen makkelijk te plaatsen en te verwijderen.",
+            "Het model met haken is bij de vleugel van een glazen balkon makkelijk te plaatsen en te verwijderen."
+        ],
+        [
+            "Het biedt drie manieren zonder boor: met haken, klevend en klemmfix.",
+            "Het biedt manieren zonder boor: klevend, klemmfix en bij een glazen balkon met haken."
+        ],
+        [
+            "Het type met haken werkt op te openen ramen.",
+            "Het type met haken werkt op de vleugel van een glazen balkon."
+        ],
+        [
+            "Wilt u het zonder boren oplossen, kijk dan eerst naar de typen Klemmfix en met haken.",
+            "Wilt u het zonder boren oplossen, kijk dan eerst naar de typen Klemmfix en met plakbevestiging."
+        ],
+        [
+            "Er zijn typen zonder boor: met haken, schroeven of plakken.",
+            "Er zijn typen zonder boor: plakken, Klemmfix en bij een glazen balkon met haken."
+        ],
+        [
+            "Is de boor taboe, dan komen de wegen van het plisségordijn met haken, klevend en klemmfix in beeld.",
+            "Is de boor taboe, dan komen de wegen van het plisségordijn klevend en met klemmfix in beeld."
+        ],
+        [
+            "Voor huurders laten de types met haken en klemmfix geen sporen na op het kozijn.",
+            "Voor huurders vragen de types klevend en klemmfix geen boorgaten in het kozijn."
+        ],
+        [
+            "Het wordt zonder boor gemonteerd met haken, kleefmiddel of klemmfix.",
+            "Het wordt zonder boor gemonteerd met kleefmiddel of klemmfix."
+        ],
+        [
+            "Het type met haken hangt aan te openen ramen en is makkelijk te plaatsen en te verwijderen.",
+            "Het type met haken hangt alleen aan de vleugel van een glazen balkon en is makkelijk te plaatsen en te verwijderen."
+        ],
+        [
+            "Om zonder boren te monteren zijn er haken, klevend of klemmfix.",
+            "Om zonder boren te monteren is er de keuze klevend of klemmfix."
+        ],
+        [
+            "dan is het antwoord plissé; modellen met haken en klemmfix gaan zonder boren op.",
+            "dan is het antwoord plissé; zelfklevende modellen en klemmfix gaan zonder boren op."
+        ],
+        [
+            "Aan een draai-kiepraam werkt het type met haken, en het is makkelijk te verwijderen en weer op te hangen.",
+            "Aan de vleugel van een glazen balkon werkt het type met haken, en het is makkelijk te verwijderen en weer op te hangen."
+        ],
+        [
+            "Klemmfix-, haak- en kleefvarianten zitten zonder boren op het raamblad.",
+            "Klemmfix- en kleefvarianten zitten zonder boren op het raamblad."
+        ],
+        [
+            "Het type met haken is bij draai-kiepramen weg te nemen en terug te hangen.",
+            "Het type met haken is bij de vleugel van een glazen balkon weg te nemen en terug te hangen."
+        ],
+        [
+            "Typen met haken, kleefstrip en klemmfix gaan zonder boren op.",
+            "Typen met kleefstrip en klemmfix gaan zonder boren op."
+        ],
+        [
+            "Zonder boren, met haken, kleefstrip of klemmfix",
+            "Zonder boren, met kleefstrip of klemmfix"
+        ],
+        [
+            "Aan een draai-kiepraam houdt het type met haken en het is makkelijk te verwijderen.",
+            "Aan de vleugel van een glazen balkon houdt het type met haken en het is makkelijk te verwijderen."
+        ],
+        [
+            "Zit zonder boren op het raamblad; er zijn varianten met haken, schroeven en kleefstrip.",
+            "Zit met kleefstrip zonder boren op het raamblad; bij een glazen balkon is er ook een variant met haken."
+        ],
+        [
+            "De haken worden aan het profiel van de raamvleugel gehangen",
+            "De haken worden aan het vleugelprofiel van een glazen balkon gehangen"
+        ],
+        [
+            "Dan komen tape, haken of een magneet naar voren.",
+            "Dan komen tape of een magneet naar voren; haken worden alleen bij een glazen balkon gebruikt."
+        ],
+        [
+            "Haken: werkt alleen op draaiende vleugels",
+            "Haken: werkt alleen op de vleugel van een glazen balkon"
+        ],
+        [
+            "het type met haken hangt aan het profiel van een draaiende vleugel",
+            "het type met haken hangt aan het vleugelprofiel van een glazen balkon"
+        ],
+        [
+            "Wilt u niet boren, dan zijn de types met tape, haken of magneet geschikt. Het type met haken is eenvoudig te verwijderen.",
+            "Wilt u niet boren, dan zijn de types met tape of magneet geschikt. Het type met magneet is eenvoudig te verwijderen."
+        ],
+        [
+            "Voor huurders die niet willen boren zijn de types met tape of haken geschikter.",
+            "Voor huurders die niet willen boren is het type met tape geschikter."
+        ],
+        [
+            "Kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\" rel=\"noopener noreferrer\">met haken</a>.",
+            "Kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-portrait/\" rel=\"noopener noreferrer\">met portrait</a>."
+        ],
+        [
+            "Wilt u niet boren, kies dan het type met tape of haken.",
+            "Wilt u niet boren, kies dan het type met tape."
+        ],
+        [
+            "Heeft u met een van deze omstandigheden te maken, overweeg dan het type met schroeven of haken.",
+            "Heeft u met een van deze omstandigheden te maken, overweeg dan het type met schroeven of beugels."
+        ],
+        [
+            "Bij twijfel is het type <a href=\"/nl/plissegordijn-met-schroeven/\" rel=\"noopener noreferrer\">met schroeven</a> of <a href=\"/nl/plissegordijn-met-haken/\" rel=\"noopener noreferrer\">met haken</a> de veilige weg waar tape tekortschiet.",
+            "Bij twijfel is het type <a href=\"/nl/plissegordijn-met-schroeven/\" rel=\"noopener noreferrer\">met schroeven</a> of <a href=\"/nl/plissegordijn-met-beugels/\" rel=\"noopener noreferrer\">met beugels</a> de veilige weg waar tape tekortschiet."
+        ],
+        [
+            "Wilt u een type zonder boren, kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\" rel=\"noopener noreferrer\">met haken</a>.",
+            "Wilt u een type zonder boren, kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a>."
+        ],
+        [
+            "Past de constructie niet, dan komt het type met tape of haken in aanmerking.",
+            "Past de constructie niet, dan komt het type met tape of schroeven in aanmerking."
+        ],
+        [
+            "Wilt u niet boren, dan zijn de types met tape of haken geschikt.",
+            "Wilt u niet boren, dan is het type met tape geschikt."
+        ],
+        [
+            "Wie niet wil boren, kijkt naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\" rel=\"noopener noreferrer\">met haken</a>.",
+            "Wie niet wil boren, kijkt naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-portrait/\" rel=\"noopener noreferrer\">met portrait</a>."
+        ],
+        [
+            "Omdat er geen vleugel is, is het type met haken niet toepasbaar.",
+            "Het type met haken is alleen bedoeld voor een glazen balkon en wordt hier niet gebruikt."
+        ],
+        [
+            "het <em>haakmodel</em> wordt aan kantelramen bevestigd, het geschroefde model gaat in pvc-kozijnen.",
+            "het <em>zelfklevende model</em> hecht op een vlak kozijn, het geschroefde model gaat in pvc-kozijnen."
+        ],
+        [
+            "De opties zijn haak-, kleef- of klemmfix-systemen.",
+            "De opties zijn kleef- of klemmfix-systemen."
+        ],
+        [
+            "Bij het plisségordijn wordt het haakmodel aan kantelramen bevestigd.",
+            "Bij het plisségordijn wordt het haakmodel alleen aan de vleugel van een glazen balkon bevestigd."
+        ],
+        [
+            "Aan kantelramen is het plisségordijn met haken gemakkelijk aan te brengen en weer te verwijderen.",
+            "Aan de vleugel van een glazen balkon is het plisségordijn met haken gemakkelijk aan te brengen en weer te verwijderen."
+        ],
+        [
+            "Voor huurders die niet willen boren, zijn er opties met haken of plakstrips.",
+            "Voor huurders die niet willen boren, is er de optie met plakstrips."
+        ],
+        [
+            "Blijft het probleem, kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-haken/\" rel=\"noopener noreferrer\">met haken</a>.",
+            "Blijft het probleem, kijk dan naar het type <a href=\"/nl/plissegordijn-met-tape/\" rel=\"noopener noreferrer\">met tape</a> of <a href=\"/nl/plissegordijn-met-schroeven/\" rel=\"noopener noreferrer\">met schroeven</a>."
+        ],
+        [
+            "Bij typen met schroeven, haken en klemmen komt het gordijn van de houder los en hangt het weer in hetzelfde raam.",
+            "Bij typen met schroeven, haken en klemmen komt het gordijn van de houder los en hangt het weer op dezelfde plek."
+        ],
+        [
+            "Typen met tape, haken en portrait-uitvoering monteert u zonder gaten.",
+            "Typen met tape en portrait-uitvoering monteert u zonder gaten; bij een glazen balkon is er ook het type met haken."
+        ],
+        [
+            "Wilt u niet boren, dan zijn de opties met haken, tape of klemmfix van het plisségordijn geschikt.",
+            "Wilt u niet boren, dan zijn de opties met tape of klemmfix van het plisségordijn geschikt."
+        ],
+        [
+            "Voor een huurder die niet kan boren, biedt plissé wegen met haken, tape en klemmfix.",
+            "Voor een huurder die niet kan boren, biedt plissé wegen met tape en klemmfix."
+        ],
+        [
+            "Bent u huurder, dan hebben de typen met haken, tape en klemmfix van plissé geen boor nodig.",
+            "Bent u huurder, dan hebben de typen met tape en klemmfix van plissé geen boor nodig."
+        ],
+        [
+            "Mag u niet boren, kijk dan naar de typen met haken, plakbevestiging of Klemmfix van het plisségordijn.",
+            "Mag u niet boren, kijk dan naar de typen met plakbevestiging of Klemmfix van het plisségordijn."
+        ],
+        [
+            "Wilt u niet boren, dan zijn de uitvoeringen van het plisségordijn met haken, klevend of klemmfix geschikt.",
+            "Wilt u niet boren, dan zijn de klevende of klemmfix-uitvoeringen van het plisségordijn geschikt."
+        ],
+        [
+            "Staat de verhuurder het niet toe, dan zijn de typen met haken, plakbevestiging of Klemmfix van het plisségordijn de oplossing.",
+            "Staat de verhuurder het niet toe, dan zijn de typen met plakbevestiging of Klemmfix van het plisségordijn de oplossing."
+        ],
+        [
+            "Mag u niet boren, dan voldoet het plisségordijn met haken, klevend of klemmfix.",
+            "Mag u niet boren, dan voldoet het plisségordijn klevend of met klemmfix."
+        ],
+        [
+            "Mag u niet boren, dan komen bij plissé de klemmfix-, haak- en kleefvarianten in beeld.",
+            "Mag u niet boren, dan komen bij plissé de klemmfix- en kleefvarianten in beeld."
+        ],
+        [
+            "Als er niet wordt geboord, is plissé met zijn haak- en kleefvarianten een eenvoudige weg.",
+            "Als er niet wordt geboord, is plissé met zijn kleefvariant een eenvoudige weg."
+        ],
+        [
+            "Bij plissé gaan de varianten met haken en klemmfix zonder boren op het raamblad.",
+            "Bij plissé gaan de varianten met kleefstrip en klemmfix zonder boren op het raamblad."
+        ],
+        [
+            "Het type met haken past op draai-kiepramen, het kleeftype op gladde vlakken.",
+            "Het type met haken past op de vleugel van een glazen balkon, het kleeftype op gladde vlakken."
+        ],
+        [
+            "Op het raamvleugel (schroeven, haken, tape)",
+            "Op de raamvleugel (schroeven, tape; bij een glazen balkon haken)"
+        ],
+        [
+            "Een andere manier om zonder boren te monteren is het hakensysteem;",
+            "Op een glazen balkon is een andere manier om zonder boren te monteren het hakensysteem;"
+        ],
+        [
+            "Draaiende raam- en glazen-balkonvleugels",
+            "Alleen vleugels van glazen balkons"
+        ]
+    ]
+}

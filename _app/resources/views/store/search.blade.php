@@ -11,10 +11,10 @@
         </div>
 
         @if ($autoCorrected !== null)
-            <p class="type-body break-words" data-search-corrected><strong>{{ $autoCorrected['corrected'] }}</strong> {{ __('search_results.corrected_lead') }} {{ __('search_results.corrected_instead') }} <x-store.link class="tap inline-flex min-h-11 items-center underline" :href="$autoCorrected['originalUrl']">{{ $query }}</x-store.link></p>
+            <p class="type-body break-words" data-search-corrected><strong>{{ $autoCorrected['corrected'] }}</strong> {{ __('search_results.corrected_lead') }} {{ __('search_results.corrected_instead') }} <x-store.link class="tap inline-flex min-h-11 items-center" :href="$autoCorrected['originalUrl']">{{ $query }}</x-store.link></p>
         @endif
         @if ($suggestion !== null)
-            <p class="type-body break-words">{{ __('store.search_page.did_you_mean') }} <x-store.link class="tap inline-flex min-h-11 items-center underline" :href="$suggestion['url']">{{ $suggestion['query'] }}</x-store.link>?</p>
+            <p class="type-body break-words">{{ __('store.search_page.did_you_mean') }} <x-store.link class="tap inline-flex min-h-11 items-center" :href="$suggestion['url']">{{ $suggestion['query'] }}</x-store.link>?</p>
         @endif
 
         @if ($query === '')
@@ -78,15 +78,15 @@
                         <h3 class="type-eyebrow">{{ __('store.search_groups.'.$group) }}</h3>
                         <ul>
                             @foreach (array_slice($items, 0, $contentPreview) as $item)
-                                <li><x-store.link class="tap inline-flex min-h-11 items-center break-words underline" :href="$item['url']">{{ $item['name'] }}</x-store.link></li>
+                                <li><x-store.link class="tap inline-flex min-h-11 items-center break-words" :href="$item['url']">{{ $item['name'] }}</x-store.link></li>
                             @endforeach
                         </ul>
                         @if (count($items) > $contentPreview)
                             <details>
-                                <summary class="tap type-label inline-flex min-h-11 cursor-pointer items-center underline">{{ __('search_results.show_more', ['count' => count($items)]) }}</summary>
+                                <summary class="tap type-label inline-flex min-h-11 cursor-pointer items-center">{{ __('search_results.show_more', ['count' => count($items)]) }}</summary>
                                 <ul>
                                     @foreach (array_slice($items, $contentPreview) as $item)
-                                        <li><x-store.link class="tap inline-flex min-h-11 items-center break-words underline" :href="$item['url']">{{ $item['name'] }}</x-store.link></li>
+                                        <li><x-store.link class="tap inline-flex min-h-11 items-center break-words" :href="$item['url']">{{ $item['name'] }}</x-store.link></li>
                                     @endforeach
                                 </ul>
                             </details>

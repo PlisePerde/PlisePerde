@@ -27,8 +27,12 @@ use App\Filament\Pages\SalesReport;
 use App\Filament\Pages\SearchAnalytics;
 use App\Filament\Pages\Seo\SeoAppointmentPage;
 use App\Filament\Pages\Seo\SeoBlogIndexPage;
+use App\Filament\Pages\Seo\SeoComparePage;
 use App\Filament\Pages\Seo\SeoContactPage;
+use App\Filament\Pages\Seo\SeoCookiePreferencesPage;
+use App\Filament\Pages\Seo\SeoFavoritesPage;
 use App\Filament\Pages\Seo\SeoHomePage;
+use App\Filament\Pages\Seo\SeoPrivacyRequestPage;
 use App\Filament\Pages\Seo\SeoSiteMapPage;
 use App\Filament\Pages\SeoReport;
 use App\Filament\Pages\Settings\AiBotSettingsPage;
@@ -137,6 +141,7 @@ use App\Filament\Resources\TaxClasses\TaxClassResource;
 use App\Filament\Resources\TextOverrides\TextOverrideResource;
 use App\Filament\Resources\UsageAreas\UsageAreaResource;
 use App\Filament\Resources\Users\UserResource;
+use App\Filament\Resources\Videos\VideoResource;
 use App\Filament\Resources\WarrantyPolicies\WarrantyPolicyResource;
 use App\Filament\Resources\Zones\ZoneResource;
 
@@ -257,6 +262,7 @@ final class AdminMenuMap
                 VarietiesInfoPageResource::class,
                 ModelsInfoPageResource::class,
                 ReviewsInfoPageResource::class,
+                VideoResource::class,
                 FaqResource::class,
                 FaqQuestionResource::class,
                 MenuEntry::tabbed('blog', [PostResource::class => 'blog_posts', BlogCategoryResource::class => 'blog_categories', SeoBlogIndexPage::class => 'blog_seo']),
@@ -277,6 +283,10 @@ final class AdminMenuMap
                 SeoContactPage::class,
                 SeoSiteMapPage::class,
                 SeoAppointmentPage::class,
+                SeoFavoritesPage::class,
+                SeoComparePage::class,
+                SeoCookiePreferencesPage::class,
+                SeoPrivacyRequestPage::class,
             ]),
         ];
     }

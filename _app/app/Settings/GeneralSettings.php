@@ -55,6 +55,9 @@ final class GeneralSettings extends Settings
 
     public ?string $owner_url = null;
 
+    /** The year the shop was founded: the structured data's `foundingDate` and the home page's about section. */
+    public ?int $founding_year = null;
+
     /** The owner's registered trade name, exactly as on its tax certificate (`parentOrganization.legalName`). */
     public ?string $owner_legal_name = null;
 
@@ -75,6 +78,21 @@ final class GeneralSettings extends Settings
     public int $admin_table_page_size;
 
     public ?int $dealer_number_start = null;
+
+    /**
+     * Countries outside the sales zones a dealer may still apply from (ISO codes, ADR-0846): shown on the dealership page beside the zone
+     * countries, with terms settled on application since the shop does not sell there itself.
+     *
+     * @var list<string>
+     */
+    public array $dealer_extra_countries = [];
+
+    /**
+     * The countries the dealership page shows first and large, in this order (ISO codes); one that is not in the network is skipped.
+     *
+     * @var list<string>
+     */
+    public array $dealer_featured_countries = [];
 
     public static function group(): string
     {

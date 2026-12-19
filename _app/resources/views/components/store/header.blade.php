@@ -1,4 +1,4 @@
-@props(['menu' => [], 'cartCount' => 0, 'cartUrl' => '#', 'accountUrl' => null, 'searchUrl' => null, 'homeUrl' => null, 'liveSearch' => true, 'minimal' => false, 'alternates' => []])
+@props(['menu' => [], 'cartCount' => 0, 'cartUrl' => '#', 'accountUrl' => null, 'searchUrl' => null, 'homeUrl' => null, 'liveSearch' => true, 'minimal' => false, 'alternates' => [], 'sticky' => true])
 
 @php
     $general = app(\App\Settings\GeneralSettings::class);
@@ -13,7 +13,7 @@
     $highlight = app(\App\Services\Store\HeaderHighlight::class)->current(app()->getLocale(), request()->getPathInfo());
 @endphp
 
-<header {{ $attributes->class('store-header relative hidden border-b border-border bg-surface lg:block') }}>
+<header {{ $attributes->class('store-header relative hidden border-b border-border bg-surface lg:block') }} @if ($sticky && ! $minimal) data-sticky-menu @endif>
     @unless ($minimal)
         <x-store.topbar :alternates="$alternates" />
     @endunless
@@ -26,7 +26,7 @@
                 @if ($minimal)
                     {{-- Checkout: a plain bar, no menu to leave the form by accident (accessibility.md landmarks). --}}
                     <div class="flex-1"></div>
-                    <x-store.link :href="app(\App\Services\Routing\StorePages::class)->url('cart')" class="tap type-body inline-flex min-w-0 items-center gap-2 underline"><x-store.icon name="arrow-left" />{{ __('storefront_states.back_to_cart') }}</x-store.link>
+                    <x-store.link :href="app(\App\Services\Routing\StorePages::class)->url('cart')" class="tap type-body inline-flex min-w-0 items-center gap-2"><x-store.icon name="arrow-left" />{{ __('storefront_states.back_to_cart') }}</x-store.link>
                 @else
                     <div class="store-header-search flex min-w-0 justify-center" data-header-search>
                         @if ($liveSearch)
@@ -62,7 +62,9 @@
         </div>
     </div>
     @unless ($minimal)
-    <div class="border-t border-border">
+    {{-- On a wide screen the menu row leaves the header with the scroll and stays at the top of the window as a frosted bar (header.css, sticky-menu.js); the slot keeps its place in the page. --}}
+    <div class="header-menu-slot" data-menu-slot>
+    <div class="header-menu-bar border-t border-border" data-menu-bar>
         <div class="container-page">
         <nav aria-label="{{ __('store.main_menu') }}" @if ($menuProducts) x-data="mainMenu(@js($menuProductsOptions))" class="relative" @endif>
             {{-- The highlighted link (ADR-0828) is a column of its own on the right; header.css decides how much of it the row has room for. --}}
@@ -103,6 +105,7 @@
             @endif
         </nav>
         </div>
+    </div>
     </div>
     @endunless
 </header>

@@ -25,7 +25,7 @@ return [
         'consent_whatsapp' => 'Ik wil aanbiedingen en nieuws via WhatsApp ontvangen',
     ],
     'register' => [
-        'privacy_notice' => 'Hoe uw persoonsgegevens worden verwerkt, leest u in: <a href=":url" target="_blank" rel="noopener" class="underline">:name</a>.',
+        'privacy_notice' => 'Hoe uw persoonsgegevens worden verwerkt, leest u in: <a href=":url" target="_blank" rel="noopener">:name</a>.',
     ],
     'security' => [
         'other_devices' => 'Op andere apparaten uitloggen',

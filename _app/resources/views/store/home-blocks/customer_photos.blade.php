@@ -6,7 +6,7 @@
             <li class="flex min-w-0 flex-col gap-title-desc-tight">
                 <img src="{{ $photo['src'] }}" alt="{{ __('gallery.photo', ['product' => $photo['product']]) }}" @if (filled(__('gallery.photo', ['product' => $photo['product']]))) title="{{ __('gallery.photo', ['product' => $photo['product']]) }}" @endif width="600" height="600" loading="lazy" decoding="async" class="aspect-square w-full object-cover">
                 @if ($photo['url'] !== null)
-                    <x-store.link :href="$photo['url']" class="tap type-item-title inline-flex min-h-11 items-center break-words underline">{{ $photo['product'] }}</x-store.link>
+                    <x-store.link :href="$photo['url']" class="tap type-item-title inline-flex min-h-11 items-center break-words">{{ $photo['product'] }}</x-store.link>
                 @endif
             </li>
         @endforeach

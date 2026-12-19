@@ -41,6 +41,16 @@ final class MediaException extends RuntimeException
         return new self('type_refused');
     }
 
+    public static function videoTooLarge(): self
+    {
+        return new self('video_too_large');
+    }
+
+    public static function videoUnreadable(): self
+    {
+        return new self('video_unreadable');
+    }
+
     public static function pixelsRefused(): self
     {
         return new self('pixels_refused');

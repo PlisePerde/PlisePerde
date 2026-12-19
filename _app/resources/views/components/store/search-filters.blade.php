@@ -41,7 +41,7 @@
     <div @class(['flex flex-wrap items-center gap-action sm:col-span-2', 'lg:col-span-6' => ! $column, 'lg:col-span-1' => $column])>
         <x-store.button type="submit" variant="secondary">{{ __('search_results.apply') }}</x-store.button>
         @if ($filters['active'] || ! $state->isDefaultSort())
-            <x-store.link class="tap type-label inline-flex items-center underline" :href="app(\App\Services\Routing\StorePages::class)->url('search', ['q' => $query])">{{ __('search_results.reset') }}</x-store.link>
+            <x-store.link class="tap type-label inline-flex items-center" :href="app(\App\Services\Routing\StorePages::class)->url('search', ['q' => $query])">{{ __('search_results.reset') }}</x-store.link>
         @endif
     </div>
 </form>

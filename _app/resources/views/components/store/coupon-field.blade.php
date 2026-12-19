@@ -29,12 +29,12 @@
                     @endif
                 </span>
             </p>
-            <button type="button" class="tap inline-flex items-center underline" {{ $removeAttributes }} data-coupon-remove>{{ __('commerce.coupon.remove') }}</button>
+            <button type="button" class="tap inline-flex items-center" {{ $removeAttributes }} data-coupon-remove>{{ __('commerce.coupon.remove') }}</button>
         </div>
     @else
         @if ($folds)
             <details @if ($unfolded) open @endif wire:ignore.self data-coupon-fold>
-                <summary class="tap type-label flex cursor-pointer items-center underline">{{ __('ds2_checkout.coupon_toggle') }}</summary>
+                <summary class="tap type-label flex cursor-pointer items-center">{{ __('ds2_checkout.coupon_toggle') }}</summary>
         @endif
         <{{ $tag }} class="flex min-w-0 flex-col gap-action" @if ($form) wire:submit="{{ $submit }}" @endif @if ($busy) aria-busy="true" @endif>
             <x-store.field :name="$name" :label="__('store.coupon.label')" :error="$error" class="min-w-0">

@@ -29,7 +29,9 @@ return [
         'intro' => 'Winkelbeoordelingen van klanten die hun bestelling hebben ontvangen.',
         'empty' => 'Er zijn nog geen winkelbeoordelingen gepubliceerd.',
         'badge' => ':average / 5 · :count',
-        'store_label' => 'Winkelbeoordeling',
+        'score' => ':average / 5',
+        'store_label' => 'Winkelbeoordelingen',
+        'product_label' => 'Productbeoordelingen',
         'all' => 'Alle klantbeoordelingen',
     ],
     'form' => [

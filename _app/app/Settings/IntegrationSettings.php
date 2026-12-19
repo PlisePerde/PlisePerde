@@ -17,6 +17,12 @@ final class IntegrationSettings extends Settings
     /** Ahrefs Web Analytics site key: a cookieless count of visits, loaded without a consent choice. */
     public ?string $ahrefs_analytics_key = null;
 
+    /** Google AdSense publisher id (`ca-pub-…`): the account tag is in every head, the ad script loads after a marketing choice. Empty keeps AdSense off. */
+    public ?string $adsense_publisher_id = null;
+
+    /** While Google reviews the site, the AdSense script loads without a marketing choice; switched off, it waits for the choice. */
+    public bool $adsense_without_consent = false;
+
     public ?string $meta_capi_access_token = null;
 
     public ?string $instagram_user_id = null;

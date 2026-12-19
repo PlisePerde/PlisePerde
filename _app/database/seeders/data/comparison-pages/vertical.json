@@ -60,7 +60,7 @@
       ],
       [
        "Montaj kolaylığı",
-       "Kancalı, yapışkanlı ya da klemmfix ile delmeden",
+       "Yapışkanlı ya da klemmfix ile delmeden",
        "Özel ekipman gerekir; montaj hizmeti ayrıca satın alınır",
        "Plise"
       ],
@@ -119,7 +119,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Dikey perdenin montajı tavana tutturularak yapılır. Bu iş için özel ekipman gerekir. Montaj desteği ayrıca satın alınabilir; bunu ilk temasta sorun. Plisede durum farklıdır. Açılır pencerede kanca tipi tutunur, kolayca sökülür. PVC doğramada ya da sabit cam balkonda vida ile sabitleme tercih edilir. Yapıştırma ile tutturulan seçenek de mevcuttur; kablosuz yay gergili klemmfix sistemleri cam kanadına delmeden kurulur. Ölçü camın iç yüzünden alınır. Keşif ziyareti, hizmet bölgesi içinde ücretsiz yapılır. Kiralık evde delik açmak istemeyenler için bu fark belirleyicidir. Ölçü alma yönergesine siteden ulaşılır.</p>"
+     "text": "<p>Dikey perdenin montajı tavana tutturularak yapılır. Bu iş için özel ekipman gerekir. Montaj desteği ayrıca satın alınabilir; bunu ilk temasta sorun. Plisede durum farklıdır. Cam balkon kanadında kanca tipi tutunur, kolayca sökülür. PVC doğramada ya da sabit cam balkonda vida ile sabitleme tercih edilir. Yapıştırma ile tutturulan seçenek de mevcuttur; kablosuz yay gergili klemmfix sistemleri cam kanadına delmeden kurulur. Ölçü camın iç yüzünden alınır. Keşif ziyareti, hizmet bölgesi içinde ücretsiz yapılır. Kiralık evde delik açmak istemeyenler için bu fark belirleyicidir. Ölçü alma yönergesine siteden ulaşılır.</p>"
     },
     {
      "type": "heading",
@@ -135,7 +135,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Delik açılmadan cam kanadına oturur; kanca, vida ve yapışkan seçenekleri vardır.",
+      "Delik açılmadan cam kanadına yapışkanla oturur; cam balkonda kanca tipi de vardır.",
       "Hem yukarıdan hem aşağıdan açılarak yalnız gereken kısmı serbest bırakır.",
       "Çatı eğimi, daire ya da üçgen kesimli camlara ölçü verilerek hazırlanır.",
       "Blackout dokuda ışık büyük ölçüde engellenir; honeycomb yalıtıma destek olur.",
@@ -202,11 +202,11 @@
       },
       {
        "question": "Dikey perdenin montajı kolay mı?",
-       "answer": "<p>Dikey perde tavana bağlanarak monte edilir ve bu iş için özel ekipman gerekir. Montaj hizmeti ayrıca satın alınabilir. Plisede kancalı ve klemmfix seçenekleri cam kanadına delmeden kurulur.</p>"
+       "answer": "<p>Dikey perde tavana bağlanarak monte edilir ve bu iş için özel ekipman gerekir. Montaj hizmeti ayrıca satın alınabilir. Plisede yapışkanlı ve klemmfix seçenekleri cam kanadına delmeden kurulur.</p>"
       },
       {
        "question": "Plise perde delmeden takılır mı?",
-       "answer": "<p>Evet. Kancalı tip açılır camlara, yapışkanlı çeşit düz yüzeylere takılır. Kablosuz yay gergili klemmfix sistemleri de cam kanadına delik açmadan kurulur.</p>"
+       "answer": "<p>Evet. Kancalı tip cam balkon kanadına, yapışkanlı çeşit düz yüzeylere takılır. Kablosuz yay gergili klemmfix sistemleri de cam kanadına delik açmadan kurulur.</p>"
       },
       {
        "question": "Şekilli camda dikey perde kullanılır mı?",
@@ -279,7 +279,7 @@
       ],
       [
        "Ease of installation",
-       "Without drilling, with hook-on, adhesive or klemmfix",
+       "Without drilling, with adhesive or klemmfix",
        "Needs special equipment; installation service is bought separately",
        "Pleated"
       ],
@@ -338,7 +338,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>A vertical blind is installed by fixing it to the ceiling. This job needs special equipment. Installation support can be bought separately; ask about it at the first contact. With a pleated blind the situation is different. On a tilt-and-turn window the hook-on type holds and comes off easily. On PVC frames or fixed glazed balconies, screw fixing is preferred. An option fixed with adhesive exists too; cordless spring-tension klemmfix systems go onto the sash without drilling. You measure from the inside of the glass. The survey visit is free within the service area. For those who do not want to drill in a rented home, this difference decides. The measuring guide can be reached on the site.</p>"
+     "text": "<p>A vertical blind is installed by fixing it to the ceiling. This job needs special equipment. Installation support can be bought separately; ask about it at the first contact. With a pleated blind the situation is different. On a glass balcony sash the hook-on type holds and comes off easily. On PVC frames or fixed glazed balconies, screw fixing is preferred. An option fixed with adhesive exists too; cordless spring-tension klemmfix systems go onto the sash without drilling. You measure from the inside of the glass. The survey visit is free within the service area. For those who do not want to drill in a rented home, this difference decides. The measuring guide can be reached on the site.</p>"
     },
     {
      "type": "heading",
@@ -354,7 +354,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Sits on the sash without drilling; hook-on, screw-mounted and adhesive options exist.",
+      "Sits on the sash without drilling with adhesive; glass balconies also have a hook-on option.",
       "Opens from above and from below, releasing only the part you need.",
       "Prepared to measure for glass with a sloped roof line, circles or triangle cuts.",
       "In blackout fabric it blocks most light; honeycomb supports insulation.",
@@ -421,11 +421,11 @@
       },
       {
        "question": "Is a vertical blind easy to install?",
-       "answer": "<p>A vertical blind is installed by fixing it to the ceiling, and this needs special equipment. The installation service can be bought separately. Hook-on and klemmfix pleated blinds go up without drilling into the sash.</p>"
+       "answer": "<p>A vertical blind is installed by fixing it to the ceiling, and this needs special equipment. The installation service can be bought separately. Adhesive and klemmfix pleated blinds go up without drilling into the sash.</p>"
       },
       {
        "question": "Can a pleated blind go up without drilling?",
-       "answer": "<p>Yes. The hook-on type goes on tilt-and-turn windows, and the adhesive type on flat surfaces. Cordless spring-tension klemmfix systems also go on without drilling into the sash.</p>"
+       "answer": "<p>Yes. The hook-on type goes on glass balcony sashes, and the adhesive type on flat surfaces. Cordless spring-tension klemmfix systems also go on without drilling into the sash.</p>"
       },
       {
        "question": "Can a vertical blind be used on shaped glass?",
@@ -498,7 +498,7 @@
       ],
       [
        "Montagekomfort",
-       "Ohne Bohren mit Haken, Klebung oder Klemmfix",
+       "Ohne Bohren mit Klebung oder Klemmfix",
        "Spezialzubehör nötig; Montageservice wird separat gekauft",
        "Plissee"
       ],
@@ -557,7 +557,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Lamellenvorhang wird montiert, indem er an der Decke befestigt wird. Dafür ist Spezialzubehör nötig. Montagehilfe lässt sich separat kaufen; fragen Sie schon beim ersten Kontakt danach. Beim Plissee liegt der Fall anders. Am Kippfenster hält die Hakenvariante und lässt sich leicht abnehmen. An PVC-Rahmen oder festen Glasbalkonen wird die Befestigung mit Schrauben bevorzugt. Eine Variante zum Aufkleben gibt es ebenfalls; schnurlose Klemmfix-Systeme mit Federspannung werden ohne Bohren am Flügel angebracht. Gemessen wird an der Innenseite der Scheibe. Der Aufmaß-Besuch ist im Servicegebiet kostenlos. Wer in einer Mietwohnung nicht bohren möchte, für den entscheidet dieser Unterschied. Die Messanleitung ist auf der Website erreichbar.</p>"
+     "text": "<p>Ein Lamellenvorhang wird montiert, indem er an der Decke befestigt wird. Dafür ist Spezialzubehör nötig. Montagehilfe lässt sich separat kaufen; fragen Sie schon beim ersten Kontakt danach. Beim Plissee liegt der Fall anders. Am Glasbalkonflügel hält die Hakenvariante und lässt sich leicht abnehmen. An PVC-Rahmen oder festen Glasbalkonen wird die Befestigung mit Schrauben bevorzugt. Eine Variante zum Aufkleben gibt es ebenfalls; schnurlose Klemmfix-Systeme mit Federspannung werden ohne Bohren am Flügel angebracht. Gemessen wird an der Innenseite der Scheibe. Der Aufmaß-Besuch ist im Servicegebiet kostenlos. Wer in einer Mietwohnung nicht bohren möchte, für den entscheidet dieser Unterschied. Die Messanleitung ist auf der Website erreichbar.</p>"
     },
     {
      "type": "heading",
@@ -573,7 +573,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Sitzt ohne Bohren am Flügel; es gibt Varianten mit Haken, Schrauben und Klebung.",
+      "Sitzt mit Klebung ohne Bohren am Flügel; am Glasbalkon gibt es auch die Hakenvariante.",
       "Öffnet sich von oben und von unten und gibt nur den benötigten Teil frei.",
       "Wird nach Maß für Scheiben mit Dachschräge, Kreisen oder Dreiecksschnitt gefertigt.",
       "Mit Blackout-Stoff hält es den Großteil des Lichts ab; die Wabe unterstützt die Dämmung.",
@@ -640,11 +640,11 @@
       },
       {
        "question": "Ist ein Lamellenvorhang einfach zu montieren?",
-       "answer": "<p>Ein Lamellenvorhang wird montiert, indem er an der Decke befestigt wird; dafür ist Spezialzubehör nötig. Der Montageservice lässt sich separat kaufen. Beim Plissee werden die Varianten mit Haken und Klemmfix ohne Bohren am Flügel angebracht.</p>"
+       "answer": "<p>Ein Lamellenvorhang wird montiert, indem er an der Decke befestigt wird; dafür ist Spezialzubehör nötig. Der Montageservice lässt sich separat kaufen. Beim Plissee werden die Varianten mit Klebung und Klemmfix ohne Bohren am Flügel angebracht.</p>"
       },
       {
        "question": "Lässt sich ein Plissee ohne Bohren anbringen?",
-       "answer": "<p>Ja. Die Hakenvariante passt an Kippfenster, die Klebevariante auf glatte Flächen. Auch schnurlose Klemmfix-Systeme mit Federspannung werden ohne Bohren am Flügel angebracht.</p>"
+       "answer": "<p>Ja. Die Hakenvariante passt an Glasbalkonflügel, die Klebevariante auf glatte Flächen. Auch schnurlose Klemmfix-Systeme mit Federspannung werden ohne Bohren am Flügel angebracht.</p>"
       },
       {
        "question": "Kann ein Lamellenvorhang an einer Formscheibe verwendet werden?",
@@ -717,7 +717,7 @@
       ],
       [
        "Facilité de pose",
-       "Sans perçage, avec crochets, adhésif ou klemmfix",
+       "Sans perçage, avec adhésif ou klemmfix",
        "Équipement spécial nécessaire ; le service de pose s’achète à part",
        "Plissé"
       ],
@@ -776,7 +776,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Le store vertical se pose en le fixant au plafond. Cela demande un équipement spécial. Une aide à l’installation peut s’acheter à part ; posez la question dès le premier contact. Avec le plissé, la situation est différente. Sur une fenêtre ouvrante, le modèle à crochets tient et se retire facilement. Sur les cadres PVC ou les balcons vitrés fixes, la fixation par vis est préférée. Une version qui se colle existe aussi ; les systèmes klemmfix sans cordon, à ressort, se posent sur le battant sans perçage. La mesure se prend sur la face intérieure de la vitre. La visite de relevé est gratuite dans la zone d’intervention. Pour qui ne veut pas percer en location, cette différence est déterminante. Le guide de mesure est accessible sur le site.</p>"
+     "text": "<p>Le store vertical se pose en le fixant au plafond. Cela demande un équipement spécial. Une aide à l’installation peut s’acheter à part ; posez la question dès le premier contact. Avec le plissé, la situation est différente. Sur l’ouvrant d’un balcon vitré, le modèle à crochets tient et se retire facilement. Sur les cadres PVC ou les balcons vitrés fixes, la fixation par vis est préférée. Une version qui se colle existe aussi ; les systèmes klemmfix sans cordon, à ressort, se posent sur le battant sans perçage. La mesure se prend sur la face intérieure de la vitre. La visite de relevé est gratuite dans la zone d’intervention. Pour qui ne veut pas percer en location, cette différence est déterminante. Le guide de mesure est accessible sur le site.</p>"
     },
     {
      "type": "heading",
@@ -792,7 +792,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Se pose sur le battant sans perçage ; il existe des versions à crochets, à vis et adhésives.",
+      "Se pose sur le battant sans perçage avec la version adhésive ; sur un balcon vitré, il existe aussi une version à crochets.",
       "S’ouvre par le haut et par le bas, en libérant seulement la partie nécessaire.",
       "Préparé sur mesure pour les vitres à pente de toit, à formes rondes ou triangulaires.",
       "En toile occultante, il bloque l’essentiel de la lumière ; le nid d’abeille aide l’isolation.",
@@ -859,11 +859,11 @@
       },
       {
        "question": "Le store vertical est-il facile à poser ?",
-       "answer": "<p>Le store vertical se pose en le fixant au plafond, ce qui demande un équipement spécial. Le service de pose peut s’acheter à part. Pour le plissé, les versions à crochets et klemmfix se posent sur le battant sans perçage.</p>"
+       "answer": "<p>Le store vertical se pose en le fixant au plafond, ce qui demande un équipement spécial. Le service de pose peut s’acheter à part. Pour le plissé, les versions adhésive et klemmfix se posent sur le battant sans perçage.</p>"
       },
       {
        "question": "Le store plissé se pose-t-il sans perçage ?",
-       "answer": "<p>Oui. Le type à crochets se pose sur les fenêtres ouvrantes, le type adhésif sur les surfaces lisses. Les systèmes klemmfix sans cordon, à ressort, se posent aussi sur le battant sans perçage.</p>"
+       "answer": "<p>Oui. Le type à crochets se pose sur l'ouvrant d'un balcon vitré, le type adhésif sur les surfaces lisses. Les systèmes klemmfix sans cordon, à ressort, se posent aussi sur le battant sans perçage.</p>"
       },
       {
        "question": "Peut-on utiliser un store vertical sur une vitre de forme ?",
@@ -936,7 +936,7 @@
       ],
       [
        "Montagegemak",
-       "Zonder boren, met haken, kleefstrip of klemmfix",
+       "Zonder boren, met kleefstrip of klemmfix",
        "Speciale uitrusting nodig; montageservice wordt apart gekocht",
        "Plissé"
       ],
@@ -995,7 +995,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Een lamellengordijn wordt gemonteerd door het aan het plafond te bevestigen. Daarvoor is speciale uitrusting nodig. Montagehulp kan apart worden gekocht; vraag er bij het eerste contact naar. Bij plissé ligt het anders. Aan een draai-kiepraam houdt het type met haken en het is makkelijk te verwijderen. Bij pvc-kozijnen of vaste glazen balkons heeft vastschroeven de voorkeur. Een variant die wordt vastgeplakt bestaat ook; klemmfix-systemen zonder koord, met veerspanning, komen zonder boren op het raamblad. Gemeten wordt aan de binnenkant van het glas. Het opmeetbezoek is binnen het servicegebied gratis. Wie in een huurwoning niet wil boren, voor die persoon geeft dit verschil de doorslag. De meetgids is via de site te bereiken.</p>"
+     "text": "<p>Een lamellengordijn wordt gemonteerd door het aan het plafond te bevestigen. Daarvoor is speciale uitrusting nodig. Montagehulp kan apart worden gekocht; vraag er bij het eerste contact naar. Bij plissé ligt het anders. Aan de vleugel van een glazen balkon houdt het type met haken en het is makkelijk te verwijderen. Bij pvc-kozijnen of vaste glazen balkons heeft vastschroeven de voorkeur. Een variant die wordt vastgeplakt bestaat ook; klemmfix-systemen zonder koord, met veerspanning, komen zonder boren op het raamblad. Gemeten wordt aan de binnenkant van het glas. Het opmeetbezoek is binnen het servicegebied gratis. Wie in een huurwoning niet wil boren, voor die persoon geeft dit verschil de doorslag. De meetgids is via de site te bereiken.</p>"
     },
     {
      "type": "heading",
@@ -1011,7 +1011,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Zit zonder boren op het raamblad; er zijn varianten met haken, schroeven en kleefstrip.",
+      "Zit met kleefstrip zonder boren op het raamblad; bij een glazen balkon is er ook een variant met haken.",
       "Opent van boven en van onder en geeft alleen het benodigde deel vrij.",
       "Op maat gemaakt voor glas met een dakhelling, cirkels of driehoeksnedes.",
       "Met verduisterende stof houdt het het meeste licht tegen; honingraat ondersteunt de isolatie.",
@@ -1078,11 +1078,11 @@
       },
       {
        "question": "Is een lamellengordijn makkelijk te monteren?",
-       "answer": "<p>Een lamellengordijn wordt gemonteerd door het aan het plafond te bevestigen, en daarvoor is speciale uitrusting nodig. De montageservice kan apart worden gekocht. Bij plissé gaan de varianten met haken en klemmfix zonder boren op het raamblad.</p>"
+       "answer": "<p>Een lamellengordijn wordt gemonteerd door het aan het plafond te bevestigen, en daarvoor is speciale uitrusting nodig. De montageservice kan apart worden gekocht. Bij plissé gaan de varianten met kleefstrip en klemmfix zonder boren op het raamblad.</p>"
       },
       {
        "question": "Kan een plisségordijn zonder boren worden aangebracht?",
-       "answer": "<p>Ja. Het type met haken past op draai-kiepramen, het kleeftype op gladde vlakken. Ook klemmfix-systemen zonder koord, met veerspanning, komen zonder boren op het raamblad.</p>"
+       "answer": "<p>Ja. Het type met haken past op de vleugel van een glazen balkon, het kleeftype op gladde vlakken. Ook klemmfix-systemen zonder koord, met veerspanning, komen zonder boren op het raamblad.</p>"
       },
       {
        "question": "Kan een lamellengordijn op vormglas worden gebruikt?",

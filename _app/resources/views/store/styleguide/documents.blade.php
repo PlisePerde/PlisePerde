@@ -14,8 +14,8 @@
                 <li class="flex min-w-0 flex-wrap items-center justify-between gap-x-3 border border-gray-200 px-3">
                     <span class="min-w-0 flex-1 basis-40 break-all py-3 tabular-nums text-xs">{{ $key }}</span>
                     <span class="flex shrink-0 gap-3 text-sm">
-                        <x-store.link :href="'/_styleguide/mail/'.$key.'/'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center underline">HTML</x-store.link>
-                        <x-store.link :href="'/_styleguide/mail/'.$key.'/?format=text'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center underline">Text</x-store.link>
+                        <x-store.link :href="'/_styleguide/mail/'.$key.'/'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center">HTML</x-store.link>
+                        <x-store.link :href="'/_styleguide/mail/'.$key.'/?format=text'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center">Text</x-store.link>
                     </span>
                 </li>
             @endforeach
@@ -32,8 +32,8 @@
                 <li class="flex min-w-0 flex-wrap items-center justify-between gap-x-3 border border-gray-200 px-3">
                     <span class="min-w-0 flex-1 basis-40 break-all py-3 tabular-nums text-xs">{{ $key }}</span>
                     <span class="flex shrink-0 gap-3 text-sm">
-                        <x-store.link :href="'/_styleguide/pdf/'.$key.'/'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center underline">PDF</x-store.link>
-                        <x-store.link :href="'/_styleguide/pdf/'.$key.'/?format=html'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center underline">HTML</x-store.link>
+                        <x-store.link :href="'/_styleguide/pdf/'.$key.'/'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center">PDF</x-store.link>
+                        <x-store.link :href="'/_styleguide/pdf/'.$key.'/?format=html'" target="_blank" rel="noopener" class="tap inline-flex min-w-11 items-center justify-center">HTML</x-store.link>
                     </span>
                 </li>
             @endforeach

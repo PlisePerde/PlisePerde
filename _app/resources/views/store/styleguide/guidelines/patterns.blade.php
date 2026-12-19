@@ -32,7 +32,7 @@
         <p id="gl-patterns" class="max-w-prose text-gray-700">A pattern solves one recurring problem the same way everywhere. Each one names the problem, says when to use it, shows a live example made of the real components, lists the accessibility notes and gives one thing to do and one thing to avoid.</p>
         <ol class="grid gap-x-6 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
             @foreach ($patterns as $key => $pattern)
-                <li><x-store.link :href="'#gl-pattern-'.$key" class="tap inline-flex items-center underline">{{ $pattern[0] }}</x-store.link></li>
+                <li><x-store.link :href="'#gl-pattern-'.$key" class="tap inline-flex items-center">{{ $pattern[0] }}</x-store.link></li>
             @endforeach
         </ol>
     </section>

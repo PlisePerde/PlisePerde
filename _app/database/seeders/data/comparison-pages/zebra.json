@@ -10,7 +10,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Zebra perde aydınlığı dönüşümlü bantlarla ayarlar; plise perde ise camın biçimine uyar. Dikdörtgen bir çerçeve iki ürünü de kabul eder. Üçgen, trapez, yuvarlak ya da eğimli camda zebra uygulanamaz, plise ölçüye özel üretilir. Koyu karanlık isteyen yatak odası blackout dokulu plisede karşılığını bulur. Zebranın saydam yönü ise gün ışığını bilerek içeri alır. Delik açamayan kiracı için <strong>kancalı ve klemmfix seçenekleri</strong> vardır. Aşağıdaki tablo sekiz ölçütü yan yana koyar, üç soru da tercihi netleştirir. Seçimi camınızın biçimi ile gecenin ihtiyacı yönlendirir.</p>"
+     "text": "<p>Zebra perde aydınlığı dönüşümlü bantlarla ayarlar; plise perde ise camın biçimine uyar. Dikdörtgen bir çerçeve iki ürünü de kabul eder. Üçgen, trapez, yuvarlak ya da eğimli camda zebra uygulanamaz, plise ölçüye özel üretilir. Koyu karanlık isteyen yatak odası blackout dokulu plisede karşılığını bulur. Zebranın saydam yönü ise gün ışığını bilerek içeri alır. Delik açamayan kiracı için <strong>yapışkanlı ve klemmfix seçenekleri</strong> vardır. Aşağıdaki tablo sekiz ölçütü yan yana koyar, üç soru da tercihi netleştirir. Seçimi camınızın biçimi ile gecenin ihtiyacı yönlendirir.</p>"
     },
     {
      "type": "table",
@@ -87,7 +87,7 @@
      "items": [
       "<strong>Camınız dikdörtgen mi?</strong> Değilse plise tek seçenektir; dikdörtgense ikinci soruya geçin.",
       "<strong>Geceleri tam karanlık şart mı?</strong> Şartsa blackout dokulu plise gidin; değilse üçüncü soruya bakın.",
-      "<strong>Delik açabilir misiniz?</strong> Açamıyorsanız kancalı ya da klemmfix model çözer; açabiliyorsanız bütçe belirleyici olur."
+      "<strong>Delik açabilir misiniz?</strong> Açamıyorsanız yapışkanlı ya da klemmfix model çözer; açabiliyorsanız bütçe belirleyici olur."
      ]
     },
     {
@@ -110,7 +110,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Matkap kullanmadan perde takılır mı? Plisede takılır. Kancalı model açılır camlara tutturulur, kolayca takılıp çıkarılır. Vidalı model PVC doğramaya ve sabit cam balkon camına gider; yapışkanlı çeşit de bulunur. Zebra perde duvara, tavana ya da doğramaya vidayla bağlanır. Satıcılar zebrada pencereden yaklaşık 20 cm geniş ebat seçmeyi öneriyor. Plisede boyut iç cam genişliğinden alınır, her açılabilir kanat ayrı hesaplanır. Yönerge sitededir; <u>keşif randevusu</u> hizmet bölgelerinde ücretsizdir. Kiralık dairede bu ayrım belirleyicidir: kancalı ya da klemmfix seçenek doğramada iz bırakmaz.</p>"
+     "text": "<p>Matkap kullanmadan perde takılır mı? Plisede takılır. Kancalı model yalnız cam balkon kanadına tutturulur, kolayca takılıp çıkarılır. Vidalı model PVC doğramaya ve sabit cam balkon camına gider; yapışkanlı çeşit de bulunur. Zebra perde duvara, tavana ya da doğramaya vidayla bağlanır. Satıcılar zebrada pencereden yaklaşık 20 cm geniş ebat seçmeyi öneriyor. Plisede boyut iç cam genişliğinden alınır, her açılabilir kanat ayrı hesaplanır. Yönerge sitededir; <u>keşif randevusu</u> hizmet bölgelerinde ücretsizdir. Kiralık dairede bu ayrım belirleyicidir: yapışkanlı ya da klemmfix seçenek doğramada delik açmaz.</p>"
     },
     {
      "type": "heading",
@@ -135,7 +135,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Cam kanadına delmeden takılabilir; kancalı, vidalı ve yapışkanlı çeşitleri bulunur.",
+      "Cam kanadına yapışkanlı tiple delmeden takılabilir; cam balkonda kancalı tip vardır.",
       "Üst-alt çift yönlü kontrolle yalnız istediğiniz bölümü açar.",
       "Üçgen, trapez, yuvarlak ve eğimli camlar için özel üretilir.",
       "Blackout dokuyla gün ışığını büyük ölçüde keser, honeycomb ile yalıtıma katkı verir.",
@@ -210,7 +210,7 @@
       },
       {
        "question": "Kiralık evde hangisi daha uygun?",
-       "answer": "<p>Delik açmak istemiyorsanız plise perdenin kancalı, yapışkanlı ya da klemmfix seçenekleri uygundur. Zebra perde duvara, tavana ya da doğramaya vidayla bağlanır.</p>"
+       "answer": "<p>Delik açmak istemiyorsanız plise perdenin yapışkanlı ya da klemmfix seçenekleri uygundur. Zebra perde duvara, tavana ya da doğramaya vidayla bağlanır.</p>"
       },
       {
        "question": "Zebra ile plise aynı evde birlikte kullanılabilir mi?",
@@ -229,7 +229,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>A zebra blind adjusts light with alternating bands; a pleated blind follows the shape of the glass. A rectangular frame accepts both products. On triangular, trapezoid, round or sloped glass a zebra blind cannot be fitted, while a pleated blind is made to measure. A bedroom that needs deep darkness finds it in a blackout pleated fabric. The sheer side of a zebra, by contrast, lets daylight in on purpose. Tenants who cannot drill have <strong>hook-on and klemmfix options</strong>. The table below sets eight criteria side by side, and three questions sharpen the choice. The shape of your glass and what the night requires will steer the decision.</p>"
+     "text": "<p>A zebra blind adjusts light with alternating bands; a pleated blind follows the shape of the glass. A rectangular frame accepts both products. On triangular, trapezoid, round or sloped glass a zebra blind cannot be fitted, while a pleated blind is made to measure. A bedroom that needs deep darkness finds it in a blackout pleated fabric. The sheer side of a zebra, by contrast, lets daylight in on purpose. Tenants who cannot drill have <strong>adhesive and klemmfix options</strong>. The table below sets eight criteria side by side, and three questions sharpen the choice. The shape of your glass and what the night requires will steer the decision.</p>"
     },
     {
      "type": "table",
@@ -306,7 +306,7 @@
      "items": [
       "<strong>Is your glass rectangular?</strong> If not, pleated is the only option; if it is, go to question two.",
       "<strong>Is total darkness at night a must?</strong> If so, choose a blackout pleated fabric; if not, look at question three.",
-      "<strong>Can you drill?</strong> If you cannot, a hook-on or klemmfix model solves it; if you can, budget decides."
+      "<strong>Can you drill?</strong> If you cannot, an adhesive or klemmfix model solves it; if you can, budget decides."
      ]
     },
     {
@@ -329,7 +329,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Can you hang a blind without a drill? With pleated, yes. The hook-on model attaches to opening sashes and is easy to put up and take down. The screw-mounted model goes onto PVC frames and fixed balcony glass; an adhesive type exists too. A zebra blind is fixed with screws to the wall, ceiling or frame. Sellers recommend choosing a zebra about 20 cm wider than the window. For pleated, the size comes from the inner glass width, and every opening sash is calculated separately. The guide is on the site; the <u>survey appointment</u> is free in the service areas. In a rented flat this difference decides: a hook-on or klemmfix option leaves no mark on the frame.</p>"
+     "text": "<p>Can you hang a blind without a drill? With pleated, yes. The hook-on model attaches only to glass balcony sashes and is easy to put up and take down. The screw-mounted model goes onto PVC frames and fixed balcony glass; an adhesive type exists too. A zebra blind is fixed with screws to the wall, ceiling or frame. Sellers recommend choosing a zebra about 20 cm wider than the window. For pleated, the size comes from the inner glass width, and every opening sash is calculated separately. The guide is on the site; the <u>survey appointment</u> is free in the service areas. In a rented flat this difference decides: an adhesive or klemmfix option drills no holes in the frame.</p>"
     },
     {
      "type": "heading",
@@ -354,7 +354,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Can be fitted without drilling into the sash; hook-on, screw-mounted and adhesive types are available.",
+      "Can be fitted to the sash without drilling with the adhesive type; glass balconies have a hook-on type.",
       "With top-down bottom-up control, it opens only the part you want.",
       "Made to measure for triangular, trapezoid, round and sloped glass.",
       "With blackout fabric it blocks most daylight; honeycomb adds insulation.",
@@ -429,7 +429,7 @@
       },
       {
        "question": "Which is better in a rented home?",
-       "answer": "<p>If you do not want to drill, the hook-on, adhesive or klemmfix options of a pleated blind are suitable. A zebra blind is fixed with screws to the wall, ceiling or frame.</p>"
+       "answer": "<p>If you do not want to drill, the adhesive or klemmfix options of a pleated blind are suitable. A zebra blind is fixed with screws to the wall, ceiling or frame.</p>"
       },
       {
        "question": "Can zebra and pleated blinds be used together in one home?",
@@ -448,7 +448,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Das Zebrarollo regelt das Licht mit abwechselnden Streifen; das Plissee folgt der Form der Scheibe. Ein rechteckiger Rahmen nimmt beide Produkte auf. Auf dreieckigem, trapezförmigem, rundem oder schrägem Glas ist ein Zebrarollo nicht montierbar, das Plissee wird dagegen nach Maß gefertigt. Wer im Schlafzimmer tiefe Dunkelheit möchte, findet sie im Plissee mit Blackout-Stoff. Der transparente Anteil des Zebrarollos lässt dagegen bewusst Tageslicht herein. Wer nicht bohren darf, hat mit <strong>Haken- und Klemmfix-Varianten</strong> eine Lösung. Die Tabelle unten stellt acht Kriterien nebeneinander, drei Fragen schärfen die Wahl. Die Form Ihrer Scheibe und der Bedarf für die Nacht lenken die Entscheidung.</p>"
+     "text": "<p>Das Zebrarollo regelt das Licht mit abwechselnden Streifen; das Plissee folgt der Form der Scheibe. Ein rechteckiger Rahmen nimmt beide Produkte auf. Auf dreieckigem, trapezförmigem, rundem oder schrägem Glas ist ein Zebrarollo nicht montierbar, das Plissee wird dagegen nach Maß gefertigt. Wer im Schlafzimmer tiefe Dunkelheit möchte, findet sie im Plissee mit Blackout-Stoff. Der transparente Anteil des Zebrarollos lässt dagegen bewusst Tageslicht herein. Wer nicht bohren darf, hat mit <strong>Klebe- und Klemmfix-Varianten</strong> eine Lösung. Die Tabelle unten stellt acht Kriterien nebeneinander, drei Fragen schärfen die Wahl. Die Form Ihrer Scheibe und der Bedarf für die Nacht lenken die Entscheidung.</p>"
     },
     {
      "type": "table",
@@ -525,7 +525,7 @@
      "items": [
       "<strong>Ist Ihre Scheibe rechteckig?</strong> Wenn nicht, ist das Plissee die einzige Option; wenn ja, weiter zu Frage zwei.",
       "<strong>Ist völlige Dunkelheit in der Nacht Pflicht?</strong> Dann wählen Sie ein Plissee mit Blackout-Stoff; wenn nicht, sehen Sie sich Frage drei an.",
-      "<strong>Dürfen Sie bohren?</strong> Wenn nicht, löst ein Modell mit Haken oder Klemmfix das Problem; wenn ja, entscheidet das Budget."
+      "<strong>Dürfen Sie bohren?</strong> Wenn nicht, löst ein Modell mit Klebeband oder Klemmfix das Problem; wenn ja, entscheidet das Budget."
      ]
     },
     {
@@ -548,7 +548,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Lässt sich ein Rollo ohne Bohrer anbringen? Beim Plissee ja. Das Modell mit Haken wird an Fensterflügeln eingehängt und lässt sich leicht anbringen und abnehmen. Das Modell zum Schrauben passt an PVC-Rahmen und feststehende Balkonverglasung; auch eine Variante mit Klebeband gibt es. Ein Zebrarollo wird mit Schrauben an Wand, Decke oder Rahmen befestigt. Händler empfehlen beim Zebrarollo eine Breite von etwa 20 cm über der Fensterbreite. Beim Plissee gilt die innere Glasbreite; jeder zu öffnende Flügel wird einzeln berechnet. Die Anleitung finden Sie auf der Website; der <u>Aufmaß-Termin</u> ist in den Servicegebieten kostenlos. In der Mietwohnung ist dieser Unterschied entscheidend: Eine Variante mit Haken oder Klemmfix hinterlässt keine Spuren am Rahmen.</p>"
+     "text": "<p>Lässt sich ein Rollo ohne Bohrer anbringen? Beim Plissee ja. Das Modell mit Haken wird nur an Glasbalkonflügeln eingehängt und lässt sich leicht anbringen und abnehmen. Das Modell zum Schrauben passt an PVC-Rahmen und feststehende Balkonverglasung; auch eine Variante mit Klebeband gibt es. Ein Zebrarollo wird mit Schrauben an Wand, Decke oder Rahmen befestigt. Händler empfehlen beim Zebrarollo eine Breite von etwa 20 cm über der Fensterbreite. Beim Plissee gilt die innere Glasbreite; jeder zu öffnende Flügel wird einzeln berechnet. Die Anleitung finden Sie auf der Website; der <u>Aufmaß-Termin</u> ist in den Servicegebieten kostenlos. In der Mietwohnung ist dieser Unterschied entscheidend: Eine Variante mit Klebeband oder Klemmfix hinterlässt keine Bohrlöcher am Rahmen.</p>"
     },
     {
      "type": "heading",
@@ -573,7 +573,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Lässt sich ohne Bohren am Fensterflügel anbringen; es gibt Varianten mit Haken, Schrauben und Klebeband.",
+      "Lässt sich mit der Klebevariante ohne Bohren am Fensterflügel anbringen; am Glasbalkon gibt es die Variante mit Haken.",
       "Öffnet dank Bedienung von oben und unten nur den gewünschten Bereich.",
       "Wird für dreieckige, trapezförmige, runde und schräge Scheiben maßgefertigt.",
       "Hält mit Blackout-Stoff das Tageslicht weitgehend ab; Honeycomb trägt zur Dämmung bei.",
@@ -648,7 +648,7 @@
       },
       {
        "question": "Was passt besser in eine Mietwohnung?",
-       "answer": "<p>Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Haken, Klebeband oder Klemmfix. Ein Zebrarollo wird mit Schrauben an Wand, Decke oder Rahmen befestigt.</p>"
+       "answer": "<p>Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Klebeband oder Klemmfix. Ein Zebrarollo wird mit Schrauben an Wand, Decke oder Rahmen befestigt.</p>"
       },
       {
        "question": "Lassen sich Zebrarollo und Plissee in derselben Wohnung kombinieren?",
@@ -667,7 +667,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Le store zèbre règle la lumière par bandes alternées ; le store plissé épouse la forme du vitrage. Un cadre rectangulaire accepte les deux produits. Sur un vitrage triangulaire, trapézoïdal, rond ou incliné, le zèbre ne se pose pas, alors que le plissé se fabrique sur mesure. Une chambre qui exige l’obscurité totale la trouve avec un plissé en tissu occultant. La partie transparente du zèbre, elle, laisse entrer la lumière du jour à dessein. Si vous ne pouvez pas percer, il existe des <strong>options à crochets et klemmfix</strong>. Le tableau ci-dessous aligne huit critères, et trois questions précisent le choix. La forme de votre vitrage et ce que la nuit exige orientent la décision.</p>"
+     "text": "<p>Le store zèbre règle la lumière par bandes alternées ; le store plissé épouse la forme du vitrage. Un cadre rectangulaire accepte les deux produits. Sur un vitrage triangulaire, trapézoïdal, rond ou incliné, le zèbre ne se pose pas, alors que le plissé se fabrique sur mesure. Une chambre qui exige l’obscurité totale la trouve avec un plissé en tissu occultant. La partie transparente du zèbre, elle, laisse entrer la lumière du jour à dessein. Si vous ne pouvez pas percer, il existe des <strong>options adhésives et klemmfix</strong>. Le tableau ci-dessous aligne huit critères, et trois questions précisent le choix. La forme de votre vitrage et ce que la nuit exige orientent la décision.</p>"
     },
     {
      "type": "table",
@@ -744,7 +744,7 @@
      "items": [
       "<strong>Votre vitrage est-il rectangulaire ?</strong> Sinon, le plissé est la seule option ; si oui, passez à la deuxième question.",
       "<strong>L’obscurité totale la nuit est-elle indispensable ?</strong> Si oui, choisissez un plissé en tissu occultant ; sinon, regardez la troisième question.",
-      "<strong>Pouvez-vous percer ?</strong> Si ce n’est pas le cas, un modèle à crochets ou klemmfix règle le problème ; si vous le pouvez, le budget décide."
+      "<strong>Pouvez-vous percer ?</strong> Si ce n’est pas le cas, un modèle adhésif ou klemmfix règle le problème ; si vous le pouvez, le budget décide."
      ]
     },
     {
@@ -767,7 +767,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Peut-on poser un store sans perceuse ? Avec le plissé, oui. Le modèle à crochets se fixe aux ouvrants, il se met en place et se retire facilement. Le modèle vissé convient aux dormants en PVC et aux vitrages fixes de balcon ; il existe aussi un type adhésif. Le store zèbre se fixe par vis au mur, au plafond ou au dormant. Selon les vendeurs, il faut choisir un zèbre d’environ 20 cm plus large que la fenêtre. Pour le plissé, la dimension se prend sur la largeur du vitrage intérieur, chaque ouvrant étant calculé séparément. Le guide est sur le site ; la <u>visite de relevé</u> est gratuite dans les zones de service. En location, cette différence est décisive : une option à crochets ou klemmfix ne laisse aucune trace sur le dormant.</p>"
+     "text": "<p>Peut-on poser un store sans perceuse ? Avec le plissé, oui. Le modèle à crochets se fixe uniquement à l’ouvrant d’un balcon vitré, il se met en place et se retire facilement. Le modèle vissé convient aux dormants en PVC et aux vitrages fixes de balcon ; il existe aussi un type adhésif. Le store zèbre se fixe par vis au mur, au plafond ou au dormant. Selon les vendeurs, il faut choisir un zèbre d’environ 20 cm plus large que la fenêtre. Pour le plissé, la dimension se prend sur la largeur du vitrage intérieur, chaque ouvrant étant calculé séparément. Le guide est sur le site ; la <u>visite de relevé</u> est gratuite dans les zones de service. En location, cette différence est décisive : une option adhésive ou klemmfix ne perce pas le dormant.</p>"
     },
     {
      "type": "heading",
@@ -792,7 +792,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Se pose sans percer l’ouvrant ; des versions à crochets, vissées et adhésives existent.",
+      "Se pose sans percer l’ouvrant avec la version adhésive ; sur un balcon vitré, il existe une version à crochets.",
       "Avec la commande haut-bas, n’ouvre que la partie voulue.",
       "Fabriqué sur mesure pour les vitrages triangulaires, trapézoïdaux, ronds et inclinés.",
       "Avec un tissu occultant, coupe l’essentiel de la lumière du jour ; le nid d’abeille aide à l’isolation.",
@@ -867,7 +867,7 @@
       },
       {
        "question": "Lequel convient le mieux en location ?",
-       "answer": "<p>Si vous ne voulez pas percer, les options à crochets, adhésives ou klemmfix du store plissé conviennent. Le store zèbre se fixe par vis au mur, au plafond ou au dormant.</p>"
+       "answer": "<p>Si vous ne voulez pas percer, les options adhésives ou klemmfix du store plissé conviennent. Le store zèbre se fixe par vis au mur, au plafond ou au dormant.</p>"
       },
       {
        "question": "Peut-on utiliser un zèbre et un plissé dans le même logement ?",
@@ -886,7 +886,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Een zebragordijn regelt het licht met afwisselende banen; een plisségordijn volgt de vorm van het glas. Een rechthoekig kozijn past bij beide. Op driehoekig, trapeziumvormig, rond of schuin glas is een zebragordijn niet te monteren, terwijl een plisségordijn op maat wordt gemaakt. Een slaapkamer die diepe duisternis vraagt, vindt die in plissé met verduisterende stof. De transparante kant van het zebragordijn laat daarentegen bewust daglicht binnen. Wie niet mag boren, heeft <strong>opties met haken en klemmfix</strong>. De tabel hieronder zet acht criteria naast elkaar, en drie vragen maken de keuze scherper. De vorm van uw glas en wat de nacht vraagt, bepalen de keuze.</p>"
+     "text": "<p>Een zebragordijn regelt het licht met afwisselende banen; een plisségordijn volgt de vorm van het glas. Een rechthoekig kozijn past bij beide. Op driehoekig, trapeziumvormig, rond of schuin glas is een zebragordijn niet te monteren, terwijl een plisségordijn op maat wordt gemaakt. Een slaapkamer die diepe duisternis vraagt, vindt die in plissé met verduisterende stof. De transparante kant van het zebragordijn laat daarentegen bewust daglicht binnen. Wie niet mag boren, heeft <strong>opties met tape en klemmfix</strong>. De tabel hieronder zet acht criteria naast elkaar, en drie vragen maken de keuze scherper. De vorm van uw glas en wat de nacht vraagt, bepalen de keuze.</p>"
     },
     {
      "type": "table",
@@ -963,7 +963,7 @@
      "items": [
       "<strong>Is uw glas rechthoekig?</strong> Zo niet, dan is plissé de enige optie; zo ja, ga naar vraag twee.",
       "<strong>Is volledige duisternis ’s nachts een must?</strong> Zo ja, kies plissé met verduisterende stof; zo niet, bekijk vraag drie.",
-      "<strong>Kunt u boren?</strong> Zo niet, dan lost een model met haken of klemmfix het op; zo ja, dan geeft het budget de doorslag."
+      "<strong>Kunt u boren?</strong> Zo niet, dan lost een model met tape of klemmfix het op; zo ja, dan geeft het budget de doorslag."
      ]
     },
     {
@@ -986,7 +986,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Kunt u een gordijn ophangen zonder boor? Bij plissé wel. Het model met haken wordt aan raamvleugels gehangen en is eenvoudig te plaatsen en weer weg te nemen. Het model met schroeven past op PVC-kozijnen en vast balkonglas; er is ook een type met tape. Een zebragordijn wordt met schroeven aan muur, plafond of kozijn bevestigd. Verkopers raden aan een zebragordijn ongeveer 20 cm breder dan het raam te kiezen. Bij plissé komt de maat van de binnenbreedte van het glas en wordt elke opengaande vleugel apart berekend. De gids staat op de site; de <u>opmeetafspraak</u> is in de servicegebieden gratis. In een huurwoning is dit verschil doorslaggevend: een optie met haken of klemmfix laat geen sporen achter op het kozijn.</p>"
+     "text": "<p>Kunt u een gordijn ophangen zonder boor? Bij plissé wel. Het model met haken wordt alleen aan de vleugel van een glazen balkon gehangen en is eenvoudig te plaatsen en weer weg te nemen. Het model met schroeven past op PVC-kozijnen en vast balkonglas; er is ook een type met tape. Een zebragordijn wordt met schroeven aan muur, plafond of kozijn bevestigd. Verkopers raden aan een zebragordijn ongeveer 20 cm breder dan het raam te kiezen. Bij plissé komt de maat van de binnenbreedte van het glas en wordt elke opengaande vleugel apart berekend. De gids staat op de site; de <u>opmeetafspraak</u> is in de servicegebieden gratis. In een huurwoning is dit verschil doorslaggevend: een optie met tape of klemmfix vraagt geen boorgaten in het kozijn.</p>"
     },
     {
      "type": "heading",
@@ -1011,7 +1011,7 @@
      "type": "list",
      "ordered": false,
      "items": [
-      "Te plaatsen zonder in de raamvleugel te boren; er zijn typen met haken, schroeven en tape.",
+      "Met het type met tape te plaatsen zonder in de raamvleugel te boren; bij een glazen balkon is er het type met haken.",
       "Opent met bediening van boven en van onder alleen het deel dat u wilt.",
       "Op maat gemaakt voor driehoekig, trapeziumvormig, rond en schuin glas.",
       "Houdt met verduisterende stof het meeste daglicht tegen; honingraat draagt bij aan isolatie.",
@@ -1086,7 +1086,7 @@
       },
       {
        "question": "Wat past beter in een huurwoning?",
-       "answer": "<p>Wilt u niet boren, dan zijn de opties met haken, tape of klemmfix van het plisségordijn geschikt. Een zebragordijn wordt met schroeven aan muur, plafond of kozijn bevestigd.</p>"
+       "answer": "<p>Wilt u niet boren, dan zijn de opties met tape of klemmfix van het plisségordijn geschikt. Een zebragordijn wordt met schroeven aan muur, plafond of kozijn bevestigd.</p>"
       },
       {
        "question": "Kunnen zebra- en plisségordijnen in hetzelfde huis samen worden gebruikt?",

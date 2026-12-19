@@ -15,7 +15,7 @@
         <ul role="list" class="flex flex-col">
             @foreach ($items as $field => $message)
                 @if (($anchor = $target($field)) !== null)
-                    <li class="min-w-0"><a href="#{{ $anchor }}" class="tap inline-flex max-w-full items-center wrap-anywhere underline">{{ $message }}</a></li>
+                    <li class="min-w-0"><a href="#{{ $anchor }}" class="tap inline-flex max-w-full items-center wrap-anywhere">{{ $message }}</a></li>
                 @else
                     <li class="min-w-0 wrap-anywhere py-1">{{ $message }}</li>
                 @endif

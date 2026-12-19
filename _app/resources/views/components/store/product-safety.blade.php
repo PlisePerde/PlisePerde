@@ -28,7 +28,7 @@
             <p class="type-body max-w-prose break-words border-s-2 border-border-emphasis ps-3" data-safety-notice="{{ $notice['key'] }}">
                 {{ $notice['text'] }}
                 @if ($notice['url'] !== null)
-                    <x-store.link :href="$notice['url']" class="tap inline-flex items-center underline">{{ __('product_safety.more') }}</x-store.link>
+                    <x-store.link :href="$notice['url']" class="tap inline-flex items-center">{{ __('product_safety.more') }}</x-store.link>
                 @endif
             </p>
         @endforeach

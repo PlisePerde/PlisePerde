@@ -9,7 +9,7 @@
     @endphp
     <nav aria-label="{{ __('store.pagination') }}" @if ($append !== null) data-page-name="{{ $paginator->getPageName() }}" @endif {{ $attributes->class('flex min-w-0 flex-col items-center gap-stack') }}>
         @if ($append !== null && $current > 1)
-            <x-store.link :href="$current === 2 && $firstUrl !== null ? $firstUrl : $paginator->url($current - 1)" class="tap type-label inline-flex min-h-11 items-center underline">{{ __('listing.previous') }}</x-store.link>
+            <x-store.link :href="$current === 2 && $firstUrl !== null ? $firstUrl : $paginator->url($current - 1)" class="tap type-label inline-flex min-h-11 items-center">{{ __('listing.previous') }}</x-store.link>
         @endif
         {{-- Where "show more" appends (ADR-0761), the numbered addresses stay in the page for search engines and for a visit without scripts. --}}
         <ul role="list" class="flex flex-wrap justify-center border-t border-s border-border" @if ($append !== null) data-crawl-pagination @endif>

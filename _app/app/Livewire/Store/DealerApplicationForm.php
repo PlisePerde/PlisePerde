@@ -69,7 +69,8 @@ final class DealerApplicationForm extends Component
             'contact' => ['required', 'string', 'max:150'],
             'email' => ['required', 'email:rfc', 'max:254'],
             'phone' => ['required', 'string', 'max:32'],
-            'taxNumber' => ['nullable', 'string', 'max:20', 'regex:'.BillingRules::DOMESTIC_TAX_IDENTITY],
+            // A number of digits alone is a Turkish tax identity; an applicant from abroad gives the VAT number of its own country (DE123456789).
+            'taxNumber' => ['nullable', 'string', 'max:20', 'regex:'.(preg_match('/^[0-9]+$/', trim($this->taxNumber)) === 1 ? BillingRules::DOMESTIC_TAX_IDENTITY : BillingRules::FOREIGN_TAX_NUMBER)],
             'city' => ['nullable', 'string', 'max:100'],
             'message' => ['nullable', 'string', 'max:'.config()->integer('dealers.max_message_length')],
         ]);

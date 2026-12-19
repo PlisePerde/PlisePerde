@@ -67,7 +67,25 @@ final readonly class HomeModelRail
      */
     private function link(array $block, string $locale): ?array
     {
-        $publicId = $block['link_page_id'] ?? null;
+        $page = $this->page($block['link_page_id'] ?? null, $locale);
+
+        if ($page === null) {
+            return null;
+        }
+
+        $label = isset($block['link_label']) && is_string($block['link_label']) && trim($block['link_label']) !== '' ? trim($block['link_label']) : (string) __('store.home.models_all', [], $locale);
+
+        return ['url' => $page['url'], 'label' => $label, 'title' => $page['title']];
+    }
+
+    /**
+     * A page a home block links to, by its public id: its address and title in this language, or null when it is taken down, not
+     * ready or has no address in the language. The price tabs share it, so both blocks drop a dead link the same way.
+     *
+     * @return array{url: string, title: string|null}|null
+     */
+    public function page(mixed $publicId, string $locale): ?array
+    {
         $page = is_string($publicId) && $publicId !== '' ? Page::query()->where('public_id', $publicId)->where('status', PublicationStatus::Published)->first() : null;
         $slug = $page === null ? null : Slug::query()->where('page_id', $page->id)->where('locale', $locale)->value('slug');
 
@@ -75,11 +93,9 @@ final readonly class HomeModelRail
             return null;
         }
 
-        $label = isset($block['link_label']) && is_string($block['link_label']) && trim($block['link_label']) !== '' ? trim($block['link_label']) : (string) __('store.home.models_all', [], $locale);
-
         $translation = $page->translation($locale);
         $title = $translation instanceof PageTranslation && trim($translation->title) !== '' ? trim($translation->title) : null;
 
-        return ['url' => $this->urls->pagePath($page, $slug, $locale), 'label' => $label, 'title' => $title];
+        return ['url' => $this->urls->pagePath($page, $slug, $locale), 'title' => $title];
     }
 }

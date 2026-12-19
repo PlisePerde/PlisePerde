@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo;
 
 use App\Enums\CorporatePageKey;
+use App\Enums\InfoPageKey;
 use App\Enums\PublicationStatus;
 use App\Models\Category;
 use App\Models\Page;
@@ -18,6 +19,7 @@ use App\Services\Localization\Locales;
 use App\Services\Routing\ContentUrl;
 use App\Services\Seo\Freshness\ContentFingerprint;
 use App\Services\Seo\Freshness\ContentFreshnessTracker;
+use App\Services\Video\VideoHall;
 use App\Settings\GeneralSettings;
 use App\Settings\SeoSettings;
 use App\ValueObjects\SeoTarget;
@@ -33,15 +35,18 @@ use Illuminate\Support\Facades\Cache;
  * hreflang set of the page head (SR-06). An empty file is neither listed nor served (SR-26). `pages` holds the home page, the
  * fixed indexable pages and CMS pages (SR-03); the legal documents are the `contracts` and `policies` types (ADR-0782).
  *
- * @phpstan-type Entry array{loc: string, label: string, lastmod: string|null, alternates: array<string, string>, images: list<string>}
+ * @phpstan-type Entry array{loc: string, label: string, lastmod: string|null, alternates: array<string, string>, images: list<string>, videos?: list<array<string, mixed>>}
  * @phpstan-type SitemapFile array{locale: string, type: string, page: int}
  */
 final readonly class SitemapBuilder
 {
-    public const array TYPES = ['pages', 'categories', 'products', 'blog', 'blog-categories', 'systems', 'comparisons', 'service-regions', 'usage-areas', 'services', 'brands', 'montages', 'catalogs', 'corporate', 'contracts', 'policies', 'images'];
+    public const array TYPES = ['pages', 'categories', 'products', 'blog', 'blog-categories', 'systems', 'comparisons', 'service-regions', 'usage-areas', 'services', 'brands', 'montages', 'catalogs', 'corporate', 'contracts', 'policies', 'images', 'videos'];
 
     /** The picture sitemap lists addresses again that their own type file lists; the HTML site map must not repeat them. */
     public const string IMAGES = 'images';
+
+    /** The video sitemap lists the video page again with its videos (spec 110); the HTML site map must not repeat it either. */
+    public const string VIDEOS = 'videos';
 
     private const int CHUNK = 500;
 
@@ -57,6 +62,7 @@ final readonly class SitemapBuilder
         private SitemapPictures $pictures,
         private PublicContentStamp $stamp,
         private Locales $locales,
+        private VideoHall $videoHall,
     ) {}
 
     /**
@@ -138,7 +144,7 @@ final readonly class SitemapBuilder
     {
         $groups = [];
 
-        foreach (array_diff(self::TYPES, [self::IMAGES]) as $type) {
+        foreach (array_diff(self::TYPES, [self::IMAGES, self::VIDEOS]) as $type) {
             $entries = $this->entries($locale, $type);
 
             if ($entries !== []) {
@@ -154,7 +160,7 @@ final readonly class SitemapBuilder
      */
     public function urlset(string $locale, string $type, int $page = 1): array
     {
-        $xml = '<?xml version="1.0" encoding="UTF-8"?>'."\n".$this->stylesheet($locale).'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'."\n";
+        $xml = '<?xml version="1.0" encoding="UTF-8"?>'."\n".$this->stylesheet($locale).'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">'."\n";
         $entries = $this->slice($locale, $type, $page);
 
         foreach ($entries as $entry) {
@@ -170,6 +176,10 @@ final readonly class SitemapBuilder
 
             foreach ($type === self::IMAGES ? $entry['images'] : array_slice($entry['images'], 0, config()->integer('seo.sitemap.max_images_per_url')) as $image) {
                 $xml .= '<image:image><image:loc>'.e($image).'</image:loc></image:image>';
+            }
+
+            foreach ($type === self::VIDEOS ? ($entry['videos'] ?? []) : [] as $video) {
+                $xml .= $this->videoNode($video);
             }
 
             $xml .= '</url>'."\n";
@@ -237,7 +247,7 @@ final readonly class SitemapBuilder
             'pages' => [...$this->pageEntries->fixed($locale), ...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereNotIn('kind', [...Page::SYSTEM_KINDS, ...Page::COMPARISON_KINDS, ...Page::SERVICE_REGION_KINDS, ...Page::USAGE_AREA_KINDS, ...Page::SERVICE_OFFERING_KINDS, ...Page::BRAND_KINDS, ...Page::BLOG_CATEGORY_KINDS, ...Page::MOUNTING_KINDS, ...Page::CATALOG_KINDS, ...Page::CORPORATE_KINDS])->with('translations')), ...$this->pagesOf($locale, LegalGroupMembers::idsOf($this->corporateKeys('corporate_hub.sitemap_pages')))],
             'corporate' => [...$this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::CORPORATE_KINDS)->whereNotIn('id', [...LegalGroupMembers::idsOf($this->corporateKeys('corporate_hub.sitemap_pages')), ...LegalGroupMembers::idsOf(LegalGroupMembers::pageKeys())])->with('translations')), ...$this->pageEntries->corporate($locale)],
             'contracts' => [...$this->pageEntries->legal($locale, 'contracts'), ...$this->pagesOf($locale, LegalGroupMembers::pageIdsOf('contracts'))],
-            'policies' => [...$this->pageEntries->legal($locale, 'policies'), ...$this->pagesOf($locale, LegalGroupMembers::pageIdsOf('policies'))],
+            'policies' => [...$this->pageEntries->legal($locale, 'policies'), ...$this->pagesOf($locale, LegalGroupMembers::pageIdsOf('policies')), ...$this->pageEntries->routes(config()->array('legal.groups.policies.sitemap_routes', []), $locale)],
             'usage-areas' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::USAGE_AREA_KINDS)->with('translations')),
             'catalogs' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::CATALOG_KINDS)->with('translations')),
             'montages' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::MOUNTING_KINDS)->with('translations')),
@@ -251,6 +261,7 @@ final readonly class SitemapBuilder
             'blog' => $this->content($locale, 'post_id', Post::query()->where('status', PublicationStatus::Published)->with(['translations', 'media'])),
             'blog-categories' => $this->content($locale, 'page_id', Page::query()->where('status', PublicationStatus::Published)->whereIn('kind', Page::BLOG_CATEGORY_KINDS)->with('translations')),
             self::IMAGES => $this->withImages($locale),
+            self::VIDEOS => $this->withVideos($locale),
             default => [],
         })));
 
@@ -268,7 +279,7 @@ final readonly class SitemapBuilder
     {
         $entries = [];
 
-        foreach (array_diff(self::TYPES, [self::IMAGES]) as $type) {
+        foreach (array_diff(self::TYPES, [self::IMAGES, self::VIDEOS]) as $type) {
             foreach ($this->entries($locale, $type) as $entry) {
                 if ($entry['images'] !== []) {
                     $entries[$entry['loc']] = $entry;
@@ -277,6 +288,54 @@ final readonly class SitemapBuilder
         }
 
         return array_values($entries);
+    }
+
+    /**
+     * The video sitemap (`/sitemap-videos.xml`, spec 110): the video page's own entry, listed by the pages file, with one `video:video` for
+     * every published video of the language. A video needs a cover to be listed; without one it stays out of this file.
+     *
+     * @return list<Entry>
+     */
+    private function withVideos(string $locale): array
+    {
+        $videos = array_values(array_filter($this->videoHall->for($locale), static fn (array $video): bool => $video['coverUrl'] !== null));
+        $page = Page::query()->whereHas('info', static fn (Builder $query) => $query->where('info_key', InfoPageKey::Videos->value))->first();
+        $slug = $page instanceof Page ? Slug::query()->where('page_id', $page->id)->where('locale', $locale)->value('slug') : null;
+
+        if ($videos === [] || ! $page instanceof Page || ! is_string($slug)) {
+            return [];
+        }
+
+        $loc = $this->urls->pageAbsolute($page, $slug, $locale);
+
+        foreach ($this->entries($locale, 'pages') as $entry) {
+            if ($entry['loc'] === $loc) {
+                return [[...$entry, 'images' => [], 'videos' => $videos]];
+            }
+        }
+
+        return [];
+    }
+
+    /**
+     * @param  array<string, mixed>  $video  VideoHall item
+     */
+    private function videoNode(array $video): string
+    {
+        $text = static fn (string $value, int $limit): string => e(mb_substr(trim(preg_replace('/\s+/u', ' ', strip_tags($value)) ?? ''), 0, $limit));
+        $xml = '<video:video><video:thumbnail_loc>'.e((string) $video['coverUrl']).'</video:thumbnail_loc><video:title>'.$text((string) $video['title'], 100).'</video:title>'
+            .'<video:description>'.$text((string) ($video['description'] ?? $video['title']), 2048).'</video:description>';
+        $xml .= $video['file'] !== null ? '<video:content_loc>'.e((string) $video['file']).'</video:content_loc>' : '<video:player_loc>'.e((string) $video['embed']).'</video:player_loc>';
+
+        if (is_int($video['seconds']) && $video['seconds'] > 0) {
+            $xml .= '<video:duration>'.min($video['seconds'], 28800).'</video:duration>';
+        }
+
+        if (is_string($video['published'])) {
+            $xml .= '<video:publication_date>'.e($video['published']).'</video:publication_date>';
+        }
+
+        return $xml.'</video:video>';
     }
 
     /**

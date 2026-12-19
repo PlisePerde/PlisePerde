@@ -18,6 +18,6 @@
 @else
 <span x-data="storeTooltip" x-on:mouseenter="show" x-on:mouseleave="hide" x-on:focusin="show" x-on:focusout="hide" x-on:keydown.escape="hide" x-on:pointerdown="press" data-tooltip="{{ $placement }}" {{ $attributes->class('relative inline-flex') }}>
     {{ $slot }}
-    <span id="{{ $id }}" x-ref="bubble" role="tooltip" x-show="open" x-cloak class="anchored-hint absolute z-(--z-dropdown) {{ $box }}"><span class="type-caption flex items-center gap-2 break-words bg-scrim px-2 py-1 text-text-inverse">@isset($visual){{ $visual }}@endisset<span class="min-w-0">@if ($lead !== null)<strong class="font-semibold">{{ $lead }}</strong> @endif{{ $text }}</span>@isset($action)<span class="shrink-0 font-semibold underline underline-offset-4">{{ $action }}</span>@endisset</span></span>
+    <span id="{{ $id }}" x-ref="bubble" role="tooltip" x-show="open" x-cloak class="anchored-hint absolute z-(--z-dropdown) {{ $box }}"><span class="type-caption flex items-center gap-2 break-words bg-scrim px-2 py-1 text-text-inverse">@isset($visual){{ $visual }}@endisset<span class="min-w-0">@if ($lead !== null)<strong class="font-semibold">{{ $lead }}</strong> @endif{{ $text }}</span>@isset($action)<span class="shrink-0 font-semibold">{{ $action }}</span>@endisset</span></span>
 </span>
 @endif

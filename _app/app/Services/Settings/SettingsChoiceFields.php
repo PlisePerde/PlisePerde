@@ -10,6 +10,7 @@ use App\Models\Country;
 use App\Models\Currency;
 use App\Services\Localization\Locales;
 use App\Services\Operations\LiveMode;
+use App\Services\Pricing\MountingChoices;
 use App\Services\Pwa\PwaIcons;
 use App\Services\Shipping\CarrierNames;
 use App\Settings\SecuritySettings;
@@ -150,6 +151,7 @@ final readonly class SettingsChoiceFields
             'shipping.sample_envelope_carrier' => app(CarrierNames::class)->selectable(),
             'regions.base_currency' => $this->currencies(),
             'regions.default_country', 'regions.default_phone_country', 'contact.address_country' => $this->countries(),
+            'pricing.receipt_mounting' => app(MountingChoices::class)->options(),
             default => null,
         };
     }

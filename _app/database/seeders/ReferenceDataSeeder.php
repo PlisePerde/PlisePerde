@@ -24,6 +24,7 @@ use Database\Seeders\Reference\SearchSynonymSeeder;
 use Database\Seeders\Reference\ServiceOfferingPagesSeeder;
 use Database\Seeders\Reference\ServiceRegionPagesSeeder;
 use Database\Seeders\Reference\ShippingCarrierSeeder;
+use Database\Seeders\Reference\StorePageTextsSeeder;
 use Database\Seeders\Reference\SystemPagesSeeder;
 use Database\Seeders\Reference\TaxClassSeeder;
 use Database\Seeders\Reference\TaxRuleSeeder;
@@ -60,6 +61,7 @@ final class ReferenceDataSeeder extends Seeder
             BrandPagesSeeder::class,
             MountingPagesSeeder::class,
             BlogPagesSeeder::class,
+            StorePageTextsSeeder::class,
             CatalogPagesSeeder::class,
             CorporatePagesSeeder::class,
             InfoPagesSeeder::class,

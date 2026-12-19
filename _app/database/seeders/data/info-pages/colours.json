@@ -5,540 +5,1585 @@
         "tr": {
             "title": "Plise Perde Renkleri",
             "slug": "plise-perde-renkleri",
-            "summary": "Profil ve kumaş rengini pencere çerçevesine, odanın ışığına ve dekorasyona göre nasıl seçeceğinizi anlatan renk rehberi.",
-            "meta_title": "Plise Perde Renkleri ve Renk Seçimi Rehberi",
-            "meta_description": "Plise perdede profil ve kumaş rengi nasıl seçilir? Çerçeve uyumu, oda ışığı ve kumaş etkisini öğrenin; numuneyle renkleri evinizde görün.",
+            "summary": "{colour_count} kumaş rengi açıktan koyuya kartelada, her rengin bulunduğu modeller haritada. Rehber, rengin ışığa, ısıya, solmaya etkisini ve numuneyle seçimi anlatır.",
+            "meta_title": "Plise Perde Renkleri: {colour_count} Renklik Kartela ve Renk Seçimi",
+            "meta_description": "Plise Perde Renkleri: {colour_count} kumaş rengi tonlara göre kartelada, model model haritada. Rengin ışığa, ısıya ve solmaya etkisi ile numuneyle seçim.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Plise Perdede Renk Seçimi Neden Önemlidir?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Plise perdede renk iki ayrı yerde karşınıza çıkar: kumaşın rengi ve perdeyi taşıyan profilin rengi. Kumaş, perdenin görünen gövdesidir ve odaya gelen ışığı ile mekânın havasını belirler. Profil ise perde kapalıyken ya da toplanmışken pencerenin kenarında kalır; bu yüzden çerçeveyle uyumu önemlidir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Üç şey seçimi yönlendirir: pencere çerçevesinin rengi, odanın duvar ve mobilya tonları, o odada ne kadar ışık istediğiniz. Önce profili çerçeveyle eşleştirin, sonra kumaş rengini odanın geri kalanıyla birlikte düşünün.</p>"
+                    "text": "<p>Plise perde renkleri yalnız bir dekor tercihi sayılmaz. Tonun koyuluğu odaya giren gün ışığını, camın önünde biriken sıcaklığı ve sokaktan görülen yüzü birlikte belirler. Kartela {colour_count} rengi {colour_tone_count} ton grubunda toplar. Her biri {colour_model_count} modelden en az birinde bulunur. <strong>En güvenli başlangıç beyaza yakın, nötr tonlardır</strong>; ışığı dağıtır, güneş enerjisini de geri yollarlar. Ekran başında çalışılan ya da manzarası değerli bir odada orta ve derin tonlar kamaşmayı bastırır. Son kararı monitör vermez; pencere önünde tutulan numune verir. Dokunun türü ayrı bir eksendir. Tül, güneşlik ya da karartma seçimi <a href=\"/plise-perde-cesitleri/\">Plise Perde Çeşitleri</a> sayfasında anlatılır.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Profil Rengi Nasıl Seçilir?"
+                    "text": "Renk, Işığın Ne Kadarını İçeri Alır?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>En güvenli yol, profili pencere çerçevesinin rengine yakın seçmektir. Beyaz doğramada beyaz profil dikkat çekmeden birleşir. Koyu gri ya da siyah doğramada koyu profil çerçeveyi bölmeden devam eder. Ahşap görünümlü doğramada ise aynı sıcaklıktaki bir ton daha uyumlu durur.</p>"
+                    "text": "<p>Işık bir dokuya çarpınca üç yola ayrılır. Bir kısmı yansır, bir kısmı soğurulur, kalanı karşıya geçer. Üç payın toplamı daima yüzdür. Alman bir plise imalatçısının yayımladığı ışık değerleri çizelgesinde aynı görüş geçirmez kumaş beş renkte verilir. Beyaz örnek gelen aydınlığın yarısına yakınını odaya bırakır. Siyahta bu pay ikiye iner; buna karşılık enerjinin neredeyse tamamı dokuda kalır. Çizelge bir firma beyanıdır, ölçüm yöntemi de yazılmamıştır. Yine de yön tartışmasızdır: <em>ton koyulaştıkça oda kararır</em>, perde ısınır. Aynı serinin soluk ve derin rengi bu yüzden aynı camda bambaşka iki oda kurar.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Çerçeve rengi karışıksa ya da perdeyi sonradan farklı bir doğramaya taşıyabilirsiniz diye düşünüyorsanız nötr bir ton tercih edin. Profil ve kumaş rengi birbirinden bağımsız seçilir; ikisinin aynı olması gerekmez.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Renk",
+                        "Yansıyan (%)",
+                        "Soğurulan (%)",
+                        "Geçen (%)"
+                    ],
+                    "rows": [
+                        [
+                            "Beyaz",
+                            "48",
+                            "4",
+                            "48"
+                        ],
+                        [
+                            "Bej",
+                            "42",
+                            "15",
+                            "43"
+                        ],
+                        [
+                            "İnci grisi",
+                            "44",
+                            "11",
+                            "45"
+                        ],
+                        [
+                            "Gri",
+                            "26",
+                            "48",
+                            "26"
+                        ],
+                        [
+                            "Siyah",
+                            "3",
+                            "95",
+                            "2"
+                        ]
+                    ],
+                    "caption": "Aynı kumaşın beş renginde ışığın dağılımı (üretici beyanı)"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Kumaş Rengi Işığı ve Atmosferi Nasıl Değiştirir?"
+                    "text": "Koyu Renk Odayı Serin Tutar mı?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Açık renkli kumaşlar ışığı yumuşatarak içeri alır ve odayı daha geniş gösterir. Koyu renkli kumaşlar ışığı daha çok tutar, odaya sakin ve sıcak bir hava verir. Ancak ışık geçirgenliğini belirleyen yalnızca renk değildir; kumaşın yapısı ve türü de aynı derecede etkilidir. Tam karartma isteyen biri koyu renkle yetinmemeli, karartma kumaşını seçmelidir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Kumaş türüne göre sunulan renkler de değişir. Bu yüzden önce ışık ihtiyacınıza göre kumaş türünü, ardından o türün renkleri arasından odanıza uygun olanı seçmek en doğru sıradır.</p>"
+                    "text": "<p>Hayır; iç mekânda çoğu zaman tersi yaşanır. Soğurulan enerji dokuda sıcaklığa dönüşür ve camla perde arasındaki havada birikir. Yansıyan pay ise camdan geri çıkar, odayı ısıtmaz. Belçika tüketici örgütü Test-Achats, soluk renklerin güneşe karşı görece iyi koruduğunu, koyu tonun ısıyı tuttuğunu yazar. Perde imalatçısı Draper da aynı sonuca varır. Avrupa normu EN 14501 ısıl konforu camla perdeyi birlikte hesaplayarak sınıflar. Demek ki tek başına bir ton sınıf vaat etmez; camın tipi sonucu değiştirir. Öğleden sonra kızan güney ya da batı odasında <u>beyaza yakın bir ton</u> daha akıllıca bir başlangıçtır.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Odaya Göre Renk Seçimi"
+                    "text": "Kamaşma, Manzara ve Gece Mahremiyeti"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Soluk bir doku gün aydınlığını odaya yayar. Fakat güneş arkasına geçince parlak bir pano gibi ışıldayabilir. Ekran başında bu parlaklık gözü yorar. Koyu tonlar kamaşmayı daha iyi keser. Dışarıdaki manzarayı da daha net gösterirler; Test-Achats ile Draper burada birleşir. Gece tablo değişir. Lambalar yandığında mahremiyeti belirleyen etken renk olmaktan çıkar; dokunun sıklığı öne geçer. Seyrek dokulu koyu bir tül, sık dokulu beyaz bir perdeden çok daha fazlasını sezdirebilir. Akşam da tam kapanış isteniyorsa çözüm başka bir ton aramak olmaz. Yerinde adım karartma kumaşa ya da gece gündüz sistemine geçmektir.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Ton grubu",
+                        "Gün ışığı",
+                        "Kamaşma kontrolü",
+                        "Dışarıyı görme",
+                        "Odada kalan ısı"
+                    ],
+                    "rows": [
+                        [
+                            "Beyaz ve krem",
+                            "Bol ve dağınık",
+                            "Zayıf",
+                            "Sınırlı",
+                            "Az"
+                        ],
+                        [
+                            "Orta gri ve toprak",
+                            "Orta",
+                            "Orta",
+                            "Orta",
+                            "Orta"
+                        ],
+                        [
+                            "Koyu gri ve siyah",
+                            "Az",
+                            "Güçlü",
+                            "Net",
+                            "Fazla"
+                        ],
+                        [
+                            "Canlı renkler",
+                            "Odayı kendi rengine boyar",
+                            "Tonun koyuluğuna bağlı",
+                            "Tonun koyuluğuna bağlı",
+                            "Tonun koyuluğuna bağlı"
+                        ]
+                    ],
+                    "caption": "Ton grubuna göre beklenen davranış"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Cepheye Göre Hangi Ton?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Camın baktığı yön, ton seçiminde oda türü kadar belirleyicidir. Türkiye kuzey yarım kürededir. Güney tarafı günün büyük bölümünde doğrudan ışık alır. Batı yüzü öğleden sonra alçak ve sert bir ışınla ısınır. Doğu sabahı parlak ama yumuşak geçirir. Kuzey yüzüne ise doğrudan gün neredeyse hiç vurmaz; orada yalnız dağınık ışın dolaşır. Bu farklar kararı iki yöne çeker: enerjiyi geri yollamak mı, kamaşmayı kesmek mi? Aşağıdaki tablo dengeyi cephe cephe kurar. Bir ölçüm sonucu sayılmaz; yukarıdaki kaynaklı ilkelerin yöne uygulanmış hâlidir. Birden fazla yöne bakan salonlarda her kanat kendi tarafına göre ayrı tonda da seçilebilir.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Cephe",
+                        "Işığın karakteri",
+                        "Öne çıkan risk",
+                        "Önerilen ton"
+                    ],
+                    "rows": [
+                        [
+                            "Kuzey",
+                            "Dağınık, gün boyu düşük",
+                            "Loş oda",
+                            "Beyaz, krem, ekru"
+                        ],
+                        [
+                            "Doğu",
+                            "Sabah güneşi",
+                            "Sabah kamaşması",
+                            "Açık ya da orta tonlar"
+                        ],
+                        [
+                            "Güney",
+                            "Gün boyu güçlü",
+                            "Isınma ve solma",
+                            "Açık tonlar; ekran odasında orta gri"
+                        ],
+                        [
+                            "Batı",
+                            "Öğleden sonra alçak ve sert",
+                            "Kamaşma ile ısı birlikte",
+                            "Orta tonlar ya da gece gündüz sistemi"
+                        ]
+                    ],
+                    "caption": "Cepheye göre ton önerisi"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Sokaktan Nasıl Görünür?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Bir perde yalnız odadan izlenmez; bina yüzünde komşu pencerelerle yan yana durur. Draper'ın dış görünüm yazısı, odada hoş duran bir dokunun dışarıdan aynı etkiyi vermeyebileceğini hatırlatır. Gündüz derin tonlar odayı sokağa daha çok sezdirir. Açık yüzlü bir perde ise sokaktan bakana düz, kapalı bir görüntü sunar. Bazı imalatçılar bu yüzden sokak yüzünü nötr, oda yüzünü seçilen renkte üretir. Tek tip duruş isteyen site yönetimlerinde krem ya da ekru en az tartışma doğurur. Akşam her ton arkadan parlar; o saatte örgünün sıklığı yine rengin önüne geçer.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Plise Perdenin Rengi Solar mı?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Boyalı her tekstil zamanla solar; asıl soru hızıdır. Bunu ölçen uluslararası yöntemin adı ISO 105-B02'dir. Testte numune ksenon ark lambası altında gün ışığına benzeyen bir yük taşır. Sonuç, 1 ile 8 arasındaki mavi yün ölçeğiyle okunur. Ölçek doğrusal ilerlemez; her basamak bir öncekinin yaklaşık iki katı dayanım anlatır. UV kesme oranı başka bir özelliktir. O değer perdenin arkasındaki mobilyayı korur, kumaşın kendi boyasını değil. Güney ve batı tarafında doku gün boyu daha uzun bir yük çeker. Solma riski de en çok oradadır; ton seçerken bu fark hesaba katılmalıdır.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Profil Rengini Doğramaya Uydurmak"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kumaşı taşıyan üst ve alt ray, perdenin çerçevesidir; rengi ayrıca seçilir. Kartelanın altında mağazanın sunduğu profil tonları sıralanır. En sade sonuç, profili pencere doğramasıyla aynı tona getirmektir. Böylece çerçeve kasanın parçası gibi kaybolur, göz dokuya gider. Bilinçli bir zıtlık da mümkündür. Beyaz doğramada antrasit profil, siyah ya da kahve bir tonu net çevreler. Dikkat isteyen nokta adlardır. Bir firmanın antrasiti, öbürünün antrasitiyle aynı kodu taşımayabilir. Kesin eşleşme aranıyorsa ada değil, doğramanın gündüzkü duruşuna bakılır. Ahşap desenli kasalarda kahve ya da bronz profil, desenin sıcaklığını bozmadan bütünlüğü korur.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Doğrama",
+                        "Uyumlu profil",
+                        "Kontrast seçeneği"
+                    ],
+                    "rows": [
+                        [
+                            "Beyaz PVC",
+                            "Beyaz",
+                            "Antrasit ya da gri"
+                        ],
+                        [
+                            "Krem PVC",
+                            "Krem",
+                            "Kahve"
+                        ],
+                        [
+                            "Antrasit doğrama",
+                            "Antrasit",
+                            "Siyah"
+                        ],
+                        [
+                            "Siyah alüminyum",
+                            "Siyah",
+                            "Antrasit"
+                        ],
+                        [
+                            "Ahşap ya da ahşap desenli",
+                            "Kahve ya da bronz",
+                            "Krem"
+                        ],
+                        [
+                            "Gri alüminyum",
+                            "Gri",
+                            "Beyaz"
+                        ]
+                    ],
+                    "caption": "Doğrama rengine göre profil"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Renk Adları Ne Anlatır?"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Oturma odası: gün ışığını yumuşatan açık ve sıcak tonlar, duvar ve mobilyayla uyumlu nötr renkler iyi sonuç verir.",
-                        "Yatak odası: uykuyu bölmemesi için karartmalı kumaş ve sakin, nötr bir ton uygundur.",
-                        "Çocuk odası: yumuşak ve açık tonlar odayı ferah tutar; karartma gerekiyorsa kumaş türü buna göre seçilir.",
-                        "Mutfak ve banyo: açık ve silinmesi kolay görünen tonlar tercih edilir; nemli ortam için kumaş türünü de düşünün.",
-                        "Çalışma odası: ekran yansımasını azaltan, gözü yormayan nötr tonlar uygundur.",
-                        "Sinema ve oyun odası: tam karartma ve koyu bir ton, ışığın odaya sızmasını en aza indirir."
+                        "Ekru: boyanmamış ham keten ve pamuğun sarımsı kırık beyazı.",
+                        "Krem: beyaza hafif sarı bir sıcaklık katan, yumuşak açık ton.",
+                        "Bej: kumu andıran, krem ile açık kahve arasındaki ton.",
+                        "Vizon: grinin içine kahve karışmış, adını vizon kürkünden alan ton.",
+                        "Antrasit: adını kömürden alan, siyaha yakın koyu gri.",
+                        "Bronz: metali andıran, kahveye çalan sıcak ton."
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Rengi Satın Almadan Önce Görmek"
+                    "text": "Numuneyle Doğru Renk Nasıl Seçilir?"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Ekranda görünen renk; ekranın ayarına, gün ışığına ve odadaki aydınlatmaya göre gerçek rengten farklı görünebilir. Bu yüzden kararsız kaldığınız renkler için kumaş numunesi isteyin. Numune, ürün sayfasından sepete eklenerek talep edilir; elinize ulaşınca rengi kendi pencerenizin önünde, sabah ve akşam ışığında karşılaştırabilirsiniz.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Hizmet bölgelerinde ücretsiz keşif randevusu da alabilirsiniz; ekip adresinize gelir ve renk ile kumaş türünü yerinde birlikte değerlendirir. Diğer illere ürünler kargoyla gönderilir. Perdeler ölçüye özel üretilir ve ölçü sipariş sırasında girilir.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Sık Sorulan Sorular"
-                },
-                {
-                    "type": "faq",
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Profil rengi ile kumaş rengi aynı olmak zorunda mı?",
-                            "answer": "<p>Hayır. İkisi birbirinden bağımsız seçilir. Profili pencere çerçevesine, kumaşı odanın ışığına ve dekorasyonuna göre belirlemek en dengeli sonucu verir.</p>"
-                        },
-                        {
-                            "question": "Hangi renkteki kumaş daha çok ışık geçirir?",
-                            "answer": "<p>Aynı kumaş türünde açık renkler ışığı daha çok geçirir, koyu renkler daha az geçirir. Ancak asıl fark kumaş türünden gelir; tül yapıdaki bir kumaş koyu renkte bile karartma kumaşından fazla ışık geçirir.</p>"
-                        },
-                        {
-                            "question": "Ekranda gördüğüm renk gerçek renkle aynı mı?",
-                            "answer": "<p>Birebir aynı olmayabilir; ekran ayarları ve ortam ışığı rengi değiştirir. Kesin karar için kumaş numunesi isteyin ve rengi kendi pencerenizin önünde görün.</p>"
-                        },
-                        {
-                            "question": "Kumaş numunesini nasıl isteyebilirim?",
-                            "answer": "<p>Ürün sayfasından numuneyi sepete ekleyerek talep edersiniz. Hizmet bölgesindeyseniz ücretsiz keşif randevusuyla renkleri yerinde de görebilirsiniz.</p>"
-                        },
-                        {
-                            "question": "Kiralık evde nasıl bir renk seçmeliyim?",
-                            "answer": "<p>Nötr ve açık tonlar, farklı odalara ve ileride taşınacağınız evlere de uyum sağladığı için güvenli bir seçimdir. Profili çerçeve rengine yakın tutmak perdeyi daha az dikkat çekici yapar.</p>"
-                        }
+                        "Numune gün ortasında camın önüne tutulur; güneş arkadayken tonun açıldığı görülür.",
+                        "Akşam aynı parça lamba ışığında, önden bakılarak yeniden incelenir.",
+                        "Duvarın, zeminin ve büyük mobilyanın yanında tutularak uyum denetlenir.",
+                        "Sokağa bakan pencerede parçaya bir de dışarıdan bakılır.",
+                        "Numune bir iki gün odada bırakılır; ilk izlenim çoğu zaman değişir.",
+                        "Profil rengi doğramanın yanında, aynı ışıkta karşılaştırılır.",
+                        "Aynı odanın perdeleri tek siparişte verilir; ayrı üretim partileri arasında ton farkı doğabilir."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ekran bir rengin yalnız yaklaşık hâlini gösterir. Telefonun parlaklığı, monitörün ayarı ve oda aydınlatması aynı tonu farklı çizer. Bu sayfadaki kartela da kayıtlı renk kodlarından çizilir; dokuyu ve geçirgenliği taşıyamaz. Seçim anında elde tutulan küçük bir parça bu yüzden en iyi fotoğraftan daha çok şey söyler. Mağaza numuneleri ücretsiz gönderir; ayrıntılar <a href=\"/ucretsiz-kumas-numuneleri/\">ücretsiz kumaş numuneleri</a> sayfasındadır. Hangi rengin hangi modelde bulunduğu yukarıdaki haritada görülür. Fiyat ölçüyle değişir; bugünkü katalogda bir serinin bütün renkleri aynı fiyattadır. Hesabın ayrıntısı için <a href=\"/plise-perde-fiyatlari/\">Plise Perde Fiyatları</a> rehberine bakılabilir.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Plise perdede hangi renk daha kullanışlıdır?",
+                    "answer": "Çoğu oda için beyaz, krem ya da bej gibi nötr tonlar en az riskli seçimdir. Gün ışığını dağıtır, güneş enerjisini daha çok geri yollar. Ekran başında çalışılan odada orta gri kamaşmayı daha iyi keser."
+                },
+                {
+                    "question": "Kaç renk seçeneği var?",
+                    "answer": "Kartelada şu an {colour_count} kumaş rengi, {colour_tone_count} ton grubunda yer alır. Her rengin hangi modelde üretildiği sayfadaki haritada görülür; yeni bir renk eklenince kartela kendiliğinden güncellenir."
+                },
+                {
+                    "question": "Koyu renk plise odayı serin tutar mı?",
+                    "answer": "İç mekânda genellikle tutmaz. Koyu doku ışığın büyük bölümünü soğurur ve bu enerji ısı olarak odada kalır. Açık tonlar enerjinin daha büyük kısmını camdan geri yansıtır."
+                },
+                {
+                    "question": "Gece mahremiyeti için koyu renk mi seçilmeli?",
+                    "answer": "Gece içerisi aydınlıkken mahremiyeti renk değil, dokunun sıklığı belirler. Tam kapanış isteniyorsa karartma kumaş ya da gece gündüz sistemi seçilir."
+                },
+                {
+                    "question": "Beyaz plise perde dışarıdan nasıl görünür?",
+                    "answer": "Gündüz sokaktan düz ve kapalı bir yüz verir, içerisi zor seçilir. Apartman cephesinde de en sakin görünen tonlardan biridir. Akşam lamba yanınca arkadan aydınlanır."
+                },
+                {
+                    "question": "Plise perdenin rengi zamanla solar mı?",
+                    "answer": "Boyalı her tekstil ışık altında zamanla açılır; hız kumaşa ve güneş yüküne bağlıdır. Işık haslığı ISO 105-B02 yöntemiyle, 1 ile 8 arasındaki mavi yün ölçeğinde ölçülür. Güney ve batı camları en çok yükü taşır."
+                },
+                {
+                    "question": "Profil rengi kumaştan farklı seçilebilir mi?",
+                    "answer": "Evet. Profil ve kumaş ayrı seçilir. En sade sonuç profili doğramayla aynı renge getirmektir; bilinçli bir kontrast da mümkündür."
+                },
+                {
+                    "question": "Ekranda görülen renk gerçeğiyle aynı mı?",
+                    "answer": "Tam olarak aynı değildir. Ekran ayarı ve oda ışığı tonu değiştirir, doku da ekranda görünmez. Kesin renk numune kumaşta, pencerenin önünde görülür."
+                },
+                {
+                    "question": "Renk fiyatı değiştirir mi?",
+                    "answer": "Fiyatı model ile ölçü belirler. Bugünkü katalogda bir modelin bütün renkleri aynı fiyattadır."
+                },
+                {
+                    "question": "Sonradan aynı renkte ek perde alınırsa ton tutar mı?",
+                    "answer": "Ayrı üretim partileri arasında küçük ton farkları doğabilir. Aynı odanın perdeleri bu yüzden tek siparişte verilmelidir."
                 }
             ]
         },
         "en": {
             "title": "Pleated Blind Colors",
             "slug": "pleated-blind-colors",
-            "summary": "A guide to choosing profile and fabric colors by window frame, room light and decor, with tips for seeing them at home.",
-            "meta_title": "Pleated Blind Colors and How to Choose Them",
-            "meta_description": "How do you choose the profile and fabric color of a pleated blind? Learn how frames, room light and fabric affect the result, and order a swatch.",
+            "summary": "{colour_count} fabric colors sit on a swatch card, arranged from light to dark. A map shows the models each one comes in. The guide covers color's effect on light, heat and fading, plus choosing with a sample.",
+            "meta_title": "Pleated Blind Colors: {colour_count} Shades and How to Choose",
+            "meta_description": "Pleated Blind Colors: {colour_count} fabric colors grouped by tone and mapped model by model. How color affects light, heat and fading, and choosing with a sample.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Why Does Color Matter for a Pleated Blind?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>A pleated blind has two colors to decide on: the fabric and the profile that carries it. The fabric is the part you see most. It sets how much light enters and how the room feels. The profile stays at the edge of the window whether the blind is open or closed, so it should sit well with the frame.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Three things guide the choice: the color of your window frame, the tones of the walls and furniture, and how much light you want in that room. Match the profile to the frame first, then pick the fabric color with the rest of the room in mind.</p>"
+                    "text": "<p>Pleated blind colors do more than decorate. A shade's depth sets how much daylight reaches the room. It also governs trapped warmth and the face shown outside. The swatch card groups {colour_count} colors into {colour_tone_count} hue families. Each one is offered in at least one of {colour_model_count} models. <strong>Neutral, near-white tones make the safest starting point.</strong> They scatter brightness evenly while bouncing solar energy back outside. At a screen, or beside a view worth framing, mid and deep tones tame glare. No monitor settles the final decision; a sample held against the real pane does. Fabric type is a separate question. Sheer, sunscreen or blackout versions are explained on the <a href=\"/en/pleated-blind-types/\">Pleated Blind Types</a> page.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Do You Choose the Profile Color?"
+                    "text": "How Much Light Does a Color Let In?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>The safest approach is to stay close to the frame color. On white frames a white profile blends in quietly. On dark gray or black frames a dark profile continues the line of the frame. On wood-look frames, a tone with the same warmth looks more natural.</p>"
+                    "text": "<p>Light striking a textile splits three ways. Part reflects, part is absorbed, the rest passes through. Together the three shares always make up the whole. A German pleated blind maker publishes a chart of light values. It lists one privacy fabric in five colors. The white sample lets nearly half of the incoming brightness through. Black cuts the share to two percent, yet almost all the energy stays in the cloth. The chart is a manufacturer's claim; its measuring method goes unstated. Still, the direction is beyond dispute. <em>The darker the tone, the dimmer the room</em>, and the warmer the blind. A pale shade and its deep sibling thus yield two very different rooms despite identical glazing.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>If the frames are mixed, or you may move the blind to another window later, choose a neutral tone. Profile and fabric colors are chosen independently, so they do not have to match.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Color",
+                        "Reflected (%)",
+                        "Absorbed (%)",
+                        "Transmitted (%)"
+                    ],
+                    "rows": [
+                        [
+                            "White",
+                            "48",
+                            "4",
+                            "48"
+                        ],
+                        [
+                            "Beige",
+                            "42",
+                            "15",
+                            "43"
+                        ],
+                        [
+                            "Pearl gray",
+                            "44",
+                            "11",
+                            "45"
+                        ],
+                        [
+                            "Gray",
+                            "26",
+                            "48",
+                            "26"
+                        ],
+                        [
+                            "Black",
+                            "3",
+                            "95",
+                            "2"
+                        ]
+                    ],
+                    "caption": "Light distribution across five colors of one fabric (manufacturer's data)"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Does Fabric Color Change Light and Mood?"
+                    "text": "Does a Dark Color Keep a Room Cool?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Light fabrics soften the daylight and let more of it in, which makes a room feel larger. Dark fabrics hold more light back and give a calm, warm atmosphere. Color is not the only factor, though: the construction and type of the fabric matter just as much. If you want full darkness, choose a blackout fabric rather than relying on a dark color.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>The colors on offer also differ from one fabric type to another. The best order is to pick the fabric type by the light you need, then choose among that type's colors the one that suits your room.</p>"
+                    "text": "<p>No; indoors the opposite often happens. Absorbed energy turns into heat within the material. It then collects in the air between pane and blind. The reflected share, by contrast, exits through the glass without warming anything. Belgium's consumer association Test-Achats finds pale colors relatively protective against sun. Dark shades, it adds, hold heat. Draper, a manufacturer of blinds, reaches the same conclusion. The European standard EN 14501 rates thermal comfort by assessing glazing plus shading as one unit. A single hue promises no class by itself, since glass type changes the outcome. In south or west rooms heated all afternoon, <u>a whitish tone</u> is the wiser start.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Choosing Colors Room by Room"
+                    "text": "Glare, View and Nighttime Privacy"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A pale weave spreads daylight across the space. Once the sun moves behind it, though, the blind may glow like a lit panel. At a desk facing a monitor, the glow tires the eyes. Darker tones cut glare better. They also keep the outdoor view crisper, a point where Test-Achats and Draper agree. Night changes the picture. With lamps on, hue stops deciding privacy; density of the weave takes over. A loosely woven dark sheer can reveal far more than a densely woven cream blind. If full closure is wanted in the evening too, hunting for another shade solves nothing. The right move is a darkening material or a day-night system.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Tone group",
+                        "Daylight",
+                        "Glare control",
+                        "Outward view",
+                        "Heat left in the room"
+                    ],
+                    "rows": [
+                        [
+                            "White and cream",
+                            "Plentiful and diffuse",
+                            "Weak",
+                            "Limited",
+                            "Low"
+                        ],
+                        [
+                            "Mid gray and earth tones",
+                            "Medium",
+                            "Medium",
+                            "Medium",
+                            "Medium"
+                        ],
+                        [
+                            "Dark gray and black",
+                            "Low",
+                            "Strong",
+                            "Clear",
+                            "High"
+                        ],
+                        [
+                            "Vivid colors",
+                            "Tints the room in its own hue",
+                            "Depends on how deep the tone is",
+                            "Depends on how deep the tone is",
+                            "Depends on how deep the tone is"
+                        ]
+                    ],
+                    "caption": "Expected behavior by tone group"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Which Tone Suits Which Facade?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Orientation weighs as heavily in this choice as what the space is used for. Turkey lies in the Northern Hemisphere. Its south-facing walls get direct sun for most of the day. West facades heat up in the afternoon under low, harsh rays. East windows receive a bright yet gentle morning. North sides almost never see direct sunshine; only diffuse light circulates there. These differences pull the decision in two directions: reflect the sun's load, or block glare? The table below strikes the balance facade by facade. It is not a measurement result. Rather, it maps the sourced principles above onto compass directions. Living rooms facing several ways can even give each window its own hue.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Facade",
+                        "Character of the light",
+                        "Main risk",
+                        "Suggested tone"
+                    ],
+                    "rows": [
+                        [
+                            "North",
+                            "Diffuse, low all day",
+                            "Dim room",
+                            "White, cream, ecru"
+                        ],
+                        [
+                            "East",
+                            "Morning sun",
+                            "Morning glare",
+                            "Light or mid tones"
+                        ],
+                        [
+                            "South",
+                            "Strong all day",
+                            "Heat gain and fading",
+                            "Light tones; mid gray in a screen room"
+                        ],
+                        [
+                            "West",
+                            "Low and harsh in the afternoon",
+                            "Glare and heat together",
+                            "Mid tones or a day-night system"
+                        ]
+                    ],
+                    "caption": "Tone suggestions by facade"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Does It Look From the Street?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A blind faces two audiences; on a building it sits beside neighboring windows. Draper's article on how window shades look from outside raises this issue. A textile that pleases indoors may not create the same effect at sidewalk level. By day, deep shades let passersby sense more of the interior. A whitish blind, on the other hand, presents a flat, closed surface. Some manufacturers therefore make the street side neutral, leaving the room side in the chosen hue. For homeowners associations seeking a uniform look, cream or ecru sparks the least debate. After dark any hue is backlit; by then, the tightness of the weave again outranks color.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Does a Pleated Blind's Color Fade?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Every dyed textile fades eventually; the real question is speed. The international method for gauging it is ISO 105-B02. In the test, a specimen sits under a xenon arc lamp that mimics daylight. Results are read on the blue wool scale from 1 to 8. The scale is not linear; each step represents roughly double the resistance of the one before. UV blocking is a separate property altogether. Its figure protects the furniture behind the blind, not the cloth's own dye. On southern and western exposures, the material bears a longer load all day. Fading risk peaks there as well, so the choice of hue should allow for it.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Matching the Profile Color to the Window Frame"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The top and bottom rails carrying the cloth frame the blind; their finish is chosen separately. Below the swatch card, the shop lists the profile colors on offer. The cleanest result matches the profile to the window frame. The rail then blends into the casing, letting the eye settle on the folds. Deliberate contrast works too. On white joinery, an anthracite rail neatly outlines black or brown pleats. Names deserve caution. One company's anthracite may not share a code with another's. For an exact match, judge how the frame looks by day, not what its label says. On wood-grain casings, a brown or bronze profile preserves the pattern's warmth without breaking unity.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Window frame",
+                        "Matching profile",
+                        "Contrast option"
+                    ],
+                    "rows": [
+                        [
+                            "White PVC",
+                            "White",
+                            "Anthracite or gray"
+                        ],
+                        [
+                            "Cream PVC",
+                            "Cream",
+                            "Brown"
+                        ],
+                        [
+                            "Anthracite frame",
+                            "Anthracite",
+                            "Black"
+                        ],
+                        [
+                            "Black aluminum",
+                            "Black",
+                            "Anthracite"
+                        ],
+                        [
+                            "Wood or wood-grain",
+                            "Brown or bronze",
+                            "Cream"
+                        ],
+                        [
+                            "Gray aluminum",
+                            "Gray",
+                            "White"
+                        ]
+                    ],
+                    "caption": "Profile by window frame color"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "What Do the Color Names Mean?"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Living room: light and warm tones that soften daylight, or neutrals that match walls and furniture.",
-                        "Bedroom: a blackout fabric in a calm, neutral shade so light does not interrupt sleep.",
-                        "Children's room: soft, light tones keep the room airy; if you need darkness, choose the fabric type accordingly.",
-                        "Kitchen and bathroom: light tones that look easy to keep clean; consider the fabric type for humid rooms.",
-                        "Home office: neutral tones that reduce glare on screens and are easy on the eyes.",
-                        "Media or game room: full blackout in a dark tone keeps stray light to a minimum."
+                        "Ecru: the yellowish off-white of undyed raw linen and cotton.",
+                        "Cream: a soft light tone that gives white a slight yellow warmth.",
+                        "Beige: a sand-like tone between cream and light brown.",
+                        "Taupe: a gray-brown with a mink-like cast; the Turkish name, vizon, comes from mink fur.",
+                        "Anthracite: a near-black dark gray named after a type of coal.",
+                        "Bronze: a warm, metallic tone that leans toward brown."
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Seeing the Color Before You Decide"
+                    "text": "How to Choose the Right Color With a Sample"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>A color on screen can look different from the real fabric, depending on your display, daylight and the lighting in the room. If you are unsure, request a fabric swatch. You add the swatch to your cart from the product page, and once it arrives you can compare the color at your own window in morning and evening light.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>In our service areas you can also book a free survey visit, where the team looks at colors and fabric types with you on site. Orders outside the service areas are shipped by cargo. Every blind is made to measure, and you enter the measurements when you order.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Frequently Asked Questions"
-                },
-                {
-                    "type": "faq",
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Do the profile and the fabric have to be the same color?",
-                            "answer": "<p>No. They are chosen independently. Matching the profile to the window frame and the fabric to the room's light and decor gives the most balanced result.</p>"
-                        },
-                        {
-                            "question": "Which fabric colors let in more light?",
-                            "answer": "<p>Within the same fabric type, lighter colors let in more light and darker ones less. The bigger difference comes from the fabric type: a sheer fabric in a dark shade can still let in more light than a blackout fabric.</p>"
-                        },
-                        {
-                            "question": "Is the color on my screen the same as the real color?",
-                            "answer": "<p>Not exactly, because display settings and room light change how a color looks. For a final decision, request a fabric swatch and see the color in front of your own window.</p>"
-                        },
-                        {
-                            "question": "How can I request a fabric swatch?",
-                            "answer": "<p>Add the swatch to your cart from the product page. If you live in a service area, a free survey visit lets you see the colors on site as well.</p>"
-                        },
-                        {
-                            "question": "Which color is a safe choice for a rented home?",
-                            "answer": "<p>Neutral, light tones suit different rooms and later moves. Keeping the profile close to the frame color makes the blind less conspicuous.</p>"
-                        }
+                        "At midday, hold the sample to the glass; backlit by the sun, the tone reads lighter.",
+                        "In the evening, look at the same piece again under lamplight, from the front.",
+                        "Hold it next to the walls, the floor and large furniture to check the match.",
+                        "On a street-facing window, also look at the piece from outside.",
+                        "Leave the sample in the room for a day or two; first impressions often change.",
+                        "Compare the profile color beside the window frame, in the same light.",
+                        "Order all blinds for one room together; separate production batches can differ slightly in tone."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Any screen shows only an approximation. Phone backlight, monitor calibration and ambient lamps all render one hue differently. The swatches on this page come from stored color codes; texture and translucency get lost. A small piece held in hand thus tells a truer story than the finest photograph. The shop sends samples at no charge; details sit on the <a href=\"/en/free-fabric-samples/\">free fabric samples</a> page. The map above shows which models carry which hue. Price varies with size; in today's catalog, all colors within one series cost the same. The <a href=\"/en/pleated-blind-prices/\">Pleated Blind Prices</a> guide breaks down how the figure is calculated.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Which pleated blind color is the most practical?",
+                    "answer": "For most rooms, neutral tones such as white, cream or beige carry the least risk. They diffuse daylight and send more solar energy back out. In a room where someone works at a screen, mid gray cuts glare better."
+                },
+                {
+                    "question": "How many colors are available?",
+                    "answer": "The swatch card currently holds {colour_count} fabric colors in {colour_tone_count} tone groups. The map on the page shows which models carry each color. When a new color is added, the card updates automatically."
+                },
+                {
+                    "question": "Does a dark pleated blind keep a room cool?",
+                    "answer": "Indoors, usually not. A dark fabric absorbs most of the light. That energy stays in the room as heat. Light tones reflect a larger share back out through the glass."
+                },
+                {
+                    "question": "Is a dark color better for nighttime privacy?",
+                    "answer": "At night, with the room lit, privacy depends on weave density, not color. For full closure, the answer is a blackout fabric or a day-night system."
+                },
+                {
+                    "question": "How does a white pleated blind look from outside?",
+                    "answer": "By day it shows the street a flat, closed face. The interior is hard to make out. It is also one of the calmest-looking tones on an apartment building. In the evening, once the lamps are on, it glows from behind."
+                },
+                {
+                    "question": "Does a pleated blind's color fade over time?",
+                    "answer": "Every dyed textile lightens in sunlight over time. The pace depends on the fabric and the sun load. Lightfastness is measured by the ISO 105-B02 method, on a 1 to 8 blue wool scale. South- and west-facing windows carry the heaviest load."
+                },
+                {
+                    "question": "Can the profile color differ from the fabric?",
+                    "answer": "Yes. Profile and fabric are chosen separately. The simplest result matches the profile to the window frame; a deliberate contrast is also possible."
+                },
+                {
+                    "question": "Is the color on screen the same as the real one?",
+                    "answer": "Not exactly. Screen settings and room lighting shift the tone, and texture does not show on a screen. The true color is seen on a fabric sample, held up at the window."
+                },
+                {
+                    "question": "Does color affect the price?",
+                    "answer": "Price is set by model and size. In today's catalog, all colors of a model cost the same."
+                },
+                {
+                    "question": "Will a blind ordered later in the same color match?",
+                    "answer": "Small tone differences can occur between separate production batches. Blinds for one room should therefore be ordered together."
                 }
             ]
         },
         "de": {
             "title": "Plissee-Farben",
             "slug": "plissee-farben",
-            "summary": "Ratgeber zur Wahl von Profil- und Stofffarbe nach Fensterrahmen, Raumlicht und Einrichtung, mit Tipps zum Ausprobieren zu Hause.",
-            "meta_title": "Plissee-Farben und Farbwahl: der Ratgeber",
-            "meta_description": "Wie wählen Sie Profil- und Stofffarbe beim Plissee? Erfahren Sie, wie Rahmen, Raumlicht und Stoff wirken, und bestellen Sie ein Stoffmuster.",
+            "summary": "{colour_count} Stofffarben von hell bis dunkel, dazu die Modelle jeder Farbe in einer Übersicht. Der Ratgeber erklärt Licht, Wärme, Ausbleichen und die Wahl per Muster.",
+            "meta_title": "Plissee-Farben: {colour_count} Farben, Farbkarte und Farbwahl",
+            "meta_description": "Plissee-Farben: {colour_count} Stofffarben nach Tönen auf der Farbkarte, Modell für Modell zugeordnet. Wirkung auf Licht, Wärme und Ausbleichen, Wahl per Muster.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Warum ist die Farbwahl beim Plissee wichtig?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Beim Plissee entscheiden Sie über zwei Farben: die des Stoffs und die des Profils, das ihn trägt. Der Stoff ist der sichtbare Hauptteil. Er bestimmt, wie viel Licht in den Raum kommt und welche Stimmung entsteht. Das Profil bleibt am Fensterrand, ob das Plissee offen oder geschlossen ist, und sollte daher zum Rahmen passen.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Drei Dinge geben die Richtung vor: die Farbe Ihres Fensterrahmens, die Töne von Wänden und Möbeln und die Lichtmenge, die Sie in diesem Raum wünschen. Stimmen Sie zuerst das Profil auf den Rahmen ab und wählen Sie dann die Stofffarbe im Zusammenspiel mit dem übrigen Raum.</p>"
+                    "text": "<p>Plissee-Farben dienen nicht bloß dem Dekor. Wie dunkel ein Ton ausfällt, prägt drei Dinge zugleich. Gemeint sind die Helligkeit im Raum, die Wärme vor der Scheibe, dazu der Anblick von außen. Die Farbkarte bündelt {colour_count} Farben in {colour_tone_count} Tongruppen. Jede davon gibt es in mindestens einem der {colour_model_count} Modelle. <strong>Der sicherste Einstieg sind neutrale Töne nahe Weiß</strong>; sie zerstreuen die Strahlen und schicken Sonnenenergie zurück. In Arbeitszimmern mit Bildschirm oder vor wertvoller Aussicht dämpfen mittlere und tiefe Nuancen die Blendung. Das letzte Wort hat kein Monitor. Es gehört dem Muster in der Hand, direkt vor dem Glas. Die Gewebeart bildet eine eigene Achse. Voile, Sonnenschutz, Verdunkelung: Diese Varianten stellt der Beitrag <a href=\"/de/plissee-arten/\">Plissee-Arten</a> vor.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wie wählen Sie die Profilfarbe?"
+                    "text": "Wie viel Licht lässt eine Farbe in den Raum?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Am sichersten bleiben Sie nah an der Rahmenfarbe. Bei weißen Rahmen fügt sich ein weißes Profil unauffällig ein. Bei dunkelgrauen oder schwarzen Rahmen setzt ein dunkles Profil die Linie des Rahmens fort. Bei Rahmen in Holzoptik wirkt ein Ton mit ähnlicher Wärme natürlicher.</p>"
+                    "text": "<p>Trifft Licht auf ein Gewebe, nimmt es drei Wege. Ein Teil prallt ab, ein zweiter wird absorbiert, der Rest dringt hindurch. Zusammen ergeben die drei Anteile stets hundert Prozent. Ein deutscher Plissee-Hersteller führt in seiner Tabelle lichttechnischer Werte dasselbe blickdichte Tuch in fünf Farben. Die weiße Variante lässt knapp die Hälfte der Helligkeit herein. Bei Schwarz sinkt der Durchlass auf zwei Prozent; dafür bleibt fast alle Energie im Material. Das Blatt gibt nur eine Herstellerangabe wieder und verschweigt die Messmethode. Die Tendenz bleibt eindeutig: <em>je dunkler der Ton, desto düsterer der Raum</em>, desto heißer das Gewebe. Blasse und tiefe Nuancen derselben Serie schaffen am gleichen Fenster deshalb zwei völlig verschiedene Zimmer.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Sind die Rahmen uneinheitlich oder möchten Sie das Plissee später an einem anderen Fenster verwenden, wählen Sie einen neutralen Ton. Profil- und Stofffarbe werden unabhängig voneinander gewählt und müssen nicht übereinstimmen.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Farbe",
+                        "Reflektiert (%)",
+                        "Absorbiert (%)",
+                        "Durchgelassen (%)"
+                    ],
+                    "rows": [
+                        [
+                            "Weiß",
+                            "48",
+                            "4",
+                            "48"
+                        ],
+                        [
+                            "Beige",
+                            "42",
+                            "15",
+                            "43"
+                        ],
+                        [
+                            "Perlgrau",
+                            "44",
+                            "11",
+                            "45"
+                        ],
+                        [
+                            "Grau",
+                            "26",
+                            "48",
+                            "26"
+                        ],
+                        [
+                            "Schwarz",
+                            "3",
+                            "95",
+                            "2"
+                        ]
+                    ],
+                    "caption": "Lichtverteilung desselben Stoffs in fünf Farben (Herstellerangabe)"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wie verändert die Stofffarbe Licht und Stimmung?"
+                    "text": "Hält eine dunkle Farbe den Raum kühler?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Helle Stoffe mildern das Tageslicht und lassen mehr davon durch, der Raum wirkt größer. Dunkle Stoffe halten mehr Licht zurück und schaffen eine ruhige, warme Atmosphäre. Die Farbe allein entscheidet aber nicht über die Lichtdurchlässigkeit; Aufbau und Art des Stoffs spielen eine ebenso große Rolle. Wer völlige Dunkelheit möchte, wählt einen Verdunkelungsstoff und verlässt sich nicht auf einen dunklen Farbton.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Auch das Farbangebot unterscheidet sich je nach Stoffart. Am besten wählen Sie zuerst die Stoffart nach dem gewünschten Licht und suchen dann aus deren Farben die passende für Ihren Raum aus.</p>"
+                    "text": "<p>Nein; im Innenraum geschieht meist das Gegenteil. Absorbierte Energie wird im Gewebe zu Wärme. Diese staut sich in der Luft zwischen Glas und Behang. Der reflektierte Anteil verlässt das Zimmer dagegen wieder durch die Scheibe. Die belgische Verbraucherorganisation Test-Achats schreibt, helle Farben schützten vergleichsweise gut vor Einstrahlung, dunkle hielten Hitze fest. Der Hersteller Draper gelangt zum selben Schluss. Die europäische Norm EN 14501 klassifiziert thermischen Komfort, indem sie Verglasung samt Abschirmung berechnet. Ein Farbton allein verspricht also keine Klasse; der Glastyp verändert das Ergebnis. Heizen Süd- und Westzimmer nachmittags auf, ist <u>ein Ton nahe Weiß</u> der klügere Anfang.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Farbwahl nach Raum"
+                    "text": "Blendung, Aussicht und Privatsphäre bei Nacht"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein helles Tuch streut das Tageslicht gleichmäßig. Steht die Sonne aber direkt dahinter, kann es gleich einer Leuchttafel strahlen. Vor dem Bildschirm ermüdet solcher Glanz die Augen. Dunkle Töne halten Blendung wirksamer ab. Zugleich zeigen sie den Ausblick klarer; darin stimmen Test-Achats und Draper überein. Nachts kippt das Bild. Brennen die Lampen, entscheidet die Webdichte über die Privatsphäre, kaum noch die Farbe. Ein locker gewebter dunkler Voile kann deutlich mehr verraten als ein dichter weißer Vorhang. Wer abends vollständige Abschirmung möchte, sucht folglich keinen anderen Ton. Sinnvoll ist stattdessen ein Verdunkelungsgewebe, alternativ ein Tag-Nacht-Plissee.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Tongruppe",
+                        "Tageslicht",
+                        "Blendschutz",
+                        "Sicht nach außen",
+                        "Wärme im Raum"
+                    ],
+                    "rows": [
+                        [
+                            "Weiß und Creme",
+                            "Reichlich und gestreut",
+                            "Schwach",
+                            "Begrenzt",
+                            "Gering"
+                        ],
+                        [
+                            "Mittelgrau und Erdtöne",
+                            "Mittel",
+                            "Mittel",
+                            "Mittel",
+                            "Mittel"
+                        ],
+                        [
+                            "Dunkelgrau und Schwarz",
+                            "Wenig",
+                            "Stark",
+                            "Klar",
+                            "Hoch"
+                        ],
+                        [
+                            "Kräftige Farben",
+                            "Färbt den Raum in der eigenen Farbe",
+                            "Abhängig von der Tontiefe",
+                            "Abhängig von der Tontiefe",
+                            "Abhängig von der Tontiefe"
+                        ]
+                    ],
+                    "caption": "Erwartetes Verhalten je Tongruppe"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welcher Ton passt zu welcher Himmelsrichtung?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Die Ausrichtung der Scheibe wiegt bei der Tonwahl so schwer wie die Art des Zimmers. Die Türkei liegt auf der Nordhalbkugel. Dort bekommt die Südseite fast ganztägig direkte Einstrahlung. Westfassaden erhitzt nachmittags tief stehende, harte Strahlung. Im Osten kommt der Morgen hell, jedoch sanft herein. Die Nordseite trifft kaum ein direkter Strahl; dort zirkuliert bloß Streulicht. Diese Gegensätze ziehen die Wahl in zwei Richtungen: Energie zurückwerfen oder Blendung bremsen? Die folgende Tabelle wägt beides Fassade für Fassade ab. Sie ist kein Messwert, sondern überträgt die belegten Grundsätze von oben auf die Himmelsrichtungen. In Eckwohnzimmern mit Glas in mehrere Himmelsrichtungen darf jeder Flügel seinen eigenen Ton erhalten.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Himmelsrichtung",
+                        "Charakter des Lichts",
+                        "Hauptrisiko",
+                        "Empfohlener Ton"
+                    ],
+                    "rows": [
+                        [
+                            "Norden",
+                            "Diffus, den ganzen Tag schwach",
+                            "Düsterer Raum",
+                            "Weiß, Creme, Ecru"
+                        ],
+                        [
+                            "Osten",
+                            "Morgensonne",
+                            "Blendung am Morgen",
+                            "Helle oder mittlere Töne"
+                        ],
+                        [
+                            "Süden",
+                            "Den ganzen Tag kräftig",
+                            "Aufheizen und Ausbleichen",
+                            "Helle Töne; im Bildschirmzimmer Mittelgrau"
+                        ],
+                        [
+                            "Westen",
+                            "Nachmittags tief und hart",
+                            "Blendung und Wärme zugleich",
+                            "Mittlere Töne oder Tag-Nacht-Plissee"
+                        ]
+                    ],
+                    "caption": "Tonempfehlung nach Himmelsrichtung"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie wirkt das Plissee von der Straße aus?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Kein Plissee hängt nur für den Blick von innen. An der Fassade erscheint es neben den Fenstern der Nachbarn. Ein Beitrag von Draper zur Außenansicht erinnert daran: Was drinnen gefällt, kann draußen anders wirken. Tagsüber verraten tiefe Töne mehr vom Inneren. Helle Außenseiten zeigen Passanten hingegen ruhige, geschlossene Flächen. Manche Marken fertigen darum die Straßenseite neutral, die Zimmerseite im gewählten Farbton. Wohnanlagen mit Wunsch nach einheitlichem Bild streiten über Creme und Ecru am wenigsten. Abends leuchtet jeder Ton von hinten. Zu dieser Stunde wiegt erneut die Webdichte schwerer als die Farbe.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Bleicht die Farbe eines Plissees aus?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Jedes gefärbte Textil verblasst mit der Zeit; maßgeblich ist das Tempo. Das internationale Prüfverfahren dafür heißt ISO 105-B02. Im Test liegt die Probe unter einer Xenonbogenlampe, die Tageslicht nachahmt. Das Ergebnis liest man auf der Blauwollskala von 1 bis 8 ab. Linear verläuft sie keineswegs; jede Stufe steht für etwa die doppelte Beständigkeit der vorherigen. Der UV-Schutzwert beschreibt etwas anderes. Er bewahrt die Möbel hinter dem Plissee, nicht den Farbstoff selbst. Im Süden und Westen bleibt das Textil täglich länger exponiert. Dort droht das Ausbleichen am stärksten. Bei der Tonwahl gehört dieser Unterschied in die Rechnung.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Profilfarbe passend zum Fensterrahmen"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ober- und Unterschiene halten den Behang wie ein Rahmen; ihr Farbton wird separat gewählt. Gleich nach der Farbkarte folgen die Profiltöne, die der Shop anbietet. Am schlichtesten wirkt ein Profil im Ton des Fensterrahmens. Dann tritt die Schiene optisch zurück, der Blick wandert zum Textil. Ebenso denkbar ist ein bewusster Kontrast. Am weißen Rahmen umrandet ein anthrazitfarbenes Profil schwarze wie braune Stoffe klar. Vorsicht verlangen die Namen. Das Anthrazit des einen Anbieters trägt nicht zwingend den Code des nächsten. Wer exakt abgleichen will, prüft statt des Namens den Rahmen bei Tageslicht. Bei Holzrahmen und Holzdekor bewahren braune wie bronzene Profile die Wärme der Maserung.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Fensterrahmen",
+                        "Passendes Profil",
+                        "Kontrastoption"
+                    ],
+                    "rows": [
+                        [
+                            "Weißes PVC",
+                            "Weiß",
+                            "Anthrazit oder Grau"
+                        ],
+                        [
+                            "Cremefarbenes PVC",
+                            "Creme",
+                            "Braun"
+                        ],
+                        [
+                            "Anthrazitrahmen",
+                            "Anthrazit",
+                            "Schwarz"
+                        ],
+                        [
+                            "Schwarzes Aluminium",
+                            "Schwarz",
+                            "Anthrazit"
+                        ],
+                        [
+                            "Holz oder Holzdekor",
+                            "Braun oder Bronze",
+                            "Creme"
+                        ],
+                        [
+                            "Graues Aluminium",
+                            "Grau",
+                            "Weiß"
+                        ]
+                    ],
+                    "caption": "Profil nach Rahmenfarbe"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Was bedeuten die Farbnamen?"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Wohnzimmer: helle, warme Töne, die das Tageslicht mildern, oder Neutraltöne passend zu Wänden und Möbeln.",
-                        "Schlafzimmer: ein Verdunkelungsstoff in einem ruhigen, neutralen Ton, damit Licht den Schlaf nicht stört.",
-                        "Kinderzimmer: sanfte, helle Töne halten den Raum luftig; für Dunkelheit wählen Sie die Stoffart entsprechend.",
-                        "Küche und Bad: helle Töne, die pflegeleicht wirken; für feuchte Räume lohnt ein Blick auf die Stoffart.",
-                        "Arbeitszimmer: neutrale Töne, die Spiegelungen auf Bildschirmen mindern und die Augen schonen.",
-                        "Heimkino und Spielzimmer: vollständige Verdunkelung in einem dunklen Ton hält Streulicht auf ein Minimum."
+                        "Ecru: das gelbliche Naturweiß von ungefärbtem Rohleinen und roher Baumwolle.",
+                        "Creme: ein weicher, heller Ton, der Weiß eine leicht gelbe Wärme verleiht.",
+                        "Beige: ein sandähnlicher Ton zwischen Creme und hellem Braun.",
+                        "Taupe: ein nerzfarbenes Graubraun, bei dem Braun in Grau gemischt ist.",
+                        "Anthrazit: ein fast schwarzes Dunkelgrau, benannt nach der Kohle.",
+                        "Bronze: ein warmer, ins Braune spielender Ton, der an das Metall erinnert."
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Die Farbe vor der Entscheidung sehen"
+                    "text": "Wie gelingt die Farbwahl mit einem Muster?"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Eine Farbe am Bildschirm kann vom echten Stoff abweichen, je nach Display, Tageslicht und Beleuchtung im Raum. Bei Unsicherheit fordern Sie ein Stoffmuster an. Sie legen das Muster auf der Produktseite in den Warenkorb; sobald es bei Ihnen ist, vergleichen Sie die Farbe am eigenen Fenster im Morgen- und Abendlicht.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>In unseren Servicegebieten können Sie außerdem einen kostenlosen Beratungstermin vereinbaren, bei dem das Team Farben und Stoffarten vor Ort mit Ihnen anschaut. In andere Regionen versenden wir per Paketdienst. Jedes Plissee wird nach Maß gefertigt, und die Maße geben Sie bei der Bestellung ein.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Häufige Fragen"
-                },
-                {
-                    "type": "faq",
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Müssen Profil und Stoff dieselbe Farbe haben?",
-                            "answer": "<p>Nein. Beides wird unabhängig gewählt. Am ausgewogensten wirkt es, das Profil auf den Fensterrahmen und den Stoff auf Licht und Einrichtung des Raums abzustimmen.</p>"
-                        },
-                        {
-                            "question": "Welche Stofffarben lassen mehr Licht durch?",
-                            "answer": "<p>Innerhalb derselben Stoffart lassen helle Farben mehr Licht durch, dunkle weniger. Den größeren Unterschied macht die Stoffart: Ein transparenter Stoff in dunklem Ton kann immer noch mehr Licht durchlassen als ein Verdunkelungsstoff.</p>"
-                        },
-                        {
-                            "question": "Entspricht die Farbe am Bildschirm der echten Farbe?",
-                            "answer": "<p>Nicht genau, denn Displayeinstellungen und Raumlicht verändern den Farbeindruck. Für die endgültige Entscheidung fordern Sie ein Stoffmuster an und sehen die Farbe vor Ihrem eigenen Fenster.</p>"
-                        },
-                        {
-                            "question": "Wie kann ich ein Stoffmuster anfordern?",
-                            "answer": "<p>Legen Sie das Muster auf der Produktseite in den Warenkorb. Wohnen Sie in einem Servicegebiet, können Sie die Farben bei einem kostenlosen Beratungstermin auch vor Ort ansehen.</p>"
-                        },
-                        {
-                            "question": "Welche Farbe ist für eine Mietwohnung sicher?",
-                            "answer": "<p>Neutrale, helle Töne passen zu verschiedenen Räumen und späteren Umzügen. Ein Profil nahe der Rahmenfarbe lässt das Plissee weniger auffallen.</p>"
-                        }
+                        "Mittags vor die Scheibe gehalten, wirkt das Muster mit der Sonne im Rücken sichtbar heller.",
+                        "Abends folgt ein zweiter Blick auf dasselbe Stück, von vorn und bei Lampenlicht.",
+                        "Neben Wand, Boden und großen Möbeln zeigt sich, ob die Farbe harmoniert.",
+                        "Am Fenster zur Straße lohnt zusätzlich ein Blick von außen.",
+                        "Das Muster bleibt ein bis zwei Tage im Raum; der erste Eindruck ändert sich oft.",
+                        "Die Profilfarbe wird neben dem Rahmen im gleichen Licht verglichen.",
+                        "Alle Plissees eines Raumes gehören in eine Bestellung; zwischen Produktionschargen kann der Ton abweichen."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein Display gibt Farben bloß annähernd wieder. Handyhelligkeit, Monitoreinstellung und Raumbeleuchtung zeichnen denselben Ton jeweils anders. Selbst die Farbkarte dieser Seite entsteht aus gespeicherten Farbcodes; Struktur wie Transparenz fehlen ihr. Ein kleines Stück in der Hand verrät beim Auswählen daher mehr als das beste Foto. Muster verschickt der Shop gratis; Einzelheiten nennt der Bereich <a href=\"/de/kostenlose-stoffmuster/\">kostenlose Stoffmuster</a>. Welche Farbe in welchem Modell erhältlich ist, zeigt die Übersicht weiter oben. Der Preis richtet sich nach den Maßen. Im aktuellen Katalog kosten alle Farben eines Modells gleich viel. Wie sich der Betrag zusammensetzt, erklärt der Ratgeber <a href=\"/de/plissee-preise/\">Plissee-Preise</a>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Welche Plissee-Farbe ist im Alltag am praktischsten?",
+                    "answer": "Für die meisten Räume sind neutrale Töne wie Weiß, Creme oder Beige die sicherste Wahl. Sie streuen das Tageslicht und werfen mehr Sonnenenergie zurück. In einem Zimmer mit Bildschirmarbeit dämpft Mittelgrau die Blendung besser."
+                },
+                {
+                    "question": "Wie viele Farben stehen zur Auswahl?",
+                    "answer": "Die Farbkarte umfasst derzeit {colour_count} Stofffarben in {colour_tone_count} Tongruppen. In welchem Modell jede Farbe gefertigt wird, zeigt die Übersicht auf der Seite. Kommt eine neue Farbe hinzu, aktualisiert sich die Farbkarte automatisch."
+                },
+                {
+                    "question": "Hält ein dunkles Plissee den Raum kühler?",
+                    "answer": "Im Innenraum meist nicht. Dunkles Gewebe absorbiert den Großteil des Lichts, und diese Energie bleibt als Wärme im Raum. Helle Töne werfen einen größeren Teil der Energie durch die Scheibe zurück."
+                },
+                {
+                    "question": "Sollte für nächtliche Privatsphäre eine dunkle Farbe gewählt werden?",
+                    "answer": "Nachts bei Licht im Raum zählt für die Privatsphäre die Dichte des Gewebes, nicht die Farbe. Für vollständige Abschirmung eignet sich Verdunkelungsstoff oder ein Tag-Nacht-Plissee."
+                },
+                {
+                    "question": "Wie sieht ein weißes Plissee von außen aus?",
+                    "answer": "Tagsüber zeigt es zur Straße eine ruhige, geschlossene Fläche; das Innere ist kaum zu erkennen. An einer Hausfassade gehört es zu den unauffälligsten Tönen. Abends, bei eingeschaltetem Licht, leuchtet es von hinten."
+                },
+                {
+                    "question": "Bleicht die Farbe eines Plissees mit der Zeit aus?",
+                    "answer": "Jedes gefärbte Textil hellt unter Licht mit der Zeit auf. Das Tempo hängt vom Stoff und von der Sonnenlast ab. Die Lichtechtheit wird nach ISO 105-B02 auf der Blauwollskala von 1 bis 8 gemessen. Süd- und Westfenster tragen die höchste Last."
+                },
+                {
+                    "question": "Kann die Profilfarbe vom Stoff abweichen?",
+                    "answer": "Ja. Profil und Stoff werden getrennt gewählt. Am schlichtesten wirkt ein Profil in der Farbe des Fensterrahmens; ein bewusster Kontrast ist ebenso möglich."
+                },
+                {
+                    "question": "Entspricht die Farbe am Bildschirm dem Original?",
+                    "answer": "Nicht ganz. Bildschirmeinstellung und Raumlicht verändern den Ton, und die Struktur des Stoffes bleibt am Bildschirm unsichtbar. Die genaue Farbe zeigt ein Stoffmuster vor dem Fenster."
+                },
+                {
+                    "question": "Beeinflusst die Farbe den Preis?",
+                    "answer": "Den Preis bestimmen Modell und Maße. Im aktuellen Katalog kosten alle Farben eines Modells gleich viel."
+                },
+                {
+                    "question": "Passt der Ton, wenn später ein weiteres Plissee in derselben Farbe bestellt wird?",
+                    "answer": "Zwischen getrennten Produktionschargen können kleine Tonunterschiede entstehen. Die Plissees eines Raumes gehören deshalb in eine einzige Bestellung."
                 }
             ]
         },
         "fr": {
             "title": "Couleurs de stores plissés",
             "slug": "couleurs-stores-plisses",
-            "summary": "Guide pour choisir la couleur du profilé et du tissu selon le cadre de fenêtre, la lumière de la pièce et la décoration.",
-            "meta_title": "Couleurs de stores plissés : guide de choix",
-            "meta_description": "Comment choisir la couleur du profilé et du tissu d'un store plissé ? Cadre, lumière et tissu expliqués, avec un échantillon pour voir chez vous.",
+            "summary": "Le nuancier présente {colour_count} couleurs de tissu, du clair au foncé, avec leurs modèles. Le guide décrit l’effet sur la lumière, la chaleur, la décoloration, puis le choix sur échantillon.",
+            "meta_title": "Couleurs de stores plissés : nuancier de {colour_count} teintes et guide",
+            "meta_description": "Couleurs de stores plissés : {colour_count} teintes de tissu par ton, avec leurs modèles. Effet sur la lumière, la chaleur, la décoloration ; choix sur échantillon.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Pourquoi la couleur compte pour un store plissé"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Un store plissé réunit deux couleurs à choisir : celle du tissu et celle du profilé qui le porte. Le tissu est la partie la plus visible. Il détermine la quantité de lumière qui entre et l'ambiance de la pièce. Le profilé reste au bord de la fenêtre, store ouvert ou fermé, et doit donc s'accorder avec le cadre.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Trois éléments guident le choix : la couleur du cadre de la fenêtre, les tons des murs et des meubles, et la lumière souhaitée dans la pièce. Accordez d'abord le profilé au cadre, puis choisissez la couleur du tissu en pensant au reste de la pièce.</p>"
+                    "text": "<p>Les couleurs de stores plissés ne relèvent pas du seul décor. La profondeur du ton règle la clarté intérieure. Elle pèse aussi sur la chaleur près de la vitre, puis sur l’aspect de la façade. Le nuancier réunit {colour_count} couleurs en {colour_tone_count} familles de tons. Chacune existe sur au moins un des {colour_model_count} modèles. <strong>Les tons neutres proches du blanc forment le départ le plus sûr</strong>. Ils diffusent la clarté et renvoient le rayonnement solaire. Devant un écran ou une belle vue, une nuance moyenne atténue l’éblouissement. Le moniteur ne tranche rien ; l’échantillon tenu à la fenêtre, si. Voile, tamisant ou occultant : ces textiles sont présentés sur la page <a href=\"/fr/types-de-stores-plisses/\">Types de stores plissés</a>.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment choisir la couleur du profilé"
+                    "text": "Quelle part de lumière la couleur laisse-t-elle entrer ?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le plus sûr est de rester proche de la couleur du cadre. Sur un cadre blanc, un profilé blanc se fond discrètement. Sur un cadre gris foncé ou noir, un profilé sombre prolonge la ligne du cadre. Sur un cadre aspect bois, un ton de même chaleur paraît plus naturel.</p>"
+                    "text": "<p>Frappant une étoffe, la lumière se divise en trois. Une fraction est réfléchie, une autre absorbée, le reste traverse. Leur somme vaut toujours cent pour cent. Un fabricant allemand de stores plissés publie un tableau de valeurs lumineuses. Le même textile, opaque au regard, y figure en cinq coloris. Le coloris le plus clair transmet près de la moitié de la lumière incidente. Le noir n’en laisse passer que deux sur cent. En revanche, presque toute l’énergie demeure prisonnière de la matière. Ces valeurs relèvent du déclaratif, sans méthode de mesure publiée. La tendance ne fait aucun doute : <em>un ton foncé assombrit la pièce</em> et chauffe le store. Les versions pâle et profonde d’une série créent des ambiances opposées.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Si les cadres sont variés, ou si vous pensez déplacer le store plus tard sur une autre fenêtre, optez pour un ton neutre. Le profilé et le tissu se choisissent indépendamment : ils n'ont pas à être identiques.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Couleur",
+                        "Réfléchie (%)",
+                        "Absorbée (%)",
+                        "Transmise (%)"
+                    ],
+                    "rows": [
+                        [
+                            "Blanc",
+                            "48",
+                            "4",
+                            "48"
+                        ],
+                        [
+                            "Beige",
+                            "42",
+                            "15",
+                            "43"
+                        ],
+                        [
+                            "Gris perle",
+                            "44",
+                            "11",
+                            "45"
+                        ],
+                        [
+                            "Gris",
+                            "26",
+                            "48",
+                            "26"
+                        ],
+                        [
+                            "Noir",
+                            "3",
+                            "95",
+                            "2"
+                        ]
+                    ],
+                    "caption": "Répartition de la lumière sur cinq coloris d’un même tissu (déclaration du fabricant)"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment la couleur du tissu change la lumière et l'ambiance"
+                    "text": "Une couleur foncée garde-t-elle la pièce au frais ?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Les tissus clairs adoucissent la lumière du jour et en laissent passer davantage, ce qui agrandit visuellement la pièce. Les tissus foncés retiennent plus de lumière et créent une atmosphère calme et chaleureuse. La couleur n'est toutefois pas seule en cause : la structure et le type du tissu comptent autant. Pour une obscurité totale, choisissez un tissu occultant plutôt que de compter sur une teinte sombre.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Les coloris proposés varient aussi d'un type de tissu à l'autre. Le plus simple est de choisir d'abord le type de tissu selon la lumière voulue, puis la couleur qui convient à votre pièce parmi celles de ce type.</p>"
+                    "text": "<p>Non ; en pratique, l’effet inverse domine souvent. L’énergie absorbée chauffe la matière. Cet échauffement gagne ensuite l’air, entre le verre et le store. La fraction réfléchie repart par la fenêtre sans réchauffer le logement. En Belgique, l’association de consommateurs Test-Achats juge que les teintes claires protègent relativement bien du soleil. Le ton foncé, lui, garde la chaleur. Le fabricant Draper aboutit au même constat. La norme européenne EN 14501 classe le confort thermique en évaluant ensemble vitrage et protection. Une couleur seule ne promet donc aucune classe ; la nature du verre modifie le résultat. Au sud ou à l’ouest, où l’après-midi brûle, <u>une teinte proche du blanc</u> s’avère plus judicieuse.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Choisir la couleur pièce par pièce"
+                    "text": "Éblouissement, vue et intimité la nuit"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un tissu pâle répand généreusement le jour. Pourtant, soleil dans le dos, il peut briller comme un panneau lumineux. Face à un écran, cet éclat fatigue l’œil. Les teintes sombres coupent mieux l’éblouissement. Elles livrent aussi une vue extérieure mieux définie ; Test-Achats et Draper se rejoignent sur ce point. La nuit, le tableau s’inverse. Lampes allumées, l’intimité dépend non de la couleur, mais de la densité du tissage. Un voile sombre à maille lâche laisse parfois deviner bien davantage qu’un voilage clair et serré. Si le soir exige une fermeture totale, changer de nuance ne règle rien. La bonne réponse passe par un tissu occultant ou un système jour-nuit.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Famille de tons",
+                        "Lumière du jour",
+                        "Maîtrise de l’éblouissement",
+                        "Vue vers l’extérieur",
+                        "Chaleur restant dans la pièce"
+                    ],
+                    "rows": [
+                        [
+                            "Blanc et crème",
+                            "Abondante et diffuse",
+                            "Faible",
+                            "Limitée",
+                            "Faible"
+                        ],
+                        [
+                            "Gris moyen et tons terre",
+                            "Moyenne",
+                            "Moyenne",
+                            "Moyenne",
+                            "Moyenne"
+                        ],
+                        [
+                            "Gris foncé et noir",
+                            "Faible",
+                            "Forte",
+                            "Nette",
+                            "Élevée"
+                        ],
+                        [
+                            "Couleurs vives",
+                            "Teinte la pièce de sa couleur",
+                            "Selon la profondeur du ton",
+                            "Selon la profondeur du ton",
+                            "Selon la profondeur du ton"
+                        ]
+                    ],
+                    "caption": "Comportement attendu selon la famille de tons"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quel ton selon l’orientation ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pour le ton, l’orientation d’une baie pèse autant que l’usage de la pièce. La Turquie se situe dans l’hémisphère nord. Au sud, l’ensoleillement direct couvre l’essentiel de la journée. À l’ouest, un rayon bas et dur frappe l’après-midi. L’est laisse entrer un matin vif mais doux. Au nord, l’éclairage direct est presque nul ; seule une clarté diffuse circule. Ces écarts tirent la décision vers deux pôles : renvoyer l’énergie ou couper l’éblouissement ? Le tableau ci-dessous établit l’équilibre façade par façade. Il ne livre aucune mesure ; il applique à chaque orientation les principes sourcés ci-dessus. Un salon ouvert sur plusieurs côtés peut d’ailleurs recevoir un ton distinct par ouverture.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Orientation",
+                        "Caractère de la lumière",
+                        "Risque principal",
+                        "Ton conseillé"
+                    ],
+                    "rows": [
+                        [
+                            "Nord",
+                            "Diffuse, faible toute la journée",
+                            "Pièce sombre",
+                            "Blanc, crème, écru"
+                        ],
+                        [
+                            "Est",
+                            "Soleil du matin",
+                            "Éblouissement matinal",
+                            "Tons clairs ou moyens"
+                        ],
+                        [
+                            "Sud",
+                            "Forte toute la journée",
+                            "Échauffement et décoloration",
+                            "Tons clairs ; gris moyen dans une pièce avec écran"
+                        ],
+                        [
+                            "Ouest",
+                            "Basse et dure l’après-midi",
+                            "Éblouissement et chaleur à la fois",
+                            "Tons moyens ou système jour-nuit"
+                        ]
+                    ],
+                    "caption": "Ton conseillé selon l’orientation"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Quel aspect depuis la rue ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store ne se regarde pas seulement de l’intérieur ; sur l’immeuble, il côtoie les fenêtres voisines. Un article de Draper sur la vue extérieure le rappelle. Une étoffe flatteuse côté salon peut produire un effet opposé dehors. En journée, les tons profonds laissent mieux deviner la pièce. Une face claire offre au passant une surface unie et fermée. Certains fabricants teignent donc la face rue d’un ton neutre, l’autre au coloris retenu. En copropriété, lorsqu’une apparence homogène est voulue, le crème ou l’écru suscite le moins de débats. Le soir, toute teinte s’illumine par l’arrière. À cette heure, la densité de la trame repasse devant la couleur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "La couleur d’un store plissé passe-t-elle ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Tout textile teint finit par pâlir ; la vraie question porte sur la vitesse. La méthode internationale qui la mesure s’appelle ISO 105-B02. Pendant l’essai, une lampe à arc au xénon soumet l’éprouvette à un rayonnement proche du soleil. Le résultat se lit sur l’échelle des laines bleues, de 1 à 8. Cette graduation ne progresse pas de façon linéaire. Chaque échelon traduit une tenue environ deux fois supérieure au précédent. Le taux de filtration UV relève d’une autre propriété. Il protège les meubles situés derrière, pas les pigments de l’étoffe elle-même. Au sud comme à l’ouest, l’exposition quotidienne dure davantage. Le risque de décoloration y culmine ; le choix du ton doit en tenir compte.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Accorder la couleur du profil à la menuiserie"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Les rails haut et bas encadrent la toile ; leur couleur se choisit séparément. Sous le nuancier figurent les finitions de profil proposées par la boutique. Aligner les rails sur la menuiserie produit l’effet le moins chargé. Le cadre se fond alors dans le dormant, tandis que l’œil va droit à la toile. Un contraste assumé reste possible. Sur des huisseries blanches, un profil anthracite cerne nettement une toile noire ou marron. Un piège guette pourtant : les noms. L’anthracite d’une marque ne correspond pas forcément au code d’un concurrent. Un accord exact se juge sur l’aspect du châssis à la lumière naturelle, pas sur l’appellation. Sur un dormant imitation bois, du marron ou du bronze préserve l’unité sans refroidir le motif.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Menuiserie",
+                        "Profil assorti",
+                        "Option contrastée"
+                    ],
+                    "rows": [
+                        [
+                            "PVC blanc",
+                            "Blanc",
+                            "Anthracite ou gris"
+                        ],
+                        [
+                            "PVC crème",
+                            "Crème",
+                            "Marron"
+                        ],
+                        [
+                            "Menuiserie anthracite",
+                            "Anthracite",
+                            "Noir"
+                        ],
+                        [
+                            "Aluminium noir",
+                            "Noir",
+                            "Anthracite"
+                        ],
+                        [
+                            "Bois ou imitation bois",
+                            "Marron ou bronze",
+                            "Crème"
+                        ],
+                        [
+                            "Aluminium gris",
+                            "Gris",
+                            "Blanc"
+                        ]
+                    ],
+                    "caption": "Profil selon la couleur de la menuiserie"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Que disent les noms de couleurs ?"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Salon : tons clairs et chaleureux qui adoucissent la lumière, ou neutres assortis aux murs et aux meubles.",
-                        "Chambre : un tissu occultant dans une teinte neutre et calme, pour que la lumière ne gêne pas le sommeil.",
-                        "Chambre d'enfant : des tons doux et clairs gardent la pièce aérée ; si vous voulez de l'obscurité, adaptez le type de tissu.",
-                        "Cuisine et salle de bains : des tons clairs, d'aspect facile à entretenir ; pensez au type de tissu pour les pièces humides.",
-                        "Bureau : des tons neutres qui limitent les reflets sur les écrans et reposent les yeux.",
-                        "Salle de cinéma ou de jeux : une occultation totale dans un ton sombre réduit au minimum la lumière parasite."
+                        "Écru : blanc cassé jaunâtre du lin et du coton bruts, non teints.",
+                        "Crème : ton clair et doux qui ajoute au blanc une légère chaleur jaune.",
+                        "Beige : ton qui évoque le sable, entre le crème et le marron clair.",
+                        "Taupe : gris mêlé de brun, qui doit son nom au pelage de la taupe.",
+                        "Anthracite : gris foncé proche du noir, qui doit son nom à un charbon.",
+                        "Bronze : teinte chaude tirant sur le brun, qui rappelle le métal."
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Voir la couleur avant de décider"
+                    "text": "Comment choisir la bonne couleur avec un échantillon ?"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Une couleur à l'écran peut différer du tissu réel selon votre écran, la lumière du jour et l'éclairage de la pièce. En cas de doute, demandez un échantillon de tissu. Vous l'ajoutez au panier depuis la page du produit ; à réception, comparez la couleur devant votre propre fenêtre, à la lumière du matin et du soir.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Dans nos zones de service, vous pouvez aussi prendre rendez-vous pour une visite de repérage gratuite : l'équipe examine avec vous les couleurs et les types de tissu sur place. Hors de ces zones, les commandes partent par transporteur. Chaque store est fabriqué sur mesure et vous saisissez les dimensions lors de la commande.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Questions fréquentes"
-                },
-                {
-                    "type": "faq",
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Le profilé et le tissu doivent-ils avoir la même couleur ?",
-                            "answer": "<p>Non. Ils se choisissent indépendamment. Accorder le profilé au cadre de la fenêtre et le tissu à la lumière et à la décoration de la pièce donne le résultat le plus équilibré.</p>"
-                        },
-                        {
-                            "question": "Quelles couleurs de tissu laissent passer le plus de lumière ?",
-                            "answer": "<p>Dans un même type de tissu, les teintes claires laissent passer plus de lumière que les teintes foncées. La différence la plus nette vient toutefois du type de tissu : un voile de teinte sombre peut encore laisser passer plus de lumière qu'un tissu occultant.</p>"
-                        },
-                        {
-                            "question": "La couleur affichée à l'écran est-elle la couleur réelle ?",
-                            "answer": "<p>Pas exactement, car les réglages de l'écran et la lumière de la pièce modifient la perception. Pour décider, demandez un échantillon de tissu et voyez la couleur devant votre fenêtre.</p>"
-                        },
-                        {
-                            "question": "Comment demander un échantillon de tissu ?",
-                            "answer": "<p>Ajoutez l'échantillon au panier depuis la page du produit. Si vous habitez dans une zone de service, une visite de repérage gratuite permet aussi de voir les couleurs sur place.</p>"
-                        },
-                        {
-                            "question": "Quelle couleur choisir pour un logement en location ?",
-                            "answer": "<p>Les tons clairs et neutres s'adaptent à différentes pièces et à un futur déménagement. Un profilé proche de la couleur du cadre rend le store plus discret.</p>"
-                        }
+                        "L’échantillon se tient devant la vitre vers midi ; soleil derrière, le ton paraît plus clair.",
+                        "Le soir, le même morceau s’examine de nouveau sous la lampe, vu de face.",
+                        "L’accord se vérifie à côté du mur, du sol et des grands meubles.",
+                        "Pour une fenêtre sur rue, le morceau s’observe aussi depuis l’extérieur.",
+                        "L’échantillon reste un ou deux jours dans la pièce ; la première impression change souvent.",
+                        "La couleur du profil se compare près de la menuiserie, sous la même lumière.",
+                        "Les stores d’une même pièce se commandent en une seule fois. Deux lots de fabrication peuvent différer légèrement de ton."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un écran ne montre jamais qu’une approximation d’une teinte. Luminosité du téléphone, réglage du moniteur, éclairage ambiant : chacun déforme le ton. Ce nuancier provient lui aussi de codes enregistrés. Il ne restitue ni la matière ni la transparence. Pour trancher, un petit morceau tenu en main dit davantage que la meilleure photo. La boutique expédie ces échantillons gratuitement ; conditions détaillées sur la page <a href=\"/fr/echantillons-de-tissu-gratuits/\">échantillons de tissu gratuits</a>. La carte placée au-dessus montre sur quels modèles chaque couleur existe. Le prix varie avec les dimensions. Au catalogue actuel, toutes les couleurs d’un modèle affichent un prix identique. Le détail du calcul est donné par le guide <a href=\"/fr/prix-stores-plisses/\">Prix des stores plissés</a>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Quelle couleur de store plissé est la plus pratique ?",
+                    "answer": "Pour la plupart des pièces, les tons neutres limitent le risque : blanc, crème ou beige. Ils diffusent la lumière du jour et renvoient davantage l’énergie solaire. Dans une pièce de travail sur écran, un gris moyen coupe mieux l’éblouissement."
+                },
+                {
+                    "question": "Combien de couleurs sont proposées ?",
+                    "answer": "Le nuancier compte {colour_count} couleurs de tissu à ce jour. Elles se répartissent en {colour_tone_count} familles de tons. La carte de la page indique les modèles où chaque couleur est fabriquée. Toute nouvelle couleur rejoint automatiquement le nuancier."
+                },
+                {
+                    "question": "Un store plissé foncé garde-t-il la pièce au frais ?",
+                    "answer": "En intérieur, généralement non. Un tissu foncé absorbe l’essentiel de la lumière. Cette énergie reste ensuite dans la pièce, sous forme de chaleur. Les tons clairs renvoient une plus grande part de l’énergie à travers la vitre."
+                },
+                {
+                    "question": "Faut-il une couleur foncée pour préserver l’intimité la nuit ?",
+                    "answer": "La nuit, intérieur éclairé, l’intimité dépend de la densité du tissage, pas de la couleur. Pour une fermeture totale, mieux vaut un tissu occultant ou un système jour-nuit."
+                },
+                {
+                    "question": "À quoi ressemble un store plissé blanc vu de l’extérieur ?",
+                    "answer": "De jour, il présente à la rue une surface unie et fermée ; l’intérieur se distingue mal. Sur une façade d’immeuble, c’est aussi l’une des teintes les plus discrètes. Le soir, lampe allumée, il s’éclaire par l’arrière."
+                },
+                {
+                    "question": "La couleur d’un store plissé passe-t-elle avec le temps ?",
+                    "answer": "Tout textile teint s’éclaircit peu à peu à la lumière. La vitesse dépend du tissu et de l’ensoleillement. La solidité à la lumière se mesure selon la méthode ISO 105-B02. Le résultat se lit sur l’échelle des laines bleues, de 1 à 8. Les vitrages au sud et à l’ouest subissent la charge la plus forte."
+                },
+                {
+                    "question": "Le profil peut-il être d’une autre couleur que le tissu ?",
+                    "answer": "Oui. Le profil et le tissu se choisissent séparément. Le résultat le plus sobre aligne le profil sur la couleur de la menuiserie. Un contraste assumé reste possible."
+                },
+                {
+                    "question": "La couleur affichée à l’écran est-elle fidèle ?",
+                    "answer": "Pas tout à fait. Le réglage de l’écran et l’éclairage ambiant modifient le ton. La texture, elle, ne se voit pas à l’écran. La couleur exacte se juge sur un échantillon de tissu, devant la fenêtre."
+                },
+                {
+                    "question": "La couleur change-t-elle le prix ?",
+                    "answer": "Le prix dépend du modèle et des dimensions. Dans le catalogue actuel, toutes les couleurs d’un modèle sont au même prix."
+                },
+                {
+                    "question": "Un store commandé plus tard dans la même couleur aura-t-il le même ton ?",
+                    "answer": "De légers écarts de ton peuvent apparaître entre des lots de fabrication distincts. Les stores d’une même pièce gagnent donc à être commandés en une seule fois."
                 }
             ]
         },
         "nl": {
             "title": "Kleuren van plisségordijnen",
             "slug": "plissegordijn-kleuren",
-            "summary": "Gids voor het kiezen van profiel- en stofkleur op basis van raamkozijn, lichtinval en inrichting, met tips om kleuren thuis te zien.",
-            "meta_title": "Kleuren van plisségordijnen kiezen: de gids",
-            "meta_description": "Hoe kiest u de profiel- en stofkleur van een plisségordijn? Lees hoe kozijn, licht en stof werken en bestel een stofmonster om thuis te zien.",
+            "summary": "De kleurenkaart toont {colour_count} stofkleuren van licht tot donker, met per kleur de modellen. De gids behandelt het effect op licht, warmte en verbleking en het kiezen met een staal.",
+            "meta_title": "Kleuren van plisségordijnen: {colour_count} tinten op de kleurenkaart",
+            "meta_description": "Kleuren van plisségordijnen: {colour_count} stofkleuren per toongroep op de kleurenkaart, met de modellen per kleur. Effect op licht, warmte en verbleking.",
             "blocks": [
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Waarom is kleur belangrijk bij een plisségordijn?"
-                },
-                {
                     "type": "paragraph",
-                    "text": "<p>Bij een plisségordijn kiest u twee kleuren: die van de stof en die van het profiel dat de stof draagt. De stof is het meest zichtbare deel. Zij bepaalt hoeveel licht binnenkomt en welke sfeer de kamer krijgt. Het profiel blijft aan de rand van het raam zichtbaar, of het gordijn nu open of dicht is, en moet dus bij het kozijn passen.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Drie zaken sturen de keuze: de kleur van uw raamkozijn, de tinten van wanden en meubels en de hoeveelheid licht die u in die ruimte wilt. Stem eerst het profiel af op het kozijn en kies daarna de stofkleur in samenhang met de rest van de kamer.</p>"
+                    "text": "<p>Kleuren van plisségordijnen zijn geen puur decoratieve kwestie. De diepte van een kleurtint stuurt drie zaken tegelijk. Daglicht in het vertrek, warmte achter de ruit, het aanzicht vanaf de straat. De kleurenkaart bundelt {colour_count} kleuren in {colour_tone_count} toongroepen. Elk ervan komt voor in minstens één van {colour_model_count} modellen. <strong>De veiligste start zijn neutrale tinten dicht bij wit</strong>; ze verspreiden helderheid en kaatsen zonne-energie terug. Bij beeldschermwerk of een mooi uitzicht dempen midden- of diepe tonen de schittering. Het laatste woord ligt niet bij de monitor. Dat geeft een staal, gehouden tegen het venster. Het soort weefsel vormt een aparte as. Voile, zonwering of verduistering staat beschreven op <a href=\"/nl/soorten-plissegordijnen/\">Soorten plisségordijnen</a>.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Hoe kiest u de profielkleur?"
+                    "text": "Hoeveel licht laat een kleur binnen?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>De veiligste keuze ligt dicht bij de kleur van het kozijn. Bij witte kozijnen valt een wit profiel nauwelijks op. Bij donkergrijze of zwarte kozijnen zet een donker profiel de lijn van het kozijn voort. Bij kozijnen in houtlook oogt een tint met dezelfde warmte natuurlijker.</p>"
+                    "text": "<p>Zodra licht op een plisségordijn valt, splitst het zich in drie stromen. Een portie kaatst terug, een portie wordt geabsorbeerd, de rest gaat erdoorheen. Opgeteld komen die drie aandelen altijd op honderd procent uit. Een Duitse plisséfabrikant publiceerde een tabel met lichttechnische waarden voor één niet-doorkijkbare stof in vijf kleuren. Het witte exemplaar laat bijna de helft van de invallende helderheid door. Bij zwart zakt dat aandeel tot 2 procent. Vrijwel alle energie blijft dan in het weefsel hangen. De tabel is een fabrieksopgave, zonder vermelde meetmethode. Toch is de richting duidelijk: <em>een diepere toon maakt het interieur schemeriger</em>. Het plisségordijn warmt intussen op. Een bleke en een donkere variant uit één serie scheppen twee sferen achter identiek glas.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Zijn de kozijnen gemengd, of verhuist het gordijn later misschien naar een ander raam, kies dan een neutrale tint. Profiel en stof kiest u los van elkaar; ze hoeven niet dezelfde kleur te hebben.</p>"
+                    "type": "table",
+                    "columns": [
+                        "Kleur",
+                        "Weerkaatst (%)",
+                        "Geabsorbeerd (%)",
+                        "Doorgelaten (%)"
+                    ],
+                    "rows": [
+                        [
+                            "Wit",
+                            "48",
+                            "4",
+                            "48"
+                        ],
+                        [
+                            "Beige",
+                            "42",
+                            "15",
+                            "43"
+                        ],
+                        [
+                            "Parelgrijs",
+                            "44",
+                            "11",
+                            "45"
+                        ],
+                        [
+                            "Grijs",
+                            "26",
+                            "48",
+                            "26"
+                        ],
+                        [
+                            "Zwart",
+                            "3",
+                            "95",
+                            "2"
+                        ]
+                    ],
+                    "caption": "Verdeling van het licht over vijf kleuren van dezelfde stof (opgave fabrikant)"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Hoe verandert de stofkleur licht en sfeer?"
+                    "text": "Houdt een donkere kleur de kamer koel?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Lichte stoffen temperen het daglicht en laten er meer van door, waardoor de kamer ruimer lijkt. Donkere stoffen houden meer licht tegen en geven een rustige, warme sfeer. Kleur alleen bepaalt de lichtdoorlatendheid echter niet: de opbouw en het type stof wegen even zwaar. Wilt u volledige duisternis, kies dan een verduisterende stof in plaats van te vertrouwen op een donkere kleur.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Ook het kleurenaanbod verschilt per stoftype. Kies daarom eerst het stoftype op basis van het licht dat u nodig hebt en zoek daarna uit de kleuren van dat type de tint die bij uw kamer past.</p>"
+                    "text": "<p>Nee; binnenshuis gebeurt meestal het omgekeerde. Geabsorbeerde energie verandert in het doek in warmte. Die hoopt zich op in de luchtlaag vlak bij het glas. Het weerkaatste aandeel verlaat de woning via de beglazing, zonder iets te verwarmen. Volgens de Belgische consumentenorganisatie Test-Achats beschermen lichte kleuren relatief goed tegen de zon. Donkere tinten houden de hitte juist vast. Ook Draper, producent van zonwering, trekt die conclusie. De Europese norm EN 14501 klasseert thermisch comfort door glas plus zonwering samen te berekenen. Een kleurtint belooft op zichzelf dus geen klasse. Het glastype verandert de uitkomst. Voor zuid- en westkamers met middaghitte is <u>een tint dicht bij wit</u> een slimmer vertrekpunt.</p>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Kleurkeuze per kamer"
+                    "text": "Verblinding, uitzicht en privacy 's avonds"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een bleek doek strooit zonlicht door het hele vertrek. Schijnt de zon er recht achter, dan kan het oplichten als een fel paneel. Bij monitorwerk vermoeit die glans de ogen. Donkere tonen houden verblinding beter tegen. Ook laten ze het uitzicht scherper zien; Test-Achats en Draper zijn het daarover eens. Na zonsondergang kantelt het beeld. Branden de lampen, dan bepaalt de dichtheid van het weefsel de privacy, en de kleur nauwelijks. Een open geweven zwarte voile verraadt veel meer dan een strak geweven wit exemplaar. Wie ook 's avonds volledige afscherming wil, vindt de oplossing elders dan in een andere tint. De logische stap is een verduisterende stof of een dag-nachtsysteem.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Toongroep",
+                        "Daglicht",
+                        "Beheersing van verblinding",
+                        "Zicht naar buiten",
+                        "Warmte in de kamer"
+                    ],
+                    "rows": [
+                        [
+                            "Wit en crème",
+                            "Ruim en diffuus",
+                            "Zwak",
+                            "Beperkt",
+                            "Weinig"
+                        ],
+                        [
+                            "Middengrijs en aardetinten",
+                            "Gemiddeld",
+                            "Gemiddeld",
+                            "Gemiddeld",
+                            "Gemiddeld"
+                        ],
+                        [
+                            "Donkergrijs en zwart",
+                            "Weinig",
+                            "Sterk",
+                            "Helder",
+                            "Veel"
+                        ],
+                        [
+                            "Felle kleuren",
+                            "Kleurt de kamer in de eigen tint",
+                            "Afhankelijk van de diepte van de tint",
+                            "Afhankelijk van de diepte van de tint",
+                            "Afhankelijk van de diepte van de tint"
+                        ]
+                    ],
+                    "caption": "Verwacht gedrag per toongroep"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Welke tint bij welke gevelrichting?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>De windrichting van een raam weegt even zwaar als de functie van de ruimte. Turkije ligt op het noordelijk halfrond. De zuidkant krijgt het grootste deel van de dag direct zonlicht. Een westgevel krijgt 's middags lage, harde stralen te verduren. Oost vangt 's ochtends fel maar zacht licht. Op de noordzijde valt vrijwel geen directe zon; daar circuleert alleen diffuus schijnsel. Zulke verschillen trekken de beslissing twee kanten op: zonnewarmte terugkaatsen of verblinding temperen? De tabel hieronder zoekt per gevel het evenwicht. Een meetresultaat is het niet. Het vertaalt de gedocumenteerde principes van hierboven naar de ligging. In woonkamers met ramen aan meerdere zijden kan elke vleugel een eigen kleurtint krijgen.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Gevel",
+                        "Karakter van het licht",
+                        "Grootste risico",
+                        "Aanbevolen tint"
+                    ],
+                    "rows": [
+                        [
+                            "Noord",
+                            "Diffuus, de hele dag zwak",
+                            "Schemerige kamer",
+                            "Wit, crème, ecru"
+                        ],
+                        [
+                            "Oost",
+                            "Ochtendzon",
+                            "Verblinding in de ochtend",
+                            "Lichte of middentinten"
+                        ],
+                        [
+                            "Zuid",
+                            "De hele dag sterk",
+                            "Opwarming en verbleking",
+                            "Lichte tinten; in een beeldschermkamer middengrijs"
+                        ],
+                        [
+                            "West",
+                            "'s Middags laag en fel",
+                            "Verblinding en warmte tegelijk",
+                            "Middentinten of een dag-nachtsysteem"
+                        ]
+                    ],
+                    "caption": "Tintadvies per gevelrichting"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe ziet het eruit vanaf de straat?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een plisségordijn kijkt twee kanten op. Aan de gevel hangt het naast de ramen van de buren. Een artikel van Draper over het buitenaanzicht wijst op een valkuil. Een doek dat binnen mooi oogt, kan op straat anders overkomen. Overdag verraden diepe tinten meer van het interieur aan voorbijgangers. Een plisségordijn met een lichte gevelzijde toont juist een vlak, gesloten beeld. Sommige fabrikanten maken de straatzijde daarom neutraal, met de gekozen kleur alleen aan de kamerkant. Bij verenigingen van eigenaars die een uniform aanzicht willen, geven crème of ecru de minste discussie. Na het invallen van de avond gloeit elke tint van achteren op. Dan wint de openheid van het textiel het opnieuw van de kleur.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Verkleurt een plisségordijn?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Elk geverfd textiel verbleekt mettertijd; de vraag is hoe snel. De internationale testmethode daarvoor heet ISO 105-B02. Een proefstuk staat daarbij onder een xenonbooglamp bloot aan een belasting die op daglicht lijkt. Het resultaat wordt afgelezen op de blauwe wolschaal van 1 tot 8. De schaal klimt in sprongen. Elke trede betekent ruwweg het dubbele van de vorige. De UV-werende waarde is een ander kenmerk. Die beschermt het meubilair, maar de kleurstof zelf blijft onbeschermd. Aan de zuid- en westkant draagt de stof dagelijks een langere belasting. Daar is de kans op verkleuring ook het grootst. Dat verschil hoort mee te wegen bij de kleurkeuze.</p>"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Profielkleur afstemmen op het kozijn"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Boven- en onderrail dragen het plissé. Samen vormen ze het kader van het plisségordijn, met een eigen kleurkeuze. Onder de kleurenkaart staan de profieltinten van de winkel. Het rustigste resultaat ontstaat als de rails dezelfde kleur krijgen als het kozijn. Het kader valt dan weg in de omlijsting, zodat het oog naar het plissé gaat. Een bewust contrast kan ook. Bij een wit kozijn omlijst een antraciet profiel een zwarte of bruine kleurtint scherp. Lastig blijven de namen. Antraciet bij de ene fabrikant heeft soms een andere code dan bij de volgende. Wie een exacte match zoekt, vergelijkt het kozijn bij daglicht, los van de naam. Bij houtnerfkozijnen bewaart een bruin of bronzen profiel de warme uitstraling van de nerf.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Kozijn",
+                        "Passend profiel",
+                        "Contrastoptie"
+                    ],
+                    "rows": [
+                        [
+                            "Wit pvc",
+                            "Wit",
+                            "Antraciet of grijs"
+                        ],
+                        [
+                            "Crème pvc",
+                            "Crème",
+                            "Bruin"
+                        ],
+                        [
+                            "Antraciet kozijn",
+                            "Antraciet",
+                            "Zwart"
+                        ],
+                        [
+                            "Zwart aluminium",
+                            "Zwart",
+                            "Antraciet"
+                        ],
+                        [
+                            "Hout of houtnerf",
+                            "Bruin of brons",
+                            "Crème"
+                        ],
+                        [
+                            "Grijs aluminium",
+                            "Grijs",
+                            "Wit"
+                        ]
+                    ],
+                    "caption": "Profiel per kozijnkleur"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wat betekenen de kleurnamen?"
                 },
                 {
                     "type": "list",
                     "ordered": false,
                     "items": [
-                        "Woonkamer: lichte, warme tinten die het daglicht temperen, of neutrale kleuren die bij wanden en meubels passen.",
-                        "Slaapkamer: een verduisterende stof in een rustige, neutrale tint, zodat licht de slaap niet verstoort.",
-                        "Kinderkamer: zachte, lichte tinten houden de kamer luchtig; wilt u verduistering, kies dan het stoftype daarop.",
-                        "Keuken en badkamer: lichte tinten die gemakkelijk schoon ogen; denk bij vochtige ruimtes aan het stoftype.",
-                        "Werkkamer: neutrale tinten die weerspiegeling op schermen verminderen en de ogen sparen.",
-                        "Thuisbioscoop en speelkamer: volledige verduistering in een donkere tint beperkt strooilicht tot het minimum."
+                        "Ecru: het gelige gebroken wit van ongeverfd ruw linnen en katoen.",
+                        "Crème: een zachte lichte tint die wit een vleugje gele warmte geeft.",
+                        "Beige: een tint die aan zand doet denken, tussen crème en lichtbruin in.",
+                        "Taupe: grijs met bruin erdoor, genoemd naar de vachtkleur van de mol.",
+                        "Antraciet: een bijna zwart donkergrijs, genoemd naar een soort steenkool.",
+                        "Brons: een warme tint die aan het metaal doet denken en naar bruin neigt."
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "De kleur zien voordat u beslist"
+                    "text": "De juiste kleur kiezen met een staal"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Een kleur op het scherm kan afwijken van de echte stof, afhankelijk van uw beeldscherm, het daglicht en de verlichting in de kamer. Twijfelt u, vraag dan een stofmonster aan. U legt het monster op de productpagina in uw winkelwagen; zodra het bij u is, vergelijkt u de kleur voor uw eigen raam in ochtend- en avondlicht.</p>"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>In onze servicegebieden kunt u bovendien een gratis opmetafspraak maken, waarbij het team ter plaatse met u naar kleuren en stoftypen kijkt. Buiten die gebieden verzenden wij per pakketdienst. Elk gordijn wordt op maat gemaakt en de maten voert u in bij het bestellen.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Veelgestelde vragen"
-                },
-                {
-                    "type": "faq",
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Moeten profiel en stof dezelfde kleur hebben?",
-                            "answer": "<p>Nee. U kiest ze los van elkaar. Het profiel afstemmen op het raamkozijn en de stof op het licht en de inrichting van de kamer geeft het meest evenwichtige resultaat.</p>"
-                        },
-                        {
-                            "question": "Welke stofkleuren laten meer licht door?",
-                            "answer": "<p>Binnen hetzelfde stoftype laten lichte kleuren meer licht door dan donkere. Het grootste verschil komt echter van het stoftype: een transparante stof in een donkere tint kan nog altijd meer licht doorlaten dan een verduisterende stof.</p>"
-                        },
-                        {
-                            "question": "Is de kleur op mijn scherm gelijk aan de echte kleur?",
-                            "answer": "<p>Niet precies, want schermsinstellingen en kamerlicht veranderen hoe een kleur eruitziet. Vraag voor een definitieve keuze een stofmonster aan en bekijk de kleur voor uw eigen raam.</p>"
-                        },
-                        {
-                            "question": "Hoe vraag ik een stofmonster aan?",
-                            "answer": "<p>Leg het monster op de productpagina in uw winkelwagen. Woont u in een servicegebied, dan kunt u de kleuren bij een gratis opmetafspraak ook ter plaatse bekijken.</p>"
-                        },
-                        {
-                            "question": "Welke kleur is veilig voor een huurwoning?",
-                            "answer": "<p>Neutrale, lichte tinten passen bij verschillende kamers en een latere verhuizing. Een profiel dat dicht bij de kozijnkleur ligt, valt minder op.</p>"
-                        }
+                        "Midden op de dag gaat het staal tegen de ruit; tegenlicht maakt de tint lichter.",
+                        "'s Avonds wordt hetzelfde stuk bij lamplicht opnieuw bekeken, van voren.",
+                        "Naast de muur, de vloer en de grote meubels wordt gecontroleerd of het samengaat.",
+                        "Bij een raam aan de straatkant wordt het stuk ook van buitenaf bekeken.",
+                        "Het staal blijft een of twee dagen in de ruimte liggen; de eerste indruk verandert vaak.",
+                        "De profielkleur wordt naast het kozijn vergeleken, bij hetzelfde licht.",
+                        "De gordijnen voor één kamer horen in één bestelling; tussen productiepartijen kan een kleurverschil ontstaan."
                     ]
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een scherm toont een kleur slechts bij benadering. Helderheid van de telefoon, monitorinstellingen plus de verlichting in huis tekenen dezelfde toon telkens anders. Ook de kleurenkaart op deze pagina is opgebouwd uit opgeslagen kleurcodes. Textuur en doorlaatbaarheid ontbreken erin. Een klein lapje in de hand zegt bij het kiezen daarom meer dan de beste foto. De winkel stuurt stalen kosteloos toe; details staan op de pagina <a href=\"/nl/gratis-stofstalen/\">gratis stofstalen</a>. Welke kleur in welk model leverbaar is, toont het overzicht hierboven. De prijs hangt af van de maat. In de huidige catalogus kosten alle kleuren van een serie hetzelfde. De berekening in detail staat in de gids <a href=\"/nl/plissegordijn-prijzen/\">Prijzen van plisségordijnen</a>.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Welke kleur plisségordijn is het praktischst?",
+                    "answer": "Voor de meeste ruimtes zijn neutrale tinten als wit, crème of beige de veiligste keuze. Ze verspreiden het daglicht en kaatsen meer zonne-energie terug. In een kamer met beeldschermwerk dempt middengrijs verblinding beter."
+                },
+                {
+                    "question": "Hoeveel kleuren zijn er?",
+                    "answer": "De kleurenkaart telt momenteel {colour_count} stofkleuren in {colour_tone_count} toongroepen. Het overzicht op deze pagina toont per kleur de modellen. Een nieuwe kleur verschijnt automatisch op de kleurenkaart."
+                },
+                {
+                    "question": "Houdt een donker plisségordijn de kamer koel?",
+                    "answer": "Binnenshuis meestal niet. Een donker doek absorbeert het grootste deel van het licht. Die energie blijft als warmte in de ruimte. Lichte tinten kaatsen een groter deel via het glas terug."
+                },
+                {
+                    "question": "Is een donkere kleur beter voor privacy 's avonds?",
+                    "answer": "Bij een verlicht interieur bepaalt de dichtheid van het weefsel de privacy, niet de kleur. Voor volledige afscherming is een verduisterende stof of een dag-nachtsysteem de juiste keuze."
+                },
+                {
+                    "question": "Hoe ziet een wit plisségordijn eruit van buitenaf?",
+                    "answer": "Overdag toont het de straat een vlak, gesloten oppervlak; binnen is weinig te onderscheiden. Aan een appartementengevel behoort wit tot de rustigste tinten. 's Avonds licht het van achteren op zodra de lampen branden."
+                },
+                {
+                    "question": "Verkleurt een plisségordijn na verloop van tijd?",
+                    "answer": "Elk geverfd textiel wordt onder licht langzaam bleker. Het tempo hangt af van de stof en de zonbelasting. Lichtechtheid wordt gemeten volgens ISO 105-B02, op de blauwe wolschaal van 1 tot 8. Ramen op het zuiden en westen dragen de zwaarste belasting."
+                },
+                {
+                    "question": "Kan de profielkleur afwijken van de stof?",
+                    "answer": "Ja. Profiel en stof worden los gekozen. Het rustigst oogt een profiel in de kleur van het kozijn. Een bewust contrast kan ook."
+                },
+                {
+                    "question": "Is de kleur op het scherm gelijk aan de echte kleur?",
+                    "answer": "Niet helemaal. Scherminstellingen en kamerverlichting veranderen de tint. De textuur is op een scherm onzichtbaar. De exacte kleur blijkt pas bij een stofstaal voor het raam."
+                },
+                {
+                    "question": "Heeft de kleur invloed op de prijs?",
+                    "answer": "De prijs hangt af van het model en de maat. In de huidige catalogus kosten alle kleuren van een model hetzelfde."
+                },
+                {
+                    "question": "Blijft de tint gelijk bij een latere nabestelling in dezelfde kleur?",
+                    "answer": "Tussen productiepartijen kunnen kleine kleurverschillen ontstaan. De gordijnen voor één ruimte horen daarom in één bestelling."
                 }
             ]
         }

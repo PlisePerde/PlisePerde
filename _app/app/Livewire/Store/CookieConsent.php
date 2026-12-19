@@ -52,7 +52,10 @@ final class CookieConsent extends Component
             'ga4' => $integrations->ga4_measurement_id,
             'gtm' => $integrations->gtm_container_id,
             'pixel' => $integrations->meta_pixel_id,
-            'ahrefs' => $integrations->ahrefs_analytics_key,
+            // Ahrefs does not count localhost and says so in the console on every page, so a local site leaves it out.
+            'ahrefs' => app()->isLocal() ? null : $integrations->ahrefs_analytics_key,
+            'adsense' => $integrations->adsense_publisher_id,
+            'adsenseOpen' => $integrations->adsense_without_consent,
             'appAgent' => config()->string('app_shell.agent_token'),
             'cookies' => config()->array('cookies.cookies'),
         ]);

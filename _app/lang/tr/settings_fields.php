@@ -160,6 +160,7 @@ return [
     ],
     'general' => [
         'brand_name' => 'Marka Adı',
+        'founding_year' => 'Kuruluş Yılı',
         'brand_slogan' => 'Marka Sloganı',
         'footer_description' => 'Alt Bilgi Açıklaması',
         'app_store_link' => 'App Store Bağlantısı',
@@ -184,6 +185,8 @@ return [
         'dealer_code_previous_prefixes' => 'Eski Bayi Kodu Önekleri',
         'dealer_code_min_digits' => 'Bayi Kodu En Az Hane',
         'dealer_number_start' => 'Bayi Numarası Başlangıcı',
+        'dealer_extra_countries' => 'Satış Bölgesi Dışındaki Bayilik Ülkeleri',
+        'dealer_featured_countries' => 'Bayilik Sayfasında Öne Çıkan Ülkeler',
         'admin_table_page_size' => 'Tablolarda Sayfa Başına Satır',
     ],
     'integrations' => [
@@ -191,6 +194,8 @@ return [
         'gtm_container_id' => 'GTM Kapsayıcı Kimliği',
         'ahrefs_analytics_key' => 'Ahrefs Web Analytics Anahtarı',
         'meta_pixel_id' => 'Meta Piksel Kimliği',
+        'adsense_publisher_id' => 'AdSense Yayıncı Kimliği',
+        'adsense_without_consent' => 'AdSense Betiği Onay Beklemeden Yüklensin',
         'meta_capi_access_token' => 'Meta Conversions API Erişim Anahtarı',
         'instagram_user_id' => 'Instagram Kullanıcı Kimliği',
         'instagram_access_token' => 'Instagram Erişim Anahtarı',
@@ -342,6 +347,11 @@ return [
         'size_step_mm' => 'Ölçü Basamağı (mm)',
         'flat_price_area_mm2' => 'Sabit Fiyat Alan Sınırı (mm²)',
         'atlas_sizes' => 'Fiyat Haritası Hazır Ölçüleri',
+        'receipt_size' => 'Fiyat Fişi Örnek Ölçüsü',
+        'receipt_mounting' => 'Fiyat Fişi Montaj Şekli',
+        'grid_widths_cm' => 'En × Boy Tablosu Enleri (cm)',
+        'calculator_examples' => 'Fiyat Hesaplama Örnek Ölçüleri',
+        'grid_heights_cm' => 'En × Boy Tablosu Boyları (cm)',
     ],
     'production' => [
         'daily_cutoff_time' => 'Günlük Üretim Kesim Saati',

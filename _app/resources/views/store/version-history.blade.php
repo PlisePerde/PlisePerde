@@ -67,7 +67,7 @@
                                         @foreach ($release['changes'] as $change)
                                             <li class="flex min-w-0 flex-col items-start gap-2 py-title-desc sm:flex-row sm:gap-stack">
                                                 <x-store.badge :variant="$badges[$change['type']] ?? 'sold-out'" class="shrink-0 sm:w-28 sm:justify-center">{{ __('version_history.types.'.$change['type']) }}</x-store.badge>
-                                                <span class="type-body min-w-0 break-words">{{ $change['text'] }}@if ($change['link'] !== null) <x-store.link :href="$change['link']['url']" :mark="false" class="font-semibold underline underline-offset-4" data-version-link>{{ $change['link']['label'] }}</x-store.link>@endif</span>
+                                                <span class="type-body min-w-0 break-words">{{ $change['text'] }}@if ($change['link'] !== null) <x-store.link :href="$change['link']['url']" :mark="false" class="font-semibold" data-version-link>{{ $change['link']['label'] }}</x-store.link>@endif</span>
                                             </li>
                                         @endforeach
                                     </ul>

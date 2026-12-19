@@ -16,7 +16,7 @@
         <figcaption class="text-sm font-normal text-text-muted">
             @if ($author !== null)<span data-quote-author>{{ $author }}</span>@endif
             @if ($source !== null)
-                <cite class="not-italic">@if ($author !== null), @endif @if ($url !== null)<x-store.link :href="$url" class="underline underline-offset-2">{{ $source }}</x-store.link>@else{{ $source }}@endif</cite>
+                <cite class="not-italic">@if ($author !== null), @endif @if ($url !== null)<x-store.link :href="$url">{{ $source }}</x-store.link>@else{{ $source }}@endif</cite>
             @endif
         </figcaption>
     @endif

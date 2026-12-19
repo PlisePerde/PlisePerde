@@ -43,6 +43,6 @@
         @if (! $slot->isEmpty())
             <div class="flex flex-col gap-2">{{ $slot }}</div>
         @endif
-        <x-store.link :href="$url" standalone class="type-body underline">{{ __('commerce.quick_view.details') }}</x-store.link>
+        <x-store.link :href="$url" standalone class="type-body">{{ __('commerce.quick_view.details') }}</x-store.link>
     </div>
 </div>

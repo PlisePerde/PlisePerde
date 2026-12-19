@@ -13,13 +13,14 @@ final class SettingsSectionLayout
     /** @var array<string, array<string, list<string>>> group => section key => property names */
     public const array SECTIONS = [
         'general' => [
-            'brand' => ['brand_name', 'brand_slogan', 'footer_description', 'app_short_name', 'site_url', 'timezone'],
+            'brand' => ['brand_name', 'brand_slogan', 'footer_description', 'app_short_name', 'site_url', 'timezone', 'founding_year'],
             'images' => ['logo', 'logo_mail', 'footer_logo', 'favicon', 'pwa_icon', 'pwa_screenshots'],
             'app' => ['app_store_link', 'google_play_link'],
             'owner' => ['owner_name', 'owner_url', 'owner_legal_name', 'owner_logo', 'owner_logo_dark'],
             'developer' => ['developer_name', 'developer_url'],
             'panel' => ['admin_table_page_size'],
             'dealer' => ['dealer_code_prefix', 'dealer_code_previous_prefixes', 'dealer_code_min_digits', 'dealer_number_start'],
+            'dealer_network' => ['dealer_extra_countries', 'dealer_featured_countries'],
         ],
         'messaging' => [
             'channels' => ['mail_enabled', 'sms_enabled', 'whatsapp_enabled', 'push_enabled'],
@@ -117,7 +118,7 @@ final class SettingsSectionLayout
             'documents' => ['internal_locale', 'qr_link_ttl_days'],
         ],
         'integrations' => [
-            'measurement' => ['ga4_measurement_id', 'gtm_container_id', 'ahrefs_analytics_key', 'meta_pixel_id', 'meta_capi_access_token'],
+            'measurement' => ['ga4_measurement_id', 'gtm_container_id', 'ahrefs_analytics_key', 'adsense_publisher_id', 'adsense_without_consent', 'meta_pixel_id', 'meta_capi_access_token'],
             'social' => ['instagram_user_id', 'instagram_access_token', 'instagram_cache_minutes', 'instagram_profile_url', 'social_profiles', 'social_order'],
             'merchant' => ['merchant_center_id', 'merchant_api_credentials', 'merchant_feed_basic_auth', 'ads_txt_lines'],
             'providers' => ['tcmb_evds_api_key', 'ai_provider', 'ai_model', 'ai_api_key', 'public_api_enabled'],
@@ -132,7 +133,7 @@ final class SettingsSectionLayout
             'orders' => ['complete_after_days', 'guest_link_ttl_days', 'number_prefix'],
         ],
         'pricing' => [
-            'size' => ['max_quantity', 'size_step_mm', 'flat_price_area_mm2', 'atlas_sizes'],
+            'size' => ['max_quantity', 'size_step_mm', 'flat_price_area_mm2', 'atlas_sizes', 'receipt_size', 'receipt_mounting', 'grid_widths_cm', 'grid_heights_cm', 'calculator_examples'],
         ],
         'production' => [
             'production' => ['daily_cutoff_time', 'packing_days', 'measurement_wait_days', 'align_to_requested_date', 'qc_photo_required', 'cut_tolerance_mm', 'block_start_without_recipe'],

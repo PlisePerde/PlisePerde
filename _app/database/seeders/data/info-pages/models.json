@@ -5,600 +5,890 @@
         "tr": {
             "title": "Plise Perde Modelleri",
             "slug": "plise-perde-modelleri",
-            "summary": "Plise perde modelleri kumaş türü, sistem ve montaj şeklinin birleşimidir. Hepsi ölçüye özel üretilir; seçim ölçütlerini bu sayfada bulursunuz.",
-            "meta_title": "Plise Perde Modelleri: Kumaş, Sistem ve Montaj Seçimi",
-            "meta_description": "Plise perde modellerini kumaş türü, sistem ve montaj şekline göre karşılaştırın; ihtiyacınıza uygun modeli seçin, ölçünüze göre sipariş verin.",
+            "summary": "Her plise perde modeli burada kendi bölümünde: metrekare fiyatı, ürünleri, en büyük ölçüsü ve gerçek alıcı yorumu katalogdan anlık gelir. Seçilen modelin kumaşı önce ücretsiz numuneyle görülebilir.",
+            "meta_title": "Plise Perde Modelleri: Karşılaştırma ve Seçim Rehberi",
+            "meta_description": "Plise Perde Modelleri: düz, blackout, gece gündüz, petekli, düet ve tül modelini m² fiyatı, ölçü ve müşteri puanıyla karşılaştırın; numune ücretsiz.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Plise Perde Modeli Nedir?"
+                    "text": "Pencerenin Görevi Modeli Belirler"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Plise perde modeli; kumaş türü, renk, pencere sistemi ve montaj şeklinin birleşiminden oluşur. Aynı kumaş farklı bir sisteme ya da montaja uyarlandığında ortaya çıkan ürün de değişir.</p>"
+                    "text": "<p>Cam önünde asılı duracak perde gün boyunca hangi işi görecek? Renk kartelasına bakmadan önce sorulacak ilk soru budur. Sabah güneşini yumuşatmak isteyen bir salon başka bir şey ister. Gece tam karanlık bekleyen yatak odası ise bambaşka bir dokuyla mutlu olur. Seçimi üç ölçüt daraltır: içeri girecek aydınlığın miktarı, sokaktan görünme kaygısı, kışın camdan yayılan soğuk. Bu üçü sırayla yanıtlandığında aday listesi çoğunlukla ikiye iner. Desen, profil, doku tonu gibi zevk konuları ondan sonra gelir. Aşağıdaki tablo her odayı ilk iki adayla eşleştirir. Model adına dokunmak o modelin bölümünü açar; <strong>metrekare bedeli</strong> orada görünür.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Tüm modeller ölçüye özel üretilir; hazır ebat satılmaz. Pencerenizin ölçüsünü sipariş sırasında girersiniz, perde bu ölçüye göre hazırlanır. Bu sayfadaki model kartları ürün kaydından otomatik listelenir, katalog güncellendikçe sayfa da güncellenir.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Model Seçerken Hangi Ölçütlere Bakılır?"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Işık ihtiyacı: odanın ne kadar aydınlık ya da karanlık olması gerektiği",
-                        "Isı ve ses yalıtımı beklentisi: özellikle soğuk ya da sıcak cepheye bakan odalarda",
-                        "Mahremiyet: sokağa ve karşı binaya bakan pencerelerde",
-                        "Pencere biçimi: dikdörtgen, eğimli, üçgen, yuvarlak ya da tavan penceresi",
-                        "Montaj yüzeyi: PVC, alüminyum, ahşap, cam ya da duvar",
-                        "Kullanım şekli: elle çekme ya da motorlu hareket"
+                    "type": "table",
+                    "caption": "Odaya Göre İlk İki Aday",
+                    "columns": [
+                        "Oda",
+                        "Asıl Beklenti",
+                        "İlk Aday",
+                        "İkinci Aday"
+                    ],
+                    "rows": [
+                        [
+                            "Yatak odası",
+                            "Sabah güneşini kesmek",
+                            "Blackout",
+                            "Gece Gündüz"
+                        ],
+                        [
+                            "Salon",
+                            "Aydınlık kalırken sert öğle güneşini kırmak",
+                            "Tül",
+                            "Düz"
+                        ],
+                        [
+                            "Sokağa bakan zemin kat",
+                            "Gündüz görünmemek, akşam tamamen kapanmak",
+                            "Gece Gündüz",
+                            "Düz"
+                        ],
+                        [
+                            "Kuzey cephesi",
+                            "Camın önünde ek hava katmanı",
+                            "Petekli",
+                            "Düet"
+                        ],
+                        [
+                            "Çalışma odası",
+                            "Ekrandaki parlamayı azaltmak",
+                            "Düet",
+                            "Düz"
+                        ],
+                        [
+                            "Bebek odası",
+                            "Gündüz uykusunda loş ortam",
+                            "Blackout",
+                            "Gece Gündüz"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Kumaş Türüne Göre Plise Perde Modelleri"
+                    "text": "Altı Modelin Farkı Yapısındadır"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Düz plise perde</strong> ışığı süzer, odayı aydınlık tutar ve salon, mutfak, çalışma odası gibi alanlarda tercih edilir. <strong>Blackout plise perde</strong> ışığı büyük ölçüde keser; yatak odası ve çocuk odası için uygundur.</p>"
+                    "text": "<p>Altı modelden üçü tek katlı bir örtüyle çalışır. Tül, gün ışığını süzer; gündüz dışarısı belli belirsiz seçilir. Düz modelde desensiz, tek tonlu bir yüzey bulunur; aydınlık yumuşar ama kaybolmaz. Blackout, ışık geçirmez kaplama ya da çok katmanlı örgüyle odayı karartır. Kalan üçünün gücü iç yapısından gelir. Gece gündüz sisteminde iki ayrı bez aynı sistemde, birbirinden <em>bağımsız</em> hareket eder. Petekli gövdenin içindeki hava odacıkları camla oda arasında bir tampon oluşturur. Düet bu hücreli gövdeyi tülle birleştirir. <u>Yapı, güneşe verilen yanıtı</u> belirler; renk ise o yanıtın yalnızca tonunu değiştirir.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Gece gündüz plise perde</strong> tek üründe hem ışık süzen hem karartan iki kumaş bölümü sunar. <strong>Honeycomb plise perde</strong> petek biçimli hava boşlukları sayesinde ısı yalıtımına katkı sağlar. <strong>Düet plise perde</strong> aynı sistemde iki ayrı kumaş katmanını bir arada kullanmanıza izin verir.</p>"
+                    "text": "<ul><li><a href=\"/plise-perde-modelleri/#tul-plise-perde\">Tül</a>: gün boyu yumuşak bir parıltı; akşam lamba yanınca içerisi dışarıdan seçilebilir.</li><li><a href=\"/plise-perde-modelleri/#duz-plise-perde\">Düz</a>: desensiz, tek tonlu yüzeyle sade bir duruş.</li><li><a href=\"/plise-perde-modelleri/#blackout-plise-perde\">Blackout</a>: kaplamalı ya da çok katmanlı örgüyle koyu bir oda.</li><li><a href=\"/plise-perde-modelleri/#gece-gunduz-plise-perde\">Gece Gündüz</a>: süzen ile kapatan iki bez, ayrı ayrı kumanda edilir.</li><li><a href=\"/plise-perde-modelleri/#honeycomb-plise-perde\">Petekli</a>: petek biçimli odacıklar, cam önünde durgun bir hava tabakası.</li><li><a href=\"/plise-perde-modelleri/#duet-plise-perde\">Düet</a>: petek yapısıyla tülün tek perdede buluşması.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sisteme ve Pencere Biçimine Göre Modeller"
+                    "text": "Fiyat Hangi Ölçüden Hesaplanır?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Dikey, yatay, tavan, kasalı, üçgen, yuvarlak ve eğimli pencereler için ayrı plise sistemleri bulunur. Standart dikdörtgen pencerede dikey sistem yeterlidir; çatı penceresi ya da özel biçimli camda pencerenin formuna uygun sistem seçilir.</p>"
+                    "text": "<p>Bedelin çıkış noktası yüzölçümüdür. En ile boy, 10 santimetrelik adımlarla bir üst değere yuvarlanır; 87 santimetre böylece 90 sayılır. Ortaya çıkan alan 1 metrekarenin altında kalırsa <strong>sabit tutar</strong> uygulanır. Küçük bir banyo camı bu nedenle tam metrekare karşılığıyla üretilir. Daha geniş yüzeyde tutar aynı oranda büyür. Karşılaştırma tablosundaki rakam <em>varsayılan</em> seçime aittir. Bağlantı biçimi, profil tonu, adet gibi tercihler hesaplamaya sonradan eklenir. Gece gündüz modelinde rakam bir aralık olarak yazılır, zira her bez çifti ayrı fiyatlanır. Kesin bedel, en ile boy girildiği anda belirir.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Montaj Şekline Göre Modeller"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Vidalı, yapışkanlı, kancalı, portraylı, braketli ve motorlu montaj seçenekleri vardır. Delik açılmasını istemeyen kiracılar yapışkanlı ya da kancalı montajı, kalıcı kurulum isteyenler vidalı montajı, uzaktan kumanda isteyenler motorlu sistemi tercih eder.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Model Nasıl Sipariş Edilir?"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Model kartından ürün sayfasını açın ve kumaş ile renk seçeneklerini inceleyin.",
-                        "Pencerenizin en ve boy ölçüsünü girin; fiyat ölçüye göre hesaplanır.",
-                        "Montaj şeklini seçin ya da belirtin.",
-                        "Kumaşı yakından görmek isterseniz numuneyi sepete ekleyerek isteyin.",
-                        "Siparişinizi tamamlayın; perde ölçünüze göre üretilir."
+                    "type": "table",
+                    "caption": "Ölçü Yuvarlama Örnekleri",
+                    "columns": [
+                        "Doğrama Ölçüsü",
+                        "Yuvarlanmış Ölçü",
+                        "Hesaba Giren Alan"
+                    ],
+                    "rows": [
+                        [
+                            "55 × 80 cm",
+                            "60 × 80 cm",
+                            "0,48 m², 1 m² üzerinden"
+                        ],
+                        [
+                            "87 × 120 cm",
+                            "90 × 120 cm",
+                            "1,08 m²"
+                        ],
+                        [
+                            "124 × 165 cm",
+                            "130 × 170 cm",
+                            "2,21 m²"
+                        ]
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Seçimde Sık Görülen Hatalar"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>Hizmet bölgelerinde ücretsiz keşif randevusu alabilirsiniz; diğer illere sipariş kargo ile gönderilir. Ölçüden emin değilseniz önce ölçü rehberine bakın.</p>"
+                    "text": "<p>Hataların çoğu paket gelmeden, daha sipariş aşamasında yapılır. Uyku için koyuluk beklenen odaya tül seçmek ilk sırada gelir; tül parlaklığı yumuşatır ama odayı karartmaz. İkinci yanlış montajla ilgilidir. <strong>Kancalı montaj yalnızca cam balkon</strong> profilleri için üretilir. Pencere doğramasında vidalı, yapıştırma, braketli ya da portraylı tutturma kullanılır. Üçüncüsü tonu ekrandan seçmektir. Telefon parlaklığı, akşam lambası, monitör ayarı aynı beji bambaşka gösterebilir. Bu yüzden örneği elde görmek, siparişten önceki en ucuz güvencedir. Dördüncü yanılgı, iki katmanlı modellerin adlarını karıştırmaktır; aşağıdaki listede ikisinin farkı tek satırda durur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Koyu bir oda isteniyorsa</strong> tül yerine blackout ya da gece gündüz seçilir.</li><li>Kiralık evde delik açmadan kurulum için <em>yapıştırma</em> yöntemi tercih edilir.</li><li>Renk kararı ekrandan değil, <u>ücretsiz numuneyle</u> verilir.</li><li>Gece gündüz iki ayrı bez taşır; düet ise petek gövdeyi tülle tek perdede birleştirir.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Seçimden Teslimata Dört Adım"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Plise perde modelleri hazır ebat mı, özel ölçü mü?",
-                            "answer": "Tüm plise perde modelleri pencerenizin ölçüsüne göre üretilir. Hazır ebat satılmaz; ölçüyü sipariş sırasında girersiniz."
-                        },
-                        {
-                            "question": "Modelin rengini değiştirebilir miyim?",
-                            "answer": "Evet. Her modelin ürün sayfasında sunulan kumaş ve renk seçeneklerinden birini seçebilirsiniz."
-                        },
-                        {
-                            "question": "Modeller arasında fiyat farkı neden oluşur?",
-                            "answer": "Fiyatı en çok kumaş türü, ölçü, montaj şekli ve motor tercihi belirler. Kesin fiyat, ürün sayfasında ölçüyü girdiğinizde görünür."
-                        },
-                        {
-                            "question": "Eğimli ya da özel biçimli pencere için model bulunur mu?",
-                            "answer": "Evet. Üçgen, yuvarlak, oval, eğimli ve tavan pencereleri için özel plise sistemleri vardır; pencerenizin biçimine uygun olanı seçebilirsiniz."
-                        },
-                        {
-                            "question": "Kumaşı görmeden karar vermek zorunda mıyım?",
-                            "answer": "Hayır. Kumaş numunesini sepete ekleyerek isteyebilir, rengi ve dokuyu evinizde görerek karar verebilirsiniz."
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Bir alıcı, ölçüsünü görüntülü görüşmeyle teyit ettirdiğini, yanıtın aynı gün geldiğini yazmış. Bu ayrıntı süreç hakkında doğru bir fikir verir: kişiye özel üretimde karar acele istemez. Yol dört adımdır, sıralaması değişmez. Işık farkını derinlemesine okumak isteyen <a href=\"/plise-perde-cesitleri/\">plise perde çeşitleri</a> rehberine geçebilir. Cam dikdörtgen değilse önce <a href=\"/plise-perde-sistemleri/\">plise perde sistemleri</a> incelenir. Hazır boyutların karşılıkları <a href=\"/plise-perde-fiyatlari/\">plise perde fiyatları</a> listesinde tek tabloda durur. Kategorilerin en yeni ürünleri ise <a href=\"/\">ana sayfadaki</a> sekmelerde <em>yan yana</em> sıralanır. Aşağıdaki sıra, ilk tıklamadan kapıdaki pakete kadar izlenen yolu gösterir.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Yukarıdaki bölümden modeli seçin, “Modelleri İncele” ile kategoriye geçin.</li><li>Dokuyu elde görmek için numune isteyin; bir siparişte en çok beş numune ücretsiz gönderilir.</li><li>Ürün sayfasında en ile boyu girin; fiyat aynı anda hesaplanır.</li><li>Bağlantı biçimini, profil rengini seçip ödemeyi tamamlayın; tahmini teslim tarihi aynı ekranda yazar.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Plise perde modelleri arasındaki asıl fark nedir?",
+                    "answer": "Fark perdenin iç yapısındadır. Tül, düz ve blackout tek kat örtüyle çalışır. Gece gündüz iki bez taşır, petekli hava odacıklarıyla örülür, düet ise petek gövdeyle tülü birleştirir. Bu yapı, odaya giren aydınlığı ve camdan gelen soğuğa karşı tamponu belirler."
+                },
+                {
+                    "question": "Hangi oda için hangi plise perde modeli uygun?",
+                    "answer": "Yatak ile bebek odasında blackout öne çıkar. Aydınlık salonda tül ya da düz, sokağa bakan zemin katta gece gündüz, soğuk cephede petekli ya da düet ilk adaydır. Sayfadaki oda tablosu her oda için iki adayı yan yana verir."
+                },
+                {
+                    "question": "Odayı tamamen karartan model hangisi?",
+                    "answer": "Tam karartma için blackout modeli seçilir; kumaşı ışık geçirmez kaplama ya da çok katmanlı örgüyle üretilir. Gündüz aydınlık, gece karanlık isteyen odada gece gündüz modelinin karartma kumaşlı seçenekleri aynı işi görür."
+                },
+                {
+                    "question": "Gece gündüz ile düet modeli arasındaki fark nedir?",
+                    "answer": "Gece gündüz modelinde iki ayrı kumaş bulunur; biri ışığı süzer, öteki kapatır ve her biri ayrı hareket eder. Düette petekli hücre yapısı ile tül tek perdede buluşur. Amaç aydınlığı korurken cam önünde bir hava katmanı oluşturmaktır."
+                },
+                {
+                    "question": "1 m²'den küçük bir pencerenin fiyatı nasıl hesaplanır?",
+                    "answer": "En ile boy 10 cm'lik adımlarla yukarı yuvarlanır. Çıkan alan 1 m²'nin altındaysa modelin 1 m² tutarı uygulanır; daha büyük alanda fiyat alanla orantılı artar. Kesin tutar ürün sayfasında ölçü girildiği anda görünür."
+                },
+                {
+                    "question": "Kiracıyım; delik açmadan hangi montaj seçilebilir?",
+                    "answer": "Delik açmadan kurulum için yapıştırma montaj seçilir. Kancalı montaj yalnızca cam balkon profilleri içindir. Pencerede vidalı, yapıştırma, braketli ya da portraylı bağlantı kullanılır."
+                },
+                {
+                    "question": "Kumaşı sipariş vermeden görebilir miyim?",
+                    "answer": "Evet. Bir siparişte en çok beş kumaş numunesi ücretsiz gönderilir, kargo bedeli de alınmaz. Renk gün ışığında görüldükten sonra ölçüye özel perde ayrıca sipariş edilir."
+                },
+                {
+                    "question": "Ölçüye özel üretilen plise perde iade edilebilir mi?",
+                    "answer": "Kişinin ölçüsüne göre üretilen ürünler, Mesafeli Sözleşmeler Yönetmeliği gereği cayma hakkının dışındadır. Üretim ya da taşıma kaynaklı bir kusurda yasal haklar saklıdır."
+                },
+                {
+                    "question": "Plise perde en büyük hangi ölçüde üretilir?",
+                    "answer": "Her modelin en büyük ölçüsü bu sayfadaki karşılaştırma tablosunda yazar; değer ürünlerin kendi sınırlarından okunur. Daha geniş bir cam için birden çok perde yan yana kullanılabilir."
                 }
             ]
         },
         "en": {
             "title": "Pleated Blind Models",
             "slug": "pleated-blind-models",
-            "summary": "A pleated blind model combines fabric type, system and installation method. All are made to measure; this page explains how to choose.",
-            "meta_title": "Pleated Blind Models: Fabric, System and Installation",
-            "meta_description": "Compare pleated blind models by fabric type, system and installation method, then choose the one that suits your window and order it made to measure.",
+            "summary": "Every pleated blind model has its own section here: price per square metre, products, largest size and a real buyer's review, read live from the catalogue. You can see the fabric of any model first with a free sample.",
+            "meta_title": "Pleated Blind Models: Comparison and Buying Guide",
+            "meta_description": "Pleated blind models: compare plain, blackout, day and night, honeycomb, duette and sheer by m² price, size and customer rating. Fabric samples are free.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "What Is a Pleated Blind Model?"
+                    "text": "The Window's Job Decides the Model"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>A pleated blind model is the combination of fabric type, colour, window system and installation method. The same fabric adapted to another system or another way of fitting gives a different product.</p>"
+                    "text": "<p>What will the blind do for the space through the day? Ask this before you open any colour card. A lounge that wants to soften the morning sun needs one thing. A bedroom meant to be fully dark at night needs something else entirely. Three questions narrow the choice. How much daylight should come in? Can passers-by see inside? How much cold does the pane give off in winter? Answer them in sequence and the list usually shrinks to two candidates. Taste comes afterwards: pattern, frame, texture. The table pairs each space with its two best candidates. Tap a model name to reach its section and its <strong>square-metre price</strong>.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Every model is made to measure; there are no ready-made sizes. You enter your window size while ordering and the blind is produced to it. The model cards on this page are listed automatically from our product records, so the page stays in step with the catalogue.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "What to Consider When Choosing a Model"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Light needs: how bright or dark the room should be",
-                        "Insulation: especially in rooms facing a cold or sunny side of the building",
-                        "Privacy: for windows facing the street or the building opposite",
-                        "Window shape: rectangular, sloped, triangular, round or roof window",
-                        "Mounting surface: PVC, aluminium, wood, glass or wall",
-                        "Operation: manual or motorised"
+                    "type": "table",
+                    "caption": "First Two Candidates by Room",
+                    "columns": [
+                        "Space",
+                        "Main Need",
+                        "First Choice",
+                        "Second Choice"
+                    ],
+                    "rows": [
+                        [
+                            "Bedroom",
+                            "Shut out the morning sun",
+                            "Blackout",
+                            "Day and Night"
+                        ],
+                        [
+                            "Living room",
+                            "Stay bright while taming the midday glare",
+                            "Sheer",
+                            "Plain"
+                        ],
+                        [
+                            "Street-facing ground floor",
+                            "Privacy by day, fully closed at night",
+                            "Day and Night",
+                            "Plain"
+                        ],
+                        [
+                            "North-facing side",
+                            "An extra layer of air in front of the pane",
+                            "Honeycomb",
+                            "Duette"
+                        ],
+                        [
+                            "Home office",
+                            "Less glare on the screen",
+                            "Duette",
+                            "Plain"
+                        ],
+                        [
+                            "Nursery",
+                            "Dim light for daytime naps",
+                            "Blackout",
+                            "Day and Night"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Models by Fabric Type"
+                    "text": "The Six Models Differ in Construction"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Standard pleated blinds</strong> filter the light and keep a room bright, which suits living rooms, kitchens and studies. <strong>Blackout pleated blinds</strong> block most of the light and work well in bedrooms and children’s rooms.</p>"
+                    "text": "<p>Three of the six models work as a single layer of fabric. A voile filters daylight, so the outside stays faintly visible. Plain has a smooth, single-tone surface; brightness softens but never disappears. Blackout darkens the space through a light-blocking coating or a multi-layer weave. The other three draw their strength from how they are built. In a day and night blind, two separate fabrics share one system and move <em>independently</em>. Air pockets inside a honeycomb body form a buffer between pane and interior. Duette joins that cellular body to a voile. <u>Construction decides the response</u> to sunlight; colour only changes its tone.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Day and night pleated blinds</strong> combine a light-filtering section and a blackout section in one product. <strong>Honeycomb pleated blinds</strong> trap air in cell-shaped pockets and add to the insulation of a window. <strong>Duette pleated blinds</strong> let you use two separate fabric layers within one system.</p>"
+                    "text": "<ul><li><a href=\"/en/pleated-blind-models/#sheer-pleated-blinds\">Sheer</a>: a soft glow all day; after dark, lamplight makes the interior visible.</li><li><a href=\"/en/pleated-blind-models/#plain-pleated-blinds\">Plain</a>: a smooth, single-tone surface and a calm look.</li><li><a href=\"/en/pleated-blind-models/#blackout-pleated-blinds\">Blackout</a>: a coated or layered weave for real darkness.</li><li><a href=\"/en/pleated-blind-models/#day-and-night-pleated-blinds\">Day and Night</a>: one fabric filters, one closes, each operated on its own.</li><li><a href=\"/en/pleated-blind-models/#honeycomb-pleated-blinds\">Honeycomb</a>: hexagonal cells holding a still layer of air.</li><li><a href=\"/en/pleated-blind-models/#duette-pleated-blinds\">Duette</a>: honeycomb cells and a voile in one blind.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Models by System and Window Shape"
+                    "text": "How Is the Price Worked Out?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>There are separate pleated systems for vertical, horizontal, ceiling, cased, triangular, round and sloped windows. A standard rectangular window needs only the vertical system; a roof window or an unusual shape calls for the system that follows its form.</p>"
+                    "text": "<p>The starting point is area. Width and height are rounded up in 10 cm steps, so 87 cm counts as 90. If the resulting area is below 1 square metre, a <strong>fixed amount</strong> applies. A small bathroom window is therefore made at the full square-metre rate. On a larger surface the total grows in proportion. The figure in the comparison table belongs to the <em>default</em> configuration. Options such as fitting type, frame colour and quantity are added to the calculation later. Day and night models show a range, because each fabric pair is priced on its own. The exact amount appears the moment you enter width and height.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Models by Installation Method"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Installation options are screwed, adhesive, hook, portrait, bracket and motorised. Tenants who do not want to drill usually pick adhesive or hook installation, those who want a permanent fit pick screws, and those who want a remote control choose the motorised system.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "How to Order a Model"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Open the product page from the model card and look at the fabric and colour options.",
-                        "Enter the width and height of your window; the price is calculated from the size.",
-                        "Select or state the installation method.",
-                        "If you want to see the fabric first, add a sample to your basket.",
-                        "Complete your order; the blind is made to your measurements."
+                    "type": "table",
+                    "caption": "Size Rounding Examples",
+                    "columns": [
+                        "Window Size",
+                        "Rounded Size",
+                        "Area Charged"
+                    ],
+                    "rows": [
+                        [
+                            "55 × 80 cm",
+                            "60 × 80 cm",
+                            "0.48 m², charged as 1 m²"
+                        ],
+                        [
+                            "87 × 120 cm",
+                            "90 × 120 cm",
+                            "1.08 m²"
+                        ],
+                        [
+                            "124 × 165 cm",
+                            "130 × 170 cm",
+                            "2.21 m²"
+                        ]
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Common Mistakes When Choosing"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>In our service areas you can book a free survey appointment; orders elsewhere are sent by courier. If you are unsure about the size, read the measuring guide first.</p>"
+                    "text": "<p>Most mistakes happen before the parcel arrives, at the moment of purchase. The classic one is a voile in a bedroom meant for sleep. It softens brightness but never brings darkness. Another concerns installation. <strong>Hook fitting suits glass balconies only</strong>. Window frames take screwed, stick-on, bracket or adapter fittings. A third is judging a shade on screen. Phone brightness, evening lamps and monitor settings can make the same beige look completely different. Holding a swatch is the cheapest insurance before you buy. The last is confusing the two double-layer models. The list below sets out the difference in a single line, along with the other points.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>For a dark bedroom</strong>, pick blackout or day and night.</li><li>In a rented flat where drilling is off the table, use the <em>stick-on</em> fitting.</li><li>Decide on colour from a <u>free sample</u>, not a display.</li><li>Day and night has two separate fabrics; duette pairs honeycomb cells and voile.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "Four Steps from Choice to Delivery"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Are pleated blind models ready-made or made to measure?",
-                            "answer": "All pleated blind models are made to the size of your window. No ready-made sizes are sold; you enter the size while ordering."
-                        },
-                        {
-                            "question": "Can I change the colour of a model?",
-                            "answer": "Yes. You can pick any of the fabric and colour options offered on the product page of each model."
-                        },
-                        {
-                            "question": "Why do prices differ between models?",
-                            "answer": "Fabric type, size, installation method and the choice of motor have the largest effect. The exact price appears on the product page once you enter your size."
-                        },
-                        {
-                            "question": "Is there a model for a sloped or unusual window?",
-                            "answer": "Yes. There are special pleated systems for triangular, round, oval, sloped and roof windows, so you can choose the one that follows your window’s shape."
-                        },
-                        {
-                            "question": "Do I have to decide without seeing the fabric?",
-                            "answer": "No. You can add a fabric sample to your basket and judge the colour and texture at home before ordering."
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>One buyer wrote that a video call confirmed their measurements. The reply came the same day. This detail gives a fair idea of the process. Made-to-measure production rewards a decision taken without rush. There are four steps, always in the same sequence. To read about light and fabric in depth, open the <a href=\"/en/pleated-blind-types/\">pleated blind types</a> guide. If your window is not rectangular, look at the <a href=\"/en/systems/\">pleated blind systems</a> first. Prices for standard sizes sit in one table on the <a href=\"/en/pleated-blind-prices/\">pleated blind prices</a> page. The newest products of each category appear <em>side by side</em> on the <a href=\"/en/\">home page</a>. Here is the path from your first click to the parcel at your door.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Pick a model in its section above, then open the category via “Browse the Models”.</li><li>Request samples to feel the fabric; up to five per purchase are free.</li><li>Enter width and height on the product page; the price updates at once.</li><li>Choose the fitting and frame colour, then pay. The estimated delivery date is shown on screen.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "What is the real difference between pleated blind models?",
+                    "answer": "The difference lies in construction. Sheer, plain and blackout use a single layer. Day and night carries two fabrics, honeycomb is woven with air cells and duette joins the honeycomb body with a sheer. That build decides how much daylight comes in and how well the glass is buffered against cold."
+                },
+                {
+                    "question": "Which pleated blind model suits which room?",
+                    "answer": "Blackout leads in bedrooms and nurseries. A bright living room suits sheer or plain, a street-facing ground floor day and night, and a cold façade honeycomb or duette. The room table on this page gives two candidates for each room side by side."
+                },
+                {
+                    "question": "Which model darkens a room completely?",
+                    "answer": "For full darkness, choose the blackout model; its fabric has a light-blocking coating or a multi-layer weave. In a room that should be bright by day and dark at night, day and night versions with a blackout fabric do the same job."
+                },
+                {
+                    "question": "What is the difference between day and night and duette?",
+                    "answer": "A day and night blind has two separate fabrics: one filters light, the other closes, and each moves on its own. A duette brings the honeycomb cell structure and a sheer together in one blind. The aim is to keep daylight while adding a layer of air in front of the glass."
+                },
+                {
+                    "question": "How is the price of a window smaller than 1 m² calculated?",
+                    "answer": "Width and height are rounded up in 10 cm steps. If the result is below 1 m², the model's 1 m² amount applies; on a larger area the price rises in proportion. The exact amount appears on the product page as soon as you enter the size."
+                },
+                {
+                    "question": "I rent my home; which fitting avoids drilling?",
+                    "answer": "For a drill-free installation, choose stick-on fitting. Hook fitting is only for glass balcony profiles. Windows use screwed, stick-on, bracket or profile-adapter fitting."
+                },
+                {
+                    "question": "Can I see the fabric before ordering?",
+                    "answer": "Yes. Up to five fabric samples per order are sent free, with no shipping charge. Once you have seen the colour in daylight, you order the made-to-measure blind separately."
+                },
+                {
+                    "question": "Can a made-to-measure pleated blind be returned?",
+                    "answer": "Goods made to the buyer's own measurements are excluded from the right of withdrawal under the distance selling rules. Your statutory rights remain in place if a defect arises from production or shipping."
+                },
+                {
+                    "question": "What is the largest size a pleated blind can be made in?",
+                    "answer": "The largest size of each model is listed in the comparison table on this page; the value is read from the products' own limits. For wider glass, several blinds can be fitted side by side."
                 }
             ]
         },
         "de": {
             "title": "Plissee-Modelle",
             "slug": "plissee-modelle",
-            "summary": "Ein Plissee-Modell verbindet Stoffart, System und Montageart. Alle werden nach Maß gefertigt; diese Seite erklärt die Auswahl.",
-            "meta_title": "Plissee-Modelle: Stoff, System und Montage im Vergleich",
-            "meta_description": "Vergleichen Sie Plissee-Modelle nach Stoffart, System und Montageart, wählen Sie das passende Modell und bestellen Sie es nach Maß.",
+            "summary": "Jedes Plissee-Modell hat hier seinen eigenen Abschnitt: Quadratmeterpreis, Produkte, größtes Maß und eine echte Käuferbewertung, live aus dem Katalog. Den Stoff jedes Modells sehen Sie vorab mit einem kostenlosen Muster.",
+            "meta_title": "Plissee-Modelle: Vergleich und Auswahlhilfe",
+            "meta_description": "Plissee-Modelle: einfarbig, verdunkelnd, Tag und Nacht, Waben, Duo und Voile nach m²-Preis, Maß und Kundenbewertung vergleichen. Stoffmuster gratis.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Was ist ein Plissee-Modell?"
+                    "text": "Die Aufgabe des Fensters bestimmt das Modell"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Ein Plissee-Modell besteht aus Stoffart, Farbe, Fenstersystem und Montageart. Wird derselbe Stoff in einem anderen System oder mit einer anderen Befestigung verwendet, entsteht ein anderes Produkt.</p>"
+                    "text": "<p>Welche Aufgabe soll das Plissee im Raum über den Tag erfüllen? Diese Frage gehört vor jeden Blick in die Farbkarte. Ein Wohnzimmer, das die Morgensonne nur dämpfen will, braucht etwas anderes als ein Schlafzimmer. Dort zählt nachts völlige Dunkelheit. Drei Kriterien grenzen die Wahl ein. Wie viel Tageslicht soll herein? Sieht man von der Straße hinein? Wie viel Kälte strahlt die Scheibe im Winter ab? Wer sie der Reihe nach beantwortet, landet meist bei zwei Kandidaten. Geschmacksfragen wie Muster, Profil und Struktur folgen danach. Die Tabelle ordnet jedem Zimmer passende Kandidaten zu. Ein Klick auf den Modellnamen führt zum Abschnitt mit dem <strong>Quadratmeterpreis</strong>.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Jedes Modell wird nach Maß gefertigt; Standardgrößen gibt es nicht. Sie geben die Fenstermaße bei der Bestellung ein, und das Plissee wird dafür angefertigt. Die Modellkarten auf dieser Seite werden automatisch aus unseren Produktdaten angezeigt und bleiben so mit dem Katalog aktuell.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Worauf Sie bei der Modellauswahl achten sollten"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Lichtbedarf: wie hell oder dunkel der Raum sein soll",
-                        "Dämmung: besonders in Räumen zur kalten oder sonnigen Gebäudeseite",
-                        "Sichtschutz: bei Fenstern zur Straße oder zum Nachbargebäude",
-                        "Fensterform: rechteckig, schräg, dreieckig, rund oder Dachfenster",
-                        "Montagefläche: Kunststoff, Aluminium, Holz, Glas oder Wand",
-                        "Bedienung: von Hand oder motorisiert"
+                    "type": "table",
+                    "caption": "Die ersten zwei Kandidaten je Zimmer",
+                    "columns": [
+                        "Zimmer",
+                        "Hauptwunsch",
+                        "Erste Wahl",
+                        "Zweite Wahl"
+                    ],
+                    "rows": [
+                        [
+                            "Schlafzimmer",
+                            "Morgensonne aussperren",
+                            "Verdunkelnd",
+                            "Tag und Nacht"
+                        ],
+                        [
+                            "Wohnzimmer",
+                            "Hell bleiben, grelle Mittagssonne brechen",
+                            "Voile",
+                            "Einfarbig"
+                        ],
+                        [
+                            "Erdgeschoss zur Straße",
+                            "Tagsüber Sichtschutz, abends ganz geschlossen",
+                            "Tag und Nacht",
+                            "Einfarbig"
+                        ],
+                        [
+                            "Nordseite",
+                            "Zusätzliche Luftschicht vor der Scheibe",
+                            "Waben",
+                            "Duo"
+                        ],
+                        [
+                            "Arbeitszimmer",
+                            "Weniger Spiegelung auf dem Bildschirm",
+                            "Duo",
+                            "Einfarbig"
+                        ],
+                        [
+                            "Kinderzimmer",
+                            "Gedämpftes Licht für den Mittagsschlaf",
+                            "Verdunkelnd",
+                            "Tag und Nacht"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Modelle nach Stoffart"
+                    "text": "Die sechs Modelle unterscheiden sich im Aufbau"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Standard-Plissees</strong> filtern das Licht und halten den Raum hell; sie passen in Wohnzimmer, Küche und Arbeitszimmer. <strong>Verdunkelungsplissees</strong> halten den Großteil des Lichts ab und eignen sich für Schlaf- und Kinderzimmer.</p>"
+                    "text": "<p>Drei der sechs Modelle arbeiten mit einer einzigen Stofflage. Voile filtert das Tageslicht; draußen bleibt alles schemenhaft erkennbar. Das einfarbige Modell hat eine glatte, gleichmäßige Oberfläche; die Helligkeit wird weicher, verschwindet aber nie. Verdunkelnde Plissees schaffen Dunkelheit durch lichtundurchlässige Beschichtung oder ein mehrlagiges Gewebe. Die übrigen drei beziehen ihre Stärke aus dem Aufbau. Beim Tag-und-Nacht-Plissee laufen zwei getrennte Stoffe in einem System, jeweils <em>unabhängig</em> bedienbar. Die Luftkammern im Wabenstoff bilden einen Puffer zwischen Glas und Innenraum. Das Duo-Modell verbindet diesen Wabenkörper mit Voile. <u>Der Aufbau bestimmt die Antwort</u> auf die Sonne; die Farbe ändert nur ihren Ton.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Tag-und-Nacht-Plissees</strong> vereinen einen lichtfilternden und einen verdunkelnden Bereich in einem Produkt. <strong>Wabenplissees</strong> schließen Luft in wabenförmigen Kammern ein und verbessern die Dämmung des Fensters. <strong>Duette-Plissees</strong> erlauben zwei getrennte Stoffschichten in einem System.</p>"
+                    "text": "<ul><li><a href=\"/de/plissee-modelle/#voile-plissees\">Voile</a>: tagsüber ein sanfter Schimmer; abends macht Lampenlicht den Raum von außen sichtbar.</li><li><a href=\"/de/plissee-modelle/#einfarbige-plissees\">Einfarbig</a>: glatte, ruhige Oberfläche in einem Ton.</li><li><a href=\"/de/plissee-modelle/#verdunkelnde-plissees\">Verdunkelnd</a>: beschichtetes oder mehrlagiges Gewebe für echte Dunkelheit.</li><li><a href=\"/de/plissee-modelle/#tag-und-nacht-plissees\">Tag und Nacht</a>: ein Stoff filtert, einer schließt, beide getrennt bedienbar.</li><li><a href=\"/de/plissee-modelle/#wabenplissees\">Waben</a>: sechseckige Kammern mit ruhender Luftschicht.</li><li><a href=\"/de/plissee-modelle/#duo-plissees\">Duo</a>: Wabenkammern und Voile in einem Behang.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Modelle nach System und Fensterform"
+                    "text": "Wie wird der Preis berechnet?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Es gibt eigene Plisseesysteme für senkrechte, waagerechte, Decken-, Kasten-, Dreiecks-, Rund- und Schrägfenster. Ein rechteckiges Standardfenster braucht nur das senkrechte System; bei Dachfenstern oder besonderen Formen wird das System gewählt, das der Fensterform folgt.</p>"
+                    "text": "<p>Ausgangspunkt ist die Fläche. Breite und Höhe werden in 10-cm-Schritten aufgerundet; aus 87 cm werden so 90. Liegt die Fläche unter einem Quadratmeter, gilt ein <strong>fester Betrag</strong>. Ein kleines Badfenster kostet deshalb den vollen Quadratmetersatz. Bei größeren Flächen steigt die Summe im gleichen Verhältnis. Der Wert in der Vergleichstabelle gehört zur <em>Standardausführung</em>. Optionen wie Montageart, Profilfarbe und Stückzahl fließen später in die Berechnung ein. Tag-und-Nacht-Modelle zeigen eine Spanne, weil jedes Stoffpaar eigens kalkuliert ist. Den genauen Betrag sehen Sie, sobald Breite und Höhe eingetragen sind.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Modelle nach Montageart"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Zur Wahl stehen Montage mit Schrauben, Klebeband, Haken, Portrait, Winkeln und Motor. Mieter, die nicht bohren möchten, entscheiden sich meist für Klebe- oder Hakenmontage, wer eine dauerhafte Lösung sucht, für Schrauben, und wer eine Fernbedienung wünscht, für das motorisierte System.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "So bestellen Sie ein Modell"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Öffnen Sie über die Modellkarte die Produktseite und sehen Sie sich Stoffe und Farben an.",
-                        "Geben Sie Breite und Höhe Ihres Fensters ein; der Preis wird nach dem Maß berechnet.",
-                        "Wählen Sie die Montageart oder geben Sie sie an.",
-                        "Möchten Sie den Stoff vorher sehen, legen Sie ein Muster in den Warenkorb.",
-                        "Schließen Sie die Bestellung ab; das Plissee wird nach Ihren Maßen gefertigt."
+                    "type": "table",
+                    "caption": "Beispiele für die Maßrundung",
+                    "columns": [
+                        "Fenstermaß",
+                        "Gerundetes Maß",
+                        "Berechnete Fläche"
+                    ],
+                    "rows": [
+                        [
+                            "55 × 80 cm",
+                            "60 × 80 cm",
+                            "0,48 m², berechnet als 1 m²"
+                        ],
+                        [
+                            "87 × 120 cm",
+                            "90 × 120 cm",
+                            "1,08 m²"
+                        ],
+                        [
+                            "124 × 165 cm",
+                            "130 × 170 cm",
+                            "2,21 m²"
+                        ]
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Fehler bei der Auswahl"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>In unseren Servicegebieten können Sie einen kostenlosen Beratungstermin vor Ort vereinbaren; in andere Regionen wird per Paketdienst geliefert. Sind Sie beim Maß unsicher, lesen Sie zuerst die Messanleitung.</p>"
+                    "text": "<p>Die meisten Fehler passieren vor der Lieferung, schon beim Bestellen. Klassiker ist Voile im Schlafzimmer, wo nachts Ruhe herrschen soll. Er dämpft die Helligkeit, verdunkelt aber nie. Ein weiterer Fehler betrifft die Befestigung. <strong>Hakenmontage gibt es nur für Glasbalkone</strong>. Fensterrahmen erhalten Schraub-, Klebe-, Winkel- oder Adaptermontage. Drittens wird der Farbton oft am Bildschirm gewählt. Handyhelligkeit, Abendlicht und Monitoreinstellung lassen dasselbe Beige völlig anders wirken. Ein Stoffmuster in der Hand ist die günstigste Absicherung vor dem Kauf. Zuletzt verwechselt man gern die doppellagigen Modelle. Die folgende Liste fasst den Unterschied in einer Zeile zusammen, dazu die übrigen Punkte.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Für ein dunkles Schlafzimmer</strong> verdunkelnd oder Tag und Nacht wählen.</li><li>In der Mietwohnung ohne Bohren die <em>Klebemontage</em> nutzen.</li><li>Die Farbe mit einem kostenlosen <u>Muster</u> entscheiden, nicht am Display.</li><li>Tag und Nacht hat zwei getrennte Stoffe; Duo vereint Waben und Voile.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Vier Schritte von der Auswahl zur Lieferung"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Sind Plissee-Modelle Standardware oder Maßanfertigung?",
-                            "answer": "Alle Plissee-Modelle werden auf das Maß Ihres Fensters gefertigt. Standardgrößen werden nicht verkauft; Sie geben das Maß bei der Bestellung ein."
-                        },
-                        {
-                            "question": "Kann ich die Farbe eines Modells ändern?",
-                            "answer": "Ja. Sie können auf der Produktseite jedes Modells unter den angebotenen Stoffen und Farben wählen."
-                        },
-                        {
-                            "question": "Warum unterscheiden sich die Preise der Modelle?",
-                            "answer": "Den größten Einfluss haben Stoffart, Maß, Montageart und die Wahl eines Motors. Den genauen Preis sehen Sie auf der Produktseite, sobald Sie Ihr Maß eingeben."
-                        },
-                        {
-                            "question": "Gibt es ein Modell für schräge oder ungewöhnliche Fenster?",
-                            "answer": "Ja. Für dreieckige, runde, ovale, schräge und Dachfenster gibt es besondere Plisseesysteme, sodass Sie die zur Fensterform passende Lösung wählen können."
-                        },
-                        {
-                            "question": "Muss ich mich entscheiden, ohne den Stoff zu sehen?",
-                            "answer": "Nein. Sie können ein Stoffmuster in den Warenkorb legen und Farbe und Struktur zu Hause beurteilen, bevor Sie bestellen."
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Ein Käufer schrieb, ein Videoanruf habe seine Maße bestätigt. Die Antwort kam noch am selben Tag. Dieses Detail zeigt gut, wie der Ablauf funktioniert. Maßanfertigung belohnt eine Entscheidung ohne Eile. Es gibt vier Schritte, immer in derselben Reihenfolge. Wer Licht und Stoffe genauer verstehen möchte, liest den Ratgeber <a href=\"/de/plissee-arten/\">Plissee-Arten</a>. Ist Ihr Fenster nicht rechteckig, helfen zuerst die <a href=\"/de/plissees-systeme/\">Plissee-Systeme</a>. Preise für gängige Größen stehen gesammelt auf der Seite <a href=\"/de/plissee-preise/\">Plissee-Preise</a>. Die neuesten Produkte jeder Kategorie erscheinen <em>nebeneinander</em> auf der <a href=\"/de/\">Startseite</a>. So führt der Weg vom ersten Klick bis zum Paket an Ihrer Tür.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Wählen Sie oben ein Modell und öffnen Sie die Kategorie über „Modelle ansehen“.</li><li>Fordern Sie Muster an; bis zu fünf pro Bestellung sind kostenlos.</li><li>Geben Sie auf der Produktseite Breite und Höhe ein; der Preis erscheint sofort.</li><li>Montageart und Profilfarbe wählen, dann bezahlen. Das voraussichtliche Lieferdatum steht direkt dort.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Worin unterscheiden sich die Plissee-Modelle wirklich?",
+                    "answer": "Der Unterschied liegt im Aufbau. Voile, einfarbige und verdunkelnde Plissees haben eine Stofflage. Tag und Nacht trägt zwei Stoffe, Waben bestehen aus Luftkammern, und Duo verbindet den Wabenkörper mit Voile. Dieser Aufbau bestimmt, wie viel Tageslicht hereinkommt und wie gut die Scheibe gegen Kälte gepuffert ist."
+                },
+                {
+                    "question": "Welches Plissee-Modell passt in welches Zimmer?",
+                    "answer": "Im Schlaf- und Kinderzimmer liegt das verdunkelnde Modell vorn. Ein helles Wohnzimmer verträgt Voile oder einfarbig, das Erdgeschoss zur Straße Tag und Nacht, die kalte Nordseite Waben oder Duo. Die Zimmertabelle auf dieser Seite nennt für jeden Raum zwei Kandidaten."
+                },
+                {
+                    "question": "Welches Modell verdunkelt einen Raum vollständig?",
+                    "answer": "Für volle Dunkelheit wählen Sie das verdunkelnde Modell; sein Stoff hat eine lichtundurchlässige Beschichtung oder ein mehrlagiges Gewebe. Soll ein Raum tagsüber hell und nachts dunkel sein, erfüllen Tag-und-Nacht-Varianten mit Verdunkelungsstoff dieselbe Aufgabe."
+                },
+                {
+                    "question": "Was unterscheidet Tag und Nacht von Duo?",
+                    "answer": "Ein Tag-und-Nacht-Plissee hat zwei getrennte Stoffe: einer filtert, der andere schließt, beide laufen unabhängig. Beim Duo treffen Wabenstruktur und Voile in einem Behang zusammen. Ziel ist, Tageslicht zu behalten und zugleich eine Luftschicht vor der Scheibe zu bilden."
+                },
+                {
+                    "question": "Wie wird der Preis eines Fensters unter 1 m² berechnet?",
+                    "answer": "Breite und Höhe werden in 10-cm-Schritten aufgerundet. Liegt das Ergebnis unter 1 m², gilt der 1-m²-Betrag des Modells; bei größerer Fläche steigt der Preis anteilig. Den genauen Betrag zeigt die Produktseite, sobald Sie das Maß eingeben."
+                },
+                {
+                    "question": "Ich wohne zur Miete; welche Montage kommt ohne Bohren aus?",
+                    "answer": "Ohne Bohren montieren Sie mit Klebemontage. Hakenmontage ist nur für Glasbalkon-Profile gedacht. An Fenstern kommen Schraub-, Klebe-, Winkel- oder Adaptermontage zum Einsatz."
+                },
+                {
+                    "question": "Kann ich den Stoff vor der Bestellung sehen?",
+                    "answer": "Ja. Bis zu fünf Stoffmuster pro Bestellung werden kostenlos und ohne Versandkosten verschickt. Wenn Sie die Farbe bei Tageslicht gesehen haben, bestellen Sie das Plissee nach Maß separat."
+                },
+                {
+                    "question": "Kann ein Plissee nach Maß zurückgegeben werden?",
+                    "answer": "Waren, die nach den persönlichen Maßen des Käufers gefertigt werden, sind nach dem Fernabsatzrecht vom Widerrufsrecht ausgenommen. Bei Mängeln aus Fertigung oder Versand bleiben Ihre gesetzlichen Rechte bestehen."
+                },
+                {
+                    "question": "In welcher Größe wird ein Plissee höchstens gefertigt?",
+                    "answer": "Das größte Maß jedes Modells steht in der Vergleichstabelle auf dieser Seite; der Wert stammt aus den Grenzen der Produkte selbst. Für breitere Scheiben lassen sich mehrere Plissees nebeneinander montieren."
                 }
             ]
         },
         "fr": {
             "title": "Modèles de stores plissés",
             "slug": "modeles-de-stores-plisses",
-            "summary": "Un modèle de store plissé associe type de tissu, système et mode de pose. Tous sont fabriqués sur mesure ; cette page aide à choisir.",
-            "meta_title": "Modèles de stores plissés : tissu, système et pose",
-            "meta_description": "Comparez les modèles de stores plissés selon le tissu, le système et la pose, choisissez celui qui convient à votre fenêtre et commandez-le sur mesure.",
+            "summary": "Chaque modèle de store plissé a ici sa propre section : prix au mètre carré, produits, plus grande taille et un vrai avis client, lus en direct dans le catalogue. Le tissu de chaque modèle se découvre d'abord avec un échantillon gratuit.",
+            "meta_title": "Modèles de stores plissés : comparatif et guide de choix",
+            "meta_description": "Modèles de stores plissés : comparez uni, occultant, jour et nuit, nid d'abeille, duo et voilage par prix au m², taille et note client. Échantillons gratuits.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Qu’est-ce qu’un modèle de store plissé ?"
+                    "text": "Le rôle de la fenêtre décide du modèle"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Un modèle de store plissé résulte de l’association du type de tissu, de la couleur, du système de fenêtre et du mode de pose. Le même tissu adapté à un autre système ou à une autre fixation donne un produit différent.</p>"
+                    "text": "<p>Quel service le store doit-il rendre à la pièce au fil de la journée ? Posez cette question avant d'ouvrir le nuancier. Un salon veut adoucir le soleil du matin. Une chambre, elle, attend l'obscurité totale la nuit. Trois critères resserrent le choix. Combien de lumière doit entrer ? Les passants voient-ils l'intérieur ? Quel froid la vitre dégage-t-elle en hiver ? En y répondant dans l'ordre, il reste en général deux candidats. Les questions de goût viennent ensuite : motif, profilé, texture. Le tableau associe chaque pièce à ses deux meilleurs candidats. Touchez un nom pour rejoindre sa section et son <strong>prix au m²</strong>.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Chaque modèle est fabriqué sur mesure ; aucune dimension standard n’est vendue. Vous saisissez les dimensions de votre fenêtre lors de la commande et le store est réalisé en conséquence. Les cartes de modèles de cette page proviennent automatiquement de nos fiches produits et suivent donc les évolutions du catalogue.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Quels critères pour choisir un modèle ?"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Besoin de lumière : degré de clarté ou d’obscurité souhaité dans la pièce",
-                        "Isolation : surtout pour les pièces exposées côté froid ou côté soleil",
-                        "Intimité : pour les fenêtres donnant sur la rue ou sur l’immeuble d’en face",
-                        "Forme de la fenêtre : rectangulaire, oblique, triangulaire, ronde ou fenêtre de toit",
-                        "Support de fixation : PVC, aluminium, bois, verre ou mur",
-                        "Manœuvre : manuelle ou motorisée"
+                    "type": "table",
+                    "caption": "Les deux premiers candidats par pièce",
+                    "columns": [
+                        "Pièce",
+                        "Besoin Principal",
+                        "Premier Choix",
+                        "Second Choix"
+                    ],
+                    "rows": [
+                        [
+                            "Chambre",
+                            "Couper le soleil du matin",
+                            "Occultant",
+                            "Jour et Nuit"
+                        ],
+                        [
+                            "Salon",
+                            "Rester lumineux en cassant l'éclat de midi",
+                            "Voilage",
+                            "Uni"
+                        ],
+                        [
+                            "Rez-de-chaussée sur rue",
+                            "Intimité le jour, fermeture totale le soir",
+                            "Jour et Nuit",
+                            "Uni"
+                        ],
+                        [
+                            "Façade nord",
+                            "Une couche d'air en plus devant la vitre",
+                            "Nid d'abeille",
+                            "Duo"
+                        ],
+                        [
+                            "Bureau",
+                            "Moins de reflets sur l'écran",
+                            "Duo",
+                            "Uni"
+                        ],
+                        [
+                            "Chambre d'enfant",
+                            "Pénombre pour la sieste",
+                            "Occultant",
+                            "Jour et Nuit"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Modèles selon le type de tissu"
+                    "text": "Les six modèles diffèrent par leur structure"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le <strong>store plissé classique</strong> tamise la lumière et garde la pièce claire ; il convient au salon, à la cuisine et au bureau. Le <strong>store plissé occultant</strong> bloque l’essentiel de la lumière et se prête aux chambres d’adulte et d’enfant.</p>"
+                    "text": "<p>La moitié des modèles fonctionne avec une épaisseur de tissu unique. Le voilage filtre la lumière ; dehors, les formes restent vaguement visibles. L'uni offre une surface lisse et monochrome ; la clarté s'adoucit sans disparaître. L'occultant assombrit l'espace grâce à un enduit opaque ou un tissage multicouche. Les trois autres tirent leur force de leur construction. Le store jour et nuit réunit deux tissus sur un système ; chacun bouge de façon <em>indépendante</em>. Les alvéoles d'air du nid d'abeille forment un tampon entre verre et intérieur. Le duo marie ce corps alvéolé à un voilage. La structure <u>fixe la réponse</u> au soleil ; la couleur n'en change que la nuance.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Le <strong>store plissé jour et nuit</strong> réunit dans un même produit une partie tamisante et une partie occultante. Le <strong>store plissé nid d’abeille</strong> emprisonne l’air dans des alvéoles et améliore l’isolation de la fenêtre. Le <strong>store plissé duo</strong> permet d’associer deux couches de tissu distinctes dans un seul système.</p>"
+                    "text": "<ul><li><a href=\"/fr/modeles-de-stores-plisses/#stores-plisses-voilage\">Voilage</a> : une lueur douce le jour ; le soir, les lampes rendent l'intérieur visible.</li><li><a href=\"/fr/modeles-de-stores-plisses/#stores-plisses-unis\">Uni</a> : surface lisse et calme, d'une seule teinte.</li><li><a href=\"/fr/modeles-de-stores-plisses/#stores-plisses-occultants\">Occultant</a> : tissu enduit ou multicouche pour une vraie obscurité.</li><li><a href=\"/fr/modeles-de-stores-plisses/#stores-plisses-jour-et-nuit\">Jour et Nuit</a> : un tissu filtre, l'autre ferme, chacun manœuvré à part.</li><li><a href=\"/fr/modeles-de-stores-plisses/#stores-plisses-nid-d-abeille\">Nid d'abeille</a> : cellules hexagonales retenant une lame d'air immobile.</li><li><a href=\"/fr/modeles-de-stores-plisses/#stores-plisses-duo\">Duo</a> : alvéoles et voilage réunis dans un seul store.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Modèles selon le système et la forme de la fenêtre"
+                    "text": "Comment le prix est-il calculé ?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Il existe des systèmes plissés distincts pour les fenêtres verticales, horizontales, de plafond, à caisson, triangulaires, rondes et obliques. Une fenêtre rectangulaire courante se contente du système vertical ; une fenêtre de toit ou une forme particulière demande le système qui épouse son contour.</p>"
+                    "text": "<p>Le point de départ est la surface. Largeur et hauteur sont arrondies par paliers de 10 cm. Ainsi, 87 cm comptent pour 90. Si la surface obtenue reste sous un mètre carré, un <strong>montant fixe</strong> s'applique. Une petite fenêtre de salle de bains est donc facturée au tarif d'un mètre carré entier. Au-delà, le total augmente proportionnellement. Le chiffre du tableau comparatif correspond à la configuration <em>par défaut</em>. Les options comme le type de pose, la couleur du profilé ou la quantité s'ajoutent ensuite. Le jour et nuit affiche une fourchette : chaque paire de tissus a son tarif. Le montant exact apparaît dès la saisie de la largeur et de la hauteur.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Modèles selon le mode de pose"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>Les poses proposées sont à vis, adhésive, à crochets, portrait, sur consoles et motorisée. Les locataires qui ne veulent pas percer choisissent souvent la pose adhésive ou à crochets, ceux qui veulent une fixation durable la pose à vis, et ceux qui souhaitent une télécommande le système motorisé.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Comment commander un modèle ?"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Ouvrez la fiche produit depuis la carte du modèle et consultez les tissus et les couleurs.",
-                        "Saisissez la largeur et la hauteur de votre fenêtre ; le prix est calculé selon les dimensions.",
-                        "Sélectionnez ou indiquez le mode de pose.",
-                        "Pour voir d’abord le tissu, ajoutez un échantillon à votre panier.",
-                        "Validez votre commande ; le store est fabriqué à vos dimensions."
+                    "type": "table",
+                    "caption": "Exemples d’arrondi des cotes",
+                    "columns": [
+                        "Cote de la Fenêtre",
+                        "Cote Arrondie",
+                        "Surface Facturée"
+                    ],
+                    "rows": [
+                        [
+                            "55 × 80 cm",
+                            "60 × 80 cm",
+                            "0,48 m², facturé 1 m²"
+                        ],
+                        [
+                            "87 × 120 cm",
+                            "90 × 120 cm",
+                            "1,08 m²"
+                        ],
+                        [
+                            "124 × 165 cm",
+                            "130 × 170 cm",
+                            "2,21 m²"
+                        ]
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Les erreurs fréquentes au moment du choix"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>Dans nos zones d’intervention, vous pouvez prendre rendez-vous pour une visite de repérage gratuite ; ailleurs, la commande est expédiée par transporteur. En cas de doute sur les dimensions, consultez d’abord le guide de prise de mesures.</p>"
+                    "text": "<p>La plupart des erreurs se produisent avant la livraison, dès la commande. La plus courante consiste à poser un voilage dans une chambre destinée au sommeil. Il adoucit la clarté mais n'apporte jamais l'obscurité. Une autre concerne la fixation. La pose à crochets est <strong>réservée aux balcons vitrés</strong>. Sur une fenêtre, on visse, on colle, on pose sur équerres ou avec un adaptateur. Troisième piège : choisir une teinte à l'écran. Luminosité du téléphone, éclairage du soir et réglages du moniteur transforment un même beige. Tenir un échantillon en main est la garantie la moins chère. Enfin, on confond souvent les modèles double épaisseur. La liste ci-dessous résume la différence en une ligne, avec les autres points.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Pour une chambre sombre</strong>, prenez l'occultant ou le jour et nuit.</li><li>En location, sans perçage, optez pour la pose <em>adhésive</em>.</li><li>Choisissez la couleur avec un <u>échantillon gratuit</u>, pas sur un écran.</li><li>Le jour et nuit porte une paire de tissus distincts ; le duo associe alvéoles et voilage.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Quatre étapes du choix à la livraison"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Les modèles de stores plissés sont-ils standard ou sur mesure ?",
-                            "answer": "Tous les modèles sont fabriqués aux dimensions de votre fenêtre. Aucune taille standard n’est vendue ; vous saisissez les dimensions lors de la commande."
-                        },
-                        {
-                            "question": "Puis-je changer la couleur d’un modèle ?",
-                            "answer": "Oui. Vous pouvez choisir parmi les tissus et les couleurs proposés sur la fiche produit de chaque modèle."
-                        },
-                        {
-                            "question": "Pourquoi les prix diffèrent-ils d’un modèle à l’autre ?",
-                            "answer": "Le type de tissu, les dimensions, le mode de pose et le choix d’un moteur ont le plus d’influence. Le prix exact s’affiche sur la fiche produit dès que vous saisissez vos dimensions."
-                        },
-                        {
-                            "question": "Existe-t-il un modèle pour une fenêtre oblique ou de forme particulière ?",
-                            "answer": "Oui. Des systèmes plissés spécifiques existent pour les fenêtres triangulaires, rondes, ovales, obliques et de toit ; vous choisissez celui qui suit la forme de votre fenêtre."
-                        },
-                        {
-                            "question": "Dois-je choisir sans voir le tissu ?",
-                            "answer": "Non. Vous pouvez ajouter un échantillon de tissu à votre panier et juger la couleur et la texture chez vous avant de commander."
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Un acheteur raconte qu'un appel vidéo a confirmé ses mesures. La réponse est arrivée avant le soir. Ce détail donne une idée juste du processus. La fabrication sur mesure récompense une décision prise sans hâte. Le parcours compte quatre étapes, toujours identiques. Pour approfondir lumière et tissus, ouvrez le guide des <a href=\"/fr/types-de-stores-plisses/\">types de stores plissés</a>. Si votre vitre n'est pas rectangulaire, consultez d'abord les <a href=\"/fr/plisses-systemes/\">systèmes de stores plissés</a>. Les tailles courantes sont chiffrées sur la page <a href=\"/fr/prix-stores-plisses/\">prix des stores plissés</a>. Les nouveautés de chaque catégorie apparaissent <em>côte à côte</em> sur la <a href=\"/fr/\">page d'accueil</a>. Voici le chemin du premier clic au colis devant votre porte.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Choisissez un modèle dans sa section ci-dessus, puis ouvrez la catégorie via « Voir les modèles ».</li><li>Demandez des échantillons ; jusqu'à cinq par commande sont gratuits.</li><li>Saisissez largeur et hauteur sur la fiche produit ; le prix s'affiche aussitôt.</li><li>Choisissez la pose et la couleur du profilé, puis payez. La date de livraison estimée s'affiche à l'écran.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Quelle est la vraie différence entre les modèles de stores plissés ?",
+                    "answer": "La différence tient à la structure. Voilage, uni et occultant n'ont qu'une épaisseur. Le jour et nuit porte deux tissus, le nid d'abeille est formé d'alvéoles d'air et le duo associe ce corps alvéolé à un voilage. Cette construction règle la lumière qui entre et la protection de la vitre contre le froid."
+                },
+                {
+                    "question": "Quel modèle de store plissé pour quelle pièce ?",
+                    "answer": "L'occultant domine dans les chambres et chambres d'enfant. Un salon lumineux accueille le voilage ou l'uni, un rez-de-chaussée sur rue le jour et nuit, une façade froide le nid d'abeille ou le duo. Le tableau des pièces de cette page propose deux candidats pour chaque espace."
+                },
+                {
+                    "question": "Quel modèle plonge une pièce dans le noir complet ?",
+                    "answer": "Pour l'obscurité totale, choisissez l'occultant ; son tissu porte un enduit opaque ou un tissage multicouche. Dans une pièce claire le jour et sombre la nuit, les versions jour et nuit avec tissu occultant remplissent le même rôle."
+                },
+                {
+                    "question": "Qu'est-ce qui distingue le jour et nuit du duo ?",
+                    "answer": "Le store jour et nuit possède deux tissus distincts : l'un filtre, l'autre ferme, chacun bouge seul. Le duo réunit la structure alvéolée et un voilage dans un seul store. Le but est de garder la lumière du jour tout en créant une lame d'air devant la vitre."
+                },
+                {
+                    "question": "Comment est calculé le prix d'une fenêtre de moins de 1 m² ?",
+                    "answer": "Largeur et hauteur sont arrondies par paliers de 10 cm. Si le résultat reste sous 1 m², le montant du modèle pour 1 m² s'applique ; au-delà, le prix augmente proportionnellement. Le montant exact s'affiche sur la fiche produit dès la saisie des cotes."
+                },
+                {
+                    "question": "Je suis locataire ; quelle pose évite de percer ?",
+                    "answer": "Pour une installation sans perçage, choisissez la pose adhésive. La pose à crochets est réservée aux profilés de balcon vitré. Sur une fenêtre, on utilise une pose vissée, adhésive, sur équerres ou avec adaptateur."
+                },
+                {
+                    "question": "Puis-je voir le tissu avant de commander ?",
+                    "answer": "Oui. Jusqu'à cinq échantillons par commande sont envoyés gratuitement, sans frais de port. Une fois la couleur vue à la lumière du jour, vous commandez le store sur mesure séparément."
+                },
+                {
+                    "question": "Un store plissé sur mesure peut-il être retourné ?",
+                    "answer": "Les biens confectionnés selon les mesures de l'acheteur sont exclus du droit de rétractation prévu pour la vente à distance. Vos droits légaux restent entiers en cas de défaut de fabrication ou de transport."
+                },
+                {
+                    "question": "Quelle est la taille maximale d'un store plissé ?",
+                    "answer": "La plus grande taille de chaque modèle figure dans le tableau comparatif de cette page ; la valeur provient des limites des produits eux-mêmes. Pour une vitre plus large, plusieurs stores peuvent être posés côte à côte."
                 }
             ]
         },
         "nl": {
             "title": "Plisségordijn modellen",
             "slug": "plissegordijn-modellen",
-            "summary": "Een plisségordijnmodel combineert stoftype, systeem en montagewijze. Alles wordt op maat gemaakt; deze pagina helpt u kiezen.",
-            "meta_title": "Plisségordijn modellen: stof, systeem en montage kiezen",
-            "meta_description": "Vergelijk plisségordijn modellen op stoftype, systeem en montagewijze, kies het model dat bij uw raam past en bestel het op maat.",
+            "summary": "Elk plisségordijn model heeft hier een eigen deel: vierkantemeterprijs, producten, grootste maat en een echte klantreview, live uit de catalogus. De stof van elk model bekijkt u eerst met een gratis staal.",
+            "meta_title": "Plisségordijn modellen: vergelijking en keuzehulp",
+            "meta_description": "Plisségordijn modellen: vergelijk effen, verduisterend, dag en nacht, honingraat, duo en vitrage op m²-prijs, maat en klantscore. Stofstalen zijn gratis.",
             "blocks": [
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wat is een plisségordijnmodel?"
+                    "text": "De taak van het raam bepaalt het model"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Een plisségordijnmodel is de combinatie van stoftype, kleur, raamsysteem en montagewijze. Dezelfde stof in een ander systeem of met een andere bevestiging levert een ander product op.</p>"
+                    "text": "<p>Wat moet het gordijn de hele dag voor de kamer doen? Stel die vraag voordat u de kleurenkaart openslaat. Een woonkamer wil de ochtendzon alleen verzachten. Een slaapkamer vraagt 's nachts om volledige duisternis. Drie criteria maken de keuze kleiner. Hoeveel daglicht moet er binnenkomen? Kijken voorbijgangers naar binnen? Hoeveel kou straalt het glas in de winter af? Wie ze op volgorde beantwoordt, houdt meestal twee kandidaten over. Smaak komt daarna: dessin, profiel, structuur. De tabel koppelt elke ruimte aan de twee beste kandidaten. Een tik op een modelnaam opent het bijbehorende deel met de <strong>vierkantemeterprijs</strong>.</p>"
                 },
                 {
-                    "type": "paragraph",
-                    "text": "<p>Elk model wordt op maat gemaakt; standaardmaten verkopen wij niet. U voert de maten van uw raam in tijdens het bestellen en het gordijn wordt daarop gemaakt. De modelkaarten op deze pagina worden automatisch uit onze productgegevens getoond en blijven dus gelijk met de catalogus.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Waar let u op bij het kiezen van een model?"
-                },
-                {
-                    "type": "list",
-                    "ordered": false,
-                    "items": [
-                        "Lichtbehoefte: hoe licht of donker de kamer moet zijn",
-                        "Isolatie: vooral in kamers aan de koude of zonnige kant van het gebouw",
-                        "Privacy: bij ramen aan de straatkant of tegenover andere woningen",
-                        "Raamvorm: rechthoekig, schuin, driehoekig, rond of dakraam",
-                        "Montageondergrond: kunststof, aluminium, hout, glas of muur",
-                        "Bediening: handmatig of gemotoriseerd"
+                    "type": "table",
+                    "caption": "De eerste twee kandidaten per ruimte",
+                    "columns": [
+                        "Ruimte",
+                        "Belangrijkste Wens",
+                        "Eerste Keus",
+                        "Tweede Keus"
+                    ],
+                    "rows": [
+                        [
+                            "Slaapkamer",
+                            "De ochtendzon buitensluiten",
+                            "Verduisterend",
+                            "Dag en Nacht"
+                        ],
+                        [
+                            "Woonkamer",
+                            "Licht blijven en de felle middagzon breken",
+                            "Vitrage",
+                            "Effen"
+                        ],
+                        [
+                            "Begane grond aan de straat",
+                            "Overdag privacy, 's avonds helemaal dicht",
+                            "Dag en Nacht",
+                            "Effen"
+                        ],
+                        [
+                            "Noordgevel",
+                            "Een extra luchtlaag bij het glas",
+                            "Honingraat",
+                            "Duo"
+                        ],
+                        [
+                            "Werkkamer",
+                            "Minder schittering op het scherm",
+                            "Duo",
+                            "Effen"
+                        ],
+                        [
+                            "Babykamer",
+                            "Gedempt licht voor het middagslaapje",
+                            "Verduisterend",
+                            "Dag en Nacht"
+                        ]
                     ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Modellen per stoftype"
+                    "text": "De zes modellen verschillen in opbouw"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Standaard plisségordijnen</strong> filteren het licht en houden de kamer helder; ze passen in woonkamer, keuken en werkkamer. <strong>Verduisterende plisségordijnen</strong> houden het meeste licht tegen en zijn geschikt voor slaap- en kinderkamers.</p>"
+                    "text": "<p>De helft van de modellen werkt met één laag stof. Vitrage filtert het daglicht; buiten blijft alles vaag zichtbaar. Effen heeft een glad oppervlak in één tint; de lichtinval wordt zachter maar verdwijnt nooit. Verduisterend maakt het donker met een lichtdichte coating of een meerlaags weefsel. De andere drie halen hun kracht uit hun constructie. Bij dag en nacht delen twee aparte stoffen één systeem en bewegen ze <em>onafhankelijk</em>. De luchtkamers in honingraatstof vormen een buffer tussen glas en interieur. Duo verbindt dat cellenlichaam met vitrage. De opbouw <u>bepaalt het antwoord</u> op de zon; kleur verandert alleen de toon.</p>"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p><strong>Dag-en-nacht plisségordijnen</strong> combineren een lichtdoorlatend en een verduisterend deel in één product. <strong>Honingraat plisségordijnen</strong> houden lucht vast in celvormige kamers en verbeteren de isolatie van het raam. <strong>Duette plisségordijnen</strong> bieden twee afzonderlijke stoflagen in één systeem.</p>"
+                    "text": "<ul><li><a href=\"/nl/plissegordijn-modellen/#vitrage-plissegordijnen\">Vitrage</a>: overdag een zachte gloed; 's avonds maakt lamplicht het interieur zichtbaar.</li><li><a href=\"/nl/plissegordijn-modellen/#effen-plisse-gordijnen\">Effen</a>: een glad, rustig oppervlak in één kleur.</li><li><a href=\"/nl/plissegordijn-modellen/#verduisterende-plisse-gordijnen\">Verduisterend</a>: gecoat of meerlaags weefsel voor echte duisternis.</li><li><a href=\"/nl/plissegordijn-modellen/#dag-en-nacht-plisse-gordijnen\">Dag en Nacht</a>: één stof filtert, één sluit, elk apart te bedienen.</li><li><a href=\"/nl/plissegordijn-modellen/#honingraat-plisse-gordijnen\">Honingraat</a>: zeshoekige cellen met een stilstaande luchtlaag.</li><li><a href=\"/nl/plissegordijn-modellen/#duo-plisse-gordijnen\">Duo</a>: honingraatcellen en vitrage in één gordijn.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Modellen per systeem en raamvorm"
+                    "text": "Hoe wordt de prijs berekend?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Er zijn aparte plisséesystemen voor verticale, horizontale, plafond-, kast-, driehoekige, ronde en schuine ramen. Een gewoon rechthoekig raam heeft genoeg aan het verticale systeem; bij een dakraam of bijzondere vorm kiest u het systeem dat de vorm volgt.</p>"
+                    "text": "<p>Het uitgangspunt is de oppervlakte. Breedte en hoogte worden per 10 cm omhoog afgerond. Zo telt 87 cm als 90. Blijft de oppervlakte onder één vierkante meter, dan geldt een <strong>vast bedrag</strong>. Een klein badkamerraam kost daardoor het volle tarief voor één vierkante meter. Bij een groter vlak stijgt het totaal naar verhouding. Het bedrag in de vergelijkingstabel hoort bij de <em>standaarduitvoering</em>. Opties als montagewijze, profielkleur en aantal komen later in de berekening. Dag-en-nachtmodellen tonen een bandbreedte, omdat elk stoffenpaar een eigen prijs heeft. Het exacte bedrag verschijnt zodra u breedte en hoogte invult.</p>"
                 },
                 {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Modellen per montagewijze"
-                },
-                {
-                    "type": "paragraph",
-                    "text": "<p>U kunt kiezen uit montage met schroeven, plakstrips, haken, portrait, beugels en motor. Huurders die niet willen boren kiezen meestal plak- of hakenmontage, wie een blijvende oplossing zoekt schroeven en wie een afstandsbediening wil een gemotoriseerd systeem.</p>"
-                },
-                {
-                    "type": "heading",
-                    "level": 2,
-                    "text": "Zo bestelt u een model"
-                },
-                {
-                    "type": "list",
-                    "ordered": true,
-                    "items": [
-                        "Open via de modelkaart de productpagina en bekijk de stoffen en kleuren.",
-                        "Voer de breedte en hoogte van uw raam in; de prijs wordt op basis van de maat berekend.",
-                        "Kies de montagewijze of geef die aan.",
-                        "Wilt u de stof eerst zien, voeg dan een staal toe aan uw winkelmand.",
-                        "Rond uw bestelling af; het gordijn wordt op uw maten gemaakt."
+                    "type": "table",
+                    "caption": "Voorbeelden van maatafronding",
+                    "columns": [
+                        "Raammaat",
+                        "Afgeronde Maat",
+                        "Berekende Oppervlakte"
+                    ],
+                    "rows": [
+                        [
+                            "55 × 80 cm",
+                            "60 × 80 cm",
+                            "0,48 m², berekend als 1 m²"
+                        ],
+                        [
+                            "87 × 120 cm",
+                            "90 × 120 cm",
+                            "1,08 m²"
+                        ],
+                        [
+                            "124 × 165 cm",
+                            "130 × 170 cm",
+                            "2,21 m²"
+                        ]
                     ]
                 },
                 {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelgemaakte fouten bij de keuze"
+                },
+                {
                     "type": "paragraph",
-                    "text": "<p>In onze servicegebieden kunt u een gratis opnameafspraak maken; buiten die gebieden wordt de bestelling verzonden. Twijfelt u over de maat, lees dan eerst de meetinstructie.</p>"
+                    "text": "<p>De meeste fouten ontstaan vóór de levering, al bij het bestellen. De bekendste is vitrage in een slaapkamer die donker moet zijn. Het verzacht de helderheid, maar maakt het nooit donker. Een volgende fout gaat over de bevestiging. <strong>Haakmontage is er alleen bij glazen balkons</strong>. Op een kozijn wordt geschroefd, geplakt, met beugels of met een adapter gemonteerd. Ten derde kiest men de tint op een scherm. Telefoonhelderheid, avondlampen en monitorinstellingen laten hetzelfde beige totaal anders ogen. Een staal in de hand is de goedkoopste zekerheid vóór de aankoop. Tot slot worden de dubbellaagse modellen vaak verward. De lijst hieronder zet het verschil op één regel, samen met de andere punten.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ul><li><strong>Voor een donkere slaapkamer</strong> kiest u verduisterend of dag en nacht.</li><li>In een huurwoning zonder boren gebruikt u de <em>plakmontage</em>.</li><li>Bepaal de kleur met een <u>gratis staal</u>, niet op een display.</li><li>Dag en nacht heeft twee aparte stoffen; duo combineert honingraat en vitrage.</li></ul>"
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Vier stappen van keuze tot levering"
                 },
                 {
-                    "type": "faq",
-                    "items": [
-                        {
-                            "question": "Zijn plisségordijn modellen standaard of op maat?",
-                            "answer": "Alle modellen worden op de maat van uw raam gemaakt. Standaardmaten worden niet verkocht; u voert de maat in tijdens het bestellen."
-                        },
-                        {
-                            "question": "Kan ik de kleur van een model aanpassen?",
-                            "answer": "Ja. U kiest op de productpagina van elk model uit de aangeboden stoffen en kleuren."
-                        },
-                        {
-                            "question": "Waarom verschillen de prijzen per model?",
-                            "answer": "Stoftype, maat, montagewijze en de keuze voor een motor hebben de meeste invloed. De exacte prijs ziet u op de productpagina zodra u uw maat invoert."
-                        },
-                        {
-                            "question": "Is er een model voor een schuin of bijzonder raam?",
-                            "answer": "Ja. Voor driehoekige, ronde, ovale, schuine en dakramen bestaan speciale plisséesystemen, zodat u het systeem kiest dat de vorm van uw raam volgt."
-                        },
-                        {
-                            "question": "Moet ik kiezen zonder de stof te zien?",
-                            "answer": "Nee. U kunt een stofstaal aan uw winkelmand toevoegen en kleur en structuur thuis beoordelen voordat u bestelt."
-                        }
-                    ]
+                    "type": "paragraph",
+                    "text": "<p>Een koper schreef dat een videogesprek zijn maten bevestigde. Het antwoord kwam nog dezelfde dag. Dat detail geeft een goed beeld van het proces. Maatwerk beloont een beslissing zonder haast. Er zijn vier stappen, altijd in dezelfde volgorde. Wie licht en stof grondig wil begrijpen, leest de gids <a href=\"/nl/soorten-plissegordijnen/\">soorten plisségordijnen</a>. Is uw raam niet rechthoekig, bekijk dan eerst de <a href=\"/nl/plisse-systemen/\">plissé-systemen</a>. Prijzen voor gangbare maten staan samen op de pagina <a href=\"/nl/plissegordijn-prijzen/\">plisségordijn prijzen</a>. De nieuwste producten van elke categorie staan <em>naast elkaar</em> op de <a href=\"/nl/\">homepage</a>. Zo loopt de weg van de eerste klik tot het pakket aan uw deur.</p>"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<ol><li>Kies hierboven een model en open de categorie via „Bekijk de modellen”.</li><li>Vraag stalen aan; tot vijf per bestelling zijn gratis.</li><li>Vul op de productpagina breedte en hoogte in; de prijs verschijnt meteen.</li><li>Kies montage en profielkleur en reken af. De verwachte leverdatum staat direct op het scherm.</li></ol>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Wat is het echte verschil tussen de plisségordijn modellen?",
+                    "answer": "Het verschil zit in de opbouw. Vitrage, effen en verduisterend hebben één laag stof. Dag en nacht heeft twee stoffen, honingraat bestaat uit luchtkamers en duo combineert dat cellenlichaam met vitrage. Die opbouw bepaalt hoeveel daglicht binnenkomt en hoe goed het glas tegen kou wordt gebufferd."
+                },
+                {
+                    "question": "Welk plisségordijn model past bij welke kamer?",
+                    "answer": "In slaap- en babykamers staat verduisterend voorop. Een lichte woonkamer past bij vitrage of effen, een benedenverdieping aan de straat bij dag en nacht, een koude gevel bij honingraat of duo. De kamertabel op deze pagina geeft per ruimte twee kandidaten."
+                },
+                {
+                    "question": "Welk model maakt een kamer helemaal donker?",
+                    "answer": "Voor volledige duisternis kiest u verduisterend; de stof heeft een lichtdichte coating of een meerlaags weefsel. Moet een kamer overdag licht en 's nachts donker zijn, dan doen dag-en-nachtuitvoeringen met verduisterende stof hetzelfde."
+                },
+                {
+                    "question": "Wat is het verschil tussen dag en nacht en duo?",
+                    "answer": "Een dag-en-nachtgordijn heeft twee aparte stoffen: de ene filtert, de andere sluit, en elk beweegt los. Bij duo komen de honingraatstructuur en vitrage samen in één gordijn. Het doel is daglicht te houden en tegelijk een luchtlaag bij het glas te vormen."
+                },
+                {
+                    "question": "Hoe wordt de prijs van een raam kleiner dan 1 m² berekend?",
+                    "answer": "Breedte en hoogte worden per 10 cm omhoog afgerond. Blijft de uitkomst onder 1 m², dan geldt het 1 m²-bedrag van het model; bij een groter oppervlak stijgt de prijs naar verhouding. Het exacte bedrag verschijnt op de productpagina zodra u de maat invult."
+                },
+                {
+                    "question": "Ik huur mijn woning; welke montage werkt zonder boren?",
+                    "answer": "Zonder boren monteert u met plakmontage. Haakmontage is alleen bedoeld voor profielen van glazen balkons. Op ramen wordt geschroefd, geplakt, met beugels of met een adapter gemonteerd."
+                },
+                {
+                    "question": "Kan ik de stof zien voordat ik bestel?",
+                    "answer": "Ja. Tot vijf stofstalen per bestelling worden gratis en zonder verzendkosten verstuurd. Hebt u de kleur bij daglicht gezien, dan bestelt u het plisségordijn op maat apart."
+                },
+                {
+                    "question": "Kan een plisségordijn op maat worden teruggestuurd?",
+                    "answer": "Producten die volgens de persoonlijke maten van de koper worden gemaakt, vallen bij verkoop op afstand buiten het herroepingsrecht. Bij een gebrek door productie of transport blijven uw wettelijke rechten gelden."
+                },
+                {
+                    "question": "Wat is de grootste maat waarin een plisségordijn wordt gemaakt?",
+                    "answer": "De grootste maat van elk model staat in de vergelijkingstabel op deze pagina; de waarde komt uit de grenzen van de producten zelf. Voor breder glas kunnen meerdere gordijnen naast elkaar hangen."
                 }
             ]
         }

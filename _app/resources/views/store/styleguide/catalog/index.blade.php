@@ -14,9 +14,9 @@
         <ul class="sg-index-list" role="list">
             @foreach ($entries as $entry)
                 <li class="flex min-w-0 flex-wrap items-center gap-x-action" data-sg-search="{{ $entry->name }}" x-show="$el.dataset.sgSearch.includes(term.trim().toLowerCase())">
-                    <x-store.link :href="'#sg-c-'.$entry->name" :mark="false" class="tap inline-flex min-w-0 items-center tabular-nums text-xs break-all underline" x-data x-on:click="$dispatch('sg-open', 'guidelines')" aria-label="{{ $entry->tag() }}: {{ __('ds2_catalog.open_entry') }}">{{ $entry->name }}</x-store.link>
+                    <x-store.link :href="'#sg-c-'.$entry->name" :mark="false" class="tap inline-flex min-w-0 items-center tabular-nums text-xs break-all" x-data x-on:click="$dispatch('sg-open', 'guidelines')" aria-label="{{ $entry->tag() }}: {{ __('ds2_catalog.open_entry') }}">{{ $entry->name }}</x-store.link>
                     @if ($entry->noLongSpecimen === null && $entry->noSpecimen === null)
-                        <x-store.link :href="'#sg-l-'.$entry->name" :mark="false" class="tap inline-flex items-center text-xs text-text-muted underline" x-data x-on:click="$dispatch('sg-open', 'long')" aria-label="{{ $entry->tag() }}: {{ __('ds2_catalog.open_long') }}">{{ __('ds2_catalog.tab_long') }}</x-store.link>
+                        <x-store.link :href="'#sg-l-'.$entry->name" :mark="false" class="tap inline-flex items-center text-xs text-text-muted" x-data x-on:click="$dispatch('sg-open', 'long')" aria-label="{{ $entry->tag() }}: {{ __('ds2_catalog.open_long') }}">{{ __('ds2_catalog.tab_long') }}</x-store.link>
                     @endif
                 </li>
             @endforeach

@@ -38,7 +38,9 @@ return [
         'types' => ['image/jpeg' => 'JPG', 'image/png' => 'PNG', 'image/webp' => 'WebP', 'image/gif' => 'GIF', 'image/svg+xml' => 'SVG', 'application/pdf' => 'PDF'],
     ],
     'errors' => [
-        'type_refused' => 'Dosyanın gerçek türü izin verilen görsel türlerinden biri değil.',
+        'type_refused' => 'Dosyanın gerçek türü izin verilen görsel ya da video türlerinden biri değil.',
+        'video_too_large' => 'Video izin verilen boyutu aşıyor.',
+        'video_unreadable' => 'Video dosyası okunamadı; bozuk olabilir.',
         'pixels_refused' => 'Görselin piksel boyutu sınırı aşıyor; daha küçük bir kopyasını yükleyin.',
         'meaningless_name' => 'Dosya adı görseli anlatmıyor (ör. IMG_2034). "Dosya adı" alanına anlamlı bir ad yazıp yeniden yükleyin.',
     ],

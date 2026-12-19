@@ -97,7 +97,7 @@ final class CustomerRegister extends Register
     {
         $link = app(LegalPages::class)->link('kvkk_notice', app()->getLocale());
 
-        return $link === null ? [] : [Text::make(new HtmlString(e((string) __('checkout_legal.privacy_notice')).' <a href="'.e($link['url']).'" target="_blank" rel="noopener" class="underline">'.e($link['label']).'</a>'))];
+        return $link === null ? [] : [Text::make(new HtmlString(e((string) __('checkout_legal.privacy_notice')).' <a href="'.e($link['url']).'" target="_blank" rel="noopener">'.e($link['label']).'</a>'))];
     }
 
     /**

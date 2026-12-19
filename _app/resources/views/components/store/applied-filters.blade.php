@@ -27,7 +27,7 @@
                 </li>
             @endforeach
             @if ($clearUrl !== null)
-                <li><x-store.link :href="$clearUrl" class="tap type-label inline-flex items-center px-2 underline" data-applied-clear>{{ __('shopping.applied.clear_all') }}</x-store.link></li>
+                <li><x-store.link :href="$clearUrl" class="tap type-label inline-flex items-center px-2" data-applied-clear>{{ __('shopping.applied.clear_all') }}</x-store.link></li>
             @elseif ($clearAction !== null)
                 <li><x-store.button variant="link" wire:click="{{ $clearAction }}" class="px-2" data-applied-clear>{{ __('shopping.applied.clear_all') }}</x-store.button></li>
             @endif

@@ -79,7 +79,7 @@
                                     <bdi dir="ltr" class="type-data wrap-anywhere">{{ $shipment['number'] }}</bdi>
                                 @endif
                                 @if ($shipment['url'])
-                                    <x-store.link :href="$shipment['url']" :standalone="true" class="underline">{{ __('store.order_page.track') }}</x-store.link>
+                                    <x-store.link :href="$shipment['url']" :standalone="true">{{ __('store.order_page.track') }}</x-store.link>
                                 @endif
                                 @if ($shipment['updated'])
                                     <span class="type-caption">{{ __('order_page.last_movement', ['date' => $shipment['updated']]) }}</span>

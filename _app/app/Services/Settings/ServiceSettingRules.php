@@ -12,8 +12,6 @@ use App\Settings\ServiceSettings;
  */
 final readonly class ServiceSettingRules
 {
-    private const array PRODUCTS = ['installation_enabled' => 'installation_product_id', 'measurement_enabled' => 'measurement_product_id'];
-
     public function __construct(private ServiceSettings $settings) {}
 
     /**
@@ -24,12 +22,6 @@ final readonly class ServiceSettingRules
     {
         $value = fn (string $name): mixed => array_key_exists($name, $submitted) ? $submitted[$name] : $this->settings->{$name};
         $touched = static fn (string ...$names): bool => array_intersect($names, $changed) !== [];
-
-        foreach (self::PRODUCTS as $switch => $product) {
-            if ($touched($switch, $product) && $value($switch) && blank($value($product))) {
-                return (string) __('settings_rules.service_without_product', ['service' => __('settings_fields.services.'.$switch), 'product' => __('settings_fields.services.'.$product)]);
-            }
-        }
 
         if ($touched('installation_product_id', 'measurement_product_id') && filled($value('installation_product_id')) && (string) $value('installation_product_id') === (string) $value('measurement_product_id')) {
             return (string) __('settings_rules.service_same_product');

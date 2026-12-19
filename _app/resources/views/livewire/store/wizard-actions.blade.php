@@ -48,5 +48,5 @@
     <x-store.sample-dispatch class="basis-full" />
 @endif
 @if ($this->unavailable || $this->inStock === false)
-    <x-store.link href="#similar-heading" standalone class="type-body w-fit underline" x-show="hasSimilar" x-cloak data-similar-alternatives>{{ __('storefront_states.similar_alternatives') }}</x-store.link>
+    <x-store.link href="#similar-heading" standalone class="type-body w-fit" x-show="hasSimilar" x-cloak data-similar-alternatives>{{ __('storefront_states.similar_alternatives') }}</x-store.link>
 @endif

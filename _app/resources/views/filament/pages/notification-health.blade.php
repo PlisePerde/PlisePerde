@@ -67,7 +67,7 @@
         <h3 class="font-medium">{{ __('notification_templates.health.suppressed') }}</h3>
         <p>{{ __('notification_templates.health.suppressed_count', ['count' => $health['suppressed']]) }}
             @if (\App\Filament\Resources\SuppressedAddresses\SuppressedAddressResource::canViewAny())
-                · <a class="underline" href="{{ \App\Filament\Resources\SuppressedAddresses\SuppressedAddressResource::getUrl('index') }}">{{ __('notification_templates.health.suppressed_link') }}</a>
+                · <a href="{{ \App\Filament\Resources\SuppressedAddresses\SuppressedAddressResource::getUrl('index') }}">{{ __('notification_templates.health.suppressed_link') }}</a>
             @endif
         </p>
     </section>

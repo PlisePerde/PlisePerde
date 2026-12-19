@@ -25,7 +25,7 @@ return [
         'consent_whatsapp' => 'Kampanya ve duyuruları WhatsApp ile almak istiyorum',
     ],
     'register' => [
-        'privacy_notice' => 'Kişisel verilerinizin nasıl işlendiğini <a href=":url" target="_blank" rel="noopener" class="underline">:name</a> metninde okuyabilirsiniz.',
+        'privacy_notice' => 'Kişisel verilerinizin nasıl işlendiğini <a href=":url" target="_blank" rel="noopener">:name</a> metninde okuyabilirsiniz.',
     ],
     'security' => [
         'other_devices' => 'Diğer Cihazlardan Çıkış Yap',

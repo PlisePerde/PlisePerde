@@ -165,7 +165,7 @@
             </x-store.empty-state>
         @else
             @if ($firstPage > 1)
-                <x-store.link :href="$pageUrl($firstPage - 1)" class="tap type-label inline-flex min-h-11 items-center underline">{{ __('listing.previous') }}</x-store.link>
+                <x-store.link :href="$pageUrl($firstPage - 1)" class="tap type-label inline-flex min-h-11 items-center">{{ __('listing.previous') }}</x-store.link>
             @endif
 
             <div x-bind:data-columns="columns" data-columns-default="{{ $columns }}" data-listing-grid>

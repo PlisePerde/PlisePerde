@@ -85,6 +85,10 @@
 @foreach ($prices['groups'] as $group)
 ### [{!! $group['name'] !!}]({!! $group['url'] !!})
 
+@if ($group['guide'] !== null)
+[{!! $group['guide']['title'] !!}]({!! $group['guide']['url'] !!})
+
+@endif
 @forelse ($group['products'] as $product)
 - [{!! $product['name'] !!}]({!! $product['url'] !!})@if ($product['price'] !== null) — {!! $product['price'] !!}@endif
 
@@ -192,16 +196,37 @@
 
 @endif
 @endif
-@elseif ($section === 'article')
+@elseif ($section === 'about')
+@if ($about !== null)
+## {!! $about['title'] !!}
+
+@if ($about['subtitle'] !== null)
+### {!! $about['subtitle'] !!}
+
+@endif
+@foreach ($about['paragraphs'] as $paragraph)
+{!! $paragraph !!}
+
+@endforeach
+@foreach ($about['facts'] as $fact)
+- {!! $fact['label'] !!}: {!! $fact['value'] !!}
+@endforeach
+@if ($about['link'] !== null)
+
+[{!! $about['link']['label'] !!}]({!! $about['link']['url'] !!})
+@endif
+
+@endif
+@endif
+@endforeach
+@include('mirror.partials.faq')
+
 @if ($article !== null)
 ## {!! $article['title'] !!}
 
 {!! $article['body'] !!}
 
 @endif
-@endif
-@endforeach
-@include('mirror.partials.faq')
 
 @if ($guides !== [])
 ## {!! __('mirror_content.guides') !!}

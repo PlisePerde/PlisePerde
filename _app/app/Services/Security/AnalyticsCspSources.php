@@ -8,7 +8,7 @@ use App\Settings\IntegrationSettings;
 
 /**
  * The extra hosts the storefront policy must allow for the measurement tags that are switched on (G-001): Google when a tag
- * manager or measurement id is set, Meta when a pixel id is set. Nothing is added while no tag is configured, so the policy
+ * manager or measurement id is set, Google AdSense when a publisher id is set, Meta when a pixel id is set. Nothing is added while no tag is configured, so the policy
  * stays as strict as the site really needs. The host lists live in config/security.php.
  */
 final readonly class AnalyticsCspSources
@@ -45,6 +45,10 @@ final readonly class AnalyticsCspSources
 
         if ($this->filled($integrations->ahrefs_analytics_key)) {
             $enabled[] = 'ahrefs';
+        }
+
+        if ($this->filled($integrations->adsense_publisher_id)) {
+            $enabled[] = 'adsense';
         }
 
         if ($this->filled($integrations->meta_pixel_id)) {

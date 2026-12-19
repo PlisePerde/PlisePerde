@@ -65,7 +65,7 @@
             </x-store.tabs>
             @break
         @case('link')
-            <x-store.link href="#main" class="tap matrix-link matrix-focus inline-flex items-center text-primary-700 underline-offset-2">Read the guide</x-store.link>
+            <x-store.link href="#main" class="tap matrix-link matrix-focus inline-flex items-center text-primary-700">Read the guide</x-store.link>
             @break
         @case('accordion')
             <x-store.accordion :id="$id" :level="5" :items="$sgCellItems" />

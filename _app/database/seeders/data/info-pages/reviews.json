@@ -3,222 +3,1002 @@
     "key": "reviews",
     "locales": {
         "tr": {
-            "title": "Müşteri Yorumları",
+            "title": "Plise Perde Kullanıcı Yorumları",
             "slug": "plise-perde-kullanici-yorumlari",
-            "summary": "Plise perde siparişi vermiş müşterilerin doğrulanmış yorumları. Yorumlar moderasyondan geçer, teşvik karşılığı yorum alınmaz.",
-            "meta_title": "Müşteri Yorumları: Doğrulanmış Alıcı Değerlendirmeleri",
-            "meta_description": "Plise perde siparişi vermiş müşterilerin doğrulanmış yorumlarını okuyun; yorumların nasıl toplandığını ve denetlendiğini öğrenin.",
+            "summary": "Plise perde kullanıcı yorumları tek defterde. Siparişe bağlı ürün yorumları ile kaynağı yazılı mağaza yorumları tarih sırasıyla dizilir. Yayın esasları ve sık şikâyetlerin teknik nedenleri de burada.",
+            "meta_title": "Plise Perde Kullanıcı Yorumları: {review_count} Müşteri Yorumu",
+            "meta_description": "Plise Perde kullanıcı yorumları: siparişle doğrulanmış {product_review_count} ürün yorumu, kaynağı yazılı {store_review_count} müşteri yorumu. Tümü tarih sırasıyla tek sayfada.",
             "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ölçüye göre kesilen bir perde, beğenilmeyince kargoya verilen bir tişört gibi değildir. Kişiye özel üretilen mal, mesafeli satışta cayma hakkının dışında kalır. Karar bu yüzden tek seferde verilir. Alıcı aradaki boşluğu başkasının deneyimiyle doldurur. Bu defter iki kaynağı yan yana koyar. Bir yanda <strong>teslim edilmiş siparişe bağlı</strong> {product_review_count} ürün yorumu durur. Öbür yanda {store_review_count} mağaza yorumu yer alır. Her kart nereden geldiğini kendisi söyler. Sıralama tektir, takvime göre ilerler; yüksek not öne çekilmez, düşük not da gizlenmez. Aşağıdaki rehber, bir kartın hangi satırına bakılacağını ve tekrar eden şikâyetlerin teknik nedenini açıklar.</p>"
+                },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Yorumlar Nasıl Doğrulanır?"
+                    "text": "Plise Perde Kullanıcı Yorumları Neyi Anlatır?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Bu sayfada yalnızca sipariş vermiş müşterilerin yorumları yer alır. Her yorum yayımlanmadan önce moderasyondan geçer. Yorum karşılığında indirim, hediye ya da başka bir çıkar sağlanmaz; olumlu ve olumsuz değerlendirmeler aynı ölçüyle ele alınır.</p>"
+                    "text": "<p>Beş yıldızın yanındaki cümle neden puandan daha değerlidir? Puan memnuniyeti ölçer, metin ise koşulu anlatır. Güneye bakan bir salon camıyla kuzeydeki banyo penceresi özdeş dokudan farklı sonuç alır. Yararlı bir yazı önce mekânı tarif eder. Ardından montaj biçimini, örtünün türünü ve kullanım süresini verir. Satın alırken yapılan seçim kartın altına kendiliğinden yazılır: <em>montaj tipi, profil rengi</em> ya da kumaş adı. Ölçü ile fiyat ise gösterilmez; <u>kişisel alışveriş ayrıntısı</u> herkese açık sayılmaz. Okur böylece kendi odasına en yakın örneği seçer, uzak düşenleri eler. Bir salon için yazılmış övgü, nemli bir banyoda benzer sonucu vaat etmez.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Oda ve cephe: salon, yatak odası, mutfak; güneş alan ya da gölgede kalan cam.",
+                        "Cam tipi: PVC pencere, cam balkon, çatı penceresi.",
+                        "Montaj: vidalı, braketli, yapıştırma ya da cam balkonda kanca.",
+                        "Kumaş: tül, güneşlik, karartma ya da çift katlı gece-gündüz.",
+                        "Süre: perdenin kaç hafta ya da kaç ay kullanıldığı."
+                    ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Sık Sorulan Sorular"
+                    "text": "Bir Yorumun Güvenilir Olduğu Nasıl Anlaşılır?"
                 },
                 {
-                    "type": "faq",
+                    "type": "paragraph",
+                    "text": "<p>Altı ayrı işaret bir görüşün kaynağını ele verir. En güçlüsü alım bağıdır. Ürün yorumu formu <strong>yalnız teslim edilmiş bir sipariş satırı</strong> için açılır. Her satıra da tek yorum düşer. Kartta yeşil mühür bu bağı gösterir. Google Haritalar'dan aktarılan mağaza yorumları mührü taşımaz; harita iğnesiyle işaretlenir. Zira o platformdaki alım bir kayıtla eşleştirilemez. Fark küçük görünür ama anlamlıdır: <em>doğrulanmış</em> sözcüğü yalnız kanıtı sistemde duran metne aittir. Tarih, model bağlantısı ve seçim satırı da denetlenebilir bilgilerdir. Okur tek tıklamayla anlatılan modele geçer, <a href=\"/plise-perde-modelleri/\">Plise Perde Modelleri</a> sayfasında da diğerleriyle kıyaslar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "İşaret",
+                        "Neyi gösterir",
+                        "Nereden gelir"
+                    ],
+                    "rows": [
+                        [
+                            "Siparişle Doğrulandı",
+                            "Yazanın ürünü teslim aldığını",
+                            "Sipariş satırı kaydı"
+                        ],
+                        [
+                            "Google Haritalar",
+                            "Metnin işletme profilinden aktarıldığını",
+                            "Harita profili; satın alma eşleşmesi yok"
+                        ],
+                        [
+                            "İşletme Sahibi",
+                            "Metni profil sahibinin yazdığını",
+                            "Harita profilindeki sahip kaydı"
+                        ],
+                        [
+                            "Tarih",
+                            "Kaydın gününü",
+                            "Mağaza saatine göre kayıt zamanı"
+                        ],
+                        [
+                            "Yorumlanan Ürün",
+                            "Değerlendirmenin hangi modele ait olduğunu",
+                            "Siparişteki ürün"
+                        ],
+                        [
+                            "Seçim satırı",
+                            "Montaj tipi, profil rengi, kumaş tercihi",
+                            "Sipariş anındaki seçenekler"
+                        ]
+                    ],
+                    "caption": "Yorum kartındaki işaretler ve anlamları"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Kullanıcı Yorumlarında Sık Geçen Sorunlar ve Önlemleri"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Pazar yerlerindeki olumsuz plise perde yorumları tarandığında dört başlık tekrar eder. Mutfakta lekelenen kumaş, zamanla kayan yapıştırma montaj ve ip deliklerinden süzülen ince ışık. Dördüncüsü güneşe bakan camda açılan renktir. Hiçbiri tek başına üretim hatası sayılmaz. Çoğu, seçim ya da uygulama aşamasında önlenebilir. Örneğin yapışkan bant tozlu, yağlı ya da soğuk yüzeyde tam tutmaz. Delikten sızan ışık ise ipli katlanan sistemin yapısından gelir. Renk ile doku kaygısını en ucuz yoldan <a href=\"/ucretsiz-kumas-numuneleri/\">ücretsiz kumaş numuneleri</a> çözer. Parça pencereye tutulur, gün boyu izlenir. Tablo her şikâyetin nedenini ve <u>satın alma öncesi</u> önlemi yan yana koyar.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Şikâyet",
+                        "Olası neden",
+                        "Sipariş öncesi önlem"
+                    ],
+                    "rows": [
+                        [
+                            "Mutfakta leke ve koku",
+                            "Yağ buharının dokuya tutunması",
+                            "Ocağa yakın camı ayrı düşünmek, kumaşı numuneyle denemek"
+                        ],
+                        [
+                            "Yapıştırma montajda kayma",
+                            "Temizlenmemiş ya da soğuk yüzey",
+                            "Yüzeyi alkolle silmek; vidalı ya da braketli montajı değerlendirmek"
+                        ],
+                        [
+                            "İp deliğinden ışık çizgisi",
+                            "Kumaşı taşıyan ipin geçtiği delikler",
+                            "Karartma ihtiyacını numuneyi ışığa tutarak sınamak"
+                        ],
+                        [
+                            "Renk açılması",
+                            "Uzun süre doğrudan güneş",
+                            "Güneye bakan camda açık, nötr tonları seçmek"
+                        ],
+                        [
+                            "Ölçü uyuşmazlığı",
+                            "Cam yerine kasa ya da çerçeve ölçüsü yazılması",
+                            "Ölçü noktalarını izlemek, görüntülü ölçü desteği istemek"
+                        ]
+                    ],
+                    "caption": "Sık görülen şikâyetler, nedenleri ve önlemleri"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Yorumları Okurken İzlenecek Sıra"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Defter kartları tek ölçüyle dizer: kayıt tarihi, en yeniden eskiye. Dayanak, Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği'nin 28/B maddesidir. Madde, tüketici görüşlerinin olumlu ya da olumsuz ayrım gözetilmeden nesnel bir ölçüyle sıralanmasını ister. Takvim bu ölçülerin en tarafsızıdır. Süzgeç yalnız türü daraltır; ürün yorumları ile mağaza yorumları <strong>aynı alanda kalır</strong>. Uzun bir metin yedi satırdan sonra katlanır, kaynak kodunda ise tamamı bulunur. Kırk ya da dört yüz kart arasında doğru örneğe hızla ulaşmanın yolu aşağıdaki sıradır. Her adım bir öncekinin bıraktığı adayları süzer; sonunda masada iki ya da üç model durur.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Kimler yorum yazabilir?",
-                            "answer": "Yalnızca sipariş vermiş müşteriler yorum yazabilir. Yorum, hesabınızdaki siparişle eşleştirilir."
-                        },
-                        {
-                            "question": "Yorumlar yayımlanmadan önce denetlenir mi?",
-                            "answer": "Evet. Her yorum moderasyondan geçer; hakaret, kişisel veri ya da konu dışı içerik barındıran yorumlar yayımlanmaz."
-                        },
-                        {
-                            "question": "Yorum karşılığında bir avantaj verilir mi?",
-                            "answer": "Hayır. Yorum yazmak için indirim, hediye ya da başka bir karşılık sunulmaz."
-                        },
-                        {
-                            "question": "Siparişim hakkında nasıl yorum yazarım?",
-                            "answer": "Hesabınıza giriş yapıp siparişlerinizden ilgili ürünü seçerek yorum yazabilirsiniz."
-                        }
+                        "Önce tür seçilir: ürünün kendisi için ürün yorumları, sipariş ve iletişim için mağaza yorumları.",
+                        "Yorumlanan ürün satırında kendi penceresine yakın model aranır.",
+                        "Seçim satırındaki montaj tipi, evdeki camla karşılaştırılır.",
+                        "Oda, cephe ve kullanım süresi yazan metinler öne alınır.",
+                        "Modelin sayfasına geçilip ölçü sınırları ile kumaş seçenekleri kontrol edilir.",
+                        "Kararsız kalan renk için numune istenir."
                     ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Ürün Yorumu Nasıl Yazılır?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Takıldıktan birkaç hafta sonra kaleme alınan bir yorum, ilk günkünden fazlasını anlatır. Perdenin sabah güneşindeki hâli, ipin gerginliği, katların düzeni o zamana dek belirginleşir. Form iki kapıdan açılır: üye hesabındaki değerlendirmeler bölümü ve sipariş numarasıyla girilen yorum yazma ekranı. Üyeliksiz alışveriş yapan alıcı, telefonuna gelen tek kullanımlık kodla doğrulanır. Puan zorunludur; başlık ile metin isteğe bağlıdır. Fotoğraf eklenebilir, <em>konum bilgisi</em> dosyadan silinir. Görünen ad, soyadın baş harfiyle kısalır; isteyen anonim kalır. İncelemeden geçen yazı yayına girer. Mağazanın yanıtı aynı kartın altında, işletme adıyla görünür.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Plise perde kullanıcı yorumları gerçek mi?",
+                    "answer": "Ürün yorumları teslim edilmiş bir sipariş satırına bağlıdır ve yeşil mühür taşır. Mağaza yorumlarının bir bölümü Google Haritalar profilinden aktarılır. Bu kartlar mühür yerine kaynak adını gösterir."
+                },
+                {
+                    "question": "Düşük puanlı yorumlar yayımlanır mı?",
+                    "answer": "Evet. Düşük puan bir ret gerekçesi değildir. Yorum yalnız kişisel veri, hakaret, konu dışı içerik ya da istenmeyen ileti barındırırsa yayına alınmaz."
+                },
+                {
+                    "question": "Yorumlar hangi sırayla listelenir?",
+                    "answer": "Tek sıra vardır: kayıt tarihi, en yeniden eskiye. Puana göre sıralama düğmesi bulunmaz. Süzgeç yalnız ürün ve mağaza yorumlarını ayırır."
+                },
+                {
+                    "question": "Google Haritalar yorumları neden doğrulanmış sayılmaz?",
+                    "answer": "O platformdaki değerlendirme bir siparişle eşleştirilemez. Bu yüzden kart mühür taşımaz. Harita iğnesi ve kaynak adı, metnin nereden alındığını açıkça belirtir."
+                },
+                {
+                    "question": "Kimler ürün yorumu yazabilir?",
+                    "answer": "Siparişi teslim edilen alıcı yazabilir. Her sipariş satırı için tek yorum hakkı vardır. Üye hesabından ya da sipariş numarası ile telefon koduyla forma girilir."
+                },
+                {
+                    "question": "Yorum karşılığında indirim ya da hediye verilir mi?",
+                    "answer": "Hayır. Değerlendirme için indirim, kupon, hediye ya da çekiliş vaadi sunulmaz. Teşvikli yorum, ortalamayı yanıltacağı için kabul görmez."
+                },
+                {
+                    "question": "Yoruma fotoğraf eklenebilir mi?",
+                    "answer": "Evet, ürün yorumuna fotoğraf eklenebilir. Dosya yeniden kodlanır, içindeki konum bilgisi silinir. Fotoğraflar inceleme sonrasında yorumla birlikte yayına girer."
+                },
+                {
+                    "question": "Yorumda ad nasıl görünür?",
+                    "answer": "Varsayılan biçim ad ve soyadın baş harfidir, örneğin Ayşe K. Yorum sahibi isterse anonim kalmayı seçebilir. Telefon ve e-posta gibi bilgiler metinde gizlenir."
+                },
+                {
+                    "question": "Mağaza yorumlara yanıt verir mi?",
+                    "answer": "Verebilir. Yanıt yorumun hemen altında, işletme adıyla yayımlanır. Yorum sahibine de yanıtı haber veren bir bildirim gider."
+                },
+                {
+                    "question": "Plise perde alırken yorumlarda nelere bakılmalı?",
+                    "answer": "Oda, cephe, cam tipi, montaj biçimi ve kullanım süresi yazan metinler en çok bilgiyi verir. Kendi penceresine benzeyen örnekleri seçmek, genel övgüden daha isabetli sonuç doğurur."
                 }
             ]
         },
         "en": {
-            "title": "Customer Reviews",
+            "title": "Pleated Blind Customer Reviews",
             "slug": "customer-reviews",
-            "summary": "Verified reviews from customers who have placed an order. Every review is moderated and none is paid for with an incentive.",
-            "meta_title": "Customer Reviews: Verified Buyer Feedback",
-            "meta_description": "Read verified reviews from customers who ordered pleated blinds, and find out how reviews are collected and moderated.",
+            "summary": "Pleated blind customer reviews in one ledger. Product reviews tied to an order and shop reviews with their source are listed by date. Publication rules and the technical causes of common complaints follow.",
+            "meta_title": "Pleated Blind Customer Reviews: {review_count} Reviews, Sources Shown",
+            "meta_description": "Pleated blind customer reviews: {product_review_count} order-verified product reviews and {store_review_count} shop reviews with their source. All listed by date on one page.",
             "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>A blind cut to measure cannot be posted back like a disappointing T-shirt. Distance-selling law places goods made to a buyer's specification outside the right of withdrawal. The decision is therefore made once. Shoppers fill that gap with the experience of earlier customers. This ledger sets two sources side by side. On one side stand {product_review_count} product reviews <strong>tied to a delivered order</strong>. Beside them sit {store_review_count} shop reviews. Every card states its own origin. A single sequence applies, by date. High scores are not pushed forward; low ones are not hidden. The guide below shows which part of a card deserves attention. It also explains the technical cause behind recurring complaints.</p>"
+                },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "How Are Reviews Verified?"
+                    "text": "What Do Pleated Blind Customer Reviews Tell You?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Only customers who have placed an order can leave a review here. Every review is moderated before it is published. Nothing is offered in return for a review, such as a discount or a gift, and positive and negative feedback are treated alike.</p>"
+                    "text": "<p>Why does the sentence beside five stars matter more than the stars? A score measures satisfaction; words describe conditions. A south-facing living room and a north-facing bathroom get different results from identical cloth. A useful write-up first describes the room. Then it names the mounting method, the material and how long the blind has hung. Options picked at checkout appear automatically beneath every entry: <em>mounting type, profile color</em> or fabric name. Sizes and prices stay hidden, since <u>personal purchase details</u> are nobody else's business. Readers can pick the example closest to their own window and set aside distant ones. Praise for a bright lounge promises little for a humid shower room.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Room and orientation: living room, bedroom, kitchen; sunny or shaded glass.",
+                        "Glass type: PVC window, glass balcony, roof window.",
+                        "Mounting: screwed, bracket, adhesive, or hooks on a glass balcony.",
+                        "Fabric: sheer, sun-filtering, blackout, or double-layer day and night.",
+                        "Period: how many weeks or months the blind has been in use."
+                    ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Frequently Asked Questions"
+                    "text": "How Can You Tell Whether a Review Is Trustworthy?"
                 },
                 {
-                    "type": "faq",
+                    "type": "paragraph",
+                    "text": "<p>Six separate signals reveal where an opinion originates. The strongest is the purchase link. A product rating form opens <strong>only for a delivered order line</strong>. Each line allows a single entry. A green seal shows this connection. Shop ratings copied from Google Maps carry no seal; a map pin marks them instead. Buying on this platform cannot be matched to any record here. The gap looks small yet matters. The word <em>verified</em> belongs solely to text whose proof sits in the system. Date, model link and options line are checkable facts too. One click leads to the model described, and <a href=\"/en/pleated-blind-models/\">Pleated Blind Models</a> compares it with the rest.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Signal",
+                        "What it shows",
+                        "Source"
+                    ],
+                    "rows": [
+                        [
+                            "Verified by Order",
+                            "The writer received the product",
+                            "Order line record"
+                        ],
+                        [
+                            "Google Maps",
+                            "The text was copied from the business profile",
+                            "Map profile; no purchase match"
+                        ],
+                        [
+                            "Shop owner",
+                            "The profile owner wrote the text",
+                            "Owner entry on the map profile"
+                        ],
+                        [
+                            "Date",
+                            "The day of the record",
+                            "Record time in the shop's time zone"
+                        ],
+                        [
+                            "Reviewed Product",
+                            "Which model the review is about",
+                            "Product in the order"
+                        ],
+                        [
+                            "Choice line",
+                            "Mounting type, profile color, fabric",
+                            "Options at the time of ordering"
+                        ]
+                    ],
+                    "caption": "Signals on a review card and what they mean"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Common Problems in Customer Reviews and How to Avoid Them"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Negative pleated blind reviews on marketplaces circle back to four themes. Stained cloth in kitchens, adhesive mounts that slip over time, thin light leaking at cord holes. The fourth is color fading behind sunny glass. None of these is a manufacturing fault on its own. Most can be prevented while choosing or installing. Adhesive tape, for instance, never grips fully on dusty, greasy or cold surfaces. Light at the holes comes from the structure of a corded folding system. Doubts about shade and texture are settled most cheaply by <a href=\"/en/free-fabric-samples/\">free fabric samples</a>. A swatch held against the pane can be watched all day. The table pairs every complaint with its cause and a <u>pre-purchase</u> remedy.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Complaint",
+                        "Likely cause",
+                        "Before ordering"
+                    ],
+                    "rows": [
+                        [
+                            "Stains and odor in the kitchen",
+                            "Cooking vapor settling on the fabric",
+                            "Plan the window near the stove separately; test the fabric with a sample"
+                        ],
+                        [
+                            "Adhesive mount slipping",
+                            "Uncleaned or cold surface",
+                            "Wipe with alcohol; consider screw or bracket mounting"
+                        ],
+                        [
+                            "Light line at cord holes",
+                            "Holes the supporting cord runs through",
+                            "Test the need for blackout by holding a sample to the light"
+                        ],
+                        [
+                            "Fading",
+                            "Long direct sun",
+                            "Choose light, neutral tones on south-facing glass"
+                        ],
+                        [
+                            "Size mismatch",
+                            "Frame size written instead of glass size",
+                            "Follow the measuring points; ask for video measuring help"
+                        ]
+                    ],
+                    "caption": "Common complaints, causes and prevention"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "In What Order Should Reviews Be Read?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>The ledger arranges cards by one measure: date of record, newest first. The basis is Article 28/B of Turkey's Regulation on Commercial Advertising and Unfair Commercial Practices. It requires consumer reviews to be sorted objectively, favoring neither positive nor negative ones. A calendar is the most neutral criterion available. The filter merely narrows the type; both kinds <strong>remain in one area</strong>. Long entries fold after seven lines, while the page source keeps them whole. Among forty or four hundred cards, the steps below reach a relevant example quickly. Each step sifts what the previous one left. In the end, two or three models are on the table.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Who can write a review?",
-                            "answer": "Only customers who have placed an order. The review is matched to an order in your account."
-                        },
-                        {
-                            "question": "Are reviews checked before they appear?",
-                            "answer": "Yes. Each review is moderated; reviews containing abuse, personal data or off-topic content are not published."
-                        },
-                        {
-                            "question": "Is anything offered in return for a review?",
-                            "answer": "No. No discount, gift or other reward is given for writing a review."
-                        },
-                        {
-                            "question": "How do I review my order?",
-                            "answer": "Sign in to your account, open your orders and choose the product you want to review."
-                        }
+                        "First pick the type: product reviews for the blind itself, shop reviews for ordering and contact.",
+                        "In the reviewed product line, look for a model close to the window at home.",
+                        "Compare the mounting type in the choice line with the glass at home.",
+                        "Give priority to texts naming the room, orientation and period of use.",
+                        "Open the model page and check size limits and fabric options.",
+                        "Request a sample for any color still in doubt."
                     ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "How Is a Product Review Written?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>A write-up composed a few weeks after installation says more than a first-day note. By then the look in morning sun, cord tension and pleat evenness have settled. The form opens through two doors. One runs via the member account; the other asks for the order number. A guest buyer confirms using a one-time code sent by phone. A score is required, while title and text are optional. Photos may be added, and <em>location data</em> is stripped out of each file. The display name shortens to the surname's initial, and anonymity is available. An approved text goes live. The shop's reply then appears beneath the same card, under the business name.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Are the pleated blind customer reviews genuine?",
+                    "answer": "Product reviews are tied to a delivered order line and carry a green seal. Some shop reviews are copied from the Google Maps profile. Those cards show the source name instead of the seal."
+                },
+                {
+                    "question": "Are low-rated reviews published?",
+                    "answer": "Yes. A low score is never a reason for rejection. A review is held back only for personal data, abuse, off-topic content or spam."
+                },
+                {
+                    "question": "In what order are the reviews listed?",
+                    "answer": "There is one order: date of record, newest first. No button sorts by rating. The filter only separates product reviews from shop reviews."
+                },
+                {
+                    "question": "Why are Google Maps reviews not marked as verified?",
+                    "answer": "A review on that platform cannot be matched to an order. The card therefore carries no seal. The map pin and source name show where the text came from."
+                },
+                {
+                    "question": "Who can write a product review?",
+                    "answer": "A buyer whose order was delivered. Each order line allows one review. The form opens from the member account or with an order number plus phone code."
+                },
+                {
+                    "question": "Is a discount or gift offered in return for a review?",
+                    "answer": "No. No discount, coupon, gift or prize draw is promised for a review. Incentivized reviews would distort the average, so none are accepted."
+                },
+                {
+                    "question": "Can photos be added to a review?",
+                    "answer": "Yes, photos can be attached to a product review. Each file is re-encoded and its location data removed. Photos go live with the review once it is checked."
+                },
+                {
+                    "question": "How is the name shown on a review?",
+                    "answer": "By default as first name and surname initial, for example Jane D. The writer may choose to stay anonymous. Phone numbers and email addresses are masked in the text."
+                },
+                {
+                    "question": "Does the shop reply to reviews?",
+                    "answer": "It can. The reply appears directly below the review, under the shop's name. The writer also receives a notification about it."
+                },
+                {
+                    "question": "What should buyers look for in pleated blind reviews?",
+                    "answer": "Texts naming the room, orientation, glass type, mounting method and period of use say the most. Examples similar to one's own window guide better than general praise."
                 }
             ]
         },
         "de": {
-            "title": "Kundenbewertungen",
+            "title": "Plissee-Kundenbewertungen",
             "slug": "kundenbewertungen",
-            "summary": "Verifizierte Bewertungen von Kunden, die bestellt haben. Jede Bewertung wird moderiert, Gegenleistungen gibt es nicht.",
-            "meta_title": "Kundenbewertungen: Verifizierte Käuferstimmen",
-            "meta_description": "Lesen Sie verifizierte Bewertungen von Kunden, die Plissees bestellt haben, und erfahren Sie, wie Bewertungen erfasst und geprüft werden.",
+            "summary": "Plissee-Kundenbewertungen in einem Bewertungsbuch. Bestellgebundene Produktbewertungen und Shopbewertungen mit Quellenangabe stehen nach Datum geordnet. Veröffentlichungsregeln und technische Ursachen häufiger Beschwerden folgen darunter.",
+            "meta_title": "Plissee-Kundenbewertungen: {review_count} Bewertungen mit Quelle",
+            "meta_description": "Plissee-Kundenbewertungen: {product_review_count} per Bestellung bestätigte Produktbewertungen, {store_review_count} Shopbewertungen mit Quelle. Alles nach Datum geordnet auf einer Seite.",
             "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Ein maßgefertigtes Plissee geht nicht zurück wie ein enttäuschendes T-Shirt. Ware, die Kundenvorgaben folgt, fällt im Fernabsatz aus dem Widerrufsrecht. Die Entscheidung fällt deshalb nur einmal. Käufer schließen diese Lücke mit Erfahrungen früherer Kunden. Dieses Bewertungsbuch stellt zwei Quellen nebeneinander. Zum einen stehen {product_review_count} Produktbewertungen, <strong>an gelieferte Aufträge gebunden</strong>. Zum anderen folgen {store_review_count} Shopbewertungen. Jede Karte nennt ihre Herkunft selbst. Es gilt bloß ein Ordnungsprinzip: das Datum. Hohe Noten rücken nicht vor, niedrige verschwinden nicht. Der folgende Leitfaden zeigt, welche Zeile zählt. Außerdem erklärt er, worauf wiederkehrende Klagen technisch beruhen.</p>"
+                },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Wie werden Bewertungen verifiziert?"
+                    "text": "Was verraten Plissee-Kundenbewertungen?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Hier können nur Kunden bewerten, die tatsächlich bestellt haben. Jede Bewertung wird vor der Veröffentlichung moderiert. Für eine Bewertung gibt es keine Gegenleistung wie Rabatt oder Geschenk; positive und negative Rückmeldungen werden gleich behandelt.</p>"
+                    "text": "<p>Warum wiegt der Satz neben fünf Sternen schwerer als die Sterne selbst? Punkte messen Zufriedenheit, Worte schildern Umstände. Ein Wohnzimmer Richtung Süden und ein Bad Richtung Norden erzielen mit identischem Gewebe verschiedene Ergebnisse. Brauchbare Rezensionen beschreiben zuerst den Raum. Danach folgen Montageart, Material und Nutzungsdauer. Beim Kauf gewählte Optionen erscheinen automatisch unter jedem Eintrag: <em>Befestigung, Profilfarbe</em> beziehungsweise Stoffname. Maße und Preise bleiben verborgen, denn <u>persönliche Kaufdetails</u> gehen niemanden etwas an. So findet man das Beispiel, das dem eigenen Fenster am nächsten kommt. Ferne Fälle lassen sich getrost aussortieren. Lob für einen hellen Salon verspricht wenig für ein feuchtes Duschbad.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Raum und Ausrichtung: Wohnzimmer, Schlafzimmer, Küche; sonniges oder schattiges Glas.",
+                        "Glasart: Kunststofffenster, Glasbalkon, Dachfenster.",
+                        "Montage: geschraubt, mit Träger, geklebt oder mit Haken am Glasbalkon.",
+                        "Stoff: transparent, Sonnenschutz, Verdunkelung oder doppellagig Tag und Nacht.",
+                        "Dauer: wie viele Wochen oder Monate das Plissee bereits hängt."
+                    ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Häufige Fragen"
+                    "text": "Woran erkennt man eine vertrauenswürdige Bewertung?"
                 },
                 {
-                    "type": "faq",
+                    "type": "paragraph",
+                    "text": "<p>Sechs Merkmale verraten, woher eine Meinung stammt. Am stärksten wiegt die Kaufbindung. Das Formular für Produktbewertungen öffnet <strong>nur für gelieferte Bestellpositionen</strong>. Jede Position erlaubt genau einen Beitrag. Ein grünes Siegel zeigt diese Verbindung. Aus Google Maps übernommene Shopbewertungen tragen kein Siegel; eine Kartennadel kennzeichnet sie. Ein Kauf auf jener Plattform lässt keinen Abgleich mit hiesigen Datensätzen zu. Der Unterschied wirkt klein, zählt aber. Das Wort <em>bestätigt</em> gehört allein Texten, deren Nachweis im System liegt. Datum, Modellverweis und Auswahlzeile sind ebenfalls prüfbar. Ein Klick führt zum vorgestellten Modell, und <a href=\"/de/plissee-modelle/\">Plissee-Modelle</a> stellt es neben die übrigen.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Merkmal",
+                        "Was es zeigt",
+                        "Herkunft"
+                    ],
+                    "rows": [
+                        [
+                            "Durch Bestellung bestätigt",
+                            "Der Verfasser hat das Produkt erhalten",
+                            "Eintrag der Bestellposition"
+                        ],
+                        [
+                            "Google Maps",
+                            "Der Text stammt aus dem Unternehmensprofil",
+                            "Kartenprofil; kein Kaufabgleich"
+                        ],
+                        [
+                            "Shop-Inhaber",
+                            "Der Profilinhaber hat den Text verfasst",
+                            "Inhabereintrag im Kartenprofil"
+                        ],
+                        [
+                            "Datum",
+                            "Tag des Eintrags",
+                            "Erfassungszeit in der Zeitzone des Shops"
+                        ],
+                        [
+                            "Bewertetes Produkt",
+                            "Zu welchem Modell die Bewertung gehört",
+                            "Produkt der Bestellung"
+                        ],
+                        [
+                            "Auswahlzeile",
+                            "Montageart, Profilfarbe, Stoff",
+                            "Optionen zum Bestellzeitpunkt"
+                        ]
+                    ],
+                    "caption": "Merkmale einer Bewertungskarte und ihre Bedeutung"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Häufige Probleme in Kundenbewertungen und wie man sie vermeidet"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Negative Plissee-Rezensionen auf Marktplätzen kreisen immer wieder um vier Themen. Fleckiger Stoff in der Küche, rutschende Klebemontage, feines Licht an den Schnurlöchern. Als viertes kommt ausbleichende Farbe hinter sonnigem Glas. Keines davon ist für sich ein Fertigungsfehler. Das meiste verhindert man schon bei Auswahl und Einbau. Klebeband haftet beispielsweise auf staubigen, fettigen, kalten Flächen nie ganz. Licht an den Löchern ergibt sich aus dem Aufbau eines schnurgeführten Faltsystems. Zweifel an Farbton und Struktur klären <a href=\"/de/kostenlose-stoffmuster/\">kostenlose Stoffmuster</a> am günstigsten. Ein Muster wird an die Scheibe gehalten und tagsüber beobachtet. Die Tabelle stellt jeder Beschwerde Ursache und <u>Vorbeugung vor dem Kauf</u> gegenüber.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Beschwerde",
+                        "Mögliche Ursache",
+                        "Vor der Bestellung"
+                    ],
+                    "rows": [
+                        [
+                            "Flecken und Geruch in der Küche",
+                            "Kochdunst setzt sich im Gewebe ab",
+                            "Fenster am Herd gesondert planen, Stoff mit einem Muster testen"
+                        ],
+                        [
+                            "Klebemontage verrutscht",
+                            "Ungereinigte oder kalte Fläche",
+                            "Mit Alkohol reinigen; Schraub- oder Trägermontage erwägen"
+                        ],
+                        [
+                            "Lichtlinie an Schnurlöchern",
+                            "Löcher für die tragende Schnur",
+                            "Verdunkelungsbedarf mit einem Muster gegen das Licht prüfen"
+                        ],
+                        [
+                            "Ausbleichen",
+                            "Lange direkte Sonne",
+                            "Hinter Südfenstern helle, neutrale Töne wählen"
+                        ],
+                        [
+                            "Maß passt nicht",
+                            "Rahmenmaß statt Glasmaß notiert",
+                            "Messpunkte befolgen, Messhilfe per Video anfragen"
+                        ]
+                    ],
+                    "caption": "Häufige Beschwerden, Ursachen und Vorbeugung"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "In welcher Reihenfolge liest man Bewertungen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Das Bewertungsbuch ordnet Karten anhand eines einzigen Maßstabs: Erfassungsdatum, neueste zuerst. Grundlage ist Artikel 28/B der türkischen Verordnung über Handelswerbung und unlautere Geschäftspraktiken. Sie verlangt objektiv sortierte Verbraucherbewertungen, ohne positive vor negative zu stellen. Der Kalender ist dafür der neutralste Maßstab. Der Filter grenzt lediglich die Art ein; beide Gruppen <strong>bleiben im selben Bereich</strong>. Lange Texte klappen ab der siebten Zeile ein, der Quelltext enthält sie trotzdem vollständig. Unter vierzig bis vierhundert Karten führen die folgenden Schritte rasch zu einem passenden Beispiel. Jeder Schritt siebt, was der vorige übrig ließ. Am Ende liegen zwei, drei Modelle auf dem Tisch.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Wer darf eine Bewertung schreiben?",
-                            "answer": "Nur Kunden, die bestellt haben. Die Bewertung wird einer Bestellung in Ihrem Konto zugeordnet."
-                        },
-                        {
-                            "question": "Werden Bewertungen vor der Veröffentlichung geprüft?",
-                            "answer": "Ja. Jede Bewertung wird moderiert; Beiträge mit Beleidigungen, persönlichen Daten oder fremden Themen werden nicht veröffentlicht."
-                        },
-                        {
-                            "question": "Gibt es etwas als Gegenleistung für eine Bewertung?",
-                            "answer": "Nein. Für eine Bewertung gibt es weder Rabatt noch Geschenk noch eine andere Belohnung."
-                        },
-                        {
-                            "question": "Wie bewerte ich meine Bestellung?",
-                            "answer": "Melden Sie sich in Ihrem Konto an, öffnen Sie Ihre Bestellungen und wählen Sie das Produkt, das Sie bewerten möchten."
-                        }
+                        "Zuerst die Art wählen: Produktbewertungen für das Plissee selbst, Shopbewertungen für Bestellung und Kontakt.",
+                        "In der Zeile des bewerteten Produkts ein Modell suchen, das dem eigenen Fenster ähnelt.",
+                        "Die Montageart der Auswahlzeile mit dem Glas zu Hause vergleichen.",
+                        "Texte mit Raum, Himmelsrichtung und Nutzungsdauer bevorzugen.",
+                        "Zur Modellseite wechseln und Größengrenzen sowie Stoffoptionen prüfen.",
+                        "Für eine unsichere Farbe ein Muster anfordern."
                     ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Wie schreibt man eine Produktbewertung?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Wenige Wochen später verfasst, sagt ein Text mehr als die Notiz vom ersten Tag. Bis dahin offenbaren Morgensonne, Schnurspannung und Faltenbild ihr wahres Gesicht. Das Formular hat zwei Zugänge. Der erste führt über das Kundenkonto, der zweite verlangt die Bestellnummer. Gäste bestätigen ihre Identität per Einmalcode aufs Telefon. Punkte sind Pflicht; Titel und Text bleiben freiwillig. Fotos sind erlaubt, <em>Standortdaten</em> werden aus jeder Datei entfernt. Der Anzeigename schrumpft auf den Anfangsbuchstaben des Nachnamens; Anonymität ist möglich. Nach der Prüfung geht der Beitrag online. Die Antwort des Shops erscheint darunter, auf derselben Karte.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Sind die Plissee-Kundenbewertungen echt?",
+                    "answer": "Produktbewertungen hängen an einer gelieferten Bestellposition und tragen ein grünes Siegel. Ein Teil der Shopbewertungen stammt aus dem Google-Maps-Profil. Diese Karten zeigen statt des Siegels den Namen der Quelle."
+                },
+                {
+                    "question": "Werden Bewertungen mit niedriger Note veröffentlicht?",
+                    "answer": "Ja. Eine niedrige Note ist nie ein Ablehnungsgrund. Zurückgehalten wird ein Beitrag nur wegen personenbezogener Daten, Beleidigung, fremden Themas oder Spam."
+                },
+                {
+                    "question": "In welcher Reihenfolge stehen die Bewertungen?",
+                    "answer": "Es gibt eine Reihenfolge: Erfassungsdatum, neueste zuerst. Eine Sortierung nach Sternen fehlt bewusst. Der Filter trennt nur Produkt- und Shopbewertungen."
+                },
+                {
+                    "question": "Warum gelten Google-Maps-Bewertungen nicht als bestätigt?",
+                    "answer": "Ein Beitrag auf dieser Plattform lässt sich keiner Bestellung zuordnen. Die Karte trägt deshalb kein Siegel. Kartennadel und Quellenname zeigen, woher der Text stammt."
+                },
+                {
+                    "question": "Wer darf eine Produktbewertung schreiben?",
+                    "answer": "Wer eine gelieferte Bestellung hat. Jede Bestellposition erlaubt eine Bewertung. Das Formular erreicht man über das Kundenkonto oder mit Bestellnummer und Telefoncode."
+                },
+                {
+                    "question": "Gibt es für eine Bewertung Rabatt oder ein Geschenk?",
+                    "answer": "Nein. Für eine Bewertung werden weder Rabatt noch Gutschein, Geschenk oder Gewinnspiel versprochen. Belohnte Beiträge würden den Durchschnitt verzerren."
+                },
+                {
+                    "question": "Kann man einer Bewertung Fotos beifügen?",
+                    "answer": "Ja, eine Produktbewertung darf Fotos enthalten. Jede Datei wird neu kodiert, ihre Standortdaten werden entfernt. Die Fotos erscheinen nach der Prüfung zusammen mit dem Beitrag."
+                },
+                {
+                    "question": "Wie erscheint der Name in einer Bewertung?",
+                    "answer": "Standardmäßig als Vorname mit Anfangsbuchstaben des Nachnamens, etwa Anna K. Wer möchte, bleibt anonym. Telefonnummern und E-Mail-Adressen werden im Text unkenntlich gemacht."
+                },
+                {
+                    "question": "Antwortet der Shop auf Bewertungen?",
+                    "answer": "Das ist möglich. Die Antwort steht direkt unter dem Beitrag, mit dem Namen des Shops. Der Verfasser erhält dazu eine Benachrichtigung."
+                },
+                {
+                    "question": "Worauf sollte man in Plissee-Bewertungen achten?",
+                    "answer": "Am meisten verraten Texte, die Raum, Himmelsrichtung, Glasart, Montage und Nutzungsdauer nennen. Beispiele, die dem eigenen Fenster ähneln, helfen mehr als allgemeines Lob."
                 }
             ]
         },
         "fr": {
-            "title": "Avis clients",
+            "title": "Avis clients sur les stores plissés",
             "slug": "avis-clients",
-            "summary": "Avis vérifiés de clients ayant passé commande. Chaque avis est modéré et aucune contrepartie n’est offerte en échange.",
-            "meta_title": "Avis clients : retours d’acheteurs vérifiés",
-            "meta_description": "Consultez les avis vérifiés de clients ayant commandé des stores plissés et découvrez comment les avis sont recueillis et modérés.",
+            "summary": "Les avis clients sur les stores plissés réunis dans un registre. Avis produits liés à une commande et avis boutique sourcés y sont classés par date. Règles de publication et causes techniques des plaintes fréquentes suivent.",
+            "meta_title": "Avis clients stores plissés : {review_count} avis, sources indiquées",
+            "meta_description": "Avis clients sur les stores plissés : {product_review_count} avis produits vérifiés par commande, {store_review_count} avis boutique sourcés. Classement par date, sur une seule page.",
             "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un store plissé coupé sur mesure ne se renvoie pas comme un tee-shirt décevant. Fabriqué selon les cotes du client, il échappe au droit de rétractation. La décision se prend donc une seule fois. Le client comble ce vide grâce à l’expérience de ses prédécesseurs. Ce registre place deux sources côte à côte. D’un côté figurent {product_review_count} évaluations de produits <strong>rattachées à une commande livrée</strong>. De l’autre se trouvent {store_review_count} appréciations sur la boutique. Chaque carte indique sa provenance. Un seul ordre s’applique : la date. Les bonnes notes ne passent pas devant, les mauvaises ne disparaissent pas. Le guide ci-dessous explique aussi l’origine technique des plaintes récurrentes.</p>"
+                },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Comment les avis sont-ils vérifiés ?"
+                    "text": "Que racontent les avis clients sur les stores plissés ?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Seuls les clients ayant passé commande peuvent déposer un avis ici. Chaque avis est modéré avant sa publication. Aucune contrepartie, comme une remise ou un cadeau, n’est proposée en échange d’un avis, et les retours positifs comme négatifs sont traités de la même façon.</p>"
+                    "text": "<p>Pourquoi la phrase voisine des cinq étoiles pèse-t-elle davantage qu’elles ? La note mesure la satisfaction ; les mots décrivent les conditions. Un séjour plein sud et une salle d’eau au nord réagissent autrement sous une étoffe identique. Un témoignage utile décrit d’abord la pièce. Viennent ensuite le mode de fixation, le tissu et la durée d’usage. Sous chaque entrée s’affichent les options retenues : <em>type de pose</em>, couleur du profil, nom du tissu. Dimensions et prix restent masqués ; les <u>détails personnels</u> d’un achat ne regardent personne. Le lecteur retient l’exemple proche de sa fenêtre. Un éloge écrit pour un salon lumineux promet peu pour une douche humide.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Pièce et orientation : séjour, chambre, cuisine ; vitrage ensoleillé ou ombragé.",
+                        "Type de vitrage : fenêtre PVC, balcon vitré, fenêtre de toit.",
+                        "Pose : vissée, sur équerres, adhésive ou à crochets sur un balcon vitré.",
+                        "Tissu : voilage, tamisant, occultant ou double couche jour et nuit.",
+                        "Durée : nombre de semaines ou de mois depuis l’installation."
+                    ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Questions fréquentes"
+                    "text": "Comment reconnaître un avis digne de confiance ?"
                 },
                 {
-                    "type": "faq",
+                    "type": "paragraph",
+                    "text": "<p>Six indices révèlent l’origine d’une opinion. Le plus solide est le lien d’achat. Le formulaire d’évaluation ne s’ouvre que <strong>pour une ligne de commande livrée</strong>. Une ligne autorise un seul témoignage. Un sceau vert matérialise ce lien. Les appréciations reprises de Google Maps n’en portent pas ; une épingle de carte les signale. Sur cette plateforme, aucun achat ne peut être rapproché d’un dossier interne. L’écart paraît mince, il compte pourtant. Le mot <em>vérifié</em> n’appartient qu’aux contributions dont la preuve figure dans le système. Date, lien vers le modèle et options affichées restent contrôlables. Un clic mène au modèle décrit, que <a href=\"/fr/modeles-de-stores-plisses/\">Modèles de stores plissés</a> compare aux autres.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Indice",
+                        "Ce qu’il montre",
+                        "Origine"
+                    ],
+                    "rows": [
+                        [
+                            "Vérifié par commande",
+                            "L’auteur a reçu le produit",
+                            "Enregistrement de la ligne de commande"
+                        ],
+                        [
+                            "Google Maps",
+                            "Le texte provient du profil de l’entreprise",
+                            "Profil cartographique ; aucun rapprochement d’achat"
+                        ],
+                        [
+                            "Propriétaire de la boutique",
+                            "Le titulaire du profil a rédigé le texte",
+                            "Entrée du propriétaire sur le profil"
+                        ],
+                        [
+                            "Date",
+                            "Le jour de l’enregistrement",
+                            "Heure d’enregistrement, fuseau de la boutique"
+                        ],
+                        [
+                            "Produit noté",
+                            "Le modèle concerné par l’avis",
+                            "Produit de la commande"
+                        ],
+                        [
+                            "Ligne d’options",
+                            "Type de pose, couleur du profil, tissu",
+                            "Options au moment de la commande"
+                        ]
+                    ],
+                    "caption": "Indices d’une carte d’avis et leur signification"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Problèmes fréquents dans les avis clients et parades"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Sur les places de marché, les avis négatifs tournent autour de quatre thèmes. Étoffe tachée en cuisine, adhésif qui glisse, fin trait de lumière aux trous du cordon. Le quatrième touche la couleur qui pâlit derrière une vitre ensoleillée. Aucun n’est en soi un défaut de fabrication. La plupart s’évitent dès le choix ou l’installation. Le ruban adhésif n’adhère jamais pleinement sur une surface poussiéreuse, grasse ou froide. La lumière traversant les trous tient à la structure du système à cordon. Teinte et texture se jugent au mieux avec des <a href=\"/fr/echantillons-de-tissu-gratuits/\">échantillons de tissu gratuits</a>. Le morceau se tient contre la vitre toute la journée. Le tableau associe chaque plainte à sa cause et à une <u>parade préventive</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Plainte",
+                        "Cause probable",
+                        "Avant la commande"
+                    ],
+                    "rows": [
+                        [
+                            "Taches et odeur en cuisine",
+                            "Vapeur de cuisson fixée dans le tissu",
+                            "Traiter à part la fenêtre près des feux, tester le tissu avec un échantillon"
+                        ],
+                        [
+                            "Pose adhésive qui glisse",
+                            "Surface froide ou non nettoyée",
+                            "Nettoyer à l’alcool ; envisager une pose vissée ou sur équerres"
+                        ],
+                        [
+                            "Trait de lumière aux trous",
+                            "Trous traversés par le cordon porteur",
+                            "Tester le besoin d’occultation en tenant un échantillon à la lumière"
+                        ],
+                        [
+                            "Décoloration",
+                            "Soleil direct prolongé",
+                            "Choisir des tons clairs et neutres derrière une vitre au sud"
+                        ],
+                        [
+                            "Mesure inadaptée",
+                            "Cote du cadre notée au lieu de celle du vitrage",
+                            "Suivre les points de mesure, demander une aide à la mesure par vidéo"
+                        ]
+                    ],
+                    "caption": "Plaintes fréquentes, causes et prévention"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Dans quel ordre lire les avis ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Le registre classe les cartes selon un critère unique : la date, la plus récente d’abord. Le fondement est l’article 28/B d’un règlement turc. Il vise la publicité commerciale et les pratiques commerciales déloyales. Ce texte impose un classement objectif, sans favoriser les avis positifs ni les négatifs. Le calendrier offre le critère le plus neutre. Le filtre restreint seulement le type ; les deux familles partagent <strong>la même zone</strong>. Un long récit se replie après sept lignes, mais le code source le conserve intégralement. Parmi quarante ou quatre cents cartes, les étapes suivantes mènent vite à un exemple pertinent. Une étape trie ce que la précédente a laissé. Au bout, deux ou trois modèles demeurent sur la table.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Qui peut rédiger un avis ?",
-                            "answer": "Uniquement les clients ayant passé commande. L’avis est rattaché à une commande de votre compte."
-                        },
-                        {
-                            "question": "Les avis sont-ils contrôlés avant publication ?",
-                            "answer": "Oui. Chaque avis est modéré ; les messages contenant des insultes, des données personnelles ou un contenu hors sujet ne sont pas publiés."
-                        },
-                        {
-                            "question": "Une contrepartie est-elle offerte pour un avis ?",
-                            "answer": "Non. Aucune remise, aucun cadeau ni autre avantage n’est accordé pour rédiger un avis."
-                        },
-                        {
-                            "question": "Comment donner mon avis sur ma commande ?",
-                            "answer": "Connectez-vous à votre compte, ouvrez vos commandes et choisissez le produit à évaluer."
-                        }
+                        "Choisir d’abord le type : avis produits pour le store, avis boutique pour la commande.",
+                        "Dans la ligne du produit noté, chercher un modèle proche de sa propre fenêtre.",
+                        "Comparer le type de pose de la ligne d’options avec le vitrage de la maison.",
+                        "Privilégier les textes qui citent la pièce, l’orientation et la durée d’usage.",
+                        "Ouvrir la page du modèle et vérifier limites de taille et options de tissu.",
+                        "Demander un échantillon pour une couleur encore incertaine."
                     ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Comment rédiger un avis sur un produit ?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Un témoignage rédigé quelques semaines après la pose en dit davantage qu’une note du premier jour. D’ici là, rendu matinal, tension du cordon et tenue des plis sont connus. Le formulaire s’ouvre par une double entrée. La première passe par le compte client ; la seconde demande le numéro de commande. L’acheteur sans inscription se confirme avec un code à usage unique reçu par téléphone. La note est obligatoire, titre et texte facultatifs. Des photos peuvent être jointes, et les <em>données de localisation</em> sont retirées du fichier. Le nom affiché se réduit à l’initiale du nom de famille ; l’anonymat reste possible. Après vérification, la contribution paraît en ligne, la réponse de la boutique juste dessous.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Les avis clients sur les stores plissés sont-ils authentiques ?",
+                    "answer": "Les avis produits sont rattachés à une ligne de commande livrée et portent un sceau vert. Une partie des avis boutique vient du profil Google Maps. Ces cartes affichent le nom de la source à la place du sceau."
+                },
+                {
+                    "question": "Les avis mal notés sont-ils publiés ?",
+                    "answer": "Oui. Une note basse ne justifie jamais un refus. Un avis n’est écarté que pour données personnelles, insulte, hors-sujet ou spam."
+                },
+                {
+                    "question": "Dans quel ordre les avis apparaissent-ils ?",
+                    "answer": "Un seul ordre existe : la date d’enregistrement, la plus récente d’abord. Aucun bouton ne trie par note. Le filtre sépare simplement avis produits et avis boutique."
+                },
+                {
+                    "question": "Pourquoi les avis Google Maps ne sont-ils pas marqués comme vérifiés ?",
+                    "answer": "Un avis déposé sur cette plateforme ne peut pas être relié à une commande. La carte ne porte donc aucun sceau. L’épingle et le nom de la source indiquent l’origine du texte."
+                },
+                {
+                    "question": "Qui peut rédiger un avis produit ?",
+                    "answer": "L’acheteur dont la commande a été livrée. Chaque ligne de commande ouvre droit à un avis. Le formulaire s’atteint depuis le compte client. Sans compte, le numéro de commande et un code téléphonique suffisent."
+                },
+                {
+                    "question": "Une remise ou un cadeau récompense-t-il un avis ?",
+                    "answer": "Non. Aucune remise, aucun bon ni cadeau n’est promis contre un avis. Des avis récompensés fausseraient la moyenne."
+                },
+                {
+                    "question": "Peut-on joindre des photos à un avis ?",
+                    "answer": "Oui, un avis produit accepte des photos. Chaque fichier est réencodé et ses données de localisation sont supprimées. Les photos paraissent avec l’avis après vérification."
+                },
+                {
+                    "question": "Comment le nom apparaît-il sur un avis ?",
+                    "answer": "Par défaut sous la forme prénom et initiale du nom, par exemple Claire M. L’auteur peut choisir l’anonymat. Numéros de téléphone et adresses e-mail sont masqués dans le texte."
+                },
+                {
+                    "question": "La boutique répond-elle aux avis ?",
+                    "answer": "Elle le peut. La réponse s’affiche juste sous l’avis, au nom de la boutique. L’auteur reçoit en outre une notification."
+                },
+                {
+                    "question": "Que regarder dans les avis sur les stores plissés ?",
+                    "answer": "Pièce, orientation, vitrage, mode de pose, durée d’usage : ces mentions informent le mieux. Un exemple proche de sa propre fenêtre guide mieux qu’un éloge général."
                 }
             ]
         },
         "nl": {
-            "title": "Klantbeoordelingen",
+            "title": "Klantbeoordelingen van plisségordijnen",
             "slug": "klantbeoordelingen",
-            "summary": "Geverifieerde beoordelingen van klanten die hebben besteld. Elke beoordeling wordt gemodereerd en er is geen beloning voor.",
-            "meta_title": "Klantbeoordelingen: geverifieerde ervaringen van kopers",
-            "meta_description": "Lees geverifieerde beoordelingen van klanten die plisségordijnen bestelden en ontdek hoe beoordelingen worden verzameld en gecontroleerd.",
+            "summary": "Klantbeoordelingen van plisségordijnen in één register. Productbeoordelingen gekoppeld aan een bestelling en winkelbeoordelingen met bron staan op datum. Publicatieregels en technische oorzaken van vaak gehoorde klachten volgen daaronder.",
+            "meta_title": "Plisségordijn klantbeoordelingen: {review_count} reviews met bron",
+            "meta_description": "Klantbeoordelingen van plisségordijnen: {product_review_count} via bestelling geverifieerde productbeoordelingen, {store_review_count} winkelbeoordelingen met bron. Alles op datum, op één pagina.",
             "blocks": [
+                {
+                    "type": "paragraph",
+                    "text": "<p>Een op maat gesneden plisségordijn gaat niet terug zoals een tegenvallend T-shirt. Maatwerk is bij verkoop op afstand uitgesloten van het herroepingsrecht. De beslissing wordt dus één keer genomen. Kopers vullen dat gat met de ervaring van eerdere klanten. Dit register brengt twee bronnen samen. Enerzijds staan er {product_review_count} productbeoordelingen, <strong>gekoppeld aan een geleverde bestelling</strong>. Anderzijds volgen {store_review_count} winkelbeoordelingen. Elke kaart vermeldt zelf haar herkomst. Er geldt één volgorde: de datum. Hoge scores schuiven niet naar voren, lage verdwijnen niet. De gids hieronder toont welke regel telt. Ook legt hij uit waar terugkerende klachten technisch vandaan komen.</p>"
+                },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Hoe worden beoordelingen geverifieerd?"
+                    "text": "Wat vertellen klantbeoordelingen van plisségordijnen?"
                 },
                 {
                     "type": "paragraph",
-                    "text": "<p>Alleen klanten die daadwerkelijk hebben besteld, kunnen hier een beoordeling achterlaten. Elke beoordeling wordt voor publicatie gemodereerd. Er wordt niets aangeboden in ruil voor een beoordeling, zoals korting of een cadeau, en positieve en negatieve reacties worden gelijk behandeld.</p>"
+                    "text": "<p>Waarom weegt de zin naast vijf sterren zwaarder dan de sterren zelf? Een cijfer meet tevredenheid, woorden beschrijven omstandigheden. Een woonkamer op het zuiden en een badkamer op het noorden reageren anders op identiek weefsel. Een bruikbaar verslag schetst eerst de ruimte. Daarna volgen bevestigingswijze, materiaal en gebruiksduur. Bij het afrekenen gekozen opties verschijnen vanzelf onder elk item: <em>montagetype, profielkleur</em> of stofnaam. Maten en prijzen blijven verborgen, want <u>persoonlijke aankoopgegevens</u> gaan niemand iets aan. Zo vindt de lezer het voorbeeld dat het dichtst bij het eigen raam ligt. Verre gevallen vallen af. Lof over een lichte zitkamer belooft weinig in een vochtige doucheruimte.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                        "Ruimte en ligging: woonkamer, slaapkamer, keuken; zonnig of beschaduwd glas.",
+                        "Glastype: kunststof raam, glazen balkon, dakraam.",
+                        "Montage: geschroefd, met steunen, geplakt of met haken op een glazen balkon.",
+                        "Stof: transparant, zonwerend, verduisterend of dubbel dag en nacht.",
+                        "Duur: hoeveel weken of maanden het gordijn al hangt."
+                    ]
                 },
                 {
                     "type": "heading",
                     "level": 2,
-                    "text": "Veelgestelde vragen"
+                    "text": "Hoe herken je een betrouwbare beoordeling?"
                 },
                 {
-                    "type": "faq",
+                    "type": "paragraph",
+                    "text": "<p>Zes kenmerken verraden waar een mening vandaan komt. Het zwaarst telt de koppeling aan een aankoop. Het formulier opent <strong>alleen voor een geleverde bestelregel</strong>. Elke regel staat één bijdrage toe. Een groen zegel toont die band. Uit Google Maps overgenomen winkelbeoordelingen dragen geen zegel; een speldje markeert ze. Wie daar iets koopt, laat hier geen enkel dossier achter om te koppelen. Het verschil lijkt klein maar doet ertoe. Het woord <em>geverifieerd</em> hoort alleen bij teksten waarvan het bewijs in het systeem staat. Datum, productlink en keuzeregel zijn eveneens controleerbaar. Eén klik leidt naar het beschreven model; <a href=\"/nl/plissegordijn-modellen/\">Plisségordijn modellen</a> zet het naast de rest.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Kenmerk",
+                        "Wat het toont",
+                        "Herkomst"
+                    ],
+                    "rows": [
+                        [
+                            "Geverifieerd via bestelling",
+                            "De schrijver heeft het product ontvangen",
+                            "Registratie van de bestelregel"
+                        ],
+                        [
+                            "Google Maps",
+                            "De tekst komt uit het bedrijfsprofiel",
+                            "Kaartprofiel; geen koppeling met een aankoop"
+                        ],
+                        [
+                            "Eigenaar van de winkel",
+                            "De profieleigenaar schreef de tekst",
+                            "Vermelding van de eigenaar op het kaartprofiel"
+                        ],
+                        [
+                            "Datum",
+                            "De dag van registratie",
+                            "Registratietijd in de tijdzone van de winkel"
+                        ],
+                        [
+                            "Beoordeeld product",
+                            "Over welk model de beoordeling gaat",
+                            "Product uit de bestelling"
+                        ],
+                        [
+                            "Keuzeregel",
+                            "Montagetype, profielkleur, stof",
+                            "Opties op het moment van bestellen"
+                        ]
+                    ],
+                    "caption": "Kenmerken van een beoordelingskaart en hun betekenis"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Veelvoorkomende problemen in klantbeoordelingen en hoe je ze voorkomt"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Negatieve beoordelingen op marktplaatsen draaien steeds om vier thema’s. Vlekkerige stof in de keuken, verschuivende kleefmontage, dun licht door de koordgaten. Het vierde is verkleuring achter zonnig glas. Geen van deze punten is op zich een fabricagefout. Het meeste is te voorkomen bij keuze of plaatsing. Plakband hecht bijvoorbeeld nooit volledig op een stoffig, vettig of koud oppervlak. Licht door de gaten komt voort uit de opbouw van een gevouwen systeem met koord. Twijfel over tint en textuur lossen <a href=\"/nl/gratis-stofstalen/\">gratis stofstalen</a> het goedkoopst op. Zo’n staal wordt tegen de ruit gehouden en een dag lang bekeken. De tabel koppelt elke klacht aan haar oorzaak en een <u>maatregel vooraf</u>.</p>"
+                },
+                {
+                    "type": "table",
+                    "columns": [
+                        "Klacht",
+                        "Mogelijke oorzaak",
+                        "Vóór de bestelling"
+                    ],
+                    "rows": [
+                        [
+                            "Vlekken en geur in de keuken",
+                            "Kookdamp die zich in de stof zet",
+                            "Het raam bij het fornuis apart bekijken, de stof met een staal testen"
+                        ],
+                        [
+                            "Kleefmontage verschuift",
+                            "Ongereinigd of koud oppervlak",
+                            "Met alcohol reinigen; schroef- of steunmontage overwegen"
+                        ],
+                        [
+                            "Lichtlijn bij koordgaten",
+                            "Gaten voor het dragende koord",
+                            "Behoefte aan verduistering testen door een staal tegen het licht te houden"
+                        ],
+                        [
+                            "Verkleuring",
+                            "Langdurige directe zon",
+                            "Achter ramen op het zuiden lichte, neutrale tinten kiezen"
+                        ],
+                        [
+                            "Maat past niet",
+                            "Kozijnmaat in plaats van glasmaat genoteerd",
+                            "Meetpunten volgen, hulp bij het meten via video vragen"
+                        ]
+                    ],
+                    "caption": "Vaak gehoorde klachten, oorzaken en preventie"
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "In welke volgorde lees je beoordelingen?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Het register rangschikt alle bijdragen volgens één maatstaf: datum van registratie, nieuwste eerst. De grondslag is artikel 28/B van de Turkse verordening over handelsreclame en oneerlijke handelspraktijken. Die verlangt een objectieve sortering, zonder positieve of negatieve oordelen voor te trekken. De kalender is daarvoor de meest neutrale maatstaf. Het filter beperkt alleen de soort; beide groepen <strong>blijven in hetzelfde gebied</strong>. Een lange tekst klapt na zeven regels in, de broncode bevat toch alles. Tussen veertig of vierhonderd items brengen de volgende stappen snel bij een passend voorbeeld. Iedere stap zeeft wat de vorige overliet. Aan het eind liggen twee of drie kandidaten op tafel.</p>"
+                },
+                {
+                    "type": "list",
+                    "ordered": true,
                     "items": [
-                        {
-                            "question": "Wie kan een beoordeling schrijven?",
-                            "answer": "Alleen klanten die hebben besteld. De beoordeling wordt gekoppeld aan een bestelling in uw account."
-                        },
-                        {
-                            "question": "Worden beoordelingen gecontroleerd voordat ze verschijnen?",
-                            "answer": "Ja. Elke beoordeling wordt gemodereerd; berichten met beledigingen, persoonsgegevens of een ander onderwerp worden niet gepubliceerd."
-                        },
-                        {
-                            "question": "Krijg ik iets in ruil voor een beoordeling?",
-                            "answer": "Nee. Voor het schrijven van een beoordeling is er geen korting, cadeau of andere beloning."
-                        },
-                        {
-                            "question": "Hoe beoordeel ik mijn bestelling?",
-                            "answer": "Log in op uw account, open uw bestellingen en kies het product dat u wilt beoordelen."
-                        }
+                        "Eerst de soort kiezen: productbeoordelingen voor het gordijn zelf, winkelbeoordelingen voor bestelling en contact.",
+                        "In de regel van het beoordeelde product een model zoeken dat op het eigen raam lijkt.",
+                        "Het montagetype in de keuzeregel vergelijken met het glas thuis.",
+                        "Teksten met ruimte, ligging en gebruiksduur voorrang geven.",
+                        "Naar de modelpagina gaan en maatgrenzen en stofopties nakijken.",
+                        "Voor een twijfelachtige kleur een staal aanvragen."
                     ]
+                },
+                {
+                    "type": "heading",
+                    "level": 2,
+                    "text": "Hoe schrijf je een productbeoordeling?"
+                },
+                {
+                    "type": "paragraph",
+                    "text": "<p>Enkele weken na de montage zegt een verslag meer dan een notitie van dag één. Tegen die tijd zijn de aanblik in de ochtendzon, de koordspanning en de plooien duidelijk. Het formulier heeft twee ingangen. De eerste loopt via het klantaccount, de tweede vraagt het bestelnummer. Gasten bevestigen hun identiteit met een eenmalige code op de telefoon. Een cijfer is verplicht; titel en tekst zijn vrijwillig. Foto’s mogen worden toegevoegd, <em>locatiegegevens</em> verdwijnen uit het bestand. De weergavenaam wordt ingekort tot de initiaal van de achternaam; anoniem blijven kan ook. Na controle gaat de bijdrage online. De reactie van de winkel staat eronder, op dezelfde kaart.</p>"
+                }
+            ],
+            "faq": [
+                {
+                    "question": "Zijn de klantbeoordelingen van plisségordijnen echt?",
+                    "answer": "Productbeoordelingen zijn gekoppeld aan een geleverde bestelregel en dragen een groen zegel. Een deel van de winkelbeoordelingen komt uit het Google Maps-profiel. Die kaarten tonen de naam van de bron in plaats van het zegel."
+                },
+                {
+                    "question": "Worden beoordelingen met een lage score gepubliceerd?",
+                    "answer": "Ja. Een lage score is nooit een reden voor afwijzing. Een beoordeling wordt alleen tegengehouden bij persoonsgegevens, belediging, een ander onderwerp of spam."
+                },
+                {
+                    "question": "In welke volgorde staan de beoordelingen?",
+                    "answer": "Er is één volgorde: registratiedatum, nieuwste eerst. Een knop om op score te sorteren ontbreekt bewust. Het filter scheidt alleen product- en winkelbeoordelingen."
+                },
+                {
+                    "question": "Waarom gelden Google Maps-beoordelingen niet als geverifieerd?",
+                    "answer": "Een beoordeling op dat platform is niet aan een bestelling te koppelen. De kaart draagt daarom geen zegel. Speld en bronnaam laten zien waar de tekst vandaan komt."
+                },
+                {
+                    "question": "Wie mag een productbeoordeling schrijven?",
+                    "answer": "Een koper van wie de bestelling is geleverd. Elke bestelregel geeft recht op één beoordeling. Het formulier is bereikbaar via het klantaccount, of met bestelnummer en telefooncode."
+                },
+                {
+                    "question": "Krijg je korting of een cadeau voor een beoordeling?",
+                    "answer": "Nee. Voor een beoordeling worden geen korting, kortingscode, cadeau of winactie beloofd. Beloonde bijdragen zouden het gemiddelde vertekenen."
+                },
+                {
+                    "question": "Kun je foto’s aan een beoordeling toevoegen?",
+                    "answer": "Ja, een productbeoordeling mag foto’s bevatten. Elk bestand wordt opnieuw gecodeerd en de locatiegegevens worden verwijderd. Na controle verschijnen de foto’s samen met de beoordeling."
+                },
+                {
+                    "question": "Hoe staat de naam bij een beoordeling?",
+                    "answer": "Standaard als voornaam met de initiaal van de achternaam, bijvoorbeeld Sanne V. Wie wil, blijft anoniem. Telefoonnummers en e-mailadressen worden in de tekst afgeschermd."
+                },
+                {
+                    "question": "Reageert de winkel op beoordelingen?",
+                    "answer": "Dat kan. De reactie staat direct onder de beoordeling, met de naam van de winkel. De schrijver krijgt daarvan ook een melding."
+                },
+                {
+                    "question": "Waar let je op in beoordelingen van plisségordijnen?",
+                    "answer": "Teksten die ruimte, ligging, glastype, montage en gebruiksduur noemen, zeggen het meest. Voorbeelden die op het eigen raam lijken, helpen meer dan algemene lof."
                 }
             ]
         }

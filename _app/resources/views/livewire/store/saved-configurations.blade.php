@@ -8,8 +8,8 @@
                 <p class="type-body min-w-0 wrap-anywhere" x-text="label(entry)"></p>
                 <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
                     <x-store.button variant="secondary" x-on:click="addToCart(entry)" x-bind:disabled="busy === entry.url" data-saved-add>{{ __('saved.add') }}<span class="sr-only" x-text="': ' + entry.name"></span></x-store.button>
-                    <x-store.link href="#" :standalone="true" class="type-body text-text-strong underline" x-bind:href="entry.url" data-saved-edit>{{ __('saved.edit') }}<span class="sr-only" x-text="': ' + entry.name"></span></x-store.link>
-                    <x-store.button variant="link" class="tap inline-flex min-w-11 items-center type-body text-text-strong underline" x-on:click="forget(entry.url)" data-saved-remove>{{ __('saved.remove') }}<span class="sr-only" x-text="': ' + entry.name"></span></x-store.button>
+                    <x-store.link href="#" :standalone="true" class="type-body text-text-strong" x-bind:href="entry.url" data-saved-edit>{{ __('saved.edit') }}<span class="sr-only" x-text="': ' + entry.name"></span></x-store.link>
+                    <x-store.button variant="link" class="tap inline-flex min-w-11 items-center type-body text-text-strong" x-on:click="forget(entry.url)" data-saved-remove>{{ __('saved.remove') }}<span class="sr-only" x-text="': ' + entry.name"></span></x-store.button>
                 </div>
             </li>
         </template>

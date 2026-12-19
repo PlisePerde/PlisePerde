@@ -79,7 +79,7 @@
             <div x-data="{ loaded: false }" class="flex min-h-48 min-w-0 border border-border bg-surface" x-bind:class="loaded && 'min-h-80'" data-contact-map>
                 <button type="button" x-show="!loaded" x-on:click="loaded = true" class="tap group flex w-full flex-col items-center justify-center gap-2 text-text-muted transition-colors duration-(--duration-base) hover:bg-surface-muted hover:text-text-strong focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-focus">
                     <x-store.icon name="map-pin" />
-                    <span class="type-label underline">{{ __('store.showroom.load_map') }}</span>
+                    <span class="type-label">{{ __('store.showroom.load_map') }}</span>
                 </button>
                 <template x-if="loaded">
                     <iframe src="{{ $shop->mapEmbedUrl() }}" title="{{ $title }}" class="min-h-80 w-full flex-1" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>

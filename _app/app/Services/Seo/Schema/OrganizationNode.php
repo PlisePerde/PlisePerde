@@ -35,6 +35,7 @@ final readonly class OrganizationNode
         private StoreHead $head,
         private PwaIcons $icons,
         private OfferPolicies $policies,
+        private BrandNames $names,
     ) {}
 
     /**
@@ -56,11 +57,13 @@ final readonly class OrganizationNode
             '@type' => 'Organization',
             '@id' => $this->context->organizationId(),
             'name' => $this->general->brand_name,
+            'alternateName' => $this->names->alternates(),
             'legalName' => $this->legalName(),
+            'foundingDate' => $this->general->founding_year === null ? null : (string) $this->general->founding_year,
             'url' => $this->general->site_url,
             'logo' => $this->logo(),
             'hasShippingService' => $withShipping ? $this->policies->shippingService((string) __('listing.shipping_service')) : null,
-            'sameAs' => $owner === null ? $this->profiles->urls() : null,
+            'sameAs' => [...($owner === null ? $this->profiles->urls() : []), ...$this->names->businessProfile()],
             'contactPoint' => isset($contactPoint['telephone']) || isset($contactPoint['email']) ? $contactPoint : null,
             'taxID' => $this->legal->show_tax_id_in_schema ? trim((string) $this->legal->tax_number) : null,
             'parentOrganization' => $owner,

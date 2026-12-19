@@ -6,30 +6,46 @@ namespace App\Services\Content;
 
 use App\Enums\InfoPageKey;
 use App\Enums\PublicationStatus;
-use App\Models\Colour;
-use App\Models\ColourTranslation;
 use App\Models\InfoPage;
 use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\Slug;
+use App\Services\Pricing\CalculatorCatalog;
+use App\Services\Pricing\PriceAtlas;
+use App\Services\Pricing\PriceGrid;
 use App\Services\Pricing\PriceListPage;
+use App\Services\Pricing\PriceReceipt;
+use App\Services\Reviews\ReviewLedger;
 use App\Services\Routing\ContentUrl;
 use App\Services\Search\SearchProductCards;
 use App\Services\Store\ListingCards;
+use App\Services\Video\VideoHall;
 use Illuminate\Support\Facades\DB;
 
 /**
  * What an information page shows besides its text (spec 087): the lists come from the shop's own data, so a page never states a
- * colour, a model, a variety or a price by hand. Prices, colours and models read the published products and the active colours;
- * varieties lead to the catalogue pages; the calculator and the reviews are components drawn by the view.
+ * colour, a model, a variety or a price by hand. Prices and models read the published products; the colours page draws its chart from the products' colours (ColourChart);
+ * varieties map the system, mounting and usage pages (VarietyAtlas); the models page shows its model families (ModelShowcase); the calculator and the review ledger
+ * are components drawn by the view; the ledger's first page is given here for the page's mirror (ReviewLedger).
  *
  * @phpstan-import-type View from PriceListPage as PriceList
+ * @phpstan-import-type Showcase from ModelShowcase
+ * @phpstan-import-type Receipt from PriceReceipt
+ * @phpstan-import-type Grid from PriceGrid
+ * @phpstan-import-type Example from CalculatorCatalog
+ * @phpstan-import-type CalculatorProduct from CalculatorCatalog
+ * @phpstan-import-type Sheet from FeatureSheet
+ * @phpstan-import-type Atlas from VarietyAtlas as VarietyMap
+ * @phpstan-import-type Chart from ColourChart
+ * @phpstan-import-type Ledger from ReviewLedger
+ * @phpstan-import-type Item from VideoHall as VideoItem
  *
- * @phpstan-type Section array{products: list<array<string, mixed>>, varieties: list<array{name: string, summary: string|null, url: string, path: string}>, colours: list<array{name: string, hex: string}>, calculator: bool, reviews: bool, key: string, atlas: PriceList|null}
+ * @phpstan-type CalculatorExamples array{product: CalculatorProduct, model: string, rows: list<Example>, worked: Example|null, updated: string|null}
+ * @phpstan-type Section array{products: list<array<string, mixed>>, colourChart: Chart|null, calculator: bool, reviews: bool, key: string, atlas: PriceList|null, showcase: Showcase|null, receipt: Receipt|null, grid: Grid|null, calculatorPath: string|null, examples: CalculatorExamples|null, features: Sheet|null, varietyAtlas: VarietyMap|null, ledger: Ledger|null, videos: list<VideoItem>|null}
  */
 final readonly class InfoPages
 {
-    public function __construct(private SearchProductCards $products, private ListingCards $cards, private CatalogPages $catalogs, private ContentBlockData $blocks, private ContentUrl $urls, private PriceListPage $priceList) {}
+    public function __construct(private SearchProductCards $products, private ListingCards $cards, private ContentBlockData $blocks, private ContentUrl $urls, private PriceListPage $priceList, private ModelShowcase $showcase, private PriceReceipt $receipt, private PriceGrid $grid, private CalculatorCatalog $calculator, private PriceAtlas $atlas, private FeatureSheet $features, private VarietyAtlas $varieties, private ColourChart $colourChart, private ReviewLedger $ledger, private VideoHall $videoHall) {}
 
     /**
      * The Customer Reviews page as the reviews route draws it: its words in the language shown; null while the page is not seeded, not
@@ -61,21 +77,63 @@ final readonly class InfoPages
      */
     public function section(InfoPageKey $key, string $locale): array
     {
-        // The models page is where a service region page sends the visitor for the whole range, so it lists every product.
-        $products = match ($key) {
-            InfoPageKey::Models => $this->catalogueCards($locale),
-            InfoPageKey::Prices => $this->catalogueCards($locale, config()->integer('listing.catalog_page_products')),
-            default => [],
-        };
+        // The models page is where a service region page sends the visitor for the whole range: it shows every made-to-measure
+        // product on the shelf of its model family (spec 102). Only while no family has a priced line yet (a new shop) does it fall
+        // back to the flat grid of the range, so the promise of the region pages still holds.
+        $showcase = $key === InfoPageKey::Models ? $this->showcase->for($locale) : null;
+        $showcase = $showcase !== null && $showcase['families'] !== [] ? $showcase : null;
+        // The prices page shows no product grid (spec 103): its price list links every model, and the grid's pictures were most of
+        // its weight.
+        $products = $key === InfoPageKey::Models && $showcase === null ? $this->catalogueCards($locale) : [];
+        $isPrices = $key === InfoPageKey::Prices;
 
         return [
             'key' => $key->value,
             'products' => $products,
-            'varieties' => $key === InfoPageKey::Varieties ? $this->catalogs->cards($locale) : [],
-            'colours' => $key === InfoPageKey::Colours ? $this->colours($locale) : [],
+            // The colours page is a colour chart: every fabric colour by tone, with the models that carry it (spec 107).
+            'colourChart' => $key === InfoPageKey::Colours ? $this->colourChart->for($locale) : null,
             'calculator' => $key === InfoPageKey::PriceCalculator,
             'reviews' => $key === InfoPageKey::Reviews,
-            'atlas' => $key === InfoPageKey::Prices ? $this->priceList->for($locale) : null,
+            'atlas' => $isPrices ? $this->priceList->for($locale) : null,
+            'showcase' => $showcase,
+            'receipt' => $isPrices ? $this->receipt->for($locale) : null,
+            'grid' => $isPrices ? $this->grid->for($locale) : null,
+            'calculatorPath' => $isPrices ? $this->path(InfoPageKey::PriceCalculator, $locale) : null,
+            'examples' => $key === InfoPageKey::PriceCalculator ? $this->calculatorExamples($locale) : null,
+            // The features page is a technical sheet of the blind, read from the published products (spec 105).
+            'features' => $key === InfoPageKey::Features ? $this->features->for($locale) : null,
+            // The varieties page maps the kinds of pleated blind on four axes, each variety a link to its own page (spec 106).
+            'varietyAtlas' => $key === InfoPageKey::Varieties ? $this->varieties->for($locale, $this->modelsPath($locale)) : null,
+            // The reviews page is a review ledger: the scale, the publication rules and every review newest first (spec 109).
+            'ledger' => $key === InfoPageKey::Reviews ? $this->ledger->firstPage($locale) : null,
+            // The video page is a hall: the featured video in the player and every published video as a cover in the list (spec 110).
+            'videos' => $key === InfoPageKey::Videos ? $this->videoHall->for($locale) : null,
+        ];
+    }
+
+    /**
+     * The price calculator page's worked examples (spec 104): the windows of the setting priced with the calculator's first product,
+     * the one the formula band works through (the first that rounds up and is billed by its area, else the first), and the date of
+     * the last price change; null while the shop has no model to price with.
+     *
+     * @return CalculatorExamples|null
+     */
+    private function calculatorExamples(string $locale): ?array
+    {
+        $examples = $this->calculator->examples($locale);
+
+        if ($examples['product'] === null || $examples['rows'] === []) {
+            return null;
+        }
+
+        $worked = array_find($examples['rows'], static fn (array $row): bool => $row['window']['rounded'] && ! $row['window']['flat']) ?? $examples['rows'][0];
+
+        return [
+            'product' => $examples['product'],
+            'model' => $this->calculator->models($locale)[0]['name'] ?? '',
+            'rows' => $examples['rows'],
+            'worked' => $worked,
+            'updated' => $this->atlas->updatedAt()?->toIso8601String(),
         ];
     }
 
@@ -128,26 +186,5 @@ final readonly class InfoPages
             ->orderBy('catalog_sort_key')->orderBy('id')
             ->when($limit !== null, static fn ($query) => $query->limit((int) $limit))
             ->pluck('id')->all()));
-    }
-
-    /**
-     * The active colours in their order, with the name in the language shown (a colour without a name there is left out).
-     *
-     * @return list<array{name: string, hex: string}>
-     */
-    private function colours(string $locale): array
-    {
-        $names = ColourTranslation::query()->where('locale', $locale)->pluck('name', 'colour_id');
-        $colours = [];
-
-        foreach (Colour::query()->where('is_active', true)->orderBy('sort_order')->orderBy('id')->get() as $colour) {
-            $name = $names->get($colour->id);
-
-            if (is_string($name) && $name !== '') {
-                $colours[] = ['name' => $name, 'hex' => $colour->colour_hex];
-            }
-        }
-
-        return $colours;
     }
 }

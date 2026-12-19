@@ -10,6 +10,8 @@
      data-gtm="{{ $gtm }}"
      data-pixel="{{ $pixel }}"
      data-ahrefs="{{ $ahrefs }}"
+     data-adsense="{{ $adsense }}"
+     data-adsense-open="{{ $adsenseOpen ? 1 : 0 }}"
      data-app-agent="{{ $appAgent }}">
     {{-- Hidden until the script finds no stored choice, so it never flashes for a visitor who has answered (ADR-0746). --}}
     <section wire:ignore data-consent-banner hidden role="dialog" aria-modal="false" aria-labelledby="cookie-banner-title{{ $inline ? '-inline' : '' }}" class="fixed inset-x-0 bottom-(--tab-bar-offset) z-(--z-dropdown) max-h-[var(--consent-banner-max-height,50svh)] overflow-y-auto overscroll-contain border-t border-border-subtle bg-surface px-card-compact py-title-desc lg:p-title-desc lg:bottom-4 lg:inset-s-auto lg:inset-e-4 corner-card lg:border">

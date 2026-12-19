@@ -87,7 +87,7 @@
      "items": [
       "<strong>Cam duvar ya da oda bölme mi?</strong> Öyleyse panel sistemine bakın; değilse bir sonraki soruya geçilir.",
       "<strong>Camınız şekilli mi?</strong> Öyleyse plise sipariş ölçüsüyle gelir; dikdörtgense son soruya bakın.",
-      "<strong>Delik açabilir misiniz?</strong> Matkap yasaksa plisenin kanca, yapışkan ve klemmfix yolları devrededir."
+      "<strong>Delik açabilir misiniz?</strong> Matkap yasaksa plisenin yapışkan ve klemmfix yolları devrededir."
      ]
     },
     {
@@ -124,7 +124,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Delik açmak şart mı? Plisede değil. Kancalı, vidalı, yapışkanlı ve klemmfix çeşitler bulunur. Klemmfix yaylı ve kablosuzdur; cam kanadına matkapsız oturur. Kancalı model açılır camlarda kolayca takılıp çıkarılır. Vida isteyen model, PVC pencere ile sabit balkon camına gider. Ray montajının yöntemini ürün bilgisinden öğrenin; sitede bu konuda ayrıntı yok. Plisede ölçü iç cam kenarından alınır, her açılır kanat ayrı yazılır. Keşif randevusu, hizmet bölgesindekiler için ücret doğurmaz. Rehber sitededir. Kiracılar için kancalı, klemmfix çeşitler doğramada iz bırakmaz.</p>"
+     "text": "<p>Delik açmak şart mı? Plisede değil. Kancalı, vidalı, yapışkanlı ve klemmfix çeşitler bulunur. Klemmfix yaylı ve kablosuzdur; cam kanadına matkapsız oturur. Kancalı model cam balkon kanadında kolayca takılıp çıkarılır. Vida isteyen model, PVC pencere ile sabit balkon camına gider. Ray montajının yöntemini ürün bilgisinden öğrenin; sitede bu konuda ayrıntı yok. Plisede ölçü iç cam kenarından alınır, her açılır kanat ayrı yazılır. Keşif randevusu, hizmet bölgesindekiler için ücret doğurmaz. Rehber sitededir. Kiracılar için yapışkanlı ve klemmfix çeşitler doğramada delik açmaz.</p>"
     },
     {
      "type": "heading",
@@ -141,7 +141,7 @@
      "ordered": false,
      "items": [
       "Eğimli, üçgen, trapez veya yuvarlak camın biçimine göre kesilir.",
-      "Kanca, yapışkan ya da klemmfix ile matkapsız monte edilir.",
+      "Yapışkan ya da klemmfix ile matkapsız monte edilir.",
       "Çift yönlü açılışla perdenin yalnız ilgili parçası oynar.",
       "Zincir, ipsiz sistem ya da motor arasından seçilir.",
       "Nemli bir bezle temizliği tamamlanır."
@@ -220,7 +220,7 @@
       },
       {
        "question": "Kiralık evde hangisi daha uygun?",
-       "answer": "<p>Matkap kullanılamıyorsa plisenin kancalı, yapışkanlı veya klemmfix modeli iş görür. Ray düzeninin montaj yöntemi için ürün bilgisine bakın; sitede ayrıntı yer almıyor.</p>"
+       "answer": "<p>Matkap kullanılamıyorsa plisenin yapışkanlı veya klemmfix modeli iş görür. Ray düzeninin montaj yöntemi için ürün bilgisine bakın; sitede ayrıntı yer almıyor.</p>"
       }
      ]
     }
@@ -312,7 +312,7 @@
      "items": [
       "<strong>A glass wall or a room divider?</strong> If so, look at a panel system; if not, move on to the next question.",
       "<strong>Is your glass shaped?</strong> If so, the pleated blind comes made to measure; if it is rectangular, look at the last question.",
-      "<strong>Can you drill?</strong> If a drill is out, the pleated blind’s hook-on, adhesive and klemmfix routes come into play."
+      "<strong>Can you drill?</strong> If a drill is out, the pleated blind’s adhesive and klemmfix routes come into play."
      ]
     },
     {
@@ -349,7 +349,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Is drilling a must? Not with a pleated blind. There are hook-on, screw-mounted, adhesive and klemmfix types. Klemmfix is spring-tensioned and cordless; it sits on the window sash without a drill. The hook-on model is easy to mount and remove on opening windows. The model that takes screws goes on PVC windows and fixed balcony glass. Find out the track installation method from the product information; the site gives no details on this. For a pleated blind, measure from the inner glass edge and enter each opening sash separately. The survey appointment costs nothing for those in the service area. The guide is on the site. For renters, the hook-on and klemmfix types leave no marks on the frame.</p>"
+     "text": "<p>Is drilling a must? Not with a pleated blind. There are hook-on, screw-mounted, adhesive and klemmfix types. Klemmfix is spring-tensioned and cordless; it sits on the window sash without a drill. The hook-on model is easy to mount and remove on glass balcony sashes. The model that takes screws goes on PVC windows and fixed balcony glass. Find out the track installation method from the product information; the site gives no details on this. For a pleated blind, measure from the inner glass edge and enter each opening sash separately. The survey appointment costs nothing for those in the service area. The guide is on the site. For renters, the adhesive and klemmfix types drill no holes in the frame.</p>"
     },
     {
      "type": "heading",
@@ -366,7 +366,7 @@
      "ordered": false,
      "items": [
       "It is cut to the shape of angled, triangular, trapezoidal or round glass.",
-      "It is mounted without a drill using hooks, adhesive or klemmfix.",
+      "It is mounted without a drill using adhesive or klemmfix.",
       "With two-way opening, only the relevant part of the blind moves.",
       "You choose between a chain, a cordless system or a motor.",
       "Cleaning is done with a damp cloth."
@@ -445,7 +445,7 @@
       },
       {
        "question": "Which one suits a rental home better?",
-       "answer": "<p>If you cannot drill, the hook-on, adhesive or klemmfix model of the pleated blind does the job. For the installation method of the track system, see the product information; the site gives no details.</p>"
+       "answer": "<p>If you cannot drill, the adhesive or klemmfix model of the pleated blind does the job. For the installation method of the track system, see the product information; the site gives no details.</p>"
       }
      ]
     }
@@ -537,7 +537,7 @@
      "items": [
       "<strong>Glaswand oder Raumteiler?</strong> Dann sehen Sie sich ein Paneelsystem an; wenn nicht, gehen Sie zur nächsten Frage.",
       "<strong>Ist Ihr Glas eine Sonderform?</strong> Dann kommt das Plissee nach Maß; bei einem Rechteck schauen Sie auf die letzte Frage.",
-      "<strong>Dürfen Sie bohren?</strong> Ist der Bohrer tabu, kommen die Wege des Plissees mit Haken, Klebung und Klemmfix ins Spiel."
+      "<strong>Dürfen Sie bohren?</strong> Ist der Bohrer tabu, kommen die Wege des Plissees mit Klebung und Klemmfix ins Spiel."
      ]
     },
     {
@@ -574,7 +574,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Muss gebohrt werden? Beim Plissee nicht. Es gibt Varianten mit Haken, zum Schrauben, zum Kleben und als Klemmfix. Klemmfix hat Federspannung und ist kabellos; es sitzt ohne Bohrer am Fensterflügel. Das Modell mit Haken lässt sich an Fenstern zum Öffnen leicht anbringen und abnehmen. Das Modell, das Schrauben verlangt, gehört an PVC-Fenster und fest stehende Balkonverglasungen. Die Montageart der Schienenanlage erfahren Sie aus den Produktangaben; die Seite nennt dazu keine Einzelheiten. Beim Plissee messen Sie am inneren Glasrand und tragen jeden Öffnungsflügel einzeln ein. Der Aufmaß-Termin kostet im Servicegebiet nichts. Die Anleitung finden Sie auf der Seite. Für Mieter hinterlassen die Varianten mit Haken und Klemmfix keine Spuren am Rahmen.</p>"
+     "text": "<p>Muss gebohrt werden? Beim Plissee nicht. Es gibt Varianten mit Haken, zum Schrauben, zum Kleben und als Klemmfix. Klemmfix hat Federspannung und ist kabellos; es sitzt ohne Bohrer am Fensterflügel. Das Modell mit Haken lässt sich am Glasbalkonflügel leicht anbringen und abnehmen. Das Modell, das Schrauben verlangt, gehört an PVC-Fenster und fest stehende Balkonverglasungen. Die Montageart der Schienenanlage erfahren Sie aus den Produktangaben; die Seite nennt dazu keine Einzelheiten. Beim Plissee messen Sie am inneren Glasrand und tragen jeden Öffnungsflügel einzeln ein. Der Aufmaß-Termin kostet im Servicegebiet nichts. Die Anleitung finden Sie auf der Seite. Für Mieter hinterlassen die Varianten mit Klebung und Klemmfix keine Bohrlöcher am Rahmen.</p>"
     },
     {
      "type": "heading",
@@ -591,7 +591,7 @@
      "ordered": false,
      "items": [
       "Es wird auf die Form von schrägem, dreieckigem, trapezförmigem oder rundem Glas zugeschnitten.",
-      "Es wird mit Haken, Klebung oder Klemmfix ohne Bohrer montiert.",
+      "Es wird mit Klebung oder Klemmfix ohne Bohrer montiert.",
       "Bei der Öffnung in zwei Richtungen bewegt sich nur der betreffende Teil des Plissees.",
       "Sie wählen zwischen Kette, System ohne Schnur und Motor.",
       "Die Reinigung gelingt mit einem feuchten Tuch."
@@ -670,7 +670,7 @@
       },
       {
        "question": "Was passt besser in eine Mietwohnung?",
-       "answer": "<p>Darf nicht gebohrt werden, leistet das Plissee mit Haken, Klebung oder Klemmfix gute Dienste. Zur Montageart der Schienenanlage lesen Sie die Produktangaben; die Seite nennt keine Einzelheiten.</p>"
+       "answer": "<p>Darf nicht gebohrt werden, leistet das Plissee mit Klebung oder Klemmfix gute Dienste. Zur Montageart der Schienenanlage lesen Sie die Produktangaben; die Seite nennt keine Einzelheiten.</p>"
       }
      ]
     }
@@ -762,7 +762,7 @@
      "items": [
       "<strong>Un mur de verre ou une séparation de pièce ?</strong> Si oui, regardez un système à panneaux ; sinon, passez à la question suivante.",
       "<strong>Votre vitre est-elle de forme spéciale ?</strong> Si oui, le plissé est livré sur mesure ; si elle est rectangulaire, regardez la dernière question.",
-      "<strong>Pouvez-vous percer ?</strong> Si la perceuse est interdite, les voies du plissé à crochets, adhésive et klemmfix entrent en jeu."
+      "<strong>Pouvez-vous percer ?</strong> Si la perceuse est interdite, les voies du plissé adhésive et klemmfix entrent en jeu."
      ]
     },
     {
@@ -799,7 +799,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Faut-il percer ? Pas avec le plissé. Il existe des versions à crochets, à visser, adhésive et klemmfix. Le klemmfix est à ressort et sans fil ; il se pose sans perceuse sur le battant. Le modèle à crochets se pose et se retire facilement sur les fenêtres ouvrantes. Le modèle qui demande des vis va sur les fenêtres en PVC et les vitres fixes de balcon. La méthode de pose des rails se lit dans les informations du produit ; le site ne donne aucun détail à ce sujet. Pour le plissé, la mesure se prend au bord intérieur de la vitre et chaque battant ouvrant s’inscrit à part. La visite de relevé ne coûte rien dans la zone de service. Le guide se trouve sur le site. Pour les locataires, les versions à crochets et klemmfix ne laissent pas de traces sur le cadre.</p>"
+     "text": "<p>Faut-il percer ? Pas avec le plissé. Il existe des versions à crochets, à visser, adhésive et klemmfix. Le klemmfix est à ressort et sans fil ; il se pose sans perceuse sur le battant. Le modèle à crochets se pose et se retire facilement sur l’ouvrant d’un balcon vitré. Le modèle qui demande des vis va sur les fenêtres en PVC et les vitres fixes de balcon. La méthode de pose des rails se lit dans les informations du produit ; le site ne donne aucun détail à ce sujet. Pour le plissé, la mesure se prend au bord intérieur de la vitre et chaque battant ouvrant s’inscrit à part. La visite de relevé ne coûte rien dans la zone de service. Le guide se trouve sur le site. Pour les locataires, les versions adhésive et klemmfix ne percent pas le cadre.</p>"
     },
     {
      "type": "heading",
@@ -816,7 +816,7 @@
      "ordered": false,
      "items": [
       "Il se découpe selon la forme d’une vitre inclinée, triangulaire, trapézoïdale ou ronde.",
-      "Il se monte sans perceuse avec des crochets, de l’adhésif ou du klemmfix.",
+      "Il se monte sans perceuse avec de l’adhésif ou du klemmfix.",
       "Avec l’ouverture dans les deux sens, seule la partie concernée du store bouge.",
       "On choisit entre une chaînette, un système sans cordon ou un moteur.",
       "Le nettoyage se fait avec un chiffon humide."
@@ -895,7 +895,7 @@
       },
       {
        "question": "Lequel convient le mieux à un logement en location ?",
-       "answer": "<p>Si l’on ne peut pas percer, le plissé à crochets, adhésif ou klemmfix fait l’affaire. Pour la méthode de pose du système à rails, consultez les informations du produit ; le site ne donne aucun détail.</p>"
+       "answer": "<p>Si l’on ne peut pas percer, le plissé adhésif ou klemmfix fait l’affaire. Pour la méthode de pose du système à rails, consultez les informations du produit ; le site ne donne aucun détail.</p>"
       }
      ]
     }
@@ -987,7 +987,7 @@
      "items": [
       "<strong>Een glazen wand of een kamerverdeler?</strong> Dan kijkt u naar een paneelsysteem; zo niet, ga dan naar de volgende vraag.",
       "<strong>Heeft uw glas een bijzondere vorm?</strong> Dan komt het plisségordijn op maat; is het rechthoekig, kijk dan naar de laatste vraag.",
-      "<strong>Mag u boren?</strong> Is de boor taboe, dan komen de wegen van het plisségordijn met haken, klevend en klemmfix in beeld."
+      "<strong>Mag u boren?</strong> Is de boor taboe, dan komen de wegen van het plisségordijn klevend en met klemmfix in beeld."
      ]
     },
     {
@@ -1024,7 +1024,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Moet er geboord worden? Bij het plisségordijn niet. Er zijn types met haken, om te schroeven, klevend en klemmfix. Klemmfix is veerspannend en snoerloos; het zit zonder boor aan de raamvleugel. Het model met haken is bij te openen ramen makkelijk te plaatsen en te verwijderen. Het model dat schroeven vraagt, hoort bij pvc-ramen en vaste balkonbeglazing. De montagemethode van de rail leest u in de productinformatie; de site geeft hierover geen details. Bij het plisségordijn meet u aan de binnenrand van het glas en voert u elke openslaande vleugel apart in. De opmeetafspraak kost in het servicegebied niets. De gids staat op de site. Voor huurders laten de types met haken en klemmfix geen sporen na op het kozijn.</p>"
+     "text": "<p>Moet er geboord worden? Bij het plisségordijn niet. Er zijn types met haken, om te schroeven, klevend en klemmfix. Klemmfix is veerspannend en snoerloos; het zit zonder boor aan de raamvleugel. Het model met haken is bij de vleugel van een glazen balkon makkelijk te plaatsen en te verwijderen. Het model dat schroeven vraagt, hoort bij pvc-ramen en vaste balkonbeglazing. De montagemethode van de rail leest u in de productinformatie; de site geeft hierover geen details. Bij het plisségordijn meet u aan de binnenrand van het glas en voert u elke openslaande vleugel apart in. De opmeetafspraak kost in het servicegebied niets. De gids staat op de site. Voor huurders vragen de types klevend en klemmfix geen boorgaten in het kozijn.</p>"
     },
     {
      "type": "heading",
@@ -1041,7 +1041,7 @@
      "ordered": false,
      "items": [
       "Het wordt op maat gesneden naar de vorm van schuin, driehoekig, trapeziumvormig of rond glas.",
-      "Het wordt zonder boor gemonteerd met haken, kleefmiddel of klemmfix.",
+      "Het wordt zonder boor gemonteerd met kleefmiddel of klemmfix.",
       "Bij het openen in twee richtingen beweegt alleen het betreffende deel van het gordijn.",
       "U kiest tussen een ketting, een systeem zonder koord of een motor.",
       "Schoonmaken lukt met een vochtige doek."
@@ -1120,7 +1120,7 @@
       },
       {
        "question": "Welke past beter bij een huurwoning?",
-       "answer": "<p>Mag u niet boren, dan voldoet het plisségordijn met haken, klevend of klemmfix. Voor de montagemethode van het railsysteem leest u de productinformatie; de site geeft geen details.</p>"
+       "answer": "<p>Mag u niet boren, dan voldoet het plisségordijn klevend of met klemmfix. Voor de montagemethode van het railsysteem leest u de productinformatie; de site geeft geen details.</p>"
       }
      ]
     }

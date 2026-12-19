@@ -29,7 +29,7 @@
                 </div>
                 <x-store.checkbox :name="$field('consent')" :id="$field('consent')" :label="__('corporate.newsletter.consent')" value="1" required :error="$consentError" />
                 @if ($privacyHref !== null)
-                    <p><x-store.link :href="$privacyHref" :standalone="true" class="type-body underline">{{ __('corporate.form.privacy') }}</x-store.link></p>
+                    <p><x-store.link :href="$privacyHref" :standalone="true" class="type-body">{{ __('corporate.form.privacy') }}</x-store.link></p>
                 @endif
             </x-store.fieldset>
         </form>

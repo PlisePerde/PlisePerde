@@ -35,7 +35,7 @@
         @endunless
 
         @if ($code === 404 && ($defaultLanguageUrl = app(\App\Services\Errors\DefaultLanguageLink::class)->for(request(), $locale)) !== null)
-            <p data-default-language><a href="{{ $defaultLanguageUrl }}" hreflang="{{ app(\App\Services\Localization\Locales::class)->default()->language_tag }}" class="tap inline-flex min-h-11 items-center break-words underline">{{ __('storefront_states.error_default_language') }}</a></p>
+            <p data-default-language><a href="{{ $defaultLanguageUrl }}" hreflang="{{ app(\App\Services\Localization\Locales::class)->default()->language_tag }}" class="tap inline-flex min-h-11 items-center break-words">{{ __('storefront_states.error_default_language') }}</a></p>
         @endif
 
         @if ($code === 404 && ($availableLanguages = app(\App\Services\Errors\AvailableLanguageLinks::class)->for(request(), $locale)) !== [])
@@ -43,7 +43,7 @@
                 <h2 id="error-languages" class="type-section-title">{{ __('storefront_states.error_available_languages') }}</h2>
                 <ul class="flex flex-wrap gap-stack">
                     @foreach ($availableLanguages as $language)
-                        <li><a href="{{ $language['url'] }}" hreflang="{{ $language['tag'] }}" class="tap inline-flex min-h-11 items-center underline">{{ $language['name'] }}</a></li>
+                        <li><a href="{{ $language['url'] }}" hreflang="{{ $language['tag'] }}" class="tap inline-flex min-h-11 items-center">{{ $language['name'] }}</a></li>
                     @endforeach
                 </ul>
             </section>

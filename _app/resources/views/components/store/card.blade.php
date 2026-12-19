@@ -28,7 +28,7 @@
         @if ($title !== null)
             <{{ $headingTag }} id="{{ $titleId }}" class="type-card-title break-words text-(color:--card-heading)">
                 @if ($href !== null)
-                    <x-store.link :href="$href" :mark="false" data-card-link class="text-text-strong after:absolute after:inset-0 focus-visible:outline-none group-hover/card:underline">{{ $title }}</x-store.link>
+                    <x-store.link :href="$href" :mark="false" data-card-link class="text-text-strong after:absolute after:inset-0 focus-visible:outline-none">{{ $title }}</x-store.link>
                 @else
                     {{ $title }}
                 @endif

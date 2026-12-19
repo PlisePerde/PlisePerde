@@ -1,4 +1,4 @@
-<x-store.layout :title="__('store.cookies.preferences')" store-page="cookie.preferences" robots="noindex, follow">
+<x-store.layout :title="__('store.cookies.preferences')" store-page="cookie.preferences">
     <x-slot:header>
         <x-store.header />
     </x-slot:header>

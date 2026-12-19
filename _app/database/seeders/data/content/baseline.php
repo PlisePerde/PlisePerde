@@ -349,23 +349,6 @@ return [
                 0 => '47326394190d32099aaf9fad49c6a7a88a10a83cb68a5305f755aa42d9576304',
             ],
         ],
-        'garanti-kosullari' => [
-            'de' => [
-                0 => '37ff7296aa83db804ddecbf8668e339d9cf221e206229c215ff3518a71a6994f',
-            ],
-            'en' => [
-                0 => '210715f3c780d7a66c7edc588333165b600bb8ece618dda8c9bb284a4c36d233',
-            ],
-            'fr' => [
-                0 => '6ed677f4cbde808777f87dfc8edf813e21f046d028bd4a793f1c006a583dd22a',
-            ],
-            'nl' => [
-                0 => '11007e2a7c2c4677aa4c0e85dbca365d157ad11552cfaf88bc48102e42e9e5c5',
-            ],
-            'tr' => [
-                0 => '06e07f36313ba8a607290038ed7922988bcebf04eaece07a7894c50f3671ce07',
-            ],
-        ],
         'hakkimizda' => [
             'de' => [
                 0 => 'aa5598c670c7f9c9ab8594d942390dad96b52631bfb78d060476b9a719365947',

@@ -42,7 +42,7 @@
     <div class="flex min-w-0 flex-col gap-stack border-t border-border px-card-compact pb-card sm:px-card">
         <livewire:store.bank-transfer-receipt-form :order-id="$order->id" />
         @if ($receiptWhatsApp)
-            <p class="type-caption"><x-store.link :href="$receiptWhatsApp" :standalone="true" class="underline" rel="noopener" data-receipt-whatsapp>{{ __('order_page.transfer.whatsapp') }}</x-store.link></p>
+            <p class="type-caption"><x-store.link :href="$receiptWhatsApp" :standalone="true" rel="noopener" data-receipt-whatsapp>{{ __('order_page.transfer.whatsapp') }}</x-store.link></p>
         @endif
     </div>
 </section>

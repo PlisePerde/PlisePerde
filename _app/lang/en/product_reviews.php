@@ -29,7 +29,9 @@ return [
         'intro' => 'Store reviews from customers who have received their orders.',
         'empty' => 'There are no published store reviews yet.',
         'badge' => ':average / 5 · :count',
-        'store_label' => 'Store Rating',
+        'score' => ':average / 5',
+        'store_label' => 'Store Reviews',
+        'product_label' => 'Product Reviews',
         'all' => 'All Customer Reviews',
     ],
     'form' => [

@@ -124,7 +124,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Delik açmak mümkün müdür? Bu soru kiracıları en çok ilgilendirir. Plisede kancalı, vidalı, yapışkanlı ve klemmfix türler vardır. Klemmfix, cam kanadına delmeden bağlanan, kablosuz yay gergili bir mekanizmadır. Kancalı model açılır camlarda kolay takılıp çıkarılır. Vidalı model PVC pencerede ve açılmayan cam balkon camında kullanılır. Duet için montaj ayrıntısı doğrulanmadı; üreticiden öğrenin. Plisede ölçü iç cam yüzeyinden alınır, her açılır kanat ayrı yazılır. Hizmet bölgesindeyseniz ölçüyü yerinde alacak keşif ziyareti bedelsizdir. Rehber sitede mevcuttur. Takılıp çıkarılabilen çeşit, taşınırken perdeyi de götürmenizi sağlar.</p>"
+     "text": "<p>Delik açmak mümkün müdür? Bu soru kiracıları en çok ilgilendirir. Plisede kancalı, vidalı, yapışkanlı ve klemmfix türler vardır. Klemmfix, cam kanadına delmeden bağlanan, kablosuz yay gergili bir mekanizmadır. Kancalı model cam balkon kanadında kolay takılıp çıkarılır. Vidalı model PVC pencerede ve açılmayan cam balkon camında kullanılır. Duet için montaj ayrıntısı doğrulanmadı; üreticiden öğrenin. Plisede ölçü iç cam yüzeyinden alınır, her açılır kanat ayrı yazılır. Hizmet bölgesindeyseniz ölçüyü yerinde alacak keşif ziyareti bedelsizdir. Rehber sitede mevcuttur. Takılıp çıkarılabilen çeşit, taşınırken perdeyi de götürmenizi sağlar.</p>"
     },
     {
      "type": "heading",
@@ -141,7 +141,7 @@
      "ordered": false,
      "items": [
       "Biçimli camlara (üçgen, trapez, yuvarlak, eğimli) sipariş ölçüsüyle uyar.",
-      "Matkap istemeyen üç yol sunar: kancalı, yapışkanlı ve klemmfix.",
+      "Matkap istemeyen yollar sunar: yapışkanlı, klemmfix ve cam balkonda kancalı.",
       "İki yönlü açılış sayesinde alt kısmı kapalı tutup üstü açabilirsiniz.",
       "Zincirli, ipsiz ve motorlu mekanizmalar bulunur.",
       "Katlanıp toplandığında kompakt kalır."
@@ -220,7 +220,7 @@
       },
       {
        "question": "Kiralık evde hangisi daha uygun?",
-       "answer": "<p>Delik açmak istemiyorsanız plisenin kancalı, yapışkanlı ya da klemmfix seçenekleri uygundur. Duette için montaj ayrıntısı doğrulanmadı; satın almadan önce üreticiye danışın.</p>"
+       "answer": "<p>Delik açmak istemiyorsanız plisenin yapışkanlı ya da klemmfix seçenekleri uygundur. Duette için montaj ayrıntısı doğrulanmadı; satın almadan önce üreticiye danışın.</p>"
       }
      ]
     }
@@ -349,7 +349,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Is drilling possible? This question matters most to renters. Pleated blinds come in hook-on, screw-mounted, adhesive and klemmfix types. Klemmfix is a cordless, spring-tensioned mechanism that attaches to the window sash without drilling. The hook-on model is easy to mount and remove on opening windows. The screw-mounted model is used on PVC windows and on fixed glass balcony panes. For Duette, the installation details were not verified; ask the manufacturer. For a pleated blind, measure the inner glass surface and enter each opening sash separately. If you are in the service area, the survey visit that takes the measurements on site is free. The guide is on the site. A type that can be mounted and removed lets you take the blind with you when you move.</p>"
+     "text": "<p>Is drilling possible? This question matters most to renters. Pleated blinds come in hook-on, screw-mounted, adhesive and klemmfix types. Klemmfix is a cordless, spring-tensioned mechanism that attaches to the window sash without drilling. The hook-on model is easy to mount and remove on glass balcony sashes. The screw-mounted model is used on PVC windows and on fixed glass balcony panes. For Duette, the installation details were not verified; ask the manufacturer. For a pleated blind, measure the inner glass surface and enter each opening sash separately. If you are in the service area, the survey visit that takes the measurements on site is free. The guide is on the site. A type that can be mounted and removed lets you take the blind with you when you move.</p>"
     },
     {
      "type": "heading",
@@ -366,7 +366,7 @@
      "ordered": false,
      "items": [
       "It fits shaped glass (triangular, trapezoidal, round, angled) with a made-to-measure order.",
-      "It offers three ways to avoid a drill: hook-on, adhesive and klemmfix.",
+      "It offers ways to avoid a drill: adhesive, klemmfix and, on glass balconies, hook-on.",
       "Thanks to two-way opening, you can keep the bottom closed and open the top.",
       "Chain, cordless and motorized mechanisms are available.",
       "It stays compact when folded and gathered."
@@ -445,7 +445,7 @@
       },
       {
        "question": "Which one suits a rental home better?",
-       "answer": "<p>If you do not want to drill, the hook-on, adhesive or klemmfix options of the pleated blind are suitable. For Duette, the installation details were not verified; ask the manufacturer before you buy.</p>"
+       "answer": "<p>If you do not want to drill, the adhesive or klemmfix options of the pleated blind are suitable. For Duette, the installation details were not verified; ask the manufacturer before you buy.</p>"
       }
      ]
     }
@@ -574,7 +574,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Ist Bohren möglich? Diese Frage betrifft Mieter am meisten. Plissees gibt es mit Haken, zum Schrauben, zum Kleben und als Klemmfix. Klemmfix ist ein kabelloser Mechanismus mit Federspannung, der ohne Bohren am Fensterflügel hält. Das Modell mit Haken lässt sich an Fenstern zum Öffnen leicht anbringen und abnehmen. Das Modell zum Schrauben kommt an PVC-Fenstern und an fest stehenden Balkonverglasungen zum Einsatz. Zur Montage von Duette wurden keine Einzelheiten geprüft; fragen Sie den Hersteller. Beim Plissee messen Sie an der inneren Glasfläche und tragen jeden Öffnungsflügel einzeln ein. Im Servicegebiet ist der Termin kostenlos, bei dem das Maß vor Ort genommen wird. Die Anleitung finden Sie auf der Seite. Eine abnehmbare Variante erlaubt es, das Plissee beim Umzug mitzunehmen.</p>"
+     "text": "<p>Ist Bohren möglich? Diese Frage betrifft Mieter am meisten. Plissees gibt es mit Haken, zum Schrauben, zum Kleben und als Klemmfix. Klemmfix ist ein kabelloser Mechanismus mit Federspannung, der ohne Bohren am Fensterflügel hält. Das Modell mit Haken lässt sich am Glasbalkonflügel leicht anbringen und abnehmen. Das Modell zum Schrauben kommt an PVC-Fenstern und an fest stehenden Balkonverglasungen zum Einsatz. Zur Montage von Duette wurden keine Einzelheiten geprüft; fragen Sie den Hersteller. Beim Plissee messen Sie an der inneren Glasfläche und tragen jeden Öffnungsflügel einzeln ein. Im Servicegebiet ist der Termin kostenlos, bei dem das Maß vor Ort genommen wird. Die Anleitung finden Sie auf der Seite. Eine abnehmbare Variante erlaubt es, das Plissee beim Umzug mitzunehmen.</p>"
     },
     {
      "type": "heading",
@@ -591,7 +591,7 @@
      "ordered": false,
      "items": [
       "Es passt per Maßbestellung auf Formglas (dreieckig, trapezförmig, rund, schräg).",
-      "Es bietet drei Wege ohne Bohrer: mit Haken, Klebung und Klemmfix.",
+      "Es bietet Wege ohne Bohrer: Klebung, Klemmfix und am Glasbalkon Haken.",
       "Dank der Öffnung in zwei Richtungen bleibt der untere Teil geschlossen, während sich der obere öffnet.",
       "Es gibt Mechanismen mit Kette, ohne Schnur und mit Motor.",
       "Gefaltet und zusammengeschoben bleibt es kompakt."
@@ -670,7 +670,7 @@
       },
       {
        "question": "Was passt besser in eine Mietwohnung?",
-       "answer": "<p>Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Haken, Klebung oder Klemmfix. Zur Montage von Duette wurden keine Einzelheiten geprüft; fragen Sie vor dem Kauf den Hersteller.</p>"
+       "answer": "<p>Wenn Sie nicht bohren möchten, eignen sich die Varianten des Plissees mit Klebung oder Klemmfix. Zur Montage von Duette wurden keine Einzelheiten geprüft; fragen Sie vor dem Kauf den Hersteller.</p>"
       }
      ]
     }
@@ -799,7 +799,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Peut-on percer ? Cette question concerne surtout les locataires. Le plissé existe en versions à crochets, à visser, adhésive et klemmfix. Le klemmfix est un mécanisme sans fil, à ressort, qui se fixe sur le battant sans percer. Le modèle à crochets se pose et se retire facilement sur les fenêtres ouvrantes. Le modèle à visser s’utilise sur les fenêtres en PVC et sur les vitres fixes de balcon. Pour Duette, le détail de la pose n’a pas été vérifié ; demandez au fabricant. Pour le plissé, la mesure se prend sur la surface intérieure de la vitre et chaque battant ouvrant s’inscrit à part. Dans la zone de service, la visite de relevé qui prend les mesures sur place est gratuite. Le guide se trouve sur le site. Une version amovible permet d’emporter le store en cas de déménagement.</p>"
+     "text": "<p>Peut-on percer ? Cette question concerne surtout les locataires. Le plissé existe en versions à crochets, à visser, adhésive et klemmfix. Le klemmfix est un mécanisme sans fil, à ressort, qui se fixe sur le battant sans percer. Le modèle à crochets se pose et se retire facilement sur l’ouvrant d’un balcon vitré. Le modèle à visser s’utilise sur les fenêtres en PVC et sur les vitres fixes de balcon. Pour Duette, le détail de la pose n’a pas été vérifié ; demandez au fabricant. Pour le plissé, la mesure se prend sur la surface intérieure de la vitre et chaque battant ouvrant s’inscrit à part. Dans la zone de service, la visite de relevé qui prend les mesures sur place est gratuite. Le guide se trouve sur le site. Une version amovible permet d’emporter le store en cas de déménagement.</p>"
     },
     {
      "type": "heading",
@@ -816,7 +816,7 @@
      "ordered": false,
      "items": [
       "Il s’adapte aux vitres de forme spéciale (triangulaire, trapézoïdale, ronde, inclinée) grâce à la commande sur mesure.",
-      "Il offre trois solutions sans perceuse : à crochets, adhésive et klemmfix.",
+      "Il offre des solutions sans perceuse : adhésive, klemmfix et, sur un balcon vitré, à crochets.",
       "Grâce à l’ouverture dans les deux sens, vous pouvez garder le bas fermé et ouvrir le haut.",
       "Des mécanismes à chaînette, sans cordon et motorisés existent.",
       "Il reste compact une fois plié et rassemblé."
@@ -895,7 +895,7 @@
       },
       {
        "question": "Lequel convient le mieux à un logement en location ?",
-       "answer": "<p>Si vous ne voulez pas percer, les versions du plissé à crochets, adhésive ou klemmfix conviennent. Pour Duette, le détail de la pose n’a pas été vérifié ; interrogez le fabricant avant l’achat.</p>"
+       "answer": "<p>Si vous ne voulez pas percer, les versions du plissé adhésive ou klemmfix conviennent. Pour Duette, le détail de la pose n’a pas été vérifié ; interrogez le fabricant avant l’achat.</p>"
       }
      ]
     }
@@ -1024,7 +1024,7 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Mag er geboord worden? Deze vraag raakt huurders het meest. Plisségordijnen bestaan met haken, om te schroeven, klevend en als klemmfix. Klemmfix is een snoerloos, veerspannend mechanisme dat zonder boren aan de raamvleugel vastzit. Het model met haken is bij te openen ramen makkelijk te plaatsen en te verwijderen. Het schroefmodel wordt gebruikt bij pvc-ramen en vaste balkonbeglazing. Voor Duette zijn de montagedetails niet gecontroleerd; vraag het de fabrikant. Bij het plisségordijn meet u aan de binnenkant van het glas en voert u elke openslaande vleugel apart in. In het servicegebied is de opmeetafspraak, waarbij de maten ter plaatse worden genomen, gratis. De gids staat op de site. Met een uitvoering die u kunt verwijderen, neemt u het gordijn mee als u verhuist.</p>"
+     "text": "<p>Mag er geboord worden? Deze vraag raakt huurders het meest. Plisségordijnen bestaan met haken, om te schroeven, klevend en als klemmfix. Klemmfix is een snoerloos, veerspannend mechanisme dat zonder boren aan de raamvleugel vastzit. Het model met haken is bij de vleugel van een glazen balkon makkelijk te plaatsen en te verwijderen. Het schroefmodel wordt gebruikt bij pvc-ramen en vaste balkonbeglazing. Voor Duette zijn de montagedetails niet gecontroleerd; vraag het de fabrikant. Bij het plisségordijn meet u aan de binnenkant van het glas en voert u elke openslaande vleugel apart in. In het servicegebied is de opmeetafspraak, waarbij de maten ter plaatse worden genomen, gratis. De gids staat op de site. Met een uitvoering die u kunt verwijderen, neemt u het gordijn mee als u verhuist.</p>"
     },
     {
      "type": "heading",
@@ -1041,7 +1041,7 @@
      "ordered": false,
      "items": [
       "Het past op glas met een bijzondere vorm (driehoekig, trapeziumvormig, rond, schuin) met een bestelling op maat.",
-      "Het biedt drie manieren zonder boor: met haken, klevend en klemmfix.",
+      "Het biedt manieren zonder boor: klevend, klemmfix en bij een glazen balkon met haken.",
       "Dankzij het openen in twee richtingen kunt u de onderkant dicht laten en de bovenkant openen.",
       "Er zijn mechanismen met ketting, zonder koord en met motor.",
       "Het blijft compact als het gevouwen en opgeschoven is."
@@ -1120,7 +1120,7 @@
       },
       {
        "question": "Welke past beter bij een huurwoning?",
-       "answer": "<p>Wilt u niet boren, dan zijn de uitvoeringen van het plisségordijn met haken, klevend of klemmfix geschikt. Voor Duette zijn de montagedetails niet gecontroleerd; vraag het de fabrikant voor u koopt.</p>"
+       "answer": "<p>Wilt u niet boren, dan zijn de klevende of klemmfix-uitvoeringen van het plisségordijn geschikt. Voor Duette zijn de montagedetails niet gecontroleerd; vraag het de fabrikant voor u koopt.</p>"
       }
      ]
     }

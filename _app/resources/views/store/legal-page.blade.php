@@ -14,7 +14,7 @@
         @endif
 
         @if ($code === 'kvkk_notice')
-            <p class="type-body"><x-store.link :href="app(\App\Services\Routing\StorePages::class)->url('privacy.request')" class="tap inline-flex min-h-11 items-center underline">{{ __('privacy_request.form.title') }}</x-store.link></p>
+            <p class="type-body"><x-store.link :href="app(\App\Services\Routing\StorePages::class)->url('privacy.request')" class="tap inline-flex min-h-11 items-center">{{ __('privacy_request.form.title') }}</x-store.link></p>
         @endif
 
         @if ($page['previous'] !== [])

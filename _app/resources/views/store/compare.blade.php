@@ -1,4 +1,4 @@
-<x-store.layout :title="__('product_compare.title')" store-page="compare" robots="noindex, follow" page-type="compare">
+<x-store.layout :title="__('product_compare.title')" store-page="compare" page-type="compare">
     <x-slot:header>
         <x-store.header />
     </x-slot:header>
@@ -9,6 +9,8 @@
         <livewire:store.comparison-table />
         <noscript><p>{{ __('product_compare.needs_script') }}</p></noscript>
     </section>
+
+    @include('store.partials.page-guide', ['page' => 'compare'])
 
     <x-slot:footer>
         <x-store.footer />

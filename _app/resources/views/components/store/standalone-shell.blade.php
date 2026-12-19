@@ -45,8 +45,8 @@
             <p>{{ $brand }}</p>
             @if ($contact !== null)
                 <p class="flex flex-wrap gap-x-6 gap-y-1">
-                    <a href="tel:{{ $contact['phone_e164'] }}" class="tap inline-flex min-h-11 items-center underline">{{ $contact['phone_display'] }}</a>
-                    <a href="{{ app(\App\Services\Messaging\WhatsAppChatLink::class)->to($contact['whatsapp_e164']) }}" class="tap inline-flex min-h-11 items-center underline">{{ __('errors.actions.whatsapp') }}</a>
+                    <a href="tel:{{ $contact['phone_e164'] }}" class="tap inline-flex min-h-11 items-center">{{ $contact['phone_display'] }}</a>
+                    <a href="{{ app(\App\Services\Messaging\WhatsAppChatLink::class)->to($contact['whatsapp_e164']) }}" class="tap inline-flex min-h-11 items-center">{{ __('errors.actions.whatsapp') }}</a>
                 </p>
             @endif
         </div>

@@ -2,122 +2,138 @@
  "locales": {
   "tr": {
    "title": "Plise Perde Nedir?",
-   "excerpt": "Plise perde, ısıyla kalıcı kıvrım verilmiş tek kat kumaşın iki profil arasında akordeon gibi katlandığı pencere kaplamasıdır.",
-   "meta_title": "Plise Perde Nedir? Tanımı, Yapısı ve Kullanım Yerleri",
-   "meta_description": "Plise Perde Nedir? Isıyla kalıcı kıvrım verilmiş tek kat kumaşın iki profil arasında katlandığı perdenin yapısı, kumaş grupları ve sınırları.",
+   "excerpt": "Plise perde, ısıyla kalıcı kat verilmiş kumaşın iki profil arasında akordeon gibi toplandığı iç mekân perdesidir; adın kökeni, tanımın dört koşulu ve tarihçesi.",
+   "meta_title": "Plise Perde Nedir? Tanımı, Adının Kökeni ve Tarihçesi",
+   "meta_description": "Plise Perde Nedir? Isıyla kalıcı kat verilmiş kumaşın akordeon gibi toplandığı perde: adın kökeni, plise sayılmanın dört koşulu, benzer türler, tarihçe.",
    "blocks": [
     {
      "type": "paragraph",
-     "text": "<p>Plise perde, ısıyla kalıcı kıvrım verilmiş kumaşın akordeon gibi katlandığı iç mekân perdesidir. Ad, Fransızca katlamak anlamındaki <em>“plisser”</em> fiilinden gelir. Almancadaki karşılığı “gefaltet” de bu anlama gelir. Kıvrım, perdenin kapalıyken de düzgün görünmesini sağlar. İki profil arasında gerilen yüzey, kapanınca birkaç santimetrelik bir pakete toplanır. Paketin kalınlığı açıklık boyuna bağlıdır. Açıkken cam neredeyse tümüyle görünür. Yapı tek katlıdır. Aralarında hava hücreleri taşıyan iki katmanlı <a href=\"/honeycomb-plise-perde/\">hücreli petek perde</a> farklı bir üründür. Tek kat plise ısıyı o kadar tutmaz. İkisi sık karıştırılır.</p>"
+     "text": "<p>Plise perde, ısıyla kalıcı kat verilmiş kumaşın akordeon gibi toplandığı bir iç mekân perdesidir. Doku bir boruya sarılmaz. Kendi kıvrımları üstüne kapanır ve yukarıda birkaç santimetrelik ince bir şerit bırakır. Açıldığında camın önünde düzgün, ritmik bir yüzey kurar. Ürün çoğunlukla cama, kasaya ya da kanada yakın oturur. Bu yakınlık, kornişin sığmadığı açıklıklarda ona yer açar. Tanım kısa görünür; yine de <strong>dört şart pliseyi benzerlerinden ayırır</strong>. Aşağıdaki bölümler önce adın kökenini, ardından bir perdeye hangi koşulda plise denebileceğini açar. Karıştırılan türler, tarihçe ve yaygın yanlış inanışlar onları izler.</p>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Yapı: Hangi Parçalardan Oluşur?"
+     "text": "“Plise” Sözcüğü Nereden Gelir?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Üç parça birlikte çalışır: pileli kumaş, alt ile üst profil, gerdirme kordonları. Malzeme çoğunlukla polyesterdir. Dokuya reçine ya da kimyasal işlem uygulanır, sonra katlanıp nemli ısıyla preslenir. <em>Kalıcılık yalnız sentetik liflerde</em> garanti edilir, doğal elyaftaki kıvrım yıkamada kaybolur. Satıcı belgeleri kat derinliğini 16–30 mm aralığında verir, 20–25 mm yaygındır. İngiltere’de 20–25 mm, Fransa’da 20 mm anılır. Derinlik arttıkça toplanmış paket de kalınlaşır. Küçük delikler dokuya işlenmiştir. Bu deliklerden aydınlık sızar, tam karanlık beklenmez. Kıvrımın dokuya işlenişi <a href=\"/plise-perde-nasil-yapilir/\">üretim aşamasında</a> anlatılır.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Perdenin cama bağlanışı iki biçimde kurulur. <strong>Serbest asılı</strong> tipte perde üstten tutunur, alt profil kendi ağırlığıyla durur. <strong>Gergili</strong> tipte perde alt ile üst arasında gerilir, eğik camda bile yerinde kalır. Çatı camında, kış bahçesinde ve açılı camlarda bu yüzden tercih edilir. EN 13120 standardı serbest asılı, kılavuzlu, yana kayan ve gergili türleri ayrı sayar. Seçim cam eğimine, açılış tipine bağlıdır. Her iki tipte de pile düzeni aynıdır. Kaldırma düzeneği ayrı bir teknik konudur, <a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">kaldırma düzeneğinin işleyişi</a> mekanizma yazısında yer alır.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Nasıl Açılıp Kapanır?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Perde alttan yukarı kalkar ya da üstten aşağı iner. Çift yönlü modelde alt ile üst bölüm birbirinden bağımsız hareket eder. <u>Bu özellik her modelde bulunmaz</u>, sipariş sırasında seçilir. Bağımsız hareket yoksa perde yalnız tek yönde çalışır. Zemin kat penceresinde alt yarıyı kapatıp üst yarıyı açık bırakmak mümkündür. Sokak görüşü kesilir, gökyüzü ışığı odaya girer. Üçüncü konumda camın ortası kapalı, alt ile üst şerit açıktır. Bu da göz hizasını örtmek isteyenlere uyar. Seçim, odanın saatlere göre değişen ihtiyacına dayanır.</p>"
-    },
-    {
-     "type": "list",
-     "ordered": true,
-     "items": [
-      "Alttan toplanmış: perde üstte bekler, cam tümüyle açılır.",
-      "Üstten indirilmiş: perde alta iner, üst yarı açık kalır.",
-      "Ortada serbest: perde camın ortasında durur, alt ile üst şerit açıktır."
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Işık Grupları"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise kumaşı ışığa tepkisine göre üç gruba ayrılır. Işık geçiren grup gün ışığını yumuşatır. Yarı karartma belirgin biçimde kısar. Karartmaya yakın olan en çok azaltır. Hiçbiri tam karanlık vermez. İki katmanlı yapının malzeme seçenekleri burada yer almaz. Gün boyu kapalı kalacak perdede yoğun tonlar odayı gereksiz loşlaştırabilir. Geçirgenlik yüzdeleri üreticiden üreticiye değiştiği için tabloda rakam yerine tarif kullanıldı. Akşam içerisi aydınlıkken dışarıdan siluet istenmiyorsa koyu ton seçilir. Renk ile doku farkı <a href=\"/plise-perde-kumasi-nasil-secilir/\">renk ve doku seçimi</a> yazısında işlenir.</p>"
+     "text": "<p>Kök Latinceye uzanır. Latince <em>plicāre</em> fiili katlamak demektir; Eski Fransızcada plier hâline dönüşür. Aynı aileden gelen pli, kat ya da kıvrım anlamı taşır. Plisser ise tekstile sıra sıra kat vermeyi anlatır. Plissé bu fiilin geçmiş zaman ortacıdır, yani “pilelenmiş” demektir. Türkçeye geçen söyleyiş de o ortacın sesini korur. İngilizce sözlükler plissé sözcüğünü 1870’lerden beri bir dokuma terimi olarak kaydeder. Terzilikteki pile ile cam önündeki plise bu yüzden akrabadır. İkisinde de lif, ısıyla kazandığı izi uzun süre saklar. Ad, böylece <u>ürünün tarifini</u> kendi içinde taşır.</p>"
     },
     {
      "type": "table",
-     "caption": "Plise ışık gruplarının ışık ve görünürlük davranışı",
+     "caption": "Sözcüğün Dillerdeki Yolculuğu",
      "columns": [
-      "Grup",
-      "Işığa etkisi",
-      "Akşam içerisi görünür mü",
-      "Uygun yer"
+      "Dil",
+      "Biçim",
+      "Anlamı"
      ],
      "rows": [
       [
-       "Işık geçiren",
-       "Yumuşatır, odaya aydınlık girer",
-       "Aydınlık odada şekiller seçilebilir",
-       "Oturma odası, mutfak, koridor"
+       "Latince",
+       "plicāre",
+       "Katlamak"
       ],
       [
-       "Yarı karartma",
-       "Belirgin biçimde azaltır",
-       "Siluet daha zor seçilir",
-       "Çalışma odası, güneş alan salon"
+       "Eski Fransızca",
+       "plier",
+       "Katlamak, bükmek"
       ],
       [
-       "Karartmaya yakın",
-       "En çok azaltır, tam karanlık vermez",
-       "Genellikle görünmez",
-       "Yatak odası, çocuk odası"
+       "Fransızca",
+       "pli",
+       "Kat, kıvrım"
+      ],
+      [
+       "Fransızca",
+       "plisser / plissé",
+       "Pile yapmak / pilelenmiş"
+      ],
+      [
+       "Almanca",
+       "Plissee",
+       "Pileli kumaş, plise perde"
+      ],
+      [
+       "İngilizce",
+       "pleated blind",
+       "Pileli pencere perdesi"
+      ],
+      [
+       "Türkçe",
+       "plise",
+       "Kalıcı katlı kumaş ve bu kumaştan perde"
       ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Nerelerde İşe Yarar?"
+     "text": "Bir Perdeye Ne Zaman “Plise” Denir?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Plise cama bitişik, ince bir pakette durur. Klasik perdenin sığmadığı yerlerde bu avantaj olur. Yurtdışı kaynaklarda çatı camı, kış bahçesi, üçgen ile yuvarlak cam öne çıkar. Yerli satıcılarda ise cam balkon baskındır. Şekilli camda perde cam biçimine uygun kesilir. Dar camlarda yan alan kaplamaz. Geniş kış bahçesi camında bağımsız hareketli model, üst yarıyı açık bırakır. Bazı Hollandalı satıcı rehberleri çevir-kır pencereyi de ayrı bir kullanım olarak anar. Bu örnekler yabancı rehberlerde en sık geçenlerdir. Sık görülen kullanım yerleri şunlardır.</p>"
+     "text": "<p>Dört koşul aynı üründe buluşmalıdır. Biri eksik kalırsa ürün başka bir ada yaklaşır. İlk kriter izin kalıcılığıdır: kıvrım dokuya işlenir, perde her kapanışta aynı çizgiden bükülür. İkincisi derlenme şeklidir; yüzey sarılmaz, üst üste biner. Üçüncüsü taşıyıcı iki profildir. Perde bunların ortasında, yanlara taşmadan durur. Dördüncü şart bağlantı yeridir: ürün camın, kasanın ya da kanadın hemen önüne yerleşir. Yalnız ilk kriteri taşıyan kırmalı bir tül plise perde sayılmaz. Roma perdesi de tanımın dışında kalır, çünkü kıvrımlarını dikişli çubuklar kurar. Liste bu koşulları <em>tek tek ve sırayla</em> verir.</p>"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "<a href=\"/cam-balkon-icin-plise-perde/\">Cam balkon kanatlarında</a>: perde kanadın hemen önünde ince durur.",
-      "Çatı ve eğimli camlar: gergili sistem perdeyi eğik camda tutar.",
-      "Kış bahçesi: geniş camda üst ile alt yarı ayrı ayarlanabilir, model özelliğine kalmıştır.",
-      "Üçgen, yuvarlak ve açılı camlar: perde cam biçimine göre kesilir.",
-      "Kapı camı ve dar camlar: cama yakın durduğu için yan alan kaplamaz.",
-      "Banyo ve mutfak: polyester malzemenin nem toleransı yüksektir, nemli bezle silinir."
+     "type": "paragraph",
+     "text": "<ol><li>Kalıcı kat: kıvrım dokuya ısıyla verilir, her kapanışta aynı izi izler.</li><li>Akordeon toplanma: kumaş boruya sarılmaz, kendi katları üstüne kapanır.</li><li>İki profil: doku üst ve alt profil arasında taşınır.</li><li>Cama yakınlık: perde kasaya, cama ya da kanada bitişik oturur.</li></ol>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Plise ile Sık Karıştırılan Perdeler"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Altı tür rafta sıkça plise sanılır. Benzerlik çoğu kez yalnız dış görünüşte kalır. Petek yapı plisenin çift katmanlı koludur; iki tabaka arasında hava hücreleri taşır. Stor perde kumaşı bir boruya sarar, açıklığın üstünde kalın bir rulo bırakır. Zebra modelde şeffaf ile opak şeritler üst üste kayar. Jaluzi tekstil yerine dönen lamellerle çalışır. Tül kornişten sarkar, profillere bağlanmaz. Tablo her türün kapanma yolunu, plise ile ortak yanını ve ayrıldığı noktayı gösterir. Ayrıntılı kıyaslar <a href=\"/karsilastirmalar/\">perde karşılaştırmaları</a> bölümünde ikişer ikişer yapılır.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Plise Sanılan Perdeler ve Farkları",
+     "columns": [
+      "Tür",
+      "Nasıl Toplanır?",
+      "Plise ile Ortak Yanı",
+      "Ayrıldığı Nokta"
+     ],
+     "rows": [
+      [
+       "Petek (hücreli) perde",
+       "Katlanarak",
+       "Pileli görünüm, iki profil",
+       "İki katman, arada hava hücresi"
+      ],
+      [
+       "Stor perde",
+       "Boruya sarılarak",
+       "Düz kumaş yüzey",
+       "Kat yok, üstte rulo kalır"
+      ],
+      [
+       "Zebra perde",
+       "Boruya sarılarak",
+       "Kumaşla ışık ayarı",
+       "Şeffaf ve opak şeritler kayar"
+      ],
+      [
+       "Jaluzi",
+       "Lameller üst üste",
+       "Cama yakın montaj",
+       "Kumaş yerine dönen lamel"
+      ],
+      [
+       "Roma perde",
+       "Yatay katlanarak",
+       "Katlanarak toplanma",
+       "Katları dikişli çubuklar kurar"
+      ],
+      [
+       "Pileli tül",
+       "Kornişte yana çekilerek",
+       "Pileli doku",
+       "Profil yok, yana açılır"
+      ]
      ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Plise Perdenin Sınırları"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise odayı tümüyle karartmaz. Kordon deliklerinden ve yan boşluklardan aydınlık sızar, en koyu ton bile bunu sıfırlamaz. Yatak odasında kenarlarda dar bir ışık çizgisi beklenmelidir. Akşam odada lamba yanarken hafif dokuda siluet görülebilir. Tek kat olması, plisenin hafif, ince kalmasını da sağlar. Tek katlı yapının ısı yalıtımı sınırlıdır. Petek yapıda hava katmanı yalıtıma katkı verir, etkisi ürüne ve montaja bağlıdır. Yalıtım üstünlüğü için ölçüm değeri yayımlanmamıştır, bu tespit perdeci beyanlarına dayanır. Bu sınırları baştan bilen kişi, kumaşı odanın amacıyla eşleştirir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Çocuk Güvenliği ve Standart"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>İç mekân perdeleri için Avrupa’da EN 13120 geçerlidir, kapsamında pile ile petek perdeler yer alır. Belgenin adı “Internal blinds – Performance requirements including safety”, sürümü 2009+A1:2014’tür. Klasik perde, tül ve sineklik kapsam dışıdır. Boğulma riskine ilişkin hükümleri EN 16433 ile EN 16434 tamamlar. AB Komisyonu Kararı 2011/477/EU bunları atıf standardı yapar. Tasarımda kordonlar kumaşın içinden geçer, dışarıda sarkan ilmek oluşmaması hedeflenir. Bu bir ürün özelliğidir, <strong>mutlak güvenlik anlamına gelmez</strong>. Çocuklu evde alınacak önlemler <a href=\"/cocuk-guvenligi/\">kordonlu perdelerde çocuk emniyeti</a> sayfasında ele alınır.</p>"
     },
     {
      "type": "heading",
@@ -126,172 +142,243 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Pileli pencere perdesinin ilk patenti, ikincil bir kaynağa göre 1884’e uzanır. Hollanda’da pileli kâğıt güneşlik, 20. yüzyıl ortasında ucuz bir iç mekân çözümü olarak satıldı. Hollanda Kültürel Miras Ajansı bu ürünü, 1960 dolayına ait bir broşürle kayda geçirir. Hücreli yapının soyu ayrıdır. Plise sözcüğü, giyimdeki pileyle aynı kökten gelir. İlk prototip 1977’de yapıldı. Ticari lansman 1985’te bir Amerikan üreticisinden geldi. Enerji krizi döneminde geliştirildiği bildirilir. Plise için tek bir mucit ya da kesin bir doğum yılı belgelenmemiştir.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Diğer Perdelerden Farkı"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Stor perde kumaşı bir silindire sarar, plise ise katlar. Silindir açıklığın üstünde yer kaplar, plisenin paketi birkaç santimetredir. Jaluzi lamelden kurulur, ışık lameller çevrilerek ayarlanır. Tül, kornişten sarkan düz bir dokudur. Jaluzide lameller dönerek ayar yapar, plisede belirleyici olan grup seçimidir. Plisenin ayırt edici yanı, kıvrımı sayesinde cam ölçüsüne ve şekline uymasıdır. Her türün farkı kendi sayfasında tabloyla anlatılır. En sık sorulan kıyas <a href=\"/plise-perde-vs-stor-perde/\">stor ile plise kıyası</a> sayfasındadır. Zebra, dikey, japon panel ve fon perde için de karşılaştırma bulunur.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Satın Almadan Önce Neye Bakılır?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plise ölçüye özel hazırlanır, küçük bir hata yanlarda görünür aralık bırakır. Ölçünün nereden alınacağı ve iç ile dış montaj farkı <a href=\"/plise-perde-olcusu-nasil-alinir/\">cam kenarından ölçü alma</a> yazısında bulunur. Odanın parlaklık beklentisi belirleyicidir: tam karanlık arayan kişi, en koyu tonda bile kenar ışığıyla karşılaşır. Yalnız yumuşatma arayan, açık tonlu seçenekle rahatça yetinir. Montaj yeri, açılış yönü, cam çıtası ölçüden önce kontrol edilir. Şekilli camlarda bu denetim daha da önemlidir. Cam balkon kanadı, çatı camı ve şekilli cam için sistem tipi de baştan netleşmelidir.</p>"
-    }
-   ],
-   "faq": [
-    {
-     "question": "Plise perde ile stor perde arasındaki fark nedir?",
-     "answer": "Stor perde kumaşı bir silindire sarar. Plise perde ise kıvrımlı kumaşı iki profil arasında katlar. Üstten-alttan açılış modele bağlıdır, her plisede bulunmaz. Eğimli ve şekilli camlarda plise kumaşı cam biçimini izler. İkisi de ölçüye özel üretilir, fark açılış biçiminde ve camla kurulan ilişkide ortaya çıkar."
-    },
-    {
-     "question": "Plise perde ile petek perde aynı şey mi?",
-     "answer": "Hayır. Plise tek kat kumaştır. Petek perde iki kumaş katmanından oluşur ve aralarında hava hücreleri bulunur. Bu hava katmanı ısı yalıtımına katkı verir, tek kat plise aynı etkiyi vermez. İkisi de kıvrımlı görünür, ama kesitleri ve ışık davranışları farklıdır."
-    },
-    {
-     "question": "Plise perde karartma sağlar mı?",
-     "answer": "Karartmaya yakın kumaş ışığı büyük ölçüde azaltır. Yine de tam karanlık oluşmaz. Kordonların geçtiği küçük delikler ve kenar boşlukları gün ışığını içeri alır. Yatak odasında karartma bekleniyorsa en koyu kumaş grubu seçilir, kenar aralıklarının kalacağı baştan kabul edilmelidir."
-    },
-    {
-     "question": "Plise perde dışarıdan içeriyi gösterir mi?",
-     "answer": "Gündüz çoğunlukla göstermez. Akşam içeride ışık yanarken ince kumaşta şekiller seçilebilir. Yarı karartma ve karartmaya yakın kumaşlarda bu etki daha azdır. Mahremiyet öncelikliyse ışık geçiren grup yerine koyu bir kumaş düşünülmelidir."
-    },
-    {
-     "question": "Plise perde ne kadar dayanır?",
-     "answer": "Ömür tek bir sayıya bağlanamaz. Kumaşın cinsi, camın güneş alma süresi, kullanım sıklığı ve temizlik alışkanlığı belirleyicidir. Garanti koşulları ayrıca belirtilir. Yıl sayısı aramak yerine, kumaş grubunu ve camın güneş durumunu karşılaştırmak daha sağlıklıdır."
-    },
-    {
-     "question": "Plise perde hangi pencerelere uygundur?",
-     "answer": "Standart pencere, cam balkon, çatı ve eğimli cam, kış bahçesi, kapı camı ile üçgen veya yuvarlak cam için uygundur. Şekilli camda ölçü ve sistem seçimi özel yapılır. Her pencerenin kasa derinliği ve açılış tipi farklıdır, bu yüzden ölçü almadan önce cam yüzeyi kontrol edilmelidir."
-    }
-   ]
-  },
-  "en": {
-   "title": "What Is a Pleated Blind?",
-   "excerpt": "A pleated blind is a window covering in which single-layer fabric with heat-set pleats folds like an accordion between two rails.",
-   "meta_title": "What Is a Pleated Blind? Definition, Structure, Uses",
-   "meta_description": "What Is a Pleated Blind? Single-layer fabric with heat-set pleats folds between two rails. See its structure, fabric light groups, uses and limits.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>A pleated blind is an indoor window covering made of fabric with heat-set pleats that folds like an accordion. The name comes from the French verb <em>“plisser,”</em> meaning to fold. The German equivalent, “gefaltet,” means the same. The pleats keep the blind neat even when it is closed. The surface between the two rails gathers into a pack a few centimeters thick. Pack thickness depends on opening height. When the blind is open, the glass is almost fully visible. The construction is single-layer. The two-layer <a href=\"/en/honeycomb-pleated-blinds/\">cellular honeycomb blind</a>, which holds air cells between its layers, is a different product. Single-layer pleats hold less heat. The two are often confused.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Structure: What Parts Does It Have?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Three parts work together: the pleated fabric, the bottom and top rails, and the tension cords. The material is mostly polyester. The weave is treated with resin or a chemical finish, then folded and pressed with moist heat. <em>Permanence is guaranteed only for synthetic fibers</em>, and pleats in natural fiber disappear in the wash. Vendor documents give pleat depth as 16–30 mm, most often 20–25 mm. In the UK, 20–25 mm is quoted, and in France, 20 mm. The deeper the pleat, the thicker the gathered pack. Small holes are worked into the weave. Light leaks through them, so expect no total darkness. The <a href=\"/en/how-is-a-pleated-blind-made/\">production stage</a> shows how the pleats are set.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>A blind attaches to the glass in two ways. In the <strong>free-hanging</strong> type, the blind hangs from the top and the bottom rail stays down under its own weight. In the <strong>tensioned</strong> type, the blind is stretched between the bottom and the top, so it stays in place even on sloped glass. That is why it suits roof glazing, sunrooms and angled windows. EN 13120 lists free-hanging, guided, side-sliding and tensioned types separately. The choice depends on the glass angle and the opening style. The pleat layout is the same in both. The lifting mechanism is a separate topic: see <a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">how the lifting mechanism works</a>.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "How Does It Open and Close?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>The blind either rises from the bottom or lowers from the top. In a dual-direction model, the bottom and top sections move independently. <u>This feature is not available on every model</u> and is chosen when ordering. Without independent movement, the blind works in one direction only. On a ground-floor window, close the lower half and leave the upper half open. The view from the street is blocked, and sky light still enters the room. In a third position, the middle of the glass is covered and the bottom and top strips are open. That suits anyone who wants to cover eye level. The choice follows the room's needs through the day.</p>"
-    },
-    {
-     "type": "list",
-     "ordered": true,
-     "items": [
-      "Raised from the bottom: the blind rests at the top and the glass opens fully.",
-      "Lowered from the top: the blind drops to the bottom and the upper half stays open.",
-      "Free in the middle: the blind rests mid-glass, with the bottom and top strips open."
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Light Groups"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Pleated fabric falls into three groups by how it reacts to light. The light-transmitting group softens daylight. Semi-blackout cuts it noticeably. The near-blackout group reduces it the most. None of them gives total darkness. Dense tones can make a room needlessly dim when the blind stays closed all day. Transmission percentages vary by maker, so the table gives descriptions, not figures. If you do not want an evening silhouette visible from outside, choose a dark tone. Color and texture are covered in <a href=\"/en/how-to-choose-pleated-blind-fabric/\">choosing color and texture</a>.</p>"
+     "text": "<p>Ürünün tek bir mucidi belgelenmemiştir. Pileli pencere perdesine ait ilk patent, ikincil bir kaynağa göre 1884 yılına uzanır. Yirminci yüzyılın ortasında Hollanda’da kâğıttan kırmalı güneşlikler ucuz bir iç mekân çözümü olarak satılırdı. Hollanda Kültürel Miras Ajansı bu ürünü 1960 dolayına tarihlenen bir broşürle kayda geçirir. Bugünkü plisede kalıcı iz, ısıyla şekil tutan sentetik liflere dayanır. Hücreli kolun soyu ayrı işler: ilk prototip 1977’de yapılır. Ticari sunum 1985’te bir Amerikan üreticisinden gelir. Bu adımın enerji krizi yıllarına denk geldiği bildirilir. Çizelge tarihleri ve dayandıkları kaynak türünü yan yana dizer.</p>"
     },
     {
      "type": "table",
-     "caption": "Light and visibility behavior of the pleated blind light groups",
+     "caption": "Plisenin Belgelenen Dönüm Noktaları",
      "columns": [
-      "Group",
-      "Effect on light",
-      "Visible from outside in the evening?",
-      "Suitable rooms"
+      "Yıl",
+      "Gelişme",
+      "Kaynak Türü"
      ],
      "rows": [
       [
-       "Light-transmitting",
-       "Softens light, brightens the room",
-       "Shapes can be made out in a lit room",
-       "Living room, kitchen, hallway"
+       "1884",
+       "Pileli pencere perdesine ait ilk patent",
+       "İkincil kaynak"
       ],
       [
-       "Semi-blackout",
-       "Reduces light noticeably",
-       "Silhouette is harder to make out",
-       "Study, sunny living room"
+       "1960 dolayı",
+       "Hollanda’da pileli kâğıt güneşlik broşürü",
+       "Hollanda Kültürel Miras Ajansı kaydı"
       ],
       [
-       "Near-blackout",
-       "Reduces light the most, no total darkness",
-       "Usually not visible",
-       "Bedroom, child's room"
+       "1977",
+       "Hücreli yapının ilk prototipi",
+       "Üretici tarihçesi"
+      ],
+      [
+       "1985",
+       "Hücreli perdenin ticari sunumu",
+       "Üretici tarihçesi"
       ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Where Does It Work Well?"
+     "text": "Plise Hakkında Yanlış Bilinenler"
     },
     {
      "type": "paragraph",
-     "text": "<p>A pleated blind sits close to the glass in a thin pack. That is an advantage where a classic curtain does not fit. Foreign sources stress roof glazing, sunrooms, and triangular or round glass. Among Turkish vendors, glazed balconies dominate. On shaped glass, the blind is cut to the form of the glass. On narrow panes, it takes up no side space. On a wide sunroom window, an independent-movement model leaves the upper half open. Some Dutch vendor guides also name tilt-and-turn windows as a separate use. Foreign guides mention these examples most often. Common uses are listed below.</p>"
+     "text": "<p>Hayal kırıklıklarının çoğu dört hatalı varsayımdan doğar. İlki tam karanlık beklentisidir. Dokuda taşıyıcı ipin geçtiği küçük delikler bulunur; en koyu tonda bile kenarlardan ince bir aydınlık sızar. İkinci yanılgı, kıvrımın ütüyle tazelenebileceği düşüncesidir. Ütü ile buhar bakım talimatlarında yer almaz, izi kurmak üretimin işidir. Üçüncüsü plisenin yalnız cam balkona ait olduğu sanısıdır. Çatı camı, kapı camı ya da sıradan kanat da onun alanına girer. Sonuncusu, her ürünün hem alttan hem üstten açıldığı varsayımıdır. Bu çift yönlü kullanım modele bağlı bir seçenektir. Liste yanlışı ve <u>doğrusunu</u> karşı karşıya koyar.</p>"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "<a href=\"/en/pleated-blind-for-glass-balcony/\">Glazed balcony sashes</a>: the blind sits thin right in front of the sash.",
-      "Roof and sloped glass: a tensioned system holds the blind on angled glass.",
-      "Sunrooms: on wide glass, the upper and lower halves can be set separately, depending on the model.",
-      "Triangular, round and angled glass: the blind is cut to the shape of the glass.",
-      "Door glass and narrow panes: it sits close to the glass, so it takes up no side space.",
-      "Bathroom and kitchen: polyester tolerates humidity well and wipes clean with a damp cloth."
+     "type": "paragraph",
+     "text": "<ul><li><strong>“Odayı tamamen karartır.”</strong> Delik ve yan aralıktan aydınlık sızar; karartma kumaşı ışığı büyük ölçüde keser.</li><li>“Katlar ütüyle düzelir.” Ütü ve buhar kullanılmaz; kat üretimde kalıcı hâle gelir.</li><li>“Yalnız cam balkona takılır.” Standart pencere, çatı camı ve kapı camı da uygundur.</li><li>“Her plise iki yönden açılır.” Alttan ve üstten açılma, sipariş sırasında seçilen bir özelliktir.</li></ul>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Konunun Devamı: Hangi Soru Hangi Sayfada?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>“Nedir” sorusu bir kapı aralar; ardındaki her soru kendi adresinde yanıt bulur. Ölçü, renk, montaj rakamları <a href=\"/plise-perde-ozellikleri/\">plise perde özellikleri</a> başlıklı teknik föyde durur. Türlerin sınıflandırması çeşitler bölümüne, katalog aileleri modeller rehberine aittir. Üretim adımları, mekanizma, parça listesi ayrı yazılarda anlatılır. Işığa göre doku seçimi de kendi kılavuzuna sahiptir. Bu dağılım rastgele değildir. Her adres tek bir soruyu derinlemesine çözer. Okur aradığı bilgiye kısa yoldan ulaşır. Aşağıdaki harita bir sonraki adımı, gidilecek yazıyı, orada yanıtlanan soruyla birlikte gösterir.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ul><li><a href=\"/plise-perde-cesitleri/\">Plise perde çeşitleri</a>: türlerin sınıflandırması.</li><li><a href=\"/plise-perde-modelleri/\">Plise perde modelleri</a>: katalogdaki aileler ve seçim.</li><li><a href=\"/plise-perde-nasil-yapilir/\">Plise perde nasıl yapılır</a>: kesimden pakete üretim.</li><li><a href=\"/plise-perde-mekanizmasi-nasil-calisir/\">Mekanizma nasıl çalışır</a>: ip, fren ve açılış yönleri.</li><li><a href=\"/plise-perde-malzemeleri-nelerdir/\">Malzemeler</a>: kumaş, profil ve küçük parçalar.</li><li><a href=\"/plise-perde-kumasi-nasil-secilir/\">Kumaş nasıl seçilir</a>: ışık ve oda eşleşmesi.</li></ul>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Plise perde nedir?",
+     "answer": "Isıyla kalıcı kat verilmiş kumaşın iki profil arasında akordeon gibi toplandığı iç mekân perdesidir. Kumaş sarılmaz, kendi katları üstüne kapanır ve yukarıda ince bir şerit bırakır. Cama, kasaya ya da kanada yakın takılır."
+    },
+    {
+     "question": "Plise kelimesi ne anlama gelir?",
+     "answer": "Fransızca plissé sözcüğünden gelir; plisser fiilinin ortacıdır ve “pilelenmiş” demektir. Kökü kat anlamındaki pli ile Latince katlamak demek olan plicāre fiiline uzanır. Almancada Plissee, İngilizcede pleated blind denir."
+    },
+    {
+     "question": "Bir perdenin plise olduğu nasıl anlaşılır?",
+     "answer": "Dört koşula bakılır: katlar kalıcıdır, kumaş sarılmadan üst üste toplanır, doku iki profil arasında taşınır ve perde camın ya da kanadın hemen önüne oturur. Biri eksikse ürün başka bir türe girer."
+    },
+    {
+     "question": "Plise perde ile stor perde arasındaki fark nedir?",
+     "answer": "Stor perde kumaşı bir boruya sarar ve açıklığın üstünde rulo bırakır. Plise ise kalıcı katlarıyla katlanır, toplandığında birkaç santimetrelik ince bir paket kalır. Plisenin kumaşında kat vardır, storun yüzeyi düzdür."
+    },
+    {
+     "question": "Plise perde ile petek perde aynı şey mi?",
+     "answer": "Hayır. Petek perde plisenin çift katmanlı koludur. İki kat kumaş arasında altıgen hava hücreleri bulunur. Tek kat plise daha incedir; petek yapı aynı görünümü hücreli bir gövdeyle verir."
+    },
+    {
+     "question": "Plise perde ile pileli tül aynı mı?",
+     "answer": "Değil. Pileli tül kornişten sarkar ve yana çekilerek açılır; profili yoktur. Plise perde iki profil arasında durur, aşağı yukarı hareket eder ve camın önüne yakın takılır."
+    },
+    {
+     "question": "Plise perde ile Roma perdesi arasındaki fark nedir?",
+     "answer": "İkisi de katlanarak toplanır. Roma perdesinin katlarını kumaşa dikilen çubuklar kurar, kat geniş ve yumuşaktır. Plisede kat kumaşa ısıyla işlenir; sık, ince ve keskin çizgilidir."
+    },
+    {
+     "question": "Plise perde ile jaluzi arasındaki fark nedir?",
+     "answer": "Jaluzi kumaş yerine yatay lamellerden oluşur; ışık, lameller döndürülerek ayarlanır. Plise kumaş bir yüzeydir. Işık, kumaşın dokusu ve perdenin indirildiği yükseklikle ayarlanır."
+    },
+    {
+     "question": "Plise perde ile zebra perde arasındaki fark nedir?",
+     "answer": "Zebra perde iki katman şeffaf ve opak şeridi bir boruya sarar; şeritler kaydırılarak ışık açılır ya da kapanır. Plisede şerit yoktur, kumaş katlanarak toplanır."
+    },
+    {
+     "question": "Plise perde ne zaman ortaya çıktı?",
+     "answer": "Tek bir mucit belgelenmemiştir. İkincil bir kaynağa göre pileli pencere perdesinin ilk patenti 1884’e uzanır. Hollanda’da pileli kâğıt güneşlikler 1960 dolayında satılıyordu. Hücreli kolun ticari sunumu 1985’tedir."
+    }
+   ]
+  },
+  "en": {
+   "title": "What Is a Pleated Blind?",
+   "excerpt": "A pleated blind is an indoor covering whose heat-set fabric folds like an accordion between two rails; the origin of its name, four conditions and history.",
+   "meta_title": "What Is a Pleated Blind? Meaning, Origin and History",
+   "meta_description": "What Is a Pleated Blind? A heat-set fabric folding like an accordion between two rails: where the name comes from, four defining conditions, look-alikes.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>A pleated blind is an indoor window covering whose heat-set fabric gathers like an accordion. The cloth never wraps around a tube. Instead, it closes onto its own folds. At the top, only a slim strip of a few centimetres remains. Lowered, it draws an even, rhythmic surface in front of the glass. Most models sit close to the pane, frame or sash. Such closeness lets it work where a curtain pole will not fit. The definition looks short; still, <strong>four conditions set a pleated blind apart</strong>. The sections below trace the name, then the test a product must pass. Look-alikes, history and common myths follow.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Where Does the Word “Pleated” Come From?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>The root is Latin. <em>Plicāre</em> meant to fold, becoming plier in Old French. Out of that family came pli, a fold. Plisser describes giving textile row after row of creases. Plissé, its past participle, simply means “pleated”. English took the related noun pleat, while Turkish and German kept the French sound. English dictionaries have recorded plissé as a textile term since the 1870s. A tailor’s pleat and a window shade are therefore relatives. In both, the fibre keeps a shape once given by heat. The name thus carries <u>its own recipe</u> inside.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "The Word Across Languages",
+     "columns": [
+      "Language",
+      "Form",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Latin",
+       "plicāre",
+       "To fold"
+      ],
+      [
+       "Old French",
+       "plier",
+       "To fold, to bend"
+      ],
+      [
+       "French",
+       "pli",
+       "Fold, crease"
+      ],
+      [
+       "French",
+       "plisser / plissé",
+       "To pleat / pleated"
+      ],
+      [
+       "German",
+       "Plissee",
+       "Pleated fabric, pleated blind"
+      ],
+      [
+       "English",
+       "pleated blind",
+       "Window blind with fixed folds"
+      ],
+      [
+       "Turkish",
+       "plise",
+       "Fabric with permanent folds and a blind made of it"
+      ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Limits of a Pleated Blind"
+     "text": "When Is a Blind Called “Pleated”?"
     },
     {
      "type": "paragraph",
-     "text": "<p>A pleated blind does not black out a room completely. Light leaks through the cord holes and side gaps, and even the darkest tone does not eliminate it. In a bedroom, expect a narrow line of light along the edges. With a lamp on in the evening, a silhouette may show through a light weave. Single-layer construction also keeps it light and thin. The insulation of a single-layer structure is limited. In a honeycomb structure, the air layer adds to insulation, and the effect depends on the product and the installation. No measured insulation value is published, so this rests on blind sellers' claims. Knowing these limits, buyers can match fabric to purpose.</p>"
+     "text": "<p>Four conditions must meet in one item. Miss one, and it drifts toward another name. Permanence comes first. The crease is built into the material, so all closings repeat one line. Next is the way it gathers; the surface never rolls, it stacks. A third requirement is two carrying rails. Between them the material hangs without spilling sideways. Position is the last test. The unit fits right against the glass, frame or sash. A sheer curtain bearing folds alone does not qualify. Nor does a Roman shade, since sewn rods shape its pleats. The list gives these conditions <em>one by one, in order</em>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ol><li>Permanent fold: heat sets the crease, and every closing follows it.</li><li>Accordion stack: the cloth does not roll around a tube; it folds onto itself.</li><li>Two rails: the fabric is carried between a head rail and a bottom rail.</li><li>Close fit: the blind sits against the frame, the glass or the sash.</li></ol>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Child Safety and the Standard"
+     "text": "Blinds Often Mistaken for Pleated Ones"
     },
     {
      "type": "paragraph",
-     "text": "<p>In Europe, EN 13120 applies to interior blinds, and its scope includes pleated and honeycomb blinds. The standard is titled “Internal blinds – Performance requirements including safety” and the version is 2009+A1:2014. Classic curtains, sheers and insect screens are outside its scope. EN 16433 and EN 16434 complete the provisions on the risk of strangulation. European Commission Decision 2011/477/EU makes them reference standards. In the design, cords run through the fabric, and the aim is to leave no dangling loop outside. This is a product feature and <strong>does not mean absolute safety</strong>. Precautions for homes with children are covered on the page <a href=\"/en/child-safety/\">child safety with corded blinds</a>.</p>"
+     "text": "<p>Six types are regularly mistaken for this one. Often the likeness is skin-deep. Honeycomb is the double-layer branch of the family, holding air cells between two sheets. A roller version winds its cloth onto a tube, leaving a thick roll above the opening. In a zebra model, sheer and opaque stripes slide over each other. Venetians work with turning slats instead of textile. Net curtains hang from a pole; they attach to no rail. The table shows how the six types gather. It also names the shared trait, plus the point where it departs. Detailed head-to-head reviews sit in the <a href=\"/en/comparisons/\">blind comparisons</a> section.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Look-Alikes and Their Differences",
+     "columns": [
+      "Type",
+      "How It Gathers",
+      "Shared Trait",
+      "Where It Differs"
+     ],
+     "rows": [
+      [
+       "Honeycomb (cellular) blind",
+       "Folding",
+       "Pleated look, two rails",
+       "Two layers with air cells between"
+      ],
+      [
+       "Roller blind",
+       "Rolling onto a tube",
+       "Flat fabric surface",
+       "No folds; a roll stays on top"
+      ],
+      [
+       "Zebra blind",
+       "Rolling onto a tube",
+       "Light control with fabric",
+       "Sheer and opaque stripes slide"
+      ],
+      [
+       "Venetian blind",
+       "Slats stack up",
+       "Mounted close to the glass",
+       "Turning slats instead of fabric"
+      ],
+      [
+       "Roman blind",
+       "Folding horizontally",
+       "Gathers by folding",
+       "Sewn rods shape the folds"
+      ],
+      [
+       "Pleated sheer curtain",
+       "Drawn aside on a pole",
+       "Pleated texture",
+       "No rails; opens sideways"
+      ]
+     ]
     },
     {
      "type": "heading",
@@ -300,172 +387,243 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>According to a secondary source, the first patent for a pleated window blind dates to 1884. In the Netherlands, a pleated paper sunshade was sold in the mid-20th century as a cheap interior solution. The Cultural Heritage Agency of the Netherlands records this product with a brochure from around 1960. The honeycomb structure has a separate lineage. The term “plissé” shares its root with the pleats used in clothing. The first prototype was built in 1977. The commercial launch came in 1985 from an American manufacturer. It is reported to have been developed during the energy crisis. No single inventor or exact birth year has been documented for the pleated blind.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "How It Differs from Other Blinds"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>A roller blind winds fabric onto a cylinder, while a pleated blind folds it. The cylinder takes up space above the opening, while a pleated pack measures a few centimeters. A Venetian blind is built from slats, and light is adjusted by rotating the slats. A sheer is a plain weave hanging from a rod. Venetian slats tilt to adjust light, while for a pleated blind the choice of group decides. The pleats let a pleated blind follow the size and shape of the glass. Each type's difference is tabulated on its own page. The most frequent comparison is <a href=\"/en/pleated-blind-vs-roller-blind/\">roller blind versus pleated blind</a>. Comparisons also exist for zebra, vertical, Japanese panel and drapery.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "What to Check Before Buying"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>A pleated blind is made to measure, and a small error leaves a visible gap at the sides. Where to measure and the difference between inside and outside mounting are covered in the article on <a href=\"/en/how-to-measure-for-a-pleated-blind/\">measuring from the glass edge</a>. The room's brightness expectation is decisive: anyone who wants total darkness will meet edge light even in the darkest tone. Someone who only wants softening is easily satisfied with a light-toned option. Check the mounting location, the opening direction and the glazing bead before measuring. This check matters even more on shaped glass. For a glazed balcony sash, roof glass or shaped glass, the system type should also be settled from the start.</p>"
-    }
-   ],
-   "faq": [
-    {
-     "question": "What is the difference between a pleated blind and a roller blind?",
-     "answer": "A roller blind winds fabric onto a cylinder. A pleated blind folds pleated fabric between two rails. Opening from top and bottom depends on the model, and not every pleated blind has it. On sloped and shaped glass, pleated fabric follows the shape of the glass. Both are made to measure, and the difference shows in how they open and how they relate to the glass."
-    },
-    {
-     "question": "Are pleated blinds and honeycomb blinds the same thing?",
-     "answer": "No. A pleated blind is a single layer of fabric. A honeycomb blind has two fabric layers with air cells between them. This air layer adds to thermal insulation, and a single-layer pleated blind does not have the same effect. Both look pleated, but their cross sections and light behavior differ."
-    },
-    {
-     "question": "Does a pleated blind provide blackout?",
-     "answer": "Near-blackout fabric reduces light to a large degree. Even so, total darkness does not occur. The small holes the cords pass through and the gaps at the edges let daylight in. If you expect blackout in a bedroom, choose the darkest fabric group and accept from the start that gaps will remain at the edges."
-    },
-    {
-     "question": "Can people see inside through a pleated blind?",
-     "answer": "During the day, it mostly does not show the interior. In the evening, with a light on inside, shapes can be made out through thin fabric. This effect is weaker with semi-blackout and near-blackout fabrics. If privacy comes first, consider a dark fabric instead of the light-transmitting group."
-    },
-    {
-     "question": "How long does a pleated blind last?",
-     "answer": "Lifespan cannot be tied to a single number. The type of fabric, how long the glass gets sun, how often the blind is used and cleaning habits all matter. Warranty terms are stated separately. Instead of looking for a number of years, it is more reliable to compare the fabric group and the sun exposure of the glass."
-    },
-    {
-     "question": "Which windows suit a pleated blind?",
-     "answer": "It suits standard windows, glazed balconies, roof and sloped glass, sunrooms, door glass, and triangular or round glass. On shaped glass, measuring and system choice are done case by case. Every window has a different frame depth and opening type, so check the glass surface before measuring."
-    }
-   ]
-  },
-  "de": {
-   "title": "Was ist ein Plissee?",
-   "excerpt": "Ein Plissee ist ein Fensterbehang aus einlagigem Stoff mit hitzefixierten Falten, der sich wie ein Akkordeon zwischen zwei Schienen faltet.",
-   "meta_title": "Was ist ein Plissee? Definition, Aufbau, Einsatzorte",
-   "meta_description": "Was ist ein Plissee? Einlagiger Stoff mit hitzefixierten Falten zwischen zwei Schienen: Aufbau, Stoffgruppen und Grenzen des Plissees im Überblick.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Ein Plissee ist ein Innenraumbehang aus Stoff mit hitzefixierten Falten, der sich wie ein Akkordeon faltet. Der Name stammt vom französischen Verb <em>„plisser“</em>, das „falten“ bedeutet. Auch das deutsche „gefaltet“ meint dasselbe. Die Falten sorgen dafür, dass der Behang auch geschlossen ordentlich aussieht. Die Fläche spannt sich zwischen zwei Schienen und schiebt sich beim Öffnen zu einem Paket von wenigen Zentimetern zusammen. Die Paketdicke hängt von der Öffnungshöhe ab. Geöffnet gibt das Plissee das Glas fast vollständig frei. Der Aufbau ist einlagig. Das zweilagige <a href=\"/de/wabenplissees/\">Wabenplissee</a> mit Luftkammern ist ein anderes Produkt. Ein einlagiges Plissee hält die Wärme weniger gut. Beide werden oft verwechselt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Aufbau: Aus welchen Teilen besteht ein Plissee?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Drei Teile arbeiten zusammen: der plissierte Stoff, die Ober- und die Unterschiene sowie die Spannschnüre. Das Material ist meist Polyester. Das Gewebe wird mit Harz oder chemisch behandelt, dann gefaltet und mit feuchter Hitze gepresst. <em>Dauerhaft bleibt die Falte nur bei synthetischen Fasern</em>, bei Naturfasern geht sie in der Wäsche verloren. Händlerunterlagen nennen Faltentiefen von 16 bis 30 mm, üblich sind 20 bis 25 mm. In Großbritannien werden 20 bis 25 mm genannt, in Frankreich 20 mm. Mit der Tiefe wächst auch das zusammengeschobene Paket. Kleine Löcher sind in das Gewebe eingearbeitet. Durch sie dringt Licht, vollständige Dunkelheit ist nicht zu erwarten. Wie die Falte ins Gewebe kommt, steht im Abschnitt <a href=\"/de/wie-wird-ein-plissee-hergestellt/\">zur Herstellung</a>.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Am Fenster wird das Plissee auf zwei Arten befestigt. Beim <strong>frei hängenden</strong> Typ hält die Oberschiene den Behang, die Unterschiene bleibt durch ihr Eigengewicht unten. Beim <strong>verspannten</strong> Typ ist der Behang zwischen Ober- und Unterschiene gespannt und bleibt selbst an schrägem Glas an seinem Platz. Deshalb wird er für Dachfenster, Wintergärten und abgewinkelte Scheiben gewählt. Die Norm EN 13120 unterscheidet frei hängende, geführte, seitlich verschiebbare und verspannte Ausführungen. Die Wahl hängt von der Glasneigung und der Öffnungsart ab. Die Faltung ist bei beiden Typen gleich. Der Hubmechanismus ist ein eigenes technisches Thema, <a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">die Funktionsweise des Hubmechanismus</a> beschreibt der Beitrag zum Mechanismus.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Wie öffnet und schließt ein Plissee?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Das Plissee wird von unten nach oben zusammengeschoben oder von oben nach unten heruntergezogen. Beim Modell mit Bedienung von oben und unten bewegen sich der untere und der obere Teil unabhängig voneinander. <u>Diese Funktion gibt es nicht bei jedem Modell</u>, sie wird bei der Bestellung gewählt. Ohne unabhängige Bewegung arbeitet das Plissee nur in eine Richtung. Am Erdgeschossfenster lässt sich die untere Hälfte schließen und die obere offen lassen. Der Blick von der Straße ist versperrt, das Himmelslicht fällt in den Raum. In der dritten Stellung ist nur die Glasmitte geschlossen. Das passt, wenn nur die Augenhöhe verdeckt werden soll. Die Wahl richtet sich nach dem Bedarf des Raums.</p>"
-    },
-    {
-     "type": "list",
-     "ordered": true,
-     "items": [
-      "Von unten zusammengeschoben: Das Plissee wartet oben, das Glas ist ganz frei.",
-      "Von oben heruntergezogen: Das Plissee sinkt nach unten, die obere Hälfte bleibt offen.",
-      "Mittig frei: Das Plissee steht in der Glasmitte, der untere und der obere Streifen sind offen."
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Lichtgruppen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plisseestoffe werden nach ihrer Wirkung auf das Licht in drei Gruppen eingeteilt. Die lichtdurchlässige Gruppe mildert das Tageslicht. Halbverdunkelnde Stoffe dämpfen es deutlich. Die fast verdunkelnden Stoffe senken es am stärksten. Keine Gruppe liefert völlige Dunkelheit. Die Materialoptionen der zweilagigen Bauweise gehören nicht hierher. Dichte Töne können einen Raum, der tagsüber geschlossen bleibt, unnötig düster machen. Die Lichtdurchlässigkeit in Prozent unterscheidet sich je nach Hersteller, daher nennt die Tabelle Beschreibungen statt Zahlen. Wer abends bei Licht im Raum keine Silhouette von außen möchte, wählt einen dunklen Ton. Farbe und Struktur behandelt der Beitrag <a href=\"/de/wie-waehlt-man-plissee-stoff/\">zur Farb- und Strukturwahl</a>.</p>"
+     "text": "<p>No single inventor is on record. According to a secondary source, the first patent for a pleated window covering dates to 1884. In the mid-twentieth century, folded paper sunshades sold in the Netherlands as a cheap indoor fix. The Dutch Cultural Heritage Agency records the item through a brochure dated to around 1960. In today’s cloth versions, the permanent crease relies on synthetic fibres holding shape under heat. The cellular branch has its own line. Its prototype was built in 1977. Commercial launch followed in 1985 from an American maker. That step is reported to coincide with the energy-crisis years. The chart lists the dates beside the kind of source behind them.</p>"
     },
     {
      "type": "table",
-     "caption": "Wirkung der Plissee-Lichtgruppen auf Licht und Einsehbarkeit",
+     "caption": "Documented Milestones",
      "columns": [
-      "Gruppe",
-      "Wirkung auf das Licht",
-      "Abends von außen sichtbar",
-      "Geeigneter Raum"
+      "Year",
+      "Development",
+      "Source Type"
      ],
      "rows": [
       [
-       "Lichtdurchlässig",
-       "Mildert, der Raum bleibt hell",
-       "Im hellen Raum sind Umrisse erkennbar",
-       "Wohnzimmer, Küche, Flur"
+       "1884",
+       "First patent for a pleated window blind",
+       "Secondary source"
       ],
       [
-       "Halbverdunkelnd",
-       "Dämpft deutlich",
-       "Silhouetten sind schwerer zu erkennen",
-       "Arbeitszimmer, sonniger Salon"
+       "Around 1960",
+       "Brochure for folded paper sunshades in the Netherlands",
+       "Dutch Cultural Heritage Agency record"
       ],
       [
-       "Fast verdunkelnd",
-       "Dämpft am stärksten, keine völlige Dunkelheit",
-       "In der Regel nicht sichtbar",
-       "Schlafzimmer, Kinderzimmer"
+       "1977",
+       "First prototype of the cellular build",
+       "Maker’s history"
+      ],
+      [
+       "1985",
+       "Commercial launch of the cellular blind",
+       "Maker’s history"
       ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Wo ist ein Plissee sinnvoll?"
+     "text": "Common Myths About Pleated Blinds"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Plissee liegt in einem dünnen Paket dicht am Glas. Das ist ein Vorteil dort, wo ein klassischer Vorhang nicht Platz findet. In ausländischen Quellen stehen Dachfenster, Wintergarten sowie dreieckiges und rundes Glas im Vordergrund. Bei türkischen Händlern dominiert der Glasbalkon. Bei Sonderformen wird das Plissee passend zur Glasform zugeschnitten. An schmalen Scheiben nimmt es seitlich keinen Platz weg. Bei großen Wintergartenscheiben lässt ein Modell mit unabhängiger Bewegung die obere Hälfte offen. Einige niederländische Händlerratgeber nennen außerdem das Kipp-Dreh-Fenster als eigenen Einsatzfall. Diese Beispiele kommen in ausländischen Ratgebern am häufigsten vor. Typische Einsatzorte sind:</p>"
+     "text": "<p>Most disappointment grows out of four wrong assumptions. One is expecting total darkness. Tiny holes let the carrying cord through the weave. Even the deepest shade therefore lets a thin glow past the edges. Another myth says an iron can refresh the folds. Irons or steam appear nowhere in care guidance. Setting a pleat is a job for production. A third belief ties them to glass balconies alone. Roof windows, door panels or ordinary sashes belong to their territory too. Last comes the idea that all models open from top and bottom. Two-way use is an option chosen per model. The list sets every myth against <u>the actual fact</u>.</p>"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "<a href=\"/de/plissee-fuer-glasbalkon/\">Glasbalkonflügel</a>: Das Plissee liegt dünn direkt vor dem Flügel.",
-      "Dach- und Schrägfenster: Das verspannte System hält das Plissee am schrägen Glas.",
-      "Wintergarten: Bei großen Scheiben lassen sich die obere und die untere Hälfte getrennt einstellen, je nach Modell.",
-      "Dreieckige, runde und abgewinkelte Scheiben: Das Plissee wird passend zur Glasform geschnitten.",
-      "Türglas und schmale Scheiben: Es liegt nah am Glas und nimmt seitlich keinen Platz weg.",
-      "Bad und Küche: Polyester verträgt Feuchtigkeit gut, das Plissee wird mit einem feuchten Tuch abgewischt."
+     "type": "paragraph",
+     "text": "<ul><li><strong>“It blacks a room out completely.”</strong> Light slips past holes and side gaps.</li><li>“Pleats return under an iron.” No iron or steam; production fixes the fold.</li><li>“It only suits glass balconies.” Standard windows, roof windows and door glass suit it as well.</li><li>“Every pleated blind opens both ways.” Top-down and bottom-up use is a feature chosen when ordering.</li></ul>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Where to Go Next: Which Question Lives Where?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>“What is it?” opens a door. Each question behind it has an answer at its own address. Sizes, colours, fitting figures sit on the <a href=\"/en/pleated-blind-features/\">pleated blind features</a> technical sheet. Classification belongs to the types guide, catalogue families to the models overview. Manufacturing steps, the mechanism, the parts list get separate articles. Choosing a weave by light has its own handbook too. Such a split is deliberate. One address solves one question in depth. Readers reach what they need by the shortest route. The map below shows the next step, the article to open and the question it settles.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ul><li><a href=\"/en/pleated-blind-types/\">Pleated blind types</a>: how the kinds are classified.</li><li><a href=\"/en/pleated-blind-models/\">Pleated blind models</a>: catalogue families and choosing.</li><li><a href=\"/en/how-is-a-pleated-blind-made/\">How a pleated blind is made</a>: from cutting to packing.</li><li><a href=\"/en/how-does-the-pleated-blind-mechanism-work/\">How the mechanism works</a>: cord, brake and opening directions.</li><li><a href=\"/en/what-are-pleated-blind-materials/\">Materials</a>: fabric, rails and small parts.</li><li><a href=\"/en/how-to-choose-pleated-blind-fabric/\">Choosing the fabric</a>: matching light and room.</li></ul>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "What is a pleated blind?",
+     "answer": "An indoor window covering whose heat-set fabric gathers like an accordion between two rails. The cloth does not roll; it folds onto its own creases and leaves a slim strip at the top. It is fitted close to the glass, frame or sash."
+    },
+    {
+     "question": "What does the word “plissé” mean?",
+     "answer": "It is French: the past participle of plisser, meaning “pleated”. Its root is pli, a fold, which goes back to the Latin verb plicāre, to fold. German says Plissee, English says pleated blind."
+    },
+    {
+     "question": "How can I tell whether a blind is a pleated blind?",
+     "answer": "Check four conditions: the folds are permanent, the fabric stacks without rolling, it is carried between two rails, and it sits right in front of the glass or sash. If one is missing, the product belongs to another type."
+    },
+    {
+     "question": "What is the difference between a pleated blind and a roller blind?",
+     "answer": "A roller blind winds its fabric onto a tube and leaves a roll above the opening. A pleated blind folds along permanent creases and gathers into a pack a few centimetres deep. Pleated fabric has folds; roller fabric is flat."
+    },
+    {
+     "question": "Is a pleated blind the same as a honeycomb blind?",
+     "answer": "No. The honeycomb blind is the double-layer branch of the pleated family. Hexagonal air cells sit between its two layers. A single-layer pleated blind is thinner; the honeycomb gives the same look with a cellular body."
+    },
+    {
+     "question": "Is a pleated blind the same as a pleated sheer curtain?",
+     "answer": "No. A pleated sheer hangs from a curtain pole and is drawn aside; it has no rails. A pleated blind sits between two rails, moves up and down and is fitted close to the glass."
+    },
+    {
+     "question": "What is the difference between a pleated blind and a Roman blind?",
+     "answer": "Both gather by folding. In a Roman blind, rods sewn into the fabric shape wide, soft folds. In a pleated blind, heat sets the crease into the fabric; the folds are narrow, close and sharp."
+    },
+    {
+     "question": "What is the difference between a pleated blind and a Venetian blind?",
+     "answer": "A Venetian blind is made of horizontal slats; light is adjusted by tilting them. A pleated blind is a fabric surface. Light depends on the weave and on how far the blind is lowered."
+    },
+    {
+     "question": "What is the difference between a pleated blind and a zebra blind?",
+     "answer": "A zebra blind rolls two layers of sheer and opaque stripes onto a tube; sliding the stripes opens or closes the view. A pleated blind has no stripes; its fabric gathers by folding."
+    },
+    {
+     "question": "When was the pleated blind invented?",
+     "answer": "No single inventor is on record. A secondary source dates the first patent for a pleated window blind to 1884. Folded paper sunshades sold in the Netherlands around 1960. The cellular branch reached the market in 1985."
+    }
+   ]
+  },
+  "de": {
+   "title": "Was ist ein Plissee?",
+   "excerpt": "Ein Plissee ist ein Sichtschutz für innen, dessen hitzefixierter Stoff sich wie eine Ziehharmonika faltet; Herkunft des Namens, vier Bedingungen, Geschichte.",
+   "meta_title": "Was ist ein Plissee? Bedeutung, Herkunft und Geschichte",
+   "meta_description": "Was ist ein Plissee? Hitzefixierter Stoff, der wie eine Ziehharmonika zwischen zwei Profilen faltet: Herkunft des Namens, vier Bedingungen, Geschichte.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Ein Plissee ist ein Sichtschutz für innen, dessen hitzefixierter Stoff nach Art einer Ziehharmonika zusammengeht. Das Tuch wickelt nie um Wellen. Es legt Lage auf Lage. Oben bleibt nur ein schmaler Streifen von wenigen Zentimetern zurück. Heruntergelassen bildet es vor der Scheibe ein gleichmäßiges, rhythmisches Bild. Meist sitzt es dicht an Glas, Rahmen oder Flügel. So arbeitet es dort, wo keine Gardinenstange Platz findet. Die Definition wirkt kurz; trotzdem <strong>grenzen vier Bedingungen es von Verwandten ab</strong>. Die folgenden Abschnitte erklären zuerst den Namen, danach die Prüfung für jeden Behang. Verwechslungen, Geschichte, Irrtümer schließen an.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Woher kommt das Wort „Plissee“?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>Die Wurzel ist lateinisch. <em>Plicāre</em> bedeutete falten und wurde im Altfranzösischen zu plier. Aus derselben Familie stammt pli, der Knick. Plisser beschreibt, ein Gewebe Reihe um Reihe zu legen. Plissé ist das Partizip Perfekt, also schlicht „gefältelt“. Deutsch wie Türkisch übernahmen den französischen Klang, Englisch das verwandte pleat. Englische Wörterbücher führen plissé seit den 1870er-Jahren als Textilbegriff. Die Bundfalte des Schneiders und der Fensterbehang sind darum Verwandte. In beiden bewahrt die Faser jene Form, die ihr Hitze gab. So trägt der Name <u>das Rezept</u> schon in sich.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Das Wort in verschiedenen Sprachen",
+     "columns": [
+      "Sprache",
+      "Form",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "Latein",
+       "plicāre",
+       "Falten"
+      ],
+      [
+       "Altfranzösisch",
+       "plier",
+       "Falten, biegen"
+      ],
+      [
+       "Französisch",
+       "pli",
+       "Falte"
+      ],
+      [
+       "Französisch",
+       "plisser / plissé",
+       "Plissieren / plissiert"
+      ],
+      [
+       "Deutsch",
+       "Plissee",
+       "Plissierter Stoff, Plisseeanlage"
+      ],
+      [
+       "Englisch",
+       "pleated blind",
+       "Fensterbehang mit festen Falten"
+      ],
+      [
+       "Türkisch",
+       "plise",
+       "Stoff mit dauerhaften Falten und Behang daraus"
+      ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Grenzen des Plissees"
+     "text": "Wann heißt ein Behang „Plissee“?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Ein Plissee verdunkelt den Raum nicht vollständig. Durch die Schnurlöcher und seitliche Spalten fällt Licht, selbst der dunkelste Ton macht daraus keine Null. Im Schlafzimmer ist an den Rändern ein schmaler Lichtstreifen zu erwarten. Abends sind bei brennender Lampe in einem dünnen Stoff Silhouetten möglich. Die einlagige Bauweise hält das Plissee leicht und dünn. Die Wärmedämmung der einlagigen Bauweise ist begrenzt. Bei der Wabenstruktur trägt die Luftschicht zur Dämmung bei, die Wirkung hängt von Produkt und Montage ab. Für einen Dämmvorteil des Plissees sind keine Messwerte veröffentlicht, diese Aussage stützt sich auf Angaben von Händlern. Wer diese Grenzen vorher kennt, passt den Stoff zum Zweck des Raums an.</p>"
+     "text": "<p>Vier Bedingungen müssen in einem Produkt zusammenkommen. Fehlt nur ein Punkt, rückt es in die Nähe anderer Namen. Zuerst zählt die Dauerhaftigkeit. Der Knick ist ins Material eingearbeitet, sodass jedes Schließen derselben Linie folgt. Danach kommt die Art des Raffens; die Fläche rollt nie, sie stapelt. Drittens braucht es zwei tragende Profile. Zwischen ihnen hängt das Gewebe, ohne seitlich überzustehen. Die letzte Prüfung betrifft die Lage: Die Anlage sitzt direkt vor Glas, Rahmen oder Flügel. Gardinen mit bloßen Falten zählen nicht dazu. Ebenso wenig das Raffrollo, dessen Knicke eingenähte Stäbe formen. Die Liste nennt die Bedingungen <em>einzeln und der Reihe nach</em>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ol><li>Dauerfalte: Hitze fixiert den Knick, jedes Schließen folgt ihm.</li><li>Harmonika-Stapel: Der Stoff rollt sich nicht auf, er faltet sich in sich.</li><li>Zwei Profile: Oberschiene und Unterschiene tragen das Tuch.</li><li>Dichter Sitz: Die Anlage liegt an Rahmen, Glas oder Flügel an.</li></ol>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kindersicherheit und Norm"
+     "text": "Behänge, die oft für Plissees gehalten werden"
     },
     {
      "type": "paragraph",
-     "text": "<p>Für Innenraumbehänge gilt in Europa die EN 13120. Sie erfasst Plissees und Wabenplissees. Der Titel der Norm lautet „Internal blinds – Performance requirements including safety“, die Ausgabe ist 2009+A1:2014. Klassische Vorhänge, Gardinen und Insektenschutz fallen nicht darunter. Die Vorschriften zum Strangulationsrisiko ergänzen EN 16433 und EN 16434. Der Beschluss 2011/477/EU der EU-Kommission erklärt sie zu Referenznormen. In der Konstruktion laufen die Schnüre durch den Stoff, außen sollen keine freien Schlaufen hängen. Das ist ein Produktmerkmal, <strong>es bedeutet keine absolute Sicherheit</strong>. Maßnahmen für Haushalte mit Kindern behandelt die Seite zur <a href=\"/de/kindersicherheit/\">Kindersicherheit bei Behängen mit Schnur</a>.</p>"
+     "text": "<p>Sechs Arten werden regelmäßig verwechselt. Meist bleibt die Ähnlichkeit an der Oberfläche. Das Wabenplissee ist der doppellagige Zweig der Familie, mit Luftkammern zwischen zwei Lagen. Ein Rollo wickelt sein Tuch auf eine Welle, über der Öffnung bleibt so ein dicker Wickel. Beim Doppelrollo gleiten transparente und blickdichte Streifen übereinander. Jalousien arbeiten mit drehbaren Lamellen statt mit Textil. Gardinen hängen an Stangen, an keinem Profil. Die Tabelle zeigt, wie jede Art rafft. Sie nennt außerdem das Gemeinsame sowie den Punkt der Abweichung. Ausführliche Gegenüberstellungen bietet der Bereich <a href=\"/de/vergleiche/\">Vergleiche</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Verwechslungen und ihre Unterschiede",
+     "columns": [
+      "Art",
+      "Wie sie rafft",
+      "Gemeinsamkeit",
+      "Unterschied"
+     ],
+     "rows": [
+      [
+       "Wabenplissee",
+       "Faltend",
+       "Plisseeoptik, zwei Profile",
+       "Zwei Lagen mit Luftkammern"
+      ],
+      [
+       "Rollo",
+       "Auf eine Welle gewickelt",
+       "Glatte Stofffläche",
+       "Keine Falten; oben bleibt eine Rolle"
+      ],
+      [
+       "Doppelrollo",
+       "Auf eine Welle gewickelt",
+       "Lichtsteuerung mit Stoff",
+       "Transparente und blickdichte Streifen gleiten"
+      ],
+      [
+       "Jalousie",
+       "Lamellen stapeln sich",
+       "Montage nah am Glas",
+       "Drehbare Lamellen statt Stoff"
+      ],
+      [
+       "Raffrollo",
+       "Waagerecht gefaltet",
+       "Rafft durch Falten",
+       "Eingenähte Stäbe formen die Falten"
+      ],
+      [
+       "Plissierte Gardine",
+       "An der Stange zur Seite gezogen",
+       "Plissierte Struktur",
+       "Keine Profile; öffnet seitlich"
+      ]
+     ]
     },
     {
      "type": "heading",
@@ -474,172 +632,243 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Das erste Patent für einen gefalteten Fensterbehang reicht laut einer Sekundärquelle bis 1884 zurück. In den Niederlanden wurde ein gefalteter Papiersonnenschutz Mitte des 20. Jahrhunderts als günstige Innenlösung verkauft. Die niederländische Kulturerbebehörde führt dieses Produkt mit einem Prospekt von etwa 1960. Die Wabenbauweise hat eine andere Herkunft. Das Wort Plissee stammt aus derselben Wurzel wie die Falte in der Kleidung. Der erste Prototyp entstand 1977. Die kommerzielle Einführung folgte 1985 durch einen amerikanischen Hersteller. Berichten zufolge wurde es in der Zeit der Energiekrise entwickelt. Für das Plissee sind weder ein einzelner Erfinder noch ein genaues Geburtsjahr belegt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Unterschied zu anderen Behängen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Ein Rollo wickelt den Stoff auf eine Walze, ein Plissee faltet ihn. Die Walze braucht über der Öffnung Platz, das Paket des Plissees ist wenige Zentimeter dick. Eine Jalousie besteht aus Lamellen, das Licht wird durch Drehen der Lamellen eingestellt. Gardine ist ein glattes Gewebe, das an der Stange hängt. Beim Plissee entscheidet die Gruppenwahl. Das Besondere des Plissees ist, dass es sich durch die Falten an Maß und Form des Glases anpasst. Jede Seite erklärt den Unterschied mit einer Tabelle. Der häufigste Vergleich steht auf der Seite <a href=\"/de/plissee-vs-rollo/\">Rollo und Plissee im Vergleich</a>. Auch für Doppelrollo, Vertikaljalousie, Flächenvorhang und Vorhang gibt es Vergleiche.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Worauf achten Sie vor dem Kauf?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Ein Plissee wird nach Maß gefertigt, schon ein kleiner Fehler hinterlässt seitlich sichtbare Spalten. Wo gemessen wird und wie sich Montage in der Nische und auf dem Rahmen unterscheiden, steht im Beitrag <a href=\"/de/wie-misst-man-ein-plissee/\">zum Aufmaß am Glasrand</a>. Entscheidend ist die Helligkeit, die Sie im Raum erwarten: Wer völlige Dunkelheit sucht, trifft selbst beim dunkelsten Ton auf Randlicht. Wer nur mildern will, ist mit einer hellen Variante gut bedient. Montageort, Öffnungsrichtung und Glasleiste werden vor dem Aufmaß geprüft. Bei Sonderformen, Glasbalkonflügeln und Dachfenstern sollte zudem der Systemtyp feststehen.</p>"
-    }
-   ],
-   "faq": [
-    {
-     "question": "Was ist der Unterschied zwischen Plissee und Rollo?",
-     "answer": "Ein Rollo wickelt den Stoff auf eine Walze. Ein Plissee faltet den plissierten Stoff zwischen zwei Schienen. Das Öffnen von oben und unten hängt vom Modell ab und gibt es nicht bei jedem Plissee. An schrägen und geformten Scheiben folgt der Plisseestoff der Glasform. Beide werden nach Maß gefertigt, der Unterschied liegt in der Öffnungsart und im Verhältnis zum Glas."
-    },
-    {
-     "question": "Sind Plissee und Wabenplissee dasselbe?",
-     "answer": "Nein. Ein Plissee besteht aus einer Stofflage. Ein Wabenplissee hat zwei Stofflagen mit Luftkammern dazwischen. Diese Luftschicht trägt zur Wärmedämmung bei, ein einlagiges Plissee leistet das nicht. Beide sehen gefaltet aus, aber Querschnitt und Lichtverhalten sind verschieden."
-    },
-    {
-     "question": "Verdunkelt ein Plissee?",
-     "answer": "Ein fast verdunkelnder Stoff dämpft das Licht stark. Völlige Dunkelheit entsteht trotzdem nicht. Durch die kleinen Schnurlöcher und die Randspalten fällt Tageslicht in den Raum. Wer im Schlafzimmer verdunkeln will, wählt die dunkelste Stoffgruppe und nimmt die Randspalten von vornherein in Kauf."
-    },
-    {
-     "question": "Kann man durch ein Plissee von außen in den Raum sehen?",
-     "answer": "Tagsüber meistens nicht. Abends sind bei Licht im Raum in dünnem Stoff Umrisse erkennbar. Bei halbverdunkelnden und fast verdunkelnden Stoffen ist dieser Effekt schwächer. Steht der Sichtschutz an erster Stelle, sollte ein dunkler Stoff statt der lichtdurchlässigen Gruppe in Betracht kommen."
-    },
-    {
-     "question": "Wie lange hält ein Plissee?",
-     "answer": "Die Lebensdauer lässt sich nicht auf eine Zahl festlegen. Stoffart, Sonnendauer am Glas, Nutzungshäufigkeit und Reinigungsgewohnheiten sind entscheidend. Die Garantiebedingungen werden gesondert genannt. Statt nach einer Jahreszahl zu suchen, ist es sinnvoller, Stoffgruppe und Sonneneinstrahlung am Glas zu vergleichen."
-    },
-    {
-     "question": "Für welche Fenster eignet sich ein Plissee?",
-     "answer": "Es eignet sich für Standardfenster, Glasbalkon, Dach- und Schrägfenster, Wintergarten, Türglas sowie dreieckiges oder rundes Glas. Bei Sonderformen werden Maß und System individuell gewählt. Einbautiefe und Öffnungsart sind bei jedem Fenster verschieden, deshalb wird die Glasfläche vor dem Aufmaß geprüft."
-    }
-   ]
-  },
-  "fr": {
-   "title": "Qu'est-ce qu'un store plissé ?",
-   "excerpt": "Le store plissé est un habillage de fenêtre : un tissu simple plissé à chaud se replie en accordéon entre deux profilés.",
-   "meta_title": "Qu'est-ce qu'un store plissé ? Définition et usages",
-   "meta_description": "Qu'est-ce qu'un store plissé ? Un tissu simple, plissé à chaud, se replie entre deux profilés. Structure, groupes de tissus et limites du produit.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Le store plissé est un habillage de fenêtre d'intérieur : un tissu au pli permanent, obtenu à la chaleur, se replie en accordéon. Son nom vient du verbe français <em>« plisser »</em>. L'allemand « gefaltet » en est l'équivalent. Le pli garde au store un aspect net, même fermé. La surface tendue entre les deux profilés se rassemble en un paquet de quelques centimètres. L'épaisseur du paquet dépend de la hauteur de l'ouverture. Ouvert, il laisse la vitre presque entièrement dégagée. La structure est simple : une seule couche de tissu. Le <a href=\"/fr/stores-plisses-nid-d-abeille/\">store alvéolé</a>, à deux couches enfermant des cellules d'air, est un autre produit. Le plissé simple retient moins la chaleur. Les deux sont souvent confondus.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Structure : de quelles pièces se compose-t-il ?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Trois éléments fonctionnent ensemble : le tissu plissé, les rails supérieur et inférieur, les cordons de tension. La matière est le plus souvent du polyester. Une résine ou un traitement chimique est appliqué au tissu, qui est ensuite plié et pressé à la chaleur humide. <em>La tenue du pli n'est garantie que sur les fibres synthétiques</em>. Sur fibre naturelle, le pli disparaît au lavage. Les vendeurs indiquent un pli de 16 à 30 mm, 20 à 25 mm étant courant (Royaume-Uni 20 à 25 mm, France 20 mm). Plus le pli est profond, plus le paquet est épais. Des trous percés dans le tissu laissent filtrer la lumière. Le pli est fixé à l'<a href=\"/fr/comment-est-fabrique-un-store-plisse/\">étape de fabrication</a>.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store tient à la vitre de deux manières. Le type <strong>à suspension libre</strong> se tient par le haut ; le rail inférieur reste en place par son poids. Le type <strong>tendu</strong> est maintenu entre le haut et le bas, même sur une vitre inclinée. On le choisit donc pour les verrières, les vérandas et les vitrages en angle. La norme EN 13120 distingue les types à suspension libre, guidé, latéral et tendu. Le choix dépend de l'inclinaison de la vitre et du type d'ouverture. Les plis sont identiques dans les deux cas. Le mécanisme de levage est un sujet technique à part, traité dans l'article sur <a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">le fonctionnement du mécanisme de levage</a>.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Comment s'ouvre-t-il et se ferme-t-il ?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le store monte depuis le bas ou descend depuis le haut. Sur un modèle à double sens, les parties haute et basse bougent séparément. <u>Cette fonction n'existe pas sur tous les modèles</u> ; elle se choisit à la commande. Sans mouvement indépendant, le store ne fonctionne que dans un seul sens. Sur une fenêtre de rez-de-chaussée, on ferme la moitié basse et on laisse la moitié haute ouverte. La vue depuis la rue est coupée, la lumière du ciel entre. Dans une troisième position, le milieu est fermé, les bandes haute et basse sont libres, ce qui masque la hauteur du regard. Le choix suit les besoins de la pièce selon l'heure.</p>"
-    },
-    {
-     "type": "list",
-     "ordered": true,
-     "items": [
-      "Replié par le bas : le store reste en haut, la vitre est entièrement dégagée.",
-      "Descendu par le haut : le store descend, la moitié haute reste ouverte.",
-      "Libre au milieu : le store s'arrête au milieu de la vitre, les bandes haute et basse sont ouvertes."
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Groupes de lumière"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Selon sa réaction à la lumière, le tissu se range en trois groupes. Le groupe translucide adoucit la lumière du jour. Le mi-occultant la réduit nettement. Le quasi-occultant la réduit le plus. Aucun ne donne une obscurité complète. Fermées toute la journée, des teintes denses assombrissent inutilement la pièce. Les taux de transmission varient selon les fabricants : le tableau décrit donc sans chiffrer. Pour éviter une silhouette visible de l'extérieur le soir, on choisit une teinte foncée. Couleur et texture sont traitées dans l'article sur le <a href=\"/fr/comment-choisir-le-tissu-du-store-plisse/\">choix de la couleur et de la texture</a>.</p>"
+     "text": "<p>Ein einzelner Erfinder ist nicht belegt. Laut einer Sekundärquelle stammt das erste Patent für plissierte Fensterbehänge aus dem Jahr 1884. Mitte des zwanzigsten Jahrhunderts verkaufte man in den Niederlanden gefaltete Papiersonnenschutze als günstige Lösung für innen. Die niederländische Kulturerbe-Agentur verzeichnet das Produkt über eine Broschüre um 1960. Bei heutigen Stoffanlagen beruht die Dauerfalte auf Kunstfasern, die unter Hitze ihre Form halten. Der Wabenzweig hat seine eigene Linie. Sein erster Prototyp entstand 1977. Die Markteinführung folgte 1985 durch einen amerikanischen Hersteller. Dieser Schritt fiel Berichten zufolge in die Jahre der Energiekrise. Die Übersicht stellt Daten und Quellenart nebeneinander.</p>"
     },
     {
      "type": "table",
-     "caption": "Effet des groupes de lumière du plissé sur la lumière et la visibilité",
+     "caption": "Belegte Meilensteine",
      "columns": [
-      "Groupe",
-      "Effet sur la lumière",
-      "Visible de l'extérieur le soir ?",
-      "Emplacement adapté"
+      "Jahr",
+      "Entwicklung",
+      "Quellenart"
      ],
      "rows": [
       [
-       "Translucide",
-       "Adoucit, la clarté entre dans la pièce",
-       "Les formes se distinguent dans une pièce éclairée",
-       "Salon, cuisine, couloir"
+       "1884",
+       "Erstes Patent für einen plissierten Fensterbehang",
+       "Sekundärquelle"
       ],
       [
-       "Mi-occultant",
-       "Réduit nettement",
-       "La silhouette se distingue plus difficilement",
-       "Bureau, salon ensoleillé"
+       "Um 1960",
+       "Broschüre für gefaltete Papiersonnenschutze in den Niederlanden",
+       "Eintrag der niederländischen Kulturerbe-Agentur"
       ],
       [
-       "Quasi-occultant",
-       "Réduit le plus, sans obscurité complète",
-       "Généralement invisible",
-       "Chambre, chambre d'enfant"
+       "1977",
+       "Erster Prototyp der Wabenbauweise",
+       "Herstellergeschichte"
+      ],
+      [
+       "1985",
+       "Markteinführung des Wabenplissees",
+       "Herstellergeschichte"
       ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Où est-il utile ?"
+     "text": "Verbreitete Irrtümer über Plissees"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le plissé reste contre la vitre, en un paquet fin. C'est un atout là où un rideau classique ne tient pas. Les sources étrangères citent surtout la verrière, la véranda et les vitrages triangulaires ou ronds. Chez les vendeurs turcs, le balcon vitré domine. Sur un vitrage de forme particulière, il est découpé selon la vitre. Sur une vitre étroite, il n'occupe pas les côtés. Sur le grand vitrage d'une véranda, un modèle à mouvement indépendant laisse la moitié haute ouverte. Certains guides de vendeurs néerlandais citent aussi la fenêtre oscillo-battante comme usage distinct. Voici les emplacements courants.</p>"
+     "text": "<p>Enttäuschung wächst meist aus vier falschen Annahmen. Zuerst steht die Erwartung völliger Dunkelheit. Winzige Löcher führen die Spannschnur durch das Gewebe. Selbst der dunkelste Ton lässt daher an den Rändern feinen Schimmer durch. Ein anderer Irrtum: Bügeleisen könnten die Knicke auffrischen. Bügeln wie Dampf kommen in keiner Pflegeanleitung vor. Den Faltenwurf zu setzen, ist Sache der Fertigung. Ein dritter Glaube bindet die Anlage allein an Glasbalkone. Dachfenster, Türscheiben, gewöhnliche Flügel gehören ebenso zu ihrem Gebiet. Zuletzt kommt die Vorstellung, jedes Modell öffne von oben wie von unten. Diese Zweiwege-Bedienung ist je Modell wählbar. Die Liste stellt jedem Irrtum <u>die Tatsache</u> gegenüber.</p>"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "<a href=\"/fr/store-plisse-pour-balcon-vitre/\">Ouvrants de balcon vitré</a> : le store reste fin, juste devant l'ouvrant.",
-      "Toits et vitrages inclinés : le système tendu maintient le store sur une vitre en pente.",
-      "Véranda : sur un grand vitrage, les moitiés haute et basse se règlent séparément, selon le modèle.",
-      "Vitrages triangulaires, ronds et en angle : le store est découpé selon la forme de la vitre.",
-      "Vitre de porte et vitres étroites : proche de la vitre, il n'occupe pas de place sur les côtés.",
-      "Salle de bain et cuisine : le polyester tolère bien l'humidité, un chiffon humide suffit à l'essuyer."
+     "type": "paragraph",
+     "text": "<ul><li><strong>„Es verdunkelt den Raum vollständig.“</strong> Licht dringt durch Löcher und Seitenspalt.</li><li>„Falten kommen mit dem Bügeleisen zurück.“ Kein Bügeln, kein Dampf; die Fertigung fixiert die Falte.</li><li>„Es passt nur an Glasbalkone.“ Normale Fenster, Dachfenster und Türglas eignen sich ebenso.</li><li>„Jedes Plissee öffnet in beide Richtungen.“ Oben-unten-Bedienung wählt man beim Bestellen.</li></ul>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Wie geht es weiter: Welche Frage steht wo?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>„Was ist das?“ öffnet die Tür. Jede Frage dahinter findet unter separater Adresse ihre Antwort. Maße, Farben, Montagewerte stehen im technischen Datenblatt der Seite <a href=\"/de/plissee-eigenschaften/\">Plissee Eigenschaften</a>. Die Einteilung gehört zum Arten-Ratgeber, Katalogfamilien zur Modellübersicht. Fertigungsschritte, Mechanik, Teileliste erhalten getrennte Artikel. Auch die Stoffwahl nach Licht hat ihr Handbuch. Diese Aufteilung ist gewollt. Jede Adresse löst genau ihre Frage gründlich. Lesende erreichen das Gesuchte auf kürzestem Weg. Die Karte unten zeigt den nächsten Schritt, den passenden Artikel und die dort geklärte Frage.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ul><li><a href=\"/de/plissee-arten/\">Plissee-Arten</a>: wie die Bauformen eingeteilt werden.</li><li><a href=\"/de/plissee-modelle/\">Plissee-Modelle</a>: Katalogfamilien und Auswahl.</li><li><a href=\"/de/wie-wird-ein-plissee-hergestellt/\">Wie ein Plissee hergestellt wird</a>: vom Zuschnitt bis zur Verpackung.</li><li><a href=\"/de/wie-funktioniert-der-plissee-mechanismus/\">Wie die Mechanik funktioniert</a>: Schnur, Bremse, Öffnungsrichtungen.</li><li><a href=\"/de/welche-materialien-hat-ein-plissee/\">Materialien</a>: Stoff, Profile und Kleinteile.</li><li><a href=\"/de/wie-waehlt-man-plissee-stoff/\">Stoffwahl</a>: Licht und Raum abstimmen.</li></ul>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Was ist ein Plissee?",
+     "answer": "Ein Sichtschutz für innen, dessen hitzefixierter Stoff sich wie eine Ziehharmonika zwischen zwei Profilen faltet. Der Stoff rollt nicht auf, er legt sich auf seine Falten und lässt oben einen schmalen Streifen. Montiert wird er dicht an Glas, Rahmen oder Flügel."
+    },
+    {
+     "question": "Was bedeutet das Wort „Plissee“?",
+     "answer": "Es stammt vom französischen plissé, dem Partizip von plisser, und heißt „gefältelt“. Die Wurzel ist pli, die Falte, und reicht bis zum lateinischen plicāre, falten, zurück. Auf Englisch heißt es pleated blind."
+    },
+    {
+     "question": "Woran erkenne ich ein Plissee?",
+     "answer": "An vier Bedingungen: Die Falten sind dauerhaft, der Stoff stapelt sich, ohne zu rollen, er hängt zwischen zwei Profilen und sitzt direkt vor Glas oder Flügel. Fehlt eine davon, gehört das Produkt zu einer anderen Art."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen Plissee und Rollo?",
+     "answer": "Ein Rollo wickelt seinen Stoff auf eine Welle und lässt über der Öffnung eine Rolle. Ein Plissee faltet entlang fester Knicke und rafft sich zu einem Paket von wenigen Zentimetern. Plisseestoff hat Falten, Rollostoff ist glatt."
+    },
+    {
+     "question": "Ist ein Plissee dasselbe wie ein Wabenplissee?",
+     "answer": "Nein. Das Wabenplissee ist der doppellagige Zweig der Plisseefamilie. Zwischen seinen zwei Lagen liegen sechseckige Luftkammern. Ein einlagiges Plissee ist dünner; die Wabe bietet dieselbe Optik mit zelliger Bauweise."
+    },
+    {
+     "question": "Ist ein Plissee dasselbe wie eine plissierte Gardine?",
+     "answer": "Nein. Eine plissierte Gardine hängt an einer Stange und wird zur Seite gezogen; sie hat keine Profile. Ein Plissee sitzt zwischen zwei Profilen, bewegt sich auf und ab und wird nah am Glas montiert."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen Plissee und Raffrollo?",
+     "answer": "Beide raffen durch Falten. Beim Raffrollo formen eingenähte Stäbe breite, weiche Falten. Beim Plissee fixiert Hitze den Knick im Stoff; die Falten sind schmal, dicht und scharf."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen Plissee und Jalousie?",
+     "answer": "Eine Jalousie besteht aus waagerechten Lamellen; das Licht wird durch ihr Kippen geregelt. Ein Plissee ist eine Stofffläche. Das Licht hängt vom Gewebe ab und davon, wie weit die Anlage heruntergelassen ist."
+    },
+    {
+     "question": "Was ist der Unterschied zwischen Plissee und Doppelrollo?",
+     "answer": "Ein Doppelrollo wickelt zwei Lagen mit transparenten und blickdichten Streifen auf eine Welle; durch Verschieben öffnet oder schließt sich die Sicht. Ein Plissee hat keine Streifen; sein Stoff rafft durch Falten."
+    },
+    {
+     "question": "Wann wurde das Plissee erfunden?",
+     "answer": "Ein einzelner Erfinder ist nicht belegt. Eine Sekundärquelle datiert das erste Patent für einen plissierten Fensterbehang auf 1884. Gefaltete Papiersonnenschutze wurden um 1960 in den Niederlanden verkauft. Der Wabenzweig kam 1985 auf den Markt."
+    }
+   ]
+  },
+  "fr": {
+   "title": "Qu'est-ce qu'un store plissé ?",
+   "excerpt": "Le store plissé est un habillage intérieur dont le tissu thermofixé se replie en accordéon entre deux profilés ; origine du nom, quatre conditions, histoire.",
+   "meta_title": "Qu'est-ce qu'un store plissé ? Définition et histoire",
+   "meta_description": "Qu'est-ce qu'un store plissé ? Un tissu thermofixé replié en accordéon entre deux profilés : origine du nom, quatre conditions, stores confondus, histoire.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Le store plissé est un habillage intérieur dont le tissu thermofixé se replie en accordéon. La toile ne s’enroule jamais autour d’un tube. Elle se referme sur ses propres plis. En haut subsiste seulement une bande mince de quelques centimètres. Descendu, il dessine devant la vitre une surface régulière, rythmée. La plupart des modèles se posent contre le vitrage, le cadre ou l’ouvrant. Pareille proximité lui permet d’exister là où aucune tringle ne trouve place. La définition paraît brève ; pourtant <strong>quatre conditions le distinguent de ses voisins</strong>. Les parties suivantes expliquent le nom, puis l’épreuve que doit passer un produit. Confusions, histoire, idées reçues complètent le tour.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "D’où vient le mot « plissé » ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>La racine est latine. <em>Plicāre</em> voulait dire plier, mot repris tel quel en ancien français. De cette famille naît pli. Plisser décrit l’action de former rang après rang sur une étoffe. Plissé, son participe passé, signifie tout simplement « marqué de plis ». Turc et allemand ont gardé ce son ; l’anglais a choisi pleat. Les dictionnaires anglais enregistrent plissé comme terme textile depuis les années 1870. La jupe plissée du tailleur et le store sont donc parents. Chez l’un comme chez l’autre, la fibre garde une forme donnée jadis par la chaleur. Le nom contient ainsi <u>sa recette</u>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Le mot à travers les langues",
+     "columns": [
+      "Langue",
+      "Forme",
+      "Sens"
+     ],
+     "rows": [
+      [
+       "Latin",
+       "plicāre",
+       "Plier"
+      ],
+      [
+       "Ancien français",
+       "plier",
+       "Plier, courber"
+      ],
+      [
+       "Français",
+       "pli",
+       "Repli, marque"
+      ],
+      [
+       "Français",
+       "plisser / plissé",
+       "Former des plis / marqué de plis"
+      ],
+      [
+       "Allemand",
+       "Plissee",
+       "Tissu plissé, store plissé"
+      ],
+      [
+       "Anglais",
+       "pleated blind",
+       "Store aux plis fixes"
+      ],
+      [
+       "Turc",
+       "plise",
+       "Tissu aux plis permanents et store qui en est fait"
+      ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Les limites du store plissé"
+     "text": "Quand un store mérite-t-il le nom de « plissé » ?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Le plissé n'obscurcit pas entièrement la pièce. La lumière filtre par les trous des cordons et par les jeux latéraux, même avec la teinte la plus sombre. Dans une chambre, il faut prévoir un fin trait de lumière sur les bords. Le soir, une silhouette peut apparaître sur un tissu léger. Une seule couche garde le plissé léger, mais l'isolation thermique reste limitée. En structure alvéolée, la lame d'air contribue à l'isolation ; l'effet dépend du produit et de la pose. Aucune valeur mesurée n'est publiée pour cet avantage : ce constat repose sur des déclarations de vendeurs. Qui connaît ces limites associe le tissu à l'usage de la pièce.</p>"
+     "text": "<p>Quatre conditions doivent se réunir. Qu’une seule manque, et l’objet glisse vers un autre nom. La permanence vient d’abord. La marque est inscrite dans la matière, si bien que toute fermeture reprend la même ligne. Ensuite, la façon de se ramasser : la surface ne roule pas, elle s’empile. Troisième exigence, deux profilés porteurs. Entre eux, l’étoffe pend sans déborder sur les côtés. Vient enfin la position. L’ensemble se pose juste devant la vitre, le cadre ou l’ouvrant. Un voilage simplement froncé ne répond pas à ces critères. Le store bateau non plus, car des baguettes cousues forment ses replis. La liste reprend ces conditions <em>une à une, dans l’ordre</em>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ol><li>Pli permanent : la chaleur fixe la marque, chaque fermeture la suit.</li><li>Empilement en accordéon : la toile ne s’enroule pas, elle se replie sur elle-même.</li><li>Deux profilés : une barre haute et une barre basse portent l’étoffe.</li><li>Pose rapprochée : le store se loge contre le cadre, la vitre ou l’ouvrant.</li></ol>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Sécurité des enfants et norme"
+     "text": "Les stores souvent confondus avec le plissé"
     },
     {
      "type": "paragraph",
-     "text": "<p>En Europe, la norme EN 13120 s'applique aux stores d'intérieur ; elle couvre les stores plissés et alvéolés. Son titre : « Internal blinds – Performance requirements including safety », version 2009+A1:2014. Les rideaux classiques, les voilages et les moustiquaires sont exclus. Les dispositions sur le risque d'étranglement sont complétées par les normes EN 16433 et EN 16434. La décision 2011/477/EU de la Commission européenne en fait des normes de référence. Les cordons passent à l'intérieur du tissu : aucune boucle ne doit pendre à l'extérieur. C'est une caractéristique du produit, qui <strong>ne signifie pas une sécurité absolue</strong>. Les précautions pour un foyer avec enfants sont traitées à la page <a href=\"/fr/securite-des-enfants/\">sécurité des enfants avec des stores à cordon</a>.</p>"
+     "text": "<p>Six types passent régulièrement pour des plissés. La ressemblance reste souvent superficielle. Le nid d’abeille constitue la branche double de la famille. Des alvéoles d’air logent entre ses deux couches. Le store à rouleau embobine sa toile sur un tube. Au-dessus de la baie demeure un rouleau épais. Sur le modèle jour-nuit, des bandes translucides et opaques coulissent l’une sur l’autre. Le vénitien fonctionne avec des lames orientables au lieu d’un textile. Le voilage pend d’une tringle, sans profilé. Le tableau montre la manière de se ramasser de ces six types. Il nomme aussi le point commun et l’écart principal. Des duels détaillés figurent sous la rubrique <a href=\"/fr/comparatifs/\">comparatifs</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Les sosies et leurs différences",
+     "columns": [
+      "Type",
+      "Mode de repli",
+      "Point commun",
+      "Différence"
+     ],
+     "rows": [
+      [
+       "Store nid d’abeille",
+       "Par pliage",
+       "Aspect plissé, deux profilés",
+       "Deux couches avec alvéoles d’air"
+      ],
+      [
+       "Store enrouleur",
+       "Enroulé sur un tube",
+       "Surface de tissu lisse",
+       "Pas de plis ; un rouleau reste en haut"
+      ],
+      [
+       "Store jour-nuit",
+       "Enroulé sur un tube",
+       "Réglage de la lumière par le tissu",
+       "Bandes translucides et opaques qui glissent"
+      ],
+      [
+       "Store vénitien",
+       "Lames empilées",
+       "Pose près de la vitre",
+       "Lames orientables au lieu du tissu"
+      ],
+      [
+       "Store bateau",
+       "Plié à l’horizontale",
+       "Se ramasse en se pliant",
+       "Des baguettes cousues forment les plis"
+      ],
+      [
+       "Voilage plissé",
+       "Tiré de côté sur une tringle",
+       "Texture plissée",
+       "Pas de profilés ; s’ouvre latéralement"
+      ]
+     ]
     },
     {
      "type": "heading",
@@ -648,225 +877,351 @@
     },
     {
      "type": "paragraph",
-     "text": "<p>Selon une source secondaire, le premier brevet d'un store plissé remonte à 1884. Aux Pays-Bas, le pare-soleil en papier plissé se vendait au milieu du XXe siècle comme solution d'intérieur bon marché. L'agence néerlandaise du patrimoine culturel l'a enregistré d'après une brochure d'environ 1960. La structure alvéolée a une origine distincte. Le mot « plissé » vient de la même racine que le pli en couture. Le premier prototype date de 1977. Le lancement commercial, en 1985, vient d'un fabricant américain. On indique un développement pendant la crise de l'énergie. Pour le plissé, aucun inventeur précis ni année de naissance n'est documenté.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Différences avec les autres stores"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>L'enrouleur enroule le tissu sur un cylindre, le plissé le replie. Le cylindre prend de la place au-dessus de l'ouverture ; le paquet du plissé fait quelques centimètres. Le store vénitien est fait de lames, et la lumière se règle en les orientant. Le voilage est un tissu plat sur tringle. Le vénitien règle la lumière par l'orientation des lames, le plissé par le choix du groupe. Son pli lui fait suivre la taille et la forme de la vitre. Chaque page de type détaille la différence. La plus demandée est la <a href=\"/fr/store-plisse-vs-store-enrouleur/\">comparaison entre store enrouleur et store plissé</a>. Le zébré, le vertical, le panneau japonais et le rideau ont aussi leur comparaison.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Que vérifier avant d'acheter ?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Le plissé se fabrique sur mesure ; une petite erreur laisse un jour visible sur les côtés. Le point de mesure et la différence entre pose en tableau et pose en applique se trouvent dans l'article sur la <a href=\"/fr/comment-mesurer-pour-un-store-plisse/\">prise de mesures au bord de la vitre</a>. Le besoin de luminosité est déterminant : qui cherche l'obscurité complète verra de la lumière sur les bords, même en teinte très foncée. Une teinte claire suffit pour adoucir. Lieu de pose, sens d'ouverture et parclose se vérifient avant la mesure, surtout sur les vitrages de forme particulière. Le type de système se fixe aussi dès le départ.</p>"
-    }
-   ],
-   "faq": [
-    {
-     "question": "Quelle est la différence entre un store plissé et un store enrouleur ?",
-     "answer": "Le store enrouleur enroule le tissu sur un cylindre. Le store plissé replie un tissu plissé entre deux profilés. L'ouverture par le haut et par le bas dépend du modèle, tous les plissés ne l'ont pas. Sur les vitrages inclinés ou de forme particulière, le tissu plissé épouse la forme de la vitre. Les deux sont fabriqués sur mesure ; la différence tient au mode d'ouverture et au lien avec la vitre."
-    },
-    {
-     "question": "Un store plissé et un store alvéolé, est-ce la même chose ?",
-     "answer": "Non. Le plissé est un tissu à une seule couche. Le store alvéolé se compose de deux couches de tissu enfermant des cellules d'air. Cette lame d'air contribue à l'isolation thermique ; un plissé simple n'a pas le même effet. Les deux ont un aspect plissé, mais leur coupe et leur comportement face à la lumière diffèrent."
-    },
-    {
-     "question": "Un store plissé occulte-t-il ?",
-     "answer": "Un tissu quasi-occultant réduit fortement la lumière. L'obscurité complète reste impossible. Les petits trous des cordons et les jeux latéraux laissent entrer la lumière du jour. Pour une chambre, on choisit le groupe le plus foncé, en acceptant dès le départ que des jours subsistent sur les bords."
-    },
-    {
-     "question": "Un store plissé laisse-t-il voir l'intérieur depuis l'extérieur ?",
-     "answer": "Le jour, le plus souvent non. Le soir, avec la lumière allumée dedans, des formes peuvent se distinguer sur un tissu fin. Cet effet est moindre avec les tissus mi-occultants et quasi-occultants. Si l'intimité est prioritaire, on envisage un tissu foncé plutôt que le groupe translucide."
-    },
-    {
-     "question": "Combien de temps dure un store plissé ?",
-     "answer": "La durée de vie ne tient pas à un seul chiffre. Le type de tissu, la durée d'ensoleillement de la vitre, la fréquence d'usage et les habitudes de nettoyage la déterminent. Les conditions de garantie sont précisées à part. Plutôt que de chercher un nombre d'années, il vaut mieux comparer le groupe de tissu et l'ensoleillement de la vitre."
-    },
-    {
-     "question": "Pour quelles fenêtres un store plissé convient-il ?",
-     "answer": "Il convient aux fenêtres standard, aux balcons vitrés, aux toits et vitrages inclinés, aux vérandas, aux vitres de porte et aux vitrages triangulaires ou ronds. Sur un vitrage de forme particulière, la mesure et le choix du système se font sur mesure. La profondeur du cadre et le type d'ouverture varient d'une fenêtre à l'autre ; il faut donc contrôler la surface de la vitre avant de mesurer."
-    }
-   ]
-  },
-  "nl": {
-   "title": "Wat is een plisségordijn?",
-   "excerpt": "Een plisségordijn is een raambekleding van één laag stof met een door hitte vastgezette plooi, die als een harmonica tussen twee profielen opvouwt.",
-   "meta_title": "Wat is een plisségordijn? Opbouw en toepassingen",
-   "meta_description": "Wat is een plisségordijn? Opbouw van één laag stof met een door hitte vastgezette plooi tussen twee profielen, stofgroepen en de beperkingen.",
-   "blocks": [
-    {
-     "type": "paragraph",
-     "text": "<p>Een plisségordijn is een binnenzonwering van stof met een door hitte vastgezette plooi, die als een harmonica opvouwt. De naam komt van het Franse werkwoord <em>‘plisser’</em>, plooien. Het Duitse ‘gefaltet’ betekent hetzelfde. Dankzij de plooi ziet het gordijn er ook gesloten netjes uit. De stof is tussen twee profielen gespannen en vouwt bij het sluiten op tot een pakket van enkele centimeters. De dikte hangt af van de hoogte van de opening. Open laat het gordijn het glas bijna volledig vrij. De opbouw is enkellaags. Een <a href=\"/nl/honingraat-plisse-gordijnen/\">honingraatplissé</a> met twee lagen en luchtkamers is een ander product. Enkellaags plissé houdt warmte minder goed vast. De twee worden vaak verward.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Opbouw: uit welke onderdelen bestaat het?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Drie onderdelen werken samen: de geplooide stof, het onder- en bovenprofiel en de spankoorden. Het materiaal is meestal polyester. Het weefsel krijgt een hars of chemische behandeling, wordt daarna gevouwen en met vochtige hitte geperst. <em>Een blijvende plooi is alleen bij synthetische vezels gegarandeerd</em>, bij natuurlijke vezels verdwijnt de plooi in de was. Leveranciersdocumenten noemen een plooidiepte van 16–30 mm, waarbij 20–25 mm gebruikelijk is. In Groot-Brittannië wordt 20–25 mm genoemd, in Frankrijk 20 mm. Een diepere plooi geeft een dikker pakket. In het weefsel zitten kleine gaatjes. Daar komt licht doorheen, dus volledige duisternis is niet te verwachten. Hoe de plooi in de stof komt, staat in het artikel <a href=\"/nl/hoe-wordt-een-plissegordijn-gemaakt/\">productie van plissé</a>.</p>"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het gordijn wordt op twee manieren aan het glas bevestigd. Bij het <strong>vrijhangende</strong> type hangt het gordijn aan de bovenkant en blijft het onderprofiel door zijn eigen gewicht hangen. Bij het <strong>gespannen</strong> type is het gordijn tussen onder- en bovenprofiel gespannen en blijft het ook op schuin glas op zijn plaats. Daarom wordt dit type gekozen voor dakramen, wintertuinen en hoekige ramen. De norm EN 13120 onderscheidt vrijhangende, geleide, zijwaarts schuivende en gespannen uitvoeringen. De keuze hangt af van de glashelling en de openingswijze. Bij beide typen is de plooiopbouw gelijk. De ophangconstructie is een apart technisch onderwerp, dat in het artikel over <a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">de werking van het hijsmechanisme</a> aan bod komt.</p>"
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Hoe gaat het open en dicht?"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Het gordijn schuift van onderaf omhoog of van bovenaf omlaag. Bij het model met tweerichtingsbediening bewegen onder- en bovendeel onafhankelijk. <u>Deze functie zit niet in elk model</u> en kiest u bij de bestelling. Zonder onafhankelijke beweging werkt het gordijn in één richting. Bij een raam op de begane grond kan de onderhelft dicht en de bovenhelft open blijven. Het zicht vanaf straat is dan geblokkeerd, terwijl hemellicht de kamer inkomt. In de derde stand is het midden van het glas bedekt en zijn onder- en bovenstrook open. Dat past bij wie alleen ooghoogte wil afschermen. De keuze volgt uit wat de kamer op verschillende uren nodig heeft.</p>"
-    },
-    {
-     "type": "list",
-     "ordered": true,
-     "items": [
-      "Van onderaf opgevouwen: het gordijn wacht bovenaan en het glas is helemaal vrij.",
-      "Van bovenaf neergelaten: het gordijn zakt naar beneden en de bovenste helft blijft open.",
-      "Vrij in het midden: het gordijn staat midden voor het glas en de onder- en bovenstrook zijn open."
-     ]
-    },
-    {
-     "type": "heading",
-     "level": 2,
-     "text": "Lichtgroepen"
-    },
-    {
-     "type": "paragraph",
-     "text": "<p>Plissé-stoffen worden naar hun lichtdoorlatendheid in drie groepen verdeeld. De lichtdoorlatende groep maakt het daglicht zachter. De halfverduisterende groep dimt duidelijk. De bijna verduisterende groep dimt het sterkst. Geen van de drie geeft volledige duisternis. De materiaalkeuze voor de dubbele opbouw valt buiten dit artikel. Tinten die de hele dag dicht blijven, kunnen de kamer onnodig donker maken. Omdat de doorlatendheid per fabrikant verschilt, staan in de tabel omschrijvingen in plaats van cijfers. Wie ’s avonds bij licht geen silhouet naar buiten wil, kiest een donkere tint. Het verschil in kleur en structuur komt aan bod in het artikel over <a href=\"/nl/hoe-kies-je-plisse-stof/\">de keuze van kleur en structuur</a>.</p>"
+     "text": "<p>Aucun inventeur unique n’est attesté. Selon une source secondaire, le premier brevet pour un store plissé de fenêtre remonte à 1884. Au milieu du vingtième siècle, les Pays-Bas vendaient des pare-soleil en papier plié. C’était une solution intérieure bon marché. L’Agence néerlandaise du patrimoine culturel les recense par une brochure datée des environs de 1960. Sur les modèles en tissu actuels, le pli durable tient grâce aux fibres synthétiques. Celles-ci gardent leur forme sous la chaleur. La branche alvéolaire a sa lignée à elle. Son premier prototype date de 1977. Le lancement commercial suit en 1985, chez un fabricant américain. Cette étape aurait coïncidé avec la crise énergétique. Le tableau aligne dates et nature des sources.</p>"
     },
     {
      "type": "table",
-     "caption": "Licht en zichtbaarheid per lichtgroep van plissé",
+     "caption": "Jalons documentés",
      "columns": [
-      "Groep",
-      "Effect op licht",
-      "Zichtbaar van buiten ’s avonds",
-      "Geschikte plek"
+      "Année",
+      "Évolution",
+      "Type de source"
      ],
      "rows": [
       [
-       "Lichtdoorlatend",
-       "Maakt het licht zachter, de kamer blijft licht",
-       "Vormen zijn bij verlichte kamer te onderscheiden",
-       "Woonkamer, keuken, gang"
+       "1884",
+       "Premier brevet pour un store plissé de fenêtre",
+       "Source secondaire"
       ],
       [
-       "Halfverduisterend",
-       "Vermindert duidelijk",
-       "Silhouet is moeilijker te zien",
-       "Werkkamer, zonnige woonkamer"
+       "Vers 1960",
+       "Brochure de pare-soleil en papier plié aux Pays-Bas",
+       "Fiche de l’Agence néerlandaise du patrimoine culturel"
       ],
       [
-       "Bijna verduisterend",
-       "Vermindert het sterkst, maar niet volledig",
-       "Meestal niet zichtbaar",
-       "Slaapkamer, kinderkamer"
+       "1977",
+       "Premier prototype de la structure alvéolaire",
+       "Historique du fabricant"
+      ],
+      [
+       "1985",
+       "Lancement commercial du store alvéolaire",
+       "Historique du fabricant"
       ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Waar is het nuttig?"
+     "text": "Idées reçues sur le store plissé"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een plissé hangt dicht tegen het glas in een dun pakket. Dat is een voordeel waar een klassiek gordijn niet past. Buitenlandse bronnen noemen vooral dakramen, wintertuinen en driehoekige en ronde ramen. Bij Turkse leveranciers domineert het glazen balkon. Bij vormramen wordt het gordijn op maat gesneden. Bij smalle ramen neemt het geen zijruimte in. Bij het brede glas van een wintertuin laat een model met onafhankelijke beweging de bovenhelft open. Sommige Nederlandse leveranciersgidsen noemen ook het draai-kiepraam. Deze voorbeelden komen in buitenlandse gidsen het vaakst voor. Veelvoorkomende toepassingen zijn:</p>"
+     "text": "<p>La déception naît surtout de quatre suppositions erronées. La première attend l’obscurité totale. De minuscules trous font passer le cordon porteur à travers la toile. Même la teinte la plus sombre laisse donc filtrer une lueur fine sur les bords. Deuxième croyance : le fer à repasser raviverait les plis. Ni fer ni vapeur ne figurent parmi les consignes d’entretien. Fixer la marque relève de la fabrication. Une troisième idée réserve ce store aux balcons vitrés. Fenêtres de toit, vitrages d’entrée, ouvrants ordinaires appartiennent pourtant à son domaine. Reste la conviction que tout modèle s’ouvre par le haut et par le bas. La commande double demeure une option. La liste oppose à chaque idée <u>le fait réel</u>.</p>"
     },
     {
-     "type": "list",
-     "ordered": false,
-     "items": [
-      "<a href=\"/nl/plissegordijn-voor-glazen-balkon/\">Bij glazen balkonvleugels</a>: het gordijn hangt dun direct voor de vleugel.",
-      "Dak- en schuine ramen: het spansysteem houdt het gordijn op schuin glas op zijn plaats.",
-      "Wintertuin: bij breed glas zijn de boven- en onderhelft apart in te stellen, afhankelijk van het model.",
-      "Driehoekige, ronde en hoekige ramen: het gordijn wordt op de vorm van het glas gesneden.",
-      "Deurramen en smalle ramen: het hangt dicht tegen het glas en neemt aan de zijkant geen ruimte in.",
-      "Badkamer en keuken: polyester verdraagt vocht goed en kan met een vochtige doek worden afgenomen."
+     "type": "paragraph",
+     "text": "<ul><li><strong>« Il fait le noir complet. »</strong> La lumière passe par les trous et les jours latéraux.</li><li>« Le fer redonne les plis. » Ni fer ni vapeur ; la fabrication fixe le pli.</li><li>« Il ne convient qu’aux balcons vitrés. » Fenêtres standard, fenêtres de toit, vitres de porte lui conviennent aussi.</li><li>« Tout store plissé s’ouvre dans les deux sens. » La commande haut-bas se choisit à la commande.</li></ul>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Pour aller plus loin : quelle question, quelle page ?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>« Qu’est-ce que c’est ? » ouvre un seuil. Toute question qui suit trouve sa réponse à une adresse distincte. Dimensions, couleurs, valeurs de pose figurent dans la fiche technique <a href=\"/fr/store-plisse-caracteristiques/\">store plissé caractéristiques</a>. Le classement relève du guide des types, les familles du catalogue de l’aperçu des modèles. Étapes de fabrication, mécanisme, liste des pièces disposent d’articles séparés. Le choix d’un tissu selon la lumière a lui aussi son manuel. Ce partage est voulu. Une adresse résout une question à fond. Le lecteur atteint ainsi l’information par le chemin le moins long. La carte ci-dessous indique l’étape suivante, l’article à ouvrir et la question tranchée.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ul><li><a href=\"/fr/types-de-stores-plisses/\">Types de stores plissés</a> : comment les variantes se classent.</li><li><a href=\"/fr/modeles-de-stores-plisses/\">Modèles de stores plissés</a> : familles du catalogue et choix.</li><li><a href=\"/fr/comment-est-fabrique-un-store-plisse/\">Comment est fabriqué un store plissé</a> : de la découpe à l’emballage.</li><li><a href=\"/fr/comment-fonctionne-le-mecanisme-du-store-plisse/\">Fonctionnement du mécanisme</a> : cordon, frein, sens d’ouverture.</li><li><a href=\"/fr/quels-sont-les-materiaux-du-store-plisse/\">Matériaux</a> : tissu, profilés, petites pièces.</li><li><a href=\"/fr/comment-choisir-le-tissu-du-store-plisse/\">Choisir le tissu</a> : accorder lumière et pièce.</li></ul>"
+    }
+   ],
+   "faq": [
+    {
+     "question": "Qu’est-ce qu’un store plissé ?",
+     "answer": "Un habillage de fenêtre intérieur dont le tissu thermofixé se replie en accordéon entre deux profilés. La toile ne s’enroule pas ; elle se referme sur ses plis et laisse en haut une bande mince. Il se pose contre la vitre, le cadre ou l’ouvrant."
+    },
+    {
+     "question": "Que signifie le mot « plissé » ?",
+     "answer": "C’est le participe passé de plisser, « marqué de plis ». La racine est pli, qui remonte au latin plicāre, plier. L’allemand dit Plissee, l’anglais pleated blind, le turc plise."
+    },
+    {
+     "question": "Comment reconnaître un store plissé ?",
+     "answer": "Quatre conditions : des plis permanents, une toile qui s’empile sans s’enrouler, deux profilés qui la portent, une pose juste devant la vitre ou l’ouvrant. S’il en manque une, le produit appartient à un autre type."
+    },
+    {
+     "question": "Quelle différence entre store plissé et store enrouleur ?",
+     "answer": "L’enrouleur enroule sa toile sur un tube et laisse un rouleau au-dessus de la baie. Le plissé se replie le long de plis fixes et forme un paquet de quelques centimètres. Le tissu plissé porte des plis, celui de l’enrouleur est lisse."
+    },
+    {
+     "question": "Le store plissé et le store nid d’abeille sont-ils identiques ?",
+     "answer": "Non. Le nid d’abeille est la branche double de la famille plissée. Des alvéoles d’air hexagonales se logent entre ses deux couches. Le plissé simple est plus fin ; le nid d’abeille offre le même aspect avec un corps alvéolaire."
+    },
+    {
+     "question": "Le store plissé et le voilage plissé sont-ils identiques ?",
+     "answer": "Non. Le voilage plissé pend d’une tringle et se tire sur le côté ; il n’a pas de profilés. Le store plissé se tient entre deux profilés, monte et descend, et se pose près de la vitre."
+    },
+    {
+     "question": "Quelle différence entre store plissé et store bateau ?",
+     "answer": "Les deux se ramassent en se pliant. Dans le store bateau, des baguettes cousues forment des plis larges et souples. Dans le plissé, la chaleur fixe la marque dans le tissu ; les plis sont étroits, serrés et nets."
+    },
+    {
+     "question": "Quelle différence entre store plissé et store vénitien ?",
+     "answer": "Le vénitien se compose de lames horizontales ; on règle la lumière en les inclinant. Le plissé est une surface de tissu. La lumière dépend du tissage et de la hauteur à laquelle le store est descendu."
+    },
+    {
+     "question": "Quelle différence entre store plissé et store jour-nuit ?",
+     "answer": "Le jour-nuit enroule deux couches à bandes translucides et opaques sur un tube ; en les faisant glisser, on ouvre ou ferme la vue. Le plissé n’a pas de bandes ; son tissu se ramasse en se pliant."
+    },
+    {
+     "question": "Quand le store plissé a-t-il été inventé ?",
+     "answer": "Aucun inventeur unique n’est attesté. Une source secondaire date de 1884 le premier brevet pour un store plissé de fenêtre. Des pare-soleil en papier plié se vendaient aux Pays-Bas vers 1960. La branche alvéolaire est arrivée sur le marché en 1985."
+    }
+   ]
+  },
+  "nl": {
+   "title": "Wat is een plisségordijn?",
+   "excerpt": "Een plisségordijn is raambekleding voor binnen waarvan de warmtegefixeerde stof als een accordeon vouwt; herkomst van de naam, vier voorwaarden, geschiedenis.",
+   "meta_title": "Wat is een plisségordijn? Betekenis en geschiedenis",
+   "meta_description": "Wat is een plisségordijn? Warmtegefixeerde stof die als een accordeon tussen twee profielen vouwt: herkomst van de naam, vier voorwaarden, lookalikes.",
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "<p>Een plisségordijn is raambekleding binnenshuis waarvan de warmtegefixeerde stof als een accordeon inklapt. Het doek rolt nooit om een buis. Het sluit op de eigen knikken. Bovenaan blijft alleen een smalle strook van enkele centimeters over. Neergelaten tekent het bij het glas een gelijkmatig, ritmisch vlak. De meeste uitvoeringen zitten dicht tegen ruit, kozijn of vleugel. Door die nabijheid werkt het waar geen gordijnroede past. De definitie lijkt kort; toch <strong>maken vier voorwaarden het herkenbaar</strong>. De delen verderop verklaren eerst de naam, daarna de toets die elk stuk doorstaat. Verwarring, geschiedenis, misvattingen volgen.</p>"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Waar komt het woord “plissé” vandaan?"
+    },
+    {
+     "type": "paragraph",
+     "text": "<p>De wortel is Latijn. <em>Plicāre</em> betekende vouwen en werd in het Oudfrans plier. Uit die familie komt pli. Plisser beschrijft het rij na rij plisseren van textiel. Plissé, het voltooid deelwoord, betekent eenvoudig “geplooid”. Nederlands, Duits, Turks hielden de Franse klank; het Engels koos pleat. Engelse woordenboeken noteren plissé sinds de jaren 1870 als textielterm. De plooirok van de kleermaker en de raambekleding zijn dus familie. In beide houdt de vezel een vorm vast die ooit uit hitte ontstond. Zo draagt de naam <u>het recept</u> al in zich.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Het woord door de talen heen",
+     "columns": [
+      "Taal",
+      "Vorm",
+      "Betekenis"
+     ],
+     "rows": [
+      [
+       "Latijn",
+       "plicāre",
+       "Vouwen"
+      ],
+      [
+       "Oudfrans",
+       "plier",
+       "Vouwen, buigen"
+      ],
+      [
+       "Frans",
+       "pli",
+       "Vouw"
+      ],
+      [
+       "Frans",
+       "plisser / plissé",
+       "Plisseren / geplooid"
+      ],
+      [
+       "Duits",
+       "Plissee",
+       "Geplisseerde stof, plisségordijn"
+      ],
+      [
+       "Engels",
+       "pleated blind",
+       "Raamgordijn met vaste plooien"
+      ],
+      [
+       "Turks",
+       "plise",
+       "Stof met blijvende plooien en het gordijn ervan"
+      ]
      ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "De beperkingen van een plisségordijn"
+     "text": "Wanneer heet een gordijn “plissé”?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een plissé verduistert de kamer niet volledig. Door de koordgaatjes en de zijkanten komt licht naar binnen, ook bij de donkerste tint. In de slaapkamer is een smalle lichtstreep langs de randen te verwachten. ’s Avonds is bij een lamp in de kamer op lichte stof een silhouet te zien. Doordat het gordijn uit één laag bestaat, blijft het licht en dun. De warmte-isolatie van een enkele laag is beperkt. Bij honingraat levert de luchtlaag een bijdrage aan de isolatie, die afhangt van product en montage. Voor een isolatievoordeel zijn geen meetwaarden gepubliceerd; deze bewering berust op opgaven van gordijnleveranciers. Wie deze beperkingen vooraf kent, koppelt de stof aan het doel van de kamer.</p>"
+     "text": "<p>Vier voorwaarden moeten in één exemplaar samenkomen. Ontbreekt er één, dan schuift het op naar een andere naam. Blijvendheid komt eerst. De knik zit in het materiaal, zodat elke sluiting dezelfde lijn volgt. Daarna telt de manier van inklappen; het vlak rolt nooit, het stapelt. Als derde eis gelden twee dragende profielen. Daartussen hangt het weefsel zonder opzij uit te steken. Positie is de laatste toets. Het geheel zit vlak tegen glas, kozijn of vleugel. Een vitrage met losse ribbels voldoet niet. Een vouwgordijn evenmin, omdat ingenaaide latjes het zijn plooiing geven. De lijst geeft de voorwaarden <em>één voor één, op volgorde</em>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ol><li>Vaste vouw: hitte zet de knik, elke sluiting volgt hem.</li><li>Accordeonstapel: het doek rolt niet op, het vouwt in zichzelf.</li><li>Twee profielen: een boven- en onderprofiel dragen de stof.</li><li>Nauwe pasvorm: het gordijn ligt tegen kozijn, glas of vleugel.</li></ol>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Kindveiligheid en norm"
+     "text": "Gordijnen die vaak voor plissé worden aangezien"
     },
     {
      "type": "paragraph",
-     "text": "<p>Voor binnenzonwering geldt in Europa EN 13120, die plissé- en honingraatgordijnen omvat. De titel van het document is ‘Internal blinds – Performance requirements including safety’, de versie is 2009+A1:2014. Klassieke gordijnen, vitrages en horren vallen buiten het bereik. De bepalingen over verstikkingsgevaar worden aangevuld door EN 16433 en EN 16434. Besluit 2011/477/EU van de Europese Commissie maakt ze tot referentienorm. In het ontwerp lopen de koorden door de stof, zodat er buiten geen losse lussen hangen. Dit is een producteigenschap en <strong>geen absolute veiligheid</strong>. Maatregelen voor huishoudens met kinderen staan op de pagina over <a href=\"/nl/kindveiligheid/\">kindveiligheid bij gordijnen met koord</a>.</p>"
+     "text": "<p>Zes soorten worden geregeld verwisseld. Vaak blijft de gelijkenis oppervlakkig. Honingraat is de dubbellaagse tak van de familie, met luchtkamers tussen twee lagen. Een rolgordijn windt zijn doek op een buis. Boven de opening blijft dan een dikke rol achter. Bij een duorolgordijn schuiven transparante en dichte banen over elkaar. Jaloezieën werken met draaibare lamellen in plaats van textiel. Vitrage hangt aan een roede, aan geen enkel profiel. De tabel toont hoe iedere soort inklapt. Ze noemt ook het gemeenschappelijke plus het punt van verschil. Uitgebreide duels staan in de rubriek <a href=\"/nl/vergelijkingen/\">vergelijkingen</a>.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Lookalikes en hun verschillen",
+     "columns": [
+      "Soort",
+      "Hoe het samenpakt",
+      "Gemeenschappelijk",
+      "Verschil"
+     ],
+     "rows": [
+      [
+       "Honingraatgordijn",
+       "Vouwend",
+       "Plissélook, twee profielen",
+       "Twee lagen met luchtkamers"
+      ],
+      [
+       "Rolgordijn",
+       "Opgerold op een buis",
+       "Glad stofvlak",
+       "Geen plooien; bovenaan blijft een rol"
+      ],
+      [
+       "Duorolgordijn",
+       "Opgerold op een buis",
+       "Lichtregeling met stof",
+       "Transparante en dichte banen schuiven"
+      ],
+      [
+       "Jaloezie",
+       "Lamellen stapelen",
+       "Montage dicht bij het glas",
+       "Draaibare lamellen in plaats van stof"
+      ],
+      [
+       "Vouwgordijn",
+       "Horizontaal gevouwen",
+       "Pakt samen door te vouwen",
+       "Ingenaaide latjes vormen de plooien"
+      ],
+      [
+       "Geplooide vitrage",
+       "Opzij geschoven aan een roede",
+       "Geplooide structuur",
+       "Geen profielen; opent zijwaarts"
+      ]
+     ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Een korte geschiedenis"
+     "text": "Korte geschiedenis"
     },
     {
      "type": "paragraph",
-     "text": "<p>Het eerste octrooi voor een geplooid raamgordijn gaat volgens een secundaire bron terug tot 1884. In Nederland werd een geplooide papieren zonwering halverwege de twintigste eeuw verkocht als goedkope binnenoplossing. De Rijksdienst voor het Cultureel Erfgoed registreert dit product met een folder uit omstreeks 1960. De honingraatopbouw heeft een eigen afstamming. Het woord plissé komt van dezelfde stam als de plooi in kleding. Het eerste prototype werd in 1977 gemaakt. De commerciële lancering kwam in 1985 van een Amerikaanse fabrikant. Naar verluidt werd het product ontwikkeld in de tijd van de energiecrisis. Voor plissé is geen enkele uitvinder of exact geboortejaar gedocumenteerd.</p>"
+     "text": "<p>Eén uitvinder is niet vastgelegd. Volgens een secundaire bron dateert het eerste patent op een geplooid raamgordijn uit 1884. Halverwege de twintigste eeuw verkocht men in Nederland gevouwen papieren zonneschermen als goedkope binnenoplossing. De Rijksdienst voor het Cultureel Erfgoed legt dat artikel vast via een brochure van rond 1960. Bij hedendaagse stoffen uitvoeringen berust de blijvende knik op synthetische vezels. Die houden hun vorm bij hitte. De honingraattak heeft een aparte lijn. Het eerste prototype ontstond in 1977. De commerciële lancering volgde in 1985 bij een Amerikaanse fabrikant. Die stap zou samenvallen met de jaren van de energiecrisis. Het overzicht zet data en brontype naast elkaar.</p>"
+    },
+    {
+     "type": "table",
+     "caption": "Gedocumenteerde mijlpalen",
+     "columns": [
+      "Jaar",
+      "Ontwikkeling",
+      "Brontype"
+     ],
+     "rows": [
+      [
+       "1884",
+       "Eerste patent op een geplooid raamgordijn",
+       "Secundaire bron"
+      ],
+      [
+       "Rond 1960",
+       "Brochure voor gevouwen papieren zonneschermen in Nederland",
+       "Registratie Rijksdienst voor het Cultureel Erfgoed"
+      ],
+      [
+       "1977",
+       "Eerste prototype van de honingraatbouw",
+       "Fabrikantengeschiedenis"
+      ],
+      [
+       "1985",
+       "Commerciële lancering van het honingraatgordijn",
+       "Fabrikantengeschiedenis"
+      ]
+     ]
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Het verschil met andere gordijnen"
+     "text": "Misvattingen over plisségordijnen"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een rolgordijn rolt de stof op een cilinder, een plissé vouwt haar op. De cilinder neemt boven de opening ruimte in, het pakket van een plissé is enkele centimeters dik. Een jaloezie bestaat uit lamellen die het licht regelen door te kantelen. Een vitrage is een vlak weefsel aan een roede. Bij een jaloezie draaien de lamellen, bij een plissé bepaalt de groepskeuze het licht. Een plissé onderscheidt zich doordat de plooi zich aan maat en vorm van het glas aanpast. Het verschil per soort staat met een tabel op de eigen pagina. De meestgestelde vergelijking is <a href=\"/nl/plissegordijn-vs-rolgordijn/\">plisségordijn of rolgordijn</a>. Ook voor zebragordijn, lamellengordijn, paneelgordijn en overgordijn is er een vergelijking.</p>"
+     "text": "<p>Teleurstelling groeit meestal uit vier verkeerde aannames. De eerste is de verwachting van volledig donker. Kleine gaatjes leiden het draagkoord dwars door het weefsel. Zelfs de donkerste tint laat daarom langs de randen een fijne gloed binnen. Een andere misvatting: een strijkijzer zou de ribbels opfrissen. Strijken of stomen komt in geen onderhoudsadvies voor. Een knik zetten is werk van de fabriek. Een derde gedachte koppelt dit gordijn alleen aan glazen balkons. Dakramen, deurglas, gewone vleugels horen evengoed bij het terrein. Tot slot leeft het idee dat elk model zowel van boven als van onder opent. Die tweerichtingsbediening is een optie. De lijst zet tegenover elke misvatting <u>het werkelijke feit</u>.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ul><li><strong>“Het verduistert de kamer volledig.”</strong> Licht komt door gaatjes en zijkieren.</li><li>“Plooien komen terug met een strijkijzer.” Geen strijkijzer, geen stoom; de productie zet de vouw.</li><li>“Het past alleen bij glazen balkons.” Gewone ramen, dakramen en deurglas zijn evengoed geschikt.</li><li>“Elk plisségordijn opent in twee richtingen.” Boven-onderbediening kies je bij het bestellen.</li></ul>"
     },
     {
      "type": "heading",
      "level": 2,
-     "text": "Waar let u op voor de aankoop?"
+     "text": "Verder lezen: welke vraag staat waar?"
     },
     {
      "type": "paragraph",
-     "text": "<p>Een plissé wordt op maat gemaakt en een kleine fout laat zichtbare ruimte langs de zijkanten. Waar u meet en wat het verschil is tussen montage in en op het kozijn, staat in het artikel <a href=\"/nl/hoe-meet-je-voor-een-plissegordijn/\">opmeten aan de glasrand</a>. De verwachting over helderheid is bepalend: wie volledige duisternis zoekt, ziet zelfs bij de donkerste tint lichtranden. Wie alleen verzachting wil, is met een lichte tint tevreden. Montageplek, openingsrichting en glaslat worden voor het opmeten gecontroleerd. Bij vormramen is dat nog belangrijker. Ook het systeemtype moet vooraf vaststaan voor een glazen balkonvleugel, dakraam of vormraam.</p>"
+     "text": "<p>“Wat is het?” opent een deur. Elke vraag daarachter krijgt een antwoord op een apart adres. Maten, kleuren, montagewaarden staan in het technische blad <a href=\"/nl/plissegordijn-eigenschappen/\">plissé gordijn eigenschappen</a>. De indeling hoort bij de gids over soorten, catalogusfamilies bij het overzicht van de reeksen. Fabricagestappen, mechaniek, de lijst met delen krijgen aparte stukken. Stofkeuze volgens licht heeft eveneens een handboek. Die verdeling is bewust. Eén adres lost één vraag grondig op. Lezers bereiken zo via de kortste weg wat ze zoeken. De kaart hieronder toont de volgende stap en de vraag die daar wordt beslecht.</p>"
+    },
+    {
+     "type": "paragraph",
+     "text": "<ul><li><a href=\"/nl/soorten-plissegordijnen/\">Soorten plisségordijnen</a>: hoe de varianten worden ingedeeld.</li><li><a href=\"/nl/plissegordijn-modellen/\">Plisségordijn modellen</a>: catalogusfamilies en keuze.</li><li><a href=\"/nl/hoe-wordt-een-plissegordijn-gemaakt/\">Hoe een plisségordijn wordt gemaakt</a>: van snijden tot verpakken.</li><li><a href=\"/nl/hoe-werkt-het-plisse-mechanisme/\">Hoe het mechanisme werkt</a>: koord, rem, openingsrichtingen.</li><li><a href=\"/nl/welke-materialen-heeft-een-plissegordijn/\">Materialen</a>: stof, profielen, kleine onderdelen.</li><li><a href=\"/nl/hoe-kies-je-plisse-stof/\">Stof kiezen</a>: licht en kamer afstemmen.</li></ul>"
     }
    ],
    "faq": [
     {
+     "question": "Wat is een plisségordijn?",
+     "answer": "Raambekleding voor binnen waarvan de warmtegefixeerde stof als een accordeon tussen twee profielen vouwt. Het doek rolt niet op; het sluit op de eigen plooien en laat bovenaan een smalle strook. Het wordt dicht tegen glas, kozijn of vleugel gemonteerd."
+    },
+    {
+     "question": "Wat betekent het woord “plissé”?",
+     "answer": "Het is Frans: het voltooid deelwoord van plisser, “geplooid”. De wortel is pli, de vouw, die teruggaat op het Latijnse plicāre, vouwen. Duits zegt Plissee, Engels pleated blind."
+    },
+    {
+     "question": "Hoe herken ik een plisségordijn?",
+     "answer": "Aan vier voorwaarden: de plooien zijn blijvend, de stof stapelt zonder op te rollen, ze hangt tussen twee profielen en zit vlak voor glas of vleugel. Ontbreekt er één, dan hoort het product bij een andere soort."
+    },
+    {
      "question": "Wat is het verschil tussen een plisségordijn en een rolgordijn?",
-     "answer": "Een rolgordijn rolt de stof op een cilinder. Een plisségordijn vouwt geplooide stof op tussen twee profielen. Openen van boven en onder hangt af van het model en zit niet in elke plissé. Bij schuine ramen en vormramen volgt de plisséstof de vorm van het glas. Beide worden op maat gemaakt, het verschil zit in de openingswijze en de verhouding tot het glas."
+     "answer": "Een rolgordijn windt de stof op een buis en laat boven de opening een rol achter. Een plisségordijn vouwt langs vaste plooien en pakt samen tot een pakket van enkele centimeters. Plisséstof heeft plooien, rolgordijnstof is glad."
     },
     {
      "question": "Is een plisségordijn hetzelfde als een honingraatgordijn?",
-     "answer": "Nee. Plissé bestaat uit één laag stof. Een honingraatgordijn heeft twee stoflagen met luchtkamers ertussen. Die luchtlaag draagt bij aan de warmte-isolatie, een enkellaags plissé geeft dat effect niet. Beide hebben een plooi, maar de doorsnede en het gedrag ten opzichte van licht zijn verschillend."
+     "answer": "Nee. Het honingraatgordijn is de dubbellaagse tak van de plisséfamilie. Tussen de twee lagen zitten zeshoekige luchtkamers. Een enkellaags plissé is dunner; de honingraat geeft dezelfde look met een cellenstructuur."
     },
     {
-     "question": "Verduistert een plisségordijn de kamer?",
-     "answer": "Stof die bijna verduistert, vermindert het licht grotendeels. Toch wordt het niet volledig donker. Door de kleine gaatjes voor de koorden en de ruimte langs de randen komt daglicht binnen. Wie in de slaapkamer verduistering verwacht, kiest de donkerste stofgroep en accepteert vooraf dat er randen overblijven."
+     "question": "Is een plisségordijn hetzelfde als geplooide vitrage?",
+     "answer": "Nee. Geplooide vitrage hangt aan een roede en wordt opzij geschoven; ze heeft geen profielen. Een plisségordijn zit tussen twee profielen, gaat op en neer en wordt dicht bij het glas gemonteerd."
     },
     {
-     "question": "Kan iemand van buiten naar binnen kijken door een plisségordijn?",
-     "answer": "Overdag meestal niet. ’s Avonds zijn bij licht binnen op dunne stof vormen te onderscheiden. Bij halfverduisterende en bijna verduisterende stoffen is dat effect kleiner. Gaat privacy voor, overweeg dan een donkere stof in plaats van de lichtdoorlatende groep."
+     "question": "Wat is het verschil tussen een plisségordijn en een vouwgordijn?",
+     "answer": "Beide pakken samen door te vouwen. Bij een vouwgordijn vormen ingenaaide latjes brede, zachte plooien. Bij een plissé zet hitte de vouw in de stof; de plooien zijn smal, dicht en scherp."
     },
     {
-     "question": "Hoe lang gaat een plisségordijn mee?",
-     "answer": "De levensduur is niet aan één getal te koppelen. Het soort stof, de zonduur op het glas, de gebruiksfrequentie en de reinigingsgewoonten bepalen haar. De garantievoorwaarden worden apart vermeld. Beter dan een aantal jaren te zoeken, is het om de stofgroep en de zonbelasting van het raam te vergelijken."
+     "question": "Wat is het verschil tussen een plisségordijn en een jaloezie?",
+     "answer": "Een jaloezie bestaat uit horizontale lamellen; licht regel je door ze te kantelen. Een plisségordijn is een stofvlak. Het licht hangt af van het weefsel en van hoe ver het gordijn is neergelaten."
     },
     {
-     "question": "Voor welke ramen is een plisségordijn geschikt?",
-     "answer": "Het is geschikt voor standaardramen, glazen balkons, dak- en schuine ramen, wintertuinen, deurramen en driehoekige of ronde ramen. Bij vormramen worden maat en systeem speciaal bepaald. De kozijndiepte en openingswijze verschillen per raam, dus controleer het glasoppervlak voordat u gaat meten."
+     "question": "Wat is het verschil tussen een plisségordijn en een duorolgordijn?",
+     "answer": "Een duorolgordijn rolt twee lagen met transparante en dichte banen op een buis; door ze te verschuiven gaat het zicht open of dicht. Een plisségordijn heeft geen banen; de stof pakt samen door te vouwen."
+    },
+    {
+     "question": "Wanneer is het plisségordijn uitgevonden?",
+     "answer": "Eén uitvinder is niet vastgelegd. Een secundaire bron dateert het eerste patent op een geplooid raamgordijn in 1884. Gevouwen papieren zonneschermen werden rond 1960 in Nederland verkocht. De honingraattak kwam in 1985 op de markt."
     }
    ]
   }

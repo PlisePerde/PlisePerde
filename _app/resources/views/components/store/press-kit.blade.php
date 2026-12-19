@@ -9,6 +9,6 @@
     <x-store.title-block :title="$title ?? __('corporate.press.title')" :level="$level" :id="$headingId" :description="$description" />
     <x-store.resource-list :items="$items" :level="$level + 1" :title="__('corporate.press.files')" />
     @if ($contact !== null)
-        <p class="type-body">{{ __('corporate.press.contact') }} <x-store.link :href="$contact['href']" class="tap inline-flex min-h-11 max-w-full items-center wrap-anywhere underline" :mark="false">{{ $contact['label'] }}</x-store.link></p>
+        <p class="type-body">{{ __('corporate.press.contact') }} <x-store.link :href="$contact['href']" class="tap inline-flex min-h-11 max-w-full items-center wrap-anywhere" :mark="false">{{ $contact['label'] }}</x-store.link></p>
     @endif
 </section>

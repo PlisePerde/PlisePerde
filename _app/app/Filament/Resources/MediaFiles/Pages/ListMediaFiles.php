@@ -74,7 +74,7 @@ final class ListMediaFiles extends ListRecords
 
     protected function getHeaderActions(): array
     {
-        return [MediaUploadAction::make()->fillForm(fn (): array => ['folder_id' => $this->folderId]), $this->layoutAction(), ...MediaFolderActions::all()];
+        return [MediaUploadAction::make()->fillForm(fn (): array => ['folder_id' => $this->folderId]), MediaUploadAction::makeVideo()->fillForm(fn (): array => ['folder_id' => $this->folderId]), $this->layoutAction(), ...MediaFolderActions::all()];
     }
 
     private function layoutAction(): Action

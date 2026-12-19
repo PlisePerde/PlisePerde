@@ -58,6 +58,8 @@ return [
             'categories_link_label' => 'Bağlantı Yazısı (isteğe bağlı)',
             'categories_link_label_help' => 'Boş kalırsa “Tüm Modelleri Gör” yazılır.',
             'hidden_tabs' => 'Sekmelerde Gösterilmeyen Kategoriler',
+            'tabs_guide_page' => 'Model Rehberi Sayfası (isteğe bağlı)',
+            'tabs_guide_page_help' => 'Her sekmenin altındaki çizginin sol ucu bu sayfada o kategorinin bölümüne bağlanır; bağlantı yazısı sayfanın başlığıdır. Boş kalırsa yalnız sağdaki “Tümünü Görüntüle” görünür.',
             'open_categories' => 'Kategorilere Git',
             'starting_notice' => 'Şu dillerde sitedeki hazır düzen gösteriliyor: :languages. İstediğiniz bölümü değiştirip Yayınla düğmesine basın.',
             'sources' => [
@@ -86,6 +88,13 @@ return [
                 'gallery' => 'Galeri',
                 'cta' => 'Kapanış Çağrısı',
                 'article' => 'Makale',
+                'about' => 'Hakkında Bölümü',
+            ],
+            'about' => [
+                'subtitle' => 'Alt Başlık',
+                'subtitle_help' => 'Metnin üstünde görünür. Boş bırakılırsa bölüm metinle başlar.',
+                'text' => 'Marka Metni',
+                'text_help' => 'İki kısa paragraf; boş satırla ayrılır. Canlı değerler: {service_provinces} ve {order_cutoff} işaretleri sayfa açılırken ayarlardaki değerle değişir. Kuruluş yılı, adres, çalışma saatleri ve telefon yanda kendiliğinden görünür; Ayarlar ve İletişim ayarlarındaki değerlerdir.',
             ],
             'article' => [
                 'content' => 'Makale Metni',
@@ -166,6 +175,11 @@ return [
         'faq_title' => 'Sık Sorulan Sorular',
         'contact_title' => 'İletişim',
         'phone' => 'Telefon',
+        'about_link' => 'Markayı Yakından Tanıyın',
+        'about_founded' => 'Kuruluş',
+        'about_place' => 'Mağaza Adresi',
+        'about_hours' => 'Çalışma Saatleri',
+        'about_phone' => 'Telefon',
         'email' => 'E-Posta',
     ],
 ];

@@ -63,7 +63,7 @@ final readonly class TextDocuments
 
         foreach ($notation as $entry) {
             $blocks[] = match (true) {
-                is_array($entry) && ($entry[0] ?? null) === 'table' => ['type' => 'table', 'columns' => $entry[1], 'rows' => $entry[2]],
+                is_array($entry) && ($entry[0] ?? null) === 'table' => ['type' => 'table', 'columns' => $entry[1], 'rows' => $entry[2], 'caption' => $entry[3] ?? null],
                 is_array($entry) && ($entry[0] ?? null) === 'contact' => ['type' => 'contact'],
                 is_string($entry) && str_starts_with($entry, '### ') => ['type' => 'heading', 'level' => 3, 'text' => substr($entry, 4)],
                 is_string($entry) && str_starts_with($entry, '## ') => ['type' => 'heading', 'level' => 2, 'text' => substr($entry, 3)],

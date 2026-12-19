@@ -5,20 +5,23 @@ declare(strict_types=1);
 return [
     // schema.org type of the shop's LocalBusiness node; a brand in another sector changes it here (schema.org names, never translated).
     'local_business_type' => 'HomeGoodsStore',
+    // The blog categories whose posts are instructions (measuring, mounting): their numbered steps are also written as a HowTo node (ADR-0851). Turkish slugs of the category pages.
+    'how_to_blog_category_slugs' => ['olcu-ve-montaj'],
     // The LocalBusiness subtypes the settings page offers (schema.org names).
     'local_business_types' => ['LocalBusiness', 'Store', 'HomeGoodsStore', 'FurnitureStore', 'HomeAndConstructionBusiness', 'ProfessionalService', 'GeneralContractor'],
 
     /*
     | Title templates of the page types whose default differs from `seo.title_template` (seo.md §2.1); the admin setting
-    | `seo.page_type_title_templates` overrides them. Variables: {title}, {brand}, {slogan}, {page_label}, {n}.
+    | `seo.page_type_title_templates` overrides them. Variables: {title}, {brand}, {slogan}, {page_label}, {n}, {year} (the shop's calendar year, ADR-0840).
     */
     // The page types that may carry a title template of their own, and the variables a template may use.
     'title_page_types' => ['home', 'paged', 'product', 'category', 'page', 'blog', 'blog-post'],
-    'title_variables' => ['{title}', '{brand}', '{slogan}', '{page_label}', '{n}'],
+    'title_variables' => ['{title}', '{brand}', '{slogan}', '{page_label}', '{n}', '{year}'],
 
+    // Every part of a title is set apart with the pipe, in every language (ADR-0848, App\Services\Seo\TitleSeparator).
     'title_templates' => [
-        'home' => '{brand} — {slogan}',
-        'paged' => '{title} — {page_label} {n} | {brand}',
+        'home' => '{brand} | {slogan}',
+        'paged' => '{title} | {page_label} {n} | {brand}',
     ],
 
     // The generated shop-wide share picture (used while `seo.default_og_image` is empty): 1200x630 is the size link previews expect.
@@ -66,7 +69,7 @@ return [
     /*
     | Fixed storefront pages that are indexable (page-map "İ"): they get a canonical, hreflang and a place in the `pages` sitemap.
     */
-    'indexable_store_pages' => ['blog', 'appointment.request', 'site-map', 'version.history'],
+    'indexable_store_pages' => ['blog', 'appointment.request', 'site-map', 'version.history', 'favorites', 'compare'],
 
     // The read-only catalogue API (spec 060): items per cursor page and how long an answer may be cached.
     'public_api' => [
@@ -94,19 +97,20 @@ return [
             'store.reviews' => 'a content page (Page), mirrored through the content mirror',
         ],
 
-        // Public pages with no personal data that crawlers must not index but agents may read about (ai-llm.md AI-04): id (the key of
-        // lang/*/mirror_utility.php) => the `store_pages.php` key, or the customer panel route suffix; `noindex` answers the mirror
-        // with `X-Robots-Tag: noindex`. Never listed in a sitemap or an llms file.
+        // Public helper pages with no personal data, mirrored for agents (ai-llm.md AI-04): id (the key of lang/*/mirror_utility.php) =>
+        // the `store_pages.php` key, or the customer panel route suffix; `noindex` answers the mirror with `X-Robots-Tag: noindex`.
+        // A `noindex` page is never in a sitemap or an llms file; the indexable ones are listed by `indexable_store_pages` or a legal
+        // group's `sitemap_routes` (ADR-0838).
         'utility_pages' => [
             'cart' => ['page' => 'cart', 'noindex' => true],
             'checkout' => ['page' => 'checkout', 'noindex' => true],
-            'compare' => ['page' => 'compare', 'noindex' => true],
-            'favorites' => ['page' => 'favorites', 'noindex' => true],
+            'compare' => ['page' => 'compare', 'noindex' => false],
+            'favorites' => ['page' => 'favorites', 'noindex' => false],
             'search' => ['page' => 'search', 'noindex' => true],
             'order_lookup' => ['page' => 'order.lookup', 'noindex' => true],
-            'privacy_request' => ['page' => 'privacy.request', 'noindex' => true],
+            'privacy_request' => ['page' => 'privacy.request', 'noindex' => false],
             'review_access' => ['page' => 'review.access', 'noindex' => true],
-            'cookie_preferences' => ['page' => 'cookie.preferences', 'noindex' => true],
+            'cookie_preferences' => ['page' => 'cookie.preferences', 'noindex' => false],
             'version_history' => ['page' => 'version.history', 'noindex' => false],
             'auth_login' => ['panel' => 'auth.login', 'noindex' => true],
             'auth_register' => ['panel' => 'auth.register', 'noindex' => true],

@@ -7,5 +7,5 @@
         <x-store.button variant="primary" :href="$paths->signIn()" class="w-full">{{ __('store_header.account.sign_in') }}</x-store.button>
         <x-store.button variant="secondary" :href="$paths->register()" class="w-full">{{ __('store_header.account.register') }}</x-store.button>
     </div>
-    <x-store.link :href="$paths->passwordRequest()" class="tap type-body inline-flex min-h-11 items-center justify-center text-center underline">{{ __('store_header.account.forgot_password') }}</x-store.link>
+    <x-store.link :href="$paths->passwordRequest()" class="tap type-body inline-flex min-h-11 items-center justify-center text-center">{{ __('store_header.account.forgot_password') }}</x-store.link>
 </div>

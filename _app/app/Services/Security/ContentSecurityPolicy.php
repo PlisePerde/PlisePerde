@@ -25,14 +25,22 @@ final readonly class ContentSecurityPolicy
     {
         $frames = [...$frameSources, ...($extraSources['frame-src'] ?? [])];
 
+        // Media falls back to the page's own origin; a directive is written only for a page that plays a file from another host.
+        $media = ($extraSources['media-src'] ?? []) === [] ? [] : ['media-src' => ["'self'", ...$extraSources['media-src']]];
+
+        // Style attributes follow style-src (none allowed); the directive is written only while a tag that needs them is switched on.
+        $styleAttributes = ($extraSources['style-src-attr'] ?? []) === [] ? [] : ['style-src-attr' => $extraSources['style-src-attr']];
+
         return $this->compile([
             'default-src' => ["'self'"],
             'script-src' => [...$this->scriptSources($nonce), ...($extraSources['script-src'] ?? [])],
             'style-src' => ["'self'", "'nonce-$nonce'", ...($extraSources['style-src'] ?? [])],
+            ...$styleAttributes,
             'img-src' => ["'self'", 'data:', ...$this->socialImageHosts(), ...($extraSources['img-src'] ?? [])],
             'font-src' => ["'self'", ...($extraSources['font-src'] ?? [])],
             'connect-src' => ["'self'", ...($extraSources['connect-src'] ?? [])],
             'frame-src' => $frames === [] ? ["'none'"] : $frames,
+            ...$media,
             'frame-ancestors' => ["'none'"],
             'form-action' => ["'self'"],
             'base-uri' => ["'self'"],

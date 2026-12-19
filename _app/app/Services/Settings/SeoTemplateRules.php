@@ -4,9 +4,11 @@ declare(strict_types=1);
 
 namespace App\Services\Settings;
 
+use App\Services\Seo\TitleSeparator;
+
 /**
  * A typed title template keeps the page's own title and uses only variables that are filled (CV-02). The home page has no
- * title of its own to keep.
+ * title of its own to keep. Its parts are set apart with the pipe only (ADR-0848).
  */
 final class SeoTemplateRules
 {
@@ -41,6 +43,7 @@ final class SeoTemplateRules
 
         return (! $needsTitle || str_contains($template, self::TITLE))
             && array_diff($used[0], config()->array('seo.title_variables')) === []
-            && substr_count($template, '{') === count($used[0]) && substr_count($template, '}') === count($used[0]);
+            && substr_count($template, '{') === count($used[0]) && substr_count($template, '}') === count($used[0])
+            && ! TitleSeparator::templateUsesOther($template);
     }
 }

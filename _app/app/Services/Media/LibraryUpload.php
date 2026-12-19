@@ -23,7 +23,7 @@ final readonly class LibraryUpload
 {
     private const string FINGERPRINT = 'content_sha256';
 
-    public function __construct(private SeoFileName $names, private ImageUploadPolicy $policy, private AuditLogger $audit) {}
+    public function __construct(private SeoFileName $names, private ImageUploadPolicy $policy, private AuditLogger $audit, private VideoTools $video, private MediaFolders $folders) {}
 
     /**
      * @param  string|null  $originalName  the name the person's file had, when $file is a temporary stored copy
@@ -36,12 +36,17 @@ final readonly class LibraryUpload
         $original = $originalName ?? ($file instanceof UploadedFile ? $file->getClientOriginalName() : basename($file));
         $extension = Str::lower(pathinfo($original, PATHINFO_EXTENSION));
 
-        if ($extension !== '' && ! array_key_exists($extension, config()->array('uploads.extensions'))) {
+        $isVideo = array_key_exists($extension, config()->array('uploads.library_video_extensions'));
+
+        if ($extension !== '' && ! $isVideo && ! array_key_exists($extension, config()->array('uploads.extensions'))) {
             throw new InvalidArgumentException('The file type ".'.$extension.'" is not allowed in the media library.');
         }
 
         $name = $this->name($baseName, pathinfo($original, PATHINFO_FILENAME));
-        $this->assertAcceptable($file instanceof UploadedFile ? $file->getRealPath() : $file);
+        $path = $file instanceof UploadedFile ? (string) $file->getRealPath() : $file;
+        $isVideo ? $this->assertAcceptableVideo($path, $extension) : $this->assertAcceptable($path);
+        // A video the staff did not put in a folder goes to the library's video folder (spec 110).
+        $folderId ??= $isVideo ? $this->folders->root(config()->string('uploads.library_video_folder'))->id : null;
 
         // Read before the file is moved away; kept with the file so a second upload of the same content can be told.
         $fingerprint = hash_file('sha256', $file instanceof UploadedFile ? (string) $file->getRealPath() : $file);
@@ -67,7 +72,42 @@ final readonly class LibraryUpload
         // The row of the owner says only that an item was made; this entry names the file (TD-243).
         $this->audit->record('media', 'uploaded', 'Media uploaded', ['key' => $media->getKey(), 'file_name' => $media->file_name], $media);
 
+        if ($isVideo) {
+            $this->describeVideo($media, $path, $name, $userId, $folderId, $locale);
+        }
+
         return $media;
+    }
+
+    /**
+     * The length and size of a video and its cover picture, kept with the file: the cover is a picture of the library in the same
+     * folder and the video points to it. Without ffmpeg nothing is added and the video's form asks for a cover and a length.
+     */
+    private function describeVideo(Media $media, string $path, string $name, ?int $userId, ?int $folderId, ?string $locale): void
+    {
+        $facts = $this->video->probe($path);
+
+        if ($facts === null) {
+            return;
+        }
+
+        $media->setCustomProperty('duration_seconds', $facts['duration_seconds']);
+        $media->setCustomProperty('width', $facts['width']);
+        $media->setCustomProperty('height', $facts['height']);
+        $frame = $this->video->frame($path, $facts['duration_seconds']);
+
+        if ($frame !== null) {
+            try {
+                $poster = $this->store($frame, $userId, $folderId, $locale, Str::slug($name).'-kapak.jpg', $name.' Kapak');
+                $media->setCustomProperty('poster_media_id', $poster->id);
+            } catch (Throwable $exception) {
+                report($exception);
+            } finally {
+                @unlink($frame);
+            }
+        }
+
+        $media->save();
     }
 
     /**
@@ -95,6 +135,26 @@ final readonly class LibraryUpload
         }
 
         throw MediaException::meaninglessName();
+    }
+
+    /**
+     * @throws MediaException when the real type is not a video type of the library, the file is larger than the limit or ffprobe cannot read it
+     */
+    private function assertAcceptableVideo(string $path, string $extension): void
+    {
+        $allowed = config()->array('uploads.library_video_extensions')[$extension] ?? [];
+
+        if (! in_array((string) new \finfo(FILEINFO_MIME_TYPE)->file($path), (array) $allowed, true)) {
+            throw MediaException::typeRefused();
+        }
+
+        if (filesize($path) > config()->integer('uploads.library_video_max_kilobytes') * 1024) {
+            throw MediaException::videoTooLarge();
+        }
+
+        if ($this->video->available() && $this->video->probe($path) === null) {
+            throw MediaException::videoUnreadable();
+        }
     }
 
     private function assertAcceptable(string $path): void

@@ -87,4 +87,20 @@ final readonly class ShopClock
     {
         return CarbonImmutable::parse($moment)->setTimezone($this->general->timezone)->toDateString();
     }
+
+    /**
+     * The shop's calendar month of a stored UTC moment (2026-12), the key a list groups its entries by.
+     */
+    public function monthKey(CarbonInterface|string $moment): string
+    {
+        return CarbonImmutable::parse($moment)->setTimezone($this->general->timezone)->format('Y-m');
+    }
+
+    /**
+     * The same month written in the reader's language, standalone form ("Aralık 2026", "December 2026").
+     */
+    public function monthName(CarbonInterface|string $moment, ?string $locale = null): string
+    {
+        return $this->written($moment, 'MMMM YYYY', $locale);
+    }
 }
