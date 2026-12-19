@@ -10,6 +10,7 @@ use App\Services\Catalog\DefaultVariant;
 use App\Services\Catalog\ProductMaterial;
 use App\Services\Localization\SizeFormatter;
 use App\Services\Pricing\ProductAvailability;
+use Illuminate\Support\Facades\Lang;
 
 /**
  * The short facts shown under the product pictures: where it is made, what it is made of, whether it can be bought now, the warranty
@@ -85,7 +86,7 @@ final readonly class ProductFacts
         $row = ['key' => $key, 'label' => (string) __('product_page.facts.'.$key), 'value' => trim((string) $value)];
         $short = 'product_page.facts_short.'.$key;
 
-        if (__($short) !== $short) {
+        if (Lang::has($short, fallback: false)) {
             $row['page_label'] = (string) __($short);
         }
 

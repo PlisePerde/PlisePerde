@@ -6,8 +6,11 @@ namespace App\Services\Cache;
 
 use BladeUI\Icons\Factory as IconFactory;
 use BladeUI\Icons\IconsManifest;
+use Filament\Facades\Filament;
 use Illuminate\Container\Container;
+use Illuminate\Contracts\Console\Kernel;
 use Illuminate\Contracts\Foundation\Application;
+use Illuminate\Filesystem\Filesystem;
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Facade;
 use Throwable;
@@ -28,7 +31,7 @@ final class ReleaseOptimizer
 {
     private const int RETRY_SECONDS = 600;
 
-    private const array BUILD = ['config:cache', 'route:cache', 'event:cache', 'filament:cache-components'];
+    private const array BUILD = ['config:cache', 'route:cache', 'event:cache'];
 
     private const array CLEAR = ['config:clear', 'route:clear', 'event:clear', 'filament:clear-cached-components'];
 
@@ -124,6 +127,10 @@ final class ReleaseOptimizer
     private static function build(Application $app, string $marker, string $stamp): void
     {
         try {
+            // This request took the panel screens from the list of the previous release; left in place, the list is copied on for ever and
+            // a new screen has a menu entry but no route (ADR-0859). Without the file the new applications below look for the screens themselves.
+            self::forgetPanelScreens();
+
             foreach (self::BUILD as $command) {
                 if (Artisan::call($command) !== 0) {
                     throw new ReleaseOptimizerFailed($command);
@@ -131,6 +138,8 @@ final class ReleaseOptimizer
 
                 self::restore($app);
             }
+
+            self::cachePanelScreens($app);
 
             // icons:cache is registered for the console only; the manifest is written the way that command writes it.
             $app->make(IconsManifest::class)->write($app->make(IconFactory::class)->all());
@@ -141,6 +150,32 @@ final class ReleaseOptimizer
             report($exception);
             self::clear($app);
             file_put_contents($marker, $stamp.':failed:'.time(), LOCK_EX);
+        }
+    }
+
+    private static function forgetPanelScreens(): void
+    {
+        foreach (Filament::getPanels() as $panel) {
+            (new Filesystem)->delete($panel->getComponentCachePath());
+        }
+    }
+
+    /**
+     * The command filament:cache-components writes down the list this process already holds, so a second application, which found the
+     * screens of the new release, writes it.
+     */
+    private static function cachePanelScreens(Application $app): void
+    {
+        $fresh = require $app->bootstrapPath('app.php');
+
+        try {
+            $fresh->make(Kernel::class)->bootstrap();
+
+            foreach ($fresh->make('filament')->getPanels() as $panel) {
+                $panel->cacheComponents();
+            }
+        } finally {
+            self::restore($app);
         }
     }
 

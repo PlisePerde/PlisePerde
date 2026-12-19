@@ -3535,6 +3535,8 @@ class ComposerStaticInit7180b39c7c7f888cb7fa69f7fae99734
         'App\\Services\\Operations\\ReleaseGateChecks' => __DIR__ . '/../..' . '/app/Services/Operations/ReleaseGateChecks.php',
         'App\\Services\\Operations\\SchedulerCronEntry' => __DIR__ . '/../..' . '/app/Services/Operations/SchedulerCronEntry.php',
         'App\\Services\\Operations\\SchedulerHeartbeat' => __DIR__ . '/../..' . '/app/Services/Operations/SchedulerHeartbeat.php',
+        'App\\Services\\Operations\\Scheduling\\InProcessEvent' => __DIR__ . '/../..' . '/app/Services/Operations/Scheduling/InProcessEvent.php',
+        'App\\Services\\Operations\\Scheduling\\InProcessSchedule' => __DIR__ . '/../..' . '/app/Services/Operations/Scheduling/InProcessSchedule.php',
         'App\\Services\\Operations\\SchemaInstaller' => __DIR__ . '/../..' . '/app/Services/Operations/SchemaInstaller.php',
         'App\\Services\\Operations\\ServerCheck' => __DIR__ . '/../..' . '/app/Services/Operations/ServerCheck.php',
         'App\\Services\\Operations\\ServiceAndCapacityCheck' => __DIR__ . '/../..' . '/app/Services/Operations/ServiceAndCapacityCheck.php',

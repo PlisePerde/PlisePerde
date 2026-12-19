@@ -75,6 +75,7 @@ use App\Services\Messaging\Templates\StaffTextBlock;
 use App\Services\Operations\Health\DiskUsage;
 use App\Services\Operations\Health\PhpDnsTxtReader;
 use App\Services\Operations\Health\QuerySignals;
+use App\Services\Operations\Scheduling\InProcessSchedule;
 use App\Services\Operations\SlowQueryMonitor;
 use App\Services\Panel\AdminTablePageSizes;
 use App\Services\Payments\IyzicoInstallmentProvider;
@@ -110,6 +111,7 @@ use Filament\Support\Facades\FilamentAsset;
 use Filament\Tables\Table;
 use Illuminate\Console\Events\CommandFinished;
 use Illuminate\Console\Events\CommandStarting;
+use Illuminate\Console\Scheduling\Schedule;
 use Illuminate\Contracts\Translation\Loader;
 use Illuminate\Contracts\Validation\UncompromisedVerifier;
 use Illuminate\Contracts\View\View as ViewContract;
@@ -158,6 +160,8 @@ final class AppServiceProvider extends ServiceProvider
             // The PDF library looks for a `public` folder of its own, which a single web folder (public_html) does not have: no PDF was drawn.
             config(['dompdf.public_path' => $publicDirectory]);
         }
+
+        $this->runScheduleWithoutProcesses();
 
         $this->app->singleton(OverriddenTexts::class);
         // One read of each flag drawing per request, however many times a page prints it (spec 108).
@@ -378,6 +382,20 @@ final class AppServiceProvider extends ServiceProvider
             if (str_ends_with((string) $route->getName(), 'livewire.update')) {
                 $route->middleware('throttle:livewire-update');
             }
+        }
+    }
+
+    /**
+     * A shared hosting may forbid PHP to start processes or to listen for signals; the scheduled work then runs in the cron process itself (ADR-0859).
+     */
+    private function runScheduleWithoutProcesses(): void
+    {
+        if (extension_loaded('pcntl') && ! function_exists('pcntl_async_signals')) {
+            require_once app_path('Services/Operations/Scheduling/missing_signal_functions.php');
+        }
+
+        if (InProcessSchedule::isNeeded()) {
+            $this->app->singleton(Schedule::class, static fn (): Schedule => new InProcessSchedule(config()->string('app.timezone')));
         }
     }
 }

@@ -2705,6 +2705,8 @@ return array(
     'App\\Services\\Operations\\ReleaseGateChecks' => $baseDir . '/app/Services/Operations/ReleaseGateChecks.php',
     'App\\Services\\Operations\\SchedulerCronEntry' => $baseDir . '/app/Services/Operations/SchedulerCronEntry.php',
     'App\\Services\\Operations\\SchedulerHeartbeat' => $baseDir . '/app/Services/Operations/SchedulerHeartbeat.php',
+    'App\\Services\\Operations\\Scheduling\\InProcessEvent' => $baseDir . '/app/Services/Operations/Scheduling/InProcessEvent.php',
+    'App\\Services\\Operations\\Scheduling\\InProcessSchedule' => $baseDir . '/app/Services/Operations/Scheduling/InProcessSchedule.php',
     'App\\Services\\Operations\\SchemaInstaller' => $baseDir . '/app/Services/Operations/SchemaInstaller.php',
     'App\\Services\\Operations\\ServerCheck' => $baseDir . '/app/Services/Operations/ServerCheck.php',
     'App\\Services\\Operations\\ServiceAndCapacityCheck' => $baseDir . '/app/Services/Operations/ServiceAndCapacityCheck.php',
