@@ -11,7 +11,6 @@ use App\Http\Controllers\Payments\PaymentWebhookController;
 use App\Http\Controllers\Security\CspReportController;
 use App\Http\Controllers\Security\HealthReportController;
 use App\Http\Controllers\Security\SecurityTxtController;
-use App\Http\Controllers\Seo\AdsTxtController;
 use App\Http\Controllers\Seo\AiTxtController;
 use App\Http\Controllers\Seo\ArdManifestController;
 use App\Http\Controllers\Seo\BlogFeedController;
@@ -91,7 +90,6 @@ Route::get('/robots.txt', RobotsController::class)->middleware('conditional')->w
 Route::get('/ai.txt', AiTxtController::class)->middleware('conditional')->withoutMiddleware('web')->name('ai.txt');
 Route::get('/favicon.ico', FaviconController::class)->withoutMiddleware('web')->name('favicon');
 Route::get('/humans.txt', HumansTxtController::class)->middleware('conditional')->withoutMiddleware('web')->name('humans.txt');
-Route::get('/ads.txt', AdsTxtController::class)->middleware('conditional')->withoutMiddleware('web')->name('ads.txt');
 Route::get('/feed/google-products-{key}.tsv', MerchantFeedController::class)->where('key', '[a-z]{2}')->middleware(['throttle:crawlable', 'conditional'])->withoutMiddleware('web')->name('merchant.feed');
 // Per-language llms files (ADR-0788, AI-12): the default language at the root, every other language under its code.
 foreach ([config()->string('store_pages.default_locale'), ...config()->array('store_pages.prefixed_locales')] as $llmsLocale) {

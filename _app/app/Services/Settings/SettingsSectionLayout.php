@@ -120,7 +120,7 @@ final class SettingsSectionLayout
         'integrations' => [
             'measurement' => ['ga4_measurement_id', 'gtm_container_id', 'ahrefs_analytics_key', 'meta_pixel_id', 'meta_capi_access_token'],
             'social' => ['instagram_user_id', 'instagram_access_token', 'instagram_cache_minutes', 'instagram_profile_url', 'social_profiles', 'social_order'],
-            'merchant' => ['merchant_center_id', 'merchant_api_credentials', 'merchant_feed_basic_auth', 'ads_txt_lines'],
+            'merchant' => ['merchant_center_id', 'merchant_api_credentials', 'merchant_feed_basic_auth'],
             'providers' => ['tcmb_evds_api_key', 'ai_provider', 'ai_model', 'ai_api_key', 'public_api_enabled'],
         ],
         'inventory' => [

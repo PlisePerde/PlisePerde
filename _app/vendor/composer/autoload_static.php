@@ -2171,7 +2171,6 @@ class ComposerStaticInit7180b39c7c7f888cb7fa69f7fae99734
         'App\\Http\\Controllers\\Security\\CspReportController' => __DIR__ . '/../..' . '/app/Http/Controllers/Security/CspReportController.php',
         'App\\Http\\Controllers\\Security\\HealthReportController' => __DIR__ . '/../..' . '/app/Http/Controllers/Security/HealthReportController.php',
         'App\\Http\\Controllers\\Security\\SecurityTxtController' => __DIR__ . '/../..' . '/app/Http/Controllers/Security/SecurityTxtController.php',
-        'App\\Http\\Controllers\\Seo\\AdsTxtController' => __DIR__ . '/../..' . '/app/Http/Controllers/Seo/AdsTxtController.php',
         'App\\Http\\Controllers\\Seo\\AiTxtController' => __DIR__ . '/../..' . '/app/Http/Controllers/Seo/AiTxtController.php',
         'App\\Http\\Controllers\\Seo\\ArdManifestController' => __DIR__ . '/../..' . '/app/Http/Controllers/Seo/ArdManifestController.php',
         'App\\Http\\Controllers\\Seo\\BlogFeedController' => __DIR__ . '/../..' . '/app/Http/Controllers/Seo/BlogFeedController.php',

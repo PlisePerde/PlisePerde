@@ -1341,7 +1341,6 @@ return array(
     'App\\Http\\Controllers\\Security\\CspReportController' => $baseDir . '/app/Http/Controllers/Security/CspReportController.php',
     'App\\Http\\Controllers\\Security\\HealthReportController' => $baseDir . '/app/Http/Controllers/Security/HealthReportController.php',
     'App\\Http\\Controllers\\Security\\SecurityTxtController' => $baseDir . '/app/Http/Controllers/Security/SecurityTxtController.php',
-    'App\\Http\\Controllers\\Seo\\AdsTxtController' => $baseDir . '/app/Http/Controllers/Seo/AdsTxtController.php',
     'App\\Http\\Controllers\\Seo\\AiTxtController' => $baseDir . '/app/Http/Controllers/Seo/AiTxtController.php',
     'App\\Http\\Controllers\\Seo\\ArdManifestController' => $baseDir . '/app/Http/Controllers/Seo/ArdManifestController.php',
     'App\\Http\\Controllers\\Seo\\BlogFeedController' => $baseDir . '/app/Http/Controllers/Seo/BlogFeedController.php',

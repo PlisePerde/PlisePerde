@@ -41,8 +41,6 @@ final class IntegrationSettings extends Settings
     /** @phpstan-var array<int|string, mixed> */
     public array $merchant_feed_basic_auth;
 
-    public ?string $ads_txt_lines = null;
-
     public ?string $e_invoice_driver = null;
 
     /** @phpstan-var array<int|string, mixed> */

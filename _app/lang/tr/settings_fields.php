@@ -205,7 +205,6 @@ return [
         'merchant_center_id' => 'Merchant Center Kimliği',
         'merchant_api_credentials' => 'Merchant API Erişim Bilgileri',
         'merchant_feed_basic_auth' => 'Merchant Besleme Temel Kimlik Doğrulaması',
-        'ads_txt_lines' => 'ads.txt Satırları',
         'e_invoice_driver' => 'E-Fatura Sürücüsü',
         'e_invoice_credentials' => 'E-Fatura Erişim Bilgileri',
         'tcmb_evds_api_key' => 'TCMB EVDS API Anahtarı',
