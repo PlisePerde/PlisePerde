@@ -7,9 +7,8 @@
     $perSquareMetre = __('store.models_page.per_square_metre');
 @endphp
 {{-- The Plise Perde Modelleri page (spec 102 design.md): an index of the model families drawn like the home page's model row, one
-     section for each family with its figures, a buyer's words and its products on a shelf, then the families side by side in one
-     table. Every figure is the shop's own (ModelShowcase); each section's id is its category's address, so a link from the home page's
-     price tabs lands on it. --}}
+     section for each family with its figures and a buyer's words, then the families side by side in one table. The products stay on
+     the category pages (spec 111). Every figure is the shop's own (ModelShowcase); each section's id is its category's address. --}}
 @if ($families !== [])
     <section class="container-page section-space-bottom min-w-0" aria-labelledby="models-index-title" data-models-index>
         <div class="flex min-w-0 flex-col gap-group">
@@ -49,7 +48,7 @@
                 $family['rating'] === null ? null : ['label' => __('store.models_page.fact_rating'), 'value' => $family['rating'], 'price' => false, 'note' => trans_choice('store.models_page.reviews', $family['reviews'], ['count' => $family['reviews']])],
             ]));
         @endphp
-        <section id="{{ $family['anchor'] }}" class="container-page section-space-bottom min-w-0 scroll-mt-24" aria-labelledby="{{ $titleId }}" x-data="storeRail" x-on:resize.window.debounce.150ms="measure" data-model-family="{{ $family['anchor'] }}">
+        <section id="{{ $family['anchor'] }}" class="container-page section-space-bottom min-w-0 scroll-mt-24" aria-labelledby="{{ $titleId }}" data-model-family="{{ $family['anchor'] }}">
             {{-- The family's place in the range, drawn as the dimension line of the index above it; it also parts one family from the next. --}}
             <p aria-hidden="true" class="mb-group flex h-3 min-w-0 items-center gap-3 border-x border-text-strong/50">
                 <span class="h-px flex-1 {{ $rule }}"></span>
@@ -109,28 +108,6 @@
                     </div>
                 </div>
             </div>
-
-            @if ($family['products'] !== [])
-                <div class="mt-group flex min-w-0 flex-col gap-stack">
-                    <ul role="list" aria-label="{{ __('store.models_page.shelf', ['name' => $family['name']]) }}" class="relative grid min-w-0 auto-cols-[62%] grid-flow-col gap-(--spacing-grid-gap) overflow-x-auto overscroll-x-contain snap-x snap-mandatory [scrollbar-width:none] sm:auto-cols-[40%] md:auto-cols-[31%] lg:auto-cols-[23%] xl:auto-cols-[18.5%] [&::-webkit-scrollbar]:hidden" x-ref="track" x-on:scroll.passive="scrolled">
-                        @foreach ($family['products'] as $card)
-                            <li class="relative flex min-w-0 snap-start" data-rail-tile>
-                                <x-store.product-card :card="$card" :from-price="true" />
-                            </li>
-                        @endforeach
-                    </ul>
-                    {{-- Arrows and position marks only while the shelf is wider than its box; without the script it still scrolls by hand. --}}
-                    <div class="flex min-w-0 items-center gap-3" x-show="scrollable" x-cloak data-rail-controls>
-                        <x-store.icon-button variant="outline" :label="__('media.previous_slide')" class="max-md:hidden" x-on:click="previous" x-bind:disabled="atStart"><x-store.icon name="chevron-left" class="rtl:rotate-180" /></x-store.icon-button>
-                        <x-store.icon-button variant="outline" :label="__('media.next_slide')" class="max-md:hidden" x-on:click="next" x-bind:disabled="atEnd"><x-store.icon name="chevron-right" class="rtl:rotate-180" /></x-store.icon-button>
-                        <span aria-hidden="true" class="flex min-w-0 flex-1 items-center gap-1 md:w-40 md:flex-none">
-                            @foreach ($family['products'] as $column => $card)
-                                <span class="h-0.5 min-w-2 flex-1 bg-border-strong transition-colors duration-(--duration-base) data-[current=true]:bg-text-strong" x-show="{{ $column }} < stops" x-bind:data-current="stopFor({{ $column }})"></span>
-                            @endforeach
-                        </span>
-                    </div>
-                </div>
-            @endif
         </section>
     @endforeach
 

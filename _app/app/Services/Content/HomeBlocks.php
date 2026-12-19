@@ -32,6 +32,9 @@ final class HomeBlocks
 
     public const array PRODUCT_SOURCES = [self::SOURCE_NEWEST, self::SOURCE_CATEGORY_TABS, self::SOURCE_SELECTED, self::SOURCE_CATEGORY, self::SOURCE_BEST_SELLING];
 
+    /** The id of the products section on the home page: other pages and the slider lead to it. */
+    public const string PRODUCTS_ANCHOR = 'products';
+
     public const int DEFAULT_BLOG_ITEMS = 3;
 
     public const int MAX_BLOG_ITEMS = 6;
@@ -162,9 +165,9 @@ final class HomeBlocks
         }
 
         if ($source === self::SOURCE_CATEGORY_TABS) {
-            $page = self::publicId($data['link_page_id'] ?? null);
+            $intro = self::plain($data['intro'] ?? null, self::MAX_INTRO);
 
-            return $block + self::hiddenCategories($data) + ($page === '' ? [] : ['link_page_id' => $page]);
+            return $block + self::hiddenCategories($data) + ($intro === '' ? [] : ['intro' => $intro]);
         }
 
         if ($source === self::SOURCE_CATEGORY) {

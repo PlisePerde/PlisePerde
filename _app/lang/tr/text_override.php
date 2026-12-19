@@ -21,6 +21,7 @@ return [
     ],
     'areas' => [
         'blog' => 'Blog',
+        'catalogue' => 'Kumaş Katalogları',
         'checkout_flow' => 'Ödeme Akışı',
         'contact_form' => 'İletişim Formu',
         'contact_page' => 'İletişim Sayfası',

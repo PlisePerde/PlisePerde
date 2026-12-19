@@ -58,8 +58,6 @@ return [
             'categories_link_label' => 'Linktext (optional)',
             'categories_link_label_help' => 'Bleibt das Feld leer, steht dort „Alle Modelle ansehen“.',
             'hidden_tabs' => 'Aus den Tabs ausgeblendete Kategorien',
-            'tabs_guide_page' => 'Seite „Modellratgeber“ (optional)',
-            'tabs_guide_page_help' => 'Das linke Ende der Linie unter jedem Tab verlinkt auf den Abschnitt dieser Kategorie auf der Seite; der Linktext ist der Seitentitel. Bleibt das Feld leer, erscheint rechts nur „Alle anzeigen“.',
             'open_categories' => 'Zu den Kategorien',
             'starting_notice' => 'Diese Sprachen zeigen das fertige Layout des Shops: :languages. Ändern Sie einen Abschnitt und klicken Sie auf Veröffentlichen.',
             'sources' => [

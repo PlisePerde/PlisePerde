@@ -1,0 +1,401 @@
+{
+  "home": {
+    "tr": {
+      "old_title": "Plise Perde | Ölçüye Özel Üretim, Anında Fiyat",
+      "title": "Plise Perde | Ölçüye Özel Üretim, Modeller ve Fiyatlar",
+      "slider": [
+        "/duz-plise-perde/",
+        "/#products"
+      ],
+      "models": "Ölçüye Özel Modeller",
+      "prices": [
+        "Plise Perde Fiyatları",
+        "Model ve Renge Göre Fiyatlar"
+      ],
+      "blog": "Rehber Yazıları",
+      "question": "Plise perde nedir?"
+    },
+    "en": {
+      "old_title": "Plise Perde | Made-to-Measure Pleated Blinds, Instant Price",
+      "title": "Plise Perde | Made-to-Measure Pleated Blinds and Prices",
+      "slider": [
+        "/en/plain-pleated-blinds/",
+        "/en/#products"
+      ],
+      "models": "Made-to-Measure Models",
+      "prices": [
+        "Pleated Blind Prices",
+        "Prices by Model and Color"
+      ],
+      "blog": "Guide Articles",
+      "question": "What is a pleated blind?"
+    },
+    "de": {
+      "old_title": "Plise Perde | Plissees nach Maß mit Sofortpreis",
+      "title": "Plise Perde | Plissees nach Maß, Modelle und Preise",
+      "slider": [
+        "/de/einfarbige-plissees/",
+        "/de/#products"
+      ],
+      "models": "Modelle nach Maß",
+      "prices": [
+        "Plissee-Preise",
+        "Preise nach Modell und Farbe"
+      ],
+      "blog": "Ratgeber zum Lesen",
+      "question": "Was ist ein Plissee?"
+    },
+    "fr": {
+      "old_title": "Plise Perde | Stores plissés sur mesure, prix immédiat",
+      "title": "Plise Perde | Stores plissés sur mesure, modèles et prix",
+      "slider": [
+        "/fr/stores-plisses-unis/",
+        "/fr/#products"
+      ],
+      "models": "Modèles sur mesure",
+      "prices": [
+        "Prix des stores plissés",
+        "Prix par modèle et couleur"
+      ],
+      "blog": "Guides à lire",
+      "question": "Qu’est-ce qu’un store plissé ?"
+    },
+    "nl": {
+      "old_title": "Plise Perde | Plisségordijnen op maat, direct een prijs",
+      "title": "Plise Perde | Plisségordijnen op maat, modellen en prijzen",
+      "slider": [
+        "/nl/effen-plisse-gordijnen/",
+        "/nl/#products"
+      ],
+      "models": "Modellen op maat",
+      "prices": [
+        "Prijzen van plissés",
+        "Prijzen per model en kleur"
+      ],
+      "blog": "Gidsen om te lezen",
+      "question": "Wat is een plisségordijn?"
+    }
+  },
+  "models_summary": {
+    "tr": [
+      "metrekare fiyatı, ürünleri, en büyük",
+      "metrekare fiyatı, renk sayısı, en büyük"
+    ],
+    "en": [
+      "per square metre, products, largest",
+      "per square metre, colours, largest"
+    ],
+    "de": [
+      "Quadratmeterpreis, Produkte, größtes",
+      "Quadratmeterpreis, Farben, größtes"
+    ],
+    "fr": [
+      "au mètre carré, produits, plus",
+      "au mètre carré, coloris, plus"
+    ],
+    "nl": [
+      "vierkantemeterprijs, producten, grootste",
+      "vierkantemeterprijs, kleuren, grootste"
+    ]
+  },
+  "questions": [
+    [
+      "fr",
+      "comment-poser-un-store-plisse",
+      "Peut-on poser un store plissé sans percer ?",
+      "Quels types de pose évitent la perceuse ?",
+      "Oui. "
+    ],
+    [
+      "tr",
+      "seo",
+      "Plise perde fiyatı nasıl hesaplanır?",
+      "Hesaplayıcı fiyatı hangi adımlarla bulur?",
+      ""
+    ],
+    [
+      "en",
+      "seo",
+      "How is the price of a pleated blind calculated?",
+      "Which steps does the calculator follow to reach the price?",
+      ""
+    ],
+    [
+      "de",
+      "seo",
+      "Wie wird der Preis eines Plissees berechnet?",
+      "In welchen Schritten ermittelt der Rechner den Preis?",
+      ""
+    ],
+    [
+      "fr",
+      "seo",
+      "Comment le prix d’un store plissé est-il calculé ?",
+      "Par quelles étapes le calculateur obtient-il le prix ?",
+      ""
+    ],
+    [
+      "nl",
+      "seo",
+      "Hoe wordt de prijs van een plisségordijn berekend?",
+      "Via welke stappen berekent de calculator de prijs?",
+      ""
+    ],
+    [
+      "en",
+      "seo",
+      "Can a pleated blind be fitted without drilling?",
+      "Which mounting type needs no drill?",
+      "Yes. "
+    ],
+    [
+      "de",
+      "seo",
+      "Lässt sich ein Plissee ohne Bohren montieren?",
+      "Welche Montage kommt ohne Bohren aus?",
+      "Ja. "
+    ],
+    [
+      "fr",
+      "seo",
+      "Peut-on poser un store plissé sans percer ?",
+      "Quelle fixation se passe de perçage ?",
+      "Oui. "
+    ],
+    [
+      "en",
+      "seo",
+      "Can a made-to-measure pleated blind be returned?",
+      "Does the right of withdrawal cover custom sizes?",
+      ""
+    ],
+    [
+      "de",
+      "seo",
+      "Kann ein Plissee nach Maß zurückgegeben werden?",
+      "Gilt das Widerrufsrecht auch für Maßanfertigungen?",
+      ""
+    ],
+    [
+      "fr",
+      "seo",
+      "Un store plissé sur mesure peut-il être retourné ?",
+      "Le droit de rétractation couvre-t-il le sur-mesure ?",
+      ""
+    ],
+    [
+      "tr",
+      "mersin-plise-perde",
+      "Cam balkona plise perde takılır mı?",
+      "Mersin'de cam balkon ölçüsü nereden alınır?",
+      "Evet. "
+    ],
+    [
+      "tr",
+      "karasu-plise-perde",
+      "Cam balkona plise perde takılır mı?",
+      "Karasu'da cam balkon için ölçü nasıl okunur?",
+      "Evet. "
+    ]
+  ],
+  "faq_questions": [
+    [
+      "tr",
+      "Plise perde ölçüsü nasıl alınır?",
+      "Ölçü almaya nereden başlanır?"
+    ],
+    [
+      "en",
+      "How do I measure for a pleated blind?",
+      "Where do I start when taking measurements?"
+    ],
+    [
+      "de",
+      "Wie nehme ich das Maß für ein Plissee?",
+      "Womit beginnt das Ausmessen?"
+    ],
+    [
+      "fr",
+      "Comment prendre les mesures d’un store plissé ?",
+      "Par où commencer la prise de mesures ?"
+    ],
+    [
+      "nl",
+      "Hoe meet ik op voor een plisségordijn?",
+      "Waar begint het opmeten?"
+    ]
+  ],
+  "brand": {
+    "tr": {
+      "meta_title": "FENETRE | Marka ve Üretici Bilgisi",
+      "meta_description": "FENETRE, Plise Perde mağazasının sahibi ve perdelerin üreticisidir. Firmanın ne yaptığını, ürettiği modelleri, çalışma biçimini bu sayfada okuyun.",
+      "summary": "Plise Perde mağazasının sahibi, sitedeki perdelerin üreticisi.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "FENETRE Kimdir?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>FENETRE, plise perde sistemleri üreten firmanın adıdır; sitedeki perdeler de bu markayı taşır. Plise Perde mağazasının sahibi aynı kuruluştur. Ürün sayfasındaki marka satırına bakın: <strong>altı modelin hepsinde</strong> tek isim yazar. Alıcıya faydası nettir. Kumaş sorusu, metre tereddüdü, yıllar sonra gereken küçük parça tek muhataba gider. Ticari unvan, adres, telefon ile kuruluş yılı <a href=\"/hakkimizda/\" rel=\"noopener noreferrer\">Hakkımızda</a> bölümündeki üretici plakasında durur. Depoda bekleyen hazır beden yoktur; makas, yazılan ölçü onaylandıktan sonra çalışır. Garanti ile iade koşulları yasal metinlerde açıkça okunur.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "FENETRE Hangi Modelleri Üretir?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Işık ihtiyacı aileyi seçtirir. Düz kumaş gündüzü yumuşatır, blackout yatak odasını karartır. Gece gündüz, iki dokuyu <u>tek sistemde</u> birleştirir. Petekli ile düet, hücrelerindeki havayla camın önüne ek katman koyar; tül ise dışarıyı belli belirsiz gösterir. Renk sayısı, en büyük genişlik, metrekare bedeli modele göre ayrılır. <em>Güncel rakamlar</em> aşağıdaki kartların açtığı sayfalarda listelenir. Tereddüt varsa önce <a href=\"/ucretsiz-kumas-numuneleri/\" rel=\"noopener noreferrer\">ücretsiz numune</a> isteyin, dokuya pencerenin önünde bakın. En ile boy girildiğinde tutar ekranda belirir; montaj tipi, profil rengi aynı adımda işaretlenir.</p>"
+        }
+      ]
+    },
+    "en": {
+      "meta_title": "FENETRE | About the Brand and Its Maker",
+      "meta_description": "FENETRE owns the Plise Perde store and makes the blinds sold in it. Read what the company does, which models it produces and how each order is made.",
+      "summary": "Owner of the Plise Perde store and maker of the blinds on this site.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Who Is FENETRE?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>FENETRE is the name of the company that makes pleated blind systems. The blinds on this site carry the same brand. It also owns the Plise Perde store. Look at the brand line on any product page: <strong>all six models</strong> show one name. The buyer gains a single contact. Fabric question, doubtful measurement, small part needed years later: all go to the same place. Company title, address, phone and founding year are on the <a href=\"/en/about-us/\" rel=\"noopener noreferrer\">About Us</a> page. No ready-made sizes wait in a depot; cutting starts once the order is approved. Warranty and return terms are set out in the legal texts.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Which Models Does FENETRE Make?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>The light you need picks the family. Plain fabric softens the day, blackout darkens a bedroom. Day and night joins two fabrics <u>in one system</u>. Honeycomb and duette cells add a layer of air in front of the glass. Sheer keeps the view faintly visible. The number of colors, the largest width and the square-metre price differ by model. <em>Current figures</em> are listed on the pages the cards below open. Unsure about a shade? Ask for a <a href=\"/en/free-fabric-samples/\" rel=\"noopener noreferrer\">free sample</a> and look at it in front of your window. Enter width and height and the price appears. Mounting type and rail color are chosen in the same step.</p>"
+        }
+      ]
+    },
+    "de": {
+      "meta_title": "FENETRE | Marke und Hersteller",
+      "meta_description": "FENETRE gehört der Shop Plise Perde, und FENETRE fertigt die Plissees. Lesen Sie, was das Unternehmen macht und welche Modelle es herstellt.",
+      "summary": "Inhaber des Shops Plise Perde und Hersteller der Plissees auf dieser Website.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wer ist FENETRE?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>FENETRE heißt das Unternehmen, das Plissee-Systeme herstellt; die Plissees auf dieser Website tragen dieselbe Marke. Auch der Shop Plise Perde gehört ihm. Ein Blick auf die Markenzeile der Produktseite genügt: <strong>Alle sechs Modelle</strong> nennen einen Namen. Käufer haben dadurch nur einen Ansprechpartner. Stofffrage, Zweifel am Maß, kleines Ersatzteil Jahre später: Alles geht an dieselbe Stelle. Firmenname, Adresse, Telefon und Gründungsjahr stehen auf dem Herstellerschild der Seite <a href=\"/de/ueber-uns/\" rel=\"noopener noreferrer\">Über uns</a>. Fertige Größen liegen nicht auf Lager; zugeschnitten wird erst nach der Freigabe der Bestellung. Garantie und Rückgabe regeln die rechtlichen Texte.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Welche Modelle fertigt FENETRE?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Der Lichtbedarf entscheidet über die Familie. Einfarbiger Stoff mildert den Tag, Blackout verdunkelt das Schlafzimmer. Tag und Nacht vereint zwei Stoffe <u>in einem System</u>. Wabe und Duo legen mit ihren Zellen eine zusätzliche Luftschicht vor das Glas. Voile lässt den Blick nach draußen schemenhaft frei. Farbanzahl, größte Breite und Quadratmeterpreis unterscheiden sich je Modell. <em>Aktuelle Werte</em> stehen auf den Seiten hinter den Karten unten. Noch unsicher beim Farbton? Ein <a href=\"/de/kostenlose-stoffmuster/\" rel=\"noopener noreferrer\">kostenloses Muster</a> zeigt den Stoff direkt vor Ihrem Fenster. Nach Eingabe von Breite und Höhe erscheint der Preis. Montageart und Profilfarbe wählen Sie im selben Schritt.</p>"
+        }
+      ]
+    },
+    "fr": {
+      "meta_title": "FENETRE | La marque et son fabricant",
+      "meta_description": "FENETRE possède la boutique Plise Perde et fabrique les stores vendus ici. Découvrez l’entreprise, ses modèles et la façon dont chaque commande est faite.",
+      "summary": "Propriétaire de la boutique Plise Perde et fabricant des stores de ce site.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Qui est FENETRE ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>FENETRE est le nom de l’entreprise qui fabrique les systèmes de stores plissés. Les stores de ce site portent la même marque. La boutique Plise Perde lui appartient aussi. Regardez la ligne « marque » d’une fiche produit : <strong>les six modèles</strong> affichent un seul nom. L’acheteur y gagne un interlocuteur unique. Tissu, cote incertaine, petite pièce à remplacer des années plus tard : tout arrive au même endroit. Raison sociale, adresse, téléphone et année de création figurent sur la page <a href=\"/fr/a-propos/\" rel=\"noopener noreferrer\">À propos</a>. Aucune taille standard n’attend en stock ; la coupe commence une fois la commande validée. Garantie et retours sont détaillés dans les textes légaux.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Quels modèles FENETRE fabrique-t-il ?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>Le besoin de lumière désigne la famille. Le tissu uni adoucit le jour, l’occultant assombrit la chambre. Le modèle jour et nuit réunit deux tissus <u>dans un seul système</u>. Les alvéoles du nid d’abeille et du duo ajoutent une couche d’air devant la vitre. Le voilage laisse deviner l’extérieur. Nombre de coloris, largeur maximale et prix au mètre carré varient selon le modèle. <em>Les chiffres à jour</em> se trouvent sur les pages ouvertes par les cartes ci-dessous. Une hésitation sur la teinte ? Demandez un <a href=\"/fr/echantillons-de-tissu-gratuits/\" rel=\"noopener noreferrer\">échantillon gratuit</a> et regardez-le devant votre fenêtre. Saisissez largeur et hauteur : le prix s’affiche. La fixation et la couleur du profilé se choisissent à la même étape.</p>"
+        }
+      ]
+    },
+    "nl": {
+      "meta_title": "FENETRE | Het merk en de fabrikant",
+      "meta_description": "FENETRE is eigenaar van de winkel Plise Perde en maakt de plisségordijnen zelf. Lees wat het bedrijf doet, welke modellen het maakt en hoe dat gaat.",
+      "summary": "Eigenaar van de winkel Plise Perde en fabrikant van de plisségordijnen op deze site.",
+      "blocks": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Wie is FENETRE?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>FENETRE is de naam van het bedrijf dat plisségordijnsystemen maakt. De gordijnen op deze site dragen hetzelfde merk. Ook de winkel Plise Perde is van dit bedrijf. Kijk naar de merkregel op een productpagina: <strong>alle zes modellen</strong> tonen één naam. De koper heeft daardoor één aanspreekpunt. Stofvraag, twijfel aan een maat, een klein onderdeel jaren later: alles komt op dezelfde plek binnen. Bedrijfsnaam, adres, telefoonnummer en oprichtingsjaar staan op het fabrikantplaatje van de pagina <a href=\"/nl/over-ons/\" rel=\"noopener noreferrer\">Over ons</a>. Standaardmaten liggen niet op voorraad; het snijden begint pas na goedkeuring van de bestelling. Garantie en retour staan beschreven in de juridische teksten.</p>"
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Welke modellen maakt FENETRE?"
+        },
+        {
+          "type": "paragraph",
+          "text": "<p>De gewenste hoeveelheid licht bepaalt de familie. Effen stof verzacht de dag, blackout verduistert de slaapkamer. Dag en nacht brengt twee stoffen samen <u>in één systeem</u>. Honingraat en duo leggen met hun cellen een extra luchtlaag voor het glas. Vitrage laat het uitzicht vaag zichtbaar. Aantal kleuren, grootste breedte en prijs per vierkante meter verschillen per model. <em>Actuele cijfers</em> staan op de pagina’s achter de kaarten hieronder. Nog niet zeker van een tint? Vraag een <a href=\"/nl/gratis-stofstalen/\" rel=\"noopener noreferrer\">gratis staal</a> aan en bekijk het voor uw eigen raam. Na invoer van breedte en hoogte verschijnt de prijs. Montagewijze en profielkleur kiest u in dezelfde stap.</p>"
+        }
+      ]
+    }
+  },
+  "author_bios": {
+    "tr": "Plise Perde Ekibi; ölçü, montaj, kumaş seçimi ve bakım rehberlerini yazar. Her yazıda güncelleme tarihi görünür; bildirilen hata kontrol edilip düzeltilir.",
+    "en": "The Plise Perde team writes the guides on measuring, fitting, fabric choice and care. Every article shows when it was updated; reported errors are corrected.",
+    "de": "Das Team von Plise Perde schreibt Ratgeber zu Aufmaß, Montage, Stoffwahl und Pflege. Jeder Beitrag zeigt sein Änderungsdatum; Fehler werden korrigiert.",
+    "fr": "L’équipe Plise Perde rédige les guides sur la mesure, la pose, le choix du tissu et l’entretien. Chaque article est daté ; les erreurs signalées sont corrigées.",
+    "nl": "Het team van Plise Perde schrijft gidsen over meten, montage, stofkeuze en onderhoud. Elk artikel toont de wijzigingsdatum; gemelde fouten worden hersteld."
+  },
+  "posts": {
+    "slugs": [
+      "plise-perde-nedir",
+      "plise-perde-kumasi-nasil-secilir",
+      "plise-perde-malzemeleri-nelerdir",
+      "plise-perde-olcusu-nasil-alinir",
+      "plise-perde-nasil-yapilir"
+    ],
+    "words": {
+      "tr": [
+        "Plise perdeler",
+        "Plise perde"
+      ],
+      "en": [
+        "Pleated blinds",
+        "pleated blinds",
+        "pleated blind"
+      ],
+      "de": [
+        "Plissee"
+      ],
+      "fr": [
+        "stores plissés",
+        "store plissé"
+      ],
+      "nl": [
+        "Plisségordijnen",
+        "plisségordijnen",
+        "plisségordijn"
+      ]
+    },
+    "home": {
+      "tr": "/",
+      "en": "/en/",
+      "de": "/de/",
+      "fr": "/fr/",
+      "nl": "/nl/"
+    }
+  }
+}

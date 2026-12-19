@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Database\Seeders\Reference;
 
 use App\Services\Localization\TurkishText;
+use App\Services\Regions\ProvinceNeighbours;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 use RuntimeException;
@@ -12,13 +13,14 @@ use RuntimeException;
 /**
  * Turkish provinces (plate code) and districts from database/seeders/data/tr_provinces_districts.json.
  * Source: ubeydeozdmr/turkiye-api, datasets/2025 (MIT licence, Copyright (c) 2022-2026 Ubeyde Emir Özdemir): 81 provinces, 973 districts.
- * Idempotent: existing rows keep their id and active flag; only names are refreshed.
+ * Idempotent: existing rows keep their id and active flag; only names are refreshed. Which provinces border each other comes from
+ * tr_province_neighbours.json and is written once; afterwards it belongs to the service region screen (spec 111).
  */
 final class GeographySeeder extends Seeder
 {
     private const int CHUNK_SIZE = 500;
 
-    public function run(TurkishText $text): void
+    public function run(TurkishText $text, ProvinceNeighbours $neighbours): void
     {
         $provinces = $this->provinces(database_path('seeders/data/tr_provinces_districts.json'));
 
@@ -53,6 +55,10 @@ final class GeographySeeder extends Seeder
 
             $this->deactivateRemoved($provinces, $provinceIds->all(), $now);
         });
+
+        /** @var array{pairs: list<array{0: string, 1: string}>} $borders */
+        $borders = json_decode((string) file_get_contents(database_path('seeders/data/tr_province_neighbours.json')), true, 512, JSON_THROW_ON_ERROR);
+        $neighbours->seed($borders['pairs']);
     }
 
     /**

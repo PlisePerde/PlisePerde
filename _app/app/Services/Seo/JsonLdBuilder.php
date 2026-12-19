@@ -264,24 +264,25 @@ final readonly class JsonLdBuilder
     public function serviceRegionHub(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, array $places, array $faq = []): array
     {
         $document = $this->comparisonHub($title, $summary, $url, $locale, $breadcrumbs, $places, $faq);
-        $document['@graph'][] = $this->absolute($this->store->toArray($this->urls->absolute('', $locale)));
+        $document['@graph'][] = $this->absolute($this->store->toArray($this->urls->absolute('', $locale), $locale));
 
         return $document;
     }
 
     /**
      * One service region page (spec 080): the page, the place it is about and the service offered there. The place is an
-     * `AdministrativeArea` (a `Country` for the whole country) contained in its parent place; the service names the shop as its
+     * `AdministrativeArea` in its country, with the places between them (a `Country` itself for the whole country page); the service names the shop as its
      * provider and the place as `areaServed`. `$serviceType` says what is honestly offered there: a visit and installation, or
      * delivery by cargo, so the markup never claims more than the page and the settings do.
      *
      * @param  list<Crumb>  $breadcrumbs  home, hub, the ancestors, the page
      * @param  list<Crumb>  $children  the regions this page leads to
-     * @param  array{name: string, url: string}|null  $parent  the region this one is in, or the hub for the country page
+     * @param  string|null  $country  the country the place lies in; null for the page of the country itself
+     * @param  array{name: string, url: string}|null  $parent  the region this one is in, or the hub for a country or province page
      * @param  list<Question>  $faq
      * @return array<string, mixed>
      */
-    public function serviceRegion(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $place, bool $isCountry, string $serviceType, ?array $parent, array $children = [], array $faq = []): array
+    public function serviceRegion(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, string $place, ?string $country, string $serviceType, ?array $parent, array $children = [], array $faq = []): array
     {
         $page = $this->webPage($children === [] ? 'WebPage' : 'CollectionPage', $title, $url, $locale, $summary);
         $page['isPartOf'] = [['@id' => $this->context->websiteId($locale)]];
@@ -296,10 +297,10 @@ final readonly class JsonLdBuilder
             $page['hasPart'] = array_map(static fn (array $item): array => ['@id' => $item['url'].'#webpage'], $children);
         }
 
-        $area = ['@type' => $isCountry ? 'Country' : 'AdministrativeArea', '@id' => $url.'#place', 'name' => $place];
+        $area = ['@type' => $country === null ? 'Country' : 'AdministrativeArea', '@id' => $url.'#place', 'name' => $place];
 
-        if (! $isCountry) {
-            $area = $this->placeWithin($area, array_slice($breadcrumbs, 2, -1));
+        if ($country !== null) {
+            $area = $this->placeWithin($area, $country, array_slice($breadcrumbs, 2, -1));
         }
 
         $service = [
@@ -312,27 +313,27 @@ final readonly class JsonLdBuilder
             $service['description'] = $summary;
         }
 
-        return $this->document($url, $locale, $breadcrumbs, [$page, $area, $service, $this->store->toArray($this->urls->absolute('', $locale)), ...$this->faq($url, $locale, $faq)]);
+        return $this->document($url, $locale, $breadcrumbs, [$page, $area, $service, $this->store->toArray($this->urls->absolute('', $locale), $locale), ...$this->faq($url, $locale, $faq)]);
     }
 
     /**
      * A place with the whole chain it lies in (a district in its side, the side in its province, the province in the country), so
-     * a search engine reads every level from one page. The chain is the breadcrumb between the hub and the page, outermost first.
+     * a search engine reads every level from one page. The chain is the country and then the breadcrumb between the hub and the page,
+     * outermost first; the country has no address here, because its page is not above the province pages (spec 111).
      *
      * @param  array<string, mixed>  $area
      * @param  list<Crumb>  $ancestors  the places above this one, outermost first
      * @return array<string, mixed>
      */
-    private function placeWithin(array $area, array $ancestors): array
+    private function placeWithin(array $area, string $country, array $ancestors): array
     {
-        $within = null;
+        $within = ['@type' => 'Country', 'name' => $country];
 
-        foreach ($ancestors as $index => $ancestor) {
-            $place = ['@type' => $index === 0 ? 'Country' : 'AdministrativeArea', 'name' => $ancestor['name'], 'url' => $ancestor['url']];
-            $within = $within === null ? $place : $place + ['containedInPlace' => $within];
+        foreach ($ancestors as $ancestor) {
+            $within = ['@type' => 'AdministrativeArea', 'name' => $ancestor['name'], 'url' => $ancestor['url'], 'containedInPlace' => $within];
         }
 
-        return $within === null ? $area : $area + ['containedInPlace' => $within];
+        return $area + ['containedInPlace' => $within];
     }
 
     /**
@@ -414,20 +415,53 @@ final readonly class JsonLdBuilder
     }
 
     /**
-     * One catalogue page (spec 085): a page of the hub that presents one product group, with its questions. It states no price or number.
+     * One catalogue page (spec 085, spec 112): a page of the hub that lists its fabrics, series by series, and names its PDF. It states no price.
      *
      * @param  list<Crumb>  $breadcrumbs  home, hub, the page
      * @param  array{name: string, url: string}|null  $hub
      * @param  list<Question>  $faq
+     * @param  array<string, mixed>|null  $book  CatalogBook's book
      * @return array<string, mixed>
      */
-    public function catalog(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, ?array $hub, array $faq = []): array
+    public function catalog(string $title, ?string $summary, string $url, string $locale, array $breadcrumbs, ?array $hub, array $faq = [], ?array $book = null): array
     {
         $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
         $page['isPartOf'] = $hub === null ? [['@id' => $this->context->websiteId($locale)]] : [['@id' => $this->context->websiteId($locale)], ['@id' => $hub['url'].'#webpage']];
         $page['about'] = ['@type' => 'Thing', 'name' => $title];
+        $nodes = $book === null ? [] : $this->catalogNodes($book, $locale);
 
-        return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
+        if ($book !== null) {
+            $page['mainEntity'] = ['@id' => $url.'#fabrics'];
+            $page['hasPart'] = [['@id' => $url.'#pdf']];
+            $page += $book['updated'] === null ? [] : ['dateModified' => $book['updated']['iso']];
+        }
+
+        return $this->document($url, $locale, $breadcrumbs, [$page, ...$nodes, ...$this->faq($url, $locale, $faq)]);
+    }
+
+    /**
+     * The fabrics of a catalogue as one list, in the order and under the numbers the page shows, and its PDF as a document.
+     *
+     * @param  array<string, mixed>  $book
+     * @return list<array<string, mixed>>
+     */
+    private function catalogNodes(array $book, string $locale): array
+    {
+        $items = [];
+
+        foreach ($book['series'] as $series) {
+            foreach ($series['fabrics'] as $fabric) {
+                $items[] = ['@type' => 'ListItem', 'position' => count($items) + 1, 'name' => $series['name'].': '.$fabric['name']] + ($fabric['image'] === null ? [] : ['image' => $fabric['image']->url]);
+            }
+        }
+
+        return [
+            ['@type' => 'ItemList', '@id' => $book['url'].'#fabrics', 'name' => $book['title'], 'numberOfItems' => count($items), 'itemListElement' => $items],
+            array_filter([
+                '@type' => 'DigitalDocument', '@id' => $book['url'].'#pdf', 'name' => $book['title'].' (PDF)', 'url' => $book['pdfUrl'], 'encodingFormat' => 'application/pdf',
+                'inLanguage' => $locale, 'dateModified' => $book['updated']['iso'] ?? null, 'isPartOf' => ['@id' => $book['url'].'#webpage'],
+            ]),
+        ];
     }
 
     /**
@@ -626,7 +660,7 @@ final readonly class JsonLdBuilder
         $nodes = [$page, ...$this->faq($url, $locale, $faq)];
 
         if ($contact) {
-            $nodes[] = $this->store->toArray($url);
+            $nodes[] = $this->store->toArray($url, $locale);
         }
 
         return $this->document($url, $locale, $breadcrumbs, $nodes);
@@ -671,8 +705,8 @@ final readonly class JsonLdBuilder
     }
 
     /**
-     * The References page (spec 098, ADR-0823): a `CollectionPage` whose main entities are its logo groups, each an `ItemList` of the
-     * organisations it names with their logo and, for a brand with a country, that country. The logos are the brands' own marks, so
+     * The References page (spec 098, ADR-0823): a `CollectionPage` whose main entities are its logo groups, each a `Collection` (two
+     * `ItemList`s on one page are refused by Google, SD-60) of the organisations it names with their logo and, for a brand with a country, that country. The logos are the brands' own marks, so
      * they are named as each organisation's `logo` and never as pictures the shop made (no creator, credit or rights holder).
      *
      * @param  list<Crumb>  $breadcrumbs
@@ -684,13 +718,13 @@ final readonly class JsonLdBuilder
     {
         $page = $this->webPage('CollectionPage', $title, $url, $locale, $summary);
         $page['mainEntity'] = array_map(static fn (array $group, int $index): array => [
-            '@type' => 'ItemList', '@id' => $url.'#references-'.($index + 1), 'name' => $group['name'], 'numberOfItems' => count($group['logos']),
-            'itemListElement' => array_map(static fn (array $logo, int $position): array => ['@type' => 'ListItem', 'position' => $position + 1, 'item' => array_filter([
+            '@type' => 'Collection', '@id' => $url.'#references-'.($index + 1), 'name' => $group['name'], 'collectionSize' => count($group['logos']),
+            'mentions' => array_map(static fn (array $logo): array => array_filter([
                 '@type' => 'Organization', 'name' => $logo['name'],
                 'logo' => ['@type' => 'ImageObject', 'url' => $logo['image']->url, 'width' => $logo['image']->width, 'height' => $logo['image']->height],
                 // Google reads the two-letter ISO code; a country the shop does not list keeps its written name.
                 'address' => $logo['note'] === null ? null : ['@type' => 'PostalAddress', 'addressCountry' => $logo['country_code'] ?? $logo['note']],
-            ], static fn (mixed $value): bool => $value !== null)], $group['logos'], array_keys($group['logos'])),
+            ], static fn (mixed $value): bool => $value !== null), $group['logos']),
         ], $groups, array_keys($groups));
 
         return $this->document($url, $locale, $breadcrumbs, [$page, ...$this->faq($url, $locale, $faq)]);
@@ -1015,7 +1049,7 @@ final readonly class JsonLdBuilder
         $locale ??= app()->getLocale();
         $item = $this->products->toArray($product, $name, $description, $url, $locale, $ratingSummary, $reviews, $variant, $questions);
 
-        $family = $this->families->toArray($product, (string) $item['@id'], $locale);
+        $family = $this->families->toArray($product, $item, $locale);
 
         if ($family !== null) {
             $item['isVariantOf'] = ['@id' => $family['@id']];
@@ -1033,7 +1067,7 @@ final readonly class JsonLdBuilder
      * @param  string  $searchUrl  absolute search page address in the page's language
      * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}|null  $models  the model row; item addresses are site paths
      * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}|null  $prices  the price section's products in tab order
-     * @param  HomeFacts|null  $facts  the page's description, main image, last change and price range
+     * @param  HomeFacts|null  $facts  the page's description, main image, and last change
      * @param  list<Question>  $faq  the questions the page shows under its article, word for word (spec 097, SD-52)
      * @return array<string, mixed>
      */
@@ -1047,18 +1081,19 @@ final readonly class JsonLdBuilder
             'dateModified' => $facts?->modified,
         ], static fn (mixed $value): bool => $value !== null);
         $list = $models === null || $models['items'] === [] ? null : $this->homeList($homeUrl.'#models', $locale, $models);
-        $priceList = $prices === null || $prices['items'] === [] ? null : $this->homeList($homeUrl.'#prices', $locale, $prices);
+        $priceList = $prices === null || $prices['items'] === [] ? null : $this->homePrices($homeUrl, $locale, $prices);
 
         return ['@context' => 'https://schema.org', '@graph' => array_values(array_filter([
-            $this->organization->toArray(withShipping: true), $site, $this->store->toArray($homeUrl, $facts?->image), $page, $list, $priceList,
+            $this->organization->toArray(withShipping: true), $site, $this->store->toArray($homeUrl, $locale, $facts?->image), $page, $list, $priceList,
             ...$this->faq($homeUrl, $locale, $faq),
             ...$this->apps->nodes(),
         ]))];
     }
 
     /**
-     * A list the home page shows (the model row, the price section): the same entries in the same order under the same heading.
-     * Entries are plain list items with a name and an address; no product or offer is claimed on a page that is not its own.
+     * The model row the home page shows: the same entries in the same order under the same heading. Entries are plain list items with
+     * a name and an address; no product or offer is claimed on a page that is not its own. It is the page's only `ItemList`: Google
+     * refuses every list of a page that has two (SD-60).
      *
      * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}  $list
      * @return array<string, mixed>
@@ -1075,6 +1110,28 @@ final readonly class JsonLdBuilder
                 $list['items'],
                 array_keys($list['items']),
             ),
+        ];
+    }
+
+    /**
+     * The price section of the home page: a part of the page that names the product pages it shows, in tab order. Not an `ItemList`,
+     * because the model row is the page's one list (SD-60).
+     *
+     * @param  array{name: string, description: string, items: list<array{name: string, url: string}>}  $prices
+     * @return array<string, mixed>
+     */
+    private function homePrices(string $homeUrl, string $locale, array $prices): array
+    {
+        $origin = rtrim($this->general->site_url, '/');
+
+        return [
+            '@type' => 'WebPageElement', '@id' => $homeUrl.'#prices', 'name' => $prices['name'], 'description' => $prices['description'],
+            'inLanguage' => $this->context->languageTag($locale), 'isPartOf' => ['@id' => $homeUrl.'#webpage'],
+            'hasPart' => array_map(static function (array $item) use ($origin): array {
+                $url = str_starts_with($item['url'], 'http') ? $item['url'] : $origin.$item['url'];
+
+                return ['@type' => 'WebPage', '@id' => $url.'#webpage', 'url' => $url, 'name' => $item['name']];
+            }, $prices['items']),
         ];
     }
 

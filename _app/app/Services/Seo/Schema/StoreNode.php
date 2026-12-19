@@ -4,6 +4,9 @@ declare(strict_types=1);
 
 namespace App\Services\Seo\Schema;
 
+use App\Services\Localization\MoneyFormatter;
+use App\Services\Pricing\PriceAtlas;
+use App\Services\Pricing\PriceDisplay;
 use App\Services\Reviews\StoreReviewService;
 use App\Settings\ContactSettings;
 use App\Settings\GeneralSettings;
@@ -13,19 +16,20 @@ use Illuminate\Support\Carbon;
 /**
  * The shop as a local business (SD-21…SD-24): address, position, opening hours, dated exceptions and map from the contact
  * settings, so the structured data, the footer, the contact page, the mirrors and llms.txt show the same facts. Its rating is
- * the approved store reviews the footer shows on every page (SD-16, ADR-0816); the Google profile score never enters it.
+ * the approved store reviews the footer shows on every page (SD-16, ADR-0816); the Google profile score never enters it. Its price range is the one the price
+ * list shows, the cheapest and the dearest square metre (SD-22).
  */
 final readonly class StoreNode
 {
     private const array DAYS = ['mon' => 'Monday', 'tue' => 'Tuesday', 'wed' => 'Wednesday', 'thu' => 'Thursday', 'fri' => 'Friday', 'sat' => 'Saturday', 'sun' => 'Sunday'];
 
-    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo, private StoreReviewService $storeReviews, private BrandNames $names) {}
+    public function __construct(private SchemaContext $context, private GeneralSettings $general, private ContactSettings $contact, private SeoSettings $seo, private StoreReviewService $storeReviews, private BrandNames $names, private PriceAtlas $prices, private PriceDisplay $display, private MoneyFormatter $money) {}
 
     /**
      * @param  string|null  $image  the full address of a photo of the shop's work (the home page's share picture)
      * @return array<string, mixed>
      */
-    public function toArray(string $url, ?string $image = null): array
+    public function toArray(string $url, string $locale, ?string $image = null): array
     {
         $contact = $this->contact;
         $shop = [
@@ -37,6 +41,7 @@ final readonly class StoreNode
             'image' => $image,
             'telephone' => $contact->phone_e164,
             'email' => $contact->email,
+            'priceRange' => $this->priceRange($locale),
             'address' => ['@type' => 'PostalAddress', 'streetAddress' => trim($contact->address_street.' '.$contact->address_neighbourhood), 'postalCode' => $contact->address_postal_code, 'addressLocality' => $contact->address_district, 'addressRegion' => $contact->address_city, 'addressCountry' => $contact->address_country],
             'hasMap' => $contact->maps_url,
             'sameAs' => $this->names->businessProfile(),
@@ -48,6 +53,23 @@ final readonly class StoreNode
         ];
 
         return array_filter($shop, static fn (mixed $value): bool => ! in_array($value, ['', null, []], true));
+    }
+
+    /**
+     * The shown price of a square metre from the cheapest model to the dearest; nothing while no model can be priced.
+     */
+    private function priceRange(string $locale): ?string
+    {
+        $facts = $this->prices->facts($locale);
+
+        if ($facts === null) {
+            return null;
+        }
+
+        $zone = $this->display->zone();
+        $ends = array_map(fn (int $minor): string => $this->money->format($this->display->money($minor, $zone), $locale), [$facts['squareMetreLowMinor'], $facts['squareMetreHighMinor']]);
+
+        return implode(' - ', array_unique($ends));
     }
 
     /**

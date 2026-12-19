@@ -69,6 +69,11 @@ final class LinkNavigation
 
         $path = $parts['path'] ?? '/';
 
+        // The address of this page with an anchor scrolls too, whether it is written as `#products` or as `/#products`.
+        if (($parts['fragment'] ?? '') !== '' && trim($path, '/') === trim(request()->getPathInfo(), '/')) {
+            return false;
+        }
+
         if (preg_match(config()->string('urls.extension_pattern'), $path) === 1) {
             return false;
         }

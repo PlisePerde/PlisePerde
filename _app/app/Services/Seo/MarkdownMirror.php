@@ -198,7 +198,7 @@ final readonly class MarkdownMirror
 
         $canonical = $this->authorPages->url($author, $locale);
         $body = $this->cached('author', $author->id, $locale, fn (): string => $this->authorMirror->render($author, $locale, $canonical));
-        $modified = $this->freshness->observe('route', 'author:'.$author->id, $locale, $this->fingerprints->hash([$author->name, $body]), null);
+        $modified = $this->freshness->observe('route', 'author:'.$author->id, $locale, $this->fingerprints->hash([$this->authorPages->nameOf($author, $locale), $body]), null);
 
         return ['body' => $body, 'canonical' => $canonical, 'modified' => $modified];
     }

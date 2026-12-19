@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace App\Filament\Resources\CatalogPages;
 
+use App\Enums\FabricEdge;
 use App\Enums\PublicationStatus;
 use App\Filament\Concerns\AddressesRecordsBySlug;
 use App\Filament\Resources\CatalogPages\Pages\CreateCatalogPage;
@@ -15,20 +16,25 @@ use App\Filament\Schemas\EnumOptions;
 use App\Filament\Schemas\FormLayout;
 use App\Filament\Schemas\PublicationScheduleFields;
 use App\Filament\Schemas\RelatedLinksSection;
+use App\Filament\Schemas\RichBlockFields;
 use App\Filament\Schemas\SeoSection;
 use App\Filament\Support\DiscardDraftAction;
 use App\Filament\Tables\Columns\MissingLanguagesColumn;
 use App\Models\CatalogPage;
+use App\Models\CatalogSeries;
 use App\Models\Page;
 use App\Services\Catalog\CategoryPaths;
+use App\Services\Content\CatalogPageEditor;
 use App\Services\Content\PageReferences;
 use App\Services\Localization\Locales;
 use BackedEnum;
 use Filament\Actions\EditAction;
+use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Resources\Resource;
 use Filament\Schemas\Components\Callout;
+use Filament\Schemas\Components\Section;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -41,11 +47,13 @@ use Illuminate\Database\Eloquent\Model;
 /**
  * The catalogues hub and the page of every catalogue (pleated, honeycomb, duette), edited like CMS
  * pages in every active language (docs/06-panels/blueprints/admin-catalog-page.md, spec 085). The text, address, status and SEO
- * are saved by PageEditor; the catalogue card beside them (the product category it presents and its place on the hub) by CatalogPageEditor.
+ * are saved by PageEditor; the catalogue card beside them (its fabric series, opening picture and place on the hub) by CatalogPageEditor.
  */
 final class CatalogPageResource extends Resource
 {
     use AddressesRecordsBySlug;
+
+    private const int SERIES_MAX = 8;
 
     #[\Override]
     protected static ?string $model = Page::class;
@@ -62,6 +70,7 @@ final class CatalogPageResource extends Resource
             Callout::make(__('order_ops.content.unpublish_title'))->warning()->columnSpanFull()
                 ->description(static fn (?Page $record): string => $record instanceof Page ? (string) __('order_ops.content.unpublish_effect', app(PageReferences::class)->of($record->id)) : '')
                 ->visible(static fn (Get $get, ?Page $record): bool => $record instanceof Page && $record->status === PublicationStatus::Published && $get('status') !== PublicationStatus::Published->value),
+            self::seriesCard(),
             ContentBlocksTabs::card('admin.pages', 'summary'),
             SeoSection::faqSection(),
             RelatedLinksSection::make(),
@@ -74,10 +83,29 @@ final class CatalogPageResource extends Resource
                 PublicationScheduleFields::publishAt(),
             ]),
             FormLayout::aside(__('admin.catalogs.card'), [
-                Select::make('catalog.category_id')->label(__('admin.catalogs.category'))->helperText(__('admin.catalogs.category_hint'))->searchable()->native(false)->options(static fn (): array => app(CategoryPaths::class)->all()),
+                RichBlockFields::mediaSelect('cover_media_id')->label(__('admin.catalogs.cover'))->helperText(__('admin.catalogs.cover_hint')),
                 TextInput::make('catalog.sort_order')->label(__('admin.catalogs.sort_order'))->helperText(__('admin.catalogs.sort_order_hint'))->integer()->minValue(0)->default(0),
             ])->visible(static fn (?Page $record): bool => $record?->kind !== Page::KIND_CATALOG_HUB),
         ]);
+    }
+
+    /**
+     * The fabric series of the catalogue in their order (blueprint "Ek: Katalog Serileri", spec 112). The fabrics themselves are read from
+     * the products of the category, so there is nothing about them to type here.
+     */
+    private static function seriesCard(): Section
+    {
+        return FormLayout::card(__('admin.catalogs.series'), [
+            Repeater::make('catalog.series')->hiddenLabel()->helperText(__('admin.catalogs.series_hint'))->reorderable()->maxItems(self::SERIES_MAX)->defaultItems(0)->columnSpanFull()
+                ->addActionLabel(__('admin.catalogs.series_add'))
+                ->itemLabel(static fn (array $state): ?string => is_numeric($state['category_id'] ?? null) ? app(CategoryPaths::class)->of((int) $state['category_id']) : null)
+                ->schema([
+                    Select::make('category_id')->label(__('admin.catalogs.category'))->helperText(__('admin.catalogs.category_hint'))->required()->searchable()->native(false)
+                        ->options(static fn (): array => app(CategoryPaths::class)->all())->disableOptionsWhenSelectedInSiblingRepeaterItems(),
+                    Select::make('edge_key')->label(__('admin.catalogs.edge'))->helperText(__('admin.catalogs.edge_hint'))->required()->native(false)->options(EnumOptions::for(FabricEdge::class))->default(FabricEdge::Pleat->value),
+                    ...array_map(static fn (string $locale): TextInput => TextInput::make('lines.'.$locale)->label(__('admin.catalogs.line', ['locale' => $locale]))->maxLength(CatalogPageEditor::LINE_MAX)->columnSpanFull(), app(Locales::class)->codes()),
+                ])->columns(2),
+        ])->visible(static fn (?Page $record): bool => $record?->kind !== Page::KIND_CATALOG_HUB);
     }
 
     public static function table(Table $table): Table
@@ -142,7 +170,13 @@ final class CatalogPageResource extends Resource
 
         return [
             ...PageResource::stateOf($page),
-            'catalog' => $catalog instanceof CatalogPage ? ['category_id' => $catalog->category_id, 'sort_order' => $catalog->sort_order] : [],
+            'catalog' => $catalog instanceof CatalogPage ? [
+                'sort_order' => $catalog->sort_order,
+                'series' => $catalog->series()->with('translations')->get()->map(static fn (CatalogSeries $series): array => [
+                    'category_id' => $series->category_id, 'edge_key' => $series->edge_key->value, 'lines' => $series->translations->pluck('line', 'locale')->all(),
+                ])->all(),
+            ] : [],
+            'cover_media_id' => $page->cover_media_id,
         ];
     }
 }

@@ -13,6 +13,7 @@ return [
     'faq' => 'Sık Sorulan Sorular',
     'default_size' => 'Başlangıç fiyatı :size ölçü içindir.',
     'author' => [
+        'title' => ':name | Rehber Yazarları',
         'intro' => ':name tarafından yazılan yazılar.',
         'posts' => 'Yazıları',
     ],

@@ -77,6 +77,8 @@ final readonly class RedirectResolver
      */
     private function row(string $path): ?Redirect
     {
+        // "%c4%b1" and "%C4%B1" are one character (RFC 3986 6.2.2.1); the table holds the upper-case form.
+        $path = (string) preg_replace_callback('/%[0-9a-fA-F]{2}/', static fn (array $octet): string => strtr($octet[0], 'abcdef', 'ABCDEF'), $path);
         $key = 'redirect:v'.$this->versions->current(CacheVersions::REDIRECTS).':'.sha1($path);
         $attributes = $this->cache->get($key);
 

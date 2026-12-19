@@ -9,11 +9,12 @@ use App\Models\District;
 use App\Models\Page;
 use App\Models\ServiceRegion;
 use App\Models\User;
+use App\Services\Regions\ProvinceNeighbours;
 use Illuminate\Support\Facades\DB;
 
 /**
  * Keeps the region row of a service region page next to its CMS page (spec 080): the level, the place name, the parent, the
- * reference-data rows and the delivery time. It only checks what the database cannot say by itself (a region is not its own
+ * reference-data rows, the delivery time and, for a province, the provinces it borders. It only checks what the database cannot say by itself (a region is not its own
  * parent, a district belongs to the province it names); the page text, address and status are saved by PageEditor.
  */
 final readonly class ServiceRegionEditor
@@ -22,7 +23,7 @@ final readonly class ServiceRegionEditor
 
     private const int DEFAULT_MAX_DAYS = 7;
 
-    public function __construct(private PageEditor $pages) {}
+    public function __construct(private PageEditor $pages, private ProvinceNeighbours $neighbours) {}
 
     /**
      * Saves a region page and its region row in one transaction; a new page is always a region page, never a second hub.
@@ -45,7 +46,7 @@ final readonly class ServiceRegionEditor
     }
 
     /**
-     * @param  array<string, mixed>  $data  level, place_name, parent_page_id, province_id, district_id, delivery_min_days, delivery_max_days, sort_order
+     * @param  array<string, mixed>  $data  level, place_name, parent_page_id, province_id, district_id, delivery_min_days, delivery_max_days, sort_order and, for a province, neighbour_province_ids
      *
      * @throws PageException
      */
@@ -76,6 +77,10 @@ final readonly class ServiceRegionEditor
 
         if ($refusal !== null) {
             throw PageException::region($refusal);
+        }
+
+        if ($level === ServiceRegion::LEVEL_PROVINCE && $provinceId !== null && is_array($data['neighbour_province_ids'] ?? null)) {
+            $this->neighbours->sync($provinceId, array_values(array_filter(array_map($this->id(...), $data['neighbour_province_ids']))));
         }
 
         return ServiceRegion::query()->updateOrCreate(['page_id' => $page->id], [

@@ -21,6 +21,7 @@ return [
     ],
     'areas' => [
         'blog' => 'Blog',
+        'catalogue' => 'Catalogues de tissus',
         'checkout_flow' => 'Parcours de commande',
         'contact_form' => 'Formulaire de contact',
         'contact_page' => 'Page de contact',

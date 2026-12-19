@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo\Mirror;
 
 use App\Models\User;
+use App\Services\Content\AuthorPages;
 use App\Services\Content\AuthorProfiles;
 use App\Services\Content\PublishedPosts;
 use App\Services\Content\RichText;
@@ -18,7 +19,7 @@ final readonly class AuthorMirror
 {
     private const int POSTS = 50;
 
-    public function __construct(private MirrorRenderer $renderer, private AuthorProfiles $profiles, private PublishedPosts $posts, private GeneralSettings $general) {}
+    public function __construct(private MirrorRenderer $renderer, private AuthorProfiles $profiles, private PublishedPosts $posts, private GeneralSettings $general, private AuthorPages $authors) {}
 
     public function render(User $author, string $locale, string $canonical): string
     {
@@ -35,7 +36,7 @@ final readonly class AuthorMirror
             }
 
             return $this->renderer->render('article', $locale, [
-                'title' => $author->name,
+                'title' => $this->authors->nameOf($author, $locale),
                 'summary' => $bio === '' ? null : $bio,
                 'canonical' => $canonical,
                 'facts' => [(string) __('mirror_content.posts') => (string) count($posts)],

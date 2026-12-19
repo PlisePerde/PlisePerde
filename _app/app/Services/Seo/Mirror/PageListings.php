@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace App\Services\Seo\Mirror;
 
 use App\Data\Media\ResponsiveImage;
+use App\Services\Content\CatalogPages;
 use App\Services\Content\LiveFacts;
 use App\Services\Identity\DealerCode;
 use App\Services\Localization\ShopClock;
@@ -22,7 +23,7 @@ use App\Settings\GeneralSettings;
  */
 final class PageListings
 {
-    public function __construct(private GeneralSettings $general, private CalculatorCatalog $calculator, private ShopClock $clock) {}
+    public function __construct(private GeneralSettings $general, private CalculatorCatalog $calculator, private ShopClock $clock, private CatalogPages $catalogs) {}
 
     /**
      * @param  array<string, mixed>  $view  the page view data (PageController::viewData)
@@ -99,9 +100,10 @@ final class PageListings
         }
 
         if ($region !== null) {
-            $allProducts = is_string($region['allProductsPath'] ?? null) ? [['name' => $trans('shopping.section.view_all'), 'path' => $region['allProductsPath']]] : [];
+            $allProducts = is_string($region['allProductsPath'] ?? null) ? [['name' => $trans('store.service_regions.all_products'), 'path' => $region['allProductsPath']]] : [];
             $sections[] = $this->section($trans('store.service_regions.products', ['place' => (string) ($region['place'] ?? '')]), [...(array) ($region['products'] ?? []), ...$allProducts]);
             $sections[] = $this->section($trans('store.service_regions.children.'.($region['level'] ?? 'country')), (array) ($region['children'] ?? []));
+            $sections[] = $this->section($trans('store.service_regions.neighbours'), (array) ($region['neighbours'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.siblings'), (array) ($region['siblings'] ?? []));
             $sections[] = $this->section($trans('store.service_regions.parent'), is_array($region['parent'] ?? null) ? [$region['parent']] : []);
         }
@@ -109,6 +111,12 @@ final class PageListings
         $sections[] = $this->section($trans('store.systems.heading'), (array) ($view['systems'] ?? []));
         $sections[] = $this->section($trans('store.comparisons.heading'), (array) ($view['comparisons'] ?? []));
         $sections[] = $this->section($trans('store.catalogs.heading'), (array) ($view['catalogCards'] ?? []));
+        $sections[] = $this->catalogueFiles((array) ($view['catalogCards'] ?? []), $locale, $addressOf);
+
+        if (is_array($view['catalog']['book'] ?? null)) {
+            array_push($sections, ...$this->catalogueBook($view['catalog']['book'], $locale, $addressOf));
+        }
+
         $sections[] = $this->section($trans('store.mountings.heading'), (array) ($view['mountingCards'] ?? []));
         $sections[] = $this->section($trans('store.brands.heading'), (array) ($view['brandCards'] ?? []));
         $sections[] = $this->section($trans('store.corporate.heading'), (array) ($view['corporateCards'] ?? []));
@@ -425,6 +433,12 @@ final class PageListings
 
         $profiles = array_map(static fn (array $profile): string => MarkdownEscape::inline($profile['name']).' ('.$profile['hex'].')', (array) $chart['profiles']);
 
+        $links = array_map(static fn (array $catalog): string => '['.MarkdownEscape::inline($catalog['name']).']('.$addressOf($catalog['path']).')', $this->catalogs->cards($locale));
+
+        if ($links !== []) {
+            $deck[] = $trans('catalogue.from_colours').implode(', ', $links);
+        }
+
         return [
             $this->section($trans('store.colours_page.title'), [], $deck),
             $this->section($trans('store.colours_page.matrix_title'), [], [$trans('store.colours_page.matrix_intro'), implode("\n", $table)]),
@@ -638,8 +652,8 @@ final class PageListings
     }
 
     /**
-     * The models page as the page shows it (spec 102, ADR-0839): every model family with its facts, a buyer's words and its products,
-     * then the table that sets the families side by side, with the tax note and the date of the last price change.
+     * The models page as the page shows it (spec 102, ADR-0839): every model family with its facts, a buyer's words and the way to
+     * its products, then the table that sets the families side by side, with the tax note and the date of the last price change.
      *
      * @param  array<string, mixed>  $showcase  ModelShowcase::for
      * @param  \Closure(string): string  $addressOf
@@ -670,7 +684,7 @@ final class PageListings
             ]);
             $quote = is_array($family['quote'] ?? null) ? $family['quote'] : null;
 
-            $sections[] = $this->section($name, (array) $family['products'], array_values(array_filter([
+            $sections[] = $this->section($name, [], array_values(array_filter([
                 trim((string) $family['description']),
                 implode(' · ', array_map(static fn (string $fact): string => MarkdownEscape::inline($fact), $facts)),
                 $quote === null ? '' : '> “'.MarkdownEscape::inline((string) $quote['body']).'”'."\n> — ".MarkdownEscape::inline($quote['author'].', '.$quote['product']),
@@ -705,6 +719,55 @@ final class PageListings
         $items = $this->items($items);
 
         return $items === [] && $text === [] ? null : ['heading' => $heading, 'text' => $text, 'items' => $items];
+    }
+
+    /**
+     * A fabric catalogue (spec 112): what it holds and its PDF, then every series with its sizes, its sample set and its numbered fabrics.
+     *
+     * @param  array<string, mixed>  $book
+     * @param  \Closure  $addressOf  turns an address of the site into the one printed in the mirror
+     * @return list<array{heading: string, text: list<string>, items: list<array{name: string, path: string, summary: string}>}|null>
+     */
+    private function catalogueBook(array $book, string $locale, \Closure $addressOf): array
+    {
+        $trans = static fn (string $key, array $replace = []): string => (string) __('catalogue.'.$key, $replace, $locale);
+        $link = static fn (string $name, string $path): string => '['.MarkdownEscape::inline($name).']('.$addressOf($path).')';
+        $counts = implode(', ', [
+            trans_choice('catalogue.fabric_count', $book['fabricCount'], ['count' => $book['fabricCount']], $locale),
+            trans_choice('catalogue.series_count', count($book['series']), ['count' => count($book['series'])], $locale),
+            $trans('largest').': '.$book['largest'],
+        ]);
+        $sections = [$this->section($trans('fabrics_title'), [], [
+            $counts,
+            $link($trans('pdf_action'), $book['pdfPath']).' ('.$trans('pdf_note', ['count' => $book['fabricCount']]).')',
+            ...($book['updated'] === null ? [] : [$trans('updated', ['date' => $book['updated']['date']])]),
+        ])];
+
+        foreach ($book['series'] as $series) {
+            $fabrics = array_map(static fn (array $fabric): string => '- '.$fabric['number'].' '.MarkdownEscape::inline($fabric['name']), $series['fabrics']);
+            $sections[] = $this->section($series['name'], [], array_values(array_filter([
+                $series['line'] === null ? null : MarkdownEscape::inline($series['line']),
+                $trans('width', ['range' => $series['width']]).', '.$trans('height', ['range' => $series['height']]),
+                implode("\n", $fabrics),
+                $series['samplePath'] === null ? null : $link($trans('series_samples'), $series['samplePath']),
+            ])));
+        }
+
+        return $sections;
+    }
+
+    /**
+     * The PDF of every catalogue on the hub.
+     *
+     * @param  array<int|string, mixed>  $cards
+     * @return array{heading: string, text: list<string>, items: list<array{name: string, path: string, summary: string}>}|null
+     */
+    private function catalogueFiles(array $cards, string $locale, \Closure $addressOf): ?array
+    {
+        $files = array_map(static fn (array $card): string => '- ['.MarkdownEscape::inline((string) $card['name']).' (PDF)]('.$addressOf((string) $card['pdfPath']).'): '.trans_choice('catalogue.fabric_count', $card['fabricCount'], ['count' => $card['fabricCount']], $locale),
+            array_values(array_filter($cards, static fn (mixed $card): bool => is_array($card) && is_string($card['pdfPath'] ?? null))));
+
+        return $files === [] ? null : $this->section((string) __('catalogue.files_title', [], $locale), [], [implode("\n", $files)]);
     }
 
     /**

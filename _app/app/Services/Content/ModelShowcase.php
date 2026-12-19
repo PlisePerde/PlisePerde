@@ -45,20 +45,10 @@ final readonly class ModelShowcase
      */
     public function for(string $locale): array
     {
-        $squareMetre = $this->squareMetrePrices($locale);
-        $categories = $this->descriptions->attach($this->menu->rootsIn($locale, self::CATEGORY_LIMIT), $locale);
         $families = [];
 
-        foreach ($categories as $category) {
-            $prices = $squareMetre[(int) $category['id']] ?? null;
-            $productIds = $this->productIds((int) $category['id']);
-
-            // Only a made-to-measure family is a model: spare parts and sample sets have no line on the price map.
-            if ($prices === null || $productIds === []) {
-                continue;
-            }
-
-            $families[] = $this->family($category, $productIds, $prices, $locale, count($families) + 1);
+        foreach ($this->models($locale) as $model) {
+            $families[] = $this->family($model['category'], $model['productIds'], $model['prices'], $locale, count($families) + 1);
         }
 
         $updated = $this->atlas->updatedAt();
@@ -71,6 +61,36 @@ final readonly class ModelShowcase
             'updated' => $updated === null ? null : ['date' => $this->clock->displayDate($updated, $locale), 'iso' => $updated->toIso8601String()],
             'currency' => $this->display->currencyCode($this->display->zone()),
         ];
+    }
+
+    /**
+     * The model families that hold any of these products, as category cards (the home page's model row): for a page that leads to the
+     * models without their figures.
+     *
+     * @param  list<int>  $productIds
+     * @return list<array<string, mixed>>
+     */
+    public function categoriesOf(array $productIds, string $locale): array
+    {
+        return array_column(array_filter($this->models($locale), static fn (array $model): bool => array_intersect($model['productIds'], $productIds) !== []), 'category');
+    }
+
+    /**
+     * Product cards that show the whole range: the first product of every family, then the second of every family, until `$limit`.
+     * Spare parts and sample sets are no model, so they never take a place.
+     *
+     * @return list<array<string, mixed>>
+     */
+    public function samples(string $locale, int $limit): array
+    {
+        $byFamily = array_column($this->models($locale), 'productIds');
+        $ids = [];
+
+        for ($row = 0, $rows = max([0, ...array_map(count(...), $byFamily)]); $row < $rows && count($ids) < $limit; $row++) {
+            array_push($ids, ...array_filter(array_column($byFamily, $row)));
+        }
+
+        return array_map(fn ($item): array => $this->cards->card($item, false), $this->products->for(array_slice($ids, 0, $limit), $locale));
     }
 
     /**
@@ -111,6 +131,29 @@ final readonly class ModelShowcase
                 ],
             ], $offers),
         ];
+    }
+
+    /**
+     * The root categories that are models, in menu order, with their products and square metre prices. Only a made-to-measure family is a
+     * model: spare parts and sample sets have no line on the price map.
+     *
+     * @return list<array{category: array<string, mixed>, productIds: non-empty-list<int>, prices: non-empty-list<int>}>
+     */
+    private function models(string $locale): array
+    {
+        $squareMetre = $this->squareMetrePrices($locale);
+        $models = [];
+
+        foreach ($this->descriptions->attach($this->menu->rootsIn($locale, self::CATEGORY_LIMIT), $locale) as $category) {
+            $prices = $squareMetre[(int) $category['id']] ?? null;
+            $productIds = $this->productIds((int) $category['id']);
+
+            if ($prices !== null && $productIds !== []) {
+                $models[] = ['category' => $category, 'productIds' => $productIds, 'prices' => $prices];
+            }
+        }
+
+        return $models;
     }
 
     /**

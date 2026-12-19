@@ -317,7 +317,7 @@
       ],
       "level": "province",
       "place_name": "Adana",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "01",
       "district_code": null,
       "delivery": [
@@ -437,7 +437,7 @@
       ],
       "level": "province",
       "place_name": "Adıyaman",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "02",
       "district_code": null,
       "delivery": [
@@ -557,7 +557,7 @@
       ],
       "level": "province",
       "place_name": "Afyonkarahisar",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "03",
       "district_code": null,
       "delivery": [
@@ -676,7 +676,7 @@
       ],
       "level": "province",
       "place_name": "Ağrı",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "04",
       "district_code": null,
       "delivery": [
@@ -791,7 +791,7 @@
       ],
       "level": "province",
       "place_name": "Aksaray",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "68",
       "district_code": null,
       "delivery": [
@@ -910,7 +910,7 @@
       ],
       "level": "province",
       "place_name": "Amasya",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "05",
       "district_code": null,
       "delivery": [
@@ -1028,7 +1028,7 @@
       ],
       "level": "province",
       "place_name": "Ankara",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "06",
       "district_code": null,
       "delivery": [
@@ -1148,7 +1148,7 @@
       ],
       "level": "province",
       "place_name": "Antalya",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "07",
       "district_code": null,
       "delivery": [
@@ -1265,7 +1265,7 @@
       ],
       "level": "province",
       "place_name": "Ardahan",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "75",
       "district_code": null,
       "delivery": [
@@ -1383,7 +1383,7 @@
       ],
       "level": "province",
       "place_name": "Artvin",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "08",
       "district_code": null,
       "delivery": [
@@ -1501,7 +1501,7 @@
       ],
       "level": "province",
       "place_name": "Aydın",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "09",
       "district_code": null,
       "delivery": [
@@ -1621,7 +1621,7 @@
       ],
       "level": "province",
       "place_name": "Balıkesir",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "10",
       "district_code": null,
       "delivery": [
@@ -1740,7 +1740,7 @@
       ],
       "level": "province",
       "place_name": "Bartın",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "74",
       "district_code": null,
       "delivery": [
@@ -1859,7 +1859,7 @@
       ],
       "level": "province",
       "place_name": "Batman",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "72",
       "district_code": null,
       "delivery": [
@@ -1979,7 +1979,7 @@
       ],
       "level": "province",
       "place_name": "Bayburt",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "69",
       "district_code": null,
       "delivery": [
@@ -2098,7 +2098,7 @@
       ],
       "level": "province",
       "place_name": "Bilecik",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "11",
       "district_code": null,
       "delivery": [
@@ -2217,7 +2217,7 @@
       ],
       "level": "province",
       "place_name": "Bingöl",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "12",
       "district_code": null,
       "delivery": [
@@ -2336,7 +2336,7 @@
       ],
       "level": "province",
       "place_name": "Bitlis",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "13",
       "district_code": null,
       "delivery": [
@@ -2456,7 +2456,7 @@
       ],
       "level": "province",
       "place_name": "Bolu",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "14",
       "district_code": null,
       "delivery": [
@@ -2574,7 +2574,7 @@
       ],
       "level": "province",
       "place_name": "Burdur",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "15",
       "district_code": null,
       "delivery": [
@@ -2693,7 +2693,7 @@
       ],
       "level": "province",
       "place_name": "Bursa",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "16",
       "district_code": null,
       "delivery": [
@@ -2810,7 +2810,7 @@
       ],
       "level": "province",
       "place_name": "Çanakkale",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "17",
       "district_code": null,
       "delivery": [
@@ -2926,7 +2926,7 @@
       ],
       "level": "province",
       "place_name": "Çankırı",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "18",
       "district_code": null,
       "delivery": [
@@ -3045,7 +3045,7 @@
       ],
       "level": "province",
       "place_name": "Çorum",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "19",
       "district_code": null,
       "delivery": [
@@ -3163,7 +3163,7 @@
       ],
       "level": "province",
       "place_name": "Denizli",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "20",
       "district_code": null,
       "delivery": [
@@ -3283,7 +3283,7 @@
       ],
       "level": "province",
       "place_name": "Diyarbakır",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "21",
       "district_code": null,
       "delivery": [
@@ -3406,7 +3406,7 @@
       ],
       "level": "province",
       "place_name": "Düzce",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "81",
       "district_code": null,
       "delivery": [
@@ -3521,7 +3521,7 @@
       ],
       "level": "province",
       "place_name": "Edirne",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "22",
       "district_code": null,
       "delivery": [
@@ -3636,7 +3636,7 @@
       ],
       "level": "province",
       "place_name": "Elazığ",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "23",
       "district_code": null,
       "delivery": [
@@ -3755,7 +3755,7 @@
       ],
       "level": "province",
       "place_name": "Erzincan",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "24",
       "district_code": null,
       "delivery": [
@@ -3865,7 +3865,7 @@
       ],
       "level": "province",
       "place_name": "Erzurum",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "25",
       "district_code": null,
       "delivery": [
@@ -3980,7 +3980,7 @@
       ],
       "level": "province",
       "place_name": "Eskişehir",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "26",
       "district_code": null,
       "delivery": [
@@ -4095,7 +4095,7 @@
       ],
       "level": "province",
       "place_name": "Gaziantep",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "27",
       "district_code": null,
       "delivery": [
@@ -4210,7 +4210,7 @@
       ],
       "level": "province",
       "place_name": "Giresun",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "28",
       "district_code": null,
       "delivery": [
@@ -4325,7 +4325,7 @@
       ],
       "level": "province",
       "place_name": "Gümüşhane",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "29",
       "district_code": null,
       "delivery": [
@@ -4435,7 +4435,7 @@
       ],
       "level": "province",
       "place_name": "Hakkari",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "30",
       "district_code": null,
       "delivery": [
@@ -4550,7 +4550,7 @@
       ],
       "level": "province",
       "place_name": "Hatay",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "31",
       "district_code": null,
       "delivery": [
@@ -4665,7 +4665,7 @@
       ],
       "level": "province",
       "place_name": "Iğdır",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "76",
       "district_code": null,
       "delivery": [
@@ -4779,7 +4779,7 @@
       ],
       "level": "province",
       "place_name": "Isparta",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "32",
       "district_code": null,
       "delivery": [
@@ -4889,7 +4889,7 @@
       ],
       "level": "province",
       "place_name": "İstanbul",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "34",
       "district_code": null,
       "delivery": [
@@ -9596,7 +9596,7 @@
       ],
       "level": "province",
       "place_name": "İzmir",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "35",
       "district_code": null,
       "delivery": [
@@ -9707,7 +9707,7 @@
       ],
       "level": "province",
       "place_name": "Kahramanmaraş",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "46",
       "district_code": null,
       "delivery": [
@@ -9813,7 +9813,7 @@
       ],
       "level": "province",
       "place_name": "Karabük",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "78",
       "district_code": null,
       "delivery": [
@@ -9919,7 +9919,7 @@
       ],
       "level": "province",
       "place_name": "Karaman",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "70",
       "district_code": null,
       "delivery": [
@@ -10024,7 +10024,7 @@
       ],
       "level": "province",
       "place_name": "Kars",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "36",
       "district_code": null,
       "delivery": [
@@ -10130,7 +10130,7 @@
       ],
       "level": "province",
       "place_name": "Kastamonu",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "37",
       "district_code": null,
       "delivery": [
@@ -10236,7 +10236,7 @@
       ],
       "level": "province",
       "place_name": "Kayseri",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "38",
       "district_code": null,
       "delivery": [
@@ -10340,7 +10340,7 @@
       ],
       "level": "province",
       "place_name": "Kırıkkale",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "71",
       "district_code": null,
       "delivery": [
@@ -10445,7 +10445,7 @@
       ],
       "level": "province",
       "place_name": "Kırklareli",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "39",
       "district_code": null,
       "delivery": [
@@ -10550,7 +10550,7 @@
       ],
       "level": "province",
       "place_name": "Kırşehir",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "40",
       "district_code": null,
       "delivery": [
@@ -10656,7 +10656,7 @@
       ],
       "level": "province",
       "place_name": "Kilis",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "79",
       "district_code": null,
       "delivery": [
@@ -10761,7 +10761,7 @@
       ],
       "level": "province",
       "place_name": "Kocaeli",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "41",
       "district_code": null,
       "delivery": [
@@ -12153,7 +12153,7 @@
       ],
       "level": "province",
       "place_name": "Konya",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "42",
       "district_code": null,
       "delivery": [
@@ -12272,7 +12272,7 @@
       ],
       "level": "province",
       "place_name": "Kütahya",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "43",
       "district_code": null,
       "delivery": [
@@ -12391,7 +12391,7 @@
       ],
       "level": "province",
       "place_name": "Malatya",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "44",
       "district_code": null,
       "delivery": [
@@ -12505,7 +12505,7 @@
       ],
       "level": "province",
       "place_name": "Manisa",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "45",
       "district_code": null,
       "delivery": [
@@ -12619,7 +12619,7 @@
       ],
       "level": "province",
       "place_name": "Mardin",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "47",
       "district_code": null,
       "delivery": [
@@ -12733,7 +12733,7 @@
       ],
       "level": "province",
       "place_name": "Mersin",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "33",
       "district_code": null,
       "delivery": [
@@ -12847,7 +12847,7 @@
       ],
       "level": "province",
       "place_name": "Muğla",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "48",
       "district_code": null,
       "delivery": [
@@ -12961,7 +12961,7 @@
       ],
       "level": "province",
       "place_name": "Muş",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "49",
       "district_code": null,
       "delivery": [
@@ -13075,7 +13075,7 @@
       ],
       "level": "province",
       "place_name": "Nevşehir",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "50",
       "district_code": null,
       "delivery": [
@@ -13185,7 +13185,7 @@
       ],
       "level": "province",
       "place_name": "Niğde",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "51",
       "district_code": null,
       "delivery": [
@@ -13299,7 +13299,7 @@
       ],
       "level": "province",
       "place_name": "Ordu",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "52",
       "district_code": null,
       "delivery": [
@@ -13413,7 +13413,7 @@
       ],
       "level": "province",
       "place_name": "Osmaniye",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "80",
       "district_code": null,
       "delivery": [
@@ -13531,7 +13531,7 @@
       ],
       "level": "province",
       "place_name": "Rize",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "53",
       "district_code": null,
       "delivery": [
@@ -13645,7 +13645,7 @@
       ],
       "level": "province",
       "place_name": "Sakarya",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "54",
       "district_code": null,
       "delivery": [
@@ -15583,7 +15583,7 @@
       ],
       "level": "province",
       "place_name": "Samsun",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "55",
       "district_code": null,
       "delivery": [
@@ -15693,7 +15693,7 @@
       ],
       "level": "province",
       "place_name": "Siirt",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "56",
       "district_code": null,
       "delivery": [
@@ -15807,7 +15807,7 @@
       ],
       "level": "province",
       "place_name": "Sinop",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "57",
       "district_code": null,
       "delivery": [
@@ -15917,7 +15917,7 @@
       ],
       "level": "province",
       "place_name": "Sivas",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "58",
       "district_code": null,
       "delivery": [
@@ -16027,7 +16027,7 @@
       ],
       "level": "province",
       "place_name": "Şanlıurfa",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "63",
       "district_code": null,
       "delivery": [
@@ -16137,7 +16137,7 @@
       ],
       "level": "province",
       "place_name": "Şırnak",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "73",
       "district_code": null,
       "delivery": [
@@ -16247,7 +16247,7 @@
       ],
       "level": "province",
       "place_name": "Tekirdağ",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "59",
       "district_code": null,
       "delivery": [
@@ -16357,7 +16357,7 @@
       ],
       "level": "province",
       "place_name": "Tokat",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "60",
       "district_code": null,
       "delivery": [
@@ -16467,7 +16467,7 @@
       ],
       "level": "province",
       "place_name": "Trabzon",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "61",
       "district_code": null,
       "delivery": [
@@ -16581,7 +16581,7 @@
       ],
       "level": "province",
       "place_name": "Tunceli",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "62",
       "district_code": null,
       "delivery": [
@@ -16699,7 +16699,7 @@
       ],
       "level": "province",
       "place_name": "Uşak",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "64",
       "district_code": null,
       "delivery": [
@@ -16813,7 +16813,7 @@
       ],
       "level": "province",
       "place_name": "Van",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "65",
       "district_code": null,
       "delivery": [
@@ -16926,7 +16926,7 @@
       ],
       "level": "province",
       "place_name": "Yalova",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "77",
       "district_code": null,
       "delivery": [
@@ -17590,7 +17590,7 @@
       ],
       "level": "province",
       "place_name": "Yozgat",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "66",
       "district_code": null,
       "delivery": [
@@ -17712,7 +17712,7 @@
       ],
       "level": "province",
       "place_name": "Zonguldak",
-      "parent": "turkiye-plise-perde",
+      "parent": null,
       "province_code": "67",
       "district_code": null,
       "delivery": [

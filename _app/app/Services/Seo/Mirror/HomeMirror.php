@@ -321,7 +321,7 @@ final readonly class HomeMirror
         $all = $rail['all'] ?? null;
 
         return [
-            'title' => (string) ($rail['title'] ?? __('store.home.categories_title', ['brand' => $this->general->brand_name], $locale)),
+            'title' => (string) ($rail['title'] ?? __('store.home.categories_title', [], $locale)),
             'intro' => (string) ($rail['intro'] ?? __('store.home.models_intro', [], $locale)),
             'all' => is_array($all) ? ['label' => (string) $all['label'], 'url' => rtrim($this->absolute((string) $all['url']), '/').'.md'] : null,
         ];
@@ -362,7 +362,7 @@ final readonly class HomeMirror
      * The price section as the page shows it: heading, sentence and, tab by tab, the category with its products and their
      * starting prices; null while the page shows no such section (the mirror then lists the newest products).
      *
-     * @return array{title: string, intro: string, groups: list<array{name: string, url: string, guide: array{title: string, url: string}|null, products: list<array{name: string, url: string, price: string|null}>}>}|null
+     * @return array{title: string, intro: string, groups: list<array{name: string, url: string, products: list<array{name: string, url: string, price: string|null}>}>}|null
      */
     private function prices(string $locale): ?array
     {
@@ -376,7 +376,6 @@ final readonly class HomeMirror
         $groups = array_values(array_map(fn (array $tab): array => [
             'name' => (string) $tab['name'],
             'url' => $mirror((string) $tab['url']),
-            'guide' => $block['guide_title'] === null || $tab['guide_url'] === null ? null : ['title' => (string) $block['guide_title'], 'url' => $mirror(explode('#', (string) $tab['guide_url'])[0])],
             'products' => array_values(array_map(fn (array $card): array => [
                 'name' => (string) $card['name'],
                 'url' => $mirror((string) $card['url']),

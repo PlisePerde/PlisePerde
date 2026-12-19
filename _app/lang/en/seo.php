@@ -13,6 +13,7 @@ return [
     'faq' => 'Frequently asked questions',
     'default_size' => 'The starting price is for :size.',
     'author' => [
+        'title' => ':name | Guide Authors',
         'intro' => 'Posts written by :name.',
         'posts' => 'Posts',
     ],

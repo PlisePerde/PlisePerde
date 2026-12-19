@@ -21,6 +21,7 @@ return [
     ],
     'areas' => [
         'blog' => 'Blog',
+        'catalogue' => 'Stofcatalogi',
         'checkout_flow' => 'Bestelproces',
         'contact_form' => 'Contactformulier',
         'contact_page' => 'Contactpagina',

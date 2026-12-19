@@ -23,6 +23,15 @@ final readonly class AuthorPages
 {
     public function __construct(private StorePages $pages, private GeneralSettings $general, private SeoSettings $seo, private Locales $locales) {}
 
+    /**
+     * The public name of an author. The account that carries the store's own name is the team behind the guides, not the store, so its
+     * byline and page say so (spec 111): the store's name alone belongs to the home page.
+     */
+    public function nameOf(User $author, string $locale): string
+    {
+        return $author->name === $this->general->brand_name ? (string) __('blog.team_byline', ['brand' => $author->name], $locale) : $author->name;
+    }
+
     public function url(User $author, string $locale): string
     {
         return rtrim($this->general->site_url, '/').$this->path($author, $locale);

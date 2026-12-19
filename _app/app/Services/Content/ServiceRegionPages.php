@@ -9,12 +9,13 @@ use App\Models\Page;
 use App\Models\PageTranslation;
 use App\Models\ServiceRegion;
 use App\Models\Slug;
+use App\Services\Regions\ProvinceNeighbours;
 use App\Services\Routing\ContentUrl;
 use Illuminate\Support\Collection;
 
 /**
- * The service regions as a tree of pages (spec 080): the hub leads to the country page, the country to its provinces, a
- * province to its districts and areas. Everything here reads the stored pages, so a title changed on a region page changes
+ * The service regions as a tree of pages (spec 080, spec 111): the hub leads to the country page and to every province, a province to
+ * its districts and areas and to the provinces it borders. Everything here reads the stored pages, so a title changed on a region page changes
  * its link everywhere, its breadcrumb and its structured data at once; pages that are not published and ready are never linked.
  *
  * @phpstan-type Link array{name: string, title: string, summary: string|null, url: string, path: string}
@@ -25,7 +26,7 @@ final class ServiceRegionPages
     /** @var array<string, Collection<int, ServiceRegion>> the published regions of one language, read once per request */
     private array $loaded = [];
 
-    public function __construct(private ContentUrl $urls, private ServiceRegionCoverage $coverage) {}
+    public function __construct(private ContentUrl $urls, private ServiceRegionCoverage $coverage, private ProvinceNeighbours $neighbours) {}
 
     /**
      * The region row of a region page, with the reference rows coverage needs; null for any other page.
@@ -44,7 +45,7 @@ final class ServiceRegionPages
     public function hub(string $locale): array
     {
         $regions = $this->published($locale);
-        $roots = $regions->filter(static fn (ServiceRegion $region): bool => $region->parent_page_id === null);
+        $roots = $regions->filter(static fn (ServiceRegion $region): bool => $region->level === ServiceRegion::LEVEL_COUNTRY);
         $visited = $regions->filter(fn (ServiceRegion $region): bool => $region->level === ServiceRegion::LEVEL_PROVINCE && $this->coverage->visits($region));
 
         $provinces = $regions->filter(static fn (ServiceRegion $region): bool => $region->level === ServiceRegion::LEVEL_PROVINCE);
@@ -58,9 +59,10 @@ final class ServiceRegionPages
     }
 
     /**
-     * The places a region page leads to: its children, or for a district the other districts of the same parent.
+     * The places a region page leads to: its children, for a district the other districts of the same parent, for a province the
+     * provinces it shares a land border with.
      *
-     * @return array{children: list<Link>, siblings: list<Link>, parent: Link|null}
+     * @return array{children: list<Link>, neighbours: list<Link>, siblings: list<Link>, parent: Link|null}
      */
     public function around(ServiceRegion $region, string $locale): array
     {
@@ -69,17 +71,20 @@ final class ServiceRegionPages
         $siblings = $region->level === ServiceRegion::LEVEL_DISTRICT
             ? $regions->filter(static fn (ServiceRegion $other): bool => $other->parent_page_id === $region->parent_page_id && $other->page_id !== $region->page_id)
             : collect();
+        $borders = $region->level === ServiceRegion::LEVEL_PROVINCE && $region->province_id !== null ? $this->neighbours->of($region->province_id) : [];
+        $neighbours = $borders === [] ? collect() : $regions->filter(static fn (ServiceRegion $other): bool => $other->level === ServiceRegion::LEVEL_PROVINCE && in_array($other->province_id, $borders, true));
         $parent = $regions->first(static fn (ServiceRegion $other): bool => $other->page_id === $region->parent_page_id);
 
         return [
             'children' => $this->links($children, $locale),
+            'neighbours' => $this->links($neighbours, $locale),
             'siblings' => $this->links($siblings, $locale),
             'parent' => $parent instanceof ServiceRegion ? ($this->links(new Collection([$parent]), $locale)[0] ?? null) : null,
         ];
     }
 
     /**
-     * The breadcrumb steps between the hub and a region, from the country down to the region's parent.
+     * The breadcrumb steps between the hub and a region, from the outermost place down to the region's parent.
      *
      * @return list<Crumb>
      */

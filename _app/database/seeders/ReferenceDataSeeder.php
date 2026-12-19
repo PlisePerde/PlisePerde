@@ -7,6 +7,7 @@ namespace Database\Seeders;
 use Database\Seeders\Reference\BlogPagesSeeder;
 use Database\Seeders\Reference\BrandPagesSeeder;
 use Database\Seeders\Reference\CatalogPagesSeeder;
+use Database\Seeders\Reference\CatalogSeriesSeeder;
 use Database\Seeders\Reference\ComparisonPagesSeeder;
 use Database\Seeders\Reference\ContentPagesSeeder;
 use Database\Seeders\Reference\CorporatePagesSeeder;
@@ -63,6 +64,7 @@ final class ReferenceDataSeeder extends Seeder
             BlogPagesSeeder::class,
             StorePageTextsSeeder::class,
             CatalogPagesSeeder::class,
+            CatalogSeriesSeeder::class,
             CorporatePagesSeeder::class,
             InfoPagesSeeder::class,
             SearchSynonymSeeder::class,

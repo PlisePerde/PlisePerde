@@ -34,6 +34,10 @@
         @include('store.partials.video-hall', ['videos' => $info['videos']])
     @endif
 
+    @if (($catalog['book'] ?? null) !== null)
+        @include('store.partials.catalogue-book', ['book' => $catalog['book']])
+    @endif
+
     @if ($cover ?? null)
         <figure class="container-page section-space-bottom" data-comparison-cover>
             <x-store.responsive-image :image="$cover['image']" :alt="$cover['alt']" sizes="(min-width: 1024px) 960px, 100vw" loading="eager" class="h-auto w-full border border-border object-cover" />
@@ -218,10 +222,10 @@
 
     @if ($region !== null)
         @if ($region['products'] !== [])
-            {{-- The first products of the range, and beside the heading the way to the models page, which lists every product (ADR-0824). --}}
+            {{-- Examples of every model, and beside the heading the way to the home page's products, the whole range (ADR-0824, spec 111). --}}
             <section class="container-page section-space-bottom" aria-labelledby="region-products-heading" data-region-products>
                 <div class="flex min-w-0 flex-col">
-                    <x-store.section-heading :title="__('store.service_regions.products', ['place' => $region['place']])" :link="$region['allProductsPath']" :link-label="__('shopping.section.view_all')" id="region-products-heading" />
+                    <x-store.section-heading :title="__('store.service_regions.products', ['place' => $region['place']])" :link="$region['allProductsPath']" :link-label="__('store.service_regions.all_products')" id="region-products-heading" />
                     {{-- Twelve cards fill whole rows of two, three and four; five columns on a wide screen would leave two cards alone in the last row. --}}
                     <x-store.grid class="lg:grid-cols-4">
                         @foreach ($region['products'] as $card)
@@ -231,9 +235,9 @@
                 </div>
             </section>
         @endif
-        @foreach ([['children', 'region-children'], ['siblings', 'region-siblings']] as [$key, $id])
+        @foreach ([['children', 'region-children'], ['neighbours', 'region-neighbours'], ['siblings', 'region-siblings']] as [$key, $id])
             @if ($region[$key] !== [])
-                @php $heading = $key === 'children' ? __('store.service_regions.children.'.$region['level']) : __('store.service_regions.siblings'); @endphp
+                @php $heading = $key === 'children' ? __('store.service_regions.children.'.$region['level']) : __('store.service_regions.'.$key); @endphp
                 <section class="container-page section-space-bottom" aria-labelledby="{{ $id }}-heading" data-region-{{ $key }}>
                     <div class="flex min-w-0 flex-col gap-group">
                         <x-store.title-block :title="$heading" :level="2" id="{{ $id }}-heading" />
@@ -353,21 +357,6 @@
     @endif
 
     @if ($catalog !== null)
-        @if ($catalog['cards'] !== [])
-            <section class="container-page section-space-bottom" aria-labelledby="catalog-products-heading" data-catalog-products>
-                <div class="flex min-w-0 flex-col gap-group">
-                    <x-store.title-block :title="__('store.catalogs.products')" :level="2" id="catalog-products-heading" />
-                    <x-store.grid>
-                        @foreach ($catalog['cards'] as $card)
-                            <li><x-store.product-card :card="$card" /></li>
-                        @endforeach
-                    </x-store.grid>
-                    @if ($catalog['category'] !== null)
-                        <p><x-store.link :href="$catalog['category']['url']">{{ $catalog['category']['label'] }}</x-store.link></p>
-                    @endif
-                </div>
-            </section>
-        @endif
         @if ($catalog['others'] !== [])
             <section class="container-page section-space-bottom" aria-labelledby="catalog-others-heading" data-catalog-others>
                 <div class="flex min-w-0 flex-col gap-group">

@@ -58,8 +58,6 @@ return [
             'categories_link_label' => 'Texte du lien (facultatif)',
             'categories_link_label_help' => 'Si le champ reste vide, « Voir tous les modèles » s’affiche.',
             'hidden_tabs' => 'Catégories absentes des onglets',
-            'tabs_guide_page' => 'Page « Guide des modèles » (facultatif)',
-            'tabs_guide_page_help' => 'L’extrémité gauche de la ligne sous chaque onglet renvoie à la section de cette catégorie sur la page ; le texte du lien est le titre de la page. Si le champ reste vide, seul « Tout afficher » apparaît à droite.',
             'open_categories' => 'Aller aux catégories',
             'starting_notice' => 'Ces langues affichent la mise en page prête de la boutique : :languages. Modifiez une section puis publiez.',
             'sources' => [

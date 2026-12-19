@@ -1,0 +1,38 @@
+{
+  "plise-perde-katalog": [
+    {"category": "duz-plise-perde", "edge": "pleat", "lines": {
+      "tr": "Desensiz, tek renk kumaş. Doğramaya en kolay uyan seri.",
+      "en": "Plain fabric in a single color, the easiest series to match to a window frame.",
+      "de": "Einfarbiger Stoff ohne Muster, der sich am leichtesten auf den Fensterrahmen abstimmen lässt.",
+      "fr": "Tissu uni d’une seule couleur, le plus simple à assortir au cadre de la fenêtre.",
+      "nl": "Effen stof in één kleur, het makkelijkst af te stemmen op het kozijn."}},
+    {"category": "tul-plise-perde", "edge": "pleat", "lines": {
+      "tr": "İnce dokulu kumaş. Gün ışığını kesmez, yumuşatır.",
+      "en": "Finely woven fabric that softens daylight instead of blocking it.",
+      "de": "Fein gewebter Stoff, der das Tageslicht weicher macht, statt es auszusperren.",
+      "fr": "Tissu finement tissé qui adoucit la lumière du jour sans la bloquer.",
+      "nl": "Fijn geweven stof die het daglicht verzacht in plaats van tegenhoudt."}},
+    {"category": "blackout-plise-perde", "edge": "pleat", "lines": {
+      "tr": "Işığı tutan kaplamalı ya da çok katmanlı kumaş.",
+      "en": "Coated or multi-layer fabric that holds the light back.",
+      "de": "Beschichteter oder mehrlagiger Stoff, der das Licht zurückhält.",
+      "fr": "Tissu enduit ou multicouche qui retient la lumière.",
+      "nl": "Gecoate of meerlaagse stof die het licht tegenhoudt."}}
+  ],
+  "honeycomb-perde-katalog": [
+    {"category": "honeycomb-plise-perde", "edge": "cell", "lines": {
+      "tr": "Petek hücreli kumaş. Hücrelerdeki hava, camın önünde ek bir katman oluşturur.",
+      "en": "Cellular fabric. The air inside the cells adds a layer in front of the glass.",
+      "de": "Stoff mit Wabenkammern. Die Luft darin bildet eine zusätzliche Schicht vor dem Glas.",
+      "fr": "Tissu alvéolaire. L’air contenu dans les alvéoles ajoute une couche devant la vitre.",
+      "nl": "Stof met honingraatcellen. De lucht in de cellen vormt een extra laag voor het glas."}}
+  ],
+  "duet-perde-katalog": [
+    {"category": "duet-plise-perde", "edge": "cell", "lines": {
+      "tr": "Petek hücreli, tül inceliğinde kumaş. Gün ışığını süzer.",
+      "en": "Cellular fabric as fine as a sheer. It filters daylight.",
+      "de": "Wabenstoff, so fein wie Voile. Er filtert das Tageslicht.",
+      "fr": "Tissu alvéolaire aussi fin qu’un voilage. Il filtre la lumière du jour.",
+      "nl": "Cellenstof zo fijn als vitrage. De stof filtert het daglicht."}}
+  ]
+}

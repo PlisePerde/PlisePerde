@@ -3,6 +3,7 @@
     // inside each tone, then the colour by model map and the profile colours. Every colour, model and product comes from the records
     // (ColourChart); a strip leads to its row on the map, a filled square on the map to the product.
     $sampleUrl = app(\App\Services\Store\SamplePage::class)->url();
+    $catalogues = app(\App\Services\Content\CatalogPages::class)->cards(app()->getLocale());
     $shades = array_merge([], ...array_column($chart['tones'], 'shades'));
 @endphp
 
@@ -95,6 +96,9 @@
                 </div>
                 <x-store.button :href="$sampleUrl" data-colour-sample-cta>{{ __('store.colours_page.sample_action') }}</x-store.button>
             </div>
+        @endif
+        @if ($catalogues !== [])
+            <p class="type-caption text-text-muted" data-colour-catalogues>{{ __('catalogue.from_colours') }}@foreach ($catalogues as $catalogue)<x-store.link :href="$catalogue['path']">{{ $catalogue['name'] }}</x-store.link>{{ $loop->last ? '' : ' · ' }}@endforeach</p>
         @endif
     </div>
 </section>

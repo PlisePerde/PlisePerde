@@ -12,7 +12,7 @@ return [
     // Seconds the last good snapshot of a category is kept for the visitors who arrive while a new one is being built (ARC-01-0092).
     'stale_seconds' => 3600,
 
-    // How many products a catalogue page lists before it links to the whole category (spec 085).
+    // How many products the prices page lists (InfoPages::catalogueCards).
     'catalog_page_products' => 12,
 
     // How many products a service region page lists before it links to the models page, which lists every product (ADR-0824).

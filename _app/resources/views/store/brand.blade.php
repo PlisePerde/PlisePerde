@@ -12,17 +12,9 @@
         </div>
     </article>
 
-    @if ($cards !== [])
-        <section class="container-page section-space-bottom" aria-labelledby="brand-products-heading" data-brand-products>
-            <div class="flex min-w-0 flex-col gap-group">
-                <x-store.title-block :title="$productsHeading" :level="2" id="brand-products-heading" />
-                <x-store.grid>
-                    @foreach ($cards as $card)
-                        <li><x-store.product-card :card="$card" /></li>
-                    @endforeach
-                </x-store.grid>
-            </div>
-        </section>
+    @if ($models !== [])
+        {{-- The models sold under the brand, drawn as the home page's model row; the products stay on the model pages (spec 111). --}}
+        <x-store.model-rail id="brand-models-heading" class="container-page section-space-bottom" :title="$modelsHeading" :items="$models" data-brand-models />
     @endif
 
     @if ($others !== [])

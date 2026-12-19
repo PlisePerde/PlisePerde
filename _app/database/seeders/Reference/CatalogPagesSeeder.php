@@ -16,9 +16,9 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Publishes the catalogues hub and its three catalogue pages (pleated, honeycomb, duette) in every active language (spec 085). The topics
- * were taken from the live site and rewritten around the headings; they live in `database/seeders/data/catalogs/` and carry no brand,
- * price, warranty, number or contact data. Each catalogue page is tied to the product category it presents, found by its default-language address. The addresses are the ones the live site already had in every
+ * Publishes the catalogues hub and its three catalogue pages (pleated, honeycomb, duette) in every active language (spec 085, spec 112). The texts
+ * live in `database/seeders/data/catalogs/` and carry no brand, price, warranty, number or contact data; the fabrics come from the
+ * series (CatalogSeriesSeeder). The addresses are the ones the live site already had in every
  * language. An address or a language that already exists is left alone, so an editor's changes are never overwritten and the
  * seeder can be repeated. The hub comes first.
  */
@@ -31,7 +31,7 @@ final class CatalogPagesSeeder extends Seeder
         $active = app(Locales::class)->codes();
 
         foreach (self::FILES as $order => $file) {
-            /** @var array{kind: string, category?: string, catalog?: string, locales: array<string, array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>}>} $definition */
+            /** @var array{kind: string, locales: array<string, array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>, faq: list<array{question: string, answer: string}>}>} $definition */
             $definition = json_decode((string) file_get_contents(database_path('seeders/data/catalogs/'.$file.'.json')), true, flags: JSON_THROW_ON_ERROR);
             $rows = array_intersect_key($definition['locales'], array_flip($active));
 
@@ -43,17 +43,10 @@ final class CatalogPagesSeeder extends Seeder
                 }
 
                 if ($page->kind === Page::KIND_CATALOG && ! CatalogPage::query()->where('page_id', $page->id)->exists()) {
-                    CatalogPage::query()->create(['page_id' => $page->id, 'category_id' => $this->categoryId((string) ($definition['category'] ?? '')), 'sort_order' => $order]);
+                    CatalogPage::query()->create(['page_id' => $page->id, 'sort_order' => $order]);
                 }
             });
         }
-    }
-
-    private function categoryId(string $slug): ?int
-    {
-        $id = $slug === '' ? null : Slug::query()->where('locale', app(Locales::class)->default()->code)->where('slug', $slug)->value('category_id');
-
-        return $id === null ? null : (int) $id;
     }
 
     /**
@@ -77,7 +70,7 @@ final class CatalogPagesSeeder extends Seeder
     }
 
     /**
-     * @param  array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>}  $row
+     * @param  array{title: string, slug: string, summary: string, meta_title: string|null, meta_description: string|null, blocks: list<array<string, mixed>>, faq: list<array{question: string, answer: string}>}  $row
      */
     private function translate(Page $page, string $locale, array $row): void
     {
@@ -94,7 +87,7 @@ final class CatalogPagesSeeder extends Seeder
         Slug::query()->create(['locale' => $locale, 'slug' => $row['slug'], 'page_id' => $page->id, 'is_reserved' => false]);
 
         if ($row['meta_title'] !== null || $row['meta_description'] !== null) {
-            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description']]);
+            SeoMetadata::query()->firstOrCreate(['page_id' => $page->id, 'locale' => $locale], ['meta_title' => $row['meta_title'], 'meta_description' => $row['meta_description'], 'faq' => $row['faq']]);
         }
     }
 }

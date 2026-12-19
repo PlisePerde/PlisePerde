@@ -13,9 +13,14 @@ use App\Filament\Support\ContentPreviewActions;
 use App\Filament\Support\DiscardDraftAction;
 use App\Models\Page;
 use App\Models\User;
+use App\Services\Content\CatalogBook;
 use App\Services\Content\CatalogPageEditor;
+use App\Services\Content\CatalogPages;
 use App\Services\Content\ContentStamp;
+use App\Services\Localization\Locales;
+use Filament\Actions\Action;
 use Filament\Resources\Pages\EditRecord;
+use Filament\Support\Icons\Heroicon;
 use Illuminate\Database\Eloquent\Model;
 use Livewire\Attributes\Locked;
 
@@ -42,7 +47,21 @@ final class EditCatalogPage extends EditRecord
 
     protected function getHeaderActions(): array
     {
-        return [...ContentPreviewActions::make(), $this->revisionHistory(), DiscardDraftAction::make()];
+        return [...ContentPreviewActions::make(), $this->openPdf(), $this->revisionHistory(), DiscardDraftAction::make()];
+    }
+
+    /** The printed catalogue of a published page in the shop's default language; it follows the saved fabrics by itself. */
+    private function openPdf(): Action
+    {
+        $address = static function (Page $record): ?string {
+            $locale = app(Locales::class)->default()->code;
+            $catalog = app(CatalogPages::class)->published($locale)->firstWhere('page_id', $record->id);
+
+            return $catalog === null ? null : (app(CatalogBook::class)->for($catalog, $locale)['pdfPath'] ?? null);
+        };
+
+        return Action::make('openPdf')->label(__('admin.catalogs.open_pdf'))->icon(Heroicon::OutlinedDocumentArrowDown)->color('gray')
+            ->url(static fn (Page $record): ?string => $address($record), shouldOpenInNewTab: true)->visible(static fn (Page $record): bool => $address($record) !== null);
     }
 
     protected function afterSave(): void

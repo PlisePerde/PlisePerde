@@ -13,6 +13,7 @@ return [
     'faq' => 'Häufige Fragen',
     'default_size' => 'Der Startpreis gilt für :size.',
     'author' => [
+        'title' => ':name | Ratgeber-Autoren',
         'intro' => 'Beiträge von :name.',
         'posts' => 'Beiträge',
     ],

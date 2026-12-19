@@ -7,6 +7,7 @@ namespace App\Services\Content;
 use App\Models\ColourTranslation;
 use App\Services\Cache\CacheVersions;
 use App\Services\Cache\FailSoftCache;
+use App\Services\Catalog\Colours\ColourLuminance;
 use App\Services\Catalog\Colours\ProductColours;
 use App\Services\Catalog\Listing\ListingCatalog;
 use App\Services\Catalog\OfferedGroupOptions;
@@ -36,9 +37,6 @@ final readonly class ColourChart
         'yellow' => 'vivid', 'orange' => 'vivid', 'red' => 'vivid', 'pink' => 'vivid', 'purple' => 'vivid', 'blue' => 'vivid', 'green' => 'vivid',
         'patterned' => 'patterned',
     ];
-
-    /** Below this relative luminance (WCAG 2.x) a colour counts as dark: its pleats are drawn with light lines. */
-    private const float DARK_LUMINANCE = 0.18;
 
     public function __construct(
         private ModelShowcase $showcase,
@@ -108,13 +106,12 @@ final readonly class ColourChart
         foreach ($records as $id => $colour) {
             $name = (string) $names->get($id, '');
             $row = $cells[$id];
-            $luminance = $this->luminance($colour['hex']);
             $byTone[self::TONES[$colour['family']] ?? 'patterned'][] = [
-                'luminance' => $luminance,
+                'luminance' => ColourLuminance::of($colour['hex']),
                 'anchor' => Str::slug($name) !== '' ? Str::slug($name) : 'colour-'.$id,
                 'name' => $name,
                 'hex' => $colour['hex'],
-                'dark' => $luminance < self::DARK_LUMINANCE,
+                'dark' => ColourLuminance::isDark($colour['hex']),
                 'cells' => array_map(static fn (int $column): ?array => $row[$column] ?? null, array_keys($columns)),
                 'count' => count($row),
             ];
@@ -152,18 +149,6 @@ final readonly class ColourChart
                 '{colour_model_count}' => (string) count($columns),
             ],
         ];
-    }
-
-    /** The relative luminance of a `#RRGGBB` colour (WCAG 2.x). */
-    private function luminance(string $hex): float
-    {
-        $channel = static function (string $pair): float {
-            $value = hexdec($pair) / 255;
-
-            return $value <= 0.04045 ? $value / 12.92 : (($value + 0.055) / 1.055) ** 2.4;
-        };
-
-        return 0.2126 * $channel(substr($hex, 1, 2)) + 0.7152 * $channel(substr($hex, 3, 2)) + 0.0722 * $channel(substr($hex, 5, 2));
     }
 
     private function key(string $locale): string

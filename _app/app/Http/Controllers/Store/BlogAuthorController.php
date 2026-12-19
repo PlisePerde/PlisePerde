@@ -39,7 +39,7 @@ final readonly class BlogAuthorController
             return redirect()->to($this->authors->path($author, $locale), 301);
         }
 
-        $name = $author->name;
+        $name = $this->authors->nameOf($author, $locale);
         $stored = $this->profiles->bio($author->id, $locale);
         $bio = $stored === null ? null : RichText::plain($stored);
         $description = $bio === null || $bio === '' ? (string) __('seo.author.intro', ['name' => $name]) : (string) preg_replace('/\s+/u', ' ', $bio);
@@ -57,7 +57,8 @@ final readonly class BlogAuthorController
             'alternates' => $this->authors->alternates($author),
             'breadcrumbs' => $this->jsonLd->crumbs($trail),
             'jsonLd' => $this->jsonLd->page($name, $description, $url, $locale, $trail),
-            'seo' => $this->seo->resolve(SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX), $locale, 'blog', $name, $description),
+            // The author has a title and a description of their own; only the blog's indexing choice is shared with the blog page (spec 111).
+            'seo' => $this->seo->resolve(null, $locale, 'blog', (string) __('seo.author.title', ['name' => $name]), $description, $this->seo->allowsIndexing(SeoTarget::route(SeoTarget::ROUTE_BLOG_INDEX), $locale) ? 'index, follow' : 'noindex, follow'),
         ]);
     }
 }

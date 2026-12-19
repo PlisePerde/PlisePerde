@@ -73,6 +73,8 @@ Schedule::job(new WarmSeoDocuments)->everyTenMinutes()->withoutOverlapping(confi
 // The SEO report page reads this audit instead of running it while the page opens (SEO-02-0130).
 Schedule::job(new BuildSeoReport)->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
 Schedule::command('automations:review-invites')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'));
+// A printed catalogue follows its fabrics; drawn here, no visitor waits for it (spec 112).
+Schedule::command('catalog:pdf')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'))->runInBackground();
 Schedule::command('merchant:feed')->hourly()->withoutOverlapping(config()->integer('ops.overlap_minutes.standard'))->runInBackground();
 Schedule::command('automations:abandoned-carts')->everyTenMinutes()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));
 Schedule::command('automations:back-in-stock')->everyTenMinutes()->withoutOverlapping(config()->integer('ops.overlap_minutes.short'));

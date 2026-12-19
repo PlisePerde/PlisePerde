@@ -13,6 +13,7 @@ return [
     'faq' => 'Veelgestelde vragen',
     'default_size' => 'De vanafprijs geldt voor :size.',
     'author' => [
+        'title' => ':name | Auteurs van de gidsen',
         'intro' => 'Artikelen geschreven door :name.',
         'posts' => 'Artikelen',
     ],

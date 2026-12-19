@@ -79,12 +79,12 @@ final readonly class HomeModelRail
     }
 
     /**
-     * A page a home block links to, by its public id: its address and title in this language, or null when it is taken down, not
-     * ready or has no address in the language. The price tabs share it, so both blocks drop a dead link the same way.
+     * The page the block links to, by its public id: its address and title in this language, or null when it is taken down, not ready
+     * or has no address in the language.
      *
      * @return array{url: string, title: string|null}|null
      */
-    public function page(mixed $publicId, string $locale): ?array
+    private function page(mixed $publicId, string $locale): ?array
     {
         $page = is_string($publicId) && $publicId !== '' ? Page::query()->where('public_id', $publicId)->where('status', PublicationStatus::Published)->first() : null;
         $slug = $page === null ? null : Slug::query()->where('page_id', $page->id)->where('locale', $locale)->value('slug');

@@ -58,8 +58,6 @@ return [
             'categories_link_label' => 'Link Text (optional)',
             'categories_link_label_help' => 'Left empty, “View All Models” is shown.',
             'hidden_tabs' => 'Categories Left Out of the Tabs',
-            'tabs_guide_page' => 'Model Guide Page (optional)',
-            'tabs_guide_page_help' => 'The left end of the line under each tab links to that category’s section on this page; the link text is the page title. Left empty, only “View All” on the right is shown.',
             'open_categories' => 'Go to Categories',
             'starting_notice' => 'These languages show the ready layout of the shop: :languages. Change any section and press Publish.',
             'sources' => [

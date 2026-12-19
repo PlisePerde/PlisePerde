@@ -47,6 +47,14 @@ final readonly class ProductText
     }
 
     /**
+     * The description of the product's primary category as one line of plain text.
+     */
+    public function ofPrimaryCategory(Product $product, string $locale): ?string
+    {
+        return $this->plain($this->descriptions($product, $locale)[2]);
+    }
+
+    /**
      * The line under the product heading: only when the language has text for it.
      */
     public function tagline(Product $product, string $locale): ?string

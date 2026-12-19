@@ -85,10 +85,6 @@
 @foreach ($prices['groups'] as $group)
 ### [{!! $group['name'] !!}]({!! $group['url'] !!})
 
-@if ($group['guide'] !== null)
-[{!! $group['guide']['title'] !!}]({!! $group['guide']['url'] !!})
-
-@endif
 @forelse ($group['products'] as $product)
 - [{!! $product['name'] !!}]({!! $product['url'] !!})@if ($product['price'] !== null) — {!! $product['price'] !!}@endif
 

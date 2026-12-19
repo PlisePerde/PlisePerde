@@ -20,6 +20,7 @@ use App\Models\Slug;
 use App\Models\UsageArea;
 use App\Services\Content\AuthorPages;
 use App\Services\Content\BrandPages;
+use App\Services\Content\CatalogBook;
 use App\Services\Content\CatalogPages;
 use App\Services\Content\ComparisonPages;
 use App\Services\Content\ContentBlockData;
@@ -27,6 +28,7 @@ use App\Services\Content\CorporatePages;
 use App\Services\Content\FaqItems;
 use App\Services\Content\GalleryGroups;
 use App\Services\Content\HeadingAnchors;
+use App\Services\Content\HomeBlocks;
 use App\Services\Content\InfoPages;
 use App\Services\Content\LiveFacts;
 use App\Services\Content\ModelShowcase;
@@ -46,7 +48,6 @@ use App\Services\Localization\Locales;
 use App\Services\Pricing\PriceListPage;
 use App\Services\Regions\DealerNetwork;
 use App\Services\Routing\ContentUrl;
-use App\Services\Search\SearchProductCards;
 use App\Services\Seo\ContentAlternates;
 use App\Services\Seo\JsonLdBuilder;
 use App\Services\Seo\MarkdownMirror;
@@ -54,7 +55,6 @@ use App\Services\Seo\SeoMetaResolver;
 use App\Services\Store\AboutSheet;
 use App\Services\Store\BreadcrumbMenus;
 use App\Services\Store\ContentVersions;
-use App\Services\Store\ListingCards;
 use App\Services\Store\SampleCatalog;
 use App\Services\Store\SampleSets;
 use App\Services\Video\VideoHosts;
@@ -67,7 +67,7 @@ use Illuminate\Http\Request;
  */
 final readonly class PageController implements ContentTypePage
 {
-    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private SampleCatalog $sampleCatalog, private SampleSets $sampleSets, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private SearchProductCards $products, private ListingCards $listingCards, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery, private ReferenceGroups $references, private DealerNetwork $dealers, private PriceListPage $priceList, private LegalGroupMembers $legalGroups, private ModelShowcase $showcase, private LiveFacts $facts) {}
+    public function __construct(private ContentUrl $urls, private JsonLdBuilder $jsonLd, private MarkdownMirror $mirror, private ContentAlternates $alternates, private SeoMetaResolver $seo, private ContentVersions $versions, private ContentBlockData $blockData, private AuthorPages $authors, private FaqItems $faqs, private SystemPages $systems, private ComparisonPages $comparisons, private ServiceRegionPages $regions, private ServiceRegionCoverage $coverage, private Locales $locales, private UsageAreaPages $usageAreas, private ServiceOfferingPages $offerings, private ServiceOfferingFacts $offeringFacts, private SampleCatalog $sampleCatalog, private SampleSets $sampleSets, private BrandPages $brands, private MountingPages $mountings, private CatalogPages $catalogs, private CatalogBook $catalogBooks, private InfoPages $infoPages, private CorporatePages $corporate, private GalleryGroups $gallery, private ReferenceGroups $references, private DealerNetwork $dealers, private PriceListPage $priceList, private LegalGroupMembers $legalGroups, private ModelShowcase $showcase, private LiveFacts $facts) {}
 
     public function show(Slug $slug, string $locale, Request $request): View
     {
@@ -158,17 +158,17 @@ final readonly class PageController implements ContentTypePage
         $isMountingHub = $page->kind === Page::KIND_MOUNTING_HUB;
         $mountingCards = $isMountingHub ? $this->mountings->cards($locale) : [];
         $isCatalogHub = $page->kind === Page::KIND_CATALOG_HUB;
-        $catalogCards = $isCatalogHub ? $this->catalogs->cards($locale) : [];
-        $catalogItems = $catalog instanceof CatalogPage ? $this->products->for($this->catalogs->productIds($catalog), $locale) : [];
+        $catalogCards = $isCatalogHub ? $this->catalogBooks->shelf($locale) : [];
+        $catalogBook = $catalog instanceof CatalogPage ? $this->catalogBooks->for($catalog, $locale) : null;
         $infoKey = $this->infoPages->keyOf($page);
         $info = $infoKey === null ? null : $this->infoPages->section($infoKey, $locale);
         // The video page's policy names only the hosts its own videos play from (SecurityHeaders reads this).
         request()->attributes->set('video_hosts', VideoHosts::of($info === null ? [] : (array) $info['videos']));
         $showcase = $info === null ? null : $info['showcase'];
-        // The models page lists its products family by family (spec 102), in the order the page shows them.
+        // The models page lists its model families, each with its category's address (spec 102, spec 111): the products belong to those pages.
         $infoCards = match (true) {
             $info === null => [],
-            $showcase !== null => array_merge([], ...array_column($showcase['families'], 'products')),
+            $showcase !== null => $showcase['families'],
             // The colours page lists every product its chart opens, colour by colour (spec 107).
             $info['colourChart'] !== null => array_values(array_unique(array_filter(array_merge([], ...array_column(array_merge([], ...array_column($info['colourChart']['tones'], 'shades')), 'cells'))), SORT_REGULAR)),
             default => $info['products'],
@@ -188,7 +188,7 @@ final readonly class PageController implements ContentTypePage
             $corporateKey === CorporatePageKey::Dealership => $this->jsonLd->dealershipPage($translation->title, $summary, $url, $locale, $trail, $dealerNetworkTitle, $dealerNetwork, $questions),
             $corporateKey !== null => $this->jsonLd->corporatePage($translation->title, $summary, $url, $locale, $trail, $corporateKey === CorporatePageKey::About, $questions, array_merge([], ...array_column($galleryGroups, 'pictures'))),
             $isCatalogHub => $this->jsonLd->catalogHub($translation->title, $summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']] + ($link['image'] === null ? [] : ['image' => $link['image']->url]), $catalogCards), $questions),
-            $catalog instanceof CatalogPage => $this->jsonLd->catalog($translation->title, $summary, $url, $locale, $trail, $hub, $questions),
+            $catalog instanceof CatalogPage => $this->jsonLd->catalog($translation->title, $summary, $url, $locale, $trail, $hub, $questions, $catalogBook),
             $isMountingHub => $this->jsonLd->mountingHub($translation->title, $summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $mountingCards), $questions),
             $mounting instanceof Mounting => $this->jsonLd->mounting($translation->title, $summary, $url, $locale, $trail, $hub, $questions, PageBlocks::firstSteps($blocks)),
             $isBrandHub => $this->jsonLd->brandHub($translation->title, $summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $brandCards), $questions),
@@ -198,7 +198,7 @@ final readonly class PageController implements ContentTypePage
             $usage instanceof UsageArea => $this->jsonLd->usageArea($translation->title, $summary, $url, $locale, $trail, (string) __('store.usage_areas.service_type'), $usage->group_key->getLabel(), (string) __('store.usage_areas.country'), $hub, $questions, array_map(static fn (array $link): array => ['name' => $link['name'], 'url' => $link['url']], $sameGroup)),
             $isRegionHub => $this->jsonLd->serviceRegionHub($translation->title, $summary, $url, $locale, $trail, array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $regionHub['roots'] ?? []), $questions),
             $region instanceof ServiceRegion && $around !== null => $this->jsonLd->serviceRegion(
-                $translation->title, $summary, $url, $locale, $trail, $region->place_name, $region->level === ServiceRegion::LEVEL_COUNTRY, (string) __('store.service_regions.service_type.'.$mode),
+                $translation->title, $summary, $url, $locale, $trail, $region->place_name, $region->level === ServiceRegion::LEVEL_COUNTRY ? null : (string) __('store.usage_areas.country'), (string) __('store.service_regions.service_type.'.$mode),
                 $around['parent'] === null ? $hub : ['name' => $around['parent']['name'], 'url' => $around['parent']['url']],
                 array_map(static fn (array $link): array => ['name' => $link['title'], 'url' => $link['url']], $around['children']), $questions,
             ),
@@ -208,10 +208,10 @@ final readonly class PageController implements ContentTypePage
             $isComparison => $this->jsonLd->comparison($translation->title, $summary, $url, $locale, $trail, $questions, $this->comparisons->compared($blocks), $hub, $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
             $info !== null && $info['atlas'] !== null => $this->jsonLd->withPriceList($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), (array) $this->priceList->offerCatalog($info['atlas'], $url, (string) __('store.price_map.list_title')), $url, $info['atlas']['updated']['iso'] ?? null),
             $showcase !== null => $this->jsonLd->withPriceList($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $this->showcase->offerCatalog($showcase, $url, $translation->title), $url, $showcase['updated']['iso'] ?? null),
-            $info !== null && $info['features'] !== null => $this->jsonLd->withFeatureSheet($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['features'], $translation->title, $url, (string) __('store.features_page.sheet_list_name'), $author === null ? null : ['name' => $author->name, 'url' => $this->authors->linkFor($author, $locale)], $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
-            $info !== null && $info['varietyAtlas'] !== null => $this->jsonLd->withVarietyAtlas($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['varietyAtlas'], $translation->title, $url, (string) __('store.varieties_page.list_name'), $author === null ? null : ['name' => $author->name, 'url' => $this->authors->linkFor($author, $locale)], $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
+            $info !== null && $info['features'] !== null => $this->jsonLd->withFeatureSheet($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['features'], $translation->title, $url, (string) __('store.features_page.sheet_list_name'), $author === null ? null : ['name' => $this->authors->nameOf($author, $locale), 'url' => $this->authors->linkFor($author, $locale)], $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
+            $info !== null && $info['varietyAtlas'] !== null => $this->jsonLd->withVarietyAtlas($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['varietyAtlas'], $translation->title, $url, (string) __('store.varieties_page.list_name'), $author === null ? null : ['name' => $this->authors->nameOf($author, $locale), 'url' => $this->authors->linkFor($author, $locale)], $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
             $info !== null && $info['videos'] !== null && $info['videos'] !== [] => $this->jsonLd->withVideos($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['videos'], $url, $locale),
-            $info !== null && $info['colourChart'] !== null => $this->jsonLd->withColourChart($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['colourChart'], $translation->title, $url, (string) __('store.colours_page.list_name'), $author === null ? null : ['name' => $author->name, 'url' => $this->authors->linkFor($author, $locale)], $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
+            $info !== null && $info['colourChart'] !== null => $this->jsonLd->withColourChart($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $info['colourChart'], $translation->title, $url, (string) __('store.colours_page.list_name'), $author === null ? null : ['name' => $this->authors->nameOf($author, $locale), 'url' => $this->authors->linkFor($author, $locale)], $page->published_at?->toIso8601String(), $translation->updated_at?->toIso8601String()),
             $info !== null && $info['calculator'] => $this->jsonLd->withCalculator($this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions), $translation->title, $summary, $url, $locale, $info['examples']['updated'] ?? null),
             $info !== null => $this->jsonLd->infoPage($translation->title, $summary, $url, $locale, $trail, $infoItems, $questions),
             default => $this->jsonLd->page($translation->title, $summary, $url, $locale, $trail, $questions),
@@ -258,7 +258,7 @@ final readonly class PageController implements ContentTypePage
             'corporate' => $corporateKey === null || $isCorporateHub ? null : ['key' => $corporateKey->value, 'accounts' => $corporateKey === CorporatePageKey::BankAccounts ? $this->corporate->bankAccounts() : [], 'dealer' => $corporateKey === CorporatePageKey::Dealership, 'hub' => $hub],
             'brandCards' => $brandCards,
             'catalogCards' => $catalogCards,
-            'catalog' => $catalog instanceof CatalogPage ? ['cards' => array_map(fn ($item): array => $this->listingCards->card($item, false), $catalogItems), 'category' => $this->catalogs->categoryLink($catalog, $locale), 'others' => $this->catalogs->others($catalog, $locale), 'hub' => $hub] : null,
+            'catalog' => $catalog instanceof CatalogPage ? ['book' => $catalogBook, 'others' => $this->catalogs->others($catalog, $locale), 'hub' => $hub] : null,
             'mountingCards' => $mountingCards,
             'mounting' => $mounting instanceof Mounting ? ['others' => $this->mountings->others($mounting, $locale), 'hub' => $hub] : null,
             'offeringCards' => $offeringCards,
@@ -268,7 +268,7 @@ final readonly class PageController implements ContentTypePage
             'usageCatalogue' => $catalogue,
             'usageArea' => $usage instanceof UsageArea ? ['group' => $usage->group_key->getLabel(), 'others' => $sameGroup, 'hub' => $hub] : null,
             'regionHub' => $regionHub,
-            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, 'products' => $this->infoPages->catalogueCards($locale, config()->integer('listing.region_page_products')), 'allProductsPath' => $this->infoPages->modelsPath($locale), ...(array) $around] : null,
+            'region' => $region instanceof ServiceRegion ? ['mode' => $mode, 'place' => $region->place_name, 'days' => $this->regions->days($region), 'level' => $region->level, 'products' => $this->showcase->samples($locale, config()->integer('listing.region_page_products')), 'allProductsPath' => $this->urls->home($locale).'#'.HomeBlocks::PRODUCTS_ANCHOR, ...(array) $around] : null,
             'systems' => $cards,
             'comparisons' => $comparisonCards,
             'alternates' => $this->alternates->for($page, $locale),
@@ -278,7 +278,7 @@ final readonly class PageController implements ContentTypePage
             'faq' => $faq,
             // The FAQ page's own title already names the list, so its questions sit right under it without a second "FAQ" heading.
             'faqTitled' => $page->kind !== FaqItems::PAGE_KIND,
-            'byline' => $byline ? ['author' => $author?->name, 'authorUrl' => $this->authors->linkFor($author, $locale), 'published' => $isComparisonHub ? null : $page->published_at, 'updated' => $translation->updated_at] : null,
+            'byline' => $byline ? ['author' => $author === null ? null : $this->authors->nameOf($author, $locale), 'authorUrl' => $this->authors->linkFor($author, $locale), 'published' => $isComparisonHub ? null : $page->published_at, 'updated' => $translation->updated_at] : null,
             'canonical' => $url,
             'seo' => $seo,
             'markdownUrl' => $this->mirror->offers($page, $locale) ? $this->mirror->url($slug, $locale) : null,
@@ -289,7 +289,6 @@ final readonly class PageController implements ContentTypePage
                 $mounting instanceof Mounting => $this->mountings->cards($locale),
                 $catalog instanceof CatalogPage => $this->catalogs->cards($locale),
                 $usage instanceof UsageArea => $this->usageAreas->flat($locale),
-                $region instanceof ServiceRegion => $this->regions->hub($locale)['provinces'],
                 $legalGroup !== null => $this->legalGroups->cards($legalGroup, $locale),
                 $corporateKey !== null && $corporateKey !== CorporatePageKey::Hub => $this->corporate->cards($locale),
                 default => [],

@@ -235,6 +235,16 @@ final class Page extends Model implements HasMedia
     use HasTranslations;
 
     /**
+     * The picture chosen for the page, while it is not in the bin.
+     *
+     * @return BelongsTo<Media, $this>
+     */
+    public function coverMedia(): BelongsTo
+    {
+        return $this->belongsTo(Media::class, 'cover_media_id')->notTrashed();
+    }
+
+    /**
      * @return BelongsTo<User, $this>
      */
     public function author(): BelongsTo

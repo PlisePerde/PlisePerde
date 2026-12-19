@@ -4,7 +4,7 @@
         $rule = 'bg-text-strong/50';
         $ids = array_column($block['tabs'], 'id');
     @endphp
-    <section class="full-bleed mt-section min-w-0 border-y border-border bg-surface-muted py-section" x-data="storeTabs(@js($ids[0]), @js($ids))" aria-labelledby="home-new-title" data-home-prices>
+    <section id="{{ \App\Services\Content\HomeBlocks::PRODUCTS_ANCHOR }}" class="full-bleed mt-section min-w-0 border-y border-border bg-surface-muted py-section" x-data="storeTabs(@js($ids[0]), @js($ids))" aria-labelledby="home-new-title" data-home-prices>
         <div class="container-page min-w-0">
             <div class="flex min-w-0 flex-col gap-title-desc pb-group lg:flex-row lg:items-center lg:justify-between lg:gap-x-section">
                 <div class="flex min-w-0 items-center gap-3">
@@ -56,30 +56,20 @@
                                 @endforeach
                             </x-store.grid>
                         @endif
-                        {{-- One dimension line under the panel with a label at each end: the left end leads to this category's part of the guide page (Plise Perde Modelleri), the right end to the whole category. Each half turns green under its own pointer; on a phone the two stack and both read tick, label, line. --}}
-                        <div class="mt-group flex min-w-0 flex-col sm:flex-row sm:items-center">
-                            @if ($block['guide_title'] !== null && $tab['guide_url'] !== null)
-                                <x-store.link :href="$tab['guide_url']" class="group/guide flex min-h-11 min-w-0 flex-1 items-center gap-3 text-text-strong" data-home-cta="prices-guide" data-category="{{ $tab['id'] }}">
-                                    <span aria-hidden="true" class="h-3 w-px shrink-0 {{ $rule }} transition-colors duration-200 group-hover/guide:bg-action-primary group-focus-visible/guide:bg-action-primary"></span>
-                                    <span class="type-label min-w-0 text-balance">{{ $block['guide_title'] }}<span class="sr-only">: {{ $tab['name'] }}</span></span>
-                                    <x-store.icon name="arrow-right" size="sm" class="text-action-primary motion-safe:transition-transform motion-safe:duration-150 motion-safe:group-hover/guide:translate-x-0.5" />
-                                    <span aria-hidden="true" class="h-px min-w-8 flex-1 {{ $rule }} transition-colors duration-200 group-hover/guide:bg-action-primary group-focus-visible/guide:bg-action-primary"></span>
-                                </x-store.link>
-                            @endif
-                            <x-store.link :href="$tab['url']" class="group/all flex min-h-11 min-w-0 flex-1 items-center gap-3 text-text-strong" data-home-cta="prices-all" data-category="{{ $tab['id'] }}">
-                                <span aria-hidden="true" class="order-last h-px min-w-8 flex-1 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary sm:order-none"></span>
-                                <span class="type-label min-w-0 text-balance sm:text-end">{{ __('store.home.prices_all') }}<span class="sr-only">: {{ $tab['name'] }}</span></span>
-                                <x-store.icon name="arrow-right" size="sm" class="text-action-primary motion-safe:transition-transform motion-safe:duration-150 motion-safe:group-hover/all:translate-x-0.5" />
-                                <span aria-hidden="true" class="order-first h-3 w-px shrink-0 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary sm:order-none"></span>
-                            </x-store.link>
-                        </div>
+                        {{-- One dimension line under the panel, its label at the end: the way to the whole category. It turns green under the pointer; on a phone it reads label, line. --}}
+                        <x-store.link :href="$tab['url']" class="group/all mt-group flex min-h-11 min-w-0 items-center gap-3 text-text-strong" data-home-cta="prices-all" data-category="{{ $tab['id'] }}">
+                            <span aria-hidden="true" class="order-last h-px min-w-8 flex-1 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary sm:order-none"></span>
+                            <span class="type-label min-w-0 text-balance sm:text-end">{{ __('store.home.prices_all', ['name' => $tab['name']]) }}</span>
+                            <x-store.icon name="arrow-right" size="sm" class="text-action-primary motion-safe:transition-transform motion-safe:duration-150 motion-safe:group-hover/all:translate-x-0.5" />
+                            <span aria-hidden="true" class="order-first h-3 w-px shrink-0 {{ $rule }} transition-colors duration-200 group-hover/all:bg-action-primary group-focus-visible/all:bg-action-primary sm:order-none"></span>
+                        </x-store.link>
                     </div>
                 </div>
             @endforeach
         </div>
     </section>
 @else
-    <section class="section-space-top min-w-0">
+    <section id="{{ \App\Services\Content\HomeBlocks::PRODUCTS_ANCHOR }}" class="section-space-top min-w-0">
         <x-store.section-heading :title="$block['title'] ?? __('store.home.new_title')" :number="$number" :eyebrow="__('store.home.new_eyebrow')" />
         <x-store.grid>
             @foreach ($block['cards'] as $card)

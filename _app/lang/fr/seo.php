@@ -13,6 +13,7 @@ return [
     'faq' => 'Questions fréquentes',
     'default_size' => 'Le prix de départ s’applique à :size.',
     'author' => [
+        'title' => ':name | Auteurs des guides',
         'intro' => 'Articles rédigés par :name.',
         'posts' => 'Articles',
     ],

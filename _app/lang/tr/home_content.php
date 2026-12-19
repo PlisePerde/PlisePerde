@@ -58,8 +58,6 @@ return [
             'categories_link_label' => 'Bağlantı Yazısı (isteğe bağlı)',
             'categories_link_label_help' => 'Boş kalırsa “Tüm Modelleri Gör” yazılır.',
             'hidden_tabs' => 'Sekmelerde Gösterilmeyen Kategoriler',
-            'tabs_guide_page' => 'Model Rehberi Sayfası (isteğe bağlı)',
-            'tabs_guide_page_help' => 'Her sekmenin altındaki çizginin sol ucu bu sayfada o kategorinin bölümüne bağlanır; bağlantı yazısı sayfanın başlığıdır. Boş kalırsa yalnız sağdaki “Tümünü Görüntüle” görünür.',
             'open_categories' => 'Kategorilere Git',
             'starting_notice' => 'Şu dillerde sitedeki hazır düzen gösteriliyor: :languages. İstediğiniz bölümü değiştirip Yayınla düğmesine basın.',
             'sources' => [

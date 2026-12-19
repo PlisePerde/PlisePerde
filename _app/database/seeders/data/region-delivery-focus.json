@@ -1,0 +1,148 @@
+{
+  "country": {
+    "old_summary": "Ölçüye göre üretilen perde 81 ile kargoyla ulaşır; altı ilde ekip adrese gelir. İl seçerek süreyi, ölçü yolunu ve kurulumu görün.",
+    "summary": "Ölçüye göre üretilen perde 81 ile kargoyla ulaşır; altı ilde ekip adrese gelir. Süre, kutunun içi ve teslim koşulları bu sayfada.",
+    "old_first_heading": "Ülke Genelinde Tek Üretim Standardı",
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "81 İle Perde Hangi Yolla Ulaşır?"
+      },
+      {
+        "type": "paragraph",
+        "text": "<p>Adresin bulunduğu il, teslim biçimini baştan belirler. <strong>Altı ilde ekip gelir</strong>; kalan 75 ilde gönderiyi anlaşmalı taşıyıcı getirir. İki yolda da ürün aynıdır: yazılan en ile boya göre kesilmiş tek bir parça. Fark, metreyi kimin tuttuğunda başlar. Ekipli yerde camı görevli ölçer, takma işini de o bitirir. Uzaktaki alıcı rakamları kendi girer, kutu açılınca parçaları çizime bakarak yerleştirir. Aşağıdaki çizelge bu ayrımı iki satıra sığdırır. Kendi şehrinizin süresi ile ilçe ayrıntısı <a href=\"/hizmet-bolgeleri/\" rel=\"noopener noreferrer\">hizmet bölgeleri</a> listesinde durur. Orada 81 ilin tamamı yer alır.</p>"
+      },
+      {
+        "type": "table",
+        "caption": "Teslim yolu, süre ve kurulum",
+        "columns": [
+          "Kapsam",
+          "Yerler",
+          "Ölçü",
+          "Teslim",
+          "Kurulum"
+        ],
+        "rows": [
+          [
+            "Ekiple keşif ve montaj",
+            "{service_provinces}",
+            "Evde, ücretsiz",
+            "2-4 iş günü",
+            "Ekip kurar; ücretsiz montaj belirli sipariş tutarından başlar"
+          ],
+          [
+            "Kargoyla teslim",
+            "Diğer 75 il",
+            "Rehberle müşteri alır",
+            "3-7 iş günü",
+            "Kılavuzla müşteri takar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Onaydan Kapıya Takvim Nasıl İşler?"
+      },
+      {
+        "type": "paragraph",
+        "text": "<p>Saat kaçta onaylandı? Takvim bu soruyla açılır. Ödemesi <em>{order_cutoff} öncesinde</em> tamamlanan sipariş, atölyede yer varsa aynı gün sıraya girer. Havalede başlangıç, tutarın hesaba geçtiği andır. Ardından kesim, katlama, paketleme gelir. Ekip gönderilen adreslerde bekleme <strong>iki ile dört iş günü</strong>, ötekilerde üç ile yedi iş günüdür. Resmî tatiller bu sayıya girmez. Koli yola çıkınca takip numarası bildirimle iletilir; hareketler hesabınızdaki sipariş ekranından izlenir. Aksama öngörülürse nedeni, yeni tarihle birlikte haber verilir. Ürün sayfasında görünen gün tahmindir; kesin tarih ödemeden sonra kayda işlenir.</p>"
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Ödeme onaylanır; havalede tutarın hesaba ulaşması beklenir.",
+          "Kumaş ile profil, yazılan en ve boya göre atölyede kesilir.",
+          "Koli taşıyıcıya verilir, takip numarası size bildirilir.",
+          "Paket, görevlinin yanında kontrol edilerek teslim alınır."
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Kutunun İçinden Neler Çıkar?"
+      },
+      {
+        "type": "paragraph",
+        "text": "<p>Hırdavatçıya uğramak gerekmez. Seçilen tutturma tipinin aparatı, vidası, resimli anlatımı perdenin yanına konur. Katlar kapalı durur, böylece kenar ezilmez. Karton yırtık ya da ıslak geldiyse ne yapmalı? <u>Görevlinin önünde</u> açın, tutanak isteyin, hasarın fotoğrafını çekin. Eksik yahut yanlış içerikte değişim masrafını satıcı üstlenir. Sipariş sırasında montaj tipini doğru işaretlemek bu yüzden işe yarar; aparat o seçime göre konur. Yapıştırmalı tip matkap istemez, vidalı tip pencere profiline delik açar. Gönderim ücreti ile diğer koşullar <a href=\"/teslimat-ve-kargo/\" rel=\"noopener noreferrer\">teslimat ve kargo</a> metninde madde madde yazılıdır.</p>"
+      },
+      {
+        "type": "list",
+        "ordered": false,
+        "items": [
+          "Seçtiğiniz montaj tipine ait aparatlar",
+          "Bağlantı vidaları ile tutucular",
+          "Parçaları takılma sırasıyla gösteren resimli kılavuz",
+          "Ölçünüze göre kesilmiş, takılmaya hazır perde"
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Ekip Hangi İllere Gidiyor?"
+      },
+      {
+        "type": "paragraph",
+        "text": "<p>{service_provinces}: keşif randevusu yalnız bu illerdeki adreslere açıktır. <a href=\"/olcum-randevusu/\" rel=\"noopener noreferrer\">Randevu formunda</a> gün seçilir, görevli eve gelir, ölçüm için ücret alınmaz. Numune kumaşlar da o ziyarette gün ışığında gösterilir. Kurulum bedeli, tutar belirlenen eşiği aştığında kalkar. İliniz burada yoksa alışveriş yine tamamlanır, yalnız ölçü yolu değişir. Yapılacak iş, <a href=\"/olcu-rehberi/\" rel=\"noopener noreferrer\">ölçü rehberindeki</a> çizimle camı üç noktadan okumaktır. Renkte kararsızsanız <a href=\"/ucretsiz-kumas-numuneleri/\" rel=\"noopener noreferrer\">ücretsiz numune</a> 81 ilin hepsine yollanır. Model ile metrekare fiyatını yan yana görmek için <a href=\"/#products\" rel=\"noopener noreferrer\">tüm plise perdeler</a> bölümüne geçebilirsiniz.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kargo ile gelen perdeyi kendim takabilir miyim?",
+        "old": "Evet. Kutuda montaj parçaları ve resimli kılavuz bulunur. Perde cam kanadına delik açılmadan takıldığı için özel alet gerekmez.",
+        "answer": "Evet. Kutuda seçtiğiniz montaj tipinin parçaları ile resimli kılavuz bulunur. Yapıştırmalı tip alet istemez, vidalı tipte matkap gerekir; cam kanadı iki durumda da delinmez."
+      }
+    ]
+  },
+  "list_links": {
+    "pages": [
+      "adana-plise-perde",
+      "adiyaman-plise-perde",
+      "afyonkarahisar-plise-perde",
+      "agri-plise-perde",
+      "aksaray-plise-perde",
+      "amasya-plise-perde",
+      "ardahan-plise-perde",
+      "artvin-plise-perde",
+      "aydin-plise-perde",
+      "balikesir-plise-perde",
+      "bartin-plise-perde",
+      "batman-plise-perde",
+      "bayburt-plise-perde",
+      "bilecik-plise-perde",
+      "bingol-plise-perde",
+      "bitlis-plise-perde",
+      "bolu-plise-perde",
+      "corum-plise-perde",
+      "diyarbakir-plise-perde",
+      "hatay-plise-perde",
+      "isparta-plise-perde",
+      "kastamonu-plise-perde",
+      "kirklareli-plise-perde",
+      "manisa-plise-perde",
+      "mersin-plise-perde",
+      "mugla-plise-perde",
+      "mus-plise-perde",
+      "nigde-plise-perde",
+      "osmaniye-plise-perde",
+      "sakarya-plise-perde"
+    ],
+    "anchors": {
+      "ülke genel sayfası": "hizmet bölgeleri sayfası",
+      "Türkiye sayfasında": "hizmet bölgeleri sayfasında",
+      "ülke sayfasında": "hizmet bölgeleri sayfasında",
+      "ülke bölümünde": "hizmet bölgeleri bölümünde",
+      "Türkiye bölümünde": "hizmet bölgeleri bölümünde",
+      "Türkiye geneli": "hizmet bölgeleri",
+      "ülke sayfasına": "hizmet bölgeleri sayfasına",
+      "Türkiye sayfasına": "hizmet bölgeleri sayfasına",
+      "Türkiye bölümüne": "hizmet bölgeleri bölümüne",
+      "ülke bilgisi": "hizmet bölgeleri listesi",
+      "ülke sayfası": "hizmet bölgeleri sayfası",
+      "Türkiye sayfası": "hizmet bölgeleri sayfası",
+      "Türkiye sayfasıdır": "hizmet bölgeleri sayfasıdır"
+    }
+  }
+}

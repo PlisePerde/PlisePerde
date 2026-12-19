@@ -49,17 +49,15 @@ trait HomeBlockFields
             ])->columns(1),
             Block::make('products')->label(__('home_content.admin.home_page.blocks.products'))->schema([
                 $title(),
-                Textarea::make('intro')->label(__('home_content.admin.home_page.categories_intro'))->helperText(__('home_content.admin.home_page.categories_intro_help'))->rows(3)->maxLength(300)->columnSpanFull(),
+                Textarea::make('intro')->label(__('home_content.admin.home_page.categories_intro'))->helperText(__('home_content.admin.home_page.categories_intro_help'))->rows(3)->maxLength(300)->columnSpanFull()
+                    // Only the tabs draw a sentence beside the heading.
+                    ->visible(static fn (Get $get): bool => $get('source') === HomeBlocks::SOURCE_CATEGORY_TABS),
                 Select::make('source')->label(__('home_content.admin.home_page.product_source'))->required()->live()->default(HomeBlocks::SOURCE_NEWEST)
                     ->options(collect(HomeBlocks::PRODUCT_SOURCES)->mapWithKeys(static fn (string $source): array => [$source => (string) __('home_content.admin.home_page.sources.'.$source)])->all()),
                 Select::make('count')->label(__('home_content.admin.home_page.count'))->options(self::numbers(HomeBlocks::MAX_ITEMS))->default(HomeBlocks::DEFAULT_ITEMS),
                 Select::make('hidden_category_ids')->label(__('home_content.admin.home_page.hidden_tabs'))->multiple()->searchable()
                     ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->categories($search))
                     ->getOptionLabelsUsing(static fn (array $values): array => app(TranslatedChoices::class)->categories(null, $values))
-                    ->visible(static fn (Get $get): bool => $get('source') === HomeBlocks::SOURCE_CATEGORY_TABS),
-                Select::make('link_page_id')->label(__('home_content.admin.home_page.tabs_guide_page'))->helperText(__('home_content.admin.home_page.tabs_guide_page_help'))->searchable()
-                    ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->pages($search))
-                    ->getOptionLabelUsing(static fn (?string $value): ?string => $value === null ? null : (app(TranslatedChoices::class)->pages(null, [$value])[$value] ?? null))
                     ->visible(static fn (Get $get): bool => $get('source') === HomeBlocks::SOURCE_CATEGORY_TABS),
                 Select::make('product_ids')->label(__('home_content.admin.home_page.products'))->multiple()->searchable()
                     ->getSearchResultsUsing(static fn (string $search): array => app(TranslatedChoices::class)->products($search))

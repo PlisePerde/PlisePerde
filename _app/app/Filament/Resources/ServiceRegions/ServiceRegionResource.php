@@ -24,6 +24,7 @@ use App\Models\ServiceRegion;
 use App\Services\Content\PageReferences;
 use App\Services\Content\ServiceRegionCoverage;
 use App\Services\Localization\Locales;
+use App\Services\Regions\ProvinceNeighbours;
 use BackedEnum;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\Select;
@@ -80,13 +81,20 @@ final class ServiceRegionResource extends Resource
                 PublicationScheduleFields::publishAt(),
             ]),
             FormLayout::aside(__('admin.service_regions.region_card'), [
-                Select::make('region.level')->label(__('admin.service_regions.level'))->required()->options(self::levels()),
+                Select::make('region.level')->label(__('admin.service_regions.level'))->required()->live()->options(self::levels()),
                 TextInput::make('region.place_name')->label(__('admin.service_regions.place_name'))->required()->maxLength(120),
                 Select::make('region.parent_page_id')->label(__('admin.service_regions.parent'))->searchable()->options(static fn (?Page $record): array => self::parents($record)),
                 Select::make('region.province_id')->label(__('admin.service_regions.province'))->searchable()->live()->options(static fn (): array => Province::optionsOf('TR'))
-                    ->afterStateUpdated(static fn (Set $set): mixed => $set('region.district_id', null)),
+                    ->afterStateUpdated(static function (Set $set, mixed $state): void {
+                        $set('region.district_id', null);
+                        // The list belongs to the province, not to the page: another province brings its own neighbours.
+                        $set('region.neighbour_province_ids', is_numeric($state) ? app(ProvinceNeighbours::class)->of((int) $state) : []);
+                    }),
                 Select::make('region.district_id')->label(__('admin.service_regions.district'))->searchable()
                     ->options(static fn (Get $get): array => is_numeric($get('region.province_id')) ? District::activeOf((int) $get('region.province_id'))->pluck('name', 'id')->all() : []),
+                Select::make('region.neighbour_province_ids')->label(__('admin.service_regions.neighbours'))->helperText(__('admin.service_regions.neighbours_help'))->multiple()->searchable()
+                    ->options(static fn (Get $get): array => array_diff_key(Province::optionsOf('TR'), [(int) $get('region.province_id') => true]))
+                    ->visible(static fn (Get $get): bool => $get('region.level') === ServiceRegion::LEVEL_PROVINCE && is_numeric($get('region.province_id'))),
                 TextInput::make('region.delivery_min_days')->label(__('admin.service_regions.delivery_min'))->required()->integer()->minValue(1)->maxValue(60)->default(3),
                 TextInput::make('region.delivery_max_days')->label(__('admin.service_regions.delivery_max'))->required()->integer()->minValue(1)->maxValue(60)->default(7)->gte('region.delivery_min_days'),
                 TextInput::make('region.sort_order')->label(__('admin.service_regions.sort_order'))->integer()->minValue(0)->default(0),
@@ -163,6 +171,7 @@ final class ServiceRegionResource extends Resource
             'region' => $region instanceof ServiceRegion ? [
                 'level' => $region->level, 'place_name' => $region->place_name, 'parent_page_id' => $region->parent_page_id, 'province_id' => $region->province_id,
                 'district_id' => $region->district_id, 'delivery_min_days' => $region->delivery_min_days, 'delivery_max_days' => $region->delivery_max_days, 'sort_order' => $region->sort_order,
+                'neighbour_province_ids' => $region->level === ServiceRegion::LEVEL_PROVINCE && $region->province_id !== null ? app(ProvinceNeighbours::class)->of($region->province_id) : [],
             ] : [],
         ];
     }

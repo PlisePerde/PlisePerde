@@ -33,6 +33,7 @@ use App\Http\Controllers\Store\BlogCategoryController;
 use App\Http\Controllers\Store\BlogController;
 use App\Http\Controllers\Store\BrandController;
 use App\Http\Controllers\Store\CardPaymentController;
+use App\Http\Controllers\Store\CatalogPdfController;
 use App\Http\Controllers\Store\ContactController;
 use App\Http\Controllers\Store\FabricSampleController;
 use App\Http\Controllers\Store\FavoritesController;
@@ -305,5 +306,9 @@ foreach (config()->array('store_pages.pages')['blog.author']['slugs'] as $mirror
 }
 Route::get('/{slug}.md', MarkdownMirrorController::class)->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->middleware('conditional')->withoutMiddleware('web')->name('mirror');
 Route::get('/{locale}/{slug}.md', MarkdownMirrorController::class)->where(['locale' => '[a-z]{2}', 'slug' => '[a-z0-9]+(-[a-z0-9]+)*'])->middleware('conditional')->withoutMiddleware('web')->name('mirror.locale');
+
+// The printed fabric catalogues, beside their pages (spec 112).
+Route::get('/{slug}.pdf', CatalogPdfController::class)->where('slug', '[a-z0-9]+(-[a-z0-9]+)*')->middleware('conditional')->withoutMiddleware('web')->name('catalog.pdf');
+Route::get('/{locale}/{slug}.pdf', CatalogPdfController::class)->where(['locale' => '[a-z]{2}', 'slug' => '[a-z0-9]+(-[a-z0-9]+)*'])->middleware('conditional')->withoutMiddleware('web')->name('catalog.pdf.locale');
 
 Route::fallback(ResolveContentController::class)->name('content');

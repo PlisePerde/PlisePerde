@@ -102,7 +102,7 @@ final readonly class HomePageData
         }
 
         return [
-            'name' => (string) ($block['title'] ?? __('store.home.categories_title', ['brand' => $this->general->brand_name], $locale)),
+            'name' => (string) ($block['title'] ?? __('store.home.categories_title', [], $locale)),
             'description' => (string) ($block['intro'] ?? __('store.home.models_intro', [], $locale)),
             'items' => array_map(static fn (array $item): array => ['name' => (string) $item['name'], 'url' => (string) $item['url']], array_values($block['items'])),
         ];
