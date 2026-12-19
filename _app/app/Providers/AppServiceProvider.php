@@ -155,6 +155,8 @@ final class AppServiceProvider extends ServiceProvider
 
         if (is_string($publicDirectory) && $publicDirectory !== '') {
             $this->app->usePublicPath($publicDirectory);
+            // The PDF library looks for a `public` folder of its own, which a single web folder (public_html) does not have: no PDF was drawn.
+            config(['dompdf.public_path' => $publicDirectory]);
         }
 
         $this->app->singleton(OverriddenTexts::class);
